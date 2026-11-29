@@ -3,7 +3,8 @@ Part 1: the open desert at dusk with its dunes (dunes), a close view of the sand
 Amir among its palms (camp), the front of the chief's big black tent (chief_tent), the tent school under its awning (school) and the
 inside of Leyli's family tent at night (tent_night). Part 2: Leyli's father's tent (leyli_tent), the Kaaba (kaaba, kaaba_close).
 Part 3: the open sand plain of the battles (plain, with Leyli's tribe's tents far away when tents=True). Part 4: the wedding at
-night (wedding) and inside Ibn Salam's great tent (rich_tent)."""
+night (wedding) and inside Ibn Salam's great tent (rich_tent). Part 5: the father's grave (grave_close, grave_mound).
+Part 6: the palm grove by Leyli's tents, her garden and the place of the meeting (grove), a rug seen from close above (rug_close)."""
 import math, random
 from film import svg_render, W, H
 from bgs import FILTERS, lg, rg, ridge, clouds, stars
@@ -858,3 +859,126 @@ def grave_mound(u=0.0, part="all"):
         return (o + f'<clipPath id="{cid}"><rect x="0" y="{GRAVE_FRONT}" width="{W}" height="{H - GRAVE_FRONT}"/></clipPath>'
                 f'<g clip-path="url(#{cid})">{body}</g>' + stones)
     return o + shadow + body + stones + foot + head + flowers
+
+
+# ------------------------------------------------------------------ part 6: the palm grove (Leyli's garden and the meeting); a rug close
+GROVE_Y = 1090           # grove(): the foot of the garden's back wall, where the ground begins; people stand at feet y 1180-1700
+GROVE_PALM = (880, 1262) # grove(): the base of the palm at the right where Leyli stands (beside it, x 700-820, feet y ~1250-1290)
+GROVE_CHANNEL = lambda y: (540 + (y - GROVE_Y) * 0.04, 12 + (y - GROVE_Y) * 0.11)   # the water channel's centre x and half width at y
+
+
+def grove(pal="dusk"):
+    """the palm grove by Leyli's tents (her garden; the place of the meeting): a low mud-brick wall across the back (GROVE_Y) with palm
+    crowns and far dunes beyond it, date palms at several depths (a big one at the left edge, one at the right where Leyli stands:
+    GROVE_PALM), green grass and sand, a small water channel running from the wall's gap down the middle of the picture (GROVE_CHANNEL);
+    pal dusk (the sun low at the left, long shadows to the right) or day"""
+    dusk = pal == "dusk"
+    s = "<defs>" + FILTERS + _sky(pal) + lg("gg", [(0, "#b8a060" if not dusk else "#b07a52", 1), (0.35, "#8a9a52" if not dusk else "#8a6a46", 1),
+                                                  (1, "#6a7a3e" if not dusk else "#5a4234", 1)])
+    s += lg("wat", [(0, "#cfe4f0" if not dusk else "#f6b890", 1), (0.5, "#7aa8cc" if not dusk else "#c87a7a", 1), (1, "#3a5a8a" if not dusk else "#5a3a5a", 1)])
+    s += "</defs>"
+    s += _sky_draw(pal)
+    # far dunes and a far grove on the horizon
+    s += f'<path d="{ridge(W, 1000, 36, 4601, rough=0.3)}" fill="{SAND[pal][0][1]}" opacity="0.8"/>'
+    s += _dune_row(4602, 1030, 46, 400, 760, SAND[pal][0][0], SAND[pal][0][1], crest="#fff0d8")
+    hz = {"day": "#4a6a44", "dusk": "#3a2a3a"}[pal]
+    r = random.Random(4603)
+    for k in range(18):
+        s += palm_silhouette(r.uniform(-40, W + 40), 1056 + r.uniform(-6, 6), r.uniform(120, 220), col=hz, lean=r.uniform(-0.12, 0.12), n=8)
+    trunk = ("#7a5a3a", "#5a3e26", "#a08058") if not dusk else ("#6a4634", "#4a2e24", "#a0704e")
+    leaf = ("#3e5a2a", "#2a4220", "#6a8a42") if not dusk else ("#3a4a2a", "#26321e", "#7a7a3e")
+    # palms behind the wall
+    for x, h, ln, sd in ((150, 330, 0.05, 4604), (420, 300, -0.04, 4605), (700, 340, 0.06, 4606), (960, 300, -0.05, 4607)):
+        s += date_palm(x, GROVE_Y - 30, h, lean=ln, seed=sd, trunk=trunk, leaf=leaf, n=9)
+    # the low mud-brick wall with a gap for the water
+    wl, wd, wt = ("#d8b48a", "#a8805e", "#ecd2aa") if not dusk else ("#d09068", "#8a5848", "#f0b088")
+    top = GROVE_Y - 92
+    for x0, x1 in ((-40, 500), (580, 1120)):
+        s += (f'<path d="M {x0} {GROVE_Y} L {x0} {top + 10} Q {x0} {top} {x0 + 10} {top} L {x1 - 10} {top} Q {x1} {top} {x1} {top + 10} L {x1} {GROVE_Y} Z" '
+              f'fill="{wl}" stroke="#3a2418" stroke-width="3"/>'
+              f'<path d="M {x0 + 4} {top + 6} L {x1 - 4} {top + 6}" stroke="{wt}" stroke-width="6" opacity="0.7"/>'
+              f'<rect x="{x0}" y="{GROVE_Y - 24}" width="{x1 - x0}" height="24" fill="{wd}" opacity="0.5"/>')
+        for row in range(3):                 # faint brick courses
+            yy = top + 22 + row * 22
+            for k in range(int((x1 - x0) / 46) + 1):
+                xx = x0 + k * 46 + (23 if row % 2 else 0)
+                if x0 + 4 < xx < x1 - 4:
+                    s += f'<path d="M {xx} {yy} l 0 18" stroke="{wd}" stroke-width="2" opacity="0.45"/>'
+            s += f'<path d="M {x0 + 4} {yy + 20} L {x1 - 4} {yy + 20}" stroke="{wd}" stroke-width="2" opacity="0.4"/>'
+    # the ground
+    s += f'<rect x="0" y="{GROVE_Y}" width="{W}" height="{H - GROVE_Y}" fill="url(#gg)"/>'
+    for k in range(160):                     # grass blades, denser near the water
+        y = r.uniform(GROVE_Y + 8, H); cx, hw = GROVE_CHANNEL(y)
+        x = r.choice((r.uniform(-30, W + 30), cx + r.choice((-1, 1)) * (hw + r.uniform(4, 60))))
+        sc = 0.5 + (y - GROVE_Y) / 520
+        col = r.choice(("#5a7a32", "#6a8a3a", "#4a6a2a")) if not dusk else r.choice(("#5a5a2a", "#6a6430", "#4a4426"))
+        for j in range(4):
+            s += (f'<path d="M {x:.0f} {y:.0f} q {r.uniform(-6, 6) * sc:.1f} {-r.uniform(8, 14) * sc:.1f} {r.uniform(-14, 14) * sc:.1f} {-r.uniform(16, 30) * sc:.1f}" '
+                  f'stroke="{col}" stroke-width="{1.8 * sc:.1f}" fill="none" opacity="0.85"/>')
+    for k in range(40):                      # sandy patches and pebbles
+        x = r.uniform(0, W); y = r.uniform(GROVE_Y + 20, H); rr = 3 + (y - GROVE_Y) * 0.008
+        s += f'<ellipse cx="{x:.0f}" cy="{y:.0f}" rx="{rr * 6:.0f}" ry="{rr * 1.4:.0f}" fill="{SAND[pal][2][0]}" opacity="0.35"/>'
+        s += f'<ellipse cx="{x + 20:.0f}" cy="{y + 8:.0f}" rx="{rr:.1f}" ry="{rr * 0.6:.1f}" fill="#5a4a3a" opacity="0.5"/>'
+    # the water channel: wet edges, the water with the sky in it, a few glints
+    left = [(GROVE_CHANNEL(y)[0] - GROVE_CHANNEL(y)[1], y) for y in range(GROVE_Y - 4, H + 40, 40)]
+    right = [(GROVE_CHANNEL(y)[0] + GROVE_CHANNEL(y)[1], y) for y in range(GROVE_Y - 4, H + 40, 40)]
+    edge = "M " + " L ".join(f"{a - 10 - (b - GROVE_Y) * 0.02:.0f} {b:.0f}" for a, b in left) + " L " + " L ".join(f"{a + 10 + (b - GROVE_Y) * 0.02:.0f} {b:.0f}" for a, b in right[::-1]) + " Z"
+    s += f'<path d="{edge}" fill="#4a3a2a" opacity="0.55"/>'
+    wpath = "M " + " L ".join(f"{a:.0f} {b:.0f}" for a, b in left) + " L " + " L ".join(f"{a:.0f} {b:.0f}" for a, b in right[::-1]) + " Z"
+    s += f'<path d="{wpath}" fill="url(#wat)"/>'
+    for k in range(26):
+        y = r.uniform(GROVE_Y + 20, H); cx, hw = GROVE_CHANNEL(y)
+        x = cx + r.uniform(-0.6, 0.6) * hw; L = hw * r.uniform(0.2, 0.5)
+        s += f'<path d="M {x - L:.0f} {y:.0f} L {x + L:.0f} {y:.0f}" stroke="#fff6e6" stroke-width="{1.5 + (y - GROVE_Y) * 0.003:.1f}" opacity="0.55"/>'
+    # mid palms in the garden, then Leyli's palm (right) and the big one at the left edge
+    s += date_palm(330, 1150, 430, lean=-0.03, seed=4610, trunk=trunk, leaf=leaf)
+    s += date_palm(1010, 1176, 520, lean=-0.05, seed=4611, trunk=trunk, leaf=leaf)
+    shadow = "#2a1a2a" if dusk else "#2a3a1a"
+    if dusk:                                 # long shadows of the palms to the right
+        for bx, by, L in ((330, 1150, 520), (1010, 1176, 300), (GROVE_PALM[0], GROVE_PALM[1], 400), (60, 1500, 900)):
+            s += f'<path d="M {bx - 14} {by} L {bx + L} {by + 40} L {bx + L} {by + 64} L {bx + 14} {by + 6} Z" fill="{shadow}" opacity="0.22" filter="url(#b6)"/>'
+    else:
+        for bx, by, w_ in ((330, 1150, 90), (1010, 1176, 110), (GROVE_PALM[0], GROVE_PALM[1], 150), (60, 1500, 220)):
+            s += f'<ellipse cx="{bx + 20}" cy="{by + 8}" rx="{w_}" ry="{w_ * 0.16:.0f}" fill="{shadow}" opacity="0.25" filter="url(#b6)"/>'
+    s += date_palm(GROVE_PALM[0], GROVE_PALM[1], 780, lean=-0.03, seed=4612, trunk=trunk, leaf=leaf, n=12)
+    s += date_palm(60, 1500, 1180, lean=0.07, seed=4613, trunk=trunk, leaf=leaf, n=12)
+    # a few low bushes along the wall: clusters of round leaves
+    for bx in (90, 250, 650, 820):
+        rb = random.Random(bx)
+        dark_, mid_, hi_ = ("#3a5a26", "#4a6a2e", "#6a8a3a") if not dusk else ("#3a3a22", "#4a4a2a", "#6a6236")
+        for j in range(7):
+            ox, oy, rr = rb.uniform(-50, 50), rb.uniform(-26, 6), rb.uniform(16, 26)
+            s += f'<circle cx="{bx + ox:.0f}" cy="{GROVE_Y + oy:.0f}" r="{rr:.0f}" fill="{(dark_, mid_)[j % 2]}" stroke="#1b1a0a" stroke-width="1.6"/>'
+        for j in range(4):
+            ox, oy = rb.uniform(-40, 30), rb.uniform(-28, -6)
+            s += f'<circle cx="{bx + ox:.0f}" cy="{GROVE_Y + oy:.0f}" r="9" fill="{hi_}" opacity="0.7"/>'
+    if dusk:
+        s += f'<rect x="0" y="{GROVE_Y - 140}" width="{W}" height="220" fill="#ffc890" opacity="0.14" filter="url(#b40)"/>'
+        s += f'<rect width="{W}" height="{H}" fill="#4a2a5a" opacity="0.10"/>'
+    return svg_render(s)
+
+
+def rug_close(lamp=(820, 260)):
+    """a rug seen from close above at night in lamplight (the warm light from `lamp`, outside the frame at the top right): red and
+    indigo bands, a border of lozenges, a cushion's edge at the top left; a letter is written on it by the scenes (y 500-1000)"""
+    s = "<defs>" + FILTERS + rg("rl", lamp[0], lamp[1], 1500, [(0, "#ffd08a", 0.0), (1, "#000", 0.55)]) + \
+        rg("rl2", lamp[0], lamp[1], 900, [(0, "#ffb060", 0.35), (1, "#ffb060", 0)]) + "</defs>"
+    s += f'<rect width="{W}" height="{H}" fill="#7a1a1a"/>'
+    for k in range(9):
+        y = -60 + k * 240
+        s += (f'<rect x="-20" y="{y}" width="{W + 40}" height="64" fill="#1e2456"/>'
+              f'<path d="M -20 {y + 6} L {W + 20} {y + 6} M -20 {y + 58} L {W + 20} {y + 58}" stroke="#e0b060" stroke-width="5" opacity="0.8"/>')
+        for j in range(14):
+            x = -20 + j * 84 + (42 if k % 2 else 0)
+            s += f'<path d="M {x} {y + 32} l 22 -20 l 22 20 l -22 20 Z" fill="#c8a04a" opacity="0.85"/><circle cx="{x + 22}" cy="{y + 32}" r="5" fill="#7a1a1a"/>'
+        for j in range(7):
+            x = 40 + j * 160 + (80 if k % 2 else 0)
+            s += f'<path d="M {x} {y + 150} l 34 -40 l 34 40 l -34 40 Z" fill="none" stroke="#e8c8a0" stroke-width="4" opacity="0.5"/>'
+    r = random.Random(4620)
+    for k in range(900):                     # the pile of the rug
+        x, y = r.uniform(0, W), r.uniform(0, H)
+        s += f'<path d="M {x:.0f} {y:.0f} l 0 4" stroke="{r.choice(("#000", "#fff"))}" stroke-width="1.4" opacity="0.08"/>'
+    s += ('<path d="M -40 -40 L 380 -40 C 420 60, 380 160, 300 200 C 200 240, 60 230, -40 200 Z" fill="#2a4a7a" stroke="#0e0a08" stroke-width="4"/>'
+          '<path d="M -20 170 C 80 196, 220 196, 300 170" stroke="#e0b060" stroke-width="6" fill="none" opacity="0.8"/>')
+    s += f'<rect width="{W}" height="{H}" fill="url(#rl2)"/><rect width="{W}" height="{H}" fill="url(#rl)"/>'
+    return svg_render(s)

@@ -207,6 +207,49 @@ LINES = [
   "Then one evening, an old man came over the dunes..."),
  ("p5s7b",5,7,"OLD_MESSENGER","Are you Majnun? I have a letter for you…","تو مجنونی؟ برایت نامه‌ای دارم…","Are you Majnoon? I have a letter for you..."),
  ("p5s7c",5,7,"OLD_MESSENGER","…from Leyli.","…از طرفِ لیلی.","from Laylee."),
+ # ---- part 6 · The Letters (Nizami: Leyli writes to Majnun in secret: she grieves with him for his father, tells him that her heart is
+ # still his although she lives in Ibn Salam's house, and asks him to be patient; Majnun writes his answer; an old man arranges a meeting
+ # in a palm grove: Leyli comes and stops ten steps away, she cannot come nearer; Majnun recites love poems and she goes home weeping;
+ # Salam of Baghdad, a young man who loves Majnun's poems, comes to him in the desert and stays some days to listen; then Ibn Salam falls
+ # sick with a fever and dies)
+ ("p6s1a",6,1,"LEYLI_WOMAN","Ten steps… I can't come one step closer.","ده قدم… یک قدم هم نمی‌توانم نزدیک‌تر بیایم.",
+  "Ten steps... I can't come one step closer."),
+ ("p6s1b",6,1,"MAJNUN","Then stay there. Just let me look at you.","پس همان‌جا بمان. فقط بگذار نگاهت کنم.","Then stay there. Just let me look at you."),
+ ("p6s3a",6,3,"NARRATOR","Leyli had written to him in secret.","لیلی پنهانی برایش نامه نوشته بود.","Laylee had written to him, in secret."),
+ ("p6s3b",6,3,"LEYLI_WOMAN","Majnun, my love… I heard about your father. I cried for him too.",
+  "مجنون، عشقِ من… خبرِ پدرت را شنیدم. من هم برایش گریه کردم.","Majnoon, my love... I heard about your father. I cried for him too."),
+ ("p6s3c",6,3,"LEYLI_WOMAN","I live in a rich man's house… but my heart never left you.","در خانه‌ی مردی ثروتمند زندگی می‌کنم… اما دلم هرگز از تو جدا نشد.",
+  "I live in a rich man's house... but my heart never left you."),
+ ("p6s3d",6,3,"LEYLI_WOMAN","Be patient, my love. I am still yours.","صبور باش، عشقِ من. من هنوز مالِ تو هستم.",None),
+ ("p6s3e",6,3,"MAJNUN","Old man… do you have a pen? I must answer her!","پیرمرد… قلم داری؟ باید جوابش را بدهم!","Old man... do you have a pen? I must answer her!"),
+ ("p6s3f",6,3,"OLD_MESSENGER","I brought one. She knew you would ask.","با خودم آورده‌ام. می‌دانست که می‌خواهی.",None),
+ ("p6s4a",6,4,"MAJNUN","Leyli… your letter is like rain in my desert.","لیلی… نامه‌ات مثلِ باران است در بیابانِ من.","Laylee... your letter is like rain, in my desert."),
+ ("p6s4b",6,4,"MAJNUN","I have no home and no father now. I have only your name.","من دیگر نه خانه دارم، نه پدر. فقط نامِ تو را دارم.",
+  "I have no home, and no father now. I have only your name."),
+ ("p6s4c",6,4,"MAJNUN","Don't cry for me. When you see the moon… think of me.","برایم گریه نکن. هر وقت ماه را دیدی… به من فکر کن.",
+  "Don't cry for me. When you see the moon... think of me."),
+ ("p6s4d",6,4,"LEYLI_WOMAN","Old man, bring him to the palm grove. I must see him… just once.","پیرمرد، او را به نخلستان بیاور. باید ببینمش… فقط یک بار.",
+  "Old man, bring him to the palm grove. I must see him... just once."),
+ ("p6s4e",6,4,"OLD_MESSENGER","At sunset, my lady. I will bring him.","هنگامِ غروب، بانوی من. می‌آورمش.",None),
+ ("p6s5a",6,5,"NARRATOR","At sunset, in a quiet palm grove, they saw each other again.","هنگامِ غروب، در نخلستانی آرام، دوباره همدیگر را دیدند.",None),
+ ("p6s5b",6,5,"MAJNUN","When you are near, the desert is a garden.","وقتی تو نزدیکی، بیابان باغ است.",None),
+ ("p6s5c",6,5,"MAJNUN","When you are gone, the garden is a desert.","وقتی تو نیستی، باغ هم بیابان است.",None),
+ ("p6s5d",6,5,"LEYLI_WOMAN","I have to go… Goodbye, Majnun.","باید بروم… خداحافظ، مجنون.","I have to go... Goodbye, Majnoon."),
+ ("p6s5e",6,5,"NARRATOR","She went home in tears… and he went back to the desert.","او گریان به خانه برگشت… و مجنون به بیابان.",
+  "She went home in tears... and he went back to the desert."),
+ ("p6s6a",6,6,"NARRATOR","His poems travelled far… all the way to Baghdad.","شعرهایش دور و دورتر رفت… تا خودِ بغداد.",
+  "His poems travelled far... all the way to Baghdad."),
+ ("p6s6b",6,6,"SALAM","Peace be with you! I am Salam, from Baghdad. I know your poems by heart!","سلام بر تو! من سلام هستم، از بغداد. شعرهایت را از بَرم!",
+  "Peace be with you! I am Salaam, from Baghdad. I know your poems by heart!"),
+ ("p6s6c",6,6,"MAJNUN","Then you know her name. It is in every one of them.","پس نامِ او را هم می‌دانی. در همه‌ی آن‌ها هست.",None),
+ ("p6s6d",6,6,"MAJNUN","Stay, if you can live like the gazelles.","بمان، اگر می‌توانی مثلِ آهوها زندگی کنی.",None),
+ ("p6s6e",6,6,"NARRATOR","Salam stayed for some days and listened. Then he went home.","سلام چند روزی ماند و گوش داد. بعد به خانه برگشت.",
+  "Salaam stayed for some days, and listened. Then he went home."),
+ ("p6s7a",6,7,"NARRATOR","Then, one night, someone came running to Leyli's tent…","تا این‌که یک شب، کسی دوان‌دوان به چادرِ لیلی آمد…",
+  "Then, one night, someone came running to Laylee's tent..."),
+ ("p6s7b",6,7,"MAID","My lady! My lady!","بانوی من! بانوی من!",None),
+ ("p6s7c",6,7,"MAID","Ibn Salam was sick with fever… and now he has died.","ابن‌سلام تب داشت… و حالا از دنیا رفته.",
+  "Ibn Salaam was sick with fever... and now, he has died."),
 ]
 # speaker -> (libritts speaker id, length_scale, semitone shift, volume). The narrator is the same in every series.
 # Pick ids that fit each role and differ from the other roles of the same part; "_W" roles are whispers.
@@ -234,6 +277,9 @@ VOICES = {
  # part 5 (median pitch of the raw takes: 380 ≈ 98 Hz, deep and plain: the hunter; 740 ≈ 129 Hz, flat and tired, one semitone down and
  # slowed: the old messenger with Leyli's letter; the young messenger of part 2 brings the news of the chief's death)
  "HUNTER": (380, 1.05, 0, 1.0), "OLD_MESSENGER": (740, 1.18, -1, 0.95),
+ # part 6 (median pitch of the raw takes: 330 ≈ 116 Hz, a young warm voice, lower than Majnun: Salam of Baghdad; 650 ≈ 208 Hz, below
+ # Leyli: her maid with the news)
+ "SALAM": (330, 1.05, 0, 1.0), "MAID": (650, 1.0, 0, 0.95),
 }
 # slower takes for learners (per-line length factors, see voices.py)
 SPEED = {lid: 1.15 for lid, part, *_ in LINES if part == 1}
@@ -261,3 +307,8 @@ SPEED.update({lid: 1.2 for lid, part, *_ in LINES if part == 5})
 SPEED.update({"p5s1a": 1.5, "p5s1b": 1.5, "p5s3b": 1.35, "p5s3j": 1.5, "p5s3i": 1.3, "p5s5c": 1.4, "p5s6f": 1.4, "p5s7c": 1.4,
               "p5s4a": 1.3, "p5s3f": 1.4, "p5s3g": 1.4, "p5s6d": 1.35, "p5s5a": 1.45, "p5s5b": 1.3, "p5s6e": 1.4, "p5s6c": 1.3,
               "p5s3d": 1.3, "p5s3e": 1.3, "p5s3h": 1.35, "p5s7b": 1.25, "p5s6b": 1.3})
+# part 6: slower takes for learners; the letters are read slowly and softly; the poem at the meeting slower still
+SPEED.update({lid: 1.2 for lid, part, *_ in LINES if part == 6})
+SPEED.update({"p6s1a": 1.35, "p6s1b": 1.35, "p6s3b": 1.3, "p6s3c": 1.3, "p6s3d": 1.4, "p6s4a": 1.3, "p6s4b": 1.3, "p6s4c": 1.35,
+              "p6s5b": 1.4, "p6s5c": 1.4, "p6s5d": 1.4, "p6s6c": 1.3, "p6s6d": 1.3, "p6s7b": 1.0, "p6s7c": 1.15, "p6s3e": 1.15})
+FX.update({lid: "aecho=0.8:0.88:60:0.12" for lid in ("p6s3b", "p6s3c", "p6s3d", "p6s4a", "p6s4b", "p6s4c")})   # the letters: a voice in the head (out gain 0.88: as loud as the rest)

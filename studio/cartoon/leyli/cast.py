@@ -129,3 +129,11 @@ HUNTER = spec(kind="man", skin="tan", hair="short", hair_col="#1a120c", beard="s
 OLD_MSG = spec(kind="old", skin="old", hair="short", hair_col="#d8d2c8", beard="white", head="kufiya", kufiya_col="#e6d8bc", kufiya_shade="#c2b090",
                agal="#4a3420", garment="robe", col="#8a7c66", col2="#665a48", pattern="plain", cloak="#4e3a28", cloak2="#36281a", cloak_hi="#8a6a42",
                belt=None, sash="#5a3a22", cuff="#c8b896", trim="#c8b896", iris="#3a2a1a", build=0.94, grey=0.15)
+
+# ---- part 6: Salam of Baghdad (a young man from the city who loves Majnun's poems: a short black beard, an indigo turban, a grey-green
+# robe with a brown sash, a leather travelling bag) and Leyli's maid in Ibn Salam's house (an olive-green scarf, a brown dress)
+SALAM = spec(kind="man", skin="olive", hair="short", hair_col="#140e0a", beard="short", beard_col="#140e0a", head="turban", head_col="#2a3e6a",
+             garment="robe", col="#5a6a52", col2="#3e4a38", pattern="plain", belt=None, sash="#8a5a2a", cuff="#d8c8a0", trim="#d8c8a0",
+             iris="#2a170c", build=0.94)
+MAID = spec(kind="woman", skin="tan", hair="none", beard=None, head="scarf", scarf_col="#4a5a34", scarf_edge="#d8c8a0", garment="dress",
+            col="#8a5a3a", col2="#6a4028", pattern="plain", hs=0.95, bs=0.95, belt=None, cuff="#d8c8a0", trim="#d8c8a0", iris="#2a1a10")
