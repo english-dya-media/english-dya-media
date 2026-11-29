@@ -54,6 +54,7 @@ SKINS = {
     "light": ("#d9a07a", "#ad7253", "#efbd96"),
     "olive": ("#b98256", "#8a5838", "#d49c70"),
     "old": ("#c08661", "#8f5a3e", "#d9a37f"),
+    "pale": ("#e4c4ab", "#b9937c", "#f2dac6"),      # Leyli & Majnun part 7: Leyli grown pale with grief and fever
 }
 
 def spec(**kw):

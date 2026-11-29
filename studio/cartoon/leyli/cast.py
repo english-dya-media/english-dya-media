@@ -137,3 +137,12 @@ SALAM = spec(kind="man", skin="olive", hair="short", hair_col="#140e0a", beard="
              iris="#2a170c", build=0.94)
 MAID = spec(kind="woman", skin="tan", hair="none", beard=None, head="scarf", scarf_col="#4a5a34", scarf_edge="#d8c8a0", garment="dress",
             col="#8a5a3a", col2="#6a4028", pattern="plain", hs=0.95, bs=0.95, belt=None, cuff="#d8c8a0", trim="#d8c8a0", iris="#2a1a10")
+
+# ---- part 7: Leyli as a widow in mourning (a black veil with a grey edge and no coins over her braids tied with black, her red dress
+# gone a deep wine red with black cuffs), then pale with grief and fever (the same, with pale skin); a woman of the tribe who comes to
+# mourn with her (a dark brown scarf, a brown dress)
+LEYLI_WIDOW = dict(LEYLI_W, scarf_col="#1a181f", scarf_edge="#8a8498", coins=False, braid_tie="#1a181f", col="#6a1c26", col2="#461018",
+                   cuff="#1e1a22", trim="#9a8a90")
+LEYLI_PALE = dict(LEYLI_WIDOW, skin="pale")
+MOURNER = spec(kind="woman", skin="light", hair="none", beard=None, head="scarf", scarf_col="#3a2a22", scarf_edge="#a08a6a", garment="dress",
+               col="#5a4434", col2="#3a2a20", pattern="plain", hs=0.95, bs=0.95, belt=None, cuff="#a08a6a", trim="#a08a6a", iris="#2a1a10")

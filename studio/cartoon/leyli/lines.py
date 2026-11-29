@@ -250,6 +250,47 @@ LINES = [
  ("p6s7b",6,7,"MAID","My lady! My lady!","بانوی من! بانوی من!",None),
  ("p6s7c",6,7,"MAID","Ibn Salam was sick with fever… and now he has died.","ابن‌سلام تب داشت… و حالا از دنیا رفته.",
   "Ibn Salaam was sick with fever... and now, he has died."),
+ # ---- part 7 · Autumn (Nizami: Ibn Salam is buried; as the custom of the Arabs is, Leyli sits in her tent and mourns, and now she can weep
+ # openly: everyone thinks her tears are for her husband, but they are for Majnun; autumn comes to the garden, the leaves turn yellow and
+ # fall, and Leyli grows weak and pale; a fever keeps her in bed; she tells her mother the secret of her heart and asks her: when her
+ # wanderer comes, tell him that she kept her love for him to the end; she dies (the lamp in her tent goes out))
+ ("p7s1a",7,1,"LEYLI_WOMAN","When he comes… tell him I kept my love to the end.","وقتی آمد… به او بگو تا آخر به عشقش وفادار ماندم.",
+  "When he comes... tell him, I kept my love, to the end."),
+ ("p7s3a",7,3,"NARRATOR","Ibn Salam was buried, and Leyli became a widow.","ابن‌سلام را به خاک سپردند، و لیلی بیوه شد.",
+  "Ibn Salaam was buried, and Laylee became a widow."),
+ ("p7s3b",7,3,"NARRATOR","As was the custom, she sat in her tent… and cried.","به رسمِ آن روزگار، در چادرش نشست… و گریه کرد.",
+  "As was the custom, she sat in her tent... and cried."),
+ ("p7s3c",7,3,"WOMAN_A","Poor Leyli! See how she cries for her husband.","لیلیِ بیچاره! ببین چطور برای شوهرش گریه می‌کند.",
+  "Poor Laylee! See how she cries for her husband."),
+ ("p7s3d",7,3,"WOMAN_B","She must have loved him very much.","حتماً خیلی دوستش داشته.",None),
+ ("p7s3e",7,3,"NARRATOR","Now she could cry in front of everyone… and no one knew her tears were for Majnun.",
+  "حالا می‌توانست جلوی همه گریه کند… و هیچ‌کس نمی‌دانست اشک‌هایش برای مجنون است.",
+  "Now she could cry in front of everyone... and no one knew, her tears were for Majnoon."),
+ ("p7s3f",7,3,"LEYLI_WOMAN_W","Ibn Salam was a kind man. May he rest in peace.","ابن‌سلام مردِ مهربانی بود. خدا رحمتش کند.",
+  "Ibn Salaam was a kind man. May he rest in peace."),
+ ("p7s3g",7,3,"LEYLI_WOMAN_W","But these tears… are for you, Majnun.","اما این اشک‌ها… برای توست، مجنون.","But these tears... are for you, Majnoon."),
+ ("p7s4a",7,4,"NARRATOR","Then autumn came to Leyli's garden.","تا این‌که پاییز به باغِ لیلی رسید.","Then autumn came to Laylee's garden."),
+ ("p7s4b",7,4,"NARRATOR","The leaves turned yellow and fell… and Leyli grew weaker every day.","برگ‌ها زرد شدند و ریختند… و لیلی هر روز ضعیف‌تر شد.",
+  "The leaves turned yellow, and fell... and Laylee grew weaker every day."),
+ ("p7s4c",7,4,"MOTHER","Leyli, my daughter, you're so pale. Come inside. It's cold.","لیلی، دخترم، چقدر رنگت پریده. بیا تو. هوا سرد است.",
+  "Laylee, my daughter, you're so pale. Come inside. It's cold."),
+ ("p7s4d",7,4,"LEYLI_WOMAN","Look, Mother. The garden is tired… like me.","ببین، مادر. باغ خسته است… مثلِ من.","Look, Mother. The garden is tired... like me."),
+ ("p7s4e",7,4,"MOTHER","Don't say that. Spring will come again.","این را نگو. بهار دوباره می‌آید.",None),
+ ("p7s4f",7,4,"LEYLI_WOMAN","For the garden… yes.","برای باغ… آره.","For the garden... yes."),
+ ("p7s5a",7,5,"NARRATOR","Soon a fever came, and Leyli could not leave her bed.","طولی نکشید که تب کرد… و دیگر نتوانست از بستر بلند شود.",
+  "Soon a fever came, and Laylee could not leave her bed."),
+ ("p7s5b",7,5,"LEYLI_WOMAN","Mother… sit with me. I have a secret.","مادر… کنارم بنشین. رازی دارم.","Mother... sit with me. I have a secret."),
+ ("p7s5c",7,5,"MOTHER","Tell me, my daughter. I'm here.","بگو، دخترم. من این‌جا هستم.",None),
+ ("p7s5d",7,5,"LEYLI_WOMAN","I love Majnun. I have loved him since we were children.","من مجنون را دوست دارم. از بچگی دوستش داشته‌ام.",
+  "I love Majnoon. I have loved him, since we were children."),
+ ("p7s5e",7,5,"MOTHER","Oh, my child… I know. I have always known.","آه، بچه‌ام… می‌دانم. همیشه می‌دانستم.","Oh, my child... I know. I have always known."),
+ ("p7s5f",7,5,"LEYLI_WOMAN","Don't cry, Mother. Just promise me one thing.","گریه نکن، مادر. فقط یک قول به من بده.",None),
+ ("p7s5g",7,5,"MOTHER","I promise, my daughter. I will tell him.","قول می‌دهم، دخترم. به او می‌گویم.",None),
+ ("p7s6a",7,6,"NARRATOR","That night, far away in the desert, Majnun could not sleep.","آن شب، دور از آن‌جا در بیابان، خوابِ مجنون نمی‌برد.",
+  "That night, far away in the desert, Majnoon could not sleep."),
+ ("p7s6b",7,6,"MAJNUN","Leyli…? Why is the moon so sad tonight?","لیلی…؟ چرا ماه امشب این‌قدر غمگین است؟","Laylee...? Why is the moon so sad tonight?"),
+ ("p7s7a",7,7,"NARRATOR","And before the morning came…","و پیش از آن‌که صبح شود…","And before the morning came..."),
+ ("p7s7b",7,7,"NARRATOR","…Leyli's lamp went out, forever.","…چراغِ لیلی برای همیشه خاموش شد.","Laylee's lamp went out... forever."),
 ]
 # speaker -> (libritts speaker id, length_scale, semitone shift, volume). The narrator is the same in every series.
 # Pick ids that fit each role and differ from the other roles of the same part; "_W" roles are whispers.
@@ -312,3 +353,8 @@ SPEED.update({lid: 1.2 for lid, part, *_ in LINES if part == 6})
 SPEED.update({"p6s1a": 1.35, "p6s1b": 1.35, "p6s3b": 1.3, "p6s3c": 1.3, "p6s3d": 1.4, "p6s4a": 1.3, "p6s4b": 1.3, "p6s4c": 1.35,
               "p6s5b": 1.4, "p6s5c": 1.4, "p6s5d": 1.4, "p6s6c": 1.3, "p6s6d": 1.3, "p6s7b": 1.0, "p6s7c": 1.15, "p6s3e": 1.15})
 FX.update({lid: "aecho=0.8:0.88:60:0.12" for lid in ("p6s3b", "p6s3c", "p6s3d", "p6s4a", "p6s4b", "p6s4c")})   # the letters: a voice in the head (out gain 0.88: as loud as the rest)
+# part 7: slower takes for learners; Leyli, weak with fever, speaks slowly; her thoughts at the mourning are a whisper in her head
+SPEED.update({lid: 1.2 for lid, part, *_ in LINES if part == 7})
+SPEED.update({"p7s1a": 1.45, "p7s3f": 1.3, "p7s3g": 1.45, "p7s4d": 1.4, "p7s4f": 1.6, "p7s5b": 1.45, "p7s5d": 1.35, "p7s5f": 1.35,
+              "p7s5e": 1.3, "p7s5g": 1.3, "p7s6b": 1.35, "p7s7a": 1.35, "p7s7b": 1.45, "p7s3e": 1.25, "p7s4b": 1.25})
+FX.update({lid: "aecho=0.8:0.88:60:0.12" for lid in ("p7s3f", "p7s3g")})

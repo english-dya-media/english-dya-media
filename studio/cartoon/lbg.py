@@ -4,7 +4,10 @@ Amir among its palms (camp), the front of the chief's big black tent (chief_tent
 inside of Leyli's family tent at night (tent_night). Part 2: Leyli's father's tent (leyli_tent), the Kaaba (kaaba, kaaba_close).
 Part 3: the open sand plain of the battles (plain, with Leyli's tribe's tents far away when tents=True). Part 4: the wedding at
 night (wedding) and inside Ibn Salam's great tent (rich_tent). Part 5: the father's grave (grave_close, grave_mound).
-Part 6: the palm grove by Leyli's tents, her garden and the place of the meeting (grove), a rug seen from close above (rug_close)."""
+Part 6: the palm grove by Leyli's tents, her garden and the place of the meeting (grove), a rug seen from close above (rug_close).
+Part 7: the grove in autumn (grove("autumn"): a pomegranate tree AUTUMN_TREE, fallen leaves, old fronds hanging dry: date_palm(dry=n)),
+Leyli's tent by day (rich_tent("day")) or with its lantern drawn by the scenes (rich_tent("night", None)), the desert at night with the
+moon where you want it (dunes("night", sun=(x, y)))."""
 import math, random
 from film import svg_render, W, H
 from bgs import FILTERS, lg, rg, ridge, clouds, stars
@@ -16,44 +19,50 @@ SKY = {
     "day": [(0, "#3c78b8", 1), (0.32, "#8ebedc", 1), (0.5, "#efe8cc", 1)],
     "dusk": [(0, "#2a2c64", 1), (0.26, "#7a4e84", 1), (0.42, "#e8806a", 1), (0.52, "#ffc27e", 1)],
     "night": [(0, "#05070f", 1), (0.35, "#111a3c", 1), (0.52, "#2a3460", 1)],
+    "autumn": [(0, "#56688a", 1), (0.3, "#a49ea4", 1), (0.45, "#e2c49a", 1), (0.53, "#f0d6aa", 1)],    # part 7: a hazy autumn afternoon
 }
 SAND = {   # (lit, shade) of the near dunes, far to near
     "dawn": [("#e8c0a0", "#b88a86"), ("#e6b48e", "#ae7e74"), ("#e0a67c", "#a06c60"), ("#d8986a", "#8e5a4e")],
     "day": [("#ecd2a0", "#cfa878"), ("#e8c48a", "#c49660"), ("#e2b474", "#b4824e"), ("#dca462", "#a87040")],
     "dusk": [("#e8a874", "#9a6a6a"), ("#e09a62", "#8a5a5a"), ("#d68a52", "#7a4a4c"), ("#c87a46", "#6a3e40")],
     "night": [("#5a5a7a", "#3a3a58"), ("#52526e", "#32324e"), ("#4a4a64", "#2c2c44"), ("#42425a", "#26263a")],
+    "autumn": [("#e0c294", "#a88c74"), ("#dab688", "#a08068"), ("#d4aa7c", "#96745e"), ("#cc9e70", "#8a6852")],
 }
-SUNPOS = {"dawn": (860, 1000), "day": (880, 380), "dusk": (210, 960), "night": (820, 300)}
+SUNPOS = {"dawn": (860, 1000), "day": (880, 380), "dusk": (210, 960), "night": (820, 300), "autumn": (230, 880)}
 TENT = ("#2a2422", "#3c3430", "#16110f")        # goat-hair cloth: body, woven stripe, shadow
 GROUND_Y = {"camp": 1180, "chief_tent": 1330, "school": 1000, "tent_night": 1300, "dunes": 1180}
 
 
-def _sky(pal, sid="sky"):
-    sx, sy = SUNPOS[pal]
+def _sky(pal, sid="sky", pos=None):
+    sx, sy = pos or SUNPOS[pal]
     s = lg(sid, SKY[pal])
-    glow = {"dawn": "#ffd6a0", "day": "#fff8e0", "dusk": "#ffb070", "night": "#c8d4ff"}[pal]
+    glow = {"dawn": "#ffd6a0", "day": "#fff8e0", "dusk": "#ffb070", "night": "#c8d4ff", "autumn": "#ffdcaa"}[pal]
     s += rg(sid + "g", sx, sy, 760 if pal != "night" else 300, [(0, glow, 0.85 if pal != "night" else 0.5), (0.2, glow, 0.35), (1, glow, 0)])
     return s
 
 
-def _sky_draw(pal, sid="sky", sun=True):
-    sx, sy = SUNPOS[pal]
+def _sky_draw(pal, sid="sky", sun=True, pos=None):
+    sx, sy = pos or SUNPOS[pal]
     s = f'<rect width="{W}" height="{H}" fill="url(#{sid})"/><rect width="{W}" height="{H}" fill="url(#{sid}g)"/>'
     if pal == "night":
         s += stars(4101, 260, 1000) + f'<circle cx="{sx}" cy="{sy}" r="34" fill="#f4f0e0"/><circle cx="{sx + 12}" cy="{sy - 8}" r="30" fill="#2a3460" opacity="0.0"/>'
     elif sun:
-        r = {"dawn": 70, "day": 44, "dusk": 80}[pal]
-        col = {"dawn": "#fff0c8", "day": "#fffdf2", "dusk": "#ffe6b0"}[pal]
+        r = {"dawn": 70, "day": 44, "dusk": 80, "autumn": 60}[pal]
+        col = {"dawn": "#fff0c8", "day": "#fffdf2", "dusk": "#ffe6b0", "autumn": "#fff2d4"}[pal]
         s += f'<circle cx="{sx}" cy="{sy}" r="{r}" fill="{col}" opacity="0.95"/>'
     if pal in ("dawn", "dusk"):
         s += clouds(W, 4102, [420, 560, 700], col="#ffb090" if pal == "dawn" else "#f08870", hi="#ffe0b8", op=0.45)
     elif pal == "day":
         s += clouds(W, 4103, [260, 420], col="#ffffff", hi="#ffffff", op=0.3)
+    elif pal == "autumn":
+        s += clouds(W, 4104, [330, 470, 620], col="#c8b4ac", hi="#f4e2cc", op=0.5)
     return s
 
 
-def date_palm(x, y, h, lean=0.0, seed=0, trunk=("#7a5a3a", "#5a3e26", "#a08058"), leaf=("#3e5a2a", "#2a4220", "#6a8a42"), n=11, sway=0.0):
-    """a date palm with a ringed trunk and a crown of feathered fronds; base of the trunk at (x, y)"""
+def date_palm(x, y, h, lean=0.0, seed=0, trunk=("#7a5a3a", "#5a3e26", "#a08058"), leaf=("#3e5a2a", "#2a4220", "#6a8a42"), n=11, sway=0.0,
+              dry=0):
+    """a date palm with a ringed trunk and a crown of feathered fronds; base of the trunk at (x, y); dry: old brown fronds hanging down
+    under the crown (autumn, part 7)"""
     r = random.Random(seed)
     tx, ty = x + lean * h, y - h
     o = ""
@@ -100,6 +109,23 @@ def date_palm(x, y, h, lean=0.0, seed=0, trunk=("#7a5a3a", "#5a3e26", "#a08058")
                           f'stroke="{col}" stroke-width="{max(1.6, h * 0.007):.1f}" fill="none" stroke-linecap="round"/>')
             if not back:
                 o += f'<path d="M {tx:.1f} {ty:.1f} Q {cx_:.1f} {cy_ - 3:.1f} {ex:.1f} {ey - 3:.1f}" stroke="{leaf[2]}" stroke-width="{max(1, h * 0.004):.1f}" fill="none" opacity="0.8"/>'
+    if dry:                          # old fronds, dry and brown, hanging down against the trunk
+        rd = random.Random(seed + 991)
+        for k in range(dry):
+            sd = -1 if k % 2 == 0 else 1
+            L = fr * rd.uniform(0.6, 0.8)
+            ex, ey = tx + sd * L * rd.uniform(0.18, 0.3), ty + L * 0.85
+            cx_, cy_ = tx + sd * L * 0.32, ty + L * 0.2
+            col = rd.choice(("#8a6a3a", "#7a5a30", "#9a7a46"))
+            o += f'<path d="M {tx:.1f} {ty:.1f} Q {cx_:.1f} {cy_:.1f} {ex:.1f} {ey:.1f}" stroke="{col}" stroke-width="{max(2, h * 0.01):.1f}" fill="none"/>'
+            for j in range(1, 12):
+                u = j / 12
+                px = (1 - u) ** 2 * tx + 2 * (1 - u) * u * cx_ + u * u * ex
+                py = (1 - u) ** 2 * ty + 2 * (1 - u) * u * cy_ + u * u * ey
+                ll = L * 0.16 * math.sin(math.pi * (0.2 + 0.8 * u))
+                for s2 in (-1, 1):
+                    o += (f'<path d="M {px:.1f} {py:.1f} q {s2 * ll * 0.25:.1f} {ll * 0.4:.1f} {s2 * ll * 0.1:.1f} {ll:.1f}" '
+                          f'stroke="{col}" stroke-width="{max(1.4, h * 0.006):.1f}" fill="none" stroke-linecap="round" opacity="0.9"/>')
     # dates under the crown
     for k in range(3):
         dx = (k - 1) * h * 0.04
@@ -201,11 +227,11 @@ def _ground(y0, pal, seed, tufts=True):
 DUNE_TOP = 1180          # the near flat sand where Majnun sits in dunes(): people at y 1250-1500
 
 
-def dunes(pal="dusk"):
+def dunes(pal="dusk", sun=None):
     """the open desert: a wide sky, far dunes on a low horizon (y 900), a broad near dune whose flat top runs across the frame from
-    y 1180; the sun low at the left (dusk) or right (dawn)"""
-    s = "<defs>" + FILTERS + _sky(pal) + lg("nd", [(0, SAND[pal][3][0], 1), (1, SAND[pal][3][1], 1)]) + "</defs>"
-    s += _sky_draw(pal)
+    y 1180; the sun low at the left (dusk) or right (dawn); sun=(x, y) puts the sun (or the moon at night) elsewhere"""
+    s = "<defs>" + FILTERS + _sky(pal, pos=sun) + lg("nd", [(0, SAND[pal][3][0], 1), (1, SAND[pal][3][1], 1)]) + "</defs>"
+    s += _sky_draw(pal, pos=sun)
     s += f'<path d="{ridge(W, 920, 50, 4111, rough=0.3)}" fill="{SAND[pal][0][1]}" opacity="0.8"/>'
     s += f'<rect x="0" y="880" width="{W}" height="60" fill="#fff0d8" opacity="0.25" filter="url(#b20)"/>'
     for i, (base, amp) in enumerate(((930, 40), (990, 70), (1080, 100))):
@@ -223,6 +249,8 @@ def dunes(pal="dusk"):
     if pal in ("dusk", "dawn"):     # long low light
         sx, sy = SUNPOS[pal]
         s += f'<rect x="0" y="{DUNE_TOP - 60}" width="{W}" height="200" fill="#ffd0a0" opacity="0.12" filter="url(#b40)"/>'
+    elif pal == "night":            # moonlight on the crests
+        s += f'<rect x="0" y="{DUNE_TOP - 60}" width="{W}" height="200" fill="#a8b8ff" opacity="0.08" filter="url(#b40)"/>'
     return svg_render(s)
 
 
@@ -687,22 +715,40 @@ RICH_DOOR = (740, 1060)      # rich_tent(): the opening onto the night (moon at 
 RICH_LAMP = (300, 640)       # rich_tent(): the hanging brass lantern (its flame)
 
 
-def rich_tent():
+def rich_tent(pal="night", lantern="auto"):
     """inside Ibn Salam's great tent at night: a back hanging of deep blue silk with gold lozenges, a hanging brass lantern (RICH_LAMP), a
     brass lamp stand, silk cushions, a carved chest with gold, a big red and blue rug; the opening at the right (RICH_DOOR) shows the night,
-    the moon and far tents; floor y 1300"""
-    s = "<defs>" + FILTERS + _sky("night", "ns") + lg("tw", [(0, "#16121a", 1), (1, "#261e22", 1)]) + lg("rugr", [(0, "#8a1a1e", 1), (1, "#4a0e12", 1)])
-    s += rg("lamp", RICH_LAMP[0], RICH_LAMP[1] + 200, 1000, [(0, "#ffb060", 0.5), (0.45, "#a0502a", 0.16), (1, "#000", 0)]) + "</defs>"
+    the moon and far tents; floor y 1300. Part 7 (Leyli's tent after Ibn Salam's death): pal "day" (the opening shows the desert by day,
+    daylight falls in from it, the lantern is not lit); lantern "lit", "dark" (not lit) or None (not drawn: for close shots where the
+    scenes draw it themselves); "auto": lit at night, dark by day"""
+    day = pal == "day"
+    lantern = ("dark" if day else "lit") if lantern == "auto" else lantern
+    tw = [(0, "#16121a", 1), (1, "#261e22", 1)] if not day else [(0, "#241c24", 1), (1, "#3a2c2a", 1)]
+    s = "<defs>" + FILTERS + _sky(pal, "ns") + lg("tw", tw) + lg("rugr", [(0, "#8a1a1e", 1), (1, "#4a0e12", 1)])
+    if lantern == "lit":
+        s += rg("lamp", RICH_LAMP[0], RICH_LAMP[1] + 200, 1000, [(0, "#ffb060", 0.5), (0.45, "#a0502a", 0.16), (1, "#000", 0)])
+    if day:
+        s += rg("dayl", RICH_DOOR[1] - 60, 980, 1250, [(0, "#fff2dc", 0.42), (0.45, "#ffe4c0", 0.14), (1, "#000", 0)])
+    s += "</defs>"
     s += f'<rect width="{W}" height="{H}" fill="url(#tw)"/>'
     x0, x1 = RICH_DOOR
     s += f'<clipPath id="rdoor"><path d="M {x0} 360 L {x1} 320 L {x1} 1300 L {x0} 1300 Z"/></clipPath><g clip-path="url(#rdoor)">'
     s += f'<rect x="{x0}" y="300" width="{x1 - x0}" height="1000" fill="url(#ns)"/><rect x="{x0}" y="300" width="{x1 - x0}" height="1000" fill="url(#nsg)"/>'
-    rr = random.Random(4410)
-    s += "".join(f'<circle cx="{rr.uniform(x0, x1):.0f}" cy="{rr.uniform(330, 950):.0f}" r="{rr.uniform(0.8, 2.2):.1f}" fill="#fff" opacity="{rr.uniform(0.4, 1):.2f}"/>' for _ in range(50))
-    s += f'<circle cx="{x0 + 170}" cy="500" r="34" fill="#f4f0e0"/><circle cx="{x0 + 170}" cy="500" r="80" fill="#f4f0e0" opacity="0.15" filter="url(#b12)"/>'
-    s += f'<path d="{ridge(W, 1110, 40, 4411, rough=0.3)}" fill="#34344e"/>'
-    s += f'<rect x="{x0}" y="1140" width="{x1 - x0}" height="170" fill="#26243c"/>'
-    s += black_tent(x0 + 110, x0 + 300, 1150, 56, depth=22, poles=1, rugs=False, back_pat=False, lit=True)
+    if not day:
+        rr = random.Random(4410)
+        s += "".join(f'<circle cx="{rr.uniform(x0, x1):.0f}" cy="{rr.uniform(330, 950):.0f}" r="{rr.uniform(0.8, 2.2):.1f}" fill="#fff" opacity="{rr.uniform(0.4, 1):.2f}"/>' for _ in range(50))
+        s += f'<circle cx="{x0 + 170}" cy="500" r="34" fill="#f4f0e0"/><circle cx="{x0 + 170}" cy="500" r="80" fill="#f4f0e0" opacity="0.15" filter="url(#b12)"/>'
+        s += f'<path d="{ridge(W, 1110, 40, 4411, rough=0.3)}" fill="#34344e"/>'
+        s += f'<rect x="{x0}" y="1140" width="{x1 - x0}" height="170" fill="#26243c"/>'
+        s += black_tent(x0 + 110, x0 + 300, 1150, 56, depth=22, poles=1, rugs=False, back_pat=False, lit=True)
+    else:                                    # the desert by day: far dunes, a few palms, a tent of the camp
+        s += clouds(W, 4412, [420, 560], col="#ffffff", hi="#ffffff", op=0.3)
+        s += f'<path d="{ridge(W, 1100, 40, 4411, rough=0.3)}" fill="#d8b07a"/>'
+        s += f'<rect x="{x0}" y="1130" width="{x1 - x0}" height="180" fill="#e2c08e"/>'
+        rp = random.Random(4413)
+        for k in range(4):
+            s += palm_silhouette(rp.uniform(x0, x1), 1135, rp.uniform(110, 170), col="#5a6a44", lean=rp.uniform(-0.1, 0.1), n=8)
+        s += black_tent(x0 + 110, x0 + 300, 1150, 56, depth=22, poles=1, rugs=False, back_pat=False)
     s += '</g>'
     s += f'<path d="M -40 -40 L 1120 -40 L 1120 310 L {x1} 320 L {x0} 360 L -40 450 Z" fill="#1e1820"/>'
     for k in range(10):
@@ -736,12 +782,20 @@ def rich_tent():
           '<path d="M 556 1150 l 14 14 l 14 -14 M 646 1150 l 14 14 l 14 -14" stroke="#c9a24a" stroke-width="3" fill="none"/>')
     # the hanging brass lantern
     lx, ly = RICH_LAMP
-    s += (f'<path d="M {lx} 300 L {lx} {ly - 60}" stroke="#3a2414" stroke-width="4"/>'
-          f'<path d="M {lx - 34} {ly - 60} L {lx + 34} {ly - 60} L {lx + 44} {ly + 30} L {lx} {ly + 70} L {lx - 44} {ly + 30} Z" fill="#c8922e" stroke="#1b0f0a" stroke-width="3"/>'
-          f'<path d="M {lx - 20} {ly - 40} L {lx + 20} {ly - 40} L {lx + 26} {ly + 24} L {lx - 26} {ly + 24} Z" fill="#ffd27a" opacity="0.9"/>'
-          + "".join(f'<circle cx="{lx - 16 + 16 * k}" cy="{ly - 10 + 12 * (k % 2)}" r="4" fill="#8a5a1a"/>' for k in range(3))
-          + f'<circle cx="{lx}" cy="{ly}" r="90" fill="#ffb050" opacity="0.3" filter="url(#b20)"/>')
-    s += f'<rect width="{W}" height="{H}" fill="url(#lamp)"/>'
+    if lantern == "lit":
+        s += (f'<path d="M {lx} 300 L {lx} {ly - 60}" stroke="#3a2414" stroke-width="4"/>'
+              f'<path d="M {lx - 34} {ly - 60} L {lx + 34} {ly - 60} L {lx + 44} {ly + 30} L {lx} {ly + 70} L {lx - 44} {ly + 30} Z" fill="#c8922e" stroke="#1b0f0a" stroke-width="3"/>'
+              f'<path d="M {lx - 20} {ly - 40} L {lx + 20} {ly - 40} L {lx + 26} {ly + 24} L {lx - 26} {ly + 24} Z" fill="#ffd27a" opacity="0.9"/>'
+              + "".join(f'<circle cx="{lx - 16 + 16 * k}" cy="{ly - 10 + 12 * (k % 2)}" r="4" fill="#8a5a1a"/>' for k in range(3))
+              + f'<circle cx="{lx}" cy="{ly}" r="90" fill="#ffb050" opacity="0.3" filter="url(#b20)"/>')
+        s += f'<rect width="{W}" height="{H}" fill="url(#lamp)"/>'
+    elif lantern == "dark":
+        s += (f'<path d="M {lx} 300 L {lx} {ly - 60}" stroke="#3a2414" stroke-width="4"/>'
+              f'<path d="M {lx - 34} {ly - 60} L {lx + 34} {ly - 60} L {lx + 44} {ly + 30} L {lx} {ly + 70} L {lx - 44} {ly + 30} Z" fill="#a8782a" stroke="#1b0f0a" stroke-width="3"/>'
+              f'<path d="M {lx - 20} {ly - 40} L {lx + 20} {ly - 40} L {lx + 26} {ly + 24} L {lx - 26} {ly + 24} Z" fill="#4a3824" opacity="0.9"/>'
+              + "".join(f'<circle cx="{lx - 16 + 16 * k}" cy="{ly - 10 + 12 * (k % 2)}" r="4" fill="#3a2a14"/>' for k in range(3)))
+    if day:
+        s += f'<rect width="{W}" height="{H}" fill="url(#dayl)"/>'
     return svg_render(s)
 
 
@@ -871,27 +925,37 @@ def grove(pal="dusk"):
     """the palm grove by Leyli's tents (her garden; the place of the meeting): a low mud-brick wall across the back (GROVE_Y) with palm
     crowns and far dunes beyond it, date palms at several depths (a big one at the left edge, one at the right where Leyli stands:
     GROVE_PALM), green grass and sand, a small water channel running from the wall's gap down the middle of the picture (GROVE_CHANNEL);
-    pal dusk (the sun low at the left, long shadows to the right) or day"""
+    pal dusk (the sun low at the left, long shadows to the right) or day; autumn (part 7): a hazy afternoon, dry grass, the palms' old
+    fronds hanging brown, the bushes red and orange, a pomegranate tree with yellow leaves (AUTUMN_TREE), fallen leaves on the ground"""
     dusk = pal == "dusk"
-    s = "<defs>" + FILTERS + _sky(pal) + lg("gg", [(0, "#b8a060" if not dusk else "#b07a52", 1), (0.35, "#8a9a52" if not dusk else "#8a6a46", 1),
-                                                  (1, "#6a7a3e" if not dusk else "#5a4234", 1)])
-    s += lg("wat", [(0, "#cfe4f0" if not dusk else "#f6b890", 1), (0.5, "#7aa8cc" if not dusk else "#c87a7a", 1), (1, "#3a5a8a" if not dusk else "#5a3a5a", 1)])
+    autumn = pal == "autumn"
+    gg = [(0, "#b8a060" if not dusk else "#b07a52", 1), (0.35, "#8a9a52" if not dusk else "#8a6a46", 1), (1, "#6a7a3e" if not dusk else "#5a4234", 1)]
+    wat = [(0, "#cfe4f0" if not dusk else "#f6b890", 1), (0.5, "#7aa8cc" if not dusk else "#c87a7a", 1), (1, "#3a5a8a" if not dusk else "#5a3a5a", 1)]
+    if autumn:
+        gg = [(0, "#c2a46a", 1), (0.35, "#a28a4e", 1), (1, "#705c38", 1)]
+        wat = [(0, "#eee2cc", 1), (0.5, "#a2aab2", 1), (1, "#4e5a68", 1)]
+    s = "<defs>" + FILTERS + _sky(pal) + lg("gg", gg)
+    s += lg("wat", wat)
     s += "</defs>"
     s += _sky_draw(pal)
     # far dunes and a far grove on the horizon
     s += f'<path d="{ridge(W, 1000, 36, 4601, rough=0.3)}" fill="{SAND[pal][0][1]}" opacity="0.8"/>'
     s += _dune_row(4602, 1030, 46, 400, 760, SAND[pal][0][0], SAND[pal][0][1], crest="#fff0d8")
-    hz = {"day": "#4a6a44", "dusk": "#3a2a3a"}[pal]
+    hz = {"day": "#4a6a44", "dusk": "#3a2a3a", "autumn": "#7a7466"}[pal]
     r = random.Random(4603)
     for k in range(18):
         s += palm_silhouette(r.uniform(-40, W + 40), 1056 + r.uniform(-6, 6), r.uniform(120, 220), col=hz, lean=r.uniform(-0.12, 0.12), n=8)
     trunk = ("#7a5a3a", "#5a3e26", "#a08058") if not dusk else ("#6a4634", "#4a2e24", "#a0704e")
     leaf = ("#3e5a2a", "#2a4220", "#6a8a42") if not dusk else ("#3a4a2a", "#26321e", "#7a7a3e")
+    if autumn:
+        leaf = ("#6e6a30", "#4c4a24", "#a8984a")
     # palms behind the wall
     for x, h, ln, sd in ((150, 330, 0.05, 4604), (420, 300, -0.04, 4605), (700, 340, 0.06, 4606), (960, 300, -0.05, 4607)):
-        s += date_palm(x, GROVE_Y - 30, h, lean=ln, seed=sd, trunk=trunk, leaf=leaf, n=9)
+        s += date_palm(x, GROVE_Y - 30, h, lean=ln, seed=sd, trunk=trunk, leaf=leaf, n=9, dry=2 if autumn else 0)
     # the low mud-brick wall with a gap for the water
     wl, wd, wt = ("#d8b48a", "#a8805e", "#ecd2aa") if not dusk else ("#d09068", "#8a5848", "#f0b088")
+    if autumn:
+        wl, wd, wt = ("#d4b08a", "#a07e60", "#e8cca6")
     top = GROVE_Y - 92
     for x0, x1 in ((-40, 500), (580, 1120)):
         s += (f'<path d="M {x0} {GROVE_Y} L {x0} {top + 10} Q {x0} {top} {x0 + 10} {top} L {x1 - 10} {top} Q {x1} {top} {x1} {top + 10} L {x1} {GROVE_Y} Z" '
@@ -912,6 +976,8 @@ def grove(pal="dusk"):
         x = r.choice((r.uniform(-30, W + 30), cx + r.choice((-1, 1)) * (hw + r.uniform(4, 60))))
         sc = 0.5 + (y - GROVE_Y) / 520
         col = r.choice(("#5a7a32", "#6a8a3a", "#4a6a2a")) if not dusk else r.choice(("#5a5a2a", "#6a6430", "#4a4426"))
+        if autumn:
+            col = {"#5a7a32": "#a08a3a", "#6a8a3a": "#b0904a", "#4a6a2a": "#7a6a2e"}[col]
         for j in range(4):
             s += (f'<path d="M {x:.0f} {y:.0f} q {r.uniform(-6, 6) * sc:.1f} {-r.uniform(8, 14) * sc:.1f} {r.uniform(-14, 14) * sc:.1f} {-r.uniform(16, 30) * sc:.1f}" '
                   f'stroke="{col}" stroke-width="{1.8 * sc:.1f}" fill="none" opacity="0.85"/>')
@@ -931,31 +997,103 @@ def grove(pal="dusk"):
         x = cx + r.uniform(-0.6, 0.6) * hw; L = hw * r.uniform(0.2, 0.5)
         s += f'<path d="M {x - L:.0f} {y:.0f} L {x + L:.0f} {y:.0f}" stroke="#fff6e6" stroke-width="{1.5 + (y - GROVE_Y) * 0.003:.1f}" opacity="0.55"/>'
     # mid palms in the garden, then Leyli's palm (right) and the big one at the left edge
-    s += date_palm(330, 1150, 430, lean=-0.03, seed=4610, trunk=trunk, leaf=leaf)
-    s += date_palm(1010, 1176, 520, lean=-0.05, seed=4611, trunk=trunk, leaf=leaf)
+    if autumn:                               # a pomegranate tree in its autumn colours, between the left palms
+        s += autumn_tree(*AUTUMN_TREE, seed=4630)
+    s += date_palm(330, 1150, 430, lean=-0.03, seed=4610, trunk=trunk, leaf=leaf, dry=1 if autumn else 0)
+    s += date_palm(1010, 1176, 520, lean=-0.05, seed=4611, trunk=trunk, leaf=leaf, dry=2 if autumn else 0)
     shadow = "#2a1a2a" if dusk else "#2a3a1a"
-    if dusk:                                 # long shadows of the palms to the right
+    if dusk or autumn:                       # long shadows of the palms to the right
+        if autumn:
+            shadow = "#3a2a1e"
         for bx, by, L in ((330, 1150, 520), (1010, 1176, 300), (GROVE_PALM[0], GROVE_PALM[1], 400), (60, 1500, 900)):
-            s += f'<path d="M {bx - 14} {by} L {bx + L} {by + 40} L {bx + L} {by + 64} L {bx + 14} {by + 6} Z" fill="{shadow}" opacity="0.22" filter="url(#b6)"/>'
+            s += f'<path d="M {bx - 14} {by} L {bx + L} {by + 40} L {bx + L} {by + 64} L {bx + 14} {by + 6} Z" fill="{shadow}" opacity="{0.16 if autumn else 0.22}" filter="url(#b6)"/>'
     else:
         for bx, by, w_ in ((330, 1150, 90), (1010, 1176, 110), (GROVE_PALM[0], GROVE_PALM[1], 150), (60, 1500, 220)):
             s += f'<ellipse cx="{bx + 20}" cy="{by + 8}" rx="{w_}" ry="{w_ * 0.16:.0f}" fill="{shadow}" opacity="0.25" filter="url(#b6)"/>'
-    s += date_palm(GROVE_PALM[0], GROVE_PALM[1], 780, lean=-0.03, seed=4612, trunk=trunk, leaf=leaf, n=12)
-    s += date_palm(60, 1500, 1180, lean=0.07, seed=4613, trunk=trunk, leaf=leaf, n=12)
+    s += date_palm(GROVE_PALM[0], GROVE_PALM[1], 780, lean=-0.03, seed=4612, trunk=trunk, leaf=leaf, n=12, dry=3 if autumn else 0)
+    s += date_palm(60, 1500, 1180, lean=0.07, seed=4613, trunk=trunk, leaf=leaf, n=12, dry=3 if autumn else 0)
     # a few low bushes along the wall: clusters of round leaves
     for bx in (90, 250, 650, 820):
         rb = random.Random(bx)
         dark_, mid_, hi_ = ("#3a5a26", "#4a6a2e", "#6a8a3a") if not dusk else ("#3a3a22", "#4a4a2a", "#6a6236")
+        if autumn:
+            dark_, mid_, hi_ = ("#7a2e16", "#b05a1e", "#e8a83a")
         for j in range(7):
             ox, oy, rr = rb.uniform(-50, 50), rb.uniform(-26, 6), rb.uniform(16, 26)
             s += f'<circle cx="{bx + ox:.0f}" cy="{GROVE_Y + oy:.0f}" r="{rr:.0f}" fill="{(dark_, mid_)[j % 2]}" stroke="#1b1a0a" stroke-width="1.6"/>'
         for j in range(4):
             ox, oy = rb.uniform(-40, 30), rb.uniform(-28, -6)
             s += f'<circle cx="{bx + ox:.0f}" cy="{GROVE_Y + oy:.0f}" r="9" fill="{hi_}" opacity="0.7"/>'
+    if autumn:                               # fallen leaves on the grass and a few floating on the water
+        s += fallen_leaves(4640)
+        s += f'<rect x="0" y="{GROVE_Y - 160}" width="{W}" height="240" fill="#ffe0b0" opacity="0.16" filter="url(#b40)"/>'
+        s += f'<rect width="{W}" height="{H}" fill="#a89074" opacity="0.08"/>'
     if dusk:
         s += f'<rect x="0" y="{GROVE_Y - 140}" width="{W}" height="220" fill="#ffc890" opacity="0.14" filter="url(#b40)"/>'
         s += f'<rect width="{W}" height="{H}" fill="#4a2a5a" opacity="0.10"/>'
     return svg_render(s)
+
+
+AUTUMN_TREE = (250, 1140, 360)           # grove("autumn"): the pomegranate tree (base x, base y, height)
+LEAF_COLS = ("#e8b43a", "#d88a2a", "#c0602a", "#a8441e", "#f0cc5a", "#b89a3a")
+
+
+def leaf_svg(x, y, s, ang, col, op=1.0):
+    """one small leaf (an almond shape with a midrib), its stem at (x, y), pointing at the angle ang (degrees, 0 = up)"""
+    return (f'<g transform="translate({x:.1f},{y:.1f}) rotate({ang:.0f}) scale({s:.3f})" opacity="{op:.2f}">'
+            f'<path d="M 0 0 C -9 -8, -9 -22, 0 -32 C 9 -22, 9 -8, 0 0 Z" fill="{col}" stroke="#3a2010" stroke-width="1.6"/>'
+            f'<path d="M 0 2 L 0 -28" stroke="#6a3a14" stroke-width="1.2" opacity="0.7"/></g>')
+
+
+def autumn_tree(x, y, h, seed=0):
+    """a small pomegranate tree in autumn: a crooked trunk, a few branches, yellow and orange leaves thinning out, red fruit"""
+    r = random.Random(seed)
+    o = f'<ellipse cx="{x + 30}" cy="{y + 6}" rx="{h * 0.32:.0f}" ry="{h * 0.05:.0f}" fill="#3a2a1e" opacity="0.22" filter="url(#b6)"/>'
+    top = (x + h * 0.04, y - h * 0.42)
+    o += (f'<path d="M {x - h * 0.05:.0f} {y} C {x - h * 0.02:.0f} {y - h * 0.15:.0f}, {x + h * 0.06:.0f} {y - h * 0.28:.0f}, {top[0] - h * 0.025:.0f} {top[1]:.0f} '
+          f'L {top[0] + h * 0.025:.0f} {top[1]:.0f} C {x + h * 0.1:.0f} {y - h * 0.26:.0f}, {x + h * 0.04:.0f} {y - h * 0.14:.0f}, {x + h * 0.06:.0f} {y} Z" '
+          f'fill="#5a3e2a" stroke="#1b0f0a" stroke-width="2.5"/>')
+    tips = []
+    for k, a in enumerate((-62, -30, -4, 24, 52)):
+        ar = math.radians(a + r.uniform(-8, 8))
+        L = h * r.uniform(0.36, 0.48)
+        ex, ey = top[0] + math.sin(ar) * L, top[1] - math.cos(ar) * L
+        mx, my = top[0] + math.sin(ar) * L * 0.5 + r.uniform(-12, 12), top[1] - math.cos(ar) * L * 0.55
+        o += f'<path d="M {top[0]:.0f} {top[1]:.0f} Q {mx:.0f} {my:.0f} {ex:.0f} {ey:.0f}" stroke="#4a3220" stroke-width="{h * 0.022:.1f}" fill="none" stroke-linecap="round"/>'
+        tips.append((ex, ey, mx, my))
+    for ex, ey, mx, my in tips:              # leaf clusters round the tips and along the branches
+        for j in range(26):
+            u = r.uniform(0.35, 1.0)
+            cx_, cy_ = mx + (ex - mx) * u + r.gauss(0, h * 0.07), my + (ey - my) * u + r.gauss(0, h * 0.06)
+            o += leaf_svg(cx_, cy_, h / 300 * r.uniform(0.7, 1.0), r.uniform(-180, 180), r.choice(LEAF_COLS))
+    for k in range(5):                       # pomegranates
+        ex, ey, mx, my = tips[r.randrange(len(tips))]
+        fx, fy = (ex + mx) / 2 + r.uniform(-20, 20), (ey + my) / 2 + r.uniform(4, 26)
+        rr = h * 0.03
+        o += (f'<circle cx="{fx:.0f}" cy="{fy:.0f}" r="{rr:.1f}" fill="#b02a22" stroke="#3a0e0a" stroke-width="2"/>'
+              f'<path d="M {fx - rr * 0.35:.1f} {fy - rr * 0.9:.1f} l {rr * 0.2:.1f} {-rr * 0.4:.1f} l {rr * 0.15:.1f} {rr * 0.3:.1f} l {rr * 0.15:.1f} {-rr * 0.3:.1f} '
+              f'l {rr * 0.2:.1f} {rr * 0.4:.1f} Z" fill="#8a1e18" stroke="#3a0e0a" stroke-width="1.4"/>'
+              f'<circle cx="{fx - rr * 0.35:.1f}" cy="{fy - rr * 0.3:.1f}" r="{rr * 0.3:.1f}" fill="#f07a5a" opacity="0.6"/>')
+    return o
+
+
+def fallen_leaves(seed, n=170):
+    """leaves fallen on the garden's grass (bigger nearer the bottom) and a few floating on the water channel"""
+    r = random.Random(seed)
+    o = ""
+    for k in range(n):
+        y = r.uniform(GROVE_Y + 10, H)
+        cx, hw = GROVE_CHANNEL(y)
+        if r.random() < 0.35:                # gathered under the pomegranate tree and along the wall
+            x = r.gauss(AUTUMN_TREE[0] + 20, 120); y = r.uniform(GROVE_Y + 6, AUTUMN_TREE[1] + 60)
+        else:
+            x = r.uniform(-20, W + 20)
+        on_water = abs(x - GROVE_CHANNEL(y)[0]) < GROVE_CHANNEL(y)[1]
+        if on_water and r.random() < 0.7:
+            continue
+        s_ = (0.45 + (y - GROVE_Y) / 700) * r.uniform(0.7, 1.1)
+        o += leaf_svg(x, y, s_, r.uniform(40, 140) * r.choice((-1, 1)), r.choice(LEAF_COLS), op=0.92)
+    return o
 
 
 def rug_close(lamp=(820, 260)):
