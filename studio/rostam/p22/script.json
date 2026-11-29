@@ -1,0 +1,289 @@
+{
+ "episode": 11,
+ "part": 22,
+ "title_en": "Rostam in Zabol",
+ "title_fa": "رستم در زابل",
+ "next_label": "NEXT PART",
+ "next_en": "The Angry King",
+ "next_fa": "خشم کاووس",
+ "handle": "@english_dya",
+ "scenes": [
+  {
+   "id": "S01",
+   "lines": [
+    {
+     "role": "ROSTAM",
+     "en": "A rider like the great Sam... from the Turks?",
+     "fa": "سواری مانند سام نامدار... از میان ترکان؟",
+     "pause": 0.3
+    },
+    {
+     "role": "ROSTAM",
+     "en": "Impossible!",
+     "fa": "محال است!",
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "id": "TITLE",
+   "card": "title",
+   "dur": 4.0,
+   "lines": []
+  },
+  {
+   "id": "S02",
+   "lines": [
+    {
+     "role": "NARRATOR",
+     "en": "In his palace in Zabol, Rostam welcomed Giv.",
+     "fa": "رستم در کاخش در زابل، گیو را گرامی داشت.",
+     "pause": 0.3
+    },
+    {
+     "role": "ROSTAM",
+     "en": "Welcome, Giv! What news do you bring from the king?",
+     "fa": "خوش آمدی، گیو! از شاه چه خبر آورده‌ای؟",
+     "pause": 0.3
+    },
+    {
+     "role": "GIV",
+     "en": "Read it, Rostam. Iran is in danger.",
+     "fa": "بخوانش، رستم. ایران در خطر است.",
+     "pause": 0.5
+    },
+    {
+     "role": "NARRATOR",
+     "verse": [
+      "تهمتن چو بشنید و نامه بخواند",
+      "بخندید و زان کار خیره بماند"
+     ],
+     "pre": 2.0,
+     "en": "When Rostam heard it and read the letter, he laughed, amazed.",
+     "fa": "تهمتن چون شنید و نامه را خواند، خندید و از این کار در شگفت ماند.",
+     "pause": 0.8
+    }
+   ]
+  },
+  {
+   "id": "S03",
+   "lines": [
+    {
+     "role": "ROSTAM",
+     "verse": [
+      "که مانندهٔ سام گرد از مهان",
+      "سواری پدید آمد اندر جهان"
+     ],
+     "pre": 2.0,
+     "en": "A rider like the great Sam... has appeared in this world?",
+     "fa": "سواری مانند سام نامدار در جهان پدید آمده است؟",
+     "pause": 0.6
+    },
+    {
+     "role": "ROSTAM",
+     "en": "From the noble men of Iran, maybe. But from the Turks?",
+     "fa": "از آزادگان ایران، شاید. اما از ترکان؟",
+     "pause": 0.3
+    },
+    {
+     "role": "ROSTAM",
+     "en": "Impossible!",
+     "fa": "محال است!",
+     "pause": 0.5
+    },
+    {
+     "role": "GIV",
+     "en": "They say he is young, Rostam. Almost a boy.",
+     "fa": "می‌گویند جوان است، رستم. تقریباً یک پسربچه.",
+     "pause": 0.5
+    },
+    {
+     "role": "ROSTAM",
+     "en": "A boy...",
+     "fa": "یک پسربچه...",
+     "pause": 0.6
+    }
+   ]
+  },
+  {
+   "id": "S04",
+   "lines": [
+    {
+     "role": "ROSTAM",
+     "verse": [
+      "من از دخت شاه سمنگان یکی",
+      "پسر دارم و باشد او کودکی"
+     ],
+     "pre": 2.0,
+     "en": "I have a son by the princess of Samangan... but he is only a child.",
+     "fa": "من از دختر شاه سمنگان پسری دارم... اما او هنوز کودک است.",
+     "pause": 0.6
+    },
+    {
+     "role": "ROSTAM",
+     "en": "His mother writes that he grows fast. But he is too young for war.",
+     "fa": "مادرش می‌نویسد که زود بزرگ می‌شود. اما برای جنگ هنوز کوچک است.",
+     "pause": 0.6
+    },
+    {
+     "role": "ROSTAM",
+     "en": "No... it cannot be him.",
+     "fa": "نه... نمی‌تواند او باشد.",
+     "pause": 0.6
+    },
+    {
+     "role": "NARRATOR",
+     "en": "Rostam did not know that his son was no longer a child...",
+     "fa": "رستم نمی‌دانست که پسرش دیگر کودک نیست...",
+     "pause": 0.4
+    },
+    {
+     "role": "NARRATOR",
+     "en": "...and that the young Turk in the letter was his own son.",
+     "fa": "...و آن جوانِ ترکِ نامه، پسرِ خودِ او بود.",
+     "pause": 0.8
+    }
+   ]
+  },
+  {
+   "id": "S05",
+   "lines": [
+    {
+     "role": "ROSTAM",
+     "en": "Come, Giv! Forget this Turk. Today, we drink.",
+     "fa": "بیا، گیو! این ترک را فراموش کن. امروز می‌نوشیم.",
+     "pause": 0.3
+    },
+    {
+     "role": "GIV",
+     "en": "But Rostam... the king said not to stay!",
+     "fa": "اما رستم... شاه گفت نمانیم!",
+     "pause": 0.2
+    },
+    {
+     "role": "ROSTAM",
+     "en": "Tomorrow we ride. Tonight, we feast!",
+     "fa": "فردا می‌تازیم. امشب جشن می‌گیریم!",
+     "pause": 0.5
+    },
+    {
+     "role": "NARRATOR",
+     "en": "So the wine was poured, and the music began.",
+     "fa": "پس جام‌ها پر شد و نوای ساز برخاست.",
+     "pause": 0.5
+    }
+   ]
+  },
+  {
+   "id": "S06",
+   "lines": [
+    {
+     "role": "NARRATOR",
+     "en": "The next morning, Rostam called for wine again.",
+     "fa": "صبح روز بعد، رستم باز هم می خواست.",
+     "pause": 0.4
+    },
+    {
+     "role": "NARRATOR",
+     "en": "And the day after that... and the day after that.",
+     "fa": "و روز بعد از آن... و روز بعد از آن.",
+     "pause": 0.5
+    },
+    {
+     "role": "NARRATOR",
+     "en": "The cups were filled, and the singers sang of old heroes.",
+     "fa": "جام‌ها پر می‌شد و خنیاگران از پهلوانان کهن می‌خواندند.",
+     "pause": 0.4
+    },
+    {
+     "role": "NARRATOR",
+     "en": "For three days, Rostam feasted, and forgot the king's letter.",
+     "fa": "سه روز رستم بزم کرد و نامه‌ی شاه را از یاد برد.",
+     "pause": 0.6
+    }
+   ]
+  },
+  {
+   "id": "S07",
+   "lines": [
+    {
+     "role": "NARRATOR",
+     "en": "On the fourth morning, Giv could wait no longer.",
+     "fa": "صبح روز چهارم، گیو دیگر نتوانست صبر کند.",
+     "pause": 0.3
+    },
+    {
+     "role": "GIV",
+     "en": "Rostam! Three days have passed!",
+     "fa": "رستم! سه روز گذشته است!",
+     "pause": 0.2
+    },
+    {
+     "role": "GIV",
+     "en": "Kavus is quick to anger. He told me not to stay even one night!",
+     "fa": "کاووس تندخوست. به من گفت حتی یک شب هم نمانم!",
+     "pause": 0.4
+    },
+    {
+     "role": "GIV",
+     "en": "If we wait any longer, his anger will fall on us both.",
+     "fa": "اگر بیشتر بمانیم، خشمش بر سر هر دوی ما فرود می‌آید.",
+     "pause": 0.4
+    },
+    {
+     "role": "ROSTAM",
+     "en": "Don't worry, Giv. No one in this world would dare to be angry with me.",
+     "fa": "نگران نباش، گیو. هیچ‌کس در این جهان جرئت ندارد بر من خشم بگیرد.",
+     "pause": 0.4
+    },
+    {
+     "role": "ROSTAM",
+     "en": "Saddle Rakhsh! We ride to the king.",
+     "fa": "رخش را زین کنید! به سوی شاه می‌تازیم.",
+     "pause": 0.5
+    }
+   ]
+  },
+  {
+   "id": "S08",
+   "lines": [
+    {
+     "role": "NARRATOR",
+     "en": "The trumpets sounded, and Rostam rode out with the army of Zabol.",
+     "fa": "شیپورها به صدا درآمد و رستم با سپاه زابل بیرون تاخت.",
+     "pause": 0.4
+    },
+    {
+     "role": "ROSTAM",
+     "en": "Don't look so worried, Giv. The king will be glad to see me.",
+     "fa": "این‌قدر نگران نباش، گیو. شاه از دیدنم شاد می‌شود.",
+     "pause": 0.5
+    },
+    {
+     "role": "NARRATOR",
+     "en": "But in his palace, King Kavus had waited for days...",
+     "fa": "اما در کاخش، کاووس شاه روزها چشم‌به‌راه مانده بود...",
+     "pause": 0.3
+    },
+    {
+     "role": "KAVUS",
+     "en": "Where is Rostam?!",
+     "fa": "رستم کجاست؟!",
+     "pause": 0.4
+    },
+    {
+     "role": "NARRATOR",
+     "en": "And his anger was burning like fire.",
+     "fa": "و خشمش چون آتش شعله می‌کشید.",
+     "pause": 1.6
+    }
+   ]
+  },
+  {
+   "id": "END",
+   "card": "end",
+   "dur": 6.0,
+   "lines": []
+  }
+ ]
+}

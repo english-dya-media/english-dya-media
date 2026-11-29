@@ -1,0 +1,278 @@
+{
+ "episode": 11,
+ "part": 21,
+ "title_en": "A Letter to the King",
+ "title_fa": "نامه به کاووس",
+ "next_label": "NEXT PART",
+ "next_en": "Rostam in Zabol",
+ "next_fa": "رستم در زابل",
+ "handle": "@english_dya",
+ "scenes": [
+  {
+   "id": "S01",
+   "lines": [
+    {
+     "role": "KAVUS",
+     "en": "Tell me... who can stand against this boy?",
+     "fa": "بگویید... چه کسی می‌تواند در برابر این پسر بایستد؟",
+     "pause": 0.3
+    },
+    {
+     "role": "GUDARZ",
+     "en": "Only one man in the world, my king.",
+     "fa": "فقط یک مرد در جهان، شاه من.",
+     "pause": 0.3
+    },
+    {
+     "role": "KAVUS",
+     "en": "Rostam.",
+     "fa": "رستم.",
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "id": "TITLE",
+   "card": "title",
+   "dur": 4.0,
+   "lines": []
+  },
+  {
+   "id": "S02",
+   "lines": [
+    {
+     "role": "NARRATOR",
+     "en": "Day and night, Gazhdaham's rider galloped across Iran.",
+     "fa": "پیکِ گژدهم شب و روز در دشت‌های ایران تاخت.",
+     "pause": 0.3
+    },
+    {
+     "role": "NARRATOR",
+     "en": "At dawn, he reached the palace of King Kavus.",
+     "fa": "سپیده‌دم به کاخ کاووس شاه رسید.",
+     "pause": 0.4
+    },
+    {
+     "role": "MESSENGER",
+     "en": "My king! A letter from the White Fortress!",
+     "fa": "شاها! نامه‌ای از دژ سپید!",
+     "pause": 0.5
+    }
+   ]
+  },
+  {
+   "id": "S03",
+   "lines": [
+    {
+     "role": "NARRATOR",
+     "en": "The king opened the letter... and his face went pale.",
+     "fa": "شاه نامه را گشود... و رنگ از رخسارش پرید.",
+     "pause": 0.4
+    },
+    {
+     "role": "KAVUS",
+     "en": "A young Turk has come, with a great army...",
+     "fa": "جوانی ترک با سپاهی بزرگ آمده است...",
+     "pause": 0.3
+    },
+    {
+     "role": "KAVUS",
+     "en": "He has beaten Hojir, and taken him prisoner!",
+     "fa": "هجیر را شکست داده و اسیرش کرده است!",
+     "pause": 0.4
+    },
+    {
+     "role": "KAVUS",
+     "en": "He is taller than a cypress... and his name is Sohrab.",
+     "fa": "از سرو بلندتر است... و نامش سهراب است.",
+     "pause": 0.4
+    },
+    {
+     "role": "KAVUS",
+     "en": "When he rides, he is like Sam, come back to life...",
+     "fa": "وقتی می‌تازد، گویی سام دوباره زنده شده است...",
+     "pause": 0.6
+    }
+   ]
+  },
+  {
+   "id": "S04",
+   "lines": [
+    {
+     "role": "NARRATOR",
+     "en": "Kavus called his great warriors: Tus, Gudarz, Giv, and many more.",
+     "fa": "کاووس پهلوانان بزرگش را فراخواند: توس، گودرز، گیو و بسیاری دیگر.",
+     "pause": 0.4
+    },
+    {
+     "role": "KAVUS",
+     "en": "A Turk has taken our fortress on the border of Iran.",
+     "fa": "یک ترک دژ ما را در مرز ایران گرفته است.",
+     "pause": 0.3
+    },
+    {
+     "role": "KAVUS",
+     "en": "Tell me... who can stand against this boy?",
+     "fa": "بگویید... چه کسی می‌تواند در برابر این پسر بایستد؟",
+     "pause": 0.6
+    },
+    {
+     "role": "NARRATOR",
+     "en": "No one said a word.",
+     "fa": "هیچ‌کس چیزی نگفت.",
+     "pause": 0.6
+    },
+    {
+     "role": "GUDARZ",
+     "en": "Only one man in the world, my king.",
+     "fa": "فقط یک مرد در جهان، شاه من.",
+     "pause": 0.4
+    },
+    {
+     "role": "KAVUS",
+     "en": "Rostam.",
+     "fa": "رستم.",
+     "pause": 0.4
+    },
+    {
+     "role": "GUDARZ",
+     "en": "Yes. Send for Rostam, before it is too late.",
+     "fa": "آری. پیش از آنکه دیر شود، رستم را فرابخوان.",
+     "pause": 0.6
+    }
+   ]
+  },
+  {
+   "id": "S05",
+   "lines": [
+    {
+     "role": "NARRATOR",
+     "en": "So the king called his scribe, and wrote a letter to Rostam.",
+     "fa": "پس شاه دبیرش را خواند و نامه‌ای به رستم نوشت.",
+     "pause": 0.3
+    },
+    {
+     "role": "KAVUS",
+     "en": "To Rostam, the hero of heroes, the shield of Iran...",
+     "fa": "به رستم، پهلوانِ پهلوانان، سپرِ ایران...",
+     "pause": 0.3
+    },
+    {
+     "role": "KAVUS",
+     "en": "A young Turk has come, and no one here can stop him.",
+     "fa": "جوانی ترک آمده است و هیچ‌کس اینجا نمی‌تواند جلویش را بگیرد.",
+     "pause": 0.3
+    },
+    {
+     "role": "KAVUS",
+     "en": "Come at once. Iran needs you.",
+     "fa": "بی‌درنگ بیا. ایران به تو نیاز دارد.",
+     "pause": 0.5
+    }
+   ]
+  },
+  {
+   "id": "S06",
+   "lines": [
+    {
+     "role": "KAVUS",
+     "en": "Giv! Take this letter to Rostam, in Zabol.",
+     "fa": "گیو! این نامه را به زابل، نزد رستم ببر.",
+     "pause": 0.4
+    },
+    {
+     "role": "GIV",
+     "en": "At once, my king. I will leave this very hour.",
+     "fa": "همین حالا، شاه من. همین ساعت راه می‌افتم.",
+     "pause": 0.5
+    },
+    {
+     "role": "NARRATOR",
+     "verse": [
+      "به گیو آنگهی گفت برسان دود",
+      "عنان تگاور بباید بسود"
+     ],
+     "pre": 2.0,
+     "en": "Then he told Giv: go like smoke, and give your swift horse no rest.",
+     "fa": "آنگاه به گیو گفت: چون دود برو و به اسب تیزتکت امان نده.",
+     "pause": 0.8
+    },
+    {
+     "role": "NARRATOR",
+     "verse": [
+      "بباید که نزدیک رستم شوی",
+      "به زابل نمانی و گر نغنوی"
+     ],
+     "pre": 2.0,
+     "en": "Go to Rostam, and do not stay in Zabol... not even to sleep.",
+     "fa": "باید نزد رستم بروی و در زابل نمانی، حتی برای خوابیدن.",
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "id": "S07",
+   "lines": [
+    {
+     "role": "NARRATOR",
+     "en": "Giv rode like the wind, all day, and all night.",
+     "fa": "گیو مانند باد تاخت؛ همه‌ی روز و همه‌ی شب.",
+     "pause": 0.4
+    },
+    {
+     "role": "NARRATOR",
+     "en": "He did not stop to eat. He did not stop to sleep.",
+     "fa": "نه برای خوردن ایستاد، نه برای خوابیدن.",
+     "pause": 0.6
+    }
+   ]
+  },
+  {
+   "id": "S08",
+   "lines": [
+    {
+     "role": "NARRATOR",
+     "en": "In Zabol, the watchmen saw a cloud of dust on the road.",
+     "fa": "در زابل، دیده‌بانان گردی را بر جاده دیدند.",
+     "pause": 0.3
+    },
+    {
+     "role": "ROSTAM",
+     "en": "A rider from the king... riding like the wind.",
+     "fa": "سواری از سوی شاه... که مثل باد می‌تازد.",
+     "pause": 0.3
+    },
+    {
+     "role": "ROSTAM",
+     "en": "Something is wrong.",
+     "fa": "اتفاقی افتاده است.",
+     "pause": 0.5
+    },
+    {
+     "role": "GIV",
+     "en": "Rostam! A letter from King Kavus.",
+     "fa": "رستم! نامه‌ای از کاووس شاه.",
+     "pause": 0.3
+    },
+    {
+     "role": "GIV",
+     "en": "Iran is in danger... and only you can save it.",
+     "fa": "ایران در خطر است... و فقط تو می‌توانی نجاتش دهی.",
+     "pause": 0.5
+    },
+    {
+     "role": "NARRATOR",
+     "en": "Rostam opened the letter... and began to read.",
+     "fa": "رستم نامه را گشود... و شروع به خواندن کرد.",
+     "pause": 1.6
+    }
+   ]
+  },
+  {
+   "id": "END",
+   "card": "end",
+   "dur": 6.0,
+   "lines": []
+  }
+ ]
+}
