@@ -454,8 +454,30 @@ def scarf_front(c, S, p, t):
         out += (f'<path d="M -92 -270 C -50 -294, 50 -294, 92 -270" stroke="#e8b84e" stroke-width="{c.sw(10)}" fill="none"/>'
                 f'<path d="M -92 -270 C -50 -294, 50 -294, 92 -270" stroke="{OUT}" stroke-width="{c.sw(1.4)}" fill="none"/>' +
                 "".join(f'<circle cx="{x}" cy="{fmt(-284+abs(x)*0.12)}" r="5" fill="#c4202a" stroke="{OUT}" stroke-width="{c.sw(1.2)}"/>' for x in (-50, 0, 50)))
+    if S.get("leaf_crown"):            # Khosrow & Shirin: Shirin's crown of small gold leaves on a thin band over the scarf
+        out += leaf_crown(c, S, p, t)
     out += f'<path d="M 40 -300 C 70 -290, 96 -260, 104 -200" stroke="#ffffff" stroke-width="{c.sw(5)}" fill="none" opacity="0.18"/>'
     return out
+
+def leaf_crown(c, S, p, t):
+    """a thin gold band across the top of the scarf with small upright gold leaves and three tiny pearls (Shirin)"""
+    g1, g2, g3 = S.get("crown_cols", ("#8a5a14", "#e0b040", "#fbe08a"))
+    o = f'<path d="M -98 -276 C -50 -302, 50 -302, 98 -276" stroke="{OUT}" stroke-width="{c.sw(9)}" fill="none" stroke-linecap="round"/>'
+    o += f'<path d="M -98 -276 C -50 -302, 50 -302, 98 -276" stroke="{g2}" stroke-width="{c.sw(6)}" fill="none" stroke-linecap="round"/>'
+    for i in range(11):
+        u = i / 10
+        x = -92 + 184 * u
+        y = -278 - 22 * math.sin(math.pi * u)
+        lean = (u - 0.5) * 50
+        h = 30 - 12 * abs(u - 0.5) * 2 + (6 if i == 5 else 0)
+        col = g3 if i % 2 == 0 else g2
+        o += (f'<path d="M {fmt(x)} {fmt(y)} C {fmt(x - 10)} {fmt(y - h * 0.5)}, {fmt(x - 4)} {fmt(y - h)}, {fmt(x + lean * 0.3)} {fmt(y - h - 4)} '
+              f'C {fmt(x + 8)} {fmt(y - h)}, {fmt(x + 10)} {fmt(y - h * 0.5)}, {fmt(x)} {fmt(y)} Z" fill="{col}" stroke="{g1}" stroke-width="{c.sw(1.6)}" '
+              f'transform="rotate({fmt(lean * 0.4)},{fmt(x)},{fmt(y)})"/>')
+    for x in (-46, 0, 46):
+        y = -278 - 22 * math.sin(math.pi * (x + 92) / 184) + 2
+        o += f'<circle cx="{x}" cy="{fmt(y)}" r="5.5" fill="#f6f2ea" stroke="{g1}" stroke-width="{c.sw(1.4)}"/>'
+    return o
 
 def red_face(c, S, p):
     """Babak's red face (Samarra, 838): dark red smears wiped across the face with a sleeve, no wounds.
@@ -717,6 +739,13 @@ def prop(c, name, x, y, ang, t, S=None):
     if name == "sack":
         return (g + f'<path d="M -70 -90 C -110 -40, -100 70, -40 90 C 20 104, 90 80, 96 10 C 100 -50, 60 -96, 20 -100 C -10 -104, -40 -110, -70 -90 Z" fill="#b89664" stroke="{OUT}" stroke-width="{c.sw(2.6)}"/>'
                 f'<path d="M -40 -96 l -10 -30 l 30 6 Z" fill="#b89664" stroke="{OUT}" stroke-width="{c.sw(2)}"/></g>')
+    if name == "ring":          # Khosrow's ring: a gold band with a red stone, held up between the fingers
+        return (g + f'<ellipse cx="0" cy="-30" rx="17" ry="19" fill="none" stroke="{OUT}" stroke-width="{c.sw(10)}"/>'
+                f'<ellipse cx="0" cy="-30" rx="17" ry="19" fill="none" stroke="#e8b84a" stroke-width="{c.sw(6)}"/>'
+                f'<path d="M -8 -44 A 10 10 0 0 1 8 -44" stroke="#fff3c0" stroke-width="{c.sw(2.4)}" fill="none"/>'
+                f'<path d="M -12 -50 L 12 -50 L 8 -62 L -8 -62 Z" fill="#c9a24a" stroke="{OUT}" stroke-width="{c.sw(1.6)}"/>'
+                f'<ellipse cx="0" cy="-66" rx="11" ry="10" fill="#c4141e" stroke="{OUT}" stroke-width="{c.sw(1.8)}"/>'
+                f'<circle cx="-4" cy="-70" r="3.4" fill="#ffd0d0" opacity="0.9"/></g>')
     if name == "purse":
         return (g + f'<path d="M -26 -10 C -40 20, -30 50, 0 52 C 30 50, 40 20, 26 -10 Z" fill="#7a4e26" stroke="#e8c070" stroke-width="{c.sw(3)}"/>'
                 f'<path d="M -20 -10 L 20 -10 L 14 -22 L -14 -22 Z" fill="#5a3818" stroke="{OUT}" stroke-width="{c.sw(2)}"/><circle cx="-8" cy="14" r="6" fill="#f0d08a" opacity="0.8"/></g>')
@@ -1196,10 +1225,11 @@ def lying_person(S, p, t, lw=1.0):
     return f'<g transform="translate(0,{fmt(-175*S["bs"])}) rotate(-90) translate(0,{fmt(F*0.55)})">{inner}</g>'
 
 # ============================================================== animals
-def horse(c, col="#6b4426", mane="#1d120c", phase=0.0, walk=False, t=0.0, head_bob=0.0, saddle=True, blanket=None, head_down=0.0, packs=None, mule=False):
-    """side view facing right; origin on the ground under the belly; ~ 640 wide x 600 tall"""
+def horse(c, col="#6b4426", mane="#1d120c", phase=0.0, walk=False, t=0.0, head_bob=0.0, saddle=True, blanket=None, head_down=0.0, packs=None, mule=False,
+          far_col=None):
+    """side view facing right; origin on the ground under the belly; ~ 640 wide x 600 tall; far_col: the far legs' colour (a black horse)"""
     out = ""
-    dark = "#3a2414"
+    dark = far_col or "#3a2414"
     legs_def = [(-130, 0.0, True), (-100, math.pi, False), (150, math.pi * 0.5, True), (178, math.pi * 1.5, False)]
     leg_svg = ["", ""]
     for i, (lx, ph, hind) in enumerate(legs_def):

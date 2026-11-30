@@ -36,3 +36,32 @@ KHOSROW_NIGHT = dict(KHOSROW, head="none", cloak=None)          # Khosrow at nig
 SHIRIN_VISION = spec(kind="woman", skin="light", hair="none", beard=None, head="scarf", scarf_col="#f0e8d8", scarf_edge="#e8c060", diadem=True,
                      garment="dress", col="#f0e8d8", col2="#d8ccb4", pattern="plain", hs=0.95, bs=0.95, belt=None, cuff="#e8c060", trim="#e8c060",
                      iris="#2a1a10")                                   # the veiled figure of light in the dream (Shirin is first seen in part 2)
+
+# ---- part 2: Shirin (light skin, long black braids falling from under a sky-blue scarf with a white edge, a crown of small gold leaves, a white
+# riding dress with sky-blue and gold, lashes), the same with a dark blue travelling cloak for her ride before dawn, and three of her ladies
+# (rose, green, saffron scarves)
+SHIRIN = spec(kind="woman", skin="light", hair="none", hair_col="#0e0908", beard=None, head="scarf", scarf_col="#6ea8de", scarf_edge="#f4f6fa",
+              leaf_crown=True, braids=True, braid_tie="#e0b040", garment="dress", col="#f4f1ea", col2="#cfc6b4", pattern="plain", hs=0.95, bs=0.95,
+              belt=None, sash="#6ea8de", cuff="#e0b040", trim="#6ea8de", boots="#4a3a5a", iris="#1a0e08")
+SHIRIN_CLOAK = dict(SHIRIN, cloak="#1e2a50", cloak2="#141c38", cloak_hi="#6ea8de")
+LADY_A = spec(kind="woman", skin="tan", hair="none", hair_col="#1a100a", beard=None, head="scarf", scarf_col="#d86a8a", scarf_edge="#f6e0e6",
+              braids=True, braid_tie="#f6e0e6", garment="dress", col="#f0c8d2", col2="#c898a8", pattern="plain", hs=0.95, bs=0.92, belt=None,
+              cuff="#d86a8a", trim="#d86a8a", iris="#2a170c")
+LADY_B = spec(kind="woman", skin="olive", hair="none", beard=None, head="scarf", scarf_col="#3a8a6a", scarf_edge="#e0f0e4", garment="dress",
+              col="#cfe6d2", col2="#9ac0a2", pattern="plain", hs=0.95, bs=0.93, belt=None, cuff="#3a8a6a", trim="#3a8a6a", iris="#2a170c")
+LADY_C = spec(kind="woman", skin="light", hair="none", beard=None, head="scarf", scarf_col="#e0a030", scarf_edge="#fff0c8", garment="dress",
+              col="#f6e6c0", col2="#d8c08a", pattern="plain", hs=0.95, bs=0.93, belt=None, cuff="#e0a030", trim="#e0a030", iris="#2a170c")
+
+# ---- part 3: Mahin Banu, queen of Armenia, Shirin's aunt (older and kind: a plum scarf with a silver edge, a crown of silver leaves, a plum
+# brocade dress), the old counsellor Bozorg-Omid (white beard, a white turban, a dark blue robe with a gold sash), a maid of Khosrow's palace
+# in Mada'in (a plum scarf, a rust-coloured dress) and the king's messenger (a crimson cap and tunic, a riding belt)
+MAHIN_BANU = spec(kind="woman", skin="light", hair="none", beard=None, head="scarf", scarf_col="#5a2a5a", scarf_edge="#d8dce4", leaf_crown=True,
+                  crown_cols=("#5a5e68", "#c8ccd6", "#f4f6fa"), garment="dress", col="#7a3a6a", col2="#4a1a40", pattern="brocade", hs=0.95, bs=0.95,
+                  belt=None, cuff="#d8dce4", trim="#d8dce4", iris="#3a2a1a")
+COUNSELLOR = spec(kind="old", skin="old", hair="short", hair_col="#d8d2c8", beard="white", head="turban", head_col="#f0ece0", garment="robe",
+                  col="#2e3a5e", col2="#1e2640", pattern="plain", belt=None, sash="#c9a24a", cuff="#c9a24a", trim="#c9a24a", iris="#3a2a1a", build=1.0)
+MAID = spec(kind="woman", skin="tan", hair="none", beard=None, head="scarf", scarf_col="#5a3a6a", scarf_edge="#e8d8c0", garment="dress",
+            col="#c8743a", col2="#9a5428", pattern="plain", hs=0.95, bs=0.93, belt=None, cuff="#5a3a6a", trim="#e8d8c0", iris="#2a170c")
+MESSENGER = spec(kind="man", skin="olive", hair="short", hair_col="#120c08", beard="short", beard_col="#120c08", head="cap", head_col="#8a1a22",
+                 garment="tunic", col="#9a2a26", col2="#6a1a18", pattern="plain", belt="#3a2414", buckle=True, cuff="#c9a24a", trim="#c9a24a",
+                 trousers="#4a3a2e", boots="#3a2414", iris="#2a170c")

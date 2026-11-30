@@ -51,6 +51,103 @@ LINES = [
  ("p1s6d",1,6,"NARRATOR","The next morning, Shapur rode to Armenia… with his brushes and a clever plan.",
   "صبحِ روزِ بعد، شاپور با قلم‌موهایش و نقشه‌ای زیرکانه راهیِ ارمنستان شد.",
   "The next morning, Shaapoor rode to Armenia. With his brushes, and a clever plan."),
+ # ---- part 2 · Three Portraits (Nizami: Shapur reaches Armenia and learns that Shirin and her companions go out to the meadows; he paints
+ # Khosrow's likeness and fixes it to a tree where they rest; Shirin sees it and is struck; the companions take it for the work of spirits and
+ # hide it; it happens again the next day, and the third time Shirin finds it herself; she asks for the painter; Shapur comes, tells her who
+ # the young man is, gives her Khosrow's ring and tells her to ride Shabdiz to Mada'in; before dawn she rides away alone). Hook: day three.
+ ("p2s1a",2,1,"SHIRIN","Who are you…? Why can't I forget your face?","تو کیستی…؟ چرا نمی‌توانم چهره‌ات را فراموش کنم؟",
+  "Who are you? Why can't I forget your face?"),
+ ("p2s3a",2,3,"NARRATOR","Shapur rode for many days… to the green hills of Armenia.","شاپور روزهای زیادی اسب راند… تا به تپه‌های سبزِ ارمنستان رسید.",
+  "Shaapoor rode for many days, to the green hills of Armenia."),
+ ("p2s3b",2,3,"NARRATOR","Every morning, Princess Shirin came to this meadow with her ladies.","هر صبح، شاهزاده شیرین با ندیمه‌هایش به این چمنزار می‌آمد.",
+  "Every morning, Princess Sheereen came to this meadow, with her ladies."),
+ ("p2s3c",2,3,"SHAPUR_W","Now, my little painting… go and do your work.","حالا، نقاشیِ کوچکِ من… برو و کارت را بکن.",
+  "Now, my little painting. Go, and do your work."),
+ ("p2s3d",2,3,"LADY_A","Look! There's a painting on the tree!","نگاه کنید! یک نقاشی روی درخت است!",None),
+ ("p2s3e",2,3,"SHIRIN","Who is this young man? His face is like the sun…","این مردِ جوان کیست؟ چهره‌اش مثلِ خورشید است…",
+  "Who is this young man? His face, is like the sun."),
+ ("p2s3f",2,3,"LADY_B","My lady, it's magic! Don't look at it!","بانوی من، این جادوست! نگاهش نکنید!",None),
+ ("p2s3g",2,3,"LADY_A","Quick, take it down! Forget it, Princess.","زود، پایینش بیاور! فراموشش کنید، بانو.",
+  "Quick, take it down! Forget it, Princess."),
+ ("p2s3h",2,3,"SHIRIN","Forget it…? How can I?","فراموشش کنم…؟ چطور می‌توانم؟","Forget it? How can I?"),
+ ("p2s4a",2,4,"NARRATOR","The next morning, the painting was there again… on another tree.","صبحِ روزِ بعد، نقاشی دوباره آنجا بود… روی درختی دیگر.",
+  "The next morning, the painting was there again. On another tree."),
+ ("p2s4b",2,4,"LADY_A","Again?! Hide it, quick… before she sees it!","باز هم؟! زود قایمش کن… قبل از اینکه ببیند!","Again? Hide it, quick! Before she sees it!"),
+ ("p2s4c",2,4,"NARRATOR","On the third morning, Shirin went to the tree alone.","صبحِ روزِ سوم، شیرین تنها به سراغِ درخت رفت.",
+  "On the third morning, Sheereen went to the tree, alone."),
+ ("p2s4d",2,4,"SHIRIN","This time, nobody will take you away from me.","این بار، هیچ‌کس تو را از من نمی‌گیرد.",
+  "This time, nobody will take you away from me."),
+ ("p2s4e",2,4,"SHIRIN","Who painted this? Come out! I won't hurt you.","چه کسی این را کشیده؟ بیرون بیا! کاری به کارت ندارم.",
+  "Who painted this? Come out! I won't hurt you."),
+ ("p2s4f",2,4,"SHAPUR","I did, Princess. My name is Shapur.","من کشیدم، بانو. اسمم شاپور است.","I did, Princess. My name is Shaapoor."),
+ ("p2s5a",2,5,"SHIRIN","Then tell me, Shapur. Who is he?","پس بگو، شاپور. او کیست؟","Then tell me, Shaapoor. Who is he?"),
+ ("p2s5b",2,5,"SHAPUR","He is Khosrow, the prince of Iran… and he loves you.","او خسرو است، شاهزاده‌ی ایران… و تو را دوست دارد.",
+  "He is Khosro, the prince of Iran. And he loves you."),
+ ("p2s5c",2,5,"SHIRIN","Loves me? But he has never seen me!","مرا دوست دارد؟ ولی او هرگز مرا ندیده!",None),
+ ("p2s5d",2,5,"SHAPUR","I told him about you. Now he dreams of you every night.","من از تو برایش گفتم. حالا هر شب خوابت را می‌بیند.",
+  "I told him about you. Now, he dreams of you every night."),
+ ("p2s5e",2,5,"SHAPUR","This is his ring. He sends it to you… with his heart.","این انگشترِ اوست. آن را برایت فرستاده… همراه با دلش.",
+  "This is his ring. He sends it to you, with his heart."),
+ ("p2s5f",2,5,"SHIRIN","What should I do?","چه کار کنم؟",None),
+ ("p2s5g",2,5,"SHAPUR","Come to Mada'in. Ride Shabdiz… nobody can catch him.","به مدائن بیا. سوارِ شبدیز شو… هیچ‌کس به گردش نمی‌رسد.",
+  "Come to Madaa-een. Ride Shabdeez. Nobody can catch him."),
+ ("p2s6a",2,6,"SHIRIN","Forgive me, Aunt… I have to go.","مرا ببخش، عمه‌جان… باید بروم.","Forgive me, Aunt. I have to go."),
+ ("p2s6b",2,6,"SHIRIN","Shabdiz… take me to Mada'in. Run like the wind!","شبدیز… مرا به مدائن ببر. مثلِ باد بتاز!",
+  "Shabdeez. Take me to Madaa-een. Run, like the wind!"),
+ ("p2s6c",2,6,"NARRATOR","Before the sun came up, Shirin was gone… alone, on the fastest horse in the world.",
+  "پیش از طلوعِ آفتاب، شیرین رفته بود… تنها، سوار بر تندروترین اسبِ دنیا.",
+  "Before the sun came up, Sheereen was gone. Alone, on the fastest horse in the world."),
+ ("p2s6d",2,6,"NARRATOR","And at that same hour, far away… Khosrow was riding out of Mada'in.","و در همان ساعت، دورتر… خسرو از مدائن بیرون می‌رفت.",
+  "And at that same hour, far away, Khosro was riding out of Madaa-een."),
+ # ---- part 3 · The Spring (Nizami: jealous men make King Hormoz believe his son wants the throne; the old counsellor Bozorg-Omid tells
+ # Khosrow to leave Mada'in for a while; Khosrow tells his servants that if a girl comes on a black horse they must take care of her, and
+ # rides towards Armenia; Shirin, tired from the road, stops at a spring to wash; Khosrow passes and sees her from far away; their eyes
+ # meet, she rides on and neither knows the other; she reaches Mada'in and he is gone; he reaches Armenia, where Mahin Banu welcomes him;
+ # Shapur returns: the girl at the spring was Shirin; Khosrow sends him to bring her back; then news comes that Hormoz is dead, and
+ # Khosrow must go back to Mada'in to be king). Hook: the spring.
+ ("p3s3a",3,3,"NARRATOR","In Mada'in, jealous men told the king lies about his son.","در مدائن، مردانی حسود درباره‌ی پسرِ شاه به او دروغ گفتند.",
+  "In Madaa-een, jealous men told the king lies about his son."),
+ ("p3s3b",3,3,"COURTIER","My king… the prince wants your throne!","پادشاها… شاهزاده تختِ شما را می‌خواهد!","My king. The prince wants your throne!"),
+ ("p3s3c",3,3,"HORMOZ","My own son? Bring him to me!","پسرِ خودم؟ او را پیشِ من بیاورید!",None),
+ ("p3s3d",3,3,"COUNSELLOR","Prince, your father is angry. Leave the city tonight.","شاهزاده، پدرت خشمگین است. امشب از شهر برو.",
+  "Prince, your father is angry. Leave the city, tonight."),
+ ("p3s3e",3,3,"KHOSROW","Then I'll go to Armenia… to Shirin.","پس به ارمنستان می‌روم… پیشِ شیرین.","Then I'll go to Armenia. To Sheereen."),
+ ("p3s3f",3,3,"KHOSROW","If a girl comes here on a black horse… take care of her.","اگر دختری سوار بر اسبی سیاه به اینجا آمد… از او مراقبت کنید.",
+  "If a girl comes here on a black horse, take care of her."),
+ ("p3s4a",3,4,"NARRATOR","Shirin rode for many days. Tired and dusty, she stopped at a spring.","شیرین روزهای زیادی اسب راند. خسته و خاک‌آلود، کنارِ چشمه‌ای ایستاد.",
+  "Sheereen rode for many days. Tired and dusty, she stopped at a spring."),
+ ("p3s4b",3,4,"SHIRIN","Rest, Shabdiz. Drink… we're almost there.","استراحت کن، شبدیز. آب بخور… دیگر نزدیکیم.","Rest, Shabdeez. Drink. We're almost there."),
+ ("p3s4c",3,4,"NARRATOR","At that moment, a young rider came down the hill…","در همان لحظه، سوارِ جوانی از تپه پایین آمد…",
+  "At that moment, a young rider came down the hill."),
+ ("p3s4d",3,4,"KHOSROW","Who is she…? She's like the moon in the water.","او کیست…؟ مثلِ ماه است در آب.","Who is she? She's like the moon, in the water."),
+ ("p3s4e",3,4,"NARRATOR","Their eyes met… but neither knew who the other was.","نگاهشان به هم افتاد… ولی هیچ‌کدام نمی‌دانست دیگری کیست.",
+  "Their eyes met. But neither knew who the other was."),
+ ("p3s4f",3,4,"SHIRIN","A stranger! Quick, Shabdiz… let's go!","یک غریبه! زود باش، شبدیز… برویم!","A stranger! Quick, Shabdeez! Let's go!"),
+ ("p3s4g",3,4,"KHOSROW","Wait…! She's gone.","صبر کن…! رفت.","Wait! She's gone."),
+ ("p3s5a",3,5,"NARRATOR","Shirin reached Mada'in…","شیرین به مدائن رسید…","Sheereen reached Madaa-een."),
+ ("p3s5b",3,5,"MAID","Welcome, lady. The prince told us about you… but he has gone away.","خوش آمدید، بانو. شاهزاده درباره‌ی شما به ما گفته بود… ولی او رفته است.",
+  "Welcome, lady. The prince told us about you. But he has gone away."),
+ ("p3s5c",3,5,"SHIRIN","Gone? Where?","رفته؟ کجا؟",None),
+ ("p3s5d",3,5,"MAID","To Armenia.","به ارمنستان.",None),
+ ("p3s5e",3,5,"SHIRIN","To Armenia…? And I came all the way here!","به ارمنستان…؟ و من این همه راه را تا اینجا آمدم!",
+  "To Armenia? And I came all the way here!"),
+ ("p3s5f",3,5,"NARRATOR","And Khosrow reached Armenia.","و خسرو به ارمنستان رسید.","And Khosro reached Armenia."),
+ ("p3s5g",3,5,"MAHIN_BANU","Welcome, Prince of Iran. My home is your home.","خوش آمدی، شاهزاده‌ی ایران. خانه‌ی من خانه‌ی توست.",None),
+ ("p3s5h",3,5,"KHOSROW","Thank you, my queen. But… where is Shirin?","سپاسگزارم، ملکه. ولی… شیرین کجاست؟","Thank you, my queen. But, where is Sheereen?"),
+ ("p3s5i",3,5,"MAHIN_BANU","She rode away on Shabdiz… and nobody knows where.","سوار بر شبدیز رفت… و هیچ‌کس نمی‌داند کجا.",
+  "She rode away on Shabdeez. And nobody knows where."),
+ ("p3s6a",3,6,"SHAPUR","My prince! The girl at the spring… was Shirin!","شاهزاده‌ی من! آن دخترِ کنارِ چشمه… شیرین بود!",
+  "My prince! The girl at the spring, was Sheereen!"),
+ ("p3s6b",3,6,"KHOSROW","Shirin?! And I let her go…","شیرین؟! و من گذاشتم برود…","Sheereen? And I let her go."),
+ ("p3s6c",3,6,"SHAPUR","She's in Mada'in now… in your palace.","او حالا در مدائن است… در کاخِ تو.","She's in Madaa-een now. In your palace."),
+ ("p3s6d",3,6,"KHOSROW","Then bring her back to me, Shapur. Go!","پس او را پیشِ من برگردان، شاپور. برو!","Then bring her back to me, Shaapoor. Go!"),
+ ("p3s6e",3,6,"MESSENGER","Prince Khosrow! Your father, the king… is dead.","شاهزاده خسرو! پدرتان، پادشاه… درگذشت.",
+  "Prince Khosro! Your father, the king, is dead."),
+ ("p3s6f",3,6,"MESSENGER","Iran needs a king. Come back to Mada'in!","ایران پادشاه می‌خواهد. به مدائن برگردید!","Iran needs a king. Come back to Madaa-een!"),
+ ("p3s6g",3,6,"KHOSROW","My father…","پدرم…","My father."),
+ ("p3s6h",3,6,"NARRATOR","So Khosrow rode back to Mada'in to be king… and once again, he missed Shirin.",
+  "پس خسرو برای پادشاهی به مدائن برگشت… و باز هم، شیرین را ندید.",
+  "So Khosro rode back to Madaa-een, to be king. And once again, he missed Sheereen."),
 ]
 # speaker -> (libritts speaker id, length_scale, semitone shift, volume). The narrator is the same in every series.
 # Pick ids that fit each role and differ from the other roles of the same part; "_W" roles are whispers.
@@ -61,6 +158,14 @@ VOICES = {
  # 380 ≈ 89 Hz, deep, one semitone down, with an echo off the rock: Farhad on Bisotun)
  "KHOSROW": (805, 1.08, 0, 1.0), "SHAPUR": (270, 1.0, 0, 1.0), "HORMOZ": (720, 1.12, 0, 1.0), "ANUSHIRVAN": (200, 1.15, -1, 0.9),
  "FARMER": (660, 1.05, -2, 1.0), "FARHAD": (380, 1.1, -1, 1.0),
+ # part 2 (median pitch of the raw takes: 590 ≈ 223 Hz with a wide, lively range, clear: Shirin; 60 ≈ 255 Hz, quick and bright: her
+ # cheerful lady; 240 ≈ 210 Hz, softer: her worried lady; Shapur whispering when he hangs the painting)
+ "SHIRIN": (590, 1.08, 0, 1.0), "LADY_A": (60, 1.02, 0, 0.95), "LADY_B": (240, 1.08, 0, 0.95), "SHAPUR_W": (270, 1.15, 0, 0.7),
+ # part 3 (360 ≈ 122 Hz, sly: the jealous courtier; 680 one semitone down, an old warm voice: the counsellor Bozorg-Omid; 650 ≈ 223 Hz: a
+ # maid of the palace in Mada'in; 75 ≈ 227 Hz, warm and dignified, a little slower: Mahin Banu; 550 one semitone up, breathless: the
+ # messenger)
+ "COURTIER": (360, 1.08, 0, 1.0), "COUNSELLOR": (680, 1.12, -1, 1.0), "MAID": (650, 1.02, 0, 0.95), "MAHIN_BANU": (75, 1.12, -1, 1.0),
+ "MESSENGER": (550, 1.02, 1, 1.0),
 }
 # slower takes for learners (per-line length factors, see voices.py)
 SPEED = {lid: 1.2 for lid, part, *_ in LINES if part == 1}
@@ -68,3 +173,12 @@ SPEED.update({"p1s1a": 1.35, "p1s3f": 1.35, "p1s4b": 1.3, "p1s4d": 1.3, "p1s4e":
 # per-line ffmpeg filters (voices.py): the voice in the dream, and Farhad's call echoing off the mountain
 FX = {"p1s1a": "aecho=0.8:0.6:220:0.3", "p1s4b": "aecho=0.8:0.88:70:0.16", "p1s4c": "aecho=0.8:0.88:70:0.16", "p1s4d": "aecho=0.8:0.88:70:0.16",
       "p1s4e": "aecho=0.8:0.88:70:0.16"}
+# part 2: slower takes for learners
+SPEED.update({lid: 1.2 for lid, part, *_ in LINES if part == 2})
+SPEED.update({"p2s1a": 1.35, "p2s3e": 1.3, "p2s3h": 1.4, "p2s4d": 1.3, "p2s5b": 1.3, "p2s5c": 1.25, "p2s5e": 1.3, "p2s5f": 1.35,
+              "p2s6a": 1.4, "p2s6b": 1.25, "p2s3d": 1.1, "p2s4b": 1.1})
+# part 3: slower takes for learners
+SPEED.update({lid: 1.2 for lid, part, *_ in LINES if part == 3})
+SPEED.update({"p3s4d": 1.35, "p3s4e": 1.3, "p3s5c": 1.3, "p3s5e": 1.3, "p3s5h": 1.3, "p3s6b": 1.35, "p3s6g": 1.5, "p3s6e": 1.25, "p3s4g": 1.3,
+              "p3s4f": 1.1, "p3s3b": 1.15})
+FX.update({"p3s6e": "volume=1.1"})
