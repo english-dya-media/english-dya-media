@@ -176,13 +176,24 @@ def verse_card(h1, h2):
     return im
 
 
+def fit(d, text, path, size, wght=None, maxw=W - 120, least=40):
+    """The font at the given size, or smaller until the text fits in maxw (long titles)."""
+    while size > least:
+        f = font(path, size, wght) if wght else font(path, size)
+        if d.textlength(text, font=f) <= maxw:
+            return f
+        size -= 2
+    return font(path, size, wght) if wght else font(path, size)
+
+
 def title_card(ep, en_title, fa_title, word="EPISODE"):  # ep: episode or part number
     im = Image.new("RGBA", (W, H), (0, 0, 0, 120))
     d = ImageDraw.Draw(im)
     d.text((W / 2, 690), "ROSTAM & SOHRAB", font=font(TI, 82, 700), fill=GOLD + (255,), anchor="mm")
     d.text((W / 2, 830), "رستم و سهراب", font=font(VE, 128), fill=VGOLD + (255,), anchor="mm", **RTL)
     d.line([(W / 2 - 200, 950), (W / 2 + 200, 950)], fill=GOLD + (180,), width=2)
-    d.text((W / 2, 1015), f"{word} {ep}  ·  {en_title.upper()}", font=font(TI, 40, 600),
+    line = f"{word} {ep}  ·  {en_title.upper()}"
+    d.text((W / 2, 1015), line, font=fit(d, line, TI, 40, 600),
            fill=CREAM + (255,), anchor="mm")
     d.text((W / 2, 1090), f"قسمت {str(ep).translate(FA_DIGITS)}  ·  {fa_title}", font=font(FA, 46),
            fill=CREAM + (255,), anchor="mm", **RTL)
@@ -193,7 +204,7 @@ def end_card(en_next, fa_next, handle, label="NEXT EPISODE"):
     im = Image.new("RGBA", (W, H), (0, 0, 0, 150))
     d = ImageDraw.Draw(im)
     d.text((W / 2, 420), label, font=font(TI, 38, 600), fill=CREAM + (255,), anchor="mm")
-    d.text((W / 2, 510), en_next.upper(), font=font(TI, 88, 700), fill=GOLD + (255,), anchor="mm")
+    d.text((W / 2, 510), en_next.upper(), font=fit(d, en_next.upper(), TI, 88, 700), fill=GOLD + (255,), anchor="mm")
     d.text((W / 2, 610), f"قسمت بعد: {fa_next}", font=font(FAB, 50), fill=VGOLD + (255,),
            anchor="mm", **RTL)
     d.line([(W / 2 - 200, 690), (W / 2 + 200, 690)], fill=GOLD + (180,), width=2)

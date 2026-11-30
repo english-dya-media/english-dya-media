@@ -1,0 +1,262 @@
+{
+ "episode": 12,
+ "part": 24,
+ "title_en": "Rostam Returns",
+ "title_fa": "بازگشت رستم",
+ "next_label": "NEXT PART",
+ "next_en": "Night in the Enemy Camp",
+ "next_fa": "شبی در اردوی دشمن",
+ "handle": "@english_dya",
+ "scenes": [
+  {
+   "id": "S01",
+   "lines": [
+    {
+     "role": "GUDARZ",
+     "en": "People will say that Rostam... was afraid of a young Turk.",
+     "fa": "مردم خواهند گفت رستم... از یک جوان ترک ترسید.",
+     "pause": 0.3
+    },
+    {
+     "role": "ROSTAM",
+     "en": "Afraid?!",
+     "fa": "ترسید؟!",
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "id": "TITLE",
+   "card": "title",
+   "dur": 4.0,
+   "lines": []
+  },
+  {
+   "id": "S02",
+   "lines": [
+    {
+     "role": "NARRATOR",
+     "en": "When Rostam rode away, fear fell upon the court.",
+     "fa": "وقتی رستم رفت، ترس بر درگاه شاه افتاد.",
+     "pause": 0.4
+    },
+    {
+     "role": "NOBLE",
+     "en": "A young Turk is coming... and our champion is gone!",
+     "fa": "جوانی ترک در راه است... و پهلوان ما رفته!",
+     "pause": 0.4
+    },
+    {
+     "role": "GIV",
+     "en": "Gudarz, you are the oldest of us. The king will listen to you.",
+     "fa": "گودرز، تو بزرگ‌ترِ مایی. شاه به سخن تو گوش می‌دهد.",
+     "pause": 0.4
+    },
+    {
+     "role": "GUDARZ",
+     "en": "Then I will speak to him... before it is too late.",
+     "fa": "پس با او سخن می‌گویم... پیش از آنکه دیر شود.",
+     "pause": 0.6
+    }
+   ]
+  },
+  {
+   "id": "S03",
+   "lines": [
+    {
+     "role": "GUDARZ",
+     "en": "My king, what has Rostam done to deserve the gallows?",
+     "fa": "شهریارا، رستم چه کرده که سزاوار دار باشد؟",
+     "pause": 0.4
+    },
+    {
+     "role": "GUDARZ",
+     "en": "You read Gazhdaham's letter. No one in Iran can stand against this boy.",
+     "fa": "نامه‌ی گژدهم را خواندی. در ایران کسی تاب ایستادن در برابر این پسر را ندارد.",
+     "pause": 0.4
+    },
+    {
+     "role": "GUDARZ",
+     "en": "Without Rostam, who will fight him?",
+     "fa": "بی رستم، چه کسی با او بجنگد؟",
+     "pause": 0.6
+    },
+    {
+     "role": "KAVUS",
+     "en": "You are right, Gudarz. My anger was louder than my wisdom.",
+     "fa": "حق با توست، گودرز. خشمم از خردم بلندتر فریاد زد.",
+     "pause": 0.4
+    },
+    {
+     "role": "KAVUS",
+     "en": "Go after him. Speak to him kindly... and bring him back.",
+     "fa": "به دنبالش برو. با او به نرمی سخن بگو... و بازش گردان.",
+     "pause": 0.6
+    }
+   ]
+  },
+  {
+   "id": "S04",
+   "lines": [
+    {
+     "role": "NARRATOR",
+     "en": "So Gudarz and the nobles rode after him like the wind.",
+     "fa": "پس گودرز و بزرگان چون باد به دنبالش تاختند.",
+     "pause": 0.4
+    },
+    {
+     "role": "GUDARZ",
+     "en": "Faster! We must reach him before Zabol!",
+     "fa": "تندتر! باید پیش از زابل به او برسیم!",
+     "pause": 0.4
+    },
+    {
+     "role": "NARRATOR",
+     "en": "They caught up with him on the road to Zabol.",
+     "fa": "در راه زابل به او رسیدند.",
+     "pause": 0.5
+    }
+   ]
+  },
+  {
+   "id": "S05",
+   "lines": [
+    {
+     "role": "GUDARZ",
+     "en": "Rostam, wait! The king is sorry.",
+     "fa": "رستم، صبر کن! شاه پشیمان است.",
+     "pause": 0.3
+    },
+    {
+     "role": "GUDARZ",
+     "en": "You know him. Quick to anger... and quick to regret.",
+     "fa": "او را که می‌شناسی. زود خشم می‌گیرد... و زود پشیمان می‌شود.",
+     "pause": 0.4
+    },
+    {
+     "role": "ROSTAM",
+     "en": "I don't need Kavus. I bow to no one but God.",
+     "fa": "من نیازی به کاووس ندارم. جز در برابر خدا سر خم نمی‌کنم.",
+     "pause": 0.4
+    },
+    {
+     "role": "GUDARZ",
+     "en": "Then hear me, old friend. If you go now...",
+     "fa": "پس گوش کن، دوست دیرینه. اگر حالا بروی...",
+     "pause": 0.3
+    },
+    {
+     "role": "GUDARZ",
+     "en": "People will say that Rostam... was afraid of a young Turk.",
+     "fa": "مردم خواهند گفت رستم... از یک جوان ترک ترسید.",
+     "pause": 0.4
+    },
+    {
+     "role": "ROSTAM",
+     "en": "Afraid?!",
+     "fa": "ترسید؟!",
+     "pause": 0.6
+    },
+    {
+     "role": "ROSTAM",
+     "en": "Very well. I will come back. Not for Kavus... for Iran.",
+     "fa": "بسیار خب. بازمی‌گردم. نه برای کاووس... برای ایران.",
+     "pause": 0.6
+    }
+   ]
+  },
+  {
+   "id": "S06",
+   "lines": [
+    {
+     "role": "NARRATOR",
+     "en": "When Rostam came in, the king rose from his throne to meet him.",
+     "fa": "چون رستم به تالار درآمد، شاه از تخت برخاست و به پیشوازش رفت.",
+     "pause": 0.4
+    },
+    {
+     "role": "KAVUS",
+     "en": "Forgive me, Rostam. Anger is in my nature, as God made me.",
+     "fa": "مرا ببخش، رستم. تندی در سرشت من است، همان‌گونه که خدا آفریده.",
+     "pause": 0.3
+    },
+    {
+     "role": "KAVUS",
+     "en": "This young Turk filled my heart with fear... and I forgot myself.",
+     "fa": "این جوان ترک دلم را پر از ترس کرد... و خود را از یاد بردم.",
+     "pause": 0.4
+    },
+    {
+     "role": "ROSTAM",
+     "en": "The world is yours, my king. I am here to serve Iran.",
+     "fa": "جهان از آنِ توست، شهریارا. من برای خدمت به ایران آمده‌ام.",
+     "pause": 0.5
+    },
+    {
+     "role": "NARRATOR",
+     "en": "That night, the king held a feast for Rostam, and they spoke of the war.",
+     "fa": "آن شب شاه برای رستم بزمی آراست و از جنگ سخن گفتند.",
+     "pause": 0.6
+    }
+   ]
+  },
+  {
+   "id": "S07",
+   "lines": [
+    {
+     "role": "KAVUS",
+     "en": "Tus! Giv! Sound the drums. We march to war!",
+     "fa": "توس! گیو! کوس‌ها را به صدا درآورید. به جنگ می‌رویم!",
+     "pause": 0.5
+    },
+    {
+     "role": "NARRATOR",
+     "en": "At dawn, the war drums thundered...",
+     "fa": "سپیده‌دم، کوس جنگ غرید...",
+     "pause": 0.2
+    },
+    {
+     "role": "NARRATOR",
+     "en": "...and the great army of Iran marched toward the White Fortress.",
+     "fa": "...و سپاه بزرگ ایران به سوی دژ سپید روان شد.",
+     "pause": 0.4
+    },
+    {
+     "role": "NARRATOR",
+     "en": "So many riders... that their dust darkened the sun.",
+     "fa": "سواران آن‌قدر بسیار بودند... که گردشان خورشید را تیره کرد.",
+     "pause": 0.6
+    }
+   ]
+  },
+  {
+   "id": "S08",
+   "lines": [
+    {
+     "role": "NARRATOR",
+     "en": "That night, they camped on the plain. Across the field burned the enemy's fires.",
+     "fa": "آن شب در دشت اردو زدند. آن سوی دشت، آتش‌های دشمن می‌سوخت.",
+     "pause": 0.5
+    },
+    {
+     "role": "ROSTAM",
+     "en": "Somewhere in that camp is the young Turk...",
+     "fa": "جایی در آن اردو، همان جوان ترک است...",
+     "pause": 0.4
+    },
+    {
+     "role": "ROSTAM",
+     "en": "Tonight, I will go alone, dressed as a Turk... and see him with my own eyes.",
+     "fa": "امشب تنها می‌روم، در جامه‌ی ترکان... و او را با چشم خودم می‌بینم.",
+     "pause": 1.6
+    }
+   ]
+  },
+  {
+   "id": "END",
+   "card": "end",
+   "dur": 6.0,
+   "lines": []
+  }
+ ]
+}

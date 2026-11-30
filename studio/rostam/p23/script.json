@@ -1,0 +1,298 @@
+{
+ "episode": 12,
+ "part": 23,
+ "title_en": "The Angry King",
+ "title_fa": "خشم کاووس",
+ "next_label": "NEXT PART",
+ "next_en": "Rostam Returns",
+ "next_fa": "بازگشت رستم",
+ "handle": "@english_dya",
+ "scenes": [
+  {
+   "id": "S01",
+   "lines": [
+    {
+     "role": "KAVUS",
+     "en": "Tus! Take Rostam and Giv...",
+     "fa": "توس! رستم و گیو را ببر...",
+     "pause": 0.3
+    },
+    {
+     "role": "KAVUS",
+     "en": "...and hang them both alive!",
+     "fa": "...و هر دو را زنده به دار بیاویز!",
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "id": "TITLE",
+   "card": "title",
+   "dur": 4.0,
+   "lines": []
+  },
+  {
+   "id": "S02",
+   "lines": [
+    {
+     "role": "NARRATOR",
+     "en": "At last, Rostam and Giv reached the palace of King Kavus.",
+     "fa": "سرانجام رستم و گیو به کاخ کاووس شاه رسیدند.",
+     "pause": 0.4
+    },
+    {
+     "role": "ROSTAM",
+     "en": "Long live the king! Rostam has come.",
+     "fa": "زنده باد شاه! رستم آمد.",
+     "pause": 0.5
+    },
+    {
+     "role": "NARRATOR",
+     "en": "But the king did not answer. He did not even look at them.",
+     "fa": "اما شاه پاسخی نداد. حتی نگاهشان هم نکرد.",
+     "pause": 0.8
+    },
+    {
+     "role": "GIV",
+     "en": "Rostam... I told you.",
+     "fa": "رستم... گفته بودم.",
+     "pause": 0.6
+    }
+   ]
+  },
+  {
+   "id": "S03",
+   "lines": [
+    {
+     "role": "KAVUS",
+     "en": "Giv! What did I tell you?",
+     "fa": "گیو! به تو چه گفته بودم؟",
+     "pause": 0.2
+    },
+    {
+     "role": "KAVUS",
+     "en": "Not to stay in Zabol... not even one night!",
+     "fa": "که در زابل نمانی... حتی یک شب!",
+     "pause": 0.3
+    },
+    {
+     "role": "GIV",
+     "en": "My king, I...",
+     "fa": "شهریارا، من...",
+     "pause": 0.2
+    },
+    {
+     "role": "KAVUS",
+     "en": "And who is this Rostam... to scorn the command of his king?",
+     "fa": "و این رستم کیست... که فرمان شاهش را خوار بشمارد؟",
+     "pause": 0.3
+    },
+    {
+     "role": "KAVUS",
+     "en": "He has broken his oath to me!",
+     "fa": "پیمانش را با من شکسته است!",
+     "pause": 0.6
+    }
+   ]
+  },
+  {
+   "id": "S04",
+   "lines": [
+    {
+     "role": "NARRATOR",
+     "en": "Then the king rose from his throne, blazing like fire in dry reeds.",
+     "fa": "آن‌گاه شاه از تخت برخاست؛ چون آتش در نیزارِ خشک شعله می‌کشید.",
+     "pause": 0.4
+    },
+    {
+     "role": "KAVUS",
+     "en": "Tus! Take them both away...",
+     "fa": "توس! هر دو را ببر...",
+     "pause": 0.2
+    },
+    {
+     "role": "KAVUS",
+     "en": "...and hang them alive! And never speak his name to me again!",
+     "fa": "...و زنده به دار بیاویز! و دیگر نامش را پیش من نیاور!",
+     "pause": 0.5
+    },
+    {
+     "role": "GIV",
+     "en": "My king... this is Rostam!",
+     "fa": "شهریارا... او رستم است!",
+     "pause": 0.4
+    },
+    {
+     "role": "NARRATOR",
+     "en": "The whole court froze.",
+     "fa": "همه‌ی درباریان بر جای خشک شدند.",
+     "pause": 0.6
+    }
+   ]
+  },
+  {
+   "id": "S05",
+   "lines": [
+    {
+     "role": "NARRATOR",
+     "en": "Tus stepped forward and took Rostam by the hand, to lead him out.",
+     "fa": "توس پیش آمد و دست رستم را گرفت تا او را بیرون ببرد.",
+     "pause": 0.4
+    },
+    {
+     "role": "ROSTAM",
+     "en": "Let go of me, Tus.",
+     "fa": "دستت را بکش، توس.",
+     "pause": 0.3
+    },
+    {
+     "role": "ROSTAM",
+     "en": "Why so much fire, Kavus? Each of your deeds is worse than the last!",
+     "fa": "این‌همه آتش چرا، کاووس؟ هر کارت از کار پیشینت بدتر است!",
+     "pause": 0.4
+    },
+    {
+     "role": "ROSTAM",
+     "en": "You are not fit to be a king!",
+     "fa": "تو سزاوار پادشاهی نیستی!",
+     "pause": 0.4
+    },
+    {
+     "role": "ROSTAM",
+     "en": "You want to hang someone? Go and hang Sohrab... if you can!",
+     "fa": "می‌خواهی کسی را به دار بزنی؟ برو سهراب را به دار بزن... اگر می‌توانی!",
+     "pause": 0.4
+    },
+    {
+     "role": "NARRATOR",
+     "en": "Then he struck Tus's hand away... and Tus fell to the floor.",
+     "fa": "آن‌گاه چنان بر دست توس زد... که توس نقش زمین شد.",
+     "pause": 1.2
+    }
+   ]
+  },
+  {
+   "id": "S06",
+   "lines": [
+    {
+     "role": "ROSTAM",
+     "en": "When I am angry, who is Kavus?",
+     "fa": "وقتی خشمگین شوم، کاووس کیست؟",
+     "pause": 0.2
+    },
+    {
+     "role": "ROSTAM",
+     "en": "And who is Tus, to lay a hand on me?",
+     "fa": "و توس کیست که به من دست دراز کند؟",
+     "pause": 0.4
+    },
+    {
+     "role": "ROSTAM",
+     "en": "The earth is my servant. Rakhsh is my throne.",
+     "fa": "زمین بنده‌ی من است و رخش تخت من.",
+     "pause": 0.3
+    },
+    {
+     "role": "ROSTAM",
+     "en": "My mace is my seal, and my helmet is my crown.",
+     "fa": "گرزم نگین من است و کلاهخودم تاج من.",
+     "pause": 0.4
+    },
+    {
+     "role": "ROSTAM",
+     "en": "With my sword, I make the dark night bright.",
+     "fa": "با تیغم شب تیره را روشن می‌کنم.",
+     "pause": 0.4
+    },
+    {
+     "role": "ROSTAM",
+     "en": "I am no man's slave. I serve only God.",
+     "fa": "من بنده‌ی هیچ‌کس نیستم. تنها بنده‌ی آفریدگارم.",
+     "pause": 0.4
+    },
+    {
+     "role": "ROSTAM",
+     "en": "My strength comes from God... not from any king.",
+     "fa": "زور و پیروزی‌ام از آفریدگار است... نه از هیچ شاهی.",
+     "pause": 0.4
+    },
+    {
+     "role": "ROSTAM",
+     "en": "I am the lion-slayer... I am the crown-giver!",
+     "fa": "منم شیراوژن... منم تاج‌بخش!",
+     "pause": 0.7
+    }
+   ]
+  },
+  {
+   "id": "S07",
+   "lines": [
+    {
+     "role": "ROSTAM",
+     "en": "When Sohrab comes, save yourselves if you can.",
+     "fa": "سهراب که بیاید، هر کس به فکر جان خودش باشد.",
+     "pause": 0.3
+    },
+    {
+     "role": "ROSTAM",
+     "en": "You will not see me in Iran again.",
+     "fa": "دیگر مرا در ایران نخواهید دید.",
+     "pause": 0.5
+    },
+    {
+     "role": "NARRATOR",
+     "en": "He leapt onto Rakhsh, and rode away in fury.",
+     "fa": "بر رخش جست و خشمگین تاخت و رفت.",
+     "pause": 0.6
+    },
+    {
+     "role": "NARRATOR",
+     "en": "Soon, only his dust was left on the road.",
+     "fa": "چیزی نگذشت که از او جز گَردی بر جاده نماند.",
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "id": "S08",
+   "lines": [
+    {
+     "role": "NARRATOR",
+     "en": "In the silent hall, the king sat alone on his throne.",
+     "fa": "در تالارِ خاموش، شاه تنها بر تخت نشسته بود.",
+     "pause": 0.4
+    },
+    {
+     "role": "NARRATOR",
+     "en": "The nobles looked at one another in fear.",
+     "fa": "بزرگان با ترس به یکدیگر نگریستند.",
+     "pause": 0.4
+    },
+    {
+     "role": "NOBLE",
+     "en": "Rostam is gone...",
+     "fa": "رستم رفت...",
+     "pause": 0.3
+    },
+    {
+     "role": "GIV",
+     "en": "And Sohrab is coming.",
+     "fa": "و سهراب در راه است.",
+     "pause": 0.5
+    },
+    {
+     "role": "GUDARZ",
+     "en": "Without Rostam... who will stand against him now?",
+     "fa": "بی رستم... حالا چه کسی در برابرش می‌ایستد؟",
+     "pause": 1.6
+    }
+   ]
+  },
+  {
+   "id": "END",
+   "card": "end",
+   "dur": 6.0,
+   "lines": []
+  }
+ ]
+}
