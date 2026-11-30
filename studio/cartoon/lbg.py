@@ -257,18 +257,20 @@ def dunes(pal="dusk", sun=None):
 def sand_close(pal="dusk"):
     """the sand seen from close above, in low warm light: wind ripples, a few pebbles; Majnun writes in the middle (y 600-1000)"""
     r = random.Random(4140)
-    lit, shade = {"dusk": ("#e8a26a", "#a8664a"), "day": ("#e8c48a", "#b48a5a")}[pal]
+    lit, shade = {"dusk": ("#e8a26a", "#a8664a"), "day": ("#e8c48a", "#b48a5a"), "night": ("#8e8eac", "#4a4a68")}[pal]
+    crest, trough = ("#d8e0ff", "#1e1e38") if pal == "night" else ("#ffe8c4", "#8a4a32")     # night (part 8): moonlit sand
+    pebbles = ("#3a3a56", "#6a6a8a", "#b8bcd8") if pal == "night" else ("#7a4a32", "#c88a5a", "#f4d0a0")
     s = "<defs>" + FILTERS + rg("sc", 760, 300, 1700, [(0, lit, 1), (1, shade, 1)]) + "</defs>"
     s += f'<rect width="{W}" height="{H}" fill="url(#sc)"/>'
     for k in range(46):           # ripples: long soft ridges across the frame, a light crest and a shaded trough
         y = -40 + k * 44 + r.uniform(-8, 8)
         pts = [(x, y + 16 * math.sin(x / 140 + k * 0.7) + 6 * math.sin(x / 47 + k)) for x in range(-40, W + 80, 40)]
         d = "M " + " L ".join(f"{a:.0f} {b:.0f}" for a, b in pts)
-        s += (f'<path d="{d}" stroke="#ffe8c4" stroke-width="5" fill="none" opacity="0.45" filter="url(#b3)"/>'
-              f'<path d="{d}" stroke="#8a4a32" stroke-width="7" fill="none" opacity="0.25" transform="translate(0,9)" filter="url(#b3)"/>')
+        s += (f'<path d="{d}" stroke="{crest}" stroke-width="5" fill="none" opacity="0.45" filter="url(#b3)"/>'
+              f'<path d="{d}" stroke="{trough}" stroke-width="7" fill="none" opacity="0.25" transform="translate(0,9)" filter="url(#b3)"/>')
     for k in range(90):
         x, y = r.uniform(0, W), r.uniform(0, H); rr = r.uniform(2, 7)
-        s += f'<ellipse cx="{x:.0f}" cy="{y:.0f}" rx="{rr:.1f}" ry="{rr * 0.7:.1f}" fill="{r.choice(("#7a4a32", "#c88a5a", "#f4d0a0"))}" opacity="{r.uniform(0.3, 0.7):.2f}"/>'
+        s += f'<ellipse cx="{x:.0f}" cy="{y:.0f}" rx="{rr:.1f}" ry="{rr * 0.7:.1f}" fill="{r.choice(pebbles)}" opacity="{r.uniform(0.3, 0.7):.2f}"/>'
     s += f'<rect width="{W}" height="{H}" fill="#3a1a2a" opacity="0.0"/>'
     return svg_render(s)
 

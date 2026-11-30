@@ -291,6 +291,51 @@ LINES = [
  ("p7s6b",7,6,"MAJNUN","Leyli…? Why is the moon so sad tonight?","لیلی…؟ چرا ماه امشب این‌قدر غمگین است؟","Laylee...? Why is the moon so sad tonight?"),
  ("p7s7a",7,7,"NARRATOR","And before the morning came…","و پیش از آن‌که صبح شود…","And before the morning came..."),
  ("p7s7b",7,7,"NARRATOR","…Leyli's lamp went out, forever.","…چراغِ لیلی برای همیشه خاموش شد.","Laylee's lamp went out... forever."),
+ # ---- part 8 · At Her Grave (Nizami: Majnun hears that Leyli has died and comes to her grave with his wild animals; he weeps and talks
+ # to her, lays his head on her grave and dies there; his animals guard him for a long time and let no one come near; then his friends
+ # bury him beside Leyli; Zayd, who loved Majnun, sees the two of them in a dream, together in a garden of paradise). Leyli's mother keeps
+ # the promise she made in part 7.
+ ("p8s1a",8,1,"MAJNUN","I'm here, Leyli. Don't be afraid of the dark.","من این‌جا هستم، لیلی. از تاریکی نترس.",
+  "I'm here, Laylee. Don't be afraid of the dark."),
+ ("p8s3a",8,3,"NARRATOR","One morning, Majnun's old friend Zayd came to him in the desert.","یک روز صبح، زید، دوستِ قدیمیِ مجنون، در بیابان پیشش آمد.",
+  "One morning, Majnoon's old friend, Zaid, came to him in the desert."),
+ ("p8s3b",8,3,"MAJNUN","Zayd! My friend! Why is your face so sad?","زید! دوستِ من! چرا این‌قدر غمگینی؟","Zaid! My friend! Why is your face so sad?"),
+ ("p8s3c",8,3,"ZAYD","Majnun… I don't know how to tell you this.","مجنون… نمی‌دانم این را چطور به تو بگویم.","Majnoon... I don't know how to tell you this."),
+ ("p8s3d",8,3,"ZAYD","Leyli was very sick… and three nights ago, she died.","لیلی خیلی بیمار بود… و سه شب پیش، از دنیا رفت.",
+  "Laylee was very sick. And three nights ago, she died."),
+ ("p8s3e",8,3,"MAJNUN","That night, the moon was so sad… Now I know why.","آن شب، ماه خیلی غمگین بود… حالا می‌فهمم چرا.",
+  "That night, the moon was so sad... Now I know why."),
+ ("p8s3f",8,3,"MAJNUN","Take me to her, Zayd. Please.","مرا پیشِ او ببر، زید. خواهش می‌کنم.","Take me to her, Zaid. Please."),
+ ("p8s4a",8,4,"NARRATOR","So Majnun walked to her grave… and his gazelles walked with him.","پس مجنون به سوی مزارِ لیلی رفت… و آهوهایش هم همراهش رفتند.",
+  "So Majnoon walked to her grave... and his gazelles walked with him."),
+ ("p8s5a",8,5,"MAJNUN","Leyli… why didn't I come sooner?","لیلی… چرا زودتر نیامدم؟","Laylee... why didn't I come sooner?"),
+ ("p8s5b",8,5,"MOTHER","You must be Majnun. She said you would come.","تو باید مجنون باشی. گفته بود که می‌آیی.",
+  "You must be Majnoon. She said you would come."),
+ ("p8s5c",8,5,"MOTHER","Before she died, she asked me to tell you something.","پیش از مرگش، از من خواست چیزی به تو بگویم.",None),
+ ("p8s5d",8,5,"MOTHER","She kept her love… to the end.","او تا آخر… به عشقش وفادار ماند.","She kept her love. To the end."),
+ ("p8s5e",8,5,"MAJNUN","So did I, Leyli… so did I.","من هم همین‌طور، لیلی… من هم.","So did I, Laylee... so did I."),
+ ("p8s5f",8,5,"ZAYD","Come home with me, Majnun. It's getting dark.","با من به خانه بیا، مجنون. هوا دارد تاریک می‌شود.",
+  "Come home with me, Majnoon. It's getting dark."),
+ ("p8s5g",8,5,"MAJNUN","Go home, my friend. I'm staying here with her.","تو برو خانه، دوستِ من. من این‌جا پیشِ او می‌مانم.",None),
+ ("p8s6a",8,6,"MAJNUN","Every day, I wrote your name in the sand… and every day, the wind took it away.",
+  "هر روز نامت را روی شن نوشتم… و هر روز، باد آن را با خود برد.",
+  "Every day, I wrote your name in the sand... and every day, the wind took it away."),
+ ("p8s6b",8,6,"MAJNUN","I'm tired, Leyli. Let me sleep here… beside you.","خسته‌ام، لیلی. بگذار این‌جا بخوابم… کنارِ تو.",
+  "I'm tired, Laylee. Let me sleep here... beside you."),
+ ("p8s6c",8,6,"NARRATOR","He closed his eyes… and he never opened them again.","چشم‌هایش را بست… و دیگر هرگز آن‌ها را باز نکرد.",
+  "He closed his eyes. And he never opened them again."),
+ ("p8s6d",8,6,"NARRATOR","For many days, his gazelles kept watch… and let no one come near.",
+  "تا روزهای زیادی، آهوهایش از او نگهبانی کردند… و نگذاشتند کسی نزدیک شود.",
+  "For many days, his gazelles kept watch... and let no one come near."),
+ ("p8s7a",8,7,"NARRATOR","Then his friends buried him beside Leyli.","بعد دوستانش او را کنارِ لیلی به خاک سپردند.","Then his friends buried him beside Laylee."),
+ ("p8s7b",8,7,"NARRATOR","At last, the two of them were together.","سرانجام، آن دو کنارِ هم بودند.","At last, the two of them were together."),
+ ("p8s8a",8,8,"NARRATOR","That night, Zayd saw them in a dream… in a garden full of light.","آن شب، زید آن دو را در خواب دید… در باغی پر از نور.",
+  "That night, Zaid saw them in a dream. In a garden full of light."),
+ ("p8s8b",8,8,"LEYLI_WOMAN","Majnun… now I can come closer.","مجنون… حالا می‌توانم نزدیک‌تر بیایم.","Majnoon... now I can come closer."),
+ ("p8s8c",8,8,"MAJNUN","And no one will ever keep us apart again.","و دیگر هیچ‌کس نمی‌تواند ما را از هم جدا کند.",None),
+ ("p8s8d",8,8,"NARRATOR","Their lives were short… but their love has lived for more than a thousand years.",
+  "عمرشان کوتاه بود… اما عشقشان بیش از هزار سال است که زنده مانده.",
+  "Their lives were short... but their love has lived, for more than a thousand years."),
 ]
 # speaker -> (libritts speaker id, length_scale, semitone shift, volume). The narrator is the same in every series.
 # Pick ids that fit each role and differ from the other roles of the same part; "_W" roles are whispers.
@@ -321,6 +366,8 @@ VOICES = {
  # part 6 (median pitch of the raw takes: 330 ≈ 116 Hz, a young warm voice, lower than Majnun: Salam of Baghdad; 650 ≈ 208 Hz, below
  # Leyli: her maid with the news)
  "SALAM": (330, 1.05, 0, 1.0), "MAID": (650, 1.0, 0, 0.95),
+ # part 8 (300 one semitone down, gentle and warm, lower than Majnun: his friend Zayd)
+ "ZAYD": (300, 1.08, -1, 1.0),
 }
 # slower takes for learners (per-line length factors, see voices.py)
 SPEED = {lid: 1.15 for lid, part, *_ in LINES if part == 1}
@@ -358,3 +405,8 @@ SPEED.update({lid: 1.2 for lid, part, *_ in LINES if part == 7})
 SPEED.update({"p7s1a": 1.45, "p7s3f": 1.3, "p7s3g": 1.45, "p7s4d": 1.4, "p7s4f": 1.6, "p7s5b": 1.45, "p7s5d": 1.35, "p7s5f": 1.35,
               "p7s5e": 1.3, "p7s5g": 1.3, "p7s6b": 1.35, "p7s7a": 1.35, "p7s7b": 1.45, "p7s3e": 1.25, "p7s4b": 1.25})
 FX.update({lid: "aecho=0.8:0.88:60:0.12" for lid in ("p7s3f", "p7s3g")})
+# part 8: slower takes for learners; Majnun at the grave speaks slowly and softly; the closing words slower still
+SPEED.update({lid: 1.2 for lid, part, *_ in LINES if part == 8})
+SPEED.update({"p8s1a": 1.45, "p8s3e": 1.4, "p8s3f": 1.35, "p8s5a": 1.45, "p8s5d": 1.45, "p8s5e": 1.5, "p8s5g": 1.3, "p8s6a": 1.3,
+              "p8s6b": 1.45, "p8s6c": 1.35, "p8s8b": 1.4, "p8s8c": 1.3, "p8s8d": 1.35, "p8s3d": 1.3, "p8s5c": 1.25})
+FX.update({lid: "aecho=0.8:0.88:70:0.14" for lid in ("p8s8b", "p8s8c")})   # the dream: a soft echo

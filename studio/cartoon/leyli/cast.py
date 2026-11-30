@@ -146,3 +146,14 @@ LEYLI_WIDOW = dict(LEYLI_W, scarf_col="#1a181f", scarf_edge="#8a8498", coins=Fal
 LEYLI_PALE = dict(LEYLI_WIDOW, skin="pale")
 MOURNER = spec(kind="woman", skin="light", hair="none", beard=None, head="scarf", scarf_col="#3a2a22", scarf_edge="#a08a6a", garment="dress",
                col="#5a4434", col2="#3a2a20", pattern="plain", hs=0.95, bs=0.95, belt=None, cuff="#a08a6a", trim="#a08a6a", iris="#2a1a10")
+
+# ---- part 8: Zayd, Majnun's old friend from the Banu Amir (a short black beard, a cream head cloth with a blue check and a black cord, a
+# slate-blue robe with a brown sash), and the two of them in Zayd's dream: Majnun whole again (a clean white robe with a gold edge, no
+# rags) and Leyli as she was when they were young (her indigo veil with silver coins, her red dress); Majnun's friends at his burial
+ZAYD = spec(kind="man", skin="tan", hair="short", hair_col="#140e0a", beard="short", beard_col="#140e0a", head="kufiya", kufiya_col="#ece6d8",
+            kufiya_shade="#cbc2b0", kufiya_pat="check", kufiya_pat_col="#2a4a7a", agal="#17161a", garment="robe", col="#3e5e6e", col2="#28404c",
+            pattern="plain", belt=None, sash="#8a5a2a", cuff="#d8c8a0", trim="#d8c8a0", iris="#2a170c", build=1.0)
+MAJNUN_DREAM = dict(MAJNUN, rags=False, col="#f8f4ea", col2="#d8d0bc", cuff="#e0c070", trim="#e0c070")
+LEYLI_DREAM = dict(LEYLI_W)
+FRIEND_A = dict(ELDER, kufiya_pat=None, beard="full", beard_col="#4a4440", skin="tan", col="#5a4a3a", col2="#3e3226", grey=0.1)
+FRIEND_B = dict(MESSENGER, skin="olive", beard="full", col="#6a5a44", col2="#4a3e2e")
