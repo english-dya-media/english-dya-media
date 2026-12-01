@@ -238,6 +238,54 @@ LINES = [
  ("p5s6d",5,6,"SHIRIN","Through the rocks? Who can cut stone like that?","از میانِ صخره‌ها؟ چه کسی می‌تواند این‌طور سنگ ببُرد؟",None),
  ("p5s6e",5,6,"SHAPUR","I know a man who cuts stone like wax. His name is Farhad.","مردی را می‌شناسم که سنگ را مثلِ موم می‌بُرد. اسمش فرهاد است.",
   "I know a man, who cuts stone like wax. His name is, Farhaad."),
+ # ---- part 6 · Farhad (Nizami: Shapur brings Farhad, a master of stone and building who had learned his art with Shapur from the masters
+ # of China; he is a giant in strength; Shirin speaks to him from behind a curtain and her sweet voice takes his heart and his senses; she
+ # asks for a channel to bring the milk from the pastures; in one month he cuts it through the rock with a pool at its end where the milk
+ # flows; Shirin comes to see it, praises him and gives him her earrings, worth a fortune; he lays them at her feet and goes away into the
+ # desert and the mountains, lost in love; the story spreads; Khosrow hears it, his jealousy wakes and he sends for Farhad). Hook: the
+ # earrings.
+ ("p6s3a",6,3,"NARRATOR","A few days later, Shapur came back… with his old friend, Farhad.","چند روز بعد، شاپور برگشت… با دوستِ قدیمی‌اش، فرهاد.",
+  "A few days later, Shaapoor came back. With his old friend, Farhaad."),
+ ("p6s3b",6,3,"NARRATOR","Farhad was as tall as a cypress… and as strong as a mountain.","فرهاد به بلندیِ سرو بود… و به نیرومندیِ کوه.",
+  "Farhaad was as tall as a cypress. And as strong as a mountain."),
+ ("p6s3c",6,3,"SHAPUR","My queen, this is Farhad. We learned our art together… from the masters of China.",
+  "ملکه‌ی من، این فرهاد است. ما هنرمان را با هم… از استادانِ چین آموختیم.",
+  "My queen, this is Farhaad. We learned our art together, from the masters of China."),
+ ("p6s3d",6,3,"NARRATOR","Shirin spoke to him from behind a silk curtain.","شیرین از پشتِ پرده‌ای ابریشمی با او سخن گفت.",
+  "Sheereen spoke to him, from behind a silk curtain."),
+ ("p6s3e",6,3,"SHIRIN","Welcome, Master Farhad. Can you cut a channel through the rocks… to bring my milk here?",
+  "خوش آمدی، استاد فرهاد. می‌توانی جویی از میانِ صخره‌ها بکَنی… تا شیرم به اینجا برسد؟",
+  "Welcome, Master Farhaad. Can you cut a channel through the rocks, to bring my milk here?"),
+ ("p6s3f",6,3,"SHIRIN","Master Farhad…? Did you hear me?","استاد فرهاد…؟ صدایم را شنیدی؟","Master Farhaad? Did you hear me?"),
+ ("p6s3g",6,3,"FARHAD","Forgive me, my queen… I heard only your voice.","مرا ببخش، ملکه‌ی من… من فقط صدای تو را شنیدم.",
+  "Forgive me, my queen. I heard only your voice."),
+ ("p6s3h",6,3,"FARHAD","But yes, I will do it. Give me one month.","ولی بله، این کار را می‌کنم. یک ماه به من فرصت بده.",
+  "But yes. I will do it. Give me one month."),
+ ("p6s4a",6,4,"NARRATOR","Farhad went up into the hills… and began to cut the rock.","فرهاد به تپه‌ها رفت… و کندنِ صخره را شروع کرد.",
+  "Farhaad went up into the hills. And began to cut the rock."),
+ ("p6s4b",6,4,"NARRATOR","Day and night, his pick rang on the stone.","شب و روز، صدای کلنگش در سنگ می‌پیچید.",None),
+ ("p6s4c",6,4,"NARRATOR","And in one month… the channel was ready.","و در یک ماه… جوی آماده شد.","And in one month, the channel was ready."),
+ ("p6s4d",6,4,"SHEPHERD","Come on, pour the milk in!","زود باش، شیر را توی جوی بریز!",None),
+ ("p6s4e",6,4,"LADY_A","Look, my queen! The milk is coming… like a river!","نگاه کنید، ملکه‌ی من! شیر دارد می‌آید… مثلِ رود!",
+  "Look, my queen! The milk is coming. Like a river!"),
+ ("p6s5a",6,5,"SHIRIN","Master Farhad, you did it in one month! No one else could do this.",
+  "استاد فرهاد، در یک ماه تمامش کردی! هیچ‌کسِ دیگری از پسِ این کار برنمی‌آمد.",
+  "Master Farhaad, you did it in one month! No one else could do this."),
+ ("p6s5b",6,5,"SHIRIN","Please, take my earrings… as my thanks.","لطفاً گوشواره‌هایم را بگیر… به رسمِ تشکر.","Please, take my earrings. As my thanks."),
+ ("p6s5c",6,5,"FARHAD","I did not do it for gold, my queen.","من این کار را برای طلا نکردم، ملکه‌ی من.",None),
+ ("p6s5d",6,5,"NARRATOR","He laid the earrings at her feet… and walked away into the mountains.",
+  "گوشواره‌ها را پیشِ پایش گذاشت… و رو به کوه‌ها رفت.","He laid the earrings at her feet. And walked away, into the mountains."),
+ ("p6s5e",6,5,"NARRATOR","From that day, he wandered the mountains… calling her name to the wind.",
+  "از آن روز، در کوه‌ها سرگردان بود… و نامِ او را به باد می‌سپرد.","From that day, he wandered the mountains. Calling her name to the wind."),
+ ("p6s6a",6,6,"MAID","Have you heard? Farhad the stone-cutter loves Queen Shirin!","شنیدی؟ فرهادِ سنگ‌تراش عاشقِ ملکه شیرین شده!",
+  "Have you heard? Farhaad the stone-cutter, loves Queen Sheereen!"),
+ ("p6s6b",6,6,"MERCHANT","They say he calls her name to the mountains… day and night.","می‌گویند شب و روز… نامِ او را در کوه‌ها فریاد می‌زند.",
+  "They say he calls her name to the mountains. Day and night."),
+ ("p6s6c",6,6,"COURTIER","My king… the whole city is talking. A stone-cutter is in love with Shirin.",
+  "شاها… همه‌ی شهر از آن حرف می‌زنند. یک سنگ‌تراش عاشقِ شیرین شده.",
+  "My king. The whole city is talking. A stone-cutter, is in love with Sheereen."),
+ ("p6s6d",6,6,"KHOSROW","A stone-cutter…? In love with Shirin?","یک سنگ‌تراش…؟ عاشقِ شیرین؟","A stone-cutter? In love with Sheereen?"),
+ ("p6s6e",6,6,"KHOSROW","Bring this Farhad to me.","این فرهاد را پیشِ من بیاورید.","Bring this Farhaad to me."),
 ]
 # speaker -> (libritts speaker id, length_scale, semitone shift, volume). The narrator is the same in every series.
 # Pick ids that fit each role and differ from the other roles of the same part; "_W" roles are whispers.
@@ -260,6 +308,9 @@ VOICES = {
  "BAHRAM": (49, 1.05, -1, 1.0),
  # part 5 (300 two semitones down, gentle and dignified: the Roman emperor; 260 ≈ 176 Hz, a low, cool woman, a little slower: Maryam)
  "CAESAR": (300, 1.12, -2, 1.0), "MARYAM": (260, 1.1, 0, 1.0),
+ # part 6 (Farhad speaks for the first time: 380 one semitone down, deep, slow and gentle, without the echo of the hook; 519 one semitone
+ # up, young and lively: a shepherd; the palace maid of part 3 gossiping in the bazaar of Mada'in; 690 ≈ 134 Hz: a merchant)
+ "SHEPHERD": (519, 1.05, 1, 1.0), "MERCHANT": (690, 1.05, 0, 1.0),
 }
 # slower takes for learners (per-line length factors, see voices.py)
 SPEED = {lid: 1.2 for lid, part, *_ in LINES if part == 1}
@@ -283,3 +334,8 @@ SPEED.update({"p4s4c": 1.3, "p4s4d": 1.3, "p4s4e": 1.3, "p4s4h": 1.3, "p4s6a": 1
 # part 5: slower takes for learners
 SPEED.update({lid: 1.2 for lid, part, *_ in LINES if part == 5})
 SPEED.update({"p5s3e": 1.3, "p5s3f": 1.5, "p5s5e": 1.35, "p5s3d": 1.25, "p5s6d": 1.25, "p5s4b": 1.1})
+# part 6: slower takes for learners (Farhad slow and gentle)
+SPEED.update({lid: 1.2 for lid, part, *_ in LINES if part == 6})
+SPEED.update({"p6s3g": 1.3, "p6s3h": 1.3, "p6s5c": 1.4, "p6s3f": 1.3, "p6s5b": 1.3, "p6s6d": 1.3, "p6s6e": 1.3, "p6s4d": 1.05,
+              "p6s4e": 1.1, "p6s6a": 1.1})
+FX.update({"p6s3g": "atempo=0.8", "p6s3h": "atempo=0.82", "p6s5c": "atempo=0.78", "p6s6e": "atempo=0.88"})   # Farhad slower (380 speaks fast)

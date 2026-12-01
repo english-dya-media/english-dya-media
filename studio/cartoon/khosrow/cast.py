@@ -94,3 +94,18 @@ MARYAM = spec(kind="woman", skin="light", hair="none", hair_col="#c8922a", hair_
               belt=None, sash="#e0b040", cuff="#e0b040", trim="#e0b040", boots="#8a6a3a", iris="#4a6a8a")
 ROMAN = dict(GUARD, helm=("#7a5a2a", "#d8b45a", "#fff0b8"), plume="#6a2a7a", col="#6a2a6a", col2="#4a1a4a", scale_col="#d8b45a", cuff="#d8b45a",
              trim="#d8b45a", trousers="#3a2a2a")
+
+# ---- part 6: Farhad seen for the first time (very tall and broad: bs 1.15, build 1.3; wild black curls and a full black beard, no hat; a
+# plain slate-grey tunic dusty from the stone, a leather belt, brown trousers and boots: a craftsman's simple clothes), a young shepherd (a
+# felt cap, a cream wool tunic), an older shepherd (the farmer's look of part 1), the palace maid of part 3 gossiping in the bazaar of
+# Mada'in and a merchant there (a saffron turban, a green robe)
+FARHAD = spec(kind="man", skin="tan", hair="long_curly", hair_col="#16100c", hair_hi="#3a2a20", beard="full", beard_col="#16100c", head="none",
+              garment="tunic", col="#6a7480", col2="#4a525e", pattern="plain", belt="#5a3a1e", buckle=False, cuff="#8a929c", trim="#8a929c",
+              trousers="#4a3a2e", boots="#3a2818", iris="#2a170c", build=1.3, bs=1.15)
+SHEPHERD = spec(kind="man", skin="tan", hair="short", hair_col="#2a1a10", beard="light", beard_col="#2a1a10", head="cap", head_col="#8a6a42",
+                garment="tunic", col="#e0d2b0", col2="#b8a682", pattern="plain", belt="#6a4a2a", buckle=False, cuff="#a08a62", trim="#a08a62",
+                trousers="#6a5a44", boots="#4a3220", iris="#2a170c", build=0.95)
+OLD_SHEPHERD = dict(FARMER)
+MERCHANT = spec(kind="man", skin="olive", hair="short", hair_col="#140e0a", beard="full", beard_col="#140e0a", head="turban", head_col="#d8a840",
+                garment="robe", col="#3a6a4a", col2="#244a32", pattern="plain", belt=None, sash="#c84a2a", cuff="#e0d0a8", trim="#e0d0a8",
+                iris="#2a170c", build=1.05)

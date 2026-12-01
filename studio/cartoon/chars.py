@@ -753,6 +753,21 @@ def prop(c, name, x, y, ang, t, S=None):
                 f'<path d="M -12 -50 L 12 -50 L 8 -62 L -8 -62 Z" fill="#c9a24a" stroke="{OUT}" stroke-width="{c.sw(1.6)}"/>'
                 f'<ellipse cx="0" cy="-66" rx="11" ry="10" fill="#c4141e" stroke="{OUT}" stroke-width="{c.sw(1.8)}"/>'
                 f'<circle cx="-4" cy="-70" r="3.4" fill="#ffd0d0" opacity="0.9"/></g>')
+    if name == "earrings":      # Shirin's earrings: two gold hoops, each with a ruby and a pearl drop, hanging from the fingers by their
+                                # hooks and swaying a little (Khosrow & Shirin part 6)
+        sw_ = 7 * math.sin(t * 2.3)
+        out = g
+        for k, dx in enumerate((-15, 15)):
+            a = sw_ + (k - 0.5) * 10
+            out += (f'<g transform="rotate({fmt(a)},{dx},-6)">'
+                    f'<path d="M {dx} -8 L {dx} 14" stroke="#b8902e" stroke-width="{c.sw(3.4)}"/>'
+                    f'<circle cx="{dx}" cy="34" r="19" fill="none" stroke="{OUT}" stroke-width="{c.sw(9)}"/>'
+                    f'<circle cx="{dx}" cy="34" r="19" fill="none" stroke="#e8b84a" stroke-width="{c.sw(5.4)}"/>'
+                    f'<path d="M {dx - 12} 24 A 15 15 0 0 1 {dx + 4} 17" stroke="#fff3c0" stroke-width="{c.sw(2.2)}" fill="none"/>'
+                    f'<circle cx="{dx}" cy="55" r="7.5" fill="#c4141e" stroke="{OUT}" stroke-width="{c.sw(1.6)}"/>'
+                    f'<ellipse cx="{dx}" cy="74" rx="10" ry="12" fill="#f6f2ea" stroke="{OUT}" stroke-width="{c.sw(1.8)}"/>'
+                    f'<circle cx="{dx - 3}" cy="70" r="3.6" fill="#ffffff"/></g>')
+        return out + '</g>'
     if name == "purse":
         return (g + f'<path d="M -26 -10 C -40 20, -30 50, 0 52 C 30 50, 40 20, 26 -10 Z" fill="#7a4e26" stroke="#e8c070" stroke-width="{c.sw(3)}"/>'
                 f'<path d="M -20 -10 L 20 -10 L 14 -22 L -14 -22 Z" fill="#5a3818" stroke="{OUT}" stroke-width="{c.sw(2)}"/><circle cx="-8" cy="14" r="6" fill="#f0d08a" opacity="0.8"/></g>')

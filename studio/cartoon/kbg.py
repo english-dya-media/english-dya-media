@@ -5,7 +5,7 @@ from film import svg_render, W, H
 from bgs import FILTERS, lg, rg, ridge, clouds, stars
 from zbg import palm
 import zbg
-from bgs import hill, poplar, grass_tufts
+from bgs import hill, poplar, grass_tufts, boulder
 
 GOLD, GOLD_D = "#c9a24a", "#7a5a22"
 SKY = {
@@ -726,3 +726,382 @@ def polo(pal="day"):
             s += f'<rect x="{x - w2 / 2:.1f}" y="{fy2 - h + h * (0.12 + 0.22 * j):.1f}" width="{w2:.1f}" height="{h * 0.09:.1f}" fill="#b0242e"/>'
         s += f'<circle cx="{x}" cy="{fy2 - h - w2 * 0.4:.1f}" r="{w2 * 0.6:.1f}" fill="#e0b040" stroke="#2a1a10" stroke-width="2"/>'
     return svg_render(s, WW, HH)
+
+
+# ------------------------------------------------------------------ part 6: Shirin's curtained hall; the hills of the milk channel
+CURTAIN = (250, 700, 830, 1300)    # curtain_hall(): the silk curtain (x0, top y (the gold rod), x1, bottom y) inside the tiled arch
+CURTAIN_LAMP = (600, 880)          # curtain_hall(): the lamp behind the curtain (its glow on the silk); Shirin's shadow falls on the silk
+HALL_FLOOR = 1300                  # curtain_hall(): the carpet from here; people stand at feet y 1450-1760 in front of the curtain
+
+
+def curtain_hall():
+    """Shirin's hall in her small palace on the plain, by day: cream plaster walls with a tiled dado, a tall arch tiled in teal like the
+    palace gate, a carved wooden lattice in its top lit from behind, and a silk curtain (CURTAIN) of apricot silk with small gold flowers
+    hanging from a gold rod; a lamp behind it (CURTAIN_LAMP) makes the silk glow; brass lamp stands at the sides; a red carpet"""
+    r = random.Random(6100)
+    x0, top, x1, fl = CURTAIN
+    lx, ly = CURTAIN_LAMP
+    arch = f"M {x0} {fl} L {x0} {top} Q 540 140, {x1} {top} L {x1} {fl} Z"
+    s = ("<defs>" + FILTERS + lg("chw", [(0, "#f2e8d0", 1), (1, "#d8c6a0", 1)])
+         + lg("chc", [(0, "#f2cc96", 1), (0.6, "#eab47e", 1), (1, "#d0905e", 1)])
+         + rg("chg", lx, ly, 470, [(0, "#fff6dc", 0.95), (0.3, "#ffe2a8", 0.6), (1, "#f4b878", 0)])
+         + rg("chl", 540, 560, 260, [(0, "#fff4d0", 1), (1, "#f0b870", 1)])
+         + lg("chcarp", [(0, "#8a1e22", 1), (1, "#5a1016", 1)]) + lg("chfloor", [(0, "#d8c4a0", 1), (1, "#a88c64", 1)])
+         + f'<clipPath id="chtym"><path d="M {x0} {top} Q 540 140, {x1} {top} Z"/></clipPath>'
+         + f'<clipPath id="chcur"><rect x="{x0}" y="{top}" width="{x1 - x0}" height="{fl - top}"/></clipPath>' + "</defs>")
+    s += f'<rect width="{W}" height="{H}" fill="url(#chw)"/>'
+    for k in range(14):                                                           # plaster courses
+        y = 300 + k * 92
+        s += f'<path d="M 0 {y} L 170 {y} M 910 {y} L {W} {y}" stroke="#c8b48c" stroke-width="2" opacity="0.5"/>'
+    # side niches with vases, high little windows
+    for nx in (90, 990):
+        s += (f'<path d="M {nx - 62} 1000 L {nx - 62} 760 Q {nx} 650, {nx + 62} 760 L {nx + 62} 1000 Z" fill="#c8b088" stroke="#8a7450" stroke-width="3"/>'
+              f'<path d="M {nx - 50} 1000 L {nx - 50} 770 Q {nx} 676, {nx + 50} 770 L {nx + 50} 1000 Z" fill="#a8916c"/>'
+              f'<path d="M {nx - 30} 996 C {nx - 50} 940, {nx - 40} 890, {nx - 14} 870 L {nx - 14} 850 L {nx + 14} 850 L {nx + 14} 870 '
+              f'C {nx + 40} 890, {nx + 50} 940, {nx + 30} 996 Z" fill="#2f8a96" stroke="#1e5a62" stroke-width="3"/>'
+              f'<path d="M {nx - 34} 930 C {nx - 10} 924, {nx + 10} 924, {nx + 34} 930" stroke="#e8b84e" stroke-width="4" fill="none"/>')
+        s += (f'<path d="M {nx - 34} 520 L {nx - 34} 420 Q {nx} 360, {nx + 34} 420 L {nx + 34} 520 Z" fill="#fff6dc" stroke="#8a7450" stroke-width="3"/>'
+              f'<path d="M {nx} 380 L {nx} 520 M {nx - 34} 460 L {nx + 34} 460" stroke="#8a7450" stroke-width="3"/>')
+    s += '<path d="M 70 380 L 330 1300 L 180 1300 L -60 380 Z" fill="#fff8e4" opacity="0.08"/>'
+    # the lattice in the top of the arch, glowing from the lit room behind
+    s += f'<path d="M {x0} {top} Q 540 140, {x1} {top} Z" fill="url(#chl)"/>'
+    lat = ""
+    for k in range(-14, 16):
+        xa = 540 + k * 46
+        lat += f'<path d="M {xa} 300 L {xa + 420} {top + 20} M {xa} 300 L {xa - 420} {top + 20}" stroke="#5a3a22" stroke-width="9"/>'
+    for k in range(-14, 16):
+        for j in range(8):
+            cx, cy = 540 + k * 46, 330 + j * 46
+            lat += f'<circle cx="{cx}" cy="{cy}" r="7" fill="#e8b84e" stroke="#5a3a22" stroke-width="3"/>'
+    s += f'<g clip-path="url(#chtym)">{lat}</g>'
+    # the curtain: apricot silk, folds, gold flowers, an embroidered hem; the lamp's glow behind it
+    s += f'<rect x="{x0}" y="{top}" width="{x1 - x0}" height="{fl - top}" fill="url(#chc)"/>'
+    s += f'<rect x="{x0}" y="{top}" width="{x1 - x0}" height="{fl - top}" fill="url(#chg)"/>'
+    cur = ""
+    nf = 13
+    for k in range(nf):
+        xa = x0 + (x1 - x0) * k / nf
+        w_ = (x1 - x0) / nf
+        cur += (f'<path d="M {xa + w_ * 0.15:.0f} {top} C {xa + w_ * 0.05:.0f} {top + 200}, {xa + w_ * 0.3:.0f} {fl - 200}, {xa + w_ * 0.2:.0f} {fl} '
+                f'L {xa + w_ * 0.55:.0f} {fl} C {xa + w_ * 0.62:.0f} {fl - 200}, {xa + w_ * 0.4:.0f} {top + 200}, {xa + w_ * 0.5:.0f} {top} Z" fill="#a8582e" opacity="0.16"/>'
+                f'<path d="M {xa + w_ * 0.7:.0f} {top} C {xa + w_ * 0.78:.0f} {top + 260}, {xa + w_ * 0.66:.0f} {fl - 260}, {xa + w_ * 0.74:.0f} {fl}" '
+                f'stroke="#fff4d8" stroke-width="7" fill="none" opacity="0.22"/>')
+    for j in range(9):
+        for k in range(8):
+            fx_ = x0 + 40 + k * 72 + (36 if j % 2 else 0); fy_ = top + 60 + j * 62
+            if fx_ > x1 - 20:
+                continue
+            cur += (f'<g transform="translate({fx_},{fy_})" opacity="0.55"><path d="M 0 -10 Q 4 -4 10 0 Q 4 4 0 10 Q -4 4 -10 0 Q -4 -4 0 -10 Z" fill="#c98a2a"/>'
+                    f'<circle r="2.6" fill="#fff0c0"/></g>')
+    cur += (f'<rect x="{x0}" y="{fl - 92}" width="{x1 - x0}" height="62" fill="#8a1e2a" opacity="0.85"/>'
+            f'<path d="M {x0} {fl - 86} L {x1} {fl - 86} M {x0} {fl - 36} L {x1} {fl - 36}" stroke="#e8b84e" stroke-width="5"/>'
+            + "".join(f'<path d="M {x0 + 10 + 30 * i} {fl - 46} L {x0 + 25 + 30 * i} {fl - 76} L {x0 + 40 + 30 * i} {fl - 46}" stroke="#e8b84e" stroke-width="3" fill="none"/>'
+                      for i in range(19))
+            + f'<rect x="{x0}" y="{top}" width="22" height="{fl - top}" fill="#8a1e2a" opacity="0.7"/><rect x="{x1 - 22}" y="{top}" width="22" height="{fl - top}" fill="#8a1e2a" opacity="0.7"/>')
+    for k in range(int((x1 - x0) / 22)):                                         # gathered at the rod
+        xa = x0 + 11 + k * 22
+        cur += f'<path d="M {xa - 11} {top + 4} Q {xa} {top + 30}, {xa + 11} {top + 4}" stroke="#b06a3a" stroke-width="3" fill="none" opacity="0.5"/>'
+    s += f'<g clip-path="url(#chcur)">{cur}</g>'
+    s += (f'<rect x="{x0 - 50}" y="{top - 14}" width="{x1 - x0 + 100}" height="20" rx="10" fill="#d8a838" stroke="#6a4a1a" stroke-width="3"/>'
+          f'<circle cx="{x0 - 56}" cy="{top - 4}" r="18" fill="#e8b84e" stroke="#6a4a1a" stroke-width="3"/>'
+          f'<circle cx="{x1 + 56}" cy="{top - 4}" r="18" fill="#e8b84e" stroke="#6a4a1a" stroke-width="3"/>'
+          + "".join(f'<circle cx="{x0 + 14 + k * 40}" cy="{top + 4}" r="9" fill="none" stroke="#b8902e" stroke-width="4"/>' for k in range(15)))
+    # the tiled arch round the opening (as the palace gate)
+    s += (f'<path d="M {x0 - 40} {fl} L {x0 - 40} {top} Q 540 70, {x1 + 40} {top} L {x1 + 40} {fl} L {x1} {fl} L {x1} {top} Q 540 140, {x0} {top} L {x0} {fl} Z" '
+          f'fill="#2f8a96" stroke="#1e5a62" stroke-width="4"/>'
+          f'<path d="M {x0 - 20} {fl} L {x0 - 20} {top} Q 540 104, {x1 + 20} {top} L {x1 + 20} {fl}" fill="none" stroke="#f0e6cc" stroke-width="5" stroke-dasharray="14 10"/>'
+          f'<path d="M {x0 - 80} {fl} L {x0 - 80} {top} Q 540 0, {x1 + 80} {top} L {x1 + 80} {fl}" fill="none" stroke="#b8a478" stroke-width="6"/>')
+    s += "".join(f'<circle cx="{540 + 330 * math.cos(math.radians(a)):.0f}" cy="{top - 560 * math.sin(math.radians(a)):.0f}" r="9" fill="#e8b84e" stroke="#7a5a22" stroke-width="2"/>'
+                 for a in range(15, 170, 15))
+    # the tiled dado
+    for xa, xb in ((0, x0 - 80), (x1 + 80, W)):
+        s += f'<rect x="{xa}" y="1080" width="{xb - xa}" height="{fl - 1080}" fill="#e6dcc2" stroke="#8a7450" stroke-width="3"/>'
+        for i in range(int((xb - xa) / 60) + 1):
+            for j in range(4):
+                cx, cy = xa + 30 + i * 60, 1110 + j * 55
+                if cx < xb - 10:
+                    s += (f'<path d="M {cx} {cy - 22} L {cx + 22} {cy} L {cx} {cy + 22} L {cx - 22} {cy} Z" fill="#2f8a96" opacity="0.8"/>'
+                          f'<circle cx="{cx}" cy="{cy}" r="6" fill="#e8b84e"/>')
+        s += f'<rect x="{xa}" y="1066" width="{xb - xa}" height="16" fill="#c9a24a" stroke="#7a5a22" stroke-width="2"/>'
+    # the floor: tiles, a red carpet in perspective with a gold and blue border
+    s += f'<rect x="0" y="{fl}" width="{W}" height="{H - fl}" fill="url(#chfloor)"/>'
+    for k in range(9):
+        y = fl + k * k * 9 + k * 14
+        s += f'<path d="M 0 {y} L {W} {y}" stroke="#8a7050" stroke-width="2" opacity="0.4"/>'
+    for k in range(-6, 7):
+        s += f'<path d="M {540 + k * 60} {fl} L {540 + k * 260} {H}" stroke="#8a7050" stroke-width="2" opacity="0.3"/>'
+    s += (f'<path d="M 300 {fl + 20} L 780 {fl + 20} L 1000 {H} L 80 {H} Z" fill="url(#chcarp)" stroke="#3a0a0e" stroke-width="4"/>'
+          f'<path d="M 322 {fl + 44} L 758 {fl + 44} L 950 {H} L 130 {H} Z" fill="none" stroke="#e0b040" stroke-width="10"/>'
+          f'<path d="M 350 {fl + 76} L 730 {fl + 76} L 896 {H} L 184 {H} Z" fill="none" stroke="#1e3a6a" stroke-width="16"/>'
+          f'<path d="M 540 {fl + 160} L 640 {fl + 330} L 540 {fl + 500} L 440 {fl + 330} Z" fill="#1e3a6a" stroke="#e0b040" stroke-width="5"/>'
+          f'<path d="M 540 {fl + 230} L 594 {fl + 330} L 540 {fl + 430} L 486 {fl + 330} Z" fill="#c84a3a"/>')
+    s += f'<rect x="0" y="{fl - 6}" width="{W}" height="30" fill="#000" opacity="0.14" filter="url(#b12)"/>'
+    # brass lamp stands at the sides, small flames
+    for sx, base in ((120, 1420), (960, 1420)):
+        s += (f'<ellipse cx="{sx}" cy="{base + 6}" rx="60" ry="12" fill="#000" opacity="0.2"/>'
+              f'<path d="M {sx - 50} {base} L {sx + 50} {base} L {sx + 20} {base - 40} L {sx - 20} {base - 40} Z" fill="#b8862e" stroke="#4a3010" stroke-width="3"/>'
+              f'<rect x="{sx - 8}" y="{base - 640}" width="16" height="600" fill="#c9962e" stroke="#4a3010" stroke-width="3"/>'
+              + "".join(f'<ellipse cx="{sx}" cy="{base - 640 + j * 150}" rx="16" ry="8" fill="#e0b040" stroke="#4a3010" stroke-width="2"/>' for j in range(1, 4))
+              + f'<path d="M {sx - 56} {base - 650} C {sx - 50} {base - 610}, {sx + 50} {base - 610}, {sx + 56} {base - 650} Z" fill="#c9962e" stroke="#4a3010" stroke-width="3"/>'
+              f'<path d="M {sx} {base - 652} C {sx - 12} {base - 676}, {sx - 4} {base - 700}, {sx} {base - 716} C {sx + 6} {base - 698}, {sx + 12} {base - 676}, {sx} {base - 652} Z" fill="#ffb040"/>'
+              f'<circle cx="{sx}" cy="{base - 680}" r="40" fill="#ffd890" opacity="0.25" filter="url(#b12)"/>')
+    return svg_render(s)
+
+
+HILLS_H = 2700              # channel_hills(): height of the picture (lift the view with py up to -780 and bg_par 1.0 to see the pool)
+CHANNEL = [(170, 640), (250, 690), (330, 760), (360, 850), (330, 950), (380, 1050), (470, 1130), (500, 1230), (470, 1330),
+           (500, 1420), (540, 1500), (560, 1548)]     # the channel from its head basin on the plateau down to the pool (bg coords)
+POOL = (560, 1590, 230, 56)  # the stone pool at the foot of the hill: centre x, y, half width, half height; people beside it at feet y 1560-1720
+HEAD_BASIN = (150, 636)      # the stone basin at the channel's head, where the shepherds pour the milk (plateau top ~y 600-640)
+PLATEAU = 640               # people on the plateau stand at feet y ~600-660
+HILL_EDGE = [(-20, 600), (60, 588), (200, 598), (330, 612), (440, 676), (540, 776), (630, 896), (720, 1026), (800, 1146), (860, 1256),
+             (900, 1330), (960, 1400)]                # the hill's skyline from the plateau down to the plain at the right
+PALACE_FAR = (950, 1130)     # Shirin's small palace far away on the plain
+
+HILLPAL = {
+    "day": dict(sky=[(0, "#3c78c0", 1), (0.22, "#8cbce0", 1), (0.42, "#eee6cc", 1)], sun=(880, 330, "#fffbe8"), far=("#9aa8c4", "#7a88a8"),
+                rock=("#d4a874", "#b0824e", "#7e5634"), plain=("#e2c690", "#b89462"), grass="#9ab052", haze="#f6ecd4", palace=("#efe2c2", "#c8b08a")),
+    "dawn": dict(sky=[(0, "#2e3a72", 1), (0.2, "#8a6a98", 1), (0.36, "#f2a482", 1), (0.46, "#ffd8a6", 1)], sun=(900, 1120, "#fff0c8"),
+                 far=("#8a7a9c", "#6a5e82"), rock=("#d89a78", "#a8705a", "#6e4a46"), plain=("#d8a880", "#9a7458"), grass="#8a9a5a",
+                 haze="#f8d4b4", palace=("#f0d0b4", "#b08a78")),
+    "dusk": dict(sky=[(0, "#22285a", 1), (0.22, "#6a4a7a", 1), (0.38, "#e27e66", 1), (0.47, "#ffc488", 1)], sun=(160, 1100, "#ffe0a0"),
+                 far=("#6e5a7e", "#4e4062"), rock=("#b0705a", "#8a5048", "#5a343a"), plain=("#c08a6a", "#7a5448"), grass="#6a6a48",
+                 haze="#f0b88c", palace=("#e6b896", "#9a7068")),
+    "night": dict(sky=[(0, "#04060f", 1), (0.24, "#0e1636", 1), (0.46, "#26365e", 1)], sun=(240, 420, "#f4f2e6"), far=("#2a3456", "#1e2644"),
+                  rock=("#5a6080", "#40465e", "#262a40"), plain=("#3a4262", "#20263c"), grass="#3a4a4e", haze="#4a5a86", palace=("#6a7290", "#3a4260")),
+}
+
+
+def _interp(pts, x):
+    """y of the polyline pts (x increasing) at x"""
+    if x <= pts[0][0]:
+        return pts[0][1]
+    for (xa, ya), (xb, yb) in zip(pts, pts[1:]):
+        if xa <= x <= xb:
+            return ya + (yb - ya) * (x - xa) / max(1e-6, xb - xa)
+    return pts[-1][1]
+
+
+HILL_BASE = [(-20, 1462), (240, 1470), (480, 1478), (700, 1470), (900, 1452), (960, 1400)]
+
+
+def channel_hills(pal="day"):
+    """the rocky hill above Shirin's plain where Farhad cuts the milk channel (1080 x HILLS_H): a pasture on its flat top at the left
+    (sheep, PLATEAU), its rocky face of ribs and crags falling to the plain at the right (HILL_EDGE), a darker ridge behind, far mountains,
+    Shirin's small palace far away on the plain (PALACE_FAR). The channel (CHANNEL), its head basin and the pool (POOL) are drawn by the
+    scenes (khosrow/p06_scenes.py), so that they can be cut and filled. pal day / dawn / dusk / night"""
+    p = HILLPAL[pal]
+    r = random.Random(6200)
+    HH = HILLS_H
+    s = ("<defs>" + FILTERS + lg("hsky", p["sky"]) + lg("hpl", [(0, p["plain"][0], 1), (1, p["plain"][1], 1)])
+         + lg("hrock", [(0, p["rock"][0], 1), (0.55, p["rock"][1], 1), (1, p["rock"][2], 1)], vertical=False)
+         + lg("hback", [(0, p["rock"][2], 1), (1, p["rock"][1], 1)])
+         + rg("hsun", p["sun"][0], p["sun"][1], 520, [(0, p["sun"][2], 0.85), (0.25, p["sun"][2], 0.3), (1, p["sun"][2], 0)]) + "</defs>")
+    s += f'<rect width="{W}" height="{HH}" fill="url(#hsky)"/>'
+    if pal == "night":
+        s += stars(6201, 220, 1100)
+    s += f'<rect width="{W}" height="{HH}" fill="url(#hsun)"/>'
+    sx, sy, sc = p["sun"]
+    s += f'<circle cx="{sx}" cy="{sy}" r="{50 if pal == "night" else 62}" fill="{sc}"/>'
+    if pal != "night":
+        s += clouds(W, 6202, [420, 560, 760], p["haze"], "#ffffff", op=0.5)
+    s += f'<path d="{ridge(W, 1080, 150, 6203, rough=0.5)}" fill="{p["far"][0]}"/>'
+    s += f'<path d="{ridge(W, 1130, 70, 6204, rough=0.4)}" fill="{p["far"][1]}"/>'
+    s += f'<rect x="0" y="1060" width="{W}" height="90" fill="{p["haze"]}" opacity="0.35" filter="url(#b20)"/>'
+    # the plain to the horizon, Shirin's palace far away with a few palms
+    s += f'<rect x="0" y="1140" width="{W}" height="{HH - 1140}" fill="url(#hpl)"/>'
+    px, py = PALACE_FAR
+    s += (f'<rect x="{px - 70}" y="{py - 40}" width="140" height="40" fill="{p["palace"][0]}" stroke="{p["palace"][1]}" stroke-width="2"/>'
+          f'<rect x="{px - 70}" y="{py - 52}" width="22" height="52" fill="{p["palace"][0]}" stroke="{p["palace"][1]}" stroke-width="2"/>'
+          f'<path d="M {px + 10} {py - 40} Q {px + 30} {py - 76}, {px + 50} {py - 40} Z" fill="#2f8a96"/>'
+          + "".join(f'<rect x="{px - 64 + 12 * k}" y="{py - 46}" width="7" height="7" fill="{p["palace"][0]}" stroke="{p["palace"][1]}" stroke-width="1"/>' for k in range(11))
+          + f'<path d="M {px - 8} {py} L {px - 8} {py - 22} Q {px} {py - 32}, {px + 8} {py - 22} L {px + 8} {py} Z" fill="#5a3a22"/>')
+    for k, (qx, qh) in enumerate(((px - 110, 90), (px + 96, 80), (px + 130, 64))):
+        s += f'<g opacity="0.8">{palm(qx, py + 4, qh, col="#5a6a3a" if pal != "night" else "#1e2a34", lean=0.04 * (k - 1))}</g>'
+    # a dusty track from the foot of the hill towards the palace; stones and a few low tufts on the plain
+    s += (f'<path d="M 760 1620 C 820 1440, 900 1300, {px - 6} {py + 4} L {px + 4} {py + 4} C 940 1300, 900 1450, 880 1620 Z" fill="{p["haze"]}" opacity="0.2"/>')
+    for k in range(46):
+        x = r.uniform(0, W); y = r.uniform(1160, HH - 40); k2 = 0.3 + (y - 1140) / 900
+        s += f'<ellipse cx="{x:.0f}" cy="{y:.0f}" rx="{10 * k2:.1f}" ry="{3 * k2:.1f}" fill="{p["plain"][1]}" opacity="0.45"/>'
+    for k in range(16):
+        x = r.uniform(0, W); y = r.uniform(1500, HH - 80)
+        if abs(x - POOL[0]) < POOL[2] + 60 and abs(y - POOL[1]) < 140:
+            continue
+        s += boulder(x, y, r.uniform(8, 18) * (0.6 + (y - 1400) / 1400), seed=6280 + k, col=p["rock"][1], dark=p["rock"][2], lit=p["rock"][0])
+    s += grass_tufts(6205, 1200, HH - 60, 40, col=p["grass"], hi=p["rock"][0])
+    # a darker ridge behind the hill at the left
+    s += (f'<path d="M -20 560 L 40 520 L 90 540 L 150 500 L 230 530 L 300 560 L 380 600 L 470 680 L 540 760 L 560 900 L -20 900 Z" '
+          f'fill="url(#hback)" stroke="#2a1a12" stroke-width="3" opacity="0.95"/>')
+    # the hill: a face of ribs and crags lit from the right, strata, boulders and dry bushes; the pasture on its flat top
+    edge, base = HILL_EDGE, HILL_BASE
+    d = "M " + " L ".join(f"{x} {y}" for x, y in edge) + " " + " ".join(f"L {x} {y}" for x, y in base[::-1]) + " Z"
+    s += f'<path d="{d}" fill="url(#hrock)" stroke="#2a1a12" stroke-width="4"/>'
+    s += f'<clipPath id="hclip"><path d="{d}"/></clipPath>'
+    ribs = ""
+    x = -40
+    while x < 960:
+        w_ = r.uniform(46, 90)
+        ty = _interp(edge, x + w_ * 0.5) - 10
+        by = _interp(base, x + w_ * 0.5) + 10
+        lean = r.uniform(-14, 14)
+        ribs += (f'<path d="M {x:.0f} {by:.0f} L {x + lean:.0f} {ty + 30:.0f} L {x + w_ * 0.5 + lean:.0f} {ty:.0f} L {x + w_ * 0.5:.0f} {by:.0f} Z" '
+                 f'fill="{p["rock"][2]}" opacity="{r.uniform(0.18, 0.32):.2f}"/>'
+                 f'<path d="M {x + w_ * 0.5:.0f} {by:.0f} L {x + w_ * 0.5 + lean:.0f} {ty:.0f} L {x + w_ + lean:.0f} {ty + 26:.0f} L {x + w_:.0f} {by:.0f} Z" '
+                 f'fill="{p["rock"][0]}" opacity="{r.uniform(0.14, 0.28):.2f}"/>'
+                 f'<path d="M {x + w_ * 0.5:.0f} {by:.0f} L {x + w_ * 0.5 + lean:.0f} {ty:.0f}" stroke="#3a2418" stroke-width="2" opacity="0.35"/>')
+        x += w_
+    for k in range(13):                                                           # strata
+        y0 = 680 + k * 60 + r.uniform(-10, 10)
+        pts = []
+        xx = -20
+        while xx < 980:
+            pts.append((xx, y0 + 0.05 * xx + r.uniform(-6, 6)))
+            xx += r.uniform(60, 120)
+        ribs += '<path d="M ' + " L ".join(f"{a:.0f} {b:.0f}" for a, b in pts) + f'" stroke="{p["rock"][2]}" stroke-width="{r.uniform(2.5, 4.5):.1f}" fill="none" opacity="0.4"/>'
+    for k in range(9):                                                            # crags with a lit top
+        cx = r.uniform(40, 820); cy = r.uniform(720, 1380)
+        if cx > _interp(edge, cx) * 0 + max(xx for xx, yy in edge if yy <= cy) - 70 if any(yy <= cy for xx, yy in edge) else True:
+            continue
+        w_, h_ = r.uniform(60, 120), r.uniform(40, 80)
+        ribs += (f'<path d="M {cx - w_ / 2:.0f} {cy:.0f} L {cx - w_ * 0.3:.0f} {cy - h_:.0f} L {cx + w_ * 0.2:.0f} {cy - h_ * 1.1:.0f} L {cx + w_ / 2:.0f} {cy - h_ * 0.4:.0f} '
+                 f'L {cx + w_ / 2:.0f} {cy:.0f} Z" fill="{p["rock"][1]}" stroke="#2a1a12" stroke-width="3"/>'
+                 f'<path d="M {cx - w_ * 0.3:.0f} {cy - h_:.0f} L {cx + w_ * 0.2:.0f} {cy - h_ * 1.1:.0f} L {cx + w_ / 2:.0f} {cy - h_ * 0.4:.0f} L {cx + w_ * 0.1:.0f} {cy - h_ * 0.5:.0f} Z" '
+                 f'fill="{p["rock"][0]}" opacity="0.8"/>')
+    s += f'<g clip-path="url(#hclip)">{ribs}</g>'
+    s += '<path d="M ' + " L ".join(f"{x + 5} {y + 3}" for x, y in edge[2:]) + f'" stroke="{p["rock"][0]}" stroke-width="10" fill="none" opacity="0.7"/>'
+    for k in range(22):
+        x = r.uniform(20, 820); y = r.uniform(700, 1440)
+        if any(abs(x - cx) < 70 and abs(y - cy) < 70 for cx, cy in CHANNEL):
+            continue
+        xe = max(xx for xx, yy in edge if yy <= y) if any(yy <= y for xx, yy in edge) else 0
+        if x < xe - 50:
+            s += boulder(x, y, r.uniform(14, 34), seed=6210 + k, col=p["rock"][1], dark=p["rock"][2], lit=p["rock"][0])
+    for k in range(12):
+        x = r.uniform(30, 700); y = r.uniform(720, 1420)
+        if any(abs(x - cx) < 60 and abs(y - cy) < 60 for cx, cy in CHANNEL):
+            continue
+        xe = max(xx for xx, yy in edge if yy <= y) if any(yy <= y for xx, yy in edge) else 0
+        if x < xe - 40:
+            s += "".join(f'<path d="M {x:.0f} {y:.0f} l {r.uniform(-22, 22):.0f} {r.uniform(-26, -12):.0f}" stroke="#5a4a2a" stroke-width="2.5"/>' for _ in range(6))
+            s += f'<ellipse cx="{x:.0f}" cy="{y - 10:.0f}" rx="22" ry="12" fill="{p["grass"]}" opacity="0.8"/>'
+    s += (f'<path d="M -20 600 L 60 588 L 200 598 L 330 612 L 360 632 C 260 650, 120 648, -20 646 Z" fill="{p["grass"]}" stroke="#3a3a1a" stroke-width="2"/>'
+          f'<path d="M -20 604 L 60 592 L 200 602 L 330 616" stroke="{p["haze"]}" stroke-width="4" fill="none" opacity="0.6"/>')
+    for k, (x, y) in enumerate(((30, 600), (70, 606), (100, 596), (300, 612), (330, 618))):
+        s += (f'<ellipse cx="{x}" cy="{y}" rx="14" ry="9" fill="#f4efe2" stroke="#3a3020" stroke-width="2"/>'
+              f'<ellipse cx="{x + (10 if k % 2 else -10)}" cy="{y - 4}" rx="5" ry="4" fill="#2a2420"/>')
+    s += f'<rect x="0" y="1450" width="{W}" height="40" fill="#000" opacity="0.15" filter="url(#b12)"/>'
+    return svg_render(s, W, HH)
+
+
+CH_GROOVE = [(-80, 300), (180, 400), (440, 500), (680, 610), (880, 760), (1160, 960)]   # channel_close(): the groove's middle line
+CH_W = 200                   # channel_close(): the groove's width (its stone lips are wider)
+
+
+def channel_close(pal="day"):
+    """close on the cut channel (CH_GROOVE, CH_W): a rock face of lit and shaded facets around a smooth groove with chisel marks,
+    running down from the upper left to the right; the milk is drawn by the scenes"""
+    p = HILLPAL[pal]
+    r = random.Random(6300)
+    s = "<defs>" + FILTERS + lg("ccr", [(0, p["rock"][0], 1), (1, p["rock"][1], 1)]) + "</defs>"
+    s += f'<rect width="{W}" height="{H}" fill="url(#ccr)"/>'
+    for k in range(90):                                                           # facets
+        cx, cy = r.uniform(-60, W + 60), r.uniform(-60, H + 60)
+        w_, h_ = r.uniform(90, 220), r.uniform(60, 160)
+        a = r.uniform(-0.4, 0.4)
+        pts = [(cx + math.cos(a + j * 2 * math.pi / 5) * w_ * r.uniform(0.6, 1.0), cy + math.sin(a + j * 2 * math.pi / 5) * h_ * r.uniform(0.6, 1.0)) for j in range(5)]
+        col = r.choice((p["rock"][0], p["rock"][1], p["rock"][2]))
+        s += '<path d="M ' + " L ".join(f"{x:.0f} {y:.0f}" for x, y in pts) + f' Z" fill="{col}" opacity="{r.uniform(0.25, 0.5):.2f}" stroke="#3a2418" stroke-width="2" stroke-opacity="0.25"/>'
+    for k in range(20):
+        y = r.uniform(0, H); x = r.uniform(-100, W)
+        s += f'<path d="M {x:.0f} {y:.0f} q {r.uniform(80, 200):.0f} {r.uniform(-20, 30):.0f} {r.uniform(200, 420):.0f} {r.uniform(20, 70):.0f}" stroke="{p["rock"][2]}" stroke-width="{r.uniform(2, 5):.1f}" fill="none" opacity="0.4"/>'
+    g = CH_GROOVE
+    path = "M " + " L ".join(f"{x} {y}" for x, y in g)
+    s += (f'<path d="{path}" stroke="#2a1a12" stroke-width="{CH_W + 70}" fill="none" stroke-linejoin="round" stroke-linecap="round"/>'
+          f'<path d="{path}" stroke="#d6bf98" stroke-width="{CH_W + 56}" fill="none" stroke-linejoin="round"/>'
+          f'<path d="{path}" stroke="#f0e0c0" stroke-width="10" fill="none" stroke-linejoin="round" transform="translate(0,{-(CH_W + 40) // 2})" opacity="0.8"/>'
+          f'<path d="{path}" stroke="#3a2418" stroke-width="{CH_W + 6}" fill="none" stroke-linejoin="round" transform="translate(0,6)"/>'
+          f'<path d="{path}" stroke="#8a6a48" stroke-width="{CH_W}" fill="none" stroke-linejoin="round" transform="translate(0,8)"/>'
+          f'<path d="{path}" stroke="#6e5238" stroke-width="{CH_W - 60}" fill="none" stroke-linejoin="round" transform="translate(0,20)"/>')
+    for k in range(80):                                                           # chisel marks on the lips
+        u = r.uniform(0, 1); i = min(len(g) - 2, int(u * (len(g) - 1))); f = u * (len(g) - 1) - i
+        x = g[i][0] + (g[i + 1][0] - g[i][0]) * f; y = g[i][1] + (g[i + 1][1] - g[i][1]) * f
+        side = r.choice((-1, 1))
+        s += f'<path d="M {x:.0f} {y + side * (CH_W / 2 + 14):.0f} l {r.uniform(12, 26):.0f} {r.uniform(-5, 5):.0f}" stroke="#7a5e40" stroke-width="3.5" opacity="0.7"/>'
+    for k in range(16):
+        x = r.uniform(0, W); y = r.uniform(0, H)
+        gy = _interp(g, x)
+        if abs(y - gy) < CH_W:
+            continue
+        s += boulder(x, y, r.uniform(12, 34), seed=6310 + k, col=p["rock"][1], dark=p["rock"][2], lit=p["rock"][0])
+    return svg_render(s)
+
+
+def paving_close():
+    """close on the warm flagstones at the edge of the pool, seen from above at a slant (for the earrings laid at Shirin's feet)"""
+    r = random.Random(6400)
+    s = "<defs>" + FILTERS + lg("pvc", [(0, "#c8aa80", 1), (1, "#a88a60", 1)]) + "</defs>"
+    s += f'<rect width="{W}" height="{H}" fill="url(#pvc)"/>'
+    y = -40
+    k = 0
+    while y < H:
+        h = 230 + 30 * math.sin(k)
+        off = r.uniform(-120, 120)
+        x = -200 + off
+        while x < W + 200:
+            w_ = r.uniform(260, 380)
+            col = r.choice(("#d8bc90", "#ccb084", "#dcc49a", "#c4a478"))
+            s += (f'<path d="M {x + 8:.0f} {y + 8:.0f} L {x + w_ - 8:.0f} {y + 6:.0f} L {x + w_ - 6:.0f} {y + h - 8:.0f} L {x + 6:.0f} {y + h - 6:.0f} Z" fill="{col}" stroke="#6a5438" stroke-width="5"/>'
+                  f'<path d="M {x + 14:.0f} {y + 14:.0f} L {x + w_ - 16:.0f} {y + 12:.0f}" stroke="#f0dcb4" stroke-width="5" opacity="0.6"/>')
+            for j in range(5):
+                cx, cy = x + r.uniform(30, w_ - 30), y + r.uniform(30, h - 30)
+                s += f'<circle cx="{cx:.0f}" cy="{cy:.0f}" r="{r.uniform(2, 5):.1f}" fill="#8a7050" opacity="0.4"/>'
+            x += w_
+        y += h; k += 1
+    s += f'<rect width="{W}" height="{H}" fill="#fff4d8" opacity="0.08"/>'
+    return svg_render(s)
+
+
+PLATEAU_GROUND = 1120        # plateau(): the pasture from here; people stand at feet y 1250-1500 (faces at y 600-850 at scale ~0.55)
+PLATEAU_EDGE = 880           # plateau(): the right of the pasture falls away (x > PLATEAU_EDGE) to the plain far below
+
+
+def plateau(pal="day"):
+    """the flat pasture on top of the hill (above channel_hills): the sky, far mountains low on the horizon, the plain and Shirin's palace
+    far below at the right beyond the edge of the pasture (PLATEAU_EDGE), sheep, stones and tufts; the channel's head basin is drawn by the
+    scenes. pal day / dusk"""
+    p = HILLPAL[pal]
+    r = random.Random(6500)
+    hz = 1040
+    s = ("<defs>" + FILTERS + lg("psky", [(o * 0.62, c, a) for o, c, a in p["sky"]] + [(1, p["haze"], 1)])
+         + lg("pgr", [(0, p["grass"], 1), (1, "#5a6a2a" if pal == "day" else "#3a3a2a", 1)])
+         + rg("psun", p["sun"][0], 760 if pal == "dusk" else p["sun"][1], 560, [(0, p["sun"][2], 0.9), (0.25, p["sun"][2], 0.35), (1, p["sun"][2], 0)]) + "</defs>")
+    s += f'<rect width="{W}" height="{H}" fill="url(#psky)"/>'
+    s += f'<rect width="{W}" height="{H}" fill="url(#psun)"/>'
+    sx, sy = p["sun"][0], (760 if pal == "dusk" else p["sun"][1])
+    s += f'<circle cx="{sx}" cy="{sy}" r="58" fill="{p["sun"][2]}"/>'
+    s += clouds(W, 6501, [380, 520, 690], p["haze"], "#ffffff", op=0.5)
+    s += f'<path d="{ridge(W, hz - 20, 130, 6502, rough=0.5)}" fill="{p["far"][0]}"/>'
+    s += f'<path d="{ridge(W, hz + 20, 60, 6503, rough=0.4)}" fill="{p["far"][1]}"/>'
+    s += f'<rect x="0" y="{hz - 30}" width="{W}" height="80" fill="{p["haze"]}" opacity="0.4" filter="url(#b20)"/>'
+    # the plain far below at the right, the palace tiny
+    s += f'<rect x="{PLATEAU_EDGE - 60}" y="{hz + 40}" width="{W}" height="400" fill="{p["plain"][0]}"/>'
+    s += (f'<rect x="980" y="{hz + 74}" width="56" height="18" fill="{p["palace"][0]}" stroke="{p["palace"][1]}" stroke-width="1.5"/>'
+          f'<path d="M 1010 {hz + 74} Q 1018 {hz + 60}, 1026 {hz + 74} Z" fill="#2f8a96"/>')
+    # the pasture: a gentle rise with a rocky edge falling away at the right
+    edge = f"M -20 {PLATEAU_GROUND} C 300 {PLATEAU_GROUND - 40}, 700 {PLATEAU_GROUND - 30}, {PLATEAU_EDGE} {PLATEAU_GROUND + 10} L {PLATEAU_EDGE + 60} {PLATEAU_GROUND + 90} L {PLATEAU_EDGE + 140} {PLATEAU_GROUND + 260} L {W + 20} {PLATEAU_GROUND + 420} L {W + 20} {H} L -20 {H} Z"
+    s += f'<path d="{edge}" fill="url(#pgr)" stroke="#2a2a12" stroke-width="3"/>'
+    s += (f'<path d="M {PLATEAU_EDGE} {PLATEAU_GROUND + 10} L {PLATEAU_EDGE + 60} {PLATEAU_GROUND + 90} L {PLATEAU_EDGE + 140} {PLATEAU_GROUND + 260} L {W + 20} {PLATEAU_GROUND + 420} '
+          f'L {W + 20} {PLATEAU_GROUND + 520} L {PLATEAU_EDGE + 80} {PLATEAU_GROUND + 300} Z" fill="{p["rock"][1]}" stroke="#2a1a12" stroke-width="3"/>')
+    for k in range(60):
+        x = r.uniform(-20, PLATEAU_EDGE + 40); y = r.uniform(PLATEAU_GROUND + 10, H)
+        sc = 0.5 + (y - PLATEAU_GROUND) / 700
+        s += f'<ellipse cx="{x:.0f}" cy="{y:.0f}" rx="{14 * sc:.1f}" ry="{4 * sc:.1f}" fill="#3a4a1a" opacity="0.3"/>'
+    s += grass_tufts(6504, PLATEAU_GROUND + 20, H - 40, 120, col="#4a5a22" if pal == "day" else "#3a3a24", hi=p["grass"])
+    for k in range(8):
+        x = r.uniform(0, W); y = r.uniform(PLATEAU_GROUND + 120, H - 100)
+        s += boulder(x, y, r.uniform(16, 40) * (0.6 + (y - PLATEAU_GROUND) / 900), seed=6510 + k, col=p["rock"][1], dark=p["rock"][2], lit=p["rock"][0])
+    for k, (x, y, sc_) in enumerate(((90, 1150, 0.7), (180, 1162, 0.75), (300, 1140, 0.6), (760, 1150, 0.65), (60, 1230, 0.9))):
+        s += (f'<g transform="translate({x},{y}) scale({sc_})"><ellipse cx="0" cy="0" rx="34" ry="22" fill="#f4efe2" stroke="#3a3020" stroke-width="3"/>'
+              f'<ellipse cx="{(-30 if k % 2 else 30)}" cy="-8" rx="12" ry="10" fill="#2a2420"/>'
+              f'<path d="M -16 18 L -16 34 M 14 18 L 14 34" stroke="#2a2420" stroke-width="5"/></g>')
+    return svg_render(s)
