@@ -1,0 +1,278 @@
+{
+ "episode": 13,
+ "part": 25,
+ "title_en": "Night in the Enemy Camp",
+ "title_fa": "شبی در اردوی دشمن",
+ "next_label": "NEXT PART",
+ "next_en": "Zhendeh Razm",
+ "next_fa": "ژنده‌رزم",
+ "handle": "@english_dya",
+ "scenes": [
+  {
+   "id": "S01",
+   "lines": [
+    {
+     "role": "ZHENDEH",
+     "en": "If Rostam is in that army... I will know him.",
+     "fa": "اگر رستم در آن سپاه باشد... او را می‌شناسم.",
+     "pause": 0.3
+    },
+    {
+     "role": "SOHRAB",
+     "en": "Then tomorrow, Uncle... you will show me my father.",
+     "fa": "پس فردا، دایی... پدرم را به من نشان می‌دهی.",
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "id": "TITLE",
+   "card": "title",
+   "dur": 4.0,
+   "lines": []
+  },
+  {
+   "id": "S02",
+   "lines": [
+    {
+     "role": "NARRATOR",
+     "en": "At sunset, Sohrab had watched the army of Iran from the fortress wall.",
+     "fa": "هنگام غروب، سهراب از بالای باروی دژ سپاه ایران را تماشا کرده بود.",
+     "pause": 0.4
+    },
+    {
+     "role": "HOOMAN",
+     "en": "So many spears, Sohrab... Their army covers the whole plain.",
+     "fa": "این‌همه نیزه، سهراب... سپاهشان همه‌ی دشت را پوشانده.",
+     "pause": 0.4
+    },
+    {
+     "role": "SOHRAB",
+     "en": "I see many spears, Hooman... but not one man who can stand against my mace.",
+     "fa": "نیزه بسیار می‌بینم، هومان... اما یک مرد نمی‌بینم که تاب گرز مرا داشته باشد.",
+     "pause": 0.4
+    },
+    {
+     "role": "SOHRAB",
+     "en": "Bring the wine! Tonight, we feast.",
+     "fa": "می بیاورید! امشب بزم است.",
+     "pause": 0.6
+    }
+   ]
+  },
+  {
+   "id": "S03",
+   "lines": [
+    {
+     "role": "NARRATOR",
+     "en": "That night, Rostam went to King Kavus in his tent.",
+     "fa": "آن شب، رستم به سراپرده‌ی کاووس شاه رفت.",
+     "pause": 0.4
+    },
+    {
+     "role": "ROSTAM",
+     "en": "My king, let me go to the enemy's camp tonight... alone, and without my armor.",
+     "fa": "شهریارا، بگذار امشب به اردوی دشمن بروم... تنها، و بی‌زره.",
+     "pause": 0.4
+    },
+    {
+     "role": "KAVUS",
+     "en": "Alone? Into the camp of the Turks?",
+     "fa": "تنها؟ به اردوی ترکان؟",
+     "pause": 0.4
+    },
+    {
+     "role": "ROSTAM",
+     "en": "I must see this young hero with my own eyes.",
+     "fa": "باید این پهلوان جوان را با چشم خودم ببینم.",
+     "pause": 0.4
+    },
+    {
+     "role": "KAVUS",
+     "en": "This is a task for you, Rostam. Go... and may God protect you.",
+     "fa": "این کار، کارِ توست، رستم. برو... خدا نگهدارت باشد.",
+     "pause": 0.6
+    }
+   ]
+  },
+  {
+   "id": "S04",
+   "lines": [
+    {
+     "role": "NARRATOR",
+     "en": "He took off his helmet and his tiger skin...",
+     "fa": "کلاهخود و ببر بیانش را از تن درآورد...",
+     "pause": 0.2
+    },
+    {
+     "role": "NARRATOR",
+     "en": "...and put on the clothes of a Turk.",
+     "fa": "...و جامه‌ی ترکان پوشید.",
+     "pause": 0.5
+    },
+    {
+     "role": "ROSTAM",
+     "en": "Tonight, no one will know Rostam.",
+     "fa": "امشب هیچ‌کس رستم را نخواهد شناخت.",
+     "pause": 0.8
+    }
+   ]
+  },
+  {
+   "id": "S05",
+   "lines": [
+    {
+     "role": "NARRATOR",
+     "en": "Alone, in the dark, he crossed the field between the two armies.",
+     "fa": "تنها، در تاریکی، از دشتِ میان دو سپاه گذشت.",
+     "pause": 0.4
+    },
+    {
+     "role": "NARRATOR",
+     "en": "Turanian guards sat by their fires.",
+     "fa": "نگهبانان تورانی کنار آتش‌هایشان نشسته بودند.",
+     "pause": 0.4
+    },
+    {
+     "role": "GUARD",
+     "en": "They say the king of Iran has brought his whole army.",
+     "fa": "می‌گویند شاه ایران همه‌ی سپاهش را آورده.",
+     "pause": 0.3
+    },
+    {
+     "role": "RIDER",
+     "en": "Let them come. Tomorrow, Sohrab will scatter them like dust.",
+     "fa": "بگذار بیایند. فردا سهراب مثل گرد و خاک پراکنده‌شان می‌کند.",
+     "pause": 0.4
+    },
+    {
+     "role": "NARRATOR",
+     "en": "In his disguise, no one looked twice at one more Turk in the night.",
+     "fa": "در آن جامه‌ی مبدل، کسی به یک ترکِ دیگر در دل شب نگاهِ دوباره نکرد.",
+     "pause": 0.5
+    }
+   ]
+  },
+  {
+   "id": "S06",
+   "lines": [
+    {
+     "role": "NARRATOR",
+     "en": "In the White Fortress, Sohrab was holding a feast.",
+     "fa": "در دژ سپید، سهراب بزم آراسته بود.",
+     "pause": 0.3
+    },
+    {
+     "role": "NARRATOR",
+     "en": "Its gate still lay broken, where Sohrab's mace had smashed it.",
+     "fa": "دروازه‌اش هنوز شکسته بود، همان‌جا که گرز سهراب خردش کرده بود.",
+     "pause": 0.5
+    }
+   ]
+  },
+  {
+   "id": "S07",
+   "lines": [
+    {
+     "role": "NARRATOR",
+     "en": "Rostam slipped inside and hid in the shadows.",
+     "fa": "رستم آهسته به درون رفت و در سایه‌ها پنهان شد.",
+     "pause": 0.4
+    },
+    {
+     "role": "HOOMAN",
+     "en": "To Sohrab! May his sword never grow tired!",
+     "fa": "به سلامتیِ سهراب! شمشیرش هرگز خسته مباد!",
+     "pause": 0.4
+    },
+    {
+     "role": "SOHRAB",
+     "en": "Drink, my friends! Tomorrow we will meet the heroes of Iran.",
+     "fa": "بنوشید، دوستان! فردا با پهلوانان ایران روبه‌رو می‌شویم.",
+     "pause": 0.5
+    }
+   ]
+  },
+  {
+   "id": "S08",
+   "lines": [
+    {
+     "role": "ROSTAM",
+     "en": "So that is the young Turk...",
+     "fa": "پس این است آن جوان ترک...",
+     "pause": 0.4
+    },
+    {
+     "role": "ROSTAM",
+     "en": "Look at those shoulders, those arms... He is only a boy, and he is as tall as a cypress.",
+     "fa": "آن شانه‌ها را ببین، آن بازوها را... هنوز پسری بیش نیست، و بالایش چون سرو است.",
+     "pause": 0.4
+    },
+    {
+     "role": "ROSTAM",
+     "en": "It is as if Sam himself has come back to life.",
+     "fa": "گویی خودِ سام دوباره زنده شده است.",
+     "pause": 0.6
+    }
+   ]
+  },
+  {
+   "id": "S09",
+   "lines": [
+    {
+     "role": "NARRATOR",
+     "en": "Beside Sohrab sat Zhendeh Razm, his mother's brother.",
+     "fa": "کنار سهراب، ژنده‌رزم نشسته بود؛ برادرِ مادرش.",
+     "pause": 0.4
+    },
+    {
+     "role": "NARRATOR",
+     "en": "Tahmineh had sent him with her son for one reason.",
+     "fa": "تهمینه او را تنها به یک دلیل همراه پسرش کرده بود.",
+     "pause": 0.3
+    },
+    {
+     "role": "NARRATOR",
+     "en": "He had seen Rostam once, at the feast in Samangan.",
+     "fa": "او یک بار رستم را در بزم سمنگان دیده بود.",
+     "pause": 0.4
+    },
+    {
+     "role": "ZHENDEH",
+     "en": "If Rostam is in that army... I will know him.",
+     "fa": "اگر رستم در آن سپاه باشد... او را می‌شناسم.",
+     "pause": 0.3
+    },
+    {
+     "role": "SOHRAB",
+     "en": "Then tomorrow, Uncle... you will show me my father.",
+     "fa": "پس فردا، دایی... پدرم را به من نشان می‌دهی.",
+     "pause": 0.6
+    }
+   ]
+  },
+  {
+   "id": "S10",
+   "lines": [
+    {
+     "role": "NARRATOR",
+     "en": "Zhendeh Razm rose from the feast and stepped out into the dark...",
+     "fa": "ژنده‌رزم از بزم برخاست و به دل تاریکی رفت...",
+     "pause": 0.3
+    },
+    {
+     "role": "NARRATOR",
+     "en": "...just where Rostam was hiding.",
+     "fa": "...درست همان‌جا که رستم پنهان شده بود.",
+     "pause": 1.6
+    }
+   ]
+  },
+  {
+   "id": "END",
+   "card": "end",
+   "dur": 6.0,
+   "lines": []
+  }
+ ]
+}

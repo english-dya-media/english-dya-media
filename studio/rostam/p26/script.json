@@ -1,0 +1,280 @@
+{
+ "episode": 13,
+ "part": 26,
+ "title_en": "Zhendeh Razm",
+ "title_fa": "ژنده‌رزم",
+ "next_label": "NEXT PART",
+ "next_en": "The Tents",
+ "next_fa": "سراپرده‌ها",
+ "handle": "@english_dya",
+ "scenes": [
+  {
+   "id": "S01",
+   "lines": [
+    {
+     "role": "ZHENDEH",
+     "en": "Who are you? I have never seen your face...",
+     "fa": "تو کیستی؟ هرگز چهره‌ات را ندیده‌ام...",
+     "pause": 0.3
+    },
+    {
+     "role": "ZHENDEH",
+     "en": "Step into the light!",
+     "fa": "به روشنایی بیا!",
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "id": "TITLE",
+   "card": "title",
+   "dur": 4.0,
+   "lines": []
+  },
+  {
+   "id": "S02",
+   "lines": [
+    {
+     "role": "NARRATOR",
+     "en": "Rostam had come alone, in the clothes of a Turk, to see the young hero Sohrab.",
+     "fa": "رستم تنها و در جامه‌ی ترکان آمده بود تا سهرابِ جوان را ببیند.",
+     "pause": 0.4
+    },
+    {
+     "role": "NARRATOR",
+     "en": "But Sohrab's uncle, Zhendeh Razm, had stepped out of the feast...",
+     "fa": "اما دایی سهراب، ژنده‌رزم، از بزم بیرون آمده بود...",
+     "pause": 0.2
+    },
+    {
+     "role": "NARRATOR",
+     "en": "...and seen him in the dark.",
+     "fa": "...و او را در تاریکی دید.",
+     "pause": 0.4
+    },
+    {
+     "role": "ZHENDEH",
+     "en": "You there! Why are you hiding out here?",
+     "fa": "آهای تو! چرا این‌جا پنهان شده‌ای؟",
+     "pause": 0.5
+    }
+   ]
+  },
+  {
+   "id": "S03",
+   "lines": [
+    {
+     "role": "ZHENDEH",
+     "en": "You are taller than any man in our army... Who are you?",
+     "fa": "تو از همه‌ی مردان سپاه ما بلندبالاتری... کیستی؟",
+     "pause": 0.4
+    },
+    {
+     "role": "ZHENDEH",
+     "en": "I have never seen your face... Step into the light!",
+     "fa": "هرگز چهره‌ات را ندیده‌ام... به روشنایی بیا!",
+     "pause": 0.3
+    },
+    {
+     "role": "NARRATOR",
+     "en": "Rostam did not answer. He struck him once, on the neck, with his fist.",
+     "fa": "رستم پاسخی نداد. تنها یک مشت بر گردنش زد.",
+     "pause": 0.4
+    },
+    {
+     "role": "NARRATOR",
+     "en": "One blow... and Zhendeh Razm fell, and never rose again.",
+     "fa": "یک ضربه... و ژنده‌رزم افتاد، و دیگر برنخاست.",
+     "pause": 0.4
+    },
+    {
+     "role": "NARRATOR",
+     "en": "Rostam did not know who he was. He only knew that no one must see his face.",
+     "fa": "رستم نمی‌دانست او کیست. فقط می‌دانست که هیچ‌کس نباید چهره‌اش را ببیند.",
+     "pause": 0.4
+    },
+    {
+     "role": "NARRATOR",
+     "en": "And he vanished into the night.",
+     "fa": "و در دل شب ناپدید شد.",
+     "pause": 0.5
+    }
+   ]
+  },
+  {
+   "id": "S04",
+   "lines": [
+    {
+     "role": "SOHRAB",
+     "en": "Where is my uncle? He has been gone too long.",
+     "fa": "دایی‌ام کجاست؟ خیلی وقت است که رفته.",
+     "pause": 0.4
+    },
+    {
+     "role": "HOOMAN",
+     "en": "Perhaps he went to check the guards, my lord.",
+     "fa": "شاید رفته به نگهبانان سری بزند، سرورم.",
+     "pause": 0.4
+    },
+    {
+     "role": "SOHRAB",
+     "en": "Go and find him.",
+     "fa": "بروید پیدایش کنید.",
+     "pause": 0.6
+    },
+    {
+     "role": "RIDER",
+     "en": "My lord! Zhendeh Razm... he is lying dead by the gate!",
+     "fa": "سرورم! ژنده‌رزم... کنار دروازه بی‌جان افتاده!",
+     "pause": 0.5
+    }
+   ]
+  },
+  {
+   "id": "S05",
+   "lines": [
+    {
+     "role": "NARRATOR",
+     "en": "Sohrab ran out with torches and found his uncle on the ground.",
+     "fa": "سهراب با مشعل‌ها بیرون دوید و دایی‌اش را بر خاک یافت.",
+     "pause": 0.4
+    },
+    {
+     "role": "SOHRAB",
+     "en": "Uncle! Who has done this to you?",
+     "fa": "دایی! چه کسی با تو چنین کرد؟",
+     "pause": 0.4
+    },
+    {
+     "role": "HOOMAN",
+     "en": "Only one blow, my lord... and not a single wound.",
+     "fa": "تنها یک ضربه، سرورم... و هیچ زخمی نیست.",
+     "pause": 0.4
+    },
+    {
+     "role": "SOHRAB",
+     "en": "A wolf came into our camp tonight, while we were feasting.",
+     "fa": "امشب، وقتی سرگرم بزم بودیم، گرگی به اردوی ما آمد.",
+     "pause": 0.4
+    },
+    {
+     "role": "SOHRAB",
+     "en": "Tomorrow, I will find him... and I will have my revenge.",
+     "fa": "فردا پیدایش می‌کنم... و انتقامم را می‌گیرم.",
+     "pause": 0.6
+    }
+   ]
+  },
+  {
+   "id": "S06",
+   "lines": [
+    {
+     "role": "NARRATOR",
+     "en": "In the Iranian camp, Giv was keeping watch.",
+     "fa": "در اردوی ایرانیان، گیو پاس می‌داد.",
+     "pause": 0.4
+    },
+    {
+     "role": "GIV",
+     "en": "Halt! Who goes there?",
+     "fa": "ایست! کیستی؟",
+     "pause": 0.4
+    },
+    {
+     "role": "ROSTAM",
+     "en": "Put down your sword, Giv. It is me.",
+     "fa": "شمشیرت را پایین بیاور، گیو. منم.",
+     "pause": 0.4
+    },
+    {
+     "role": "GIV",
+     "en": "Rostam! In the clothes of a Turk? Where have you been?",
+     "fa": "رستم! در جامه‌ی ترکان؟ کجا بودی؟",
+     "pause": 0.4
+    },
+    {
+     "role": "ROSTAM",
+     "en": "In the enemy's camp. Take me to the king.",
+     "fa": "در اردوی دشمن. مرا نزد شاه ببر.",
+     "pause": 0.6
+    }
+   ]
+  },
+  {
+   "id": "S07",
+   "lines": [
+    {
+     "role": "ROSTAM",
+     "en": "My king, I have seen the young Turk.",
+     "fa": "شهریارا، آن جوان ترک را دیدم.",
+     "pause": 0.4
+    },
+    {
+     "role": "ROSTAM",
+     "en": "No one has ever seen such a hero among the Turks. He is as tall as a cypress.",
+     "fa": "هرگز کسی چنین پهلوانی در میان ترکان ندیده است. بالایش چون سرو است.",
+     "pause": 0.4
+    },
+    {
+     "role": "ROSTAM",
+     "en": "You would say he is Sam, the great rider.",
+     "fa": "گویی سامِ سوار است.",
+     "pause": 0.4
+    },
+    {
+     "role": "ROSTAM",
+     "en": "One of his warriors found me in the dark. I struck him once... and he fell.",
+     "fa": "یکی از جنگاورانش در تاریکی مرا یافت. یک مشت زدم... و افتاد.",
+     "pause": 0.4
+    },
+    {
+     "role": "KAVUS",
+     "en": "Then tomorrow, Rostam... Iran will need all your strength.",
+     "fa": "پس فردا، رستم... ایران به همه‌ی نیروی تو نیاز دارد.",
+     "pause": 0.6
+    }
+   ]
+  },
+  {
+   "id": "S08",
+   "lines": [
+    {
+     "role": "NARRATOR",
+     "en": "Rostam did not know who that young hero was.",
+     "fa": "رستم نمی‌دانست آن پهلوان جوان کیست.",
+     "pause": 0.4
+    },
+    {
+     "role": "NARRATOR",
+     "en": "And he did not know that with one blow...",
+     "fa": "و نمی‌دانست که با یک ضربه...",
+     "pause": 0.2
+    },
+    {
+     "role": "NARRATOR",
+     "en": "...he had killed the only man who could show Sohrab his father.",
+     "fa": "...تنها کسی را کشته است که می‌توانست پدرِ سهراب را به او نشان دهد.",
+     "pause": 0.6
+    },
+    {
+     "role": "NARRATOR",
+     "en": "That night, Sohrab sat beside his uncle until dawn.",
+     "fa": "آن شب، سهراب تا سپیده‌دم کنار دایی‌اش نشست.",
+     "pause": 0.5
+    },
+    {
+     "role": "SOHRAB",
+     "en": "Uncle... who will show me my father now?",
+     "fa": "دایی... حالا چه کسی پدرم را به من نشان می‌دهد؟",
+     "pause": 1.6
+    }
+   ]
+  },
+  {
+   "id": "END",
+   "card": "end",
+   "dur": 6.0,
+   "lines": []
+  }
+ ]
+}

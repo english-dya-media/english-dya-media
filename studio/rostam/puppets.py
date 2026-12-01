@@ -432,6 +432,11 @@ def prop(c, kind, W, a2, P, t):
         fillp(c, spath([(hx - 26, hy - 6), (hx - 10, hy - 18), (hx + 12, hy - 18), (hx + 30, hy - 26, 0),
                         (hx + 40, hy - 30, 0), (hx + 30, hy - 14), (hx + 14, hy - 2), (hx - 18, hy + 2)]))
         anchor(c, "flame", hx + 40, hy - 40)
+    elif kind == "torch":
+        # a hand torch: a short pole with a wrapped head; the flame (drawn by the scene) sits at the "flame" anchor
+        fillp(c, ppath([(hx - 5, hy + 70), (hx + 5, hy + 70), (hx + 6, hy - 110), (hx - 6, hy - 110)]))
+        fillp(c, spath([(hx - 12, hy - 104, 0), (hx - 15, hy - 126), (hx, hy - 140, 0), (hx + 15, hy - 126), (hx + 12, hy - 104, 0)]))
+        anchor(c, "flame", hx, hy - 138)
     elif kind == "candle":
         fillp(c, ppath([(hx - 7, hy - 4), (hx + 7, hy - 4), (hx + 7, hy - 46), (hx - 7, hy - 46)]))
         fillp(c, spath([(hx - 18, hy - 2), (hx + 18, hy - 2), (hx + 14, hy + 6), (hx - 14, hy + 6)]))
