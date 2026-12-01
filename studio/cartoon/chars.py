@@ -733,6 +733,13 @@ def prop(c, name, x, y, ang, t, S=None):
         return (g + f'<path d="M 0 -150 L 0 760" stroke="#5a3a1c" stroke-width="{c.sw(12)}" stroke-linecap="round"/>'
                 f'<path d="M 0 -150 C 0 -214, 64 -226, 76 -172" stroke="#5a3a1c" stroke-width="{c.sw(12)}" fill="none" stroke-linecap="round"/>'
                 f'<path d="M 0 -150 L 0 760" stroke="{OUT}" stroke-width="{c.sw(2)}" fill="none"/></g>')
+    if name == "polo":      # a polo stick (chogan) held at its grip: a long thin cane running from the fist (+y) to a flat crooked head bent
+                            # towards +x; turn it with the angle (Khosrow & Shirin part 4)
+        return (g + f'<path d="M 0 -50 L 0 1040" stroke="#8a5e2e" stroke-width="{c.sw(10)}" stroke-linecap="round"/>'
+                f'<path d="M 0 -50 L 0 1040" stroke="{OUT}" stroke-width="{c.sw(1.6)}" fill="none" opacity="0.55"/>'
+                f'<path d="M 0 1020 C 0 1080, 36 1104, 104 1094" stroke="{OUT}" stroke-width="{c.sw(24)}" fill="none" stroke-linecap="round"/>'
+                f'<path d="M 0 1020 C 0 1080, 36 1104, 104 1094" stroke="#6a4420" stroke-width="{c.sw(17)}" fill="none" stroke-linecap="round"/>'
+                f'<path d="M 0 -50 L 0 70" stroke="#c9a24a" stroke-width="{c.sw(15)}" stroke-linecap="round"/></g>')
     if name == "brush":
         return (g + f'<rect x="-34" y="-14" width="68" height="28" rx="10" fill="#7a5130" stroke="{OUT}" stroke-width="{c.sw(2.4)}"/>'
                 f'<path d="M -30 14 L 30 14 L 30 30 L -30 30 Z" fill="#c9b07a" stroke="{OUT}" stroke-width="{c.sw(2)}"/></g>')

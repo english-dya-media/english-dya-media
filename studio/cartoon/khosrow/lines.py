@@ -148,6 +148,52 @@ LINES = [
  ("p3s6h",3,6,"NARRATOR","So Khosrow rode back to Mada'in to be king… and once again, he missed Shirin.",
   "پس خسرو برای پادشاهی به مدائن برگشت… و باز هم، شیرین را ندید.",
   "So Khosro rode back to Madaa-een, to be king. And once again, he missed Sheereen."),
+ # ---- part 4 · The Rebel General (Nizami: Khosrow is crowned in Mada'in; the general Bahram Chubin rebels and the army goes over to him;
+ # Khosrow leaves the throne by night and goes to Armenia (the plain of Mughan); Shapur has brought Shirin home to Armenia; out hunting,
+ # Khosrow meets Shirin and her ladies riding; Mahin Banu welcomes him with feasts and warns Shirin not to give herself to him before
+ # marriage; days of hunting, feasts and polo, Shirin and her ladies playing too; Khosrow asks for her love; Shirin answers that a king
+ # whose throne is in Bahram's hands should not spend his days in feasting: win back your kingdom first, then come as a husband; hurt,
+ # Khosrow rides away to Rome to ask the emperor for an army). Hook: the polo game.
+ ("p4s3a",4,3,"NARRATOR","In Mada'in, Khosrow was crowned King of Iran.","در مدائن، خسرو تاج بر سر گذاشت و شاهِ ایران شد.",
+  "In Madaa-een, Khosro was crowned King of Iran."),
+ ("p4s3b",4,3,"NARRATOR","But the great general Bahram Chubin wanted the throne for himself.","اما سردارِ بزرگ، بهرامِ چوبین، تخت را برای خودش می‌خواست.",
+  "But the great general, Bahraam Choobeen, wanted the throne for himself."),
+ ("p4s3c",4,3,"BAHRAM","Khosrow is just a boy. The army is with me… and soon, the throne!","خسرو فقط یک پسربچه است. سپاه با من است… و به‌زودی، تخت هم!",
+  "Khosro is just a boy. The army is with me. And soon, the throne!"),
+ ("p4s3d",4,3,"COUNSELLOR","My king, Bahram is coming with a great army.","پادشاها، بهرام با سپاهی بزرگ می‌آید.",
+  "My king, Bahraam is coming, with a great army."),
+ ("p4s3e",4,3,"KHOSROW","And my soldiers are leaving me… I can't fight him. Not now.","و سربازانم مرا تنها می‌گذارند… نمی‌توانم با او بجنگم. نه حالا.",
+  "And my soldiers are leaving me. I can't fight him. Not now."),
+ ("p4s3f",4,3,"COUNSELLOR","Then go, my king. Stay alive… and come back.","پس برو، پادشاها. زنده بمان… و برگرد.",
+  "Then go, my king. Stay alive. And come back."),
+ ("p4s3g",4,3,"NARRATOR","That night, the young king rode away from Mada'in… to Armenia.","آن شب، شاهِ جوان از مدائن بیرون رفت… به سوی ارمنستان.",
+  "That night, the young king rode away from Madaa-een. To Armenia."),
+ ("p4s4a",4,4,"NARRATOR","Shapur had already taken Shirin home to Armenia.","شاپور پیش از آن، شیرین را به ارمنستان برگردانده بود.",
+  "Shaapoor had already taken Sheereen home, to Armenia."),
+ ("p4s4b",4,4,"NARRATOR","One morning, the king went hunting in the green hills…","یک روز صبح، شاه در تپه‌های سبز به شکار رفت…",None),
+ ("p4s4c",4,4,"KHOSROW","That black horse…! The girl from the spring!","آن اسبِ سیاه…! دخترِ کنارِ چشمه!",None),
+ ("p4s4d",4,4,"SHIRIN","The man in the painting…? Are you Khosrow?","مردِ توی نقاشی…؟ تو خسروی؟","The man in the painting? Are you Khosro?"),
+ ("p4s4e",4,4,"KHOSROW","I am. And you are Shirin… at last!","هستم. و تو شیرینی… بالاخره!","I am. And you are Sheereen. At last!"),
+ ("p4s4f",4,4,"NARRATOR","Mahin Banu welcomed the king with a great feast.","مهین‌بانو با جشنی بزرگ از شاه پذیرایی کرد.",
+  "Maheen Baanoo welcomed the king, with a great feast."),
+ ("p4s4g",4,4,"MAHIN_BANU","Be careful, my dear. If he loves you, he must marry you first.","مراقب باش، عزیزم. اگر دوستت دارد، اول باید با تو ازدواج کند.",
+  "Be careful, my dear. If he loves you, he must marry you first."),
+ ("p4s4h",4,4,"SHIRIN","Don't worry, Aunt. I won't forget.","نگران نباش، عمه‌جان. فراموش نمی‌کنم.",None),
+ ("p4s5a",4,5,"NARRATOR","There were hunts and feasts every day… and one day, a game of polo.","هر روز شکار بود و جشن… و یک روز، بازیِ چوگان.",
+  "There were hunts and feasts every day. And one day, a game of polo."),
+ ("p4s5b",4,5,"LADY_A","Go, my lady! Hit it!","برو، بانوی من! بزن!",None),
+ ("p4s5c",4,5,"KHOSROW","Who taught you to play like that?","چه کسی این‌طور بازی کردن را یادت داد؟",None),
+ ("p4s5d",4,5,"SHIRIN","Nobody! Now catch me, if you can!","هیچ‌کس! حالا اگر می‌توانی، به من برس!",None),
+ ("p4s6a",4,6,"KHOSROW","Shirin, I love you. Why do you keep me waiting?","شیرین، دوستت دارم. چرا مرا منتظر نگه می‌داری؟",
+  "Sheereen, I love you. Why do you keep me waiting?"),
+ ("p4s6b",4,6,"SHIRIN","I love you too. But you play polo… while Bahram sits on your throne!","من هم دوستت دارم. ولی تو چوگان بازی می‌کنی… و بهرام روی تختِ تو نشسته!",
+  "I love you too. But you play polo, while Bahraam sits on your throne!"),
+ ("p4s6c",4,6,"SHIRIN","Go and win back your throne. Then ask for my hand… and I'll be your wife.","برو و تختت را پس بگیر. بعد از من خواستگاری کن… و من همسرت می‌شوم.",
+  "Go, and win back your throne. Then ask for my hand. And I'll be your wife."),
+ ("p4s6d",4,6,"KHOSROW","Then I'll go to Rome. The emperor will give me an army!","پس به روم می‌روم. امپراتور به من سپاه می‌دهد!",None),
+ ("p4s6e",4,6,"NARRATOR","The next morning, Khosrow rode away to Rome…","صبحِ روزِ بعد، خسرو به سوی روم رفت…","The next morning, Khosro rode away, to Rome."),
+ ("p4s6f",4,6,"SHIRIN","Come back to me, Khosrow… as a king.","پیشم برگرد، خسرو… مثلِ یک پادشاه.","Come back to me, Khosro. As a king."),
+ ("p4s6g",4,6,"NARRATOR","But in Rome, he would meet another princess…","اما در روم، با شاهزاده‌خانمِ دیگری آشنا می‌شد…",None),
 ]
 # speaker -> (libritts speaker id, length_scale, semitone shift, volume). The narrator is the same in every series.
 # Pick ids that fit each role and differ from the other roles of the same part; "_W" roles are whispers.
@@ -166,6 +212,8 @@ VOICES = {
  # messenger)
  "COURTIER": (360, 1.08, 0, 1.0), "COUNSELLOR": (680, 1.12, -1, 1.0), "MAID": (650, 1.02, 0, 0.95), "MAHIN_BANU": (75, 1.12, -1, 1.0),
  "MESSENGER": (550, 1.02, 1, 1.0),
+ # part 4 (49 ≈ 98 Hz, deep and loud, one semitone down: the rebel general Bahram Chubin)
+ "BAHRAM": (49, 1.05, -1, 1.0),
 }
 # slower takes for learners (per-line length factors, see voices.py)
 SPEED = {lid: 1.2 for lid, part, *_ in LINES if part == 1}
@@ -182,3 +230,7 @@ SPEED.update({lid: 1.2 for lid, part, *_ in LINES if part == 3})
 SPEED.update({"p3s4d": 1.35, "p3s4e": 1.3, "p3s5c": 1.3, "p3s5e": 1.3, "p3s5h": 1.3, "p3s6b": 1.35, "p3s6g": 1.5, "p3s6e": 1.25, "p3s4g": 1.3,
               "p3s4f": 1.1, "p3s3b": 1.15})
 FX.update({"p3s6e": "volume=1.1"})
+# part 4: slower takes for learners
+SPEED.update({lid: 1.2 for lid, part, *_ in LINES if part == 4})
+SPEED.update({"p4s4c": 1.3, "p4s4d": 1.3, "p4s4e": 1.3, "p4s4h": 1.3, "p4s6a": 1.3, "p4s6f": 1.4, "p4s5b": 1.05, "p4s5d": 1.1, "p4s3c": 1.15,
+              "p4s6d": 1.15, "p4s5c": 1.35})

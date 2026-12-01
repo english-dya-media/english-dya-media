@@ -648,3 +648,81 @@ def spring_close():
         x = r.uniform(0, W); y = r.uniform(SPRING_EDGE - 40, SPRING_EDGE + 8)
         s += f'<circle cx="{x:.0f}" cy="{y:.0f}" r="4" fill="{["#f05a7a", "#f6d04a", "#ffffff", "#b07ae0"][k % 4]}" opacity="0.9"/>'
     return svg_render(s)
+
+
+# ------------------------------------------------------------------ part 4: the polo field in Armenia
+POLO_W, POLO_H = 3600, 2400     # polo(): a wide strip; crop a W x H window (x offset, top POLO_TOP) and move it for tracking shots
+POLO_TOP = 400                   # the usual crop top: the field's far edge (bg y 1180) lands at screen y ~780, riders at bg y 1450-1560
+POLO_SIDE = 1180                 # the far side line of the field (spectators stand behind it, at bg feet y ~1170)
+POLO_GOAL = ((2990, 1300, 210), (2950, 1420, 280))   # the goal's far and near posts: (x, foot y, height); the ball scores between them
+POLO_CANOPY = (1060, 1176)       # Mahin Banu's open canopy on the far side (centre x, floor y)
+
+
+def polo(pal="day"):
+    """the polo field below Ararat (POLO_W x POLO_H): the sky, far ranges and Ararat's two cones, green hills and poplars; on the far side
+    of the field Mahin Banu's open canopy (POLO_CANOPY), round pavilions and tall poles with sky-blue (Shirin's side) and crimson (Khosrow's
+    side) pennants; the mown field with stripes from POLO_SIDE down; two striped goal posts at the right (POLO_GOAL). Riders gallop at bg
+    y 1450-1600 (crop with top POLO_TOP so that they stay above the subtitles)."""
+    p = ARM[pal]
+    WW, HH = POLO_W, POLO_H
+    r = random.Random(5700)
+    s = "<defs>" + FILTERS + lg("psky", p["sky"]) + lg("pgr", [(0, "#94c25a", 1), (0.4, "#7cb24a", 1), (1, "#5a9238", 1)]) + "</defs>"
+    s += f'<rect width="{WW}" height="{HH}" fill="url(#psky)"/>'
+    s += clouds(WW, 5701, [420, 560, 700], col="#ffffff", hi="#fffaf0", op=0.45)
+    s += f'<path d="{ridge(WW, 1010, 170, 5702, n=90, rough=0.4)}" fill="{p["mts"][2]}" opacity="0.6"/>'
+    s += _ararat(p, 1250)
+    s += f'<rect x="0" y="960" width="{WW}" height="80" fill="#ffffff" opacity="0.18" filter="url(#b20)"/>'
+    s += f'<path d="{hill(WW, 1070, 80, 5703, n=34)}" fill="{p["hills"][0]}"/>'
+    for k in range(30):
+        x = r.uniform(0, WW)
+        s += poplar(x, 1100 + r.uniform(-8, 8), r.uniform(110, 170), col=p["hills"][1], dark=p["grass"][1])
+    s += f'<path d="{hill(WW, 1130, 46, 5704, n=40)}" fill="{p["hills"][1]}"/>'
+    # the field: mown stripes parallel to the side line, wider towards us
+    s += f'<rect x="0" y="{POLO_SIDE - 30}" width="{WW}" height="{HH - POLO_SIDE + 30}" fill="url(#pgr)"/>'
+    y, k = POLO_SIDE + 6, 0
+    while y < HH:
+        h = 18 + (y - POLO_SIDE) * 0.16
+        if k % 2:
+            s += f'<rect x="0" y="{y:.0f}" width="{WW}" height="{h:.0f}" fill="#ffffff" opacity="0.07"/>'
+        y += h; k += 1
+    # the far side: a low rail, pavilions, pennant poles, Mahin Banu's canopy
+    cloth, shade = "#f4efe2", "#c8c0ae"
+    for x, w, h, trim in ((300, 170, 190, "#3a7ac0"), (1680, 200, 220, "#c8402a"), (2330, 170, 190, "#3a7ac0"), (3380, 190, 210, "#c8402a")):
+        s += f'<ellipse cx="{x}" cy="{POLO_SIDE - 8}" rx="{w * 0.6:.0f}" ry="9" fill="#000" opacity="0.15"/>'
+        s += zbg._tent(x, POLO_SIDE - 12, w, h, cloth, shade, trim, door=True, pennant="#e0b040", sc=w / 220)
+    cx, fy = POLO_CANOPY
+    cw, ch = 360, 230
+    s += f'<rect x="{cx - cw / 2 - 20:.0f}" y="{fy - 14}" width="{cw + 40}" height="26" fill="#8a2a24" stroke="#4a1a14" stroke-width="2"/>'
+    s += f'<rect x="{cx - cw / 2 - 20:.0f}" y="{fy - 14}" width="{cw + 40}" height="6" fill="#e0b040" opacity="0.9"/>'
+    for px in (cx - cw / 2, cx - cw / 6, cx + cw / 6, cx + cw / 2):
+        s += f'<path d="M {px:.0f} {fy} L {px:.0f} {fy - ch}" stroke="#5a3a1c" stroke-width="7"/>'
+    s += (f'<path d="M {cx - cw / 2 - 30:.0f} {fy - ch + 6} L {cx:.0f} {fy - ch - 70} L {cx + cw / 2 + 30:.0f} {fy - ch + 6} Z" fill="#c8402a" stroke="#4a1a14" stroke-width="3"/>'
+          f'<path d="M {cx - cw / 2 - 30:.0f} {fy - ch + 6} L {cx:.0f} {fy - ch - 70} L {cx - cw / 6:.0f} {fy - ch + 6} Z" fill="#a83020" opacity="0.6"/>')
+    for k in range(10):
+        xa = cx - cw / 2 - 30 + k * (cw + 60) / 10; xb = xa + (cw + 60) / 10
+        s += f'<path d="M {xa:.0f} {fy - ch + 6} L {xb:.0f} {fy - ch + 6} Q {(xa + xb) / 2:.0f} {fy - ch + 34} {xa:.0f} {fy - ch + 6} Z" fill="#e0b040" stroke="#4a1a14" stroke-width="1.5"/>'
+    s += f'<path d="M {cx:.0f} {fy - ch - 70} L {cx:.0f} {fy - ch - 110}" stroke="#5a3a1c" stroke-width="5"/><circle cx="{cx}" cy="{fy - ch - 112}" r="7" fill="#e0b040"/>'
+    for k, x in enumerate(range(120, WW, 330)):
+        if abs(x - cx) < 260:
+            continue
+        col = "#6ea8de" if k % 2 == 0 else "#b0242e"
+        h = 260
+        s += f'<path d="M {x} {POLO_SIDE - 6} L {x} {POLO_SIDE - h}" stroke="#5a3a1c" stroke-width="6"/><circle cx="{x}" cy="{POLO_SIDE - h - 4}" r="6" fill="#e0b040"/>'
+        s += (f'<path d="M {x + 2} {POLO_SIDE - h + 4} C {x + 40} {POLO_SIDE - h - 4}, {x + 70} {POLO_SIDE - h + 16}, {x + 110} {POLO_SIDE - h + 10} '
+              f'L {x + 80} {POLO_SIDE - h + 30} L {x + 110} {POLO_SIDE - h + 52} C {x + 70} {POLO_SIDE - h + 56}, {x + 40} {POLO_SIDE - h + 44}, {x + 2} {POLO_SIDE - h + 50} Z" '
+              f'fill="{col}" stroke="#2a1a10" stroke-width="2"/>')
+    s += f'<path d="M 0 {POLO_SIDE + 2} L {WW} {POLO_SIDE + 2}" stroke="#f4efe2" stroke-width="4" opacity="0.7"/>'
+    # scuffs of hooves and tufts, a few flowers at the edges
+    for k in range(160):
+        x = r.uniform(0, WW); yy = r.uniform(POLO_SIDE + 40, HH - 20); sc = 0.4 + (yy - POLO_SIDE) / 900
+        s += f'<ellipse cx="{x:.0f}" cy="{yy:.0f}" rx="{12 * sc:.1f}" ry="{4 * sc:.1f}" fill="#6a5a34" opacity="0.28"/>'
+    s += grass_tufts(5705, POLO_SIDE + 30, HH - 20, 260, col="#4a7a30", hi="#9ac85a", w=WW)
+    # the goal posts: white with crimson bands, a gold knob
+    for x, fy2, h in POLO_GOAL:
+        w2 = h * 0.1
+        s += f'<ellipse cx="{x}" cy="{fy2 + 3}" rx="{w2 * 1.6:.0f}" ry="{w2 * 0.35:.0f}" fill="#000" opacity="0.2"/>'
+        s += f'<rect x="{x - w2 / 2:.1f}" y="{fy2 - h}" width="{w2:.1f}" height="{h}" rx="{w2 / 3:.1f}" fill="#f4efe2" stroke="#2a1a10" stroke-width="2.5"/>'
+        for j in range(4):
+            s += f'<rect x="{x - w2 / 2:.1f}" y="{fy2 - h + h * (0.12 + 0.22 * j):.1f}" width="{w2:.1f}" height="{h * 0.09:.1f}" fill="#b0242e"/>'
+        s += f'<circle cx="{x}" cy="{fy2 - h - w2 * 0.4:.1f}" r="{w2 * 0.6:.1f}" fill="#e0b040" stroke="#2a1a10" stroke-width="2"/>'
+    return svg_render(s, WW, HH)

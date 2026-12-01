@@ -65,3 +65,20 @@ MAID = spec(kind="woman", skin="tan", hair="none", beard=None, head="scarf", sca
 MESSENGER = spec(kind="man", skin="olive", hair="short", hair_col="#120c08", beard="short", beard_col="#120c08", head="cap", head_col="#8a1a22",
                  garment="tunic", col="#9a2a26", col2="#6a1a18", pattern="plain", belt="#3a2414", buckle=True, cuff="#c9a24a", trim="#c9a24a",
                  trousers="#4a3a2e", boots="#3a2414", iris="#2a170c")
+
+# ---- part 4: Khosrow as king (the same look with a taller crown), the rebel general Bahram Chubin (tall and lean, a black beard, a dark
+# steel helmet with a black plume, black lamellar armour, a black cloak lined with dark red), his soldiers in black, two young nobles who
+# play polo on Khosrow's side (crimson and gold), and a musician at Mahin Banu's feast
+KHOSROW_KING = dict(KHOSROW, crown_h=1.3)
+BAHRAM = spec(kind="man", skin="tan", hair="short", hair_col="#0c0a0a", beard="full", beard_col="#0c0a0a", head="helmet",
+              helm=("#1c1c24", "#44444e", "#9a9aa8"), plume="#0c0c10", helm_zig="#8a8a96", garment="tunic", col="#26262e", col2="#16161c",
+              pattern="scales", scale_col="#5e5e6c", cloak="#18141a", cloak2="#0e0a0e", cloak_hi="#7a1a1e", belt="#3a1a14", buckle=True,
+              cuff="#7a1a1e", trim="#7a1a1e", trousers="#1e1e24", boots="#141418", iris="#1a0e08", build=0.96, bs=1.05)
+REBEL = dict(GUARD, helm=("#1c1c24", "#3e3e48", "#7a7a88"), plume="#0c0c10", helm_zig="#6a6a76", col="#26262e", col2="#16161c",
+             scale_col="#4a4a58", cuff="#3e3e48", trim="#3e3e48", trousers="#1e1e24", boots="#141418")
+NOBLE_A = spec(kind="man", skin="light", hair="short", hair_col="#1a120c", beard="short", beard_col="#1a120c", head="cap", head_col="#a01c2a",
+               garment="tunic", col="#b0242e", col2="#7a141c", pattern="plain", belt="#c9a24a", buckle=True, cuff="#f0d48a", trim="#f0d48a",
+               trousers="#3a2a24", boots="#3a2414", iris="#2a170c")
+NOBLE_B = spec(kind="man", skin="olive", hair="short", hair_col="#120c08", beard="light", beard_col="#120c08", head="cap", head_col="#f0e8d8",
+               garment="tunic", col="#a01c2a", col2="#6a0e18", pattern="plain", belt="#c9a24a", buckle=True, cuff="#f0d48a", trim="#f0d48a",
+               trousers="#3a2a24", boots="#3a2414", iris="#2a170c")
