@@ -194,6 +194,50 @@ LINES = [
  ("p4s6e",4,6,"NARRATOR","The next morning, Khosrow rode away to Rome…","صبحِ روزِ بعد، خسرو به سوی روم رفت…","The next morning, Khosro rode away, to Rome."),
  ("p4s6f",4,6,"SHIRIN","Come back to me, Khosrow… as a king.","پیشم برگرد، خسرو… مثلِ یک پادشاه.","Come back to me, Khosro. As a king."),
  ("p4s6g",4,6,"NARRATOR","But in Rome, he would meet another princess…","اما در روم، با شاهزاده‌خانمِ دیگری آشنا می‌شد…",None),
+ # ---- part 5 · Maryam (Nizami: Khosrow goes to Rome; the emperor (Caesar) gives him an army and his daughter Maryam as his wife; Maryam
+ # will not let him take another wife; with the Roman army Khosrow comes back, Bahram's army leaves him and Bahram flees to the east;
+ # Khosrow is king again with Maryam as his queen; in Armenia Mahin Banu dies (only told) and Shirin becomes queen; she hears that
+ # Khosrow has married; in time she leaves her kingdom and lives alone near Mada'in in a palace on a hot, dry plain; milk is brought to her
+ # from far pastures, and Shapur speaks of Farhad, a master who cuts stone). Hook: Maryam's promise.
+ ("p5s3a",5,3,"NARRATOR","Khosrow rode west for many weeks… to Rome.","خسرو هفته‌ها به سوی غرب اسب راند… تا به روم رسید.",
+  "Khosro rode west for many weeks. To Rome."),
+ ("p5s3b",5,3,"CAESAR","So Bahram took your throne? I will give you an army.","پس بهرام تختت را گرفته؟ به تو سپاه می‌دهم.",
+  "So Bahraam took your throne? I will give you an army."),
+ ("p5s3c",5,3,"CAESAR","And one more gift… my daughter, Maryam.","و یک هدیه‌ی دیگر… دخترم، مریم.","And one more gift. My daughter, Maryam."),
+ ("p5s3d",5,3,"MARYAM","I will be your wife, King of Iran.","من همسرِ تو می‌شوم، شاهِ ایران.",None),
+ ("p5s3e",5,3,"MARYAM","Promise me, Khosrow… no other wife. Ever.","به من قول بده، خسرو… هیچ همسرِ دیگری نگیری. هرگز.",
+  "Promise me, Khosro. No other wife. Ever."),
+ ("p5s3f",5,3,"KHOSROW","…I promise.","…قول می‌دهم.","I promise."),
+ ("p5s3g",5,3,"NARRATOR","But in his heart, he was thinking of Shirin.","اما در دلش، به شیرین فکر می‌کرد.",
+  "But in his heart, he was thinking of Sheereen."),
+ ("p5s4a",5,4,"NARRATOR","With the Roman army, Khosrow marched back to Iran.","خسرو با سپاهِ روم به ایران برگشت.",
+  "With the Roman army, Khosro marched back to Iran."),
+ ("p5s4b",5,4,"KHOSROW","Soldiers of Iran! I am your king. Come back to me!","سربازانِ ایران! من شاهِ شما هستم. به سوی من برگردید!",None),
+ ("p5s4c",5,4,"NARRATOR","One by one, Bahram's soldiers came back to their king… and Bahram fled to the east.",
+  "یکی‌یکی، سربازانِ بهرام نزدِ شاهشان برگشتند… و بهرام به شرق گریخت.",
+  "One by one, Bahraam's soldiers came back to their king. And Bahraam fled, to the east."),
+ ("p5s4d",5,4,"NARRATOR","Khosrow was king again… and Maryam was his queen.","خسرو دوباره شاه شد… و مریم ملکه‌اش.",
+  "Khosro was king again. And Maryam was his queen."),
+ ("p5s5a",5,5,"NARRATOR","In Armenia, old Mahin Banu passed away…","در ارمنستان، مهین‌بانوی پیر از دنیا رفت…",
+  "In Armenia, old Maheen Baanoo passed away."),
+ ("p5s5b",5,5,"NARRATOR","…and Shirin became Queen of Armenia.","…و شیرین ملکه‌ی ارمنستان شد.","And Sheereen became Queen of Armenia."),
+ ("p5s5c",5,5,"LADY_A","My queen, news from Mada'in. Khosrow is king again…","ملکه‌ی من، از مدائن خبر آمده. خسرو دوباره شاه شده…",
+  "My queen, news from Madaa-een. Khosro is king again."),
+ ("p5s5d",5,5,"LADY_A","…and he has married the emperor's daughter.","…و با دخترِ امپراتورِ روم ازدواج کرده.","And he has married the emperor's daughter."),
+ ("p5s5e",5,5,"SHIRIN","Married…? So he has forgotten me.","ازدواج کرده…؟ پس مرا فراموش کرده.","Married? So he has forgotten me."),
+ ("p5s5f",5,5,"SHIRIN","I will leave Armenia… and live near him, even if he never comes.","از ارمنستان می‌روم… و نزدیکِ او زندگی می‌کنم، حتی اگر هرگز سراغم نیاید.",
+  "I will leave Armenia. And live near him. Even if he never comes."),
+ ("p5s6a",5,6,"NARRATOR","So Shirin came to live alone near Mada'in, in a small palace on a hot, dry plain.",
+  "پس شیرین تنها، نزدیکِ مدائن، در کاخی کوچک در دشتی گرم و خشک ساکن شد.",
+  "So Sheereen came to live alone near Madaa-een, in a small palace on a hot, dry plain."),
+ ("p5s6b",5,6,"SHIRIN","Shapur, my shepherds bring me milk from the far hills every day. It's so far!",
+  "شاپور، چوپان‌هایم هر روز از تپه‌های دور برایم شیر می‌آورند. راه خیلی دور است!",
+  "Shaapoor, my shepherds bring me milk from the far hills every day. It's so far!"),
+ ("p5s6c",5,6,"SHAPUR","Then we need a stone channel… from the hills to your palace.","پس یک جوی سنگی لازم داریم… از تپه‌ها تا کاخِ تو.",
+  "Then we need a stone channel. From the hills, to your palace."),
+ ("p5s6d",5,6,"SHIRIN","Through the rocks? Who can cut stone like that?","از میانِ صخره‌ها؟ چه کسی می‌تواند این‌طور سنگ ببُرد؟",None),
+ ("p5s6e",5,6,"SHAPUR","I know a man who cuts stone like wax. His name is Farhad.","مردی را می‌شناسم که سنگ را مثلِ موم می‌بُرد. اسمش فرهاد است.",
+  "I know a man, who cuts stone like wax. His name is, Farhaad."),
 ]
 # speaker -> (libritts speaker id, length_scale, semitone shift, volume). The narrator is the same in every series.
 # Pick ids that fit each role and differ from the other roles of the same part; "_W" roles are whispers.
@@ -214,6 +258,8 @@ VOICES = {
  "MESSENGER": (550, 1.02, 1, 1.0),
  # part 4 (49 ≈ 98 Hz, deep and loud, one semitone down: the rebel general Bahram Chubin)
  "BAHRAM": (49, 1.05, -1, 1.0),
+ # part 5 (300 two semitones down, gentle and dignified: the Roman emperor; 260 ≈ 176 Hz, a low, cool woman, a little slower: Maryam)
+ "CAESAR": (300, 1.12, -2, 1.0), "MARYAM": (260, 1.1, 0, 1.0),
 }
 # slower takes for learners (per-line length factors, see voices.py)
 SPEED = {lid: 1.2 for lid, part, *_ in LINES if part == 1}
@@ -234,3 +280,6 @@ FX.update({"p3s6e": "volume=1.1"})
 SPEED.update({lid: 1.2 for lid, part, *_ in LINES if part == 4})
 SPEED.update({"p4s4c": 1.3, "p4s4d": 1.3, "p4s4e": 1.3, "p4s4h": 1.3, "p4s6a": 1.3, "p4s6f": 1.4, "p4s5b": 1.05, "p4s5d": 1.1, "p4s3c": 1.15,
               "p4s6d": 1.15, "p4s5c": 1.35})
+# part 5: slower takes for learners
+SPEED.update({lid: 1.2 for lid, part, *_ in LINES if part == 5})
+SPEED.update({"p5s3e": 1.3, "p5s3f": 1.5, "p5s5e": 1.35, "p5s3d": 1.25, "p5s6d": 1.25, "p5s4b": 1.1})

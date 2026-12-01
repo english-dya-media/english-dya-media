@@ -82,3 +82,15 @@ NOBLE_A = spec(kind="man", skin="light", hair="short", hair_col="#1a120c", beard
 NOBLE_B = spec(kind="man", skin="olive", hair="short", hair_col="#120c08", beard="light", beard_col="#120c08", head="cap", head_col="#f0e8d8",
                garment="tunic", col="#a01c2a", col2="#6a0e18", pattern="plain", belt="#c9a24a", buckle=True, cuff="#f0d48a", trim="#f0d48a",
                trousers="#3a2a24", boots="#3a2414", iris="#2a170c")
+
+# ---- part 5: the Roman emperor (Caesar: old, a white beard, a jewelled gold crown, an imperial purple robe with gold, a gold cloak), his
+# daughter Maryam (golden braids under a white scarf with a gold edge and a gold diadem, a white and gold dress, grey-blue eyes; a small
+# gold cross on a chain is drawn by the scenes: `pendant` in khosrow/p05_scenes.py) and Roman guards (bronze helmets with purple crests)
+CAESAR = spec(kind="old", skin="light", hair="short", hair_col="#e8e2d8", beard="white", head="crown", crown_h=1.2, jewel="#1c4aa8", jewel2="#b8121c",
+              garment="robe", col="#5a1e5e", col2="#3a0e3e", pattern="brocade", cloak="#d8a838", cloak2="#9a7424", cloak_hi="#fff0b0", belt=None,
+              sash="#e0b040", cuff="#f6e2a0", trim="#f6e2a0", iris="#3a3a4a", build=1.06)
+MARYAM = spec(kind="woman", skin="light", hair="none", hair_col="#c8922a", hair_hi="#f2cc6a", beard=None, head="scarf", scarf_col="#f6f2ea", scarf_edge="#e0b040",
+              diadem=True, braids=True, braid_tie="#e0b040", garment="dress", col="#f6f2ea", col2="#d8ccb4", pattern="brocade", hs=0.95, bs=0.97,
+              belt=None, sash="#e0b040", cuff="#e0b040", trim="#e0b040", boots="#8a6a3a", iris="#4a6a8a")
+ROMAN = dict(GUARD, helm=("#7a5a2a", "#d8b45a", "#fff0b8"), plume="#6a2a7a", col="#6a2a6a", col2="#4a1a4a", scale_col="#d8b45a", cuff="#d8b45a",
+             trim="#d8b45a", trousers="#3a2a2a")
