@@ -133,9 +133,14 @@ def face_shape(c, S, p):
     blush = 0.32 if k in ("woman", "boy") else 0.22
     out += (f'<ellipse cx="{fmt(56+6*s)}" cy="-150" rx="22" ry="12" fill="#e07a6a" opacity="{blush}"/>'
             f'<ellipse cx="{fmt(-52+6*s)}" cy="-150" rx="20" ry="11" fill="#c0705a" opacity="{blush*0.6:.2f}"/>')
-    if k == "old":
+    if k == "old" or S.get("wrinkles"):
         out += (f'<path d="M -60 -232 C -30 -238, 30 -238, 60 -232 M -50 -220 C -20 -225, 20 -225, 50 -220" stroke="{sh}" stroke-width="{c.sw(2.4)}" fill="none" opacity="0.8"/>'
                 f'<path d="M -70 -170 l -10 6 M -70 -164 l -9 9 M 72 -170 l 10 6 M 72 -164 l 9 9" stroke="{sh}" stroke-width="{c.sw(2)}" opacity="0.8"/>')
+    if S.get("wrinkles"):      # an old woman (Khosrow & Shirin part 8): folds from the nose to the mouth, lines under the eyes, a thin chin line
+        out += (f'<path d="M {fmt(-30+8*s)} -134 C {fmt(-42+8*s)} -118, {fmt(-44+8*s)} -104, {fmt(-38+8*s)} -92 M {fmt(34+8*s)} -134 C {fmt(46+8*s)} -118, '
+                f'{fmt(48+8*s)} -104, {fmt(42+8*s)} -92" stroke="{sh}" stroke-width="{c.sw(2.4)}" fill="none" opacity="0.85"/>'
+                f'<path d="M -54 -154 C -46 -148, -30 -148, -22 -152 M 26 -152 C 34 -148, 50 -148, 58 -154" stroke="{sh}" stroke-width="{c.sw(1.8)}" fill="none" opacity="0.7"/>'
+                f'<path d="M {fmt(-16+8*s)} -66 C {fmt(-6+8*s)} -62, {fmt(8+8*s)} -62, {fmt(18+8*s)} -66" stroke="{sh}" stroke-width="{c.sw(1.8)}" fill="none" opacity="0.6"/>')
     return out
 
 def ears(c, S, p):

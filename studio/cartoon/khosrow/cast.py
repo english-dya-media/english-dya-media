@@ -109,3 +109,9 @@ OLD_SHEPHERD = dict(FARMER)
 MERCHANT = spec(kind="man", skin="olive", hair="short", hair_col="#140e0a", beard="full", beard_col="#140e0a", head="turban", head_col="#d8a840",
                 garment="robe", col="#3a6a4a", col2="#244a32", pattern="plain", belt=None, sash="#c84a2a", cuff="#e0d0a8", trim="#e0d0a8",
                 iris="#2a170c", build=1.05)
+
+# ---- part 8: the old woman who carries Khosrow's lie to Bisotun (bent and thin, old skin, a dark brown scarf and dress, a walking stick)
+OLD_WOMAN = spec(kind="woman", skin="old", hair="none", hair_col="#bdb6ad", beard=None, head="scarf", scarf_col="#3e3028", scarf_edge="#7a6a58",
+                 wrinkles=True, garment="dress",
+                 col="#4a3a32", col2="#2e241e", pattern="plain", hs=0.95, bs=0.86, belt=None, sash="#6a5040", cuff="#6a5a4a", trim="#7a6a58",
+                 boots="#2a2018", iris="#3a2a1a", build=0.92)

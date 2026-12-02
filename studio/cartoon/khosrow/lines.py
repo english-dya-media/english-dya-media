@@ -341,6 +341,41 @@ LINES = [
   "If he finishes that road, I lose Sheereen."),
  ("p7s6c",7,6,"COURTIER","There is a way, my king… send him false news.","راهی هست، شاها… برایش خبری دروغ بفرستید.",
   "There is a way, my king. Send him, false news."),
+ # ---- part 8 · The False News (Nizami: Khosrow's counsellors find an old woman who will carry a lie for gold; she climbs Bisotun and tells
+ # Farhad that Shirin is dead; Farhad's heart breaks and his story ends there on the mountain (never shown, never described); Shirin weeps
+ # for him; Khosrow writes her a letter of "comfort" full of cold words (the world has many like him); then Maryam falls ill and dies (only
+ # told), and Shirin answers him with the same kind of letter; at last, on a winter night, Khosrow rides to Shirin's palace). Hook: the lie.
+ ("p8s3a",8,3,"NARRATOR","Khosrow's men found an old woman… who would say anything for gold.","مردانِ خسرو پیرزنی پیدا کردند… که برای طلا هر حرفی می‌زد.",
+  "Khosro's men found an old woman. Who would say anything, for gold."),
+ ("p8s3b",8,3,"OLD_WOMAN","Gold, my king? For gold, I'll say anything you like.","طلا، شاها؟ برای طلا، هر چه بخواهید می‌گویم.",None),
+ ("p8s3c",8,3,"KHOSROW","Go to Bisotun. Tell the stone-cutter… that Shirin is dead.","به بیستون برو. به آن سنگ‌تراش بگو… که شیرین مرده است.",
+  "Go to Beesotoon. Tell the stone cutter that Sheereen is dead."),
+ ("p8s4a",8,4,"NARRATOR","The old woman climbed the mountain, slowly, with her stick.","پیرزن آهسته، با عصایش، از کوه بالا رفت.",None),
+ ("p8s4b",8,4,"OLD_WOMAN","Young man! Why do you work so hard?","جوان! چرا این‌قدر سخت کار می‌کنی؟",None),
+ ("p8s4c",8,4,"FARHAD","For Shirin. This road is for her.","برای شیرین. این راه برای اوست.","For Sheereen. This road, is for her."),
+ ("p8s4d",8,4,"OLD_WOMAN","Shirin? Haven't you heard? Shirin is dead.","شیرین؟ مگر نشنیده‌ای؟ شیرین مرده است.","Sheereen? Haven't you heard? Sheereen, is dead."),
+ ("p8s4e",8,4,"FARHAD","Dead…? No… Shirin…","مرده…؟ نه… شیرین…","Dead? No. Sheereen."),
+ ("p8s4f",8,4,"NARRATOR","Farhad's pick fell from his hand… and the mountain went silent.","کلنگ از دستِ فرهاد افتاد… و کوه خاموش شد.",
+  "Farhaad's pick fell from his hand. And the mountain went silent."),
+ ("p8s4g",8,4,"NARRATOR","And there, on Bisotun, Farhad's story came to an end.","و همان‌جا، روی بیستون، داستانِ فرهاد به پایان رسید.",
+  "And there, on Beesotoon, Farhaad's story came to an end."),
+ ("p8s5a",8,5,"LADY_A","My queen… the stone-cutter, Farhad… is gone.","ملکه‌ی من… فرهادِ سنگ‌تراش… دیگر نیست.","My queen. The stone-cutter, Farhaad. Is gone."),
+ ("p8s5b",8,5,"SHIRIN","He gave me everything… and I gave him nothing.","او همه چیزش را به من داد… و من هیچ چیز به او ندادم.",
+  "He gave me everything. And I gave him nothing."),
+ ("p8s5c",8,5,"NARRATOR","Then a letter came from Khosrow.","بعد نامه‌ای از خسرو رسید.","Then a letter came, from Khosro."),
+ ("p8s5d",8,5,"KHOSROW","I hear your stone-cutter is gone. Don't cry for him… the world is full of stone-cutters.",
+  "شنیده‌ام سنگ‌تراشت رفته. برایش گریه نکن… دنیا پر از سنگ‌تراش است.",
+  "I hear your stone cutter is gone. Don't cry for him. The world is full of stone cutters."),
+ ("p8s5e",8,5,"SHIRIN","How cold your heart is, Khosrow.","چه دلِ سردی داری، خسرو.","How cold your heart is, Khosro."),
+ ("p8s6a",8,6,"NARRATOR","Not long after, in Mada'in, Queen Maryam fell ill… and passed away.","چندی بعد، در مدائن، ملکه مریم بیمار شد… و از دنیا رفت.",
+  "Not long after, in Madaa-een, Queen Maryam fell ill. And passed away."),
+ ("p8s6b",8,6,"NARRATOR","And now it was Shirin who wrote a letter.","و این بار، شیرین بود که نامه نوشت.","And now, it was Sheereen who wrote a letter."),
+ ("p8s6c",8,6,"SHIRIN","I hear your queen is gone. Don't cry for her… the world is full of queens.","شنیده‌ام ملکه‌ات رفته. برایش گریه نکن… دنیا پر از ملکه است.",
+  "I hear your queen is gone. Don't cry for her. The world is full of queens."),
+ ("p8s6d",8,6,"KHOSROW","My own words… she sent my own words back to me.","حرف‌های خودم… حرف‌های خودم را برایم پس فرستاده.",
+  "My own words. She sent my own words, back to me."),
+ ("p8s6e",8,6,"NARRATOR","And one snowy night, Khosrow rode to Shirin's palace.","و یک شبِ برفی، خسرو به سوی قصرِ شیرین تاخت.",
+  "And one snowy night, Khosro rode to Sheereen's palace."),
 ]
 # speaker -> (libritts speaker id, length_scale, semitone shift, volume). The narrator is the same in every series.
 # Pick ids that fit each role and differ from the other roles of the same part; "_W" roles are whispers.
@@ -368,6 +403,8 @@ VOICES = {
  "SHEPHERD": (519, 1.05, 1, 1.0), "MERCHANT": (690, 1.05, 0, 1.0),
  # part 7 (Khosrow's voice whispering to himself: "Nobody can cut that mountain.")
  "KHOSROW_W": (805, 1.15, 0, 0.75),
+ # part 8 (711 ≈ 179 Hz, a low woman's voice, one semitone down, slow, with a slight tremble (FX): the old woman who carries the lie)
+ "OLD_WOMAN": (711, 1.15, -1, 1.0),
 }
 # slower takes for learners (per-line length factors, see voices.py)
 SPEED = {lid: 1.2 for lid, part, *_ in LINES if part == 1}
@@ -403,3 +440,9 @@ SPEED.update({"p7s3d": 1.35, "p7s3e": 1.35, "p7s3f": 1.3, "p7s3h": 1.3, "p7s3i":
 FX.update({lid: "atempo=0.8" for lid, part, scene, spk, *_ in LINES if part == 7 and spk == "FARHAD"})
 FX.update({"p7s3e": "atempo=0.74", "p7s3i": "atempo=0.76", "p7s3g": "atempo=0.78"})
 SPEED.update({"p7s3d": 1.5})
+# part 8: slower takes for learners; the old woman's voice trembles a little; Farhad slower, as in parts 6-7
+SPEED.update({lid: 1.2 for lid, part, *_ in LINES if part == 8})
+SPEED.update({"p8s4e": 1.5, "p8s5e": 1.3, "p8s4c": 1.3, "p8s6d": 1.25, "p8s5b": 1.3})
+FX.update({lid: "vibrato=f=5.5:d=0.12" for lid, part, scene, spk, *_ in LINES if part == 8 and spk == "OLD_WOMAN"})
+FX.update({lid: "atempo=0.8" for lid, part, scene, spk, *_ in LINES if part == 8 and spk == "FARHAD"})
+FX.update({"p8s4e": "atempo=0.72"})
