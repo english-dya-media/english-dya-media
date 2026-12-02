@@ -115,3 +115,31 @@ OLD_WOMAN = spec(kind="woman", skin="old", hair="none", hair_col="#bdb6ad", bear
                  wrinkles=True, garment="dress",
                  col="#4a3a32", col2="#2e241e", pattern="plain", hs=0.95, bs=0.86, belt=None, sash="#6a5040", cuff="#6a5a4a", trim="#7a6a58",
                  boots="#2a2018", iris="#3a2a1a", build=0.92)
+
+# ---- part 9: the court musicians Barbad (Khosrow's: a full black beard, a wine-red cap, a teal-green brocade robe with a gold sash; he plays
+# the lute) and Nakisa (younger, a short brown beard, a saffron turban, a violet robe; he plays the chang, an angular harp drawn by the
+# scenes: `chang` in khosrow/p09_scenes.py), Shirin as a bride (a crimson scarf with a gold edge over her white dress, her leaf crown and
+# braids), Khosrow years later (grey in his beard) and his son Shiruyeh (Maryam's son: a young man with cold grey eyes, a thin black
+# beard, a prince's low crown with green stones, a near-black green brocade robe and a black cloak)
+BARBAD = spec(kind="man", skin="olive", hair="short", hair_col="#1a120c", beard="full", beard_col="#1a120c", head="cap", head_col="#7a1a2a",
+              garment="robe", col="#2a6a5a", col2="#1a4a3e", pattern="brocade", belt=None, sash="#c9a24a", cuff="#f0d48a", trim="#f0d48a",
+              iris="#2a170c", build=1.02)
+NAKISA = spec(kind="man", skin="light", hair="short", hair_col="#3a2414", beard="short", beard_col="#3a2414", head="turban", head_col="#e0a030",
+              garment="robe", col="#5a3a7a", col2="#3a2452", pattern="plain", belt=None, sash="#e0b040", cuff="#e8d4a8", trim="#e0b040",
+              iris="#2a170c", build=0.95)
+SHIRIN_BRIDE = dict(SHIRIN, scarf_col="#b8202e", scarf_edge="#f0d48a", sash="#b8202e", trim="#b8202e")
+KHOSROW_OLD = dict(KHOSROW_KING, grey=0.6)
+SHIRUYEH = spec(kind="man", skin="light", hair="short", hair_col="#0c0a0a", beard="light", beard_col="#0c0a0a", head="crown", crown_h=0.7,
+                jewel="#1e6a46", jewel2="#1e6a46", garment="robe", col="#1c2a22", col2="#101a14", pattern="brocade", cloak="#121014",
+                cloak2="#08070a", cloak_hi="#4a4030", belt=None, sash="#5a4a2a", cuff="#8a7a4a", trim="#8a7a4a", iris="#9aaab4", build=0.95)
+
+# ---- part 10: Shiruyeh as king (the tall crown of his father), his soldiers (dark armour with green plumes), the old king in prison
+# (no crown, no cloak, grey in his beard), Shirin in mourning (a black scarf and a dark dress, no crown) and Shirin in her finest clothes
+# for the tomb (a white scarf with a gold edge, a white and gold brocade dress, her leaf crown)
+SHIRUYEH_KING = dict(SHIRUYEH, crown_h=1.3, jewel="#b8121c", jewel2="#1e6a46")
+SHIRUYEH_MAN = dict(REBEL, plume="#1e5a3a", cuff="#2a4a3a", trim="#2a4a3a")
+KHOSROW_PRISONER = dict(KHOSROW_OLD, head="none", cloak=None)
+SHIRIN_MOURNING = dict(SHIRIN, scarf_col="#1a181e", scarf_edge="#4a4a56", leaf_crown=False, col="#2e2c34", col2="#1c1a22", sash="#3a3842",
+                       trim="#4a4a56", cuff="#4a4a56", braid_tie="#4a4a56")
+SHIRIN_FINEST = dict(SHIRIN, scarf_col="#f8f4ec", scarf_edge="#e0b040", col="#f8f4ec", col2="#d8ccb4", pattern="brocade", sash="#e0b040",
+                     trim="#e0b040", cuff="#e0b040")

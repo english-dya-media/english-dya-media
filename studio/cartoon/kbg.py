@@ -1344,3 +1344,398 @@ def relief_wall(w=RELIEF_W, h=H, light="day"):
             x += r.uniform(-30, 30); y += r.uniform(20, 60); pts.append((x, y))
         d.line(pts, fill=(60, 42, 30, 90), width=2)
     return im
+
+
+# ================================================================ part 9: the snowy night at Shirin's palace, her tent in Khosrow's camp
+GATE_OPEN = (370, 710, 850, 1300)    # snow_gate(): the gate's arched opening (x0, x1, apex y, foot y); the doors meet at x 540
+GATE_GROUND = 1300                   # snow_gate(): the wall's foot; the snow in front from here (a rider's horse stands at feet y 1320-1420)
+PARAPET_TOP = 575                    # snow_gate(): the top of the parapet above the gate (snow_parapet() is the fg layer in front of the roof)
+ROOF_FEET = 700                      # snow_gate(): people on the roof stand at feet y 700 behind the parapet (scale ~0.22: the head at y ~340)
+GATE_LAMPS = [(250, 905), (830, 905)]  # snow_gate(): the two lanterns hanging beside the gate (their flames)
+ROOF_TOP = 1150                      # snow_roof()/roof_parapet(): the top of the parapet in the close shot of the roof
+ROOF_LAMP = (880, 1068)              # roof_parapet(): the lantern standing on the parapet (its flame)
+NIGHTSKY = [(0, "#070a1a", 1), (0.22, "#111a36", 1), (0.42, "#25304f", 1), (0.6, "#37425f", 1)]
+
+
+def _snowcap(x0, x1, y, h=14, seed=0):
+    """a soft white cap of snow lying on a ledge from x0 to x1 at y"""
+    r = random.Random(seed)
+    n = max(3, int((x1 - x0) / 26))
+    pts = [(x0 - 4, y + 3)]
+    for k in range(n + 1):
+        x = x0 + (x1 - x0) * k / n
+        pts.append((x, y - h * (0.55 + 0.45 * r.random()) * math.sin(math.pi * (0.15 + 0.7 * k / n))))
+    pts.append((x1 + 4, y + 3))
+    d = "M " + " L ".join(f"{x:.1f} {yy:.1f}" for x, yy in pts) + f" L {x1 + 2} {y + 6} L {x0 - 2} {y + 6} Z"
+    return f'<path d="{d}" fill="#eef2fa" stroke="#9aa6c4" stroke-width="2"/>'
+
+
+def _gate_doors(k=1.0, open_col="#f0b070"):
+    """the two leaves of dark wood in the gate (k 0 open against the jambs .. 1 shut), iron studs and ring handles"""
+    x0, x1, top, foot = GATE_OPEN
+    cx = (x0 + x1) / 2
+    half = (x1 - x0) / 2
+    o = ""
+    for sd in (-1, 1):
+        w = half * max(0.04, k)
+        xa = cx + sd * half                     # the hinge side
+        xb = xa - sd * w                        # the free edge
+        lo, hi = min(xa, xb), max(xa, xb)
+        # the leaf's top follows the pointed arch
+        def arch_y(x):
+            u = abs(x - cx) / half
+            return top + (foot - top) * 0.0 + 210 * (u ** 1.6) - 0
+        pts = [(lo, foot), (lo, arch_y(lo)), (hi, arch_y(hi)), (hi, foot)]
+        o += ('<path d="M ' + " L ".join(f"{x:.1f} {y:.1f}" for x, y in pts) + ' Z" fill="#3a2416" stroke="#140a06" stroke-width="4"/>')
+        for j in range(1, 4):                                            # planks
+            xx = lo + (hi - lo) * j / 4
+            o += f'<path d="M {xx:.1f} {arch_y(xx) + 6:.1f} L {xx:.1f} {foot - 4}" stroke="#2a180e" stroke-width="3" opacity="0.8"/>'
+        for yy in (980, 1110, 1240):                                     # iron bands with studs
+            o += f'<path d="M {lo + 3:.1f} {yy} L {hi - 3:.1f} {yy}" stroke="#1e1a1a" stroke-width="10"/>'
+            nst = max(1, int((hi - lo) / 34))
+            for j in range(nst):
+                xx = lo + (hi - lo) * (j + 0.5) / nst
+                o += f'<circle cx="{xx:.1f}" cy="{yy}" r="5" fill="#8a8478" stroke="#141010" stroke-width="1.5"/>'
+        if k > 0.9:
+            rx = cx - sd * 34
+            o += (f'<circle cx="{rx:.1f}" cy="1060" r="22" fill="none" stroke="#b08a3a" stroke-width="7"/>'
+                  f'<circle cx="{rx:.1f}" cy="1040" r="8" fill="#6a5020"/>')
+    return o
+
+
+def snow_gate(doors=True):
+    """the gate of Shirin's palace on a snowy winter night, from the snow in front: a cloudy sky with the moon's glow behind the clouds at
+    the upper left, the palace's tower (a lit window) at the left and its dome at the right behind the parapet; the parapet above the gate
+    (PARAPET_TOP; snow_parapet() draws it again as the fg in front of the roof, ROOF_FEET); the plastered wall with a teal tile frieze; the
+    tiled portal with a pointed arch (GATE_OPEN) and two lanterns (GATE_LAMPS); deep snow from GATE_GROUND. doors=False: the leaves are
+    left out (the scenes draw them with _gate_doors(k)) and the opening shows the warm court inside."""
+    x0, x1, top, foot = GATE_OPEN
+    s = ("<defs>" + FILTERS + lg("ngsky", NIGHTSKY) + lg("ngwall", [(0, "#4c5470", 1), (1, "#353c56", 1)])
+         + lg("ngsnow", [(0, "#b9c4dc", 1), (0.4, "#a4b0cc", 1), (1, "#7c88aa", 1)])
+         + lg("ngcourt", [(0, "#ffd89a", 1), (0.5, "#f0a860", 1), (1, "#b86a3a", 1)])
+         + rg("ngmoon", 230, 300, 420, [(0, "#dfe6ff", 0.55), (0.25, "#a8b4dc", 0.25), (1, "#3a4670", 0)])
+         + "".join(rg(f"nglamp{k}", lx, ly, 330, [(0, "#ffc070", 0.5), (0.35, "#e08a40", 0.2), (1, "#000", 0)]) for k, (lx, ly) in enumerate(GATE_LAMPS))
+         + rg("ngpool", 540, 1330, 520, [(0, "#ffc890", 0.38), (0.5, "#e8a070", 0.12), (1, "#000", 0)])
+         + "</defs>")
+    s += f'<rect width="{W}" height="{H}" fill="url(#ngsky)"/><rect width="{W}" height="900" fill="url(#ngmoon)"/>'
+    s += clouds(W, 9101, [180, 260, 380, 470], col="#2a3554", hi="#56648c", op=0.7)
+    # the tower at the left (behind the wall), a lit window, snow on its merlons
+    s += ('<rect x="40" y="330" width="170" height="400" fill="#3c4460" stroke="#1e2236" stroke-width="3"/>'
+          '<rect x="40" y="330" width="44" height="400" fill="#2c3248" opacity="0.8"/>')
+    for mx in (44, 92, 140, 176):
+        s += f'<rect x="{mx}" y="300" width="30" height="34" fill="#3c4460" stroke="#1e2236" stroke-width="3"/>' + _snowcap(mx, mx + 30, 300, 12, mx)
+    s += ('<path d="M 105 520 L 105 470 Q 125 444, 145 470 L 145 520 Z" fill="#ffc878" stroke="#1e2236" stroke-width="3"/>'
+          '<path d="M 125 452 L 125 520 M 105 492 L 145 492" stroke="#7a4a20" stroke-width="3"/>')
+    s += '<circle cx="125" cy="490" r="70" fill="#ffb060" opacity="0.18" filter="url(#b20)"/>'
+    # the dome at the right, behind the parapet, snow on its crown
+    s += ('<path d="M 660 600 C 660 470, 740 380, 830 372 C 920 380, 1000 470, 1000 600 Z" fill="#2e5a68" stroke="#16303a" stroke-width="4"/>'
+          '<path d="M 700 590 C 704 480, 760 410, 830 396" stroke="#5a8a98" stroke-width="10" fill="none" opacity="0.5"/>'
+          '<path d="M 752 420 C 790 380, 870 378, 908 420 C 880 408, 850 414, 830 420 C 808 412, 780 410, 752 420 Z" fill="#eef2fa" stroke="#9aa6c4" stroke-width="2"/>'
+          '<path d="M 830 372 L 830 330" stroke="#c9a24a" stroke-width="6"/><circle cx="830" cy="324" r="9" fill="#e0b85a"/>')
+    # the wall, its parapet and merlons (the fg repeats the parapet in front of the roof)
+    s += f'<rect x="0" y="{PARAPET_TOP}" width="{W}" height="{GATE_GROUND - PARAPET_TOP}" fill="url(#ngwall)"/>'
+    s += _parapet_band(PARAPET_TOP, ROOF_FEET + 6)
+    for k in range(9):
+        y = 760 + k * 62
+        s += f'<path d="M 0 {y} L {W} {y}" stroke="#2c3248" stroke-width="2" opacity="0.5"/>'
+    s += (f'<rect x="0" y="716" width="{W}" height="26" fill="#24606a"/>'
+          + "".join(f'<path d="M {x} 729 l 13 -9 l 13 9 l -13 9 Z" fill="#c9a24a" opacity="0.8"/>' for x in range(4, W, 52)))
+    # the lantern glows on the wall and the snow
+    s += "".join(f'<rect width="{W}" height="{H}" fill="url(#nglamp{k})"/>' for k in range(len(GATE_LAMPS)))
+    # the portal: a tiled frame with a pointed arch
+    s += (f'<rect x="300" y="770" width="480" height="{foot - 770}" fill="#1e5862" stroke="#0e2a30" stroke-width="4"/>'
+          f'<path d="M 316 {foot} L 316 786 L 764 786 L 764 {foot}" fill="none" stroke="#e8dcc0" stroke-width="4" stroke-dasharray="12 8" opacity="0.7"/>')
+    for k in range(7):
+        y = 830 + k * 66
+        s += f'<path d="M 316 {y} L 362 {y} M 718 {y} L 764 {y}" stroke="#2f8a96" stroke-width="3" opacity="0.8"/>'
+    arch = f"M {x0} {foot} L {x0} {top + 210} Q {x0} {top + 40}, 540 {top} Q {x1} {top + 40}, {x1} {top + 210} L {x1} {foot} Z"
+    s += f'<path d="{arch}" fill="url(#ngcourt)"/>' if not doors else f'<path d="{arch}" fill="#1a1008"/>'
+    if not doors:
+        for px, ph in ((450, 300), (630, 260)):
+            s += f'<g opacity="0.35">{palm(px, foot - 30, ph, col="#7a4a2a", lean=0.03)}</g>'
+    s += (f'<path d="M {x0 - 10} {foot} L {x0 - 10} {top + 210} Q {x0 - 10} {top + 30}, 540 {top - 12} Q {x1 + 10} {top + 30}, {x1 + 10} {top + 210} L {x1 + 10} {foot}" '
+          f'fill="none" stroke="#c9a24a" stroke-width="6"/>')
+    s += "".join(f'<circle cx="{540 + 150 * math.cos(math.radians(a)):.0f}" cy="{top + 100 - 92 * math.sin(math.radians(a)):.0f}" r="6" fill="#e0b85a" opacity="0.8"/>'
+                 for a in range(20, 165, 18))
+    if doors:
+        s += _gate_doors(1.0)
+    s += _snowcap(296, 784, 770, 16, 9102)
+    # the lanterns on their brackets
+    for lx, ly in GATE_LAMPS:
+        sd = -1 if lx < 540 else 1
+        s += (f'<path d="M {lx + sd * 46} 820 L {lx} 820 L {lx} 850" stroke="#1a1410" stroke-width="6" fill="none"/>'
+              f'<path d="M {lx - 22} 862 L {lx + 22} 862 L {lx + 18} 850 L {lx - 18} 850 Z" fill="#3a2a1a"/>'
+              f'<rect x="{lx - 20}" y="862" width="40" height="66" rx="6" fill="#ffcf6a" stroke="#2a1a10" stroke-width="3"/>'
+              f'<path d="M {lx - 7} 862 L {lx - 7} 928 M {lx + 7} 862 L {lx + 7} 928" stroke="#5a3a1a" stroke-width="2.5"/>'
+              f'<ellipse cx="{lx}" cy="{ly}" rx="6" ry="11" fill="#fff6d8"/>'
+              f'<path d="M {lx - 24} 928 L {lx + 24} 928 L {lx + 18} 938 L {lx - 18} 938 Z" fill="#3a2a1a"/>' + _snowcap(lx - 22, lx + 22, 850, 8, lx))
+    # the snow: drifts against the wall, a warm pool of light before the gate, hoof prints coming in from the left
+    s += f'<rect x="0" y="{GATE_GROUND}" width="{W}" height="{H - GATE_GROUND}" fill="url(#ngsnow)"/>'
+    s += (f'<path d="M 0 {GATE_GROUND + 10} C 80 {GATE_GROUND - 40}, 200 {GATE_GROUND - 30}, 300 {GATE_GROUND + 4} L 300 {GATE_GROUND + 40} L 0 {GATE_GROUND + 60} Z" fill="#d4dcec"/>'
+          f'<path d="M 780 {GATE_GROUND + 4} C 860 {GATE_GROUND - 36}, 980 {GATE_GROUND - 44}, {W} {GATE_GROUND - 10} L {W} {GATE_GROUND + 60} L 780 {GATE_GROUND + 40} Z" fill="#d4dcec"/>')
+    r = random.Random(9103)
+    for k in range(26):
+        x = r.uniform(-40, W + 40); y = r.uniform(GATE_GROUND + 40, H); sc = 0.6 + (y - GATE_GROUND) / 500
+        s += f'<ellipse cx="{x:.0f}" cy="{y:.0f}" rx="{70 * sc:.0f}" ry="{9 * sc:.0f}" fill="#eef2fa" opacity="0.45"/>'
+        s += f'<ellipse cx="{x + 10:.0f}" cy="{y + 7 * sc:.0f}" rx="{60 * sc:.0f}" ry="{5 * sc:.0f}" fill="#6a7698" opacity="0.25"/>'
+    s += f'<rect width="{W}" height="{H}" fill="url(#ngpool)"/>'
+    return svg_render(s)
+
+
+def _parapet_band(top, bottom, seed=9104, x0=0, x1=W, merlon=46, gap=26, mh=42):
+    """the parapet: a band of plastered wall with merlons along its top, snow on every merlon and in the gaps"""
+    s = (f'<rect x="{x0}" y="{top + mh}" width="{x1 - x0}" height="{bottom - top - mh}" fill="#454d68" stroke="#1e2236" stroke-width="3"/>'
+         f'<rect x="{x0}" y="{top + mh}" width="{x1 - x0}" height="10" fill="#5a6280"/>')
+    x = x0 - 10
+    k = 0
+    while x < x1:
+        s += f'<rect x="{x}" y="{top}" width="{merlon}" height="{mh + 2}" fill="#4c5470" stroke="#1e2236" stroke-width="3"/>'
+        s += _snowcap(x, x + merlon, top, 12, seed + k)
+        s += _snowcap(x + merlon, x + merlon + gap, top + mh, 8, seed + 50 + k)
+        x += merlon + gap
+        k += 1
+    s += f'<path d="M {x0} {bottom - 18} L {x1} {bottom - 18}" stroke="#24606a" stroke-width="10" opacity="0.8"/>'
+    return s
+
+
+def snow_parapet():
+    """the parapet above the gate of snow_gate() as an fg layer (transparent elsewhere): put it over the people standing on the roof"""
+    return svg_render(f'<defs>{FILTERS}</defs>' + _parapet_band(PARAPET_TOP, ROOF_FEET + 6))
+
+
+def snow_roof():
+    """the roof of Shirin's palace close, seen from outside at the height of the parapet on the snowy night: the cloudy sky with the moon's
+    glow at the upper left, the dome big behind at the right with snow on its crown, the tower at the far left; roof_parapet() is the fg in
+    front of the people (its top ROOF_TOP), with a lantern standing on it (ROOF_LAMP)"""
+    s = ("<defs>" + FILTERS + lg("nrsky", NIGHTSKY)
+         + rg("nrmoon", 180, 360, 520, [(0, "#dfe6ff", 0.6), (0.25, "#a8b4dc", 0.25), (1, "#3a4670", 0)])
+         + rg("nrlamp", ROOF_LAMP[0], ROOF_LAMP[1], 620, [(0, "#ffc070", 0.42), (0.4, "#e08a40", 0.14), (1, "#000", 0)]) + "</defs>")
+    s += f'<rect width="{W}" height="{H}" fill="url(#nrsky)"/><rect width="{W}" height="{H}" fill="url(#nrmoon)"/>'
+    s += clouds(W, 9111, [200, 300, 420, 560], col="#2a3554", hi="#56648c", op=0.7)
+    s += ('<rect x="-20" y="560" width="200" height="700" fill="#363e58" stroke="#1e2236" stroke-width="3"/>'
+          + "".join(f'<rect x="{mx}" y="520" width="36" height="44" fill="#363e58" stroke="#1e2236" stroke-width="3"/>' + _snowcap(mx, mx + 36, 520, 12, mx)
+                    for mx in (-10, 50, 110, 160))
+          + '<path d="M 60 760 L 60 700 Q 85 668, 110 700 L 110 760 Z" fill="#ffc878" stroke="#1e2236" stroke-width="3"/>'
+          + '<circle cx="85" cy="725" r="90" fill="#ffb060" opacity="0.16" filter="url(#b20)"/>')
+    s += ('<path d="M 520 1200 C 520 900, 700 640, 940 610 C 1180 640, 1360 900, 1360 1200 Z" fill="#2a5260" stroke="#16303a" stroke-width="5"/>'
+          '<path d="M 600 1160 C 610 930, 720 740, 900 640" stroke="#4f7f8e" stroke-width="18" fill="none" opacity="0.45"/>'
+          '<path d="M 720 690 C 800 600, 1080 600, 1160 690 C 1080 668, 1010 676, 940 690 C 870 674, 800 670, 720 690 Z" fill="#eef2fa" stroke="#9aa6c4" stroke-width="2"/>'
+          '<path d="M 940 610 L 940 530" stroke="#c9a24a" stroke-width="9"/><circle cx="940" cy="520" r="15" fill="#e0b85a"/>')
+    s += f'<rect width="{W}" height="{H}" fill="url(#nrlamp)"/>'
+    return svg_render(s)
+
+
+def roof_parapet():
+    """the fg of snow_roof(): the parapet close (merlons from ROOF_TOP, the wall below to the bottom of the frame), a brass lantern standing
+    on it at ROOF_LAMP"""
+    lx, ly = ROOF_LAMP
+    s = f'<defs>{FILTERS}</defs>' + _parapet_band(ROOF_TOP, H + 20, seed=9112, merlon=120, gap=64, mh=96)
+    s += (f'<path d="M {lx - 44} {ROOF_TOP - 4} L {lx + 44} {ROOF_TOP - 4} L {lx + 36} {ROOF_TOP - 18} L {lx - 36} {ROOF_TOP - 18} Z" fill="#3a2a1a"/>'
+          f'<rect x="{lx - 38}" y="{ly - 70}" width="76" height="122" rx="10" fill="#ffcf6a" stroke="#2a1a10" stroke-width="4"/>'
+          f'<rect x="{lx - 38}" y="{ly - 70}" width="76" height="122" rx="10" fill="#fff2b0" opacity="0.45"/>'
+          f'<path d="M {lx - 13} {ly - 70} L {lx - 13} {ly + 52} M {lx + 13} {ly - 70} L {lx + 13} {ly + 52}" stroke="#5a3a1a" stroke-width="4"/>'
+          f'<ellipse cx="{lx}" cy="{ly}" rx="11" ry="20" fill="#fff8e0"/>'
+          f'<path d="M {lx - 46} {ly - 70} L {lx + 46} {ly - 70} L {lx + 30} {ly - 96} L {lx - 30} {ly - 96} Z" fill="#3a2a1a"/>'
+          f'<path d="M {lx} {ly - 96} L {lx} {ly - 120}" stroke="#3a2a1a" stroke-width="5"/><circle cx="{lx}" cy="{ly - 126}" r="9" fill="none" stroke="#3a2a1a" stroke-width="4"/>'
+          + _snowcap(lx - 30, lx + 30, ly - 96, 10, 9113))
+    return svg_render(s)
+
+
+TENT = (170, 990, 430, 1200, (580, 130))    # shirin_tent(): the pavilion's walls x0..x1, the eaves y, the foot y, the roof's peak
+TENT_DOOR = (490, 670)                     # shirin_tent(): the door between x 490 and 670 (open: the flaps tied back, the lit inside)
+TENT_PANEL = (690, 560, 960, 1190)         # shirin_tent(): the glowing wall right of the door where Shirin's shadow falls (x0, y0, x1, y1)
+TENT_SEAT = (830, 1186)                    # shirin_tent(): Shirin's seat inside, behind TENT_PANEL (her lady_profile shadow at scale ~1.1)
+TENT_FLOOR = 1270                          # shirin_tent(): the musician's rug outside at the left (sit at floor y ~1270, x ~170-330)
+BRAZIER = (950, 1286)                      # shirin_tent(): the brazier's bowl (the fire is drawn by the scenes)
+
+
+def shirin_tent(door_open=False):
+    """Shirin's small round pavilion in Khosrow's camp on the snowy night: cream silk with two indigo bands of gold lozenges, a scalloped valance, snow on the
+    conical roof; it glows from the lamp inside (her shadow falls on TENT_PANEL, drawn by the scenes); far tents of the camp glow on a dark
+    ridge; a rug laid on the snow at the left for the musician (TENT_FLOOR), a brazier at the right (BRAZIER). door_open=True: the flaps
+    tied back, the lit inside (cushions, a lamp) behind the doorway"""
+    x0, x1, eav, foot, (px, py) = TENT
+    d0, d1 = TENT_DOOR
+    s = ("<defs>" + FILTERS + lg("ntsky", NIGHTSKY) + lg("ntsnow", [(0, "#8e9aba", 1), (0.5, "#a6b2cc", 1), (1, "#7c88aa", 1)])
+         + rg("ntglow", 580, 980, 560, [(0, "#ffcf8a", 0.5), (0.4, "#f0a060", 0.2), (1, "#000", 0)])
+         + rg("ntbraz", BRAZIER[0], BRAZIER[1] - 40, 380, [(0, "#ffb060", 0.45), (0.4, "#e07030", 0.15), (1, "#000", 0)])
+         + lg("ntwall", [(0, "#f6d6a8", 1), (1, "#e8b07a", 1)]) + lg("ntin", [(0, "#ffe6b0", 1), (1, "#f0a860", 1)])
+         + f'<clipPath id="ntclip"><rect x="{x0}" y="{eav}" width="{x1 - x0}" height="{foot - eav}"/></clipPath>' + "</defs>")
+    s += f'<rect width="{W}" height="{H}" fill="url(#ntsky)"/>'
+    s += clouds(W, 9121, [210, 330, 450], col="#2a3554", hi="#56648c", op=0.6)
+    s += f'<path d="{ridge(W, 930, 90, 9122, rough=0.4)}" fill="#202a44"/>'
+    r = random.Random(9123)
+    for k in range(9):                                                   # far tents of the camp, glowing
+        tx = r.uniform(-20, W + 20); ty = 900 + r.uniform(-10, 30); tw = r.uniform(40, 70)
+        s += (f'<path d="M {tx - tw / 2:.0f} {ty:.0f} L {tx:.0f} {ty - tw * 0.8:.0f} L {tx + tw / 2:.0f} {ty:.0f} Z" fill="#e8a868" opacity="0.85"/>'
+              f'<circle cx="{tx:.0f}" cy="{ty - tw * 0.3:.0f}" r="{tw:.0f}" fill="#ffb060" opacity="0.12" filter="url(#b12)"/>')
+    s += f'<rect x="0" y="930" width="{W}" height="{H - 930}" fill="url(#ntsnow)"/>'
+    s += f'<rect x="0" y="900" width="{W}" height="80" fill="#c8d2e8" opacity="0.25" filter="url(#b20)"/>'
+    # the pavilion: walls in stripes, glowing
+    s += f'<rect x="{x0}" y="{eav}" width="{x1 - x0}" height="{foot - eav}" fill="url(#ntwall)" stroke="#5a2a1a" stroke-width="4"/>'
+    for yb, hb in ((eav + 70, 46), (foot - 70, 46)):                    # two ornamental bands: indigo with gold lozenges and rosettes
+        s += f'<rect x="{x0}" y="{yb}" width="{x1 - x0}" height="{hb}" fill="#2a3a7a" opacity="0.85"/>'
+        s += "".join(f'<path d="M {xx} {yb + hb / 2} l 14 -14 l 14 14 l -14 14 Z" fill="#e0b040" opacity="0.9"/>' for xx in range(x0 + 6, x1 - 20, 40))
+        s += f'<path d="M {x0} {yb} L {x1} {yb} M {x0} {yb + hb} L {x1} {yb + hb}" stroke="#e0b040" stroke-width="4"/>'
+    for xx in range(x0 + 40, x1, 80):                                    # the poles' seams under the fabric
+        s += f'<path d="M {xx} {eav + 116} L {xx} {foot - 70}" stroke="#c88a5a" stroke-width="3" opacity="0.5"/>'
+    s += f'<rect x="{x0}" y="{eav}" width="{x1 - x0}" height="{foot - eav}" fill="url(#ntglow)"/>'
+    if door_open:
+        s += (f'<path d="M {d0} {foot} L {d0} {eav + 40} Q {(d0 + d1) / 2} {eav + 10}, {d1} {eav + 40} L {d1} {foot} Z" fill="url(#ntin)"/>'
+              f'<path d="M {d0 + 8} {foot - 20} C {d0 + 30} {foot - 80}, {d1 - 30} {foot - 80}, {d1 - 8} {foot - 20} Z" fill="#b8402a"/>'
+              f'<ellipse cx="{(d0 + d1) / 2}" cy="{eav + 150}" rx="16" ry="26" fill="#fff6d8"/>'
+              f'<circle cx="{(d0 + d1) / 2}" cy="{eav + 150}" r="70" fill="#fff0c0" opacity="0.35" filter="url(#b12)"/>')
+        for sd, xa in ((-1, d0), (1, d1)):                               # the flaps tied back
+            s += (f'<path d="M {xa} {eav + 30} C {xa + sd * 40} {eav + 200}, {xa + sd * 70} {eav + 300}, {xa + sd * 60} {foot} L {xa + sd * 110} {foot} '
+                  f'C {xa + sd * 120} {eav + 260}, {xa + sd * 60} {eav + 120}, {xa + sd * 20} {eav + 20} Z" fill="#e0985e" stroke="#5a2a1a" stroke-width="3"/>'
+                  f'<path d="M {xa + sd * 50} {eav + 330} L {xa + sd * 96} {eav + 330}" stroke="#c9a24a" stroke-width="6"/>')
+    else:
+        s += (f'<path d="M {(d0 + d1) / 2} {eav + 20} L {(d0 + d1) / 2} {foot}" stroke="#8a3a22" stroke-width="5"/>'
+              f'<path d="M {d0} {foot} L {d0 + 10} {eav + 30} M {d1} {foot} L {d1 - 10} {eav + 30}" stroke="#a8502e" stroke-width="3" opacity="0.6"/>'
+              f'<rect x="{d0}" y="{eav}" width="{d1 - d0}" height="{foot - eav}" fill="#fff0c8" opacity="0.18"/>')
+    # the valance and the roof
+    s += (f'<path d="M {x0 - 30} {eav + 10} L {px} {py} L {x1 + 30} {eav + 10} Z" fill="#e8c090" stroke="#5a2a1a" stroke-width="4"/>'
+          f'<path d="M {px} {py} L {x0 + 60} {eav + 4} M {px} {py} L {px - 90} {eav + 6} M {px} {py} L {px + 90} {eav + 6} M {px} {py} L {x1 - 60} {eav + 4}" '
+          f'stroke="#c8402a" stroke-width="10" opacity="0.6"/>'
+          f'<path d="M {px - 120} {py + 140} C {px - 60} {py + 110}, {px + 40} {py + 120}, {px + 130} {py + 150} L {px + 230} {py + 250} '
+          f'C {px + 120} {py + 220}, {px - 60} {py + 230}, {px - 220} {py + 260} Z" fill="#eef2fa" opacity="0.92"/>'
+          f'<path d="M {x0 - 60} {eav + 4} C {x0 + 80} {eav - 30}, {x1 - 80} {eav - 30}, {x1 + 60} {eav + 4} L {x1 + 30} {eav + 16} L {x0 - 30} {eav + 16} Z" fill="#eef2fa" opacity="0.85"/>')
+    sc = ""
+    n = 14
+    for k in range(n):
+        a = x0 - 30 + (x1 - x0 + 60) * k / n; b = x0 - 30 + (x1 - x0 + 60) * (k + 1) / n
+        sc += f'<path d="M {a:.0f} {eav + 12} L {b:.0f} {eav + 12} Q {(a + b) / 2:.0f} {eav + 66} {a:.0f} {eav + 12} Z" fill="{"#c8402a" if k % 2 else "#e0b040"}" stroke="#5a2a1a" stroke-width="2"/>'
+    s += sc
+    s += (f'<path d="M {px} {py} L {px} {py - 80}" stroke="#3a2a1a" stroke-width="6"/><circle cx="{px}" cy="{py - 84}" r="10" fill="#e0b85a"/>'
+          f'<path d="M {px} {py - 78} C {px + 40} {py - 92}, {px + 80} {py - 64}, {px + 120} {py - 78} L {px + 110} {py - 54} C {px + 70} {py - 40}, {px + 40} {py - 66}, {px} {py - 54} Z" fill="#6ea8de"/>')
+    # snow drifted at the foot, the rug, the brazier's stand, the glow on the snow
+    s += f'<path d="M 0 {foot + 10} C 200 {foot - 20}, 880 {foot - 24}, {W} {foot + 6} L {W} {foot + 60} L 0 {foot + 60} Z" fill="#c4cee4"/>'
+    s += (f'<path d="M 60 {TENT_FLOOR - 8} L 430 {TENT_FLOOR - 8} L 470 {TENT_FLOOR + 60} L 20 {TENT_FLOOR + 60} Z" fill="#8a1e22" stroke="#3a0a0a" stroke-width="3"/>'
+          f'<path d="M 80 {TENT_FLOOR + 4} L 416 {TENT_FLOOR + 4} L 446 {TENT_FLOOR + 48} L 46 {TENT_FLOOR + 48} Z" fill="none" stroke="#e0b040" stroke-width="5"/>')
+    bx, by = BRAZIER
+    s += (f'<path d="M {bx - 50} {by + 8} L {bx - 70} {by + 90} M {bx + 50} {by + 8} L {bx + 70} {by + 90} M {bx} {by + 14} L {bx} {by + 96}" stroke="#2a1a12" stroke-width="9"/>'
+          f'<path d="M {bx - 74} {by - 10} L {bx + 74} {by - 10} C {bx + 60} {by + 30}, {bx - 60} {by + 30}, {bx - 74} {by - 10} Z" fill="#6a4a2a" stroke="#1a100a" stroke-width="4"/>')
+    s += f'<rect width="{W}" height="{H}" fill="url(#ntbraz)"/>'
+    r = random.Random(9124)
+    for k in range(16):
+        x = r.uniform(-40, W + 40); y = r.uniform(foot + 80, H); sc_ = 0.6 + (y - foot) / 500
+        s += f'<ellipse cx="{x:.0f}" cy="{y:.0f}" rx="{70 * sc_:.0f}" ry="{9 * sc_:.0f}" fill="#eef2fa" opacity="0.4"/>'
+    return svg_render(s)
+
+
+# ================================================================ part 10: Khosrow's tomb
+TOMB_DOOR = (470, 610, 760, 1000)     # tomb(): the door in the portal (x0, x1, apex y, foot y); the tomb stands on the hill at foot y 1000
+TOMB_PATH = [(-40, 1290), (90, 1230), (220, 1160), (330, 1100), (420, 1050), (500, 1012)]   # tomb(): the path up to the door
+TOMB_CLOSE = (300, 780, 470, 1300)    # tomb_door(): the door's opening in the close (x0, x1, apex y, foot y); Shirin stands at feet y ~1320
+TOMBPAL = {   # sky stops, the hill (top, bottom), the brick (lit, shade, line), the dome's tiles (lit, shade), the door's light
+    "dusk": (SKY["dusk"], ("#b88a6a", "#6a4a3a"), ("#d4a47a", "#9a6e4e", "#6a4430"), ("#3a9aa6", "#1e5a66"), 0.0),
+    "night": (SKY["night"], ("#3a3e58", "#1a1c2c"), ("#5a5870", "#3e3c52", "#26243a"), ("#2a5a6a", "#163440"), 1.0),
+}
+
+
+def tomb(pal="dusk"):
+    """Khosrow's tomb on a low hill outside Mada'in: a square chamber of brick with a tall portal (the door TOMB_DOOR), a drum of turquoise
+    tiles and a ribbed turquoise dome with a gold finial, dark cypresses at the sides, a path coming up from the lower left (TOMB_PATH);
+    pal "dusk" (the sun gone down at the left) or "night" (stars, a thin warm light at the door's edges)"""
+    sky, (hill_t, hill_b), (bl, bs, bline), (tl, ts), lit = TOMBPAL[pal]
+    x0, x1, top, foot = TOMB_DOOR
+    s = ("<defs>" + FILTERS + lg("tbsky", sky) + lg("tbhill", [(0, hill_t, 1), (1, hill_b, 1)])
+         + lg("tbdome", [(0, tl, 1), (1, ts, 1)], vertical=False)
+         + rg("tbsun", 120, 980, 640, [(0, "#ffd8a0", 0.7 if pal == "dusk" else 0.0), (0.4, "#f09a70", 0.25 if pal == "dusk" else 0.0), (1, "#000", 0)]) + "</defs>")
+    s += f'<rect width="{W}" height="{H}" fill="url(#tbsky)"/><rect width="{W}" height="{H}" fill="url(#tbsun)"/>'
+    if pal == "night":
+        s += stars(10101, 140, 900)
+        s += '<circle cx="860" cy="420" r="34" fill="#f4f0e0"/><circle cx="860" cy="420" r="120" fill="#dfe6ff" opacity="0.12" filter="url(#b20)"/>'
+    else:
+        s += clouds(W, 10102, [380, 470, 560], col="#e07e68", hi="#ffc48a", op=0.5)
+    s += f'<path d="{ridge(W, 960, 70, 10103, rough=0.4)}" fill="{"#6a4a6a" if pal == "dusk" else "#1e2238"}" opacity="0.8"/>'
+    s += f'<path d="M -40 1010 C 200 960, 860 950, 1120 1000 L 1120 {H} L -40 {H} Z" fill="url(#tbhill)"/>'
+    # cypresses behind and beside the tomb
+    for cx_, h_, sh in ((170, 520, 1.0), (260, 420, 0.9), (900, 540, 1.0), (810, 400, 0.9), (60, 360, 0.8), (1010, 380, 0.8)):
+        s += zbg.cypress(cx_, 1010, h_, col="#1e2a22" if pal == "dusk" else "#10161a", dark="#121a14" if pal == "dusk" else "#080c10")
+    # the chamber, the portal, the drum and the dome
+    s += f'<rect x="330" y="640" width="420" height="{foot - 640}" fill="{bl}" stroke="{bline}" stroke-width="4"/>'
+    s += f'<rect x="330" y="640" width="70" height="{foot - 640}" fill="{bs}" opacity="0.8"/>'
+    for k in range(9):
+        y = 670 + k * 38
+        s += f'<path d="M 330 {y} L 750 {y}" stroke="{bline}" stroke-width="2" opacity="0.35"/>'
+    s += f'<path d="M 380 640 L 380 560 L 700 560 L 700 640 Z" fill="{ts}" stroke="{bline}" stroke-width="3"/>'
+    s += "".join(f'<path d="M {x} 600 l 12 -12 l 12 12 l -12 12 Z" fill="#e0b85a" opacity="0.8"/>' for x in range(392, 690, 34))
+    s += (f'<path d="M 372 562 C 372 420, 450 312, 540 300 C 630 312, 708 420, 708 562 Z" fill="url(#tbdome)" stroke="{bline}" stroke-width="4"/>')
+    for k in range(-3, 4):                                                # the dome's ribs
+        s += f'<path d="M {540 + k * 46} 562 C {540 + k * 44} 430, {540 + k * 20} 330, 540 300" stroke="{ts}" stroke-width="5" fill="none" opacity="0.7"/>'
+    s += '<path d="M 540 300 L 540 250" stroke="#c9a24a" stroke-width="7"/><circle cx="540" cy="242" r="11" fill="#e0b85a"/>'
+    s += f'<path d="M 420 {foot} L 420 700 L 660 700 L 660 {foot} Z" fill="{bl}" stroke="{bline}" stroke-width="4"/>'
+    s += f'<path d="M 432 {foot} L 432 712 L 648 712 L 648 {foot}" fill="none" stroke="{tl}" stroke-width="8"/>'
+    door = f"M {x0} {foot} L {x0} {top + 90} Q {x0} {top + 10}, 540 {top} Q {x1} {top + 10}, {x1} {top + 90} L {x1} {foot} Z"
+    s += f'<path d="{door}" fill="#3a2414" stroke="#140a06" stroke-width="4"/>'
+    s += f'<path d="M 540 {top + 4} L 540 {foot}" stroke="#140a06" stroke-width="4"/>'
+    for yy in (840, 920):
+        s += f'<path d="M {x0 + 4} {yy} L {x1 - 4} {yy}" stroke="#1e1a1a" stroke-width="7"/>'
+    if lit:
+        s += (f'<path d="M 540 {top + 8} L 540 {foot - 2}" stroke="#ffc878" stroke-width="3" opacity="0.9"/>'
+              f'<path d="M {x0 + 6} {foot - 2} L {x1 - 6} {foot - 2}" stroke="#ffc878" stroke-width="4" opacity="0.9"/>'
+              f'<ellipse cx="540" cy="{foot + 6}" rx="90" ry="12" fill="#ffc878" opacity="0.35" filter="url(#b6)"/>')
+    s += f'<path d="M 400 {foot} L 680 {foot} L 700 {foot + 22} L 380 {foot + 22} Z" fill="{bs}" stroke="{bline}" stroke-width="3"/>'
+    # the path up the hill
+    pts = TOMB_PATH
+    left = [(x - 70 * (1 - i / (len(pts) - 1)) - 18, y) for i, (x, y) in enumerate(pts)]
+    right = [(x + 70 * (1 - i / (len(pts) - 1)) + 18, y + 10) for i, (x, y) in enumerate(pts)]
+    s += ('<path d="M ' + " L ".join(f"{x:.0f} {y:.0f}" for x, y in left + right[::-1]) + f' Z" fill="{"#d8b88e" if pal == "dusk" else "#5a5a74"}" opacity="0.85"/>')
+    r = random.Random(10104)
+    for _ in range(40):
+        x = r.uniform(0, W); y = r.uniform(1030, H); sc = 0.5 + (y - 1000) / 700
+        s += f'<path d="M {x:.0f} {y:.0f} l {-8 * sc:.0f} {-16 * sc:.0f} M {x:.0f} {y:.0f} l {6 * sc:.0f} {-18 * sc:.0f}" stroke="{"#7a6a3a" if pal == "dusk" else "#2a2c40"}" stroke-width="3" opacity="0.6"/>'
+    return svg_render(s)
+
+
+def tomb_door():
+    """the tomb's portal close at dusk: the brick face with its turquoise frame, the door's opening (TOMB_CLOSE) onto the dark chamber with a
+    faint lamp far inside, a stone threshold; the door's leaves are drawn by the scenes (tomb_doors)"""
+    x0, x1, top, foot = TOMB_CLOSE
+    s = ("<defs>" + FILTERS + lg("tdw", [(0, "#d0a078", 1), (1, "#a87a56", 1)]) + lg("tdin", [(0, "#140c0a", 1), (1, "#2a1a14", 1)])
+         + rg("tdlamp", 540, 1060, 260, [(0, "#ffc070", 0.35), (0.5, "#a05a2a", 0.1), (1, "#000", 0)])
+         + rg("tdsun", 0, 900, 900, [(0, "#ffd8a0", 0.35), (1, "#000", 0)]) + "</defs>")
+    s += f'<rect width="{W}" height="{H}" fill="url(#tdw)"/>'
+    for k in range(40):
+        y = 60 + k * 44
+        s += f'<path d="M 0 {y} L {W} {y}" stroke="#8a5e40" stroke-width="2" opacity="0.35"/>'
+        for x in range((k % 2) * 45, W, 90):
+            s += f'<path d="M {x} {y} L {x} {y + 44}" stroke="#8a5e40" stroke-width="1.6" opacity="0.25"/>'
+    s += f'<rect x="{x0 - 110}" y="{top - 150}" width="{x1 - x0 + 220}" height="{foot - top + 150}" fill="none" stroke="#2a7a86" stroke-width="40"/>'
+    s += f'<rect x="{x0 - 110}" y="{top - 150}" width="{x1 - x0 + 220}" height="{foot - top + 150}" fill="none" stroke="#e8dcc0" stroke-width="4" stroke-dasharray="14 10" opacity="0.7"/>'
+    door = f"M {x0} {foot} L {x0} {top + 200} Q {x0} {top + 30}, 540 {top} Q {x1} {top + 30}, {x1} {top + 200} L {x1} {foot} Z"
+    s += f'<path d="{door}" fill="url(#tdin)" stroke="#5a3a24" stroke-width="6"/>'
+    s += f'<rect width="{W}" height="{H}" fill="url(#tdlamp)"/>'
+    s += ('<path d="M 528 1080 C 520 1060, 530 1040, 540 1026 C 550 1040, 560 1060, 552 1080 Z" fill="#ffcf6a" opacity="0.7"/>'
+          '<path d="M 500 1090 L 580 1090 L 570 1110 L 510 1110 Z" fill="#3a2a1a" opacity="0.8"/>')
+    s += (f'<path d="M {x0 - 40} {foot} L {x1 + 40} {foot} L {x1 + 70} {foot + 40} L {x0 - 70} {foot + 40} Z" fill="#b08a66" stroke="#6a4a34" stroke-width="3"/>'
+          f'<rect x="0" y="{foot + 40}" width="{W}" height="{H - foot - 40}" fill="#9a7a5a"/>'
+          f'<rect x="0" y="{foot + 40}" width="{W}" height="{H - foot - 40}" fill="#2a1a22" opacity="0.35"/>')
+    s += f'<rect width="{W}" height="{H}" fill="url(#tdsun)"/>'
+    return svg_render(s)
+
+
+def tomb_doors(k=1.0):
+    """the tomb's two leaves of dark wood with bronze studs, k 0 open against the jambs .. 1 shut (svg for the mid layer of tomb_door())"""
+    x0, x1, top, foot = TOMB_CLOSE
+    cx, half = (x0 + x1) / 2, (x1 - x0) / 2
+    o = ""
+    for sd in (-1, 1):
+        w = half * max(0.03, k)
+        xa = cx + sd * half
+        xb = xa - sd * w
+        lo, hi = min(xa, xb), max(xa, xb)
+
+        def arch_y(x):
+            u = abs(x - cx) / half
+            return top + 200 * (u ** 1.8)
+        pts = [(lo, foot), (lo, arch_y(lo)), (hi, arch_y(hi)), (hi, foot)]
+        o += '<path d="M ' + " L ".join(f"{x:.1f} {y:.1f}" for x, y in pts) + ' Z" fill="#3e2616" stroke="#140a06" stroke-width="4"/>'
+        for yy in (760, 960, 1160):
+            o += f'<path d="M {lo + 3:.1f} {yy} L {hi - 3:.1f} {yy}" stroke="#7a5a2a" stroke-width="9"/>'
+            nst = max(1, int((hi - lo) / 40))
+            for j in range(nst):
+                xx = lo + (hi - lo) * (j + 0.5) / nst
+                o += f'<circle cx="{xx:.1f}" cy="{yy}" r="6" fill="#c89a4a" stroke="#3a2410" stroke-width="1.5"/>'
+    return o

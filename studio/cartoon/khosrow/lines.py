@@ -376,6 +376,94 @@ LINES = [
   "My own words. She sent my own words, back to me."),
  ("p8s6e",8,6,"NARRATOR","And one snowy night, Khosrow rode to Shirin's palace.","و یک شبِ برفی، خسرو به سوی قصرِ شیرین تاخت.",
   "And one snowy night, Khosro rode to Sheereen's palace."),
+ # ---- part 9 · The Snowy Night (Nizami: on a winter night Khosrow comes to Shirin's castle; she has the gate shut and speaks to him from
+ # the roof: he married Maryam, then went after Shakar of Isfahan, and now comes to her in secret; she will be his wife by law, before
+ # everyone, or nothing; they quarrel in the snow and he leaves angry; she weeps, then rides secretly to his camp; at his feast the
+ # musicians Barbad (for Khosrow) and Nakisa (for Shirin) sing each one's heart to the other (music only here, no lyrics); she comes out,
+ # they make peace; they marry in Mada'in; she counsels him and he becomes a just king; years later his son Shiruyeh (Maryam's son)
+ # grows up dark and ambitious). Hook: "No gate is closed to me!" — "This gate is."
+ ("p9s3a",9,3,"NARRATOR","Shirin saw Khosrow riding through the snow… and she closed her gate.","شیرین دید که خسرو از میانِ برف می‌آید… و دروازه‌اش را بست.",
+  "Sheereen saw Khosro riding through the snow. And she closed her gate."),
+ ("p9s3b",9,3,"KHOSROW","Shirin! It's me, Khosrow! Open the gate!","شیرین! منم، خسرو! دروازه را باز کن!","Sheereen! It's me, Khosro! Open the gate!"),
+ ("p9s3c",9,3,"SHIRIN","Why now, Khosrow? Why tonight?","چرا حالا، خسرو؟ چرا امشب؟","Why now, Khosro? Why tonight?"),
+ ("p9s3d",9,3,"KHOSROW","It's cold, and the snow is deep. Let me in.","هوا سرد است و برف سنگین. بگذار بیایم تو.",None),
+ ("p9s3e",9,3,"SHIRIN","You married Maryam… and then you found Shakar, in Isfahan.","تو با مریم ازدواج کردی… و بعد هم شکر را در اصفهان پیدا کردی.",
+  "You married Maryam. And then, you found Shakar, in Isfahaan."),
+ ("p9s3f",9,3,"SHIRIN","And now you remember Shirin?","و حالا یادِ شیرین افتاده‌ای؟","And now, you remember Sheereen?"),
+ ("p9s3g",9,3,"KHOSROW","I never stopped loving you, Shirin.","من هیچ‌وقت از دوست داشتنت دست نکشیدم، شیرین.","I never stopped loving you, Sheereen."),
+ ("p9s3h",9,3,"SHIRIN","Then don't come to me in secret, like a thief.","پس پنهانی، مثلِ یک دزد، سراغم نیا.","Then don't come to me in secret, like a thief."),
+ ("p9s3i",9,3,"SHIRIN","Come as a husband… in the light of day.","مثلِ یک همسر بیا… در روشنایی روز.","Come as a husband. In the light of day."),
+ ("p9s3j",9,3,"KHOSROW","I am the king! No gate is closed to me!","من پادشاهم! هیچ دروازه‌ای به رویم بسته نیست!",None),
+ ("p9s3k",9,3,"SHIRIN","This gate is.","این دروازه بسته است.","This gate, is."),
+ ("p9s3l",9,3,"KHOSROW","Then keep your gate… and your pride!","پس دروازه‌ات را نگه دار… و غرورت را هم!","Then keep your gate. And your pride!"),
+ ("p9s3m",9,3,"NARRATOR","Khosrow rode away in anger… and Shirin cried until morning.","خسرو با خشم رفت… و شیرین تا صبح گریه کرد.",
+  "Khosro rode away in anger. And Sheereen cried until morning."),
+ ("p9s4a",9,4,"NARRATOR","Shirin couldn't sleep. In secret, she rode after him to his camp.","شیرین خوابش نمی‌برد. پنهانی، به دنبالش تا اردوگاهش رفت.",
+  "Sheereen couldn't sleep. In secret, she rode after him, to his camp."),
+ ("p9s4b",9,4,"NARRATOR","In the king's tent, his musician Barbad played the song of Khosrow's heart…",
+  "در خیمه‌ی شاه، نوازنده‌اش باربد، آهنگِ دلِ خسرو را نواخت…","In the king's tent, his musician, Barbad, played the song of Khosro's heart."),
+ ("p9s4c",9,4,"NARRATOR","…and close by, Nakisa answered with the song of Shirin's heart.","…و همان نزدیکی، نکیسا با آهنگِ دلِ شیرین جواب داد.",
+  "And close by, Nakeesa answered, with the song of Sheereen's heart."),
+ ("p9s4d",9,4,"KHOSROW","That song… Shirin? Is it you?","این آهنگ… شیرین؟ تویی؟","That song. Sheereen? Is it you?"),
+ ("p9s4e",9,4,"SHIRIN","Yes, Khosrow. It's me.","آری، خسرو. منم.","Yes, Khosro. It's me."),
+ ("p9s4f",9,4,"KHOSROW","Forgive me. I'll come to you as a husband… before the whole world.","مرا ببخش. مثلِ یک همسر به سراغت می‌آیم… در برابرِ همه‌ی دنیا.",
+  "Forgive me. I'll come to you as a husband. Before the whole world."),
+ ("p9s4g",9,4,"SHIRIN","Then my gate is open… forever.","پس دروازه‌ی من باز است… برای همیشه.","Then my gate is open. Forever."),
+ ("p9s5a",9,5,"NARRATOR","So in Mada'in, Khosrow and Shirin were married at last… and the whole city celebrated.",
+  "و این‌گونه در مدائن، خسرو و شیرین سرانجام با هم ازدواج کردند… و همه‌ی شهر جشن گرفت.",
+  "So in Madaa-een, Khosro and Sheereen were married at last. And the whole city celebrated."),
+ ("p9s5b",9,5,"NARRATOR","Shirin was the queen now… and the king's wisest adviser.","حالا شیرین ملکه بود… و داناترین مشاورِ شاه.",
+  "Sheereen was the queen now. And the king's wisest adviser."),
+ ("p9s5c",9,5,"SHIRIN","Listen to your people, Khosrow. A fair king is never forgotten.","به مردمت گوش بده، خسرو. پادشاهِ عادل هرگز فراموش نمی‌شود.",
+  "Listen to your people, Khosro. A fair king is never forgotten."),
+ ("p9s5d",9,5,"KHOSROW","With you beside me… I'll be that king.","با تو در کنارم… همان پادشاه خواهم بود.","With you beside me. I'll be that king."),
+ ("p9s6a",9,6,"NARRATOR","Years passed. But in the dark corners of the palace… someone was watching.","سال‌ها گذشت. اما در گوشه‌های تاریکِ کاخ… کسی تماشا می‌کرد.",
+  "Years passed. But in the dark corners of the palace, someone was watching."),
+ ("p9s6b",9,6,"NARRATOR","Khosrow's own son… Shiruyeh.","پسرِ خودِ خسرو… شیرویه.","Khosro's own son. Sheeroo-yeh."),
+ ("p9s6c",9,6,"SHIRUYEH_W","One day, that throne will be mine.","یک روز، آن تخت مالِ من می‌شود.",None),
+ # ---- part 10 · Shiruyeh (Nizami: Khosrow, old and wise now, is overthrown by his son Shiruyeh and shut in a prison; Shirin stays with him
+ # and comforts him; one night a man sent by Shiruyeh comes into the cell and Khosrow's life ends there (never shown: a shadow, a lamp going
+ # out); Shiruyeh asks Shirin to be his wife; she agrees on a condition, gives her wealth to the poor, dresses in her finest clothes and goes
+ # into Khosrow's tomb, and the door closes: she stays with him forever (nothing shown or described); Nizami ends on faithful love). The
+ # old king's four gifts of part 1 return. Hook: "Shiruyeh… my own son?" — "I am the king now."
+ ("p10s3a",10,3,"NARRATOR","Prince Shiruyeh wanted his father's throne… and one night, his men took the palace.",
+  "شاهزاده شیرویه تختِ پدرش را می‌خواست… و یک شب، مردانش کاخ را گرفتند.",
+  "Prince Sheeroo-yeh wanted his father's throne. And one night, his men took the palace."),
+ ("p10s3b",10,3,"KHOSROW_OLD","Shiruyeh… my own son?","شیرویه… پسرِ خودم؟","Sheeroo-yeh. My own son?"),
+ ("p10s3c",10,3,"SHIRUYEH","I am the king now. Take him to the prison.","حالا من پادشاهم. او را به زندان ببرید.",None),
+ ("p10s3d",10,3,"SHIRIN","Then take me too. Where he goes, I go.","پس مرا هم ببرید. هر جا او برود، من هم می‌روم.",None),
+ ("p10s3e",10,3,"NARRATOR","So the great king was locked in a dark prison… and Shirin stayed beside him.",
+  "و این‌گونه، شاهِ بزرگ در زندانی تاریک حبس شد… و شیرین کنارش ماند.",
+  "So the great king was locked in a dark prison. And Sheereen stayed beside him."),
+ ("p10s4a",10,4,"KHOSROW_OLD","You could be free, Shirin. Why do you stay here?","تو می‌توانستی آزاد باشی، شیرین. چرا این‌جا می‌مانی؟",
+  "You could be free, Sheereen. Why do you stay here?"),
+ ("p10s4b",10,4,"SHIRIN","Once, on a snowy night, I closed my gate to you.","یک بار، در یک شبِ برفی، دروازه‌ام را به رویت بستم.",
+  "Once, on a snowy night, I closed my gate to you."),
+ ("p10s4c",10,4,"SHIRIN","I will never close it again.","دیگر هرگز آن را نمی‌بندم.",None),
+ ("p10s4d",10,4,"KHOSROW_OLD","My grandfather promised me four gifts… and you were the best one.","پدربزرگم چهار هدیه به من وعده داده بود… و تو بهترینشان بودی.",
+  "My grandfather promised me four gifts. And you, were the best one."),
+ ("p10s4h",10,4,"SHIRIN","And you were my gift. Sleep now, Khosrow… I'm here.","و تو هم هدیه‌ی من بودی. حالا بخواب، خسرو… من کنارت هستم.",
+  "And you were my gift. Sleep now, Khosro. I'm here."),
+ ("p10s4e",10,4,"NARRATOR","That night, as they slept, a dark shadow came through the door…","آن شب، وقتی خواب بودند، سایه‌ای تاریک از در وارد شد…",None),
+ ("p10s4f",10,4,"NARRATOR","…and the lamp went out.","…و چراغ خاموش شد.","And the lamp, went out."),
+ ("p10s4g",10,4,"NARRATOR","In the morning, Shirin was alone. Khosrow was gone.","صبح که شد، شیرین تنها بود. خسرو رفته بود.",
+  "In the morning, Sheereen was alone. Khosro was gone."),
+ ("p10s5a",10,5,"SHIRUYEH","Shirin, my father is gone. Now you will be my queen.","شیرین، پدرم رفته. حالا تو ملکه‌ی من می‌شوی.",
+  "Sheereen, my father is gone. Now you will be my queen."),
+ ("p10s5b",10,5,"SHIRIN","First, let me go to Khosrow's tomb… to say goodbye.","اول بگذار به آرامگاهِ خسرو بروم… تا با او خداحافظی کنم.",
+  "First, let me go to Khosro's tomb. To say goodbye."),
+ ("p10s5c",10,5,"SHIRUYEH","Go, then. And come back to me.","پس برو. و پیشِ من برگرد.",None),
+ ("p10s5g",10,5,"NARRATOR","But Shirin had already made her choice.","اما شیرین تصمیمش را گرفته بود.","But Sheereen had already made her choice."),
+ ("p10s5d",10,5,"NARRATOR","Shirin gave all her gold to the poor… and went to the tomb in her finest clothes.",
+  "شیرین همه‌ی طلاهایش را به فقیران بخشید… و با بهترین لباسش به آرامگاه رفت.",
+  "Sheereen gave all her gold to the poor. And went to the tomb, in her finest clothes."),
+ ("p10s5e",10,5,"NARRATOR","She went inside… and the door closed behind her.","به درون رفت… و در پشتِ سرش بسته شد.","She went inside. And the door closed behind her."),
+ ("p10s5f",10,5,"NARRATOR","And Shirin stayed with Khosrow… forever.","و شیرین برای همیشه کنارِ خسرو ماند.","And Sheereen stayed with Khosro. Forever."),
+ ("p10s6a",10,6,"NARRATOR","Thrones fall, and kings are forgotten.","تخت‌ها فرو می‌ریزند و پادشاهان فراموش می‌شوند.",None),
+ ("p10s6b",10,6,"NARRATOR","But a faithful heart… is remembered forever.","اما دلِ وفادار… برای همیشه به یاد می‌ماند.","But a faithful heart. Is remembered forever."),
+ ("p10s6c",10,6,"NARRATOR","This was the story of Khosrow and Shirin, as the poet Nizami told it, more than eight hundred years ago.",
+  "این داستانِ خسرو و شیرین بود، همان‌طور که نظامیِ شاعر بیش از هشتصد سال پیش سروده است.",
+  "This was the story of Khosro and Sheereen. As the poet Nezaami told it, more than eight hundred years ago."),
 ]
 # speaker -> (libritts speaker id, length_scale, semitone shift, volume). The narrator is the same in every series.
 # Pick ids that fit each role and differ from the other roles of the same part; "_W" roles are whispers.
@@ -405,6 +493,11 @@ VOICES = {
  "KHOSROW_W": (805, 1.15, 0, 0.75),
  # part 8 (711 ≈ 179 Hz, a low woman's voice, one semitone down, slow, with a slight tremble (FX): the old woman who carries the lie)
  "OLD_WOMAN": (711, 1.15, -1, 1.0),
+ # part 9 (147 ≈ 122 Hz, a young man's voice with the flattest pitch of the candidates (≈ 2 semitones of spread): Khosrow's son Shiruyeh,
+ # cold; here a murmur to himself (_W), in part 10 his full voice; the musicians Barbad and Nakisa only play)
+ "SHIRUYEH": (147, 1.15, 0, 1.0), "SHIRUYEH_W": (147, 1.2, 0, 0.8),
+ # part 10 (Khosrow old: his own voice 805, one semitone down and a little slower)
+ "KHOSROW_OLD": (805, 1.15, -1, 1.0),
 }
 # slower takes for learners (per-line length factors, see voices.py)
 SPEED = {lid: 1.2 for lid, part, *_ in LINES if part == 1}
@@ -446,3 +539,11 @@ SPEED.update({"p8s4e": 1.5, "p8s5e": 1.3, "p8s4c": 1.3, "p8s6d": 1.25, "p8s5b": 
 FX.update({lid: "vibrato=f=5.5:d=0.12" for lid, part, scene, spk, *_ in LINES if part == 8 and spk == "OLD_WOMAN"})
 FX.update({lid: "atempo=0.8" for lid, part, scene, spk, *_ in LINES if part == 8 and spk == "FARHAD"})
 FX.update({"p8s4e": "atempo=0.72"})
+# part 9: slower takes for learners (the quarrel at the gate clear and a little slow; the short answers slower still)
+SPEED.update({lid: 1.2 for lid, part, *_ in LINES if part == 9})
+SPEED.update({"p9s3k": 1.45, "p9s3c": 1.3, "p9s3f": 1.3, "p9s3g": 1.3, "p9s3i": 1.3, "p9s4d": 1.3, "p9s4e": 1.35, "p9s4g": 1.35,
+              "p9s5d": 1.3, "p9s6b": 1.3, "p9s6c": 1.25, "p9s3j": 1.1, "p9s3l": 1.15, "p9s4f": 1.45, "p9s3d": 1.3})
+# part 10: slower takes for learners (the last words slow and clear)
+SPEED.update({lid: 1.2 for lid, part, *_ in LINES if part == 10})
+SPEED.update({"p10s3b": 1.35, "p10s3d": 1.3, "p10s4c": 1.35, "p10s4f": 1.4, "p10s5c": 1.25, "p10s5f": 1.4, "p10s6a": 1.3, "p10s6b": 1.4,
+              "p10s4g": 1.3, "p10s4a": 1.25, "p10s4h": 1.3})
