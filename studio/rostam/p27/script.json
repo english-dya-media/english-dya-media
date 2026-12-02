@@ -1,0 +1,295 @@
+{
+ "episode": 14,
+ "part": 27,
+ "title_en": "The Tents",
+ "title_fa": "سراپرده‌ها",
+ "next_label": "NEXT PART",
+ "next_en": "Hojir's Lie",
+ "next_fa": "دروغ هجیر",
+ "handle": "@english_dya",
+ "scenes": [
+  {
+   "id": "S01",
+   "lines": [
+    {
+     "role": "SOHRAB",
+     "en": "You know every banner in that camp, Hojir.",
+     "fa": "تو همه‌ی درفش‌های آن اردو را می‌شناسی، هجیر.",
+     "pause": 0.3
+    },
+    {
+     "role": "SOHRAB",
+     "en": "Now show me... which tent is Rostam's.",
+     "fa": "حالا نشانم بده... سراپرده‌ی رستم کدام است.",
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "id": "TITLE",
+   "card": "title",
+   "dur": 4.0,
+   "lines": []
+  },
+  {
+   "id": "S02",
+   "lines": [
+    {
+     "role": "NARRATOR",
+     "en": "Sohrab sat beside his uncle's body until dawn.",
+     "fa": "سهراب تا سپیده‌دم کنار پیکر دایی‌اش نشست.",
+     "pause": 0.4
+    },
+    {
+     "role": "NARRATOR",
+     "verse": [
+      "چو افگند خور سوی بالا کمند",
+      "زبانه برآمد ز چرخ بلند"
+     ],
+     "pre": 2.0,
+     "en": "When the sun threw its lasso into the sky, a flame rose over the high heavens.",
+     "fa": "چون خورشید کمندش را به بالا افکند، زبانه‌ای از چرخ بلند برآمد.",
+     "pause": 0.6
+    },
+    {
+     "role": "NARRATOR",
+     "en": "Sohrab put on his armour, and took his Indian sword and his lasso...",
+     "fa": "سهراب زره پوشید و شمشیر هندی و کمندش را برداشت...",
+     "pause": 0.2
+    },
+    {
+     "role": "NARRATOR",
+     "en": "...and rode up to a high place above the plain.",
+     "fa": "...و بر بلندی‌ای بالای دشت رفت.",
+     "pause": 0.5
+    }
+   ]
+  },
+  {
+   "id": "S03",
+   "lines": [
+    {
+     "role": "NARRATOR",
+     "en": "Below him lay the whole army of Iran: tents, banners, horses and elephants.",
+     "fa": "زیر پایش همه‌ی سپاه ایران بود: سراپرده‌ها، درفش‌ها، اسب‌ها و پیل‌ها.",
+     "pause": 0.5
+    },
+    {
+     "role": "SOHRAB",
+     "en": "Somewhere down there is the man who killed my uncle...",
+     "fa": "آن پایین، جایی، مردی است که دایی‌ام را کشت...",
+     "pause": 0.3
+    },
+    {
+     "role": "SOHRAB",
+     "en": "...and somewhere down there is my father.",
+     "fa": "...و جایی آن پایین، پدرم است.",
+     "pause": 0.5
+    },
+    {
+     "role": "SOHRAB",
+     "en": "Bring me the prisoner. Bring me Hojir!",
+     "fa": "اسیر را بیاورید. هجیر را بیاورید!",
+     "pause": 0.5
+    }
+   ]
+  },
+  {
+   "id": "S04",
+   "lines": [
+    {
+     "role": "NARRATOR",
+     "en": "Hojir, the keeper of the White Fortress, had been his prisoner since the first day.",
+     "fa": "هجیر، نگهبان دژ سپید، از روز نخست اسیر او بود.",
+     "pause": 0.4
+    },
+    {
+     "role": "SOHRAB",
+     "en": "Listen to me, Hojir. An archer's arrow must fly straight.",
+     "fa": "گوش کن، هجیر. تیرِ کماندار باید راست برود.",
+     "pause": 0.3
+    },
+    {
+     "role": "SOHRAB",
+     "en": "A crooked arrow never finds its mark.",
+     "fa": "تیرِ کج هرگز به نشانه نمی‌خورد.",
+     "pause": 0.5
+    },
+    {
+     "role": "NARRATOR",
+     "verse": [
+      "سخن هرچه پرسم همه راست گوی",
+      "متاب از ره راستی هیچ روی"
+     ],
+     "pre": 2.0,
+     "en": "He said: whatever I ask, tell me the truth. Never turn from the road of truth.",
+     "fa": "گفت: هرچه می‌پرسم، راست بگو. هرگز از راه راستی روی برنگردان.",
+     "pause": 0.6
+    },
+    {
+     "role": "SOHRAB",
+     "en": "Tell me the truth, and you will have your freedom... and gold.",
+     "fa": "راستش را بگو تا آزادی‌ات را بگیری... و زر.",
+     "pause": 0.3
+    },
+    {
+     "role": "SOHRAB",
+     "en": "But if you lie to me, your place will be chains and prison.",
+     "fa": "اما اگر دروغ بگویی، جایت بند و زندان است.",
+     "pause": 0.4
+    },
+    {
+     "role": "HOJIR",
+     "en": "I will tell you all I know. Why should I lie?",
+     "fa": "هرچه بدانم می‌گویم. چرا دروغ بگویم؟",
+     "pause": 0.5
+    }
+   ]
+  },
+  {
+   "id": "S05",
+   "lines": [
+    {
+     "role": "SOHRAB",
+     "en": "That great tent in the middle, of seven colours...",
+     "fa": "آن سراپرده‌ی بزرگ در میانه، با هفت رنگ...",
+     "pause": 0.2
+    },
+    {
+     "role": "SOHRAB",
+     "en": "...a hundred elephants before it, and a banner with a golden moon. Whose is it?",
+     "fa": "...صد پیل در برابرش، و درفشی با ماهی زرین. از کیست؟",
+     "pause": 0.4
+    },
+    {
+     "role": "HOJIR",
+     "en": "That is the king of Iran, Kavus. Elephants and lions guard his door.",
+     "fa": "آن جایگاه شاه ایران، کاووس است. پیل‌ها و شیران بر درگاهش نگهبانند.",
+     "pause": 0.5
+    }
+   ]
+  },
+  {
+   "id": "S06",
+   "lines": [
+    {
+     "role": "SOHRAB",
+     "en": "And the black tent on the right, with an elephant on its banner?",
+     "fa": "و آن سراپرده‌ی سیاه در سمت راست، با پیلی بر درفشش؟",
+     "pause": 0.3
+    },
+    {
+     "role": "HOJIR",
+     "en": "Tus, son of Nowzar.",
+     "fa": "توس، پسر نوذر.",
+     "pause": 0.4
+    },
+    {
+     "role": "SOHRAB",
+     "en": "And the red one, with the golden lion?",
+     "fa": "و آن سراپرده‌ی سرخ، با شیر زرین؟",
+     "pause": 0.3
+    },
+    {
+     "role": "HOJIR",
+     "en": "Gudarz, son of Keshvad.",
+     "fa": "گودرز، پسر کشواد.",
+     "pause": 0.5
+    }
+   ]
+  },
+  {
+   "id": "S07",
+   "lines": [
+    {
+     "role": "NARRATOR",
+     "en": "Then Sohrab's eyes stopped on a green tent.",
+     "fa": "آنگاه چشم سهراب بر سراپرده‌ای سبز ماند.",
+     "pause": 0.5
+    },
+    {
+     "role": "NARRATOR",
+     "verse": [
+      "بپرسید کان سبز پرده‌سرای",
+      "یکی لشکری گشن پیشش به پای"
+     ],
+     "pre": 2.0,
+     "en": "He asked about that green pavilion... with a great army standing before it.",
+     "fa": "از آن سراپرده‌ی سبز پرسید... که سپاهی انبوه پیش آن ایستاده بود.",
+     "pause": 0.5
+    },
+    {
+     "role": "NARRATOR",
+     "en": "Before it, on a golden throne, sat a warrior with mighty shoulders.",
+     "fa": "پیش آن، بر تختی زرین، پهلوانی با بر و بازوی ستبر نشسته بود.",
+     "pause": 0.4
+    },
+    {
+     "role": "SOHRAB",
+     "en": "Look at him... Even sitting, he is taller than the men around him.",
+     "fa": "نگاهش کن... حتی نشسته، از مردانی که گردش ایستاده‌اند بلندتر است.",
+     "pause": 0.4
+    },
+    {
+     "role": "SOHRAB",
+     "en": "And that horse... as tall as he is, with a lasso hanging from its saddle.",
+     "fa": "و آن اسب... هم‌قد خودش، با کمندی که از زینش آویخته.",
+     "pause": 0.4
+    },
+    {
+     "role": "NARRATOR",
+     "en": "Over the tent flew a banner with a dragon on it... and a golden lion on top.",
+     "fa": "بر فراز سراپرده درفشی با نقش اژدها بود... و شیری زرین بر سرش.",
+     "pause": 0.4
+    },
+    {
+     "role": "SOHRAB",
+     "en": "There is no man in Iran like him... and no horse like his.",
+     "fa": "در ایران مردی چون او نیست... و اسبی چون اسبش.",
+     "pause": 0.5
+    }
+   ]
+  },
+  {
+   "id": "S08",
+   "lines": [
+    {
+     "role": "SOHRAB",
+     "en": "Tell me, Hojir... who is the man in the green tent?",
+     "fa": "بگو، هجیر... مردِ آن سراپرده‌ی سبز کیست؟",
+     "pause": 0.6
+    },
+    {
+     "role": "NARRATOR",
+     "en": "Hojir knew that tent. He knew that horse.",
+     "fa": "هجیر آن سراپرده را می‌شناخت. آن اسب را می‌شناخت.",
+     "pause": 0.3
+    },
+    {
+     "role": "NARRATOR",
+     "en": "It was Rostam.",
+     "fa": "رستم بود.",
+     "pause": 0.5
+    },
+    {
+     "role": "NARRATOR",
+     "en": "And he thought: if I tell him, this young giant will go straight to Rostam.",
+     "fa": "و با خود اندیشید: اگر بگویم، این جوانِ تنومند یکراست به سراغ رستم می‌رود.",
+     "pause": 0.5
+    },
+    {
+     "role": "HOJIR",
+     "en": "That man... he is...",
+     "fa": "آن مرد... او...",
+     "pause": 1.6
+    }
+   ]
+  },
+  {
+   "id": "END",
+   "card": "end",
+   "dur": 6.0,
+   "lines": []
+  }
+ ]
+}
