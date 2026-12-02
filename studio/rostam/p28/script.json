@@ -1,0 +1,289 @@
+{
+ "episode": 14,
+ "part": 28,
+ "title_en": "Hojir's Lie",
+ "title_fa": "دروغ هجیر",
+ "next_label": "NEXT PART",
+ "next_en": "Are You Rostam?",
+ "next_fa": "تو رستمی؟",
+ "handle": "@english_dya",
+ "scenes": [
+  {
+   "id": "S01",
+   "lines": [
+    {
+     "role": "SOHRAB",
+     "en": "Show me Rostam... or I will take your head!",
+     "fa": "رستم را نشانم بده... وگرنه سرت را می‌گیرم!",
+     "pause": 0.3
+    },
+    {
+     "role": "HOJIR",
+     "en": "Whoever looks for a fight with Rostam... is looking for his own death.",
+     "fa": "هرکه جنگ رستم را بجوید... مرگ خود را می‌جوید.",
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "id": "TITLE",
+   "card": "title",
+   "dur": 4.0,
+   "lines": []
+  },
+  {
+   "id": "S02",
+   "lines": [
+    {
+     "role": "NARRATOR",
+     "en": "Sohrab was looking for his father, Rostam, among the tents of Iran.",
+     "fa": "سهراب در میان سراپرده‌های ایران، پدرش رستم را می‌جست.",
+     "pause": 0.4
+    },
+    {
+     "role": "NARRATOR",
+     "en": "From a hill, he asked his prisoner, Hojir, to name them all.",
+     "fa": "از بالای تپه، از اسیرش هجیر خواست همه را نام ببرد.",
+     "pause": 0.4
+    },
+    {
+     "role": "SOHRAB",
+     "en": "Who is he, Hojir? The man in the green tent.",
+     "fa": "او کیست، هجیر؟ مردِ سراپرده‌ی سبز.",
+     "pause": 0.6
+    },
+    {
+     "role": "NARRATOR",
+     "verse": [
+      "چنین گفت کز چین یکی نامدار",
+      "بنوی بیامد بر شهریار"
+     ],
+     "pre": 2.0,
+     "en": "He said: a famous warrior from China... who has just come to the king.",
+     "fa": "گفت: نامداری از چین... که تازه نزد شاه آمده است.",
+     "pause": 0.5
+    },
+    {
+     "role": "SOHRAB",
+     "en": "From China? What is his name?",
+     "fa": "از چین؟ نامش چیست؟",
+     "pause": 0.4
+    },
+    {
+     "role": "HOJIR",
+     "en": "I do not know his name. I was in the White Fortress when he came.",
+     "fa": "نامش را نمی‌دانم. وقتی آمد، من در دژ سپید بودم.",
+     "pause": 0.5
+    }
+   ]
+  },
+  {
+   "id": "S03",
+   "lines": [
+    {
+     "role": "NARRATOR",
+     "en": "Sohrab's heart grew heavy.",
+     "fa": "دل سهراب گرفت.",
+     "pause": 0.4
+    },
+    {
+     "role": "NARRATOR",
+     "en": "His mother had given him the signs of his father.",
+     "fa": "مادرش نشانه‌های پدرش را به او داده بود.",
+     "pause": 0.3
+    },
+    {
+     "role": "NARRATOR",
+     "en": "The signs were there, before his eyes... but he could not believe them.",
+     "fa": "نشانه‌ها پیش چشمش بود... اما باورشان نمی‌کرد.",
+     "pause": 0.5
+    },
+    {
+     "role": "NARRATOR",
+     "verse": [
+      "نبشته به سر بر دگرگونه بود",
+      "ز فرمان نکاهد نخواهد فزود"
+     ],
+     "pre": 2.0,
+     "en": "Fate had written something else... and nothing can be added to it, or taken away.",
+     "fa": "سرنوشت چیز دیگری نوشته بود... و نه از آن کم می‌شود و نه بر آن افزوده.",
+     "pause": 0.6
+    }
+   ]
+  },
+  {
+   "id": "S04",
+   "lines": [
+    {
+     "role": "SOHRAB",
+     "en": "And the tent with the wolf on its banner?",
+     "fa": "و آن سراپرده با گرگی بر درفشش؟",
+     "pause": 0.3
+    },
+    {
+     "role": "HOJIR",
+     "en": "Giv, son of Gudarz. The bravest of his sons.",
+     "fa": "گیو، پسر گودرز. دلیرترینِ پسرانش.",
+     "pause": 0.5
+    },
+    {
+     "role": "NARRATOR",
+     "en": "Banner after banner, Hojir named them all...",
+     "fa": "درفش به درفش، هجیر همه را نام برد...",
+     "pause": 0.2
+    },
+    {
+     "role": "NARRATOR",
+     "en": "...all but one.",
+     "fa": "...همه، جز یکی.",
+     "pause": 0.5
+    }
+   ]
+  },
+  {
+   "id": "S05",
+   "lines": [
+    {
+     "role": "SOHRAB",
+     "en": "You have named them all. But where is Rostam?",
+     "fa": "همه را نام بردی. پس رستم کجاست؟",
+     "pause": 0.3
+    },
+    {
+     "role": "SOHRAB",
+     "en": "The champion of the world cannot hide in an army!",
+     "fa": "جهان‌پهلوان در میان سپاه پنهان نمی‌ماند!",
+     "pause": 0.4
+    },
+    {
+     "role": "HOJIR",
+     "en": "Perhaps he has gone to Zabol. It is the season of feasts.",
+     "fa": "شاید به زابل رفته باشد. هنگام بزم است.",
+     "pause": 0.4
+    },
+    {
+     "role": "SOHRAB",
+     "en": "Feasting? While his king goes to war? Young and old would laugh at him!",
+     "fa": "بزم؟ وقتی شاهش به جنگ آمده؟ پیر و جوان به او می‌خندند!",
+     "pause": 0.4
+    },
+    {
+     "role": "SOHRAB",
+     "en": "Show me Rostam, and I will give you treasures you have never dreamed of.",
+     "fa": "رستم را نشانم بده تا گنج‌هایی به تو بدهم که خوابش را هم ندیده‌ای.",
+     "pause": 0.3
+    },
+    {
+     "role": "SOHRAB",
+     "en": "Hide him from me... and I will take your head.",
+     "fa": "پنهانش کنی... سرت را می‌گیرم.",
+     "pause": 0.6
+    }
+   ]
+  },
+  {
+   "id": "S06",
+   "lines": [
+    {
+     "role": "HOJIR",
+     "en": "If I show him Rostam... with those shoulders, he could kill him.",
+     "fa": "اگر رستم را نشانش بدهم... با آن بر و بازو، شاید او را بکشد.",
+     "pause": 0.3
+    },
+    {
+     "role": "HOJIR",
+     "en": "And then no one in Iran could stop him from taking the throne of Kavus.",
+     "fa": "و آنگاه هیچ‌کس در ایران نمی‌تواند جلوی او را بگیرد تا تخت کاووس را نگیرد.",
+     "pause": 0.5
+    },
+    {
+     "role": "NARRATOR",
+     "verse": [
+      "چنین گفت موبد که مردن به نام",
+      "به از زنده دشمن بدو شادکام"
+     ],
+     "pre": 2.0,
+     "en": "A wise priest said: better to die with a good name than live to see your enemy rejoice.",
+     "fa": "موبدی گفته است: مردن با نام نیک بهتر از زنده ماندن و دیدن شادی دشمن است.",
+     "pause": 0.6
+    },
+    {
+     "role": "HOJIR",
+     "en": "If I die, Iran loses one man. If Rostam dies... Iran is lost.",
+     "fa": "اگر من بمیرم، ایران یک مرد از دست می‌دهد. اگر رستم بمیرد... ایران از دست می‌رود.",
+     "pause": 0.5
+    }
+   ]
+  },
+  {
+   "id": "S07",
+   "lines": [
+    {
+     "role": "HOJIR",
+     "en": "Why do you look for Rostam? Whoever fights him seeks his own death.",
+     "fa": "چرا رستم را می‌جویی؟ هرکه با او بجنگد، مرگ خود را می‌جوید.",
+     "pause": 0.3
+    },
+    {
+     "role": "HOJIR",
+     "en": "He has the strength of a hundred men. No horse can keep up with his.",
+     "fa": "زور صد مرد را دارد. هیچ اسبی به گرد اسبش نمی‌رسد.",
+     "pause": 0.4
+    },
+    {
+     "role": "SOHRAB",
+     "en": "You have never seen a real warrior, Hojir.",
+     "fa": "تو هرگز یک جنگاور واقعی ندیده‌ای، هجیر.",
+     "pause": 0.3
+    },
+    {
+     "role": "SOHRAB",
+     "en": "When the sun draws its sword... darkness goes to sleep.",
+     "fa": "وقتی خورشید شمشیرش را بکشد... تاریکی به خواب می‌رود.",
+     "pause": 0.5
+    }
+   ]
+  },
+  {
+   "id": "S08",
+   "lines": [
+    {
+     "role": "NARRATOR",
+     "en": "Sohrab turned his back on him...",
+     "fa": "سهراب از او روی برگرداند...",
+     "pause": 0.2
+    },
+    {
+     "role": "NARRATOR",
+     "en": "...then struck him with the back of his hand, and threw him to the ground.",
+     "fa": "...آنگاه با پشت دست بر او زد و بر خاکش افکند.",
+     "pause": 0.4
+    },
+    {
+     "role": "NARRATOR",
+     "en": "Anger boiled in him. He leapt onto his horse and took up his spear.",
+     "fa": "خشم در او می‌جوشید. بر اسب جهید و نیزه برگرفت.",
+     "pause": 0.4
+    },
+    {
+     "role": "SOHRAB",
+     "en": "If no one will show me Rostam... I will find him myself!",
+     "fa": "اگر کسی رستم را نشانم نمی‌دهد... خودم پیدایش می‌کنم!",
+     "pause": 0.4
+    },
+    {
+     "role": "NARRATOR",
+     "en": "And like a raging elephant, he rode down onto the field of battle.",
+     "fa": "و چون پیلی خشمگین، به میدان نبرد تاخت.",
+     "pause": 1.6
+    }
+   ]
+  },
+  {
+   "id": "END",
+   "card": "end",
+   "dur": 6.0,
+   "lines": []
+  }
+ ]
+}

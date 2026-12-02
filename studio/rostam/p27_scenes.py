@@ -338,6 +338,12 @@ def camp_img27(seed=271, horizon=HORIZON, near=880):
     cc = surf.getCanvas()
     cc.clear(C(0, 0, 0, 0))
     cc.translate(300, 0)
+    draw_camp(cc, seed, horizon, near)
+    return surf.makeImageSnapshot()
+
+
+def draw_camp(cc, seed=271, horizon=HORIZON, near=880):
+    """The camp of Iran drawn directly (camp_img27 caches it; a close zoom draws it live so it stays sharp)."""
     rnd = random.Random(seed)
     dull = [(150, 118, 92), (126, 104, 96), (172, 146, 116), (110, 92, 96), (190, 170, 140), (140, 96, 80)]
     items = [(rnd.uniform(-280, 1360), rnd.uniform(0.12, 0.95), rnd.choice(dull), "tent") for _ in range(70)]
@@ -364,7 +370,6 @@ def camp_img27(seed=271, horizon=HORIZON, near=880):
         else:
             _x, _u, col, st, sz = PAVS[kind][:5]
             pavilion(cc, x, y, s * sz, 0.0, col, st, door=0.2)
-    return surf.makeImageSnapshot()
 
 
 def camp_banners(c, t, horizon=HORIZON, near=880, only=None):
@@ -393,19 +398,21 @@ def plain_back(an, c, t, cam, key, mood=0.45, horizon=HORIZON, near=880, sun=Tru
                                      (1, mixc((120, 80, 66), (140, 112, 88), mood))], (-600, horizon, 1700, near + 2000))
 
 
-def camp_view(an, c, t, cam, key, mood=0.45, cloud=None, rocks=True, k=0.5):
+def camp_view(an, c, t, cam, key, mood=0.45, cloud=None, rocks=True, k=0.5, live=False):
     """What Sohrab sees from his hill: the whole camp of Iran on the plain in the morning, banners flying, the green
     pavilion nearest at the lower left; cloud (x) drifts a cloud's shadow over the plain; dark rocks of the hill in front."""
     plain_back(an, c, t, cam, key, mood)
     with cam(k):
-        img = get(an, "camp27", camp_img27)
-        c.drawImage(img, -300, 0)
+        if live:
+            draw_camp(c)
+        else:
+            c.drawImage(get(an, "camp27", camp_img27), -300, 0)
         camp_banners(c, t)
         for k in range(5):
             S.dust(c, 120 + k * 230 + 30 * math.sin(t * 0.3 + k), 760 + 30 * (k % 2), 80, t, (240, 214, 176), 50, k)
         if cloud is not None:
             p = skia.Paint(AntiAlias=True)
-            p.setShader(skia.GradientShader.MakeRadial(skia.Point(cloud, 820), 340, [C(30, 24, 50, 120), C(30, 24, 50, 0)]))
+            p.setShader(skia.GradientShader.MakeRadial(skia.Point(cloud, 820), 340, [C(30, 24, 50, 175), C(30, 24, 50, 0)]))
             c.save()
             c.translate(cloud, 820)
             c.scale(1.0, 0.32)
