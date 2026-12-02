@@ -286,6 +286,61 @@ LINES = [
   "My king. The whole city is talking. A stone-cutter, is in love with Sheereen."),
  ("p6s6d",6,6,"KHOSROW","A stone-cutter…? In love with Shirin?","یک سنگ‌تراش…؟ عاشقِ شیرین؟","A stone-cutter? In love with Sheereen?"),
  ("p6s6e",6,6,"KHOSROW","Bring this Farhad to me.","این فرهاد را پیشِ من بیاورید.","Bring this Farhaad to me."),
+ # ---- part 7 · Bisotun (Nizami: Khosrow, jealous, takes counsel; Farhad is brought before him; gold does not tempt him; their famous
+ # questions and answers: «بگفت از کجایی؟ بگفت از دار ملک آشنایی / بگفت آنجا به صنعت در چه کوشند؟ بگفت انده خرند و جان فروشند …
+ # بگفتا عشق شیرین بر تو چون است؟ بگفت از جان شیرینم فزون است … بگفتا در غمش می‌ترسی از کس؟ بگفت از محنت هجران او بس»; Khosrow
+ # cannot win him, so he asks him to cut a road through Mount Bisotun, and Farhad accepts on one condition: that the king leave Shirin
+ # to him; Khosrow agrees, sure it cannot be done; Farhad cuts the mountain day and night and carves Shirin's image, and Khosrow's on
+ # Shabdiz, in the rock; Shirin rides to Bisotun and gives him milk; on her way back her horse stumbles and Farhad lifts horse and rider
+ # onto his shoulders and carries them to her palace; Khosrow hears of it, and his counsellors advise him to send Farhad false news).
+ # Hook: the questions and answers.
+ ("p7s3a",7,3,"NARRATOR","So Farhad was brought before the king.","پس فرهاد را پیشِ شاه آوردند.","So Farhaad was brought before the king."),
+ ("p7s3b",7,3,"KHOSROW","Take this gold, stone-cutter… and forget Shirin.","این طلا را بگیر، سنگ‌تراش… و شیرین را فراموش کن.",
+  "Take this gold, stone-cutter. And forget Sheereen."),
+ ("p7s3c",7,3,"FARHAD","Keep your gold, my king. My heart is not for sale.","طلایت مالِ خودت، شاها. دلِ من فروشی نیست.",
+  "Keep your gold, my king. My heart, is not for sale."),
+ ("p7s3d",7,3,"KHOSROW","Where are you from?","اهلِ کجایی؟",None),
+ ("p7s3e",7,3,"FARHAD","From the land of friendship.","از سرزمینِ آشنایی.",None),
+ ("p7s3f",7,3,"KHOSROW","And what do people do there?","و مردمِ آنجا چه کار می‌کنند؟",None),
+ ("p7s3g",7,3,"FARHAD","They buy sorrow… and pay with their lives.","غم می‌خرند… و جان می‌فروشند.","They buy sorrow. And pay with their lives."),
+ ("p7s3h",7,3,"KHOSROW","How much do you love Shirin?","شیرین را چقدر دوست داری؟","How much do you love Sheereen?"),
+ ("p7s3i",7,3,"FARHAD","More than my own sweet life.","بیشتر از جانِ شیرینم.",None),
+ ("p7s3j",7,3,"KHOSROW","I am the king! Aren't you afraid of me?","من شاهم! از من نمی‌ترسی؟",None),
+ ("p7s3k",7,3,"FARHAD","I'm afraid of only one thing… being far from her.","من فقط از یک چیز می‌ترسم… دوری از او.",
+  "I'm afraid of only one thing. Being far from her."),
+ ("p7s3m",7,3,"KHOSROW","Then do something for me. Cut a road through Mount Bisotun.","پس کاری برایم بکن. از دلِ کوهِ بیستون راهی بکَن.",
+  "Then, do something for me. Cut a road, through Mount Beesotoon."),
+ ("p7s3n",7,3,"FARHAD","I will… but then you must leave Shirin to me.","می‌کنم… ولی آن‌وقت باید شیرین را به من واگذاری.",
+  "I will. But then, you must leave Sheereen to me."),
+ ("p7s3o",7,3,"KHOSROW","…Agreed.","…قبول.","Agreed."),
+ ("p7s3p",7,3,"KHOSROW_W","Nobody can cut that mountain.","هیچ‌کس نمی‌تواند آن کوه را ببُرد.",None),
+ ("p7s4a",7,4,"NARRATOR","Farhad climbed Mount Bisotun… and began to cut.","فرهاد از کوهِ بیستون بالا رفت… و کندن را شروع کرد.",
+  "Farhaad climbed Mount Beesotoon. And began to cut."),
+ ("p7s4b",7,4,"NARRATOR","Day and night he worked… and the road grew longer and longer.","شب و روز کار کرد… و راه درازتر و درازتر شد.",
+  "Day and night he worked. And the road grew longer, and longer."),
+ ("p7s4c",7,4,"NARRATOR","And on the rock, he carved pictures… of Shirin, and of Khosrow.","و روی صخره، نقش‌هایی کَند… از شیرین، و از خسرو.",
+  "And on the rock, he carved pictures. Of Sheereen. And of Khosro."),
+ ("p7s4d",7,4,"FARHAD","Shirin… for you, this stone is as soft as wax.","شیرین… به خاطرِ تو، این سنگ مثلِ موم نرم است.",
+  "Sheereen. For you, this stone is as soft as wax."),
+ ("p7s5a",7,5,"NARRATOR","One day, Shirin rode to the mountain… with a bowl of milk.","یک روز، شیرین با کاسه‌ای شیر به کوه آمد…",
+  "One day, Sheereen rode to the mountain. With a bowl of milk."),
+ ("p7s5b",7,5,"FARHAD","My queen…? Here, on this mountain?","ملکه‌ی من…؟ اینجا، روی این کوه؟","My queen? Here, on this mountain?"),
+ ("p7s5c",7,5,"SHIRIN","You work so hard, Farhad. Drink… it's milk from your channel.","خیلی سخت کار می‌کنی، فرهاد. بنوش… شیرِ جوی خودت است.",
+  "You work so hard, Farhaad. Drink. It's milk, from your channel."),
+ ("p7s5d",7,5,"FARHAD","No milk was ever so sweet.","هیچ شیری تا حالا این‌قدر شیرین نبوده.",None),
+ ("p7s5e",7,5,"NARRATOR","But on the way down, her horse slipped on the rocks…","اما در راهِ برگشت، پای اسبش روی سنگ‌ها لغزید…",
+  "But on the way down, her horse slipped on the rocks."),
+ ("p7s5f",7,5,"SHIRIN","Oh! Farhad!","آه! فرهاد!","Oh! Farhaad!"),
+ ("p7s5g",7,5,"NARRATOR","Farhad lifted the horse and the queen onto his shoulders… and carried them all the way home.",
+  "فرهاد اسب و ملکه را روی شانه‌هایش گذاشت… و تمامِ راه را تا خانه برد.",
+  "Farhaad lifted the horse and the queen onto his shoulders. And carried them, all the way home."),
+ ("p7s6a",7,6,"COURTIER","My king, the road through Bisotun grows every day… and the queen goes to see him!",
+  "شاها، راهِ بیستون هر روز جلوتر می‌رود… و ملکه به دیدنش می‌رود!",
+  "My king, the road through Beesotoon grows every day. And the queen, goes to see him!"),
+ ("p7s6b",7,6,"KHOSROW","If he finishes that road… I lose Shirin.","اگر آن راه را تمام کند… شیرین را از دست می‌دهم.",
+  "If he finishes that road, I lose Sheereen."),
+ ("p7s6c",7,6,"COURTIER","There is a way, my king… send him false news.","راهی هست، شاها… برایش خبری دروغ بفرستید.",
+  "There is a way, my king. Send him, false news."),
 ]
 # speaker -> (libritts speaker id, length_scale, semitone shift, volume). The narrator is the same in every series.
 # Pick ids that fit each role and differ from the other roles of the same part; "_W" roles are whispers.
@@ -311,6 +366,8 @@ VOICES = {
  # part 6 (Farhad speaks for the first time: 380 one semitone down, deep, slow and gentle, without the echo of the hook; 519 one semitone
  # up, young and lively: a shepherd; the palace maid of part 3 gossiping in the bazaar of Mada'in; 690 ≈ 134 Hz: a merchant)
  "SHEPHERD": (519, 1.05, 1, 1.0), "MERCHANT": (690, 1.05, 0, 1.0),
+ # part 7 (Khosrow's voice whispering to himself: "Nobody can cut that mountain.")
+ "KHOSROW_W": (805, 1.15, 0, 0.75),
 }
 # slower takes for learners (per-line length factors, see voices.py)
 SPEED = {lid: 1.2 for lid, part, *_ in LINES if part == 1}
@@ -339,3 +396,10 @@ SPEED.update({lid: 1.2 for lid, part, *_ in LINES if part == 6})
 SPEED.update({"p6s3g": 1.3, "p6s3h": 1.3, "p6s5c": 1.4, "p6s3f": 1.3, "p6s5b": 1.3, "p6s6d": 1.3, "p6s6e": 1.3, "p6s4d": 1.05,
               "p6s4e": 1.1, "p6s6a": 1.1})
 FX.update({"p6s3g": "atempo=0.8", "p6s3h": "atempo=0.82", "p6s5c": "atempo=0.78", "p6s6e": "atempo=0.88"})   # Farhad slower (380 speaks fast)
+# part 7: slower takes for learners (the questions and answers slow and clear; Farhad slower, as in part 6)
+SPEED.update({lid: 1.2 for lid, part, *_ in LINES if part == 7})
+SPEED.update({"p7s3d": 1.35, "p7s3e": 1.35, "p7s3f": 1.3, "p7s3h": 1.3, "p7s3i": 1.35, "p7s3o": 1.5, "p7s3p": 1.25, "p7s5b": 1.3, "p7s5d": 1.3,
+              "p7s5f": 1.1, "p7s6b": 1.3, "p7s3j": 1.15})
+FX.update({lid: "atempo=0.8" for lid, part, scene, spk, *_ in LINES if part == 7 and spk == "FARHAD"})
+FX.update({"p7s3e": "atempo=0.74", "p7s3i": "atempo=0.76", "p7s3g": "atempo=0.78"})
+SPEED.update({"p7s3d": 1.5})

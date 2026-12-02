@@ -1105,3 +1105,242 @@ def plateau(pal="day"):
               f'<ellipse cx="{(-30 if k % 2 else 30)}" cy="-8" rx="12" ry="10" fill="#2a2420"/>'
               f'<path d="M -16 18 L -16 34 M 14 18 L 14 34" stroke="#2a2420" stroke-width="5"/></g>')
     return svg_render(s)
+
+
+# ------------------------------------------------------------------ part 7: Bisotun by day and at dusk, the whole mountain, the carved wall
+BIS_PANEL = (726, 620, 970, 1180)   # bisotun(pal != "night"): the smooth dressed panel on the face (x0, y0, x1, y1), left plain for the reliefs
+BISPAL = {   # bisotun() palettes by day / at dusk (the night picture above keeps its own colours)
+    "day": dict(sky=[(0, "#4a82c0", 1), (0.42, "#9cc6e2", 1), (0.66, "#f2e6c8", 1)], sun=(230, 330, 52, "#fffae6"),
+                glow=[(0, "#fff6d8", 0.65), (0.3, "#fff0c8", 0.22), (1, "#fff0c8", 0)], cloud=("#dcd6cc", "#ffffff", 0.55),
+                r1="#9aa2c0", r2="#7c7e96", haze=("#f6ead2", 0.35), plain="#a8946c", field=("#8a9a5a", "#c8b07a"),
+                face=("#d8b48a", "#c09a6e", "#9a7652"), edge="#3a2818", rim=("#fff2d6", 0.75), strata="#8a6a4a", crack="#5a4030",
+                panel=("#e4cfaa", "#8a6a4a"), ledge=("#cfac80", "#7a5a3c"), ledge_rim=("#fff2d6", 0.65), chip=("#dcc29a", "#7a5a3c"),
+                below="#2a2018"),
+    "dusk": dict(sky=[(0, "#2c2a5c", 1), (0.34, "#7a4e7c", 1), (0.52, "#e88a62", 1), (0.66, "#ffc98e", 1)], sun=(200, 1060, 70, "#ffd28a"),
+                 glow=[(0, "#ffd8a0", 0.75), (0.3, "#ff9a60", 0.3), (1, "#ff9a60", 0)], cloud=("#8a4a5a", "#ffb07a", 0.6),
+                 r1="#5a3a5a", r2="#3e2a40", haze=("#ffb07a", 0.25), plain="#5a3a3a", field=("#4a3a3a", "#7a5248"),
+                 face=("#e09868", "#a8664a", "#6a3c34"), edge="#2a1414", rim=("#ffd09a", 0.8), strata="#6a3a2c", crack="#4a2420",
+                 panel=("#e8a87c", "#6a3a2c"), ledge=("#c8805a", "#5a3028"), ledge_rim=("#ffd09a", 0.7), chip=("#d8946a", "#5a3028"),
+                 below="#1a0e10"),
+}
+
+
+def _bisotun_lit(pal):
+    """bisotun() by day or at dusk: the sun at the left, the same ledge and rock face, and a smooth dressed panel (BIS_PANEL)"""
+    p = BISPAL[pal]
+    r = random.Random(5400)
+    sx, sy, sr, scol = p["sun"]
+    s = "<defs>" + FILTERS + lg("bsky", p["sky"]) + rg("bsun", sx, sy, 560, p["glow"])
+    s += lg("bface", [(0, p["face"][0], 1), (0.6, p["face"][1], 1), (1, p["face"][2], 1)], vertical=False)
+    s += lg("bledge", [(0, p["ledge"][0], 1), (1, p["ledge"][1], 1)]) + "</defs>"
+    s += f'<rect width="{W}" height="{H}" fill="url(#bsky)"/><rect width="{W}" height="{H}" fill="url(#bsun)"/>'
+    s += f'<circle cx="{sx}" cy="{sy}" r="{sr}" fill="{scol}"/>'
+    s += clouds(W, 5402, [560, 700], p["cloud"][0], p["cloud"][1], op=p["cloud"][2])
+    s += f'<path d="{ridge(W, 1150, 120, 5403, rough=0.5)}" fill="{p["r1"]}"/>'
+    s += f'<path d="{ridge(W, 1230, 70, 5404, rough=0.4)}" fill="{p["r2"]}"/>'
+    s += f'<rect x="0" y="1150" width="{W}" height="110" fill="{p["haze"][0]}" opacity="{p["haze"][1]}" filter="url(#b20)"/>'
+    s += f'<rect x="0" y="1270" width="{W}" height="{H - 1270}" fill="{p["plain"]}"/>'
+    for k in range(16):                                     # fields far below
+        y = 1300 + k * 40 + r.uniform(-8, 8); x = r.uniform(-200, 900)
+        s += f'<path d="M {x:.0f} {y:.0f} l {r.uniform(180, 420):.0f} {r.uniform(-6, 6):.0f}" stroke="{p["field"][k % 2]}" stroke-width="{r.uniform(10, 22):.0f}" opacity="0.45"/>'
+    edge = [(BIS_FACE, BIS_LEDGE), (BIS_FACE - 8, 1100), (BIS_FACE + 6, 980), (BIS_FACE - 4, 860), (BIS_FACE + 10, 740), (BIS_FACE - 2, 620),
+            (BIS_FACE + 30, 500), (BIS_FACE + 70, 380), (BIS_FACE + 120, 260), (BIS_FACE + 150, 120), (BIS_FACE + 170, -20)]
+    face = "M " + " L ".join(f"{x} {y}" for x, y in edge) + f" L {W + 20} -20 L {W + 20} {BIS_LEDGE + 20} Z"
+    s += f'<path d="{face}" fill="url(#bface)" stroke="{p["edge"]}" stroke-width="4"/>'
+    s += '<path d="M ' + " L ".join(f"{x + 4} {y}" for x, y in edge) + f'" stroke="{p["rim"][0]}" stroke-width="6" fill="none" opacity="{p["rim"][1]}"/>'
+    for k in range(14):
+        y = 80 + k * 85 + r.uniform(-20, 20)
+        x0 = BIS_FACE + 40 + r.uniform(0, 120)
+        s += f'<path d="M {x0:.0f} {y:.0f} q {r.uniform(60, 120):.0f} {r.uniform(-14, 14):.0f} {r.uniform(160, 340):.0f} {r.uniform(-10, 10):.0f}" stroke="{p["strata"]}" stroke-width="{r.uniform(2, 5):.1f}" fill="none" opacity="0.55"/>'
+    for k in range(7):
+        x = BIS_FACE + r.uniform(140, 340); y = r.uniform(100, 600)
+        s += f'<path d="M {x:.0f} {y:.0f} l {r.uniform(-20, 20):.0f} {r.uniform(60, 140):.0f} l {r.uniform(-16, 16):.0f} {r.uniform(40, 100):.0f}" stroke="{p["crack"]}" stroke-width="3" fill="none" opacity="0.6"/>'
+    px0, py0, px1, py1 = BIS_PANEL
+    s += f'<path d="M {px0} {py1} L {px0 + 4} {py0 + 30} Q {px0 + 10} {py0} {px0 + 60} {py0 - 6} L {px1} {py0 - 20} L {px1 + 10} {py1} Z" fill="{p["panel"][0]}" stroke="{p["edge"]}" stroke-width="3"/>'
+    for k in range(40):
+        x = r.uniform(px0 + 20, px1 - 10); y = r.uniform(py0 + 10, py1 - 20)
+        s += f'<path d="M {x:.0f} {y:.0f} l {r.uniform(6, 14):.0f} {r.uniform(-3, 3):.0f}" stroke="{p["panel"][1]}" stroke-width="2" opacity="0.35"/>'
+    ledge = [(-20, BIS_LEDGE + 6)] + [(x, BIS_LEDGE + r.uniform(-6, 6)) for x in range(40, 1100, 60)] + [(1100, BIS_LEDGE)]
+    lpath = "M " + " L ".join(f"{x:.0f} {y:.0f}" for x, y in ledge) + f" L 1100 {BIS_LEDGE + 120} " + " ".join(
+        f"L {x:.0f} {BIS_LEDGE + 90 + r.uniform(-30, 40):.0f}" for x in range(1060, -40, -70)) + f" L -20 {BIS_LEDGE + 120} Z"
+    s += f'<path d="{lpath}" fill="url(#bledge)" stroke="{p["edge"]}" stroke-width="3"/>'
+    s += '<path d="M ' + " L ".join(f"{x:.0f} {y:.0f}" for x, y in ledge) + f'" stroke="{p["ledge_rim"][0]}" stroke-width="3" fill="none" opacity="{p["ledge_rim"][1]}"/>'
+    for k in range(30):
+        x = r.uniform(BIS_FACE - 160, BIS_FACE + 40); y = BIS_LEDGE + r.uniform(-4, 14)
+        s += f'<path d="M {x:.0f} {y:.0f} l {r.uniform(6, 14):.0f} {r.uniform(-8, -2):.0f} l {r.uniform(4, 10):.0f} {r.uniform(4, 9):.0f} Z" fill="{p["chip"][0]}" stroke="{p["chip"][1]}" stroke-width="1.5"/>'
+    s += f'<rect x="0" y="{BIS_LEDGE + 110}" width="{W}" height="260" fill="{p["below"]}" opacity="0.35" filter="url(#b40)"/>'
+    return svg_render(s)
+
+
+_bisotun_night = bisotun
+
+
+def bisotun(pal="night"):
+    """Mount Bisotun's ledge and rock face: pal "night" (part 1, as before), "day" or "dusk" (part 7: _bisotun_lit)"""
+    return _bisotun_night(pal) if pal == "night" else _bisotun_lit(pal)
+
+
+# the whole mountain seen from the plain: the great face, the road Farhad cuts across it and the niche of his reliefs (drawn by the scenes)
+BISM_FOOT = 1250            # bis_mountain(): the foot of the great face; scree below it, then the plain from y ~1370
+BISM_ROAD = [(470, 1010), (560, 985), (650, 960), (740, 936), (830, 912), (920, 888), (1010, 864), (1100, 840)]   # the road's line, half way up
+BISM_PATH = [(210, 1560), (280, 1440), (340, 1330), (395, 1230), (430, 1130), (455, 1060), (470, 1010)]   # the path up the scree and the face's edge
+BISM_NICHE = (640, 735, 770, 900)   # the niche of the reliefs on the face (x0, y0, x1, y1), just above the road
+MPAL = {
+    "day": dict(sky=SKY["day"], sun=(170, 300, 46, "#fffbe8", 0.6), face=("#dcb98a", "#c49c6c", "#8e6c4c"), massif=("#a88460", "#7a5c40"),
+                rim="#fff2d4", scree=("#cbb08a", "#a8885e"), plain=("#b8a070", "#7c6c48"), r1="#9aa4c0", r2="#7a8098", haze="#f4ead8", streak="#7a5a3c"),
+    "dawn": dict(sky=SKY["dawn"], sun=(200, 1110, 66, "#ffe2b4", 0.7), face=("#e6aa8c", "#b88272", "#6a4a52"), massif=("#8a6272", "#5a3e4e"),
+                 rim="#ffdab4", scree=("#b48c7c", "#7a5a5a"), plain=("#7a6274", "#4a3a4a"), r1="#8a7aa0", r2="#6a5a80", haze="#f4c4aa", streak="#5a3a44"),
+    "dusk": dict(sky=SKY["dusk"], sun=(180, 1030, 78, "#ffb868", 0.75), face=("#e08c5c", "#a86046", "#5a3232"), massif=("#7a4a3c", "#4a2a2a"),
+                 rim="#ffca92", scree=("#9c6c52", "#6a4234"), plain=("#6a4a3c", "#3a2a24"), r1="#7a5a7a", r2="#5a3e5a", haze="#f0a274", streak="#4a2424"),
+    "night": dict(sky=SKY["night"], sun=(170, 300, 48, "#f4f2e6", 0.35), face=("#5c6078", "#46485e", "#2a2a3a"), massif=("#34364a", "#22222e"),
+                  rim="#a8b4e0", scree=("#3c3c4c", "#2a2a36"), plain=("#1a1c28", "#0e1018"), r1="#1c2034", r2="#141828", haze="#6a7aa8", streak="#1c1c28"),
+}
+
+
+def bis_mountain(pal="day"):
+    """Mount Bisotun from the plain: a great massif from x ~250 to the right edge, its sheer pale face (foot BISM_FOOT), scree below, the
+    plain with poplars and a track; the left of the sky open (the sun or moon there). The road (BISM_ROAD), the path (BISM_PATH) and the
+    niche (BISM_NICHE) are drawn by the scenes. pal: dawn / day / dusk / night"""
+    p = MPAL[pal]
+    r = random.Random(7100)
+    sx, sy, sr, scol, ga = p["sun"]
+    s = "<defs>" + FILTERS + lg("msky", p["sky"]) + rg("mglow", sx, sy, 620, [(0, scol, ga), (0.3, scol, ga * 0.3), (1, scol, 0)])
+    s += lg("mface", [(0, p["face"][0], 1), (0.55, p["face"][1], 1), (1, p["face"][2], 1)], vertical=False)
+    s += lg("mmass", [(0, p["massif"][0], 1), (1, p["massif"][1], 1)], vertical=False)
+    s += lg("mplain", [(0, p["plain"][0], 1), (1, p["plain"][1], 1)]) + lg("mscree", [(0, p["scree"][0], 1), (1, p["scree"][1], 1)]) + "</defs>"
+    s += f'<rect width="{W}" height="{H}" fill="url(#msky)"/>'
+    if pal == "night":
+        s += stars(7101, 180, 1150)
+    s += f'<rect width="{W}" height="{H}" fill="url(#mglow)"/><circle cx="{sx}" cy="{sy}" r="{sr}" fill="{scol}"/>'
+    if pal == "night":
+        s += f'<circle cx="{sx - 14}" cy="{sy - 10}" r="10" fill="#d8d6ca" opacity="0.6"/><circle cx="{sx + 16}" cy="{sy + 14}" r="7" fill="#d8d6ca" opacity="0.6"/>'
+    cl = {"day": ("#e8e2d8", "#ffffff"), "dawn": ("#b07a90", "#ffd8b8"), "dusk": ("#8a4a5a", "#ffb07a"), "night": ("#3a4470", "#8a9ad0")}[pal]
+    s += clouds(W, 7102, [520, 640, 760], cl[0], cl[1], op=0.5)
+    s += f'<path d="{ridge(W, 1170, 130, 7103, rough=0.5)}" fill="{p["r1"]}"/>'
+    s += f'<path d="{ridge(W, 1260, 80, 7104, rough=0.4)}" fill="{p["r2"]}"/>'
+    s += f'<rect x="0" y="1180" width="{W}" height="140" fill="{p["haze"]}" opacity="0.3" filter="url(#b20)"/>'
+    # the massif and its sheer face
+    mass = [(230, 1380), (290, 1200), (350, 1010), (395, 830), (440, 680), (490, 575), (545, 505), (600, 470), (650, 430), (705, 382), (765, 402),
+            (825, 352), (885, 330), (950, 372), (1020, 342), (1100, 360), (1100, 1380)]
+    s += f'<path d="M {" L ".join(f"{x} {y}" for x, y in mass)} Z" fill="url(#mmass)" stroke="#1a1010" stroke-width="3"/>'
+    face = [(420, BISM_FOOT), (432, 1100), (455, 950), (488, 810), (530, 690), (590, 600), (680, 545), (800, 515), (940, 520), (1100, 540), (1100, BISM_FOOT)]
+    s += f'<path d="M {" L ".join(f"{x} {y}" for x, y in face)} Z" fill="url(#mface)"/>'
+    s += f'<path d="M {" L ".join(f"{x + 3} {y}" for x, y in face[:7])}" stroke="{p["rim"]}" stroke-width="5" fill="none" opacity="0.6"/>'
+    tex = ""
+    for k in range(16):                                     # soft streaks down the face (rain stains), uneven
+        x = r.uniform(480, 1090); y0 = r.uniform(560, 860); L_ = r.uniform(160, 520)
+        pts = [(x, y0)] + [(x + r.uniform(-10, 10), y0 + L_ * j / 4) for j in range(1, 5)]
+        tex += f'<path d="M {" L ".join(f"{a:.0f} {b:.0f}" for a, b in pts)}" stroke="{p["streak"]}" stroke-width="{r.uniform(5, 14):.1f}" opacity="{r.uniform(0.06, 0.16):.2f}" fill="none" stroke-linecap="round"/>'
+    for k in range(6):                                      # a few broken strata
+        y = 640 + k * 95 + r.uniform(-25, 25); x0 = r.uniform(500, 760)
+        tex += f'<path d="M {x0:.0f} {y:.0f} q {r.uniform(60, 120):.0f} {r.uniform(-16, 16):.0f} {r.uniform(140, 260):.0f} {r.uniform(-10, 10):.0f}" stroke="{p["streak"]}" stroke-width="{r.uniform(2, 4):.1f}" fill="none" opacity="0.22"/>'
+    for k in range(10):                                     # cracks
+        x = r.uniform(520, 1080); y = r.uniform(600, 1150)
+        tex += f'<path d="M {x:.0f} {y:.0f} l {r.uniform(-14, 14):.0f} {r.uniform(30, 70):.0f} l {r.uniform(-10, 10):.0f} {r.uniform(20, 50):.0f}" stroke="{p["streak"]}" stroke-width="2" fill="none" opacity="0.35"/>'
+    s += f'<clipPath id="mclip"><path d="M {" L ".join(f"{x} {y}" for x, y in face)} Z"/></clipPath><g clip-path="url(#mclip)">{tex}</g>'
+    rocks = ""
+    for k in range(24):                                     # rocks on the upper slopes (inside the massif)
+        x = r.uniform(300, 1080); y = r.uniform(380, 600)
+        rocks += f'<path d="M {x:.0f} {y:.0f} l {r.uniform(10, 26):.0f} {r.uniform(-14, -6):.0f} l {r.uniform(8, 20):.0f} {r.uniform(6, 14):.0f} Z" fill="{p["massif"][1]}" opacity="0.6"/>'
+    s += f'<clipPath id="mmclip"><path d="M {" L ".join(f"{x} {y}" for x, y in mass)} Z"/></clipPath><g clip-path="url(#mmclip)">{rocks}</g>'
+    # scree at the foot, then the plain
+    scree = [(170, 1420), (260, 1330), (360, 1280), (430, BISM_FOOT - 4), (700, BISM_FOOT - 8), (1100, BISM_FOOT - 4), (1100, 1420)]
+    s += f'<path d="M {" L ".join(f"{x} {y}" for x, y in scree)} Z" fill="url(#mscree)" stroke="#2a1a14" stroke-width="2"/>'
+    for k in range(60):
+        x = r.uniform(250, 1080); y = r.uniform(BISM_FOOT + 6, 1400)
+        if y > 1420 - (x - 170) * 0.2 or x > 420:
+            rr = r.uniform(3, 9)
+            s += f'<ellipse cx="{x:.0f}" cy="{y:.0f}" rx="{rr:.1f}" ry="{rr * 0.6:.1f}" fill="{p["scree"][1]}" opacity="0.8"/>'
+    s += f'<path d="M -20 1380 C 200 1360, 500 1400, 1100 1390 L 1100 {H} L -20 {H} Z" fill="url(#mplain)"/>'
+    pth = " L ".join(f"{x} {y}" for x, y in BISM_PATH)
+    s += (f'<path d="M {pth}" stroke="{p["massif"][1]}" stroke-width="15" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.9" transform="translate(0,3)"/>'
+          f'<path d="M {pth}" stroke="{p["scree"][0]}" stroke-width="9" fill="none" stroke-linecap="round" stroke-linejoin="round"/>')
+    rx, ry = BISM_PATH[-1]                                  # a little platform where the path meets the face (the road starts here)
+    s += (f'<path d="M {rx - 34} {ry + 2} L {rx + 22} {ry - 4} L {rx + 22} {ry + 6} L {rx - 30} {ry + 12} Z" fill="{p["scree"][0]}" stroke="{p["massif"][1]}" stroke-width="2"/>')
+    s += f'<path d="M -20 1700 C 300 1640, 600 1600, 1100 1560" stroke="{p["scree"][0]}" stroke-width="26" fill="none" opacity="0.6"/>'
+    for k, x in enumerate((40, 90, 130, 980, 1040)):
+        s += poplar(x, 1440 + 10 * (k % 2), 150 + 20 * (k % 3), col=p["r2"] if pal == "night" else "#5a7040", dark=p["r2"] if pal == "night" else "#3e5230")
+    return svg_render(s)
+
+
+RIDGE = [(-40, 1012), (120, 1000), (260, 996), (400, 990), (540, 986), (680, 984), (820, 986), (960, 990), (1120, 998)]   # bis_ridge_dusk(): the path's top
+
+
+def ridge_y(x):
+    for (x0, y0), (x1, y1) in zip(RIDGE, RIDGE[1:]):
+        if x0 <= x <= x1:
+            return y0 + (y1 - y0) * (x - x0) / (x1 - x0)
+    return RIDGE[-1][1]
+
+
+def bis_ridge_dusk():
+    """the mountain path at sunset, for silhouettes: a burning sky, a great low sun (560, 880) half behind far ridges, Bisotun dark at the
+    right, the near path along a ridge (RIDGE, top y ~990) dark as a silhouette, people walk on it at feet y ridge_y(x)"""
+    r = random.Random(7200)
+    s = "<defs>" + FILTERS + lg("rsky", [(0, "#241e4c", 1), (0.28, "#6a3e72", 1), (0.42, "#d8705a", 1), (0.5, "#ffb070", 1), (0.56, "#ffd89a", 1)])
+    s += rg("rsun", 560, 880, 700, [(0, "#fff0c0", 0.9), (0.15, "#ffc070", 0.5), (0.5, "#ff8a50", 0.18), (1, "#ff8a50", 0)]) + "</defs>"
+    s += f'<rect width="{W}" height="{H}" fill="url(#rsky)"/><rect width="{W}" height="{H}" fill="url(#rsun)"/>'
+    for k in range(9):
+        y = 420 + k * 52 + r.uniform(-14, 14); x = r.uniform(-300, 700); L_ = r.uniform(300, 700)
+        s += f'<path d="M {x:.0f} {y:.0f} q {L_ * 0.5:.0f} {r.uniform(-10, 10):.0f} {L_:.0f} {r.uniform(-6, 6):.0f}" stroke="#ff9a6a" stroke-width="{r.uniform(5, 12):.0f}" opacity="{r.uniform(0.25, 0.5):.2f}" stroke-linecap="round" fill="none"/>'
+    s += '<circle cx="560" cy="880" r="112" fill="#ffe0a0"/><circle cx="560" cy="880" r="98" fill="#fff2cc"/>'
+    s += f'<path d="{ridge(W, 980, 70, 7201, rough=0.5)}" fill="#7a4a6a" opacity="0.9"/>'
+    s += f'<path d="{ridge(W, 1010, 50, 7202, rough=0.4)}" fill="#4e2e4c"/>'
+    s += '<path d="M 760 1020 L 800 760 L 860 640 L 930 560 L 1000 520 L 1100 500 L 1100 1100 Z" fill="#2c1a2c"/>'
+    s += f'<path d="M {" L ".join(f"{x} {y}" for x, y in RIDGE)} L 1120 {H} L -40 {H} Z" fill="#160c16"/>'
+    return svg_render(s)
+
+
+RELIEF_W = 2000                                    # relief_wall(): width; the camera pans across it
+RELIEF_NICHES = [(130, 250, 950, 1250), (1090, 250, 1870, 1250)]   # the two arched niches: Khosrow on his horse (left), Shirin (right)
+
+
+def _noise(w, h, cell, seed):
+    import numpy as np
+    from PIL import Image
+    g = np.random.default_rng(seed).random((h // cell + 3, w // cell + 3)).astype(np.float32)
+    im = Image.fromarray((g * 255).astype(np.uint8)).resize(((w // cell + 3) * cell, (h // cell + 3) * cell), Image.BICUBIC)
+    return np.asarray(im, np.float32)[:h, :w] / 255
+
+
+def relief_wall(w=RELIEF_W, h=H, light="day"):
+    """the smooth face Farhad dressed, in warm morning light from the upper left: fine-grained stone, chisel marks, two arched niches cut a
+    little into the rock (shadow on the upper-left inner edge, light on the lower-right); the reliefs are carved into it by the scenes"""
+    import numpy as np
+    from PIL import Image, ImageDraw, ImageFilter
+    f = 0.45 * _noise(w, h, 260, 7301) + 0.3 * _noise(w, h, 64, 7302) + 0.17 * _noise(w, h, 14, 7303) + 0.08 * _noise(w, h, 3, 7304)
+    base = np.array((214, 186, 148) if light == "day" else (120, 124, 150), np.float32) / 255
+    yy, xx = np.mgrid[0:h, 0:w].astype(np.float32)
+    grad = 1.08 - 0.22 * (xx / w * 0.4 + yy / h * 0.6)
+    img = base[None, None, :] * (0.84 + 0.32 * (f - 0.5))[..., None] * grad[..., None]
+    shade = np.ones((h, w), np.float32)
+    for (x0, y0, x1, y1) in RELIEF_NICHES:
+        m = Image.new("L", (w, h), 0)
+        d = ImageDraw.Draw(m)
+        rx = (x1 - x0) / 2
+        d.rectangle((x0, y0 + rx * 0.5, x1, y1), fill=255)
+        d.ellipse((x0, y0, x1, y0 + rx), fill=255)
+        M = np.asarray(m.filter(ImageFilter.GaussianBlur(2)), np.float32) / 255
+        Mb = np.asarray(m.filter(ImageFilter.GaussianBlur(9)), np.float32) / 255
+        dd = 14
+        ul = np.zeros_like(Mb); ul[dd:, dd:] = Mb[:-dd, :-dd]          # the niche seen from its upper-left neighbour
+        shade *= 1 - 0.32 * np.clip(M - ul, 0, 1)                       # the inner upper-left edge in shadow
+        shade *= 1 + 0.18 * np.clip(ul - M, 0, 1) * 0.0
+        lr = np.zeros_like(Mb); lr[:-dd, :-dd] = Mb[dd:, dd:]
+        shade *= 1 + 0.22 * np.clip(lr - Mb, 0, 1) * 0 + 0.2 * np.clip(Mb - lr, 0, 1)   # the lower-right rim catches the light
+        shade *= 1 - 0.06 * M                                           # the floor of the niche a little darker
+    img = np.clip(img * shade[..., None], 0, 1)
+    im = Image.fromarray((img * 255).astype(np.uint8)).convert("RGBA")
+    d = ImageDraw.Draw(im, "RGBA")
+    r = random.Random(7305)
+    for k in range(700):                                               # chisel marks
+        x = r.uniform(0, w); y = r.uniform(0, h); L_ = r.uniform(8, 22); a = r.uniform(-0.9, -0.5)
+        d.line((x, y, x + L_ * math.cos(a), y + L_ * math.sin(a)), fill=(70, 50, 34, r.randint(14, 34)), width=2)
+        d.line((x + 1, y + 2, x + 1 + L_ * math.cos(a), y + 2 + L_ * math.sin(a)), fill=(255, 240, 210, r.randint(20, 45)), width=1)
+    for k in range(5):                                                 # a few hairline cracks
+        x, y = r.uniform(0, w), r.uniform(0, h)
+        pts = [(x, y)]
+        for j in range(8):
+            x += r.uniform(-30, 30); y += r.uniform(20, 60); pts.append((x, y))
+        d.line(pts, fill=(60, 42, 30, 90), width=2)
+    return im
