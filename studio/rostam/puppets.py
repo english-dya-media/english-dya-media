@@ -397,17 +397,28 @@ def prop(c, kind, W, a2, P, t):
         c.save()
         c.translate(hx, hy)
         c.rotate(P.get("mace", 0.0))
+        if P.get("bent"):                      # a mace bent by the blows: the upper shaft and head kinked by P["bent"] deg
+            fillp(c, ppath([(-5, 96), (5, 96), (5, -40), (-5, -40)]))
+            c.translate(0, -40)
+            c.rotate(P["bent"])
+            c.translate(0, 40)
         fillp(c, ppath([(-5, 96), (5, 96), (5, -112), (-5, -112)]))
         fillp(c, spath([(0, -108, 0), (16, -112), (25, -126), (24, -142), (14, -154), (0, -158, 0), (-14, -154),
                         (-24, -142), (-25, -126), (-16, -112)]))
         fillp(c, ppath([(-3, -156), (0, -176), (3, -156)]))
         for k in (-1, 1):
             hole(c, spath([(9 * k, -118, 0), (12 * k, -134), (8 * k, -150, 0), (6 * k, -134)]))
+        anchor(c, "tip", 0, -136)              # the middle of the mace head
         c.restore()
     elif kind == "oxmace":
         c.save()
         c.translate(hx, hy)
         c.rotate(P.get("mace", 0.0))
+        if P.get("bent"):
+            fillp(c, ppath([(-5, 110), (5, 110), (5, -44), (-5, -44)]))
+            c.translate(0, -44)
+            c.rotate(P["bent"])
+            c.translate(0, 44)
         fillp(c, ppath([(-5, 110), (5, 110), (5, -120), (-5, -120)]))
         fillp(c, spath([(-16, -112, 0), (-20, -140), (-14, -168), (0, -196, 0), (14, -168), (20, -140), (16, -112, 0)]))
         taper(c, bez((-14, -160), (-36, -168), (-48, -190), (-40, -214), 9), 6, 1.5)
@@ -416,6 +427,7 @@ def prop(c, kind, W, a2, P, t):
         fillp(c, spath([(18, -150, 0), (30, -146), (26, -138, 0)]))
         for k in (-1, 1):
             hole(c, spath([(7 * k - 3, -160, 0), (7 * k, -163), (7 * k + 3, -160, 0), (7 * k, -157)]))
+        anchor(c, "tip", 0, -160)              # the ox head
         c.restore()
     elif kind == "staff":
         fillp(c, ppath([(hx - 4, hy + 240), (hx + 4, hy + 240), (hx + 4, hy - 130), (hx - 4, hy - 130)]))
@@ -448,21 +460,28 @@ def prop(c, kind, W, a2, P, t):
         c.save()
         c.translate(hx, hy)
         c.rotate(P.get("sword", 0.0))
-        fillp(c, ppath([(-5, -20), (5, -20), (4, -206), (0, -232), (-4, -206)]))
+        if P.get("broken"):                    # a shattered blade: a jagged stub
+            fillp(c, ppath([(-5, -20), (5, -20), (5, -74), (2, -66), (-1, -84), (-3, -70), (-5, -78)]))
+        else:
+            fillp(c, ppath([(-5, -20), (5, -20), (4, -206), (0, -232), (-4, -206)]))
         fillp(c, spath([(-26, -26, 0), (26, -26, 0), (22, -16, 0), (-22, -16, 0)]))
         fillp(c, ppath([(-4, -16), (4, -16), (4, 18), (-4, 18)]))
         if Pen.mode != "anchor":
             c.drawCircle(0, 22, 7, ink())
-        anchor(c, "tip", 0, -232)
+        anchor(c, "tip", 0, -80 if P.get("broken") else -232)
         c.restore()
     elif kind == "lance":
         # a spear that turns about the hand: P["lance"] degrees (0 = point up as "spear", 90 = point forward)
         c.save()
         c.translate(hx, hy)
         c.rotate(P.get("lance", 0.0))
-        fillp(c, ppath([(-3.5, 250), (3.5, 250), (3.5, -300), (-3.5, -300)]))
-        fillp(c, spath([(0, -370, 0), (9, -332), (6, -304), (0, -296, 0), (-6, -304), (-9, -332)]))
-        anchor(c, "tip", 0, -370)
+        if P.get("broken"):                    # the point broken off: a splintered end
+            fillp(c, ppath([(-3.5, 250), (3.5, 250), (3.5, -226), (1, -216), (-1, -236), (-3.5, -222)]))
+            anchor(c, "tip", 0, -230)
+        else:
+            fillp(c, ppath([(-3.5, 250), (3.5, 250), (3.5, -300), (-3.5, -300)]))
+            fillp(c, spath([(0, -370, 0), (9, -332), (6, -304), (0, -296, 0), (-6, -304), (-9, -332)]))
+            anchor(c, "tip", 0, -370)
         anchor(c, "butt", 0, 250)
         c.restore()
     elif kind == "dagger":

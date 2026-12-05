@@ -1,0 +1,64 @@
+{
+ "episode": 15,
+ "part": 29,
+ "title_en": "Are You Rostam?",
+ "title_fa": "تو رستمی؟",
+ "next_label": "NEXT PART",
+ "next_en": "The First Duel",
+ "next_fa": "نبرد نخست",
+ "handle": "@english_dya",
+ "scenes": [
+  {"id": "S01", "lines": [
+   {"role": "SOHRAB", "en": "Old warrior... my heart tells me something strange.", "fa": "ای پهلوان پیر... دلم چیز عجیبی می‌گوید.", "pause": 0.3},
+   {"role": "SOHRAB", "en": "Tell me the truth. Are you Rostam?", "fa": "راستش را بگو. تو رستمی؟", "pause": 1.3}
+  ]},
+  {"id": "TITLE", "card": "title", "dur": 4.0, "lines": []},
+  {"id": "S02", "lines": [
+   {"role": "NARRATOR", "en": "Sohrab, the young champion of Turan, rode alone to the camp of Iran.", "fa": "سهراب، پهلوان جوان توران، تنها به اردوی ایران تاخت.", "pause": 0.4},
+   {"role": "NARRATOR", "en": "Not one hero of Iran dared to look him in the eye.", "fa": "هیچ‌یک از پهلوانان ایران جرئت نکرد در چشمش نگاه کند.", "pause": 0.5},
+   {"role": "SOHRAB", "en": "Kavus! You call yourself a king... but where is your courage?", "fa": "کاووس! خودت را شاه می‌نامی... پس دلیری‌ات کجاست؟", "pause": 0.3},
+   {"role": "SOHRAB", "en": "The night my uncle was killed, I swore to hang you alive on a gallows!", "fa": "شبی که دایی‌ام کشته شد، سوگند خوردم که تو را زنده بر دار کنم!", "pause": 0.3},
+   {"role": "SOHRAB", "en": "Which of your heroes will come out and fight me?", "fa": "کدام‌یک از پهلوانانت به جنگ من می‌آید؟", "pause": 0.6},
+   {"role": "NARRATOR", "en": "No one answered.", "fa": "هیچ‌کس پاسخی نداد.", "pause": 0.5}
+  ]},
+  {"id": "S03", "lines": [
+   {"role": "NARRATOR", "en": "Then, roaring, he rode at the king's great tent.", "fa": "آنگاه غرّان به سوی سراپرده‌ی بزرگ شاه تاخت.", "pause": 0.4},
+   {"role": "NARRATOR", "verse": ["خم آورد زان پس سنان کرد سیخ", "بزد نیزه برکند هفتاد میخ"], "pre": 2.0, "en": "He bent low, levelled his spear... and with one blow tore out seventy tent pegs.", "fa": "خم شد، نیزه را راست کرد... و با یک ضربه هفتاد میخ سراپرده را از جا کند.", "pause": 0.5},
+   {"role": "NARRATOR", "en": "One side of the king's tent came crashing down.", "fa": "یک سوی سراپرده‌ی شاه فرو ریخت.", "pause": 0.4},
+   {"role": "NARRATOR", "en": "Trumpets sounded, and the army scattered like sheep before a lion.", "fa": "بانگ کرنای برخاست، و سپاه چون گوسفند از پیش شیر پراکنده شد.", "pause": 0.5}
+  ]},
+  {"id": "S04", "lines": [
+   {"role": "KAVUS", "en": "Tus! Go to Rostam, quickly!", "fa": "توس! زود نزد رستم برو!", "pause": 0.3},
+   {"role": "KAVUS", "en": "Tell him this Turk has robbed my warriors of their wits.", "fa": "بگو این ترک هوش از سر پهلوانانم برده است.", "pause": 0.3},
+   {"role": "KAVUS", "en": "I have no one who can stand against him... no one in all of Iran!", "fa": "کسی ندارم که با او برابری کند... در همه‌ی ایران، هیچ‌کس!", "pause": 0.5}
+  ]},
+  {"id": "S05", "lines": [
+   {"role": "NARRATOR", "en": "Tus ran to the green tent with the king's message.", "fa": "توس با پیغام شاه به سوی سراپرده‌ی سبز شتافت.", "pause": 0.4},
+   {"role": "NARRATOR", "verse": ["گهی گنج بودی گهی ساز بزم", "ندیدم ز کاووس جز رنج رزم"], "pre": 2.0, "en": "Rostam said: other kings gave me treasure and feasts. Kavus gives me only war.", "fa": "رستم گفت: شاهان دیگر گنج و بزم به من می‌دادند. از کاووس جز رنج رزم ندیده‌ام.", "pause": 0.5},
+   {"role": "ROSTAM", "en": "Saddle Rakhsh!", "fa": "رخش را زین کنید!", "pause": 0.4},
+   {"role": "NARRATOR", "en": "Giv saddled Rakhsh, and Tus brought the hero's armour.", "fa": "گیو رخش را زین کرد و توس جوشن پهلوان را آورد.", "pause": 0.4},
+   {"role": "ROSTAM", "en": "All this noise... for one man?", "fa": "این همه هیاهو... برای یک مرد؟", "pause": 0.3},
+   {"role": "ROSTAM", "en": "No ordinary man could do this. This is the work of a demon.", "fa": "از مردی معمولی چنین کاری برنمی‌آید. این کار اهریمن است.", "pause": 0.5}
+  ]},
+  {"id": "S06", "lines": [
+   {"role": "NARRATOR", "en": "He put on his tiger skin, tied his royal belt, and leapt onto Rakhsh.", "fa": "ببر بیانش را پوشید، کمر شاهی را بست و بر رخش جهید.", "pause": 0.4},
+   {"role": "NARRATOR", "en": "He left his brother Zavareh with the army, and rode out under his dragon banner.", "fa": "برادرش زواره را نزد سپاه گذاشت و زیر درفش اژدهایش به میدان رفت.", "pause": 0.5}
+  ]},
+  {"id": "S07", "lines": [
+   {"role": "NARRATOR", "en": "When Rostam saw Sohrab's mighty arms and chest... he looked like Sam, Rostam's own grandfather.", "fa": "رستم چون بازوان و سینه‌ی ستبر سهراب را دید... گویی سام بود، نیای خود رستم.", "pause": 0.5},
+   {"role": "ROSTAM", "en": "Come, let us go aside, away from the armies.", "fa": "بیا تا از سپاه دور شویم و به یک سو برویم.", "pause": 0.4},
+   {"role": "NARRATOR", "en": "Sohrab rubbed his palms together, and rode out to meet him.", "fa": "سهراب کف دست‌ها را به هم مالید و به میدان آمد.", "pause": 0.4},
+   {"role": "SOHRAB", "en": "Old man, you will not stand even one blow of my fist.", "fa": "پیرمرد، تو یک مشت مرا هم تاب نمی‌آوری.", "pause": 0.3},
+   {"role": "SOHRAB", "en": "You are tall... but the years have bent your shoulders.", "fa": "بلندبالایی... اما سال‌ها کتفت را خم کرده است.", "pause": 0.4},
+   {"role": "ROSTAM", "en": "Young man, I am old, but I have seen many battles... and no one has ever beaten me.", "fa": "ای جوان، من پیرم، اما نبردهای بسیار دیده‌ام... و هیچ‌کس هرگز مرا شکست نداده است.", "pause": 0.6}
+  ]},
+  {"id": "S08", "lines": [
+   {"role": "SOHRAB", "en": "Old warrior... my heart tells me something strange.", "fa": "ای پهلوان پیر... دلم چیز عجیبی می‌گوید.", "pause": 0.3},
+   {"role": "SOHRAB", "en": "Tell me the truth. Are you Rostam... son of Zal, of the line of Nariman?", "fa": "راستش را بگو. تو رستمی... پسر زال، از تخمه‌ی نریمان؟", "pause": 0.8},
+   {"role": "ROSTAM", "en": "No. I am not Rostam... nor of the line of Sam and Nariman.", "fa": "نه. من رستم نیستم... و از تخمه‌ی سام و نریمان هم نیستم.", "pause": 0.4},
+   {"role": "ROSTAM", "en": "Rostam is a great hero. I am nobody... no throne, no crown.", "fa": "رستم پهلوانی بزرگ است. من کسی نیستم... نه تختی دارم، نه تاجی.", "pause": 0.6},
+   {"role": "NARRATOR", "verse": ["از امید سهراب شد ناامید", "برو تیره شد روی روز سپید"], "pre": 2.0, "en": "Sohrab's hope turned to despair... and the bright day grew dark before his eyes.", "fa": "امید سهراب به ناامیدی بدل شد... و روز روشن پیش چشمش تیره شد.", "pause": 1.6}
+  ]},
+  {"id": "END", "card": "end", "dur": 6.0, "lines": []}
+ ]
+}

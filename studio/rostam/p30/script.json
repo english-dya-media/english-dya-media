@@ -1,0 +1,64 @@
+{
+ "episode": 15,
+ "part": 30,
+ "title_en": "The First Duel",
+ "title_fa": "نبرد نخست",
+ "next_label": "NEXT PART",
+ "next_en": "Bows and Arrows",
+ "next_fa": "تیر و کمان",
+ "handle": "@english_dya",
+ "scenes": [
+  {"id": "S01", "lines": [
+   {"role": "ROSTAM", "en": "I have fought the White Demon himself...", "fa": "من با خود دیو سپید جنگیده‌ام...", "pause": 0.3},
+   {"role": "ROSTAM", "en": "...but I have never seen a fight like this.", "fa": "...اما هرگز چنین نبردی ندیده‌ام.", "pause": 1.0}
+  ]},
+  {"id": "TITLE", "card": "title", "dur": 4.0, "lines": []},
+  {"id": "S02", "lines": [
+   {"role": "NARRATOR", "en": "Sohrab had asked the old warrior: \"Are you Rostam?\"", "fa": "سهراب از پهلوان پیر پرسیده بود: «تو رستمی؟»", "pause": 0.3},
+   {"role": "NARRATOR", "en": "And Rostam had said no.", "fa": "و رستم گفته بود: نه.", "pause": 0.5},
+   {"role": "NARRATOR", "en": "He did not know that this young Turk was his own son.", "fa": "نمی‌دانست که این ترک جوان، پسر خود اوست.", "pause": 0.5},
+   {"role": "NARRATOR", "en": "So father and son rode out to fight.", "fa": "و چنین شد که پدر و پسر به جنگ هم رفتند.", "pause": 0.5},
+   {"role": "NARRATOR", "en": "They chose a narrow field, and fought with short spears.", "fa": "میدانی تنگ برگزیدند و با نیزه‌های کوتاه جنگیدند.", "pause": 0.4}
+  ]},
+  {"id": "S03", "lines": [
+   {"role": "NARRATOR", "en": "The two armies watched in silence.", "fa": "دو سپاه خاموش تماشا می‌کردند.", "pause": 0.6},
+   {"role": "SOHRAB", "en": "Come, old man! Show me your strength!", "fa": "بیا، پیرمرد! زورت را نشانم بده!", "pause": 1.6},
+   {"role": "NARRATOR", "en": "They struck until the points broke off their spears.", "fa": "آن‌قدر زدند که سرِ نیزه‌ها شکست.", "pause": 0.5},
+   {"role": "NARRATOR", "en": "Then they turned their reins to the left, and drew their Indian swords.", "fa": "آنگاه عنان به چپ پیچیدند و شمشیرهای هندی را کشیدند.", "pause": 0.4}
+  ]},
+  {"id": "S04", "lines": [
+   {"role": "NARRATOR", "en": "Sparks flew from the iron.", "fa": "از آهن، آتش می‌جهید.", "pause": 1.4},
+   {"role": "ROSTAM", "en": "You strike hard, young Turk!", "fa": "سخت می‌زنی، ترک جوان!", "pause": 0.6},
+   {"role": "SOHRAB", "en": "And you are strong... for an old man!", "fa": "و تو هم زورمندی... برای یک پیرمرد!", "pause": 1.2},
+   {"role": "NARRATOR", "en": "Blow after blow... until both swords shattered.", "fa": "ضربه پس از ضربه... تا هر دو شمشیر شکست.", "pause": 1.0}
+  ]},
+  {"id": "S05", "lines": [
+   {"role": "NARRATOR", "en": "Then they took up their heavy maces.", "fa": "آنگاه گرزهای گران را برگرفتند.", "pause": 1.2},
+   {"role": "SOHRAB", "en": "Your arm is getting tired, old man!", "fa": "بازویت خسته شده، پیرمرد!", "pause": 0.5},
+   {"role": "ROSTAM", "en": "Not yet, boy. Not yet!", "fa": "هنوز نه، پسر. هنوز نه!", "pause": 1.2},
+   {"role": "NARRATOR", "en": "They struck so hard that the maces bent.", "fa": "چنان کوفتند که گرزها خم شد.", "pause": 0.4},
+   {"role": "NARRATOR", "en": "The armour fell from their horses, and the riders' mail was torn apart.", "fa": "برگستوان از اسب‌ها فرو افتاد و زره سواران از هم درید.", "pause": 0.5}
+  ]},
+  {"id": "S06", "lines": [
+   {"role": "NARRATOR", "en": "Horses and riders could fight no more.", "fa": "اسب‌ها و سواران دیگر توان جنگیدن نداشتند.", "pause": 0.3},
+   {"role": "NARRATOR", "en": "Sweat and dust covered them, and their tongues were dry with thirst.", "fa": "عرق و خاک سراپایشان را پوشانده بود و زبانشان از تشنگی خشکیده بود.", "pause": 0.5},
+   {"role": "NARRATOR", "verse": ["یک از یکدگر ایستادند دور", "پر از درد باب و پر از رنج پور"], "pre": 2.0, "en": "They stood apart: the father full of pain, the son full of sorrow.", "fa": "از یکدیگر دور ایستادند: پدر پر از درد، و پسر پر از رنج.", "pause": 0.6}
+  ]},
+  {"id": "S07", "lines": [
+   {"role": "NARRATOR", "en": "O world, how strange are your ways!", "fa": "ای جهان، کار تو چه شگفت است!", "pause": 0.4},
+   {"role": "NARRATOR", "en": "In neither of them did love stir. Wisdom was far away.", "fa": "در دل هیچ‌یک مهری نجنبید. خرد از آن‌ها دور بود.", "pause": 0.5},
+   {"role": "NARRATOR", "verse": ["همی بچه را باز داند ستور", "چه ماهی به دریا چه در دشت گور"], "pre": 2.0, "en": "Every beast knows its own young: the fish in the sea, the wild ass on the plain.", "fa": "هر جانوری بچه‌ی خود را می‌شناسد: ماهی در دریا، و گورخر در دشت.", "pause": 0.4},
+   {"role": "NARRATOR", "verse": ["نداند همی مردم از رنج و آز", "یکی دشمنی را ز فرزند باز"], "pre": 2.0, "en": "But man, blinded by toil and greed, cannot tell his enemy from his own son.", "fa": "اما آدمی، از رنج و آز، دشمن را از فرزند خود باز نمی‌شناسد.", "pause": 0.6}
+  ]},
+  {"id": "S08", "lines": [
+   {"role": "ROSTAM", "en": "I have fought the White Demon himself...", "fa": "من با خود دیو سپید جنگیده‌ام...", "pause": 0.3},
+   {"role": "ROSTAM", "en": "...but I have never seen a fight like this.", "fa": "...اما هرگز چنین نبردی ندیده‌ام.", "pause": 0.4},
+   {"role": "ROSTAM", "en": "Today, for the first time, my courage fails me.", "fa": "امروز، برای نخستین بار، دلم می‌لرزد.", "pause": 0.4},
+   {"role": "ROSTAM", "en": "Just a boy, with no name in the world... and both armies are watching.", "fa": "پسری جوان، بی‌نام و نشان... و هر دو سپاه تماشا می‌کنند.", "pause": 0.6},
+   {"role": "SOHRAB", "en": "Who are you, old man? Why does my heart say that you lied to me?", "fa": "تو کیستی، پیرمرد؟ چرا دلم می‌گوید به من دروغ گفتی؟", "pause": 0.6},
+   {"role": "NARRATOR", "en": "When they had rested a little...", "fa": "چون اندکی آسودند...", "pause": 0.3},
+   {"role": "NARRATOR", "en": "...each of them reached for his bow.", "fa": "...هر یک دست به کمان برد.", "pause": 1.6}
+  ]},
+  {"id": "END", "card": "end", "dur": 6.0, "lines": []}
+ ]
+}
