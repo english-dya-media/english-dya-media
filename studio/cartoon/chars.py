@@ -1,6 +1,6 @@
 """2D cartoon cast for the Babak film. Pure SVG generators.
 Character local coords: origin at the base of the neck, +y down; feet at y = FEET (scaled by body scale)."""
-import math, itertools
+import math, itertools, random
 
 OUT = "#1b0f0a"
 RIM = "#ffb877"
@@ -55,6 +55,7 @@ SKINS = {
     "olive": ("#b98256", "#8a5838", "#d49c70"),
     "old": ("#c08661", "#8f5a3e", "#d9a37f"),
     "pale": ("#e4c4ab", "#b9937c", "#f2dac6"),      # Leyli & Majnun part 7: Leyli grown pale with grief and fever
+    "div": ("#6a7fb0", "#4a5c8c", "#93a8d4"),       # Hasan Kachal: the div's dusky blue hide (spec div=True)
 }
 
 def spec(**kw):
@@ -194,7 +195,7 @@ def eye(c, S, cx, cy, w, blink, gx, gy, side, sad=0.0):
 
 def brow(c, S, cx, cy, side, raise_, furrow, sad=0.0):
     k = S["kind"]
-    th = {"woman": 0.55, "boy": 0.75, "old": 0.9}.get(k, 1.0)
+    th = {"woman": 0.55, "boy": 0.75, "old": 0.9}.get(k, 1.0) * S.get("brow_k", 1.0)
     col = "#e9e3da" if k == "old" else S["hair_col"]
     y = cy - 6 * raise_
     inner = 7 * furrow - 8 * sad
@@ -206,6 +207,13 @@ def brow(c, S, cx, cy, side, raise_, furrow, sad=0.0):
 def nose(c, S, p):
     sk, sh, hi = SKINS[S["skin"]]
     s = p["turn"]; bx, tx = 8 * s, 16 * s
+    if S.get("div"):        # Hasan Kachal: the div's big broad nose with flaring nostrils
+        return (f'<path d="M {fmt(-12 + bx)} -196 C {fmt(-16 + bx)} -170, {fmt(-34 + tx)} -150, {fmt(-40 + tx)} -132 C {fmt(-42 + tx)} -116, {fmt(-26 + tx)} -110, '
+                f'{fmt(-14 + tx)} -116 C {fmt(-6 + tx)} -110, {fmt(6 + tx)} -110, {fmt(14 + tx)} -116 C {fmt(26 + tx)} -110, {fmt(42 + tx)} -116, {fmt(40 + tx)} -132 '
+                f'C {fmt(34 + tx)} -150, {fmt(16 + bx)} -170, {fmt(12 + bx)} -196 Z" fill="{sk}" stroke="{OUT}" stroke-width="{c.sw(2.4)}"/>'
+                f'<path d="M {fmt(-40 + tx)} -132 C {fmt(-42 + tx)} -116, {fmt(-26 + tx)} -110, {fmt(-14 + tx)} -116 L {fmt(-12 + tx)} -130 Z" fill="{sh}" opacity="0.7"/>'
+                f'<ellipse cx="{fmt(-18 + tx)}" cy="-124" rx="8" ry="5" fill="#1a1020"/><ellipse cx="{fmt(18 + tx)}" cy="-124" rx="8" ry="5" fill="#1a1020"/>'
+                f'<path d="M {fmt(6 + tx)} -180 C {fmt(12 + tx)} -166, {fmt(20 + tx)} -152, {fmt(24 + tx)} -142" stroke="{hi}" stroke-width="{c.sw(4)}" fill="none" stroke-linecap="round" opacity="0.8"/>')
     sz = 0.82 if S["kind"] in ("woman", "boy") else 1.0
     yt = -133 + (1 - sz) * 30
     return (f'<path d="M {fmt(-8+bx)} -190 C {fmt(-12+bx)} -168, {fmt(-18*sz+tx)} {fmt(yt+13)}, {fmt(-20*sz+tx)} {fmt(yt)} '
@@ -341,6 +349,33 @@ def hair_top(c, S, p, t):
     if st == "short":
         d = smooth_path([(-100, -226), (-106, -290), (-70, -338), (0, -352), (70, -338), (106, -290), (100, -226), (84, -258), (30, -268), (-30, -268), (-84, -258)])
         return rimmed(c, d, col, dx=3, dy=-2)
+    if st == "bald":        # Hasan Kachal: a big round shiny bald dome over the face, three stray hairs on top (p["shine"] 0..1 a gleam)
+        sk, sh, hi = SKINS[S["skin"]]
+        s = p["turn"]
+        top = [(-95, -248), (-104, -292), (-88, -334), (-50, -362), (0, -372), (50, -362), (88, -334), (104, -292), (96, -248)]
+        dome = smooth_path(top + [(70, -236), (0, -232), (-70, -236)])
+        arc = smooth_path(top, closed=False)
+        gid = c.uid("bd")
+        o = (f'<path d="{dome}" fill="{RIM}" transform="translate(3,-2)"/><path d="{dome}" fill="{sk}"/>'
+             f'<defs><linearGradient id="{gid}" x1="-100" y1="0" x2="100" y2="0" gradientUnits="userSpaceOnUse">'
+             f'<stop offset="0" stop-color="{sh}" stop-opacity="0.8"/><stop offset="0.42" stop-color="{sh}" stop-opacity="0.0"/>'
+             f'<stop offset="1" stop-color="{sh}" stop-opacity="0.0"/></linearGradient></defs><path d="{dome}" fill="url(#{gid})"/>'
+             f'<path d="{arc}" stroke="{OUT}" stroke-width="{c.sw(2.6)}" fill="none" stroke-linejoin="round"/>')
+        # the shine: a soft white oval on the upper right of the dome, and a small one beside it
+        o += (f'<ellipse cx="{fmt(34 + 10 * s)}" cy="-334" rx="30" ry="15" transform="rotate(-24,{fmt(34 + 10 * s)},-334)" fill="#ffffff" opacity="0.55"/>'
+              f'<ellipse cx="{fmt(66 + 8 * s)}" cy="-306" rx="8" ry="5" transform="rotate(-50,{fmt(66 + 8 * s)},-306)" fill="#ffffff" opacity="0.5"/>')
+        g = p.get("shine", 0.0)
+        if g > 0.01:        # a twinkle on the dome (a comic gleam): a four-pointed star
+            x0, y0, r = 40 + 10 * s, -338, 46 * g
+            o += (f'<path d="M {fmt(x0)} {fmt(y0 - r)} Q {fmt(x0 + r * 0.12)} {fmt(y0 - r * 0.12)} {fmt(x0 + r)} {fmt(y0)} Q {fmt(x0 + r * 0.12)} {fmt(y0 + r * 0.12)} '
+                  f'{fmt(x0)} {fmt(y0 + r)} Q {fmt(x0 - r * 0.12)} {fmt(y0 + r * 0.12)} {fmt(x0 - r)} {fmt(y0)} Q {fmt(x0 - r * 0.12)} {fmt(y0 - r * 0.12)} {fmt(x0)} {fmt(y0 - r)} Z" '
+                  f'fill="#ffffff" opacity="{min(1.0, g * 1.2):.2f}"/>')
+        hc = S.get("hair_col", "#17100c"); w_ = p.get("wind", 0.4)
+        for k, (x, h, cv) in enumerate(((-14, 36, -12), (4, 46, 10), (20, 32, 16))):
+            sw_ = 5 * w_ * math.sin(t * 3.1 + k * 1.7)
+            o += (f'<path d="M {fmt(x + 4 * s)} {fmt(-370 + abs(x) * 0.08)} C {fmt(x + cv + 4 * s)} {fmt(-370 - h * 0.6)}, {fmt(x - cv + sw_)} {fmt(-370 - h * 0.9)}, '
+                  f'{fmt(x + cv * 0.6 + sw_)} {fmt(-370 - h)}" stroke="{hc}" stroke-width="{c.sw(2.4)}" fill="none" stroke-linecap="round"/>')
+        return o
     return ""
 
 def headwear(c, S, p, t):
@@ -421,12 +456,106 @@ def headwear(c, S, p, t):
         return (f'<defs><linearGradient id="{gid}" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="{g1}"/><stop offset="0.55" stop-color="{g2}"/>'
                 f'<stop offset="1" stop-color="{g3}"/></linearGradient></defs>' + spikes + tips + rimmed(c, band, f"url(#{gid})", dx=3, dy=-1) +
                 f'<path d="M -104 -300 C -50 -314, 50 -314, 104 -300" stroke="{g1}" stroke-width="{c.sw(3)}" fill="none" opacity="0.8"/>' + jewels)
+    if h == "horns":        # Hasan Kachal: the div's two ivory horns, curving out of the shaggy hair and up
+        return _horn(c, -1, S) + _horn(c, 1, S)
     if h == "cap":
         col = S["head_col"]
         d = smooth_path([(-104, -240), (-108, -300), (-70, -346), (0, -360), (70, -346), (108, -300), (104, -240), (0, -252)])
         return (rimmed(c, d, col, dx=3, dy=-2) +
                 f'<path d="M -106 -250 C -50 -264, 50 -264, 106 -250 L 104 -236 C 50 -248, -50 -248, -104 -236 Z" fill="#000" opacity="0.25"/>')
     return ""
+
+def _horn(c, side, S):
+    """one horn of the div (head coords): thick at the root in the hair, curving outwards, up and a little back in, with rings"""
+    col, shade, tip = S.get("horn_cols", ("#efe3c4", "#bfae88", "#7a6a4c"))
+    cl = [(64, -318), (112, -344), (146, -392), (150, -448), (132, -492)]
+    cl = [(side * x, y) for x, y in cl]
+    pts = []
+    for i in range(len(cl) - 1):
+        p0 = cl[max(0, i - 1)]; p1 = cl[i]; p2 = cl[i + 1]; p3 = cl[min(len(cl) - 1, i + 2)]
+        for j in range(5):
+            u = j / 5; u2 = u * u; u3 = u2 * u
+            pts.append(tuple(0.5 * ((2 * p1[d]) + (-p0[d] + p2[d]) * u + (2 * p0[d] - 5 * p1[d] + 4 * p2[d] - p3[d]) * u2 + (-p0[d] + 3 * p1[d] - 3 * p2[d] + p3[d]) * u3) for d in (0, 1)))
+    pts.append(cl[-1])
+    n = len(pts) - 1
+    L, R, rings = [], [], ""
+    for i, (x, y) in enumerate(pts):
+        u = i / n
+        (xa, ya), (xb, yb) = pts[max(0, i - 1)], pts[min(n, i + 1)]
+        dx, dy = xb - xa, yb - ya; ln = math.hypot(dx, dy) or 1
+        nx, ny = -dy / ln, dx / ln
+        w = 30 * (1 - u) ** 0.8 + 1.5
+        L.append((x + nx * w, y + ny * w)); R.append((x - nx * w, y - ny * w))
+        if 1 <= i <= n - 4 and i % 2 == 0:
+            rings += f'<path d="M {fmt(x + nx * w * 0.95)} {fmt(y + ny * w * 0.95)} Q {fmt(x + dx / ln * 6)} {fmt(y + dy / ln * 6)} {fmt(x - nx * w * 0.95)} {fmt(y - ny * w * 0.95)}" stroke="{shade}" stroke-width="{c.sw(2.6)}" fill="none"/>'
+    d = smooth_path(L + R[::-1])
+    gid = c.uid(f"hn{side + 1}")
+    return (f'<defs><linearGradient id="{gid}" x1="{fmt(cl[0][0])}" y1="{fmt(cl[0][1])}" x2="{fmt(cl[-1][0])}" y2="{fmt(cl[-1][1])}" gradientUnits="userSpaceOnUse">'
+            f'<stop offset="0" stop-color="{col}"/><stop offset="0.7" stop-color="{col}"/><stop offset="1" stop-color="{tip}"/></linearGradient></defs>' +
+            rimmed(c, d, f"url(#{gid})", dx=2.5, dy=-2) + rings +
+            f'<path d="M {P_(L[2:-3])}" stroke="#ffffff" stroke-width="{c.sw(4)}" fill="none" opacity="0.4" stroke-linecap="round"/>')
+
+
+def div_ears(c, S, p):
+    """the div's big pointed ears, sticking out sideways from under the hair"""
+    sk, sh, hi = SKINS[S["skin"]]
+    o = ""
+    for side in (-1, 1):
+        d = (f"M {side * 92} -222 C {side * 130} -236, {side * 170} -262, {side * 196} -280 C {side * 180} -236, {side * 150} -176, {side * 96} -150 Z")
+        o += rimmed(c, d, sk, dx=2, dy=-1, sw=2.4) + f'<path d="M {side * 106} -206 C {side * 136} -220, {side * 160} -240, {side * 176} -256" stroke="{sh}" stroke-width="{c.sw(5)}" fill="none" stroke-linecap="round"/>'
+    return o
+
+
+def div_mouth(c, S, p):
+    """the div's wide mouth: thick lips, a dark red inside with a row of pointed teeth when it opens (the tusks come after)"""
+    sk, sh, hi = SKINS[S["skin"]]
+    s = p["turn"]; o = p["mouth_o"]; w = p["mouth_w"]; sm = p["smile"]
+    mx = 10 * s; my = -98; hw = 36 * w + 10 * o; up = 6 * sm; yb = my + 4 + 34 * o
+    d = (f"M {fmt(mx - hw)} {fmt(my - up)} C {fmt(mx - hw * 0.5)} {fmt(my - 6)}, {fmt(mx + hw * 0.5)} {fmt(my - 6)}, {fmt(mx + hw)} {fmt(my - up)} "
+         f"C {fmt(mx + hw * 0.7)} {fmt(yb)}, {fmt(mx - hw * 0.7)} {fmt(yb)}, {fmt(mx - hw)} {fmt(my - up)} Z")
+    out = ""
+    if o > 0.06:
+        cid = c.uid("dm")
+        teeth = "".join(f'<path d="M {fmt(mx - hw * 0.8 + k * hw * 0.32)} {fmt(my - 6)} l {fmt(hw * 0.08)} {fmt(10 + 6 * o)} l {fmt(hw * 0.08)} {fmt(-10 - 6 * o)} Z" fill="#f2ead6"/>'
+                        for k in range(6))
+        out += (f'<path d="{d}" fill="#4a0e14" stroke="{OUT}" stroke-width="{c.sw(2.4)}"/>'
+                f'<clipPath id="{cid}"><path d="{d}"/></clipPath><g clip-path="url(#{cid})">{teeth}'
+                f'<ellipse cx="{fmt(mx)}" cy="{fmt(yb + 4)}" rx="{fmt(hw * 0.5)}" ry="{fmt(6 + 7 * o)}" fill="#b03a44"/></g>')
+    else:
+        out += f'<path d="M {fmt(mx - hw)} {fmt(my - up)} C {fmt(mx - hw * 0.4)} {fmt(my + 4)}, {fmt(mx + hw * 0.4)} {fmt(my + 4)}, {fmt(mx + hw)} {fmt(my - up)}" stroke="{OUT}" stroke-width="{c.sw(3.2)}" fill="none" stroke-linecap="round"/>'
+    out += (f'<path d="M {fmt(mx - hw - 3)} {fmt(my - up)} C {fmt(mx - hw * 0.5)} {fmt(my - 13)}, {fmt(mx + hw * 0.5)} {fmt(my - 13)}, {fmt(mx + hw + 3)} {fmt(my - up)} '
+            f'C {fmt(mx + hw * 0.5)} {fmt(my - 4)}, {fmt(mx - hw * 0.5)} {fmt(my - 4)}, {fmt(mx - hw - 3)} {fmt(my - up)} Z" fill="{sh}"/>'
+            f'<path d="M {fmt(mx - hw * 0.75)} {fmt(yb + 1)} C {fmt(mx - hw * 0.4)} {fmt(yb + 11)}, {fmt(mx + hw * 0.4)} {fmt(yb + 11)}, {fmt(mx + hw * 0.75)} {fmt(yb + 1)} '
+            f'C {fmt(mx + hw * 0.4)} {fmt(yb + 4)}, {fmt(mx - hw * 0.4)} {fmt(yb + 4)}, {fmt(mx - hw * 0.75)} {fmt(yb + 1)} Z" fill="{sh}"/>')
+    return out
+
+
+def div_fur(c, S, p, t):
+    """the div's shaggy jaw fringe: fur from the ears round under the chin, leaving the mouth free"""
+    fc = S.get("fur_col", "#3a2414"); j = 12 * p["mouth_o"]; s = p["turn"]
+    outer = [(-102, -196), (-112, -140), (-104, -84), (-84, -40), (-52, -12 + j), (0, 0 + j), (52, -12 + j), (84, -40), (104, -84), (112, -140), (102, -196)]
+    inner = [(88, -170), (80, -112), (60, -70 + j * 0.5), (30, -54 + j), (0, -50 + j), (-30, -54 + j), (-60, -70 + j * 0.5), (-80, -112), (-88, -170)]
+    outer = bumpy([(x + 6 * s, y) for x, y in outer], 9)
+    d = smooth_path(outer + [(x + 6 * s, y) for x, y in inner])
+    curls = "".join(f'<path d="M {fmt(x + 6 * s)} {fmt(y + j * 0.6)} c 6 -8, 14 -2, 10 6" stroke="{S.get("hair_hi", "#5e3c1e")}" stroke-width="{c.sw(2.4)}" fill="none" opacity="0.85"/>'
+                    for x, y in ((-90, -120), (-70, -70), (-30, -30), (20, -28), (64, -66), (88, -118)))
+    return rimmed(c, d, fc, dx=2, dy=-1) + curls
+
+
+def tusks(c, S, p):
+    """two ivory tusks rising from the corners of the div's lower jaw (they follow the open mouth)"""
+    col, shade, tip = S.get("horn_cols", ("#efe3c4", "#bfae88", "#7a6a4c"))
+    s = p["turn"]; o_ = p["mouth_o"]; w = p["mouth_w"]
+    mx = 10 * s; hw = (36 * w + 10 * o_) * 0.62; yb = -94 + 34 * o_
+    o = ""
+    for side in (-1, 1):
+        bx = mx + side * (hw * 0.95 + 6)
+        d = (f"M {fmt(bx - side * 9)} {fmt(yb + 2)} C {fmt(bx - side * 8)} {fmt(yb - 18)}, {fmt(bx + side * 2)} {fmt(yb - 34)}, {fmt(bx + side * 12)} {fmt(yb - 46)} "
+             f"C {fmt(bx + side * 12)} {fmt(yb - 30)}, {fmt(bx + side * 11)} {fmt(yb - 12)}, {fmt(bx + side * 8)} {fmt(yb + 4)} Z")
+        o += f'<path d="{d}" fill="{col}" stroke="{OUT}" stroke-width="{c.sw(2.2)}" stroke-linejoin="round"/>'
+        o += f'<path d="M {fmt(bx + side * 4)} {fmt(yb - 4)} C {fmt(bx + side * 5)} {fmt(yb - 20)}, {fmt(bx + side * 8)} {fmt(yb - 32)}, {fmt(bx + side * 11)} {fmt(yb - 40)}" stroke="{shade}" stroke-width="{c.sw(2)}" fill="none"/>'
+    return o
+
 
 def scarf_back(c, S, p, t):
     if S["head"] != "scarf":
@@ -461,6 +590,10 @@ def scarf_front(c, S, p, t):
                 "".join(f'<circle cx="{x}" cy="{fmt(-284+abs(x)*0.12)}" r="5" fill="#c4202a" stroke="{OUT}" stroke-width="{c.sw(1.2)}"/>' for x in (-50, 0, 50)))
     if S.get("leaf_crown"):            # Khosrow & Shirin: Shirin's crown of small gold leaves on a thin band over the scarf
         out += leaf_crown(c, S, p, t)
+    if S.get("scarf_patch"):           # Hasan Kachal: a patch sewn on the poor mother's scarf, with big stitches
+        pc = S["scarf_patch"]
+        out += (f'<path d="M -112 -214 L -82 -222 L -76 -184 L -106 -176 Z" fill="{pc}" stroke="{OUT}" stroke-width="{c.sw(1.8)}"/>'
+                f'<path d="M -106 -210 L -86 -216 L -82 -188 L -102 -182 Z" fill="none" stroke="#efe6d0" stroke-width="{c.sw(1.6)}" stroke-dasharray="{c.sw(5)} {c.sw(4)}" opacity="0.8"/>')
     out += f'<path d="M 40 -300 C 70 -290, 96 -260, 104 -200" stroke="#ffffff" stroke-width="{c.sw(5)}" fill="none" opacity="0.18"/>'
     return out
 
@@ -551,7 +684,9 @@ def head(c, S, p, t):
          f'<ellipse cx="{fmt(40+face_x)}" cy="-182" rx="30" ry="19" fill="#7a4630" opacity="0.12"/>')
     if p.get("red", 0) > 0:
         o += red_face(c, S, p)
-    if S["beard"]:
+    if S.get("div"):
+        o += div_ears(c, S, p) + div_fur(c, S, p, t) + div_mouth(c, S, p) + tusks(c, S, p)
+    elif S["beard"]:
         o += beard(c, S, p, t)
     else:
         o += lips(c, S, p)
@@ -612,8 +747,8 @@ def garment(c, S, p, t):
     g = S["garment"]; col = S["col"]; col2 = S["col2"]; b = S["build"]; k = S["kind"]
     shw = (150 if k == "woman" else 172) * b
     waist = (118 if k == "woman" else 150) * b
-    hem_y = {"tunic": 640, "robe": 1130, "dress": 1210, "coat": 1080, "child": 700}.get(g, 640)
-    hem_w = {"tunic": 170, "robe": 210, "dress": 230, "coat": 220, "child": 160}.get(g, 170) * b
+    hem_y = {"tunic": 640, "robe": 1130, "dress": 1210, "coat": 1080, "child": 700, "div": 470}.get(g, 640)
+    hem_w = {"tunic": 170, "robe": 210, "dress": 230, "coat": 220, "child": 160, "div": 160}.get(g, 170) * b
     ph = p["phase"]; walking = p["legs"] == "walk"
     sway = (14 * math.sin(ph) if walking else 4 * math.sin(t * 1.7)) * (1 if g in ("robe", "dress", "coat") else 0.5)
     sit = p["legs"] == "sit"
@@ -652,7 +787,39 @@ def garment(c, S, p, t):
     if g in ("robe", "dress", "coat") and not sit:
         for fx in (-0.5, 0.0, 0.45):
             folds += f'<path d="M {fmt(fx*waist)} 420 C {fmt(fx*waist+sway*0.3)} 700, {fmt(fx*hem_w*0.9+sway*0.6)} 900, {fmt(fx*hem_w+sway)} {fmt(hem_y)}" stroke="{col2}" stroke-width="{c.sw(5)}" fill="none" opacity="0.55"/>'
-    out += f'<clipPath id="{cid}"><path d="{d}"/></clipPath><g clip-path="url(#{cid})">{pat}<path d="{shade}" fill="{col2}" opacity="0.55"/>{folds}</g>'
+    extra = ""
+    if g == "div":           # Hasan Kachal: the div's bare chest: a mat of fur, a big belly
+        fc = S.get("fur_col", "#3a2414")
+        fur = bumpy([(-shw * 0.62, 70), (-shw * 0.3, 40), (0, 54), (shw * 0.3, 40), (shw * 0.62, 70), (shw * 0.46, 170), (shw * 0.18, 250),
+                     (0, 300), (-shw * 0.18, 250), (-shw * 0.46, 170)], 10)
+        extra += (f'<path d="{smooth_path(fur)}" fill="{fc}" opacity="0.92"/>'
+                  + "".join(f'<path d="M {fmt(x)} {fmt(y)} q 6 -12 14 -4" stroke="{S.get("hair_hi", "#5a3a20")}" stroke-width="{c.sw(2.4)}" fill="none" opacity="0.8"/>'
+                            for x, y in ((-60, 110), (-20, 150), (24, 120), (60, 160), (-30, 210), (10, 240), (-80, 80), (80, 84)))
+                  + f'<path d="M {fmt(-waist * 0.7)} 330 C {fmt(-waist * 0.3)} 372, {fmt(waist * 0.3)} 372, {fmt(waist * 0.7)} 330" stroke="{col2}" stroke-width="{c.sw(4)}" fill="none" opacity="0.7"/>'
+                  + f'<path d="M -6 342 q 6 8 12 0" stroke="{OUT}" stroke-width="{c.sw(2.4)}" fill="none" opacity="0.7"/>')
+    if S.get("patches"):     # Hasan Kachal: patches of other cloth sewn on with big stitches (a poor family's clothes)
+        pc1 = S.get("patch", "#b8a888"); pc2 = S.get("patch2", "#6a7a8a")
+        y2 = {"dress": 820, "robe": 760}.get(g, 500) if not sit else 470
+        for (px, py, pw, ph_, rot, pcol) in ((-shw * 0.48, 190, 62, 54, -7, pc1), (waist * 0.38, y2, 66, 58, 9, pc2), (shw * 0.55, 120, 40, 36, 4, pc2)):
+            extra += (f'<g transform="rotate({rot},{fmt(px)},{fmt(py)})"><rect x="{fmt(px - pw / 2)}" y="{fmt(py - ph_ / 2)}" width="{pw}" height="{ph_}" rx="4" fill="{pcol}" '
+                      f'stroke="{OUT}" stroke-width="{c.sw(2)}"/><rect x="{fmt(px - pw / 2 + 7)}" y="{fmt(py - ph_ / 2 + 7)}" width="{pw - 14}" height="{ph_ - 14}" rx="2" '
+                      f'fill="none" stroke="#f2ead6" stroke-width="{c.sw(2)}" stroke-dasharray="{c.sw(6)} {c.sw(5)}" opacity="0.75"/></g>')
+    out += f'<clipPath id="{cid}"><path d="{d}"/></clipPath><g clip-path="url(#{cid})">{pat}<path d="{shade}" fill="{col2}" opacity="0.55"/>{folds}{extra}</g>'
+    if g == "div":           # the div's loincloth of a spotted hide, from the belt to a ragged hem, swinging as he walks
+        lc = S.get("cloth", "#c99a3c"); spot = S.get("cloth_spot", "#4a2a12")
+        hw2 = 205 * b; yb = 380
+        hem2 = [(-hw2 + sway, 700)]
+        for i, (u, dy) in enumerate(((0.12, 40), (0.25, -2), (0.38, 46), (0.5, 6), (0.63, 50), (0.76, 0), (0.88, 38))):
+            hem2.append((-hw2 + 2 * hw2 * u + sway * (1.1 + 0.15 * math.sin(t * 2 + i)), 712 + dy))
+        hem2.append((hw2 + sway, 700))
+        lpts = [(-waist * 1.06, yb - 6), (-waist * 1.12, 470)] + hem2 + [(waist * 1.12, 470), (waist * 1.06, yb - 6)]
+        ld = "M " + P(lpts) + " Z"
+        lid = c.uid("lc")
+        r_ = random.Random(7)
+        spots = "".join(f'<ellipse cx="{fmt(r_.uniform(-hw2, hw2))}" cy="{fmt(r_.uniform(yb + 10, 760))}" rx="{fmt(r_.uniform(8, 15))}" ry="{fmt(r_.uniform(6, 11))}" '
+                        f'fill="{spot}" opacity="0.8" transform="rotate({r_.uniform(-30, 30):.0f})"/>' for _ in range(26))
+        out += (rimmed(c, ld, lc, dx=2, dy=-1) + f'<clipPath id="{lid}"><path d="{ld}"/></clipPath><g clip-path="url(#{lid})">{spots}'
+                f'<path d="M {fmt(-hw2)} 470 L {fmt(-waist * 0.4)} 470 L {fmt(-hw2 * 0.55 + sway)} 760 L {fmt(-hw2 + sway)} 760 Z" fill="{col2}" opacity="0.35"/></g>')
     if S.get("rags") and not sit:          # tears and a patch
         out += (f'<path d="M {fmt(-waist * 0.5)} 520 l 18 40 l -10 30 M {fmt(waist * 0.3)} 700 l -14 50 l 12 34 M {fmt(-shw * 0.6)} 160 l 20 30" '
                 f'stroke="{col2}" stroke-width="{c.sw(4)}" fill="none" stroke-linecap="round"/>'
@@ -695,6 +862,31 @@ def legs(c, S, p, t, hem_y, hem_w, sway):
         return ""
     ph = p["phase"]
     out = ""
+    if S.get("div"):         # Hasan Kachal: the div's thick bare legs and big bare feet with claws
+        b = S["build"]; sk, sh, hi = SKINS[S["skin"]]
+        for side in (-1, 1):
+            lift = max(0, math.sin(ph + (0 if side < 0 else math.pi))) * 30 if st == "walk" else 0
+            fx = side * 62 * b + (20 * math.cos(ph + (0 if side < 0 else math.pi)) if st == "walk" else 0)
+            top = 560; lw_ = 40 * b
+            out += (f'<path d="M {fmt(fx - lw_)} {fmt(top)} L {fmt(fx + lw_)} {fmt(top)} C {fmt(fx + lw_ * 1.1)} {fmt(900)}, {fmt(fx + lw_ * 0.8)} {fmt(1100 - lift)}, '
+                    f'{fmt(fx + lw_ * 0.85)} {fmt(FEET - 60 - lift)} L {fmt(fx - lw_ * 0.85)} {fmt(FEET - 60 - lift)} C {fmt(fx - lw_ * 0.8)} {fmt(1100 - lift)}, '
+                    f'{fmt(fx - lw_ * 1.1)} 900, {fmt(fx - lw_)} {fmt(top)} Z" fill="{sk}" stroke="{OUT}" stroke-width="{c.sw(2.4)}"/>'
+                    f'<path d="M {fmt(fx - side * lw_ * 0.6)} {fmt(top + 40)} C {fmt(fx - side * lw_ * 0.7)} 900, {fmt(fx - side * lw_ * 0.5)} {fmt(1100 - lift)}, {fmt(fx - side * lw_ * 0.55)} {fmt(FEET - 70 - lift)}" '
+                    f'stroke="{sh}" stroke-width="{c.sw(14)}" fill="none" opacity="0.6"/>')
+            for k in range(4):     # fur on the shins
+                yy = 960 + k * 50 - lift
+                out += f'<path d="M {fmt(fx - lw_ * 0.6 + k * 8)} {fmt(yy)} q {fmt(side * 10)} 8 {fmt(side * 4)} 20" stroke="{S.get("fur_col", "#3a2414")}" stroke-width="{c.sw(3)}" fill="none" opacity="0.8"/>'
+            heel, toe = fx - side * 50 * b, fx + side * 96 * b
+            fy = FEET - lift
+            foot = (f"M {fmt(fx - side * 38 * b)} {fmt(fy - 80)} L {fmt(fx + side * 30 * b)} {fmt(fy - 80)} C {fmt(fx + side * 44 * b)} {fmt(fy - 40)}, "
+                    f"{fmt(toe)} {fmt(fy - 36)}, {fmt(toe + side * 6)} {fmt(fy - 8)} L {fmt(toe)} {fmt(fy)} L {fmt(heel)} {fmt(fy)} C {fmt(heel - side * 6)} {fmt(fy - 30)}, "
+                    f"{fmt(heel)} {fmt(fy - 60)}, {fmt(fx - side * 38 * b)} {fmt(fy - 80)} Z")
+            out += f'<path d="{foot}" fill="{sk}" stroke="{OUT}" stroke-width="{c.sw(2.4)}"/>'
+            for k in range(3):     # toes and claws
+                tx = toe - side * (6 + k * 22 * b); ty = fy - 4
+                out += (f'<path d="M {fmt(tx - side * 18)} {fmt(ty - 22)} q {fmt(side * 10)} -6 {fmt(side * 16)} 6" stroke="{OUT}" stroke-width="{c.sw(2)}" fill="none"/>'
+                        f'<path d="M {fmt(tx - side * 2)} {fmt(ty - 12)} l {fmt(side * 16)} 6 l {fmt(-side * 14)} 8 Z" fill="#efe3c4" stroke="{OUT}" stroke-width="{c.sw(1.6)}"/>')
+        return out
     for side in (-1, 1):
         lift = max(0, math.sin(ph + (0 if side < 0 else math.pi))) * 26 if st == "walk" else 0
         fx = side * 58 + (18 * math.cos(ph + (0 if side < 0 else math.pi)) if st == "walk" else 0)
@@ -938,6 +1130,37 @@ def prop(c, name, x, y, ang, t, S=None):
                 f'<path d="M -30 8 C -10 16, 10 16, 30 8" stroke="#c08a52" stroke-width="{c.sw(3)}" fill="none" opacity="0.7"/></g>')
     if name == "drumstick":
         return g + f'<path d="M 0 -20 L 0 170" stroke="#6a4424" stroke-width="{c.sw(9)}" stroke-linecap="round"/><circle cx="0" cy="176" r="15" fill="#d8c8a8" stroke="{OUT}" stroke-width="{c.sw(2)}"/></g>'
+    if name == "club":       # Hasan Kachal: the div's huge knobbly wooden club, held at the grip, the thick end up (turn it with the angle)
+        d = ("M -16 90 L -18 -120 C -40 -220, -70 -330, -74 -440 C -78 -520, -40 -580, 0 -584 C 44 -584, 80 -530, 76 -446 "
+             "C 72 -330, 40 -220, 18 -120 L 16 90 Z")
+        knots = "".join(f'<ellipse cx="{x}" cy="{y}" rx="{rx}" ry="{ry}" fill="#5a3818" stroke="{OUT}" stroke-width="{c.sw(2)}"/>'
+                        f'<ellipse cx="{x - 2}" cy="{y - 2}" rx="{rx * 0.45:.1f}" ry="{ry * 0.4:.1f}" fill="#3a2410"/>'
+                        for x, y, rx, ry in ((-52, -420, 16, 12), (40, -486, 14, 11), (-20, -520, 12, 9), (46, -350, 13, 10), (-40, -300, 11, 9)))
+        return (g + f'<path d="{d}" fill="#7a5028" stroke="{OUT}" stroke-width="{c.sw(3)}"/>'
+                f'<path d="M 30 -560 C 64 -520, 62 -420, 50 -330 C 40 -260, 22 -190, 10 -120" stroke="#a8743e" stroke-width="{c.sw(9)}" fill="none" opacity="0.7"/>'
+                f'<path d="M -50 -500 C -60 -420, -50 -330, -30 -240" stroke="#4a2c12" stroke-width="{c.sw(10)}" fill="none" opacity="0.5"/>'
+                + knots + f'<path d="M -17 30 L 17 30 M -17 60 L 17 60" stroke="#3a2410" stroke-width="{c.sw(5)}"/></g>')
+    if name == "egg":        # an egg held up in the fist, its top above the fingers
+        return (g + f'<ellipse cx="0" cy="-34" rx="21" ry="27" fill="#f6f0e2" stroke="{OUT}" stroke-width="{c.sw(2.4)}"/>'
+                f'<ellipse cx="-7" cy="-44" rx="6" ry="9" fill="#ffffff" opacity="0.9"/>'
+                f'<path d="M 12 -22 C 16 -30, 16 -40, 12 -48" stroke="#d8ccb2" stroke-width="{c.sw(3)}" fill="none"/></g>')
+    if name == "cheese":     # a block of white cheese
+        return (g + f'<path d="M -34 -46 L 30 -52 L 40 -18 L -28 -10 Z" fill="#f4efdc" stroke="{OUT}" stroke-width="{c.sw(2.4)}"/>'
+                f'<path d="M 30 -52 L 40 -18 L 46 -30 L 38 -60 Z" fill="#d8d0b4" stroke="{OUT}" stroke-width="{c.sw(2)}"/>'
+                + "".join(f'<circle cx="{x}" cy="{y}" r="3.4" fill="#d8d0b4"/>' for x, y in ((-14, -34), (6, -28), (18, -40), (-22, -22))) + '</g>')
+    if name == "basket":     # an empty wicker basket for firewood, hanging from the fist by its handle
+        weave = "".join(f'<path d="M {-92 + k * 4} {60 + k * 22} L {92 - k * 4} {60 + k * 22}" stroke="#8a6230" stroke-width="{c.sw(4)}"/>' for k in range(6))
+        weave += "".join(f'<path d="M {x} 50 L {x * 0.8:.0f} 190" stroke="#7a5428" stroke-width="{c.sw(3)}" opacity="0.8"/>' for x in range(-80, 90, 20))
+        return (g + f'<path d="M -78 50 C -80 -50, 80 -50, 78 50" stroke="#7a5428" stroke-width="{c.sw(12)}" fill="none"/>'
+                f'<path d="M -96 50 L 96 50 L 76 196 C 40 210, -40 210, -76 196 Z" fill="#c8964e" stroke="{OUT}" stroke-width="{c.sw(2.6)}"/>'
+                + weave + f'<path d="M -98 46 L 98 46 L 96 62 L -96 62 Z" fill="#a87436" stroke="{OUT}" stroke-width="{c.sw(2)}"/></g>')
+    if name == "bundle":     # a bundle of food tied up in a cloth (boghcheh), hanging from the fist by its knot
+        sw_ = 4 * math.sin(t * 2.2)
+        return (g + f'<g transform="rotate({fmt(sw_)})"><path d="M -60 40 C -84 80, -76 150, -20 160 C 30 166, 82 150, 76 92 C 72 52, 40 30, 0 28 C -26 28, -48 30, -60 40 Z" '
+                f'fill="#b8322a" stroke="{OUT}" stroke-width="{c.sw(2.6)}"/>'
+                + "".join(f'<circle cx="{x}" cy="{y}" r="5" fill="#f2e2c0" opacity="0.9"/>' for x, y in ((-40, 70), (-10, 96), (24, 72), (50, 108), (-30, 130), (8, 140), (40, 140), (-56, 104)))
+                + f'<path d="M -20 30 C -34 0, -30 -16, -12 -18 C -4 -8, -4 14, 0 26 Z M 20 30 C 34 2, 30 -14, 14 -18 C 6 -8, 4 14, 0 26 Z" fill="#b8322a" stroke="{OUT}" stroke-width="{c.sw(2.2)}"/>'
+                f'<ellipse cx="0" cy="24" rx="14" ry="10" fill="#9a2420" stroke="{OUT}" stroke-width="{c.sw(2)}"/></g></g>')
     return ""
 
 def _kav_edges(t, n=8):
