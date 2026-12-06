@@ -6,7 +6,10 @@ village(pal, door_open=False) (the lane outside the house in the morning: Hasan'
 dark doorway for the scenes to swing a door in: `door_leaf`), the lane `lane_at(u)` running away to the right into the village and up to the
 dark forest on the hill `V_FOREST`; people by the door at feet y ~1400, scale ~0.33), forest(pal) + forest_fg(pal) (the dark forest path: misty
 trunks, the path winding from the bottom into the distance (`path_at(u)`), a huge old tree at the right `F_TREE` that is in the fg layer so a div
-can stand behind it; people on the path at feet y 1300-1600; pal dusk / night)."""
+can stand behind it; people on the path at feet y 1300-1600; pal dusk / night).
+Part 2: castle(pal) (the div's cave-castle from outside, the tower window `CASTLE_TOWER_WIN`, the path `castle_path_at(u)`, the plane tree
+`CASTLE_TREE`; pal dusk / night) and cave_home(pal, zoom=None) (inside: the guest's ledge `LEDGE`, the tower door `TOWER_DOOR` up the stair, gold and
+junk, torch brackets `TORCHES`; pal dusk / night / morning; zoom=(cx, cy, k) for sharp close views)."""
 import math, random
 from PIL import Image, ImageFilter
 from film import svg_render, W, H
@@ -354,4 +357,334 @@ def forest_fg(pal="dusk"):
             a = math.radians(-165 + j * 21)
             s += (f'<path d="M {x} {y} Q {x + math.cos(a) * h * 0.6:.0f} {y + math.sin(a) * h * 0.9 - 30:.0f} {x + math.cos(a) * h:.0f} {y + math.sin(a) * h * 0.6:.0f}" '
                   f'stroke="{P["leaf"][j % 3]}" stroke-width="{10 + h / 30:.0f}" fill="none" stroke-linecap="round"/>')
+    return svg_render(s)
+
+
+# ---------------------------------------------------------------- part 2: the div's cave-castle, outside and inside
+CASTLE_GATE = (370, 590, 1240)       # the gate in the cave mouth: x0, x1, sill y (castle())
+CASTLE_TOWER_WIN = (544, 352)        # the little lit window of the tower on the rock spire (where the girl is kept: parts 2-4)
+CASTLE_TREE = (950, 1320)            # the great plane tree on the rise at the right (trunk foot; parts 3-4: the box in its roots)
+CASTLE_PATH = [(150, 1940), (250, 1760), (400, 1640), (330, 1520), (420, 1430), (460, 1340), (480, 1262)]
+CASTLE_MOON = (230, 560)
+CASTLE = {"dusk": dict(sky=[(0, "#1c2450", 1), (0.32, "#4a3a6e", 1), (0.5, "#a85a6a", 1), (0.6, "#f0a070", 1)], far="#5a4a72", far2="#3e3658",
+                       rock=("#4a3e4a", "#2c2430", "#6a5a66"), wall=("#7a6a62", "#4e4440"), forest=("#1e2a2a", "#141e1e"), ground="#2a2a26",
+                       lit=1.0, moon=0.9),
+          "night": dict(sky=[(0, "#060a1e", 1), (0.4, "#121c3e", 1), (0.6, "#2a3460", 1)], far="#202a48", far2="#18203a",
+                        rock=("#262430", "#16141c", "#3a3a4e"), wall=("#4a4650", "#2c2a34"), forest=("#0e1418", "#080c10"), ground="#14161a",
+                        lit=1.0, moon=1.0)}
+
+
+def castle_path_at(u):
+    """a point on the path up to the gate, u 0 (bottom left) .. 1 (the gate), and a scale for Hasan there (the div is ~2.3x)"""
+    seg = [math.dist(CASTLE_PATH[i], CASTLE_PATH[i + 1]) for i in range(len(CASTLE_PATH) - 1)]
+    s_ = max(0.0, min(1.0, u)) * sum(seg)
+    for i, l in enumerate(seg):
+        if s_ <= l:
+            f = s_ / l
+            x = CASTLE_PATH[i][0] + (CASTLE_PATH[i + 1][0] - CASTLE_PATH[i][0]) * f
+            y = CASTLE_PATH[i][1] + (CASTLE_PATH[i + 1][1] - CASTLE_PATH[i][1]) * f
+            return x, y, max(0.02, 0.022 + (y - 1262) / 680 * 0.2)
+        s_ -= l
+    x, y = CASTLE_PATH[-1]
+    return x, y, 0.022
+
+
+def _stones(seed, x0, y0, x1, y1, rows, col, dark, hi, sw=3):
+    """a dry-stone wall: rows of rough blocks (for the div's crude castle)"""
+    r = random.Random(seed); s = ""
+    h = (y1 - y0) / rows
+    for k in range(rows):
+        x = x0 - r.uniform(0, 40); y = y0 + k * h
+        while x < x1:
+            w = r.uniform(46, 90)
+            pts = [(x + r.uniform(0, 5), y + r.uniform(0, 5)), (x + w - r.uniform(0, 5), y + r.uniform(0, 5)),
+                   (x + w - r.uniform(0, 6), y + h - r.uniform(0, 4)), (x + r.uniform(0, 6), y + h - r.uniform(0, 4))]
+            d = "M " + " L ".join(f"{a:.0f} {b:.0f}" for a, b in pts) + " Z"
+            s += f'<path d="{d}" fill="{r.choice((col, col, dark))}" stroke="#14100e" stroke-width="{sw}" stroke-linejoin="round"/>'
+            s += f'<path d="M {pts[0][0] + 6:.0f} {pts[0][1] + 6:.0f} L {pts[1][0] - 8:.0f} {pts[1][1] + 6:.0f}" stroke="{hi}" stroke-width="3" opacity="0.35"/>'
+            x += w
+    return s
+
+
+def plane_tree(x, y, h, seed=0, col="#2e4a2a", dark="#1e3220", hi="#4a6a36", bark="#8a7a64", bark_d="#5a4c3e"):
+    """an old Persian plane tree (chenar): a thick pale trunk splitting into big limbs, a broad canopy of leaf clusters, roots spreading
+    over the ground; base of the trunk at (x, y)"""
+    r = random.Random(seed)
+    s = ""
+    for side, L in ((-1, 0.42), (1, 0.38), (-1, 0.22), (1, 0.26)):        # roots
+        s += (f'<path d="M {x + side * h * 0.04:.0f} {y - h * 0.04:.0f} C {x + side * h * L * 0.4:.0f} {y - h * 0.02:.0f}, {x + side * h * L * 0.7:.0f} {y + h * 0.01:.0f}, '
+              f'{x + side * h * L:.0f} {y + h * 0.03:.0f}" stroke="{bark_d}" stroke-width="{h * 0.035:.0f}" fill="none" stroke-linecap="round"/>')
+    trunk = (f"M {x - h * 0.1:.0f} {y:.0f} C {x - h * 0.07:.0f} {y - h * 0.2:.0f}, {x - h * 0.08:.0f} {y - h * 0.36:.0f}, {x - h * 0.05:.0f} {y - h * 0.46:.0f} "
+             f"L {x + h * 0.06:.0f} {y - h * 0.46:.0f} C {x + h * 0.08:.0f} {y - h * 0.34:.0f}, {x + h * 0.07:.0f} {y - h * 0.18:.0f}, {x + h * 0.11:.0f} {y:.0f} Z")
+    s += f'<path d="{trunk}" fill="{bark}" stroke="#1a140e" stroke-width="4"/>'
+    for k in range(9):                                                       # the plane's patchy bark
+        px = x + r.uniform(-0.07, 0.07) * h; py = y - r.uniform(0.04, 0.44) * h
+        s += f'<ellipse cx="{px:.0f}" cy="{py:.0f}" rx="{h * r.uniform(0.012, 0.03):.0f}" ry="{h * r.uniform(0.02, 0.05):.0f}" fill="{r.choice((bark_d, "#b8aa90", "#6a6a52"))}" opacity="0.6"/>'
+    for side, ang, L in ((-1, 0.9, 0.34), (1, 0.8, 0.32), (-1, 0.35, 0.3), (1, 0.3, 0.28)):     # the great limbs
+        x0, y0 = x + side * h * 0.03, y - h * 0.44
+        x1, y1 = x0 + side * math.sin(ang) * h * L, y0 - math.cos(ang) * h * L
+        s += f'<path d="M {x0:.0f} {y0:.0f} Q {(x0 + x1) / 2 - side * h * 0.03:.0f} {(y0 + y1) / 2:.0f} {x1:.0f} {y1:.0f}" stroke="{bark}" stroke-width="{h * 0.045:.0f}" fill="none" stroke-linecap="round"/>'
+    for col_, n, k in ((dark, 16, 1.0), (col, 18, 0.85), (hi, 9, 0.6)):        # the canopy
+        for j in range(n):
+            cx = x + r.uniform(-0.5, 0.5) * h; cy = y - h * 0.82 + r.uniform(-0.2, 0.18) * h - (0.06 * h if col_ == hi else 0)
+            s += f'<circle cx="{cx:.0f}" cy="{cy:.0f}" r="{h * r.uniform(0.09, 0.15) * k:.0f}" fill="{col_}"/>'
+    return s
+
+
+def castle(pal="dusk"):
+    """the div's castle: a cave mouth in a dark mountain walled up with rough stones, two squat towers by the gate (`CASTLE_GATE`), a rock
+    spire above with a little round tower and one lit window (`CASTLE_TOWER_WIN`), the path winding up from the bottom left
+    (`castle_path_at(u)`), dark pines below, the great plane tree on a rise at the right (`CASTLE_TREE`); pal dusk / night"""
+    P = CASTLE[pal]
+    r = random.Random(3401)
+    s = "<defs>" + FILTERS + lg("cks", P["sky"]) + lg("ckr", [(0, P["rock"][2], 1), (0.5, P["rock"][0], 1), (1, P["rock"][1], 1)], vertical=False) + "</defs>"
+    s += f'<rect width="{W}" height="{H}" fill="url(#cks)"/>' + stars(3402, 70, 760)
+    mx, my = CASTLE_MOON
+    s += (f'<circle cx="{mx}" cy="{my}" r="190" fill="#f8f0dc" opacity="{0.12 * P["moon"]:.2f}" filter="url(#b40)"/>'
+          f'<circle cx="{mx}" cy="{my}" r="62" fill="#fbf4e0" opacity="{0.95 * P["moon"]:.2f}"/>'
+          f'<circle cx="{mx - 16}" cy="{my - 10}" r="12" fill="#e8dcc0" opacity="0.6"/><circle cx="{mx + 18}" cy="{my + 16}" r="8" fill="#e8dcc0" opacity="0.5"/>')
+    if pal == "dusk":
+        s += clouds(W, 3403, [760, 840, 900], "#e88a7a", "#ffd0a8", 0.5)
+    s += f'<path d="{ridge(W, 1080, 220, 3404, rough=0.5)}" fill="{P["far"]}"/>'
+    s += f'<path d="{ridge(W, 1160, 160, 3405, rough=0.4)}" fill="{P["far2"]}"/>'
+    # the div's mountain: a dark massif, a rock spire above the cave
+    m = ("M 120 1300 C 160 1100, 230 980, 300 900 C 340 820, 390 760, 450 720 L 520 470 L 560 300 L 600 280 L 640 300 L 670 470 "
+         "C 720 620, 800 700, 880 760 C 960 820, 1040 880, 1120 920 L 1120 1300 Z")
+    s += '<g transform="translate(-60,0)">'
+    s += f'<path d="{m}" fill="url(#ckr)" stroke="#120e12" stroke-width="5"/>'
+    for k in range(30):                                                       # cracks and ledges in the rock
+        x = r.uniform(180, 1080); y = r.uniform(480, 1200)
+        if not (300 < x < 900 and y > 560):
+            if not (530 < x < 660):
+                continue
+        L = r.uniform(30, 110); a = r.uniform(-0.5, 0.5)
+        s += f'<path d="M {x:.0f} {y:.0f} q {L * 0.5:.0f} {L * a:.0f} {L:.0f} {L * a * 0.3:.0f}" stroke="#120e12" stroke-width="{r.uniform(2, 4):.1f}" fill="none" opacity="0.6"/>'
+        s += f'<path d="M {x:.0f} {y + 4:.0f} q {L * 0.5:.0f} {L * a:.0f} {L:.0f} {L * a * 0.3:.0f}" stroke="{P["rock"][2]}" stroke-width="2" fill="none" opacity="0.4"/>'
+    s += f'<path d="M 560 300 L 600 280 L 640 300 L 670 470 L 640 470 C 620 400, 600 360, 590 300 Z" fill="#f0b090" opacity="{0.18 if pal == "dusk" else 0.08}"/>'
+    # the little round tower on the spire, its lit window
+    tx, ty = CASTLE_TOWER_WIN[0] + 60, CASTLE_TOWER_WIN[1]
+    s += (f'<path d="M {tx - 46} 430 L {tx - 40} 300 L {tx + 40} 300 L {tx + 46} 430 Z" fill="{P["wall"][0]}" stroke="#14100e" stroke-width="4"/>'
+          f'<path d="M {tx - 40} 300 L {tx + 40} 300 L {tx + 40} 430 L {tx + 12} 430 L {tx + 12} 300 Z" fill="{P["wall"][1]}" opacity="0.6"/>'
+          f'<path d="M {tx - 58} 302 L {tx} 230 L {tx + 58} 302 Z" fill="#3a2a2a" stroke="#14100e" stroke-width="4"/>'
+          f'<path d="M {tx} 230 L {tx} 205" stroke="#14100e" stroke-width="4"/><path d="M {tx} 206 L {tx + 26} 214 L {tx} 222 Z" fill="#8a2a2a"/>'
+          f'<circle cx="{tx}" cy="{ty}" r="60" fill="#ffc060" opacity="{0.35 * P["lit"]:.2f}" filter="url(#b20)"/>'
+          f'<path d="M {tx - 13} {ty + 22} L {tx - 13} {ty - 8} C {tx - 13} {ty - 26}, {tx + 13} {ty - 26}, {tx + 13} {ty - 8} L {tx + 13} {ty + 22} Z" fill="#ffd27a" stroke="#14100e" stroke-width="3"/>'
+          f'<path d="M {tx} {ty - 20} L {tx} {ty + 22} M {tx - 13} {ty + 2} L {tx + 13} {ty + 2}" stroke="#3a2010" stroke-width="3"/>')
+    # the walled cave mouth: a wall of rough stones across it, two squat towers, the gate
+    gx0, gx1, gy = CASTLE_GATE[0] + 60, CASTLE_GATE[1] + 60, CASTLE_GATE[2]
+    s += f'<path d="M 300 {gy + 20} C 310 1000, 400 880, 540 870 C 680 880, 770 1000, 780 {gy + 20} Z" fill="#0c0a0e"/>'
+    s += _stones(3406, 300, 960, 780, gy + 10, 7, P["wall"][0], P["wall"][1], "#d8c0a8")
+    for x0_, x1_ in ((270, 400), (680, 810)):                                 # the towers
+        s += f'<path d="M {x0_} {gy + 20} L {x0_ + 8} 880 L {x1_ - 8} 880 L {x1_} {gy + 20} Z" fill="{P["wall"][0]}"/>'
+        s += _stones(3407 + x0_, x0_ + 4, 880, x1_ - 4, gy + 20, 9, P["wall"][0], P["wall"][1], "#d8c0a8")
+        for k in range(3):                                                    # merlons
+            mxx = x0_ + 8 + k * (x1_ - x0_ - 16) / 2.6
+            s += f'<rect x="{mxx:.0f}" y="846" width="{(x1_ - x0_) / 4.2:.0f}" height="38" fill="{P["wall"][0]}" stroke="#14100e" stroke-width="3"/>'
+        s += f'<path d="M {(x0_ + x1_) / 2 - 8:.0f} 990 L {(x0_ + x1_) / 2 - 8:.0f} 950 C {(x0_ + x1_) / 2 - 8:.0f} 936, {(x0_ + x1_) / 2 + 8:.0f} 936, {(x0_ + x1_) / 2 + 8:.0f} 950 L {(x0_ + x1_) / 2 + 8:.0f} 990 Z" fill="#ffb050" opacity="{0.8 * P["lit"]:.2f}" stroke="#14100e" stroke-width="2"/>'
+    s += f'<path d="M 400 940 L 680 940 L 680 962 L 400 962 Z" fill="{P["wall"][1]}" stroke="#14100e" stroke-width="3"/>'
+    # the gate: big planks, iron bands and studs, a warm crack of light below
+    s += (f'<path d="M {gx0} {gy} L {gx0} 1050 C {gx0} 960, {gx1} 960, {gx1} 1050 L {gx1} {gy} Z" fill="#4a3020" stroke="#14100e" stroke-width="5"/>'
+          + "".join(f'<path d="M {x} 980 L {x} {gy}" stroke="#2a1a10" stroke-width="4"/>' for x in range(gx0 + 36, gx1, 36)) +
+          "".join(f'<rect x="{gx0}" y="{y}" width="{gx1 - gx0}" height="16" fill="#2a2a2e" stroke="#0e0e10" stroke-width="2"/>' for y in (1040, 1160)) +
+          "".join(f'<circle cx="{x}" cy="{y + 8}" r="4" fill="#8a8a90"/>' for y in (1040, 1160) for x in range(gx0 + 16, gx1, 34)) +
+          f'<rect x="{gx0 + 4}" y="{gy - 6}" width="{gx1 - gx0 - 8}" height="6" fill="#ffb050" opacity="{0.7 * P["lit"]:.2f}"/>'
+          f'<circle cx="{(gx0 + gx1) / 2:.0f}" cy="1110" r="16" fill="none" stroke="#1a1a1c" stroke-width="6"/>')
+    for x in (gx0 - 34, gx1 + 34):                                           # torches by the gate
+        s += (f'<path d="M {x} 1090 L {x} 1030" stroke="#2a1a10" stroke-width="10"/>'
+              f'<path d="M {x - 12} 1032 C {x - 14} 1000, {x - 4} 986, {x} 966 C {x + 6} 988, {x + 14} 1000, {x + 12} 1032 Z" fill="#ffb040" opacity="{P["lit"]:.2f}"/>'
+              f'<circle cx="{x}" cy="1010" r="70" fill="#ff9a40" opacity="{0.28 * P["lit"]:.2f}" filter="url(#b20)"/>')
+    # odds and ends of the div's junk heaped by the wall: pots, a broken wheel, a cauldron
+    s += (f'<ellipse cx="760" cy="{gy + 10}" rx="44" ry="30" fill="#6a4a2a" stroke="#14100e" stroke-width="3"/>'
+          f'<circle cx="250" cy="{gy - 10}" r="40" fill="none" stroke="#5a3a20" stroke-width="10"/><path d="M 250 {gy - 50} L 250 {gy + 30} M 210 {gy - 10} L 290 {gy - 10}" stroke="#5a3a20" stroke-width="6"/>'
+          f'<path d="M 790 {gy + 20} C 790 {gy - 20}, 860 {gy - 20}, 860 {gy + 20} Z" fill="#2a2a2e" stroke="#14100e" stroke-width="3"/>')
+    s += '</g>'
+    # the ground, the path to the gate, the forest below, the plane tree on its rise
+    s += f'<path d="M -40 1250 C 200 1230, 700 1230, 1120 1240 L 1120 1940 L -40 1940 Z" fill="{P["ground"]}"/>'
+    s += f'<path d="M 720 1330 C 800 1280, 980 1262, 1120 1280 L 1120 1400 L 720 1400 Z" fill="{P["ground"]}" stroke="#0c0c0a" stroke-width="3"/>'
+    s += plane_tree(CASTLE_TREE[0], CASTLE_TREE[1], 560, 3408, col=P["forest"][0] if pal == "night" else "#2a3e2a",
+                    dark=P["forest"][1] if pal == "night" else "#1a2a1c", hi="#3e5a34" if pal == "dusk" else "#22302a",
+                    bark="#8a7a68" if pal == "dusk" else "#4a4440", bark_d="#5a4c3e" if pal == "dusk" else "#2e2a28")
+    d = ("M " + " L ".join(f"{x - 14 - 120 * (y - 1262) / 680:.0f} {y}" for x, y in CASTLE_PATH) + " L " +
+         " L ".join(f"{x + 14 + 120 * (y - 1262) / 680:.0f} {y}" for x, y in CASTLE_PATH[::-1]) + " Z")
+    s += f'<path d="{d}" fill="#5a4c40" opacity="{0.9 if pal == "dusk" else 0.6}"/>'
+    for k in range(40):
+        u = r.uniform(0, 1); x, y = CASTLE_PATH[int(u * (len(CASTLE_PATH) - 1))]
+        ww = 14 + 110 * (y - 1262) / 680
+        s += f'<ellipse cx="{x + r.uniform(-ww, ww):.0f}" cy="{y + r.uniform(-14, 14):.0f}" rx="{2 + 6 * (y - 1262) / 680:.1f}" ry="{1 + 3 * (y - 1262) / 680:.1f}" fill="#2a2420" opacity="0.6"/>'
+    for k in range(34):                                                       # pines on both sides of the path, darker in front
+        side = r.choice((-1, 1))
+        y = r.uniform(1300, 1940); x = (r.uniform(-40, 260) if side < 0 else r.uniform(640, 1120))
+        h = 160 + (y - 1300) * 0.55
+        s += pine(x, y, h, P["forest"][0], P["forest"][1], "#0e0a08")
+    s += f'<rect x="0" y="1230" width="{W}" height="120" fill="{P["far"]}" opacity="0.25" filter="url(#b20)"/>'
+    return svg_render(s)
+
+
+# the cave inside
+CAVE_FLOOR = 1262                    # the back wall's foot
+LEDGE = (30, 610, 1000)              # the stone ledge carved in the left wall where the guest sleeps: x0, x1, top (its front edge)
+TOWER_DOOR = (418, 330, 548, 520)    # the little door at the top of the stair (to the tower): x0, y0, x1, y1
+STAIR = [(1060, 1262), (548, 520)]   # the stair along the back wall, from its foot at the right up to the door's landing
+ROOF_HOLE = (760, 120, 920, 300)     # the crack in the roof: the moon at night, a beam of daylight in the morning
+TORCHES = [(150, 610), (980, 760)]   # wall torches (brackets in the picture; the scenes draw the flames: torch_flame)
+CAVE = {"dusk": dict(wall=("#6e5848", "#3e3028"), hi="#9a7c62", dk="#241a14", floor=("#5e4a3a", "#3a2c22"), torch=1.0, sky="#f0a070",
+                     beam=None, tint=None),
+        "night": dict(wall=("#3c3644", "#1e1a26"), hi="#5e5872", dk="#100e14", floor=("#302a34", "#1a161e"), torch=0.0, sky="#22325a",
+                      beam=("#a8c4ff", 0.13), tint=("#1a2650", 0.2)),
+        "morning": dict(wall=("#7a6656", "#4a3c32"), hi="#a89078", dk="#2a2018", floor=("#6a5644", "#463828"), torch=0.0, sky="#d8ecff",
+                        beam=("#fff2cc", 0.24), tint=None)}
+
+
+def _treasure(seed, x0, x1, base, h, glint=1.0):
+    """a heap of gold coins and treasure with glints"""
+    r = random.Random(seed); s = ""
+    xm = (x0 + x1) / 2
+    s += f'<path d="M {x0} {base} C {x0 + (xm - x0) * 0.4:.0f} {base - h * 0.7:.0f}, {xm - 40:.0f} {base - h:.0f}, {xm:.0f} {base - h:.0f} C {xm + 40:.0f} {base - h:.0f}, {x1 - (x1 - xm) * 0.4:.0f} {base - h * 0.7:.0f}, {x1} {base} Z" fill="#c8901e" stroke="#3a2408" stroke-width="4"/>'
+    s += f'<path d="M {x0 + 30} {base - 8} C {x0 + (xm - x0) * 0.5:.0f} {base - h * 0.6:.0f}, {xm - 30:.0f} {base - h * 0.86:.0f}, {xm:.0f} {base - h * 0.9:.0f}" stroke="#f0c850" stroke-width="10" fill="none" opacity="0.7"/>'
+    for k in range(int((x1 - x0) / 7)):
+        u = r.uniform(0, 1); x = x0 + (x1 - x0) * u
+        top = base - h * (1 - abs(2 * u - 1) ** 1.6)
+        y = r.uniform(top + 6, base - 4)
+        s += f'<ellipse cx="{x:.0f}" cy="{y:.0f}" rx="{r.uniform(7, 12):.0f}" ry="{r.uniform(3, 5):.0f}" fill="{r.choice(("#f0c040", "#e0a828", "#ffd860", "#b88018"))}" stroke="#5a3a08" stroke-width="1.5"/>'
+    for k in range(int(8 * glint)):
+        u = r.uniform(0.1, 0.9); x = x0 + (x1 - x0) * u; y = base - h * (1 - abs(2 * u - 1) ** 1.6) * r.uniform(0.3, 0.95)
+        L = r.uniform(8, 16)
+        s += f'<path d="M {x - L:.0f} {y:.0f} L {x + L:.0f} {y:.0f} M {x:.0f} {y - L:.0f} L {x:.0f} {y + L:.0f}" stroke="#fff6c8" stroke-width="3" stroke-linecap="round" opacity="0.9"/>'
+    return s
+
+
+def cave_home(pal="dusk", zoom=None):
+    """zoom=(cx, cy, k): the same picture rendered sharp at k times, centred on (cx, cy) (a world point x maps to (x - cx) * k + W / 2).
+    Inside the div's cave-castle: rough rock walls, the stone ledge in the left wall where the guest sleeps (`LEDGE`, its top at y 1000:
+    the scenes draw the bed on it), the stair up the back wall to the tower door (`TOWER_DOOR`, a thread of light under it), heaps of gold,
+    copper pots and junk under the stair, a crack in the roof (`ROOF_HOLE`), torch brackets (`TORCHES`), the floor from `CAVE_FLOOR` 1262 with a
+    big bearskin rug; pal dusk (torches lit, warm) / night (dark, moonlight from the roof) / morning (a beam of daylight)"""
+    P = CAVE[pal]
+    r = random.Random(3501)
+    s = ("<defs>" + FILTERS + lg("chw", [(0, P["wall"][1], 1), (0.45, P["wall"][0], 1), (1, P["wall"][1], 1)], vertical=False) +
+         lg("chf", [(0, P["floor"][0], 1), (1, P["floor"][1], 1)]) + "</defs>")
+    s += f'<rect width="{W}" height="{H}" fill="url(#chw)"/>'
+    # big rough blocks of rock in the walls, cracks, strata
+    for k in range(70):
+        x = r.uniform(-40, 1100); y = r.uniform(80, CAVE_FLOOR); rx = r.uniform(40, 130); ry = r.uniform(30, 90)
+        s += f'<ellipse cx="{x:.0f}" cy="{y:.0f}" rx="{rx:.0f}" ry="{ry:.0f}" fill="{r.choice((P["hi"], P["dk"], P["wall"][1]))}" opacity="{r.uniform(0.08, 0.22):.2f}"/>'
+    for k in range(40):
+        x = r.uniform(-20, 1100); y = r.uniform(120, CAVE_FLOOR - 20); L = r.uniform(40, 150); a = r.uniform(-0.5, 0.5)
+        s += f'<path d="M {x:.0f} {y:.0f} q {L * 0.5:.0f} {L * a:.0f} {L:.0f} {L * a * 0.3:.0f}" stroke="{P["dk"]}" stroke-width="{r.uniform(2, 5):.1f}" fill="none" opacity="0.7"/>'
+        s += f'<path d="M {x:.0f} {y + 4:.0f} q {L * 0.5:.0f} {L * a:.0f} {L:.0f} {L * a * 0.3:.0f}" stroke="{P["hi"]}" stroke-width="2" fill="none" opacity="0.35"/>'
+    # the roof: dark, uneven, hanging rocks, the crack with the sky
+    hx0, hy0, hx1, hy1 = ROOF_HOLE
+    roof = "M -20 -20 L 1100 -20 L 1100 300 " + " ".join(f"L {x} {y:.0f}" for x, y in
+                                                       ((1000, 250), (930, 320), (880, 260), (800, 330), (720, 240), (640, 300), (560, 220), (470, 280),
+                                                        (380, 200), (300, 270), (210, 190), (120, 260), (40, 200), (-20, 240))) + " Z"
+    s += f'<path d="{roof}" fill="{P["dk"]}" opacity="0.85"/>'
+    s += (f'<path d="M {hx0} {hy0 + 60} C {hx0 + 30} {hy0}, {hx1 - 40} {hy0 - 10}, {hx1} {hy0 + 40} C {hx1 - 30} {hy1 - 60}, {hx0 + 50} {hy1 - 40}, {hx0} {hy0 + 60} Z" '
+          f'fill="{P["sky"]}" stroke="#0a080c" stroke-width="5"/>')
+    if pal == "night":
+        s += f'<circle cx="{hx0 + 90}" cy="{hy0 + 60}" r="18" fill="#f6f0dc"/>' + "".join(
+            f'<circle cx="{hx0 + 20 + 30 * k}" cy="{hy0 + 30 + 14 * (k % 2)}" r="1.6" fill="#fff"/>' for k in range(4))
+    for x, y, w_ in ((80, 250, 120), (300, 280, 90), (640, 310, 110), (1010, 270, 100), (470, 290, 70)):      # stalactites
+        s += f'<path d="M {x - w_ / 2} {y - 20} L {x + w_ / 2} {y - 20} L {x + w_ * 0.1:.0f} {y + w_ * 0.9:.0f} Z" fill="{P["dk"]}" opacity="0.9"/>'
+        s += f'<path d="M {x - w_ * 0.2:.0f} {y - 10} L {x + w_ * 0.05:.0f} {y + w_ * 0.8:.0f}" stroke="{P["hi"]}" stroke-width="3" opacity="0.3"/>'
+    # the stair along the back wall up to the tower door, with its landing
+    (sx0, sy0), (sx1, sy1) = STAIR
+    n = 14
+    for k in range(n):
+        u0, u1 = k / n, (k + 1) / n
+        xa, ya = sx0 + (sx1 - sx0) * u0, sy0 + (sy1 - sy0) * u0
+        xb, yb = sx0 + (sx1 - sx0) * u1, sy0 + (sy1 - sy0) * u1
+        s += (f'<path d="M {xa:.0f} {ya:.0f} L {xa:.0f} {yb:.0f} L {xb:.0f} {yb:.0f} L {xb:.0f} {yb + 20:.0f} L {xa + 6:.0f} {ya + 20:.0f} Z" fill="{P["hi"]}" opacity="0.55"/>'
+              f'<path d="M {xa:.0f} {yb:.0f} L {xb:.0f} {yb:.0f}" stroke="#0e0a08" stroke-width="3"/>'
+              f'<path d="M {xa:.0f} {ya:.0f} L {xa:.0f} {yb:.0f}" stroke="#0e0a08" stroke-width="3"/>')
+    s += f'<path d="M {sx0} {sy0 + 6} L {sx1} {sy1 + 30} L {sx1} {sy1 + 70} L {sx0} {sy0 + 60} Z" fill="{P["dk"]}" opacity="0.5"/>'
+    s += f'<path d="M {sx1 - 150} {sy1} L {sx1 + 40} {sy1} L {sx1 + 40} {sy1 + 26} L {sx1 - 150} {sy1 + 26} Z" fill="{P["hi"]}" opacity="0.6" stroke="#0e0a08" stroke-width="3"/>'
+    dx0, dy0, dx1, dy1 = TOWER_DOOR
+    s += (f'<path d="M {dx0 - 16} {dy1} L {dx0 - 16} {dy0 + 50} C {dx0 - 16} {dy0 - 26}, {dx1 + 16} {dy0 - 26}, {dx1 + 16} {dy0 + 50} L {dx1 + 16} {dy1} Z" fill="{P["dk"]}"/>'
+          f'<path d="M {dx0} {dy1} L {dx0} {dy0 + 50} C {dx0} {dy0 - 6}, {dx1} {dy0 - 6}, {dx1} {dy0 + 50} L {dx1} {dy1} Z" fill="#5a3a22" stroke="#140c08" stroke-width="4"/>'
+          + "".join(f'<path d="M {x} {dy0 + 20} L {x} {dy1}" stroke="#2a180e" stroke-width="3"/>' for x in range(dx0 + 26, dx1, 26)) +
+          "".join(f'<rect x="{dx0}" y="{y}" width="{dx1 - dx0}" height="12" fill="#2a2a2e"/>' for y in (dy0 + 60, dy1 - 50)) +
+          f'<rect x="{dx0 + 46}" y="{dy0 + 20}" width="38" height="26" fill="#140c08" stroke="#2a2a2e" stroke-width="3"/>'
+          f'<path d="M {dx0 + 58} {dy0 + 20} L {dx0 + 58} {dy0 + 46} M {dx0 + 72} {dy0 + 20} L {dx0 + 72} {dy0 + 46}" stroke="#4a4a50" stroke-width="3"/>'
+          f'<rect x="{dx0 + 4}" y="{dy1 - 6}" width="{dx1 - dx0 - 8}" height="6" fill="#ffc870" opacity="0.85"/>'
+          f'<ellipse cx="{(dx0 + dx1) / 2:.0f}" cy="{dy1 + 4}" rx="90" ry="16" fill="#ffc870" opacity="0.25" filter="url(#b12)"/>'
+          f'<rect x="{dx0 + 50}" y="{dy0 + 24}" width="30" height="18" fill="#ffc870" opacity="0.5"/>')
+    # torch brackets on the walls
+    for x, y in TORCHES:
+        s += (f'<path d="M {x - 22} {y + 60} L {x + 22} {y + 60} L {x + 8} {y + 90} L {x - 8} {y + 90} Z" fill="#2a2a2e" stroke="#0e0e10" stroke-width="3"/>'
+              f'<path d="M {x - 10} {y} L {x - 8} {y + 70} L {x + 8} {y + 70} L {x + 10} {y} Z" fill="#4a3020" stroke="#140c08" stroke-width="3"/>'
+              f'<ellipse cx="{x}" cy="{y}" rx="14" ry="6" fill="#1a1010"/>')
+        if P["torch"]:
+            s += f'<circle cx="{x}" cy="{y - 40}" r="200" fill="#ff9a40" opacity="{0.16 * P["torch"]:.2f}" filter="url(#b40)"/>'
+    # the guest's ledge carved in the left wall: an arched niche above a stone shelf
+    lx0, lx1, ly = LEDGE
+    s += (f'<path d="M {lx0 - 40} {ly - 40} L {lx0 - 40} 720 C {lx0 + 60} 600, {lx1 - 60} 600, {lx1 + 10} 720 L {lx1 + 10} {ly - 40} Z" fill="{P["dk"]}" opacity="0.75"/>'
+          f'<path d="M {lx0 - 40} 720 C {lx0 + 60} 600, {lx1 - 60} 600, {lx1 + 10} 720" stroke="{P["hi"]}" stroke-width="6" fill="none" opacity="0.4"/>'
+          f'<path d="M {lx0 - 40} {ly - 46} L {lx1 + 10} {ly - 46} L {lx1 + 30} {ly} L {lx0 - 40} {ly} Z" fill="{P["hi"]}" stroke="#0e0a08" stroke-width="4"/>'
+          f'<path d="M {lx0 - 40} {ly} L {lx1 + 30} {ly} L {lx1 + 40} {CAVE_FLOOR + 40} L {lx0 - 40} {CAVE_FLOOR + 40} Z" fill="{P["wall"][0]}" stroke="#0e0a08" stroke-width="4"/>'
+          f'<path d="M {lx0 - 40} {ly + 4} L {lx1 + 30} {ly + 4}" stroke="{P["hi"]}" stroke-width="6" opacity="0.5"/>'
+          f'<path d="M {lx0 - 40} {ly + 10} L {lx1 + 32} {ly + 10} L {lx1 + 34} {ly + 60} L {lx0 - 40} {ly + 60} Z" fill="#000" opacity="0.22"/>')
+    s += _stones(3502, lx0 - 40, ly + 60, lx1 + 36, CAVE_FLOOR + 40, 5, P["wall"][0], P["wall"][1], P["hi"], sw=3)
+    # under the stair: copper pots, a cauldron, a heap of gold, a chest, a broken wheel, a shield, a boot, an old lute
+    s += _treasure(3503, 640, 1000, CAVE_FLOOR + 4, 170, glint=1.0 if pal != "night" else 0.5)
+    s += (f'<path d="M 960 {CAVE_FLOOR + 6} L 960 1150 L 1080 1150 L 1080 {CAVE_FLOOR + 6} Z" fill="#6a4426" stroke="#140c08" stroke-width="4"/>'
+          f'<path d="M 950 1150 C 960 1100, 1080 1100, 1090 1150 Z" fill="#7a5030" stroke="#140c08" stroke-width="4"/>'
+          f'<path d="M 960 1196 L 1080 1196" stroke="#c8a040" stroke-width="8"/>'
+          f'<path d="M 990 1140 C 1000 1110, 1030 1110, 1040 1140" stroke="#f0d060" stroke-width="5" fill="none"/>'
+          f'<circle cx="1010" cy="1130" r="7" fill="#d0303a"/><circle cx="1036" cy="1126" r="6" fill="#2a8ad0"/>')
+    s += (f'<circle cx="700" cy="1120" r="80" fill="none" stroke="#5a3a20" stroke-width="16"/><circle cx="700" cy="1120" r="14" fill="#5a3a20"/>'
+          + "".join(f'<path d="M 700 1120 L {700 + 78 * math.cos(a):.0f} {1120 + 78 * math.sin(a):.0f}" stroke="#5a3a20" stroke-width="9"/>' for a in (0.3, 1.2, 2.0, 2.9, 3.9, 4.7, 5.6)) +
+          f'<path d="M 700 1040 L 700 1200" stroke="#000" stroke-width="0"/>')
+    s += (f'<ellipse cx="870" cy="980" rx="64" ry="78" fill="#7a6a5a" stroke="#140c08" stroke-width="5"/><ellipse cx="870" cy="980" rx="40" ry="50" fill="#5a4a3a" stroke="#140c08" stroke-width="3"/>'
+          f'<circle cx="870" cy="980" r="12" fill="#a89070"/>')
+    for x, y, rx, col in ((780, 1236, 46, "#b8622a"), (840, 1250, 36, "#a85a2a"), (612, 1246, 30, "#9a6a3a")):    # copper pots
+        s += (f'<path d="M {x - rx} {y - rx * 0.4:.0f} C {x - rx * 1.1:.0f} {y + rx * 0.5:.0f}, {x + rx * 1.1:.0f} {y + rx * 0.5:.0f}, {x + rx} {y - rx * 0.4:.0f} Z" fill="{col}" stroke="#140c08" stroke-width="3"/>'
+              f'<ellipse cx="{x}" cy="{y - rx * 0.4:.0f}" rx="{rx}" ry="{rx * 0.22:.0f}" fill="#3a2010" stroke="#140c08" stroke-width="3"/>'
+              f'<path d="M {x - rx * 0.6:.0f} {y - rx * 0.1:.0f} C {x - rx * 0.4:.0f} {y + rx * 0.2:.0f}, {x:.0f} {y + rx * 0.25:.0f}, {x + rx * 0.2:.0f} {y + rx * 0.2:.0f}" stroke="#f0a060" stroke-width="4" fill="none" opacity="0.6"/>')
+    s += ('<path d="M 1000 1060 C 990 980, 1030 940, 1060 930 L 1074 940 C 1050 960, 1030 990, 1036 1060 Z" fill="#8a5a2a" stroke="#140c08" stroke-width="3"/>'
+          '<ellipse cx="1012" cy="1076" rx="38" ry="30" fill="#a8743a" stroke="#140c08" stroke-width="3"/><circle cx="1012" cy="1076" r="9" fill="#140c08"/>')
+    # the floor, a bearskin rug, straw and odd bones of junk
+    s += f'<path d="M -20 {CAVE_FLOOR} C 300 {CAVE_FLOOR - 6}, 800 {CAVE_FLOOR - 6}, 1100 {CAVE_FLOOR} L 1100 1940 L -20 1940 Z" fill="url(#chf)"/>'
+    s += f'<path d="M -20 {CAVE_FLOOR} C 300 {CAVE_FLOOR - 6}, 800 {CAVE_FLOOR - 6}, 1100 {CAVE_FLOOR}" stroke="#0e0a08" stroke-width="4" fill="none"/>'
+    s += f'<rect x="0" y="{CAVE_FLOOR}" width="{W}" height="30" fill="#000" opacity="0.2"/>'
+    for k in range(60):
+        x = r.uniform(0, 1080); y = r.uniform(CAVE_FLOOR + 40, 1900)
+        s += f'<ellipse cx="{x:.0f}" cy="{y:.0f}" rx="{r.uniform(10, 50):.0f}" ry="{r.uniform(4, 12):.0f}" fill="{P["dk"]}" opacity="0.18"/>'
+    for k in range(50):
+        x = r.uniform(0, 1080); y = r.uniform(CAVE_FLOOR + 30, 1900); a = r.uniform(0, 3.14); L = r.uniform(14, 30)
+        s += f'<path d="M {x:.0f} {y:.0f} l {L * math.cos(a):.0f} {L * math.sin(a) * 0.4:.0f}" stroke="#d8b860" stroke-width="3" opacity="0.4"/>'
+    hide = ("M 400 1560 C 380 1500, 440 1470, 520 1474 C 580 1452, 680 1452, 740 1476 C 810 1470, 860 1500, 842 1560 "
+            "C 870 1620, 852 1690, 800 1706 C 740 1750, 500 1756, 440 1708 C 384 1690, 370 1620, 400 1560 Z")
+    for lx, ly_, ax, ay in ((440, 1500, -90, -50), (800, 1500, 90, -50), (440, 1700, -100, 40), (800, 1700, 100, 40)):    # the legs and paws
+        s += (f'<path d="M {lx} {ly_} C {lx + ax * 0.4:.0f} {ly_ + ay * 0.2:.0f}, {lx + ax * 0.8:.0f} {ly_ + ay * 0.6:.0f}, {lx + ax} {ly_ + ay}" stroke="#4a2e1a" stroke-width="44" fill="none" stroke-linecap="round"/>'
+              f'<path d="M {lx} {ly_} C {lx + ax * 0.4:.0f} {ly_ + ay * 0.2:.0f}, {lx + ax * 0.8:.0f} {ly_ + ay * 0.6:.0f}, {lx + ax} {ly_ + ay}" stroke="#6a4428" stroke-width="30" fill="none" stroke-linecap="round"/>')
+    s += f'<path d="{hide}" fill="#6a4428" stroke="#140c08" stroke-width="5"/>'
+    s += '<path d="M 470 1560 C 560 1530, 680 1530, 770 1560 C 790 1620, 770 1670, 720 1680 C 640 1700, 560 1700, 500 1680 C 460 1660, 450 1610, 470 1560 Z" fill="#8a5c34" opacity="0.6"/>'
+    s += ('<path d="M 590 1474 C 570 1430, 590 1396, 620 1392 C 650 1396, 670 1430, 650 1474 Z" fill="#6a4428" stroke="#140c08" stroke-width="4"/>'
+          '<circle cx="606" cy="1430" r="5" fill="#140c08"/><circle cx="634" cy="1430" r="5" fill="#140c08"/><ellipse cx="620" cy="1452" rx="9" ry="6" fill="#140c08"/>'
+          '<path d="M 594 1404 l -12 -16 l 18 4 Z M 646 1404 l 12 -16 l -18 4 Z" fill="#4a2e1a" stroke="#140c08" stroke-width="3"/>')
+    for k in range(40):
+        a = r.uniform(0, 6.28); rr = r.uniform(0, 1)
+        x = 620 + math.cos(a) * 190 * rr; y = 1590 + math.sin(a) * 100 * rr
+        s += f'<path d="M {x:.0f} {y:.0f} l {r.uniform(-12, 12):.0f} {r.uniform(6, 16):.0f}" stroke="#3a2412" stroke-width="3" opacity="0.6"/>'
+    # the div's kitchen things hanging on pegs between the niche and the stair: a huge frying pan, a ladle, a coil of rope
+    s += ('<circle cx="690" cy="640" r="7" fill="#2a1a10"/><circle cx="770" cy="700" r="7" fill="#2a1a10"/><circle cx="640" cy="760" r="7" fill="#2a1a10"/>'
+          '<path d="M 690 640 L 690 700" stroke="#2a1a10" stroke-width="10" stroke-linecap="round"/>'
+          '<circle cx="690" cy="790" r="92" fill="#3a3a40" stroke="#0e0e10" stroke-width="5"/><circle cx="690" cy="790" r="74" fill="#2a2a30"/>'
+          '<path d="M 640 740 C 660 724, 690 720, 712 726" stroke="#7a7a86" stroke-width="7" fill="none" opacity="0.7"/>'
+          '<path d="M 770 700 L 776 900" stroke="#6a4426" stroke-width="12" stroke-linecap="round"/>'
+          '<path d="M 776 900 C 740 900, 736 950, 776 956 C 816 950, 812 900, 776 900 Z" fill="#7a5030" stroke="#140c08" stroke-width="4"/>'
+          '<ellipse cx="640" cy="800" rx="34" ry="44" fill="none" stroke="#a8884e" stroke-width="9"/><ellipse cx="640" cy="806" rx="24" ry="34" fill="none" stroke="#8a6c3a" stroke-width="7"/>')
+    # light: the roof crack's beam, warm torchlight, the palette's tint
+    if P["beam"]:
+        col, op = P["beam"]
+        s += (f'<path d="M {hx0 + 10} {hy0 + 60} L {hx1 - 10} {hy0 + 40} L 520 {ly + 30} L 60 {ly + 60} Z" fill="{col}" opacity="{op}" filter="url(#b20)"/>'
+              f'<ellipse cx="300" cy="{ly - 20}" rx="300" ry="60" fill="{col}" opacity="{op * 0.8:.2f}" filter="url(#b20)"/>')
+    if P["torch"]:
+        s += (f'<defs>{rg("chg", 540, 900, 900, [(0, "#ffb060", 0.18), (0.6, "#a05020", 0.06), (1, "#000", 0)])}</defs>'
+              f'<rect width="{W}" height="{H}" fill="url(#chg)"/>')
+    if P["tint"]:
+        s += f'<rect width="{W}" height="{H}" fill="{P["tint"][0]}" opacity="{P["tint"][1]}"/>'
+    if zoom:
+        cx, cy, k = zoom
+        s = f'<rect width="{W}" height="{H}" fill="{P["wall"][1]}"/><g transform="translate({W / 2},{H / 2}) scale({k}) translate({-cx},{-cy})">{s}</g>'
     return svg_render(s)
