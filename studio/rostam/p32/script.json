@@ -1,0 +1,61 @@
+{
+ "episode": 16,
+ "part": 32,
+ "title_en": "The First Night",
+ "title_fa": "شب نخست",
+ "next_label": "NEXT PART",
+ "next_en": "Peace?",
+ "next_fa": "آشتی؟",
+ "handle": "@english_dya",
+ "scenes": [
+  {"id": "S01", "lines": [
+   {"role": "ROSTAM", "en": "If I do not come back tomorrow... do not weep.", "fa": "اگر فردا برنگشتم... گریه نکن.", "pause": 0.3},
+   {"role": "ROSTAM", "en": "Take our men home to Zabol... and comfort my mother.", "fa": "مردانمان را به زابل برگردان... و دل مادرم را آرام کن.", "pause": 1.1}
+  ]},
+  {"id": "TITLE", "card": "title", "dur": 4.0, "lines": []},
+  {"id": "S02", "lines": [
+   {"role": "NARRATOR", "en": "Rostam and his son Sohrab had fought all day, and neither knew the other.", "fa": "رستم و پسرش سهراب سراسر روز جنگیده بودند و هیچ‌یک دیگری را نمی‌شناخت.", "pause": 0.4},
+   {"role": "NARRATOR", "en": "Now they parted, and the sky grew dark.", "fa": "اکنون از هم جدا شدند و آسمان تیره شد.", "pause": 0.4},
+   {"role": "NARRATOR", "en": "Even the heavens were amazed at Sohrab...", "fa": "آسمان نیز از سهراب خیره مانده بود...", "pause": 0.3},
+   {"role": "NARRATOR", "en": "...as if his horse were made of iron, and he of bronze.", "fa": "...گویی اسبش از آهن بود و تنش از روی.", "pause": 0.6},
+   {"role": "SOHRAB", "en": "Hooman! Since sunrise, the world has been full of war.", "fa": "هومان! از برآمدن آفتاب، جهان پر از جنگ و غوغا بود.", "pause": 0.3},
+   {"role": "SOHRAB", "en": "Tell me, what did that lion of a rider do to our army?", "fa": "بگو، آن سوارِ شیرمرد با سپاه ما چه کرد؟", "pause": 0.5}
+  ]},
+  {"id": "S03", "lines": [
+   {"role": "HOOMAN", "en": "You ordered the army not to move from its place.", "fa": "فرمان تو این بود که سپاه از جای خود نجنبد.", "pause": 0.3},
+   {"role": "HOOMAN", "en": "Then that warrior rode out alone against our whole army...", "fa": "آنگاه آن جنگجو تنها بر همه‌ی سپاه ما تاخت...", "pause": 0.3},
+   {"role": "HOOMAN", "en": "...as if he were drunk, as if this war were made for one man alone.", "fa": "...گویی مست بود، گویی این جنگ را برای یک تن ساخته بودند.", "pause": 0.5},
+   {"role": "SOHRAB", "en": "And I killed many men of Iran today. I stained the earth with their blood.", "fa": "و من امروز بسیاری از ایرانیان را کشتم. خاک را با خونشان گل کردم.", "pause": 0.4},
+   {"role": "SOHRAB", "en": "Now, set up a feast! Let the wine wash the sorrow from our hearts.", "fa": "اکنون بزم بیارایید! بگذار می، غم را از دل‌هایمان بشوید.", "pause": 0.8}
+  ]},
+  {"id": "S04", "lines": [
+   {"role": "ROSTAM", "en": "Giv... how did this Sohrab fight today?", "fa": "گیو... این سهراب امروز چگونه جنگید؟", "pause": 0.3},
+   {"role": "GIV", "en": "We have never seen anything like it.", "fa": "هرگز چنین چیزی ندیده بودیم.", "pause": 0.3},
+   {"role": "GIV", "en": "He rode into the heart of the army, looking for Tus.", "fa": "به میانه‌ی سپاه تاخت و توس را می‌جست.", "pause": 0.3},
+   {"role": "GIV", "en": "One blow of his mace, and the helmet flew from Tus's head.", "fa": "با یک ضربه‌ی گرز، کلاه‌خود از سر توس افتاد.", "pause": 0.3},
+   {"role": "GIV", "en": "No one could stand against him... no one but you.", "fa": "هیچ‌کس تاب ایستادن در برابرش را نداشت... هیچ‌کس جز تو.", "pause": 0.6}
+  ]},
+  {"id": "S05", "lines": [
+   {"role": "NARRATOR", "en": "Then Rostam went to King Kavus, and the king sat him at his side.", "fa": "آنگاه رستم نزد کاووس شاه رفت و شاه او را کنار خود نشاند.", "pause": 0.4},
+   {"role": "ROSTAM", "en": "No one has ever seen such a boy. His head reaches the stars.", "fa": "کسی چنین پسری ندیده است. سرش به ستاره می‌رسد.", "pause": 0.3},
+   {"role": "ROSTAM", "en": "I seized his belt to throw him down, as I have thrown so many...", "fa": "کمربندش را گرفتم تا او را هم، مثل بسیاری دیگر، بر زمین بزنم...", "pause": 0.3},
+   {"role": "ROSTAM", "verse": ["گر از باد جنبان شود کوه خار", "نجنبید بر زین بر آن نامدار"], "pre": 2.0, "en": "...a mountain may shake in the wind, but he did not move in his saddle.", "fa": "...کوه را شاید باد بجنباند، اما او بر زین نجنبید.", "pause": 0.4},
+   {"role": "ROSTAM", "en": "Tomorrow we must wrestle. Who will win? Only God knows.", "fa": "فردا باید کشتی بگیریم. پیروزی با کیست؟ تنها خدا می‌داند.", "pause": 0.4},
+   {"role": "KAVUS", "en": "Then tonight I will pray to Him... with my face in the dust.", "fa": "پس امشب به درگاه او نیایش می‌کنم... و رخسارم را بر خاک می‌سایم.", "pause": 0.6}
+  ]},
+  {"id": "S06", "lines": [
+   {"role": "NARRATOR", "en": "Rostam returned to his tent, full of worry. His brother Zavareh came to him.", "fa": "رستم پر از اندیشه به سراپرده‌اش بازگشت. برادرش زواره نزد او آمد.", "pause": 0.3},
+   {"role": "ZAVAREH", "en": "Brother... how did it go today?", "fa": "برادر... امروز چه گذشت؟", "pause": 0.4},
+   {"role": "ROSTAM", "en": "At dawn I fight the young Turk again. Bring my army, my banner and my throne.", "fa": "سپیده‌دم دوباره با آن ترک جوان می‌جنگم. لشکر و درفش و تختم را بیاور.", "pause": 0.3},
+   {"role": "ROSTAM", "en": "If I win, I will come back quickly.", "fa": "اگر پیروز شوم، زود برمی‌گردم.", "pause": 0.3},
+   {"role": "ROSTAM", "en": "If not... do not weep, and do not fight. Go home to Zabol, to our father.", "fa": "و اگر نه... گریه نکن و نجنگ. به زابل، نزد پدرمان، برگرد.", "pause": 0.3},
+   {"role": "ROSTAM", "verse": ["تو خرسند گردان دل مادرم", "چنین کرد یزدان قضا بر سرم"], "pre": 2.0, "en": "Comfort my mother's heart. This is the fate God has written for me.", "fa": "دل مادرم را خرسند کن. این سرنوشتی است که یزدان برایم نوشته.", "pause": 0.4},
+   {"role": "ROSTAM", "en": "No one stays in this world forever... young or old.", "fa": "هیچ‌کس در این جهان جاودانه نمی‌ماند... نه پیر و نه جوان.", "pause": 0.6}
+  ]},
+  {"id": "S07", "lines": [
+   {"role": "NARRATOR", "en": "In the camp of Turan, Sohrab talked half the night... and slept the other half.", "fa": "در اردوی توران، سهراب نیمی از شب را به گفت‌وگو گذراند... و نیمی را به خواب.", "pause": 0.4},
+   {"role": "NARRATOR", "en": "When the sun rose, father and son would meet again...", "fa": "چون خورشید برآید، پدر و پسر دوباره روبه‌رو می‌شوند...", "pause": 1.4}
+  ]},
+  {"id": "END", "card": "end", "dur": 6.0, "lines": []}
+ ]
+}

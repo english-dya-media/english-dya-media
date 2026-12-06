@@ -1,0 +1,66 @@
+{
+ "episode": 16,
+ "part": 31,
+ "title_en": "Bows and Arrows",
+ "title_fa": "تیر و کمان",
+ "next_label": "NEXT PART",
+ "next_en": "The First Night",
+ "next_fa": "شب نخست",
+ "handle": "@english_dya",
+ "scenes": [
+  {"id": "S01", "lines": [
+   {"role": "SOHRAB", "en": "Ha! Old man... you cannot stand the blows of heroes!", "fa": "ها! پیرمرد... تو تاب ضربه‌ی دلیران را نداری!", "pause": 1.1}
+  ]},
+  {"id": "TITLE", "card": "title", "dur": 4.0, "lines": []},
+  {"id": "S02", "lines": [
+   {"role": "NARRATOR", "en": "Rostam and Sohrab, father and son, still did not know each other.", "fa": "رستم و سهراب، پدر و پسر، هنوز یکدیگر را نمی‌شناختند.", "pause": 0.4},
+   {"role": "NARRATOR", "en": "Their spears, swords and maces lay broken. Now they drew their bows.", "fa": "نیزه و شمشیر و گرزشان شکسته بود. اکنون کمان‌ها را به زه کردند.", "pause": 0.4},
+   {"role": "SOHRAB", "en": "Let us see how you shoot, old man!", "fa": "ببینیم چطور تیر می‌اندازی، پیرمرد!", "pause": 0.5},
+   {"role": "NARRATOR", "en": "Arrow after arrow flew between them...", "fa": "تیر پشت تیر میانشان پرید...", "pause": 0.8},
+   {"role": "NARRATOR", "verse": ["زره بود و خفتان و ببر بیان", "ز کلک و ز پیکانش نامد زیان"], "pre": 2.0, "en": "But mail, padded coat and tiger skin held: no arrow did them any harm.", "fa": "اما زره و خفتان و ببر بیان تاب آوردند: هیچ تیری به آن‌ها گزندی نرساند.", "pause": 0.5}
+  ]},
+  {"id": "S03", "lines": [
+   {"role": "NARRATOR", "en": "Angry now, each rode in close and seized the other by the belt.", "fa": "خشمگین، هر یک پیش تاخت و کمربند دیگری را گرفت.", "pause": 0.4},
+   {"role": "NARRATOR", "verse": ["تهمتن که گر دست بردی به سنگ", "بکندی ز کوه سیه روز جنگ"], "pre": 2.0, "en": "Rostam's hand could tear a rock from a black mountain on the day of battle.", "fa": "دست رستم در روز جنگ، سنگ را از کوه سیاه برمی‌کَند.", "pause": 0.4},
+   {"role": "NARRATOR", "en": "He pulled with all his strength, to lift the young man out of the saddle...", "fa": "با همه‌ی نیرو کشید تا جوان را از زین برکَند...", "pause": 0.3},
+   {"role": "NARRATOR", "en": "...but Sohrab did not move. Rostam's hands came away empty.", "fa": "...اما سهراب از جا نجنبید. دست‌های رستم تهی ماند.", "pause": 0.5},
+   {"role": "ROSTAM", "en": "He sits in the saddle like a mountain!", "fa": "مثل کوه روی زین نشسته است!", "pause": 0.7}
+  ]},
+  {"id": "S04", "lines": [
+   {"role": "NARRATOR", "en": "Both lions were weary of the fight.", "fa": "هر دو شیرِ جنگ‌آور از نبرد خسته بودند.", "pause": 0.4},
+   {"role": "NARRATOR", "en": "Then Sohrab drew his heavy mace from the saddle once more...", "fa": "آنگاه سهراب بار دیگر گرز گرانش را از زین برکشید...", "pause": 0.4},
+   {"role": "NARRATOR", "verse": ["بزد گرز و آورد کتفش به درد", "بپیچید و درد از دلیری بخورد"], "pre": 2.0, "en": "He struck Rostam's shoulder. Rostam twisted in pain, but bore it bravely.", "fa": "گرز را بر کتف رستم کوبید. رستم از درد به خود پیچید، اما دلیرانه دردش را فرو خورد.", "pause": 0.6},
+   {"role": "SOHRAB", "en": "Ha! Old man... you cannot stand the blows of heroes!", "fa": "ها! پیرمرد... تو تاب ضربه‌ی دلیران را نداری!", "pause": 0.3},
+   {"role": "SOHRAB", "en": "Your horse fights like a donkey... and you fight worse than your horse!", "fa": "اسبت مثل خر می‌جنگد... و تو از اسبت هم بدتر!", "pause": 0.3},
+   {"role": "SOHRAB", "en": "Tall as a cypress, yes... but an old man who plays the young man is a fool!", "fa": "بالایت مثل سرو است، آری... اما پیری که جوانی کند، نادان است!", "pause": 0.6}
+  ]},
+  {"id": "S05", "lines": [
+   {"role": "NARRATOR", "en": "They turned away from each other, their hearts full of pain.", "fa": "از هم روی گرداندند، با دلی پر از درد.", "pause": 0.4},
+   {"role": "NARRATOR", "en": "Rostam rode at the army of Turan, like a leopard that sees its prey.", "fa": "رستم به سپاه توران تاخت، چون پلنگی که شکار ببیند.", "pause": 0.4},
+   {"role": "NARRATOR", "en": "He fell on them like a wolf, and the great host scattered.", "fa": "چون گرگ در میانشان افتاد و آن سپاه بزرگ پراکنده شد.", "pause": 0.5},
+   {"role": "NARRATOR", "en": "And Sohrab turned his reins against the army of Iran.", "fa": "و سهراب عنان به سوی سپاه ایران گرداند.", "pause": 0.4},
+   {"role": "NARRATOR", "en": "Many famous warriors fell under his mace.", "fa": "بسیاری از نامداران زیر گرز او از پا درآمدند.", "pause": 0.6}
+  ]},
+  {"id": "S06", "lines": [
+   {"role": "ROSTAM", "en": "The king! That young Turk will harm the king!", "fa": "شاه! این ترک جوان به شاه گزند می‌رساند!", "pause": 0.4},
+   {"role": "NARRATOR", "en": "He galloped back to his camp...", "fa": "به اردوی خود بازتاخت...", "pause": 0.3},
+   {"role": "NARRATOR", "en": "...and there was Sohrab, in the heart of the army, red with blood like wine.", "fa": "...و سهراب را در میان سپاه دید، سرخ از خون، چون شراب.", "pause": 0.5},
+   {"role": "NARRATOR", "en": "Rostam roared like a furious lion.", "fa": "رستم چون شیر ژیان غرّید.", "pause": 0.5}
+  ]},
+  {"id": "S07", "lines": [
+   {"role": "ROSTAM", "en": "You bloodthirsty Turk! Who in Iran ever made war on you?", "fa": "ای ترک خون‌ریز! کدام ایرانی با تو جنگ آغاز کرد؟", "pause": 0.3},
+   {"role": "ROSTAM", "en": "Why do you fall on them all, like a wolf among the sheep?", "fa": "چرا مثل گرگ در گله، به همه حمله می‌کنی؟", "pause": 0.6},
+   {"role": "SOHRAB", "en": "And the army of Turan? They had no part in our fight.", "fa": "و سپاه توران چه؟ آن‌ها در جنگ ما گناهی نداشتند.", "pause": 0.3},
+   {"role": "SOHRAB", "en": "You attacked them first... and not one of them had sought a fight with you.", "fa": "تو اول به آن‌ها تاختی... و هیچ‌کدامشان با تو سر جنگ نداشتند.", "pause": 0.6}
+  ]},
+  {"id": "S08", "lines": [
+   {"role": "ROSTAM", "en": "The day is growing dark.", "fa": "روز تیره شد.", "pause": 0.3},
+   {"role": "ROSTAM", "en": "On this field there is a gallows... and there is a throne.", "fa": "در این دشت، هم دار هست و هم منبر.", "pause": 0.3},
+   {"role": "ROSTAM", "en": "Tomorrow at dawn, we meet again with the sword of vengeance...", "fa": "فردا سپیده‌دم، با شمشیر کین دوباره روبه‌رو می‌شویم...", "pause": 0.3},
+   {"role": "ROSTAM", "en": "...and we will see what God wills.", "fa": "...تا ببینیم خواست خدا چیست.", "pause": 0.6},
+   {"role": "NARRATOR", "en": "Night fell on the field, and father and son rode back to their armies.", "fa": "شب بر دشت فرود آمد و پدر و پسر به سپاه خود بازگشتند.", "pause": 0.3},
+   {"role": "NARRATOR", "en": "Neither of them knew what the dawn would bring.", "fa": "هیچ‌یک نمی‌دانست سپیده‌دم چه با خود می‌آورد.", "pause": 1.4}
+  ]},
+  {"id": "END", "card": "end", "dur": 6.0, "lines": []}
+ ]
+}

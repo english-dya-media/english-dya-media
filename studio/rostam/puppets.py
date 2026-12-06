@@ -634,7 +634,7 @@ def horse(c, X, Y, s, face, P, t, kind="horse"):
     gait = P.get("gait", "stand")
     ph = P.get("phase", 0.0)
     on = kind == "onager"
-    begin_fig(c, (X - 420 * s, Y - 760 * s, X + 420 * s, Y + 40 * s))
+    begin_fig(c, (X - 420 * s, Y - 900 * s, X + 420 * s, Y + 40 * s))          # tall enough for a weapon raised over the rider
     c.save()
     c.translate(X, Y)
     c.scale(s * face, s)

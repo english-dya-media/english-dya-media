@@ -36,7 +36,7 @@ ROLE_FA = {"ROSTAM": "رستم", "SOHRAB": "سهراب", "TAHMINEH": "تهمین
            "ZHENDEH": "ژنده‌رزم", "RIDER": "سوار تورانی", "RIDER2": "سوار تورانی",
            "HERDSMAN": "گله‌بان پیر", "GUARD": "نگهبان", "MAID": "ندیمه", "MOBED": "موبد",
            "NOBLE": "یکی از بزرگان", "BOY": "پسربچه", "BARMAN": "بارمان", "GAZHDAHAM": "گژدهم",
-           "GIV": "گیو", "MESSENGER": "پیک"}
+           "GIV": "گیو", "MESSENGER": "پیک", "ZAVAREH": "زواره"}
 ROLE_EN = {"KING_SAMANGAN": "KING OF SAMANGAN", "RIDER": "TURANIAN RIDER",
            "RIDER2": "TURANIAN RIDER", "ZHENDEH": "ZHENDEH RAZM", "HERDSMAN": "OLD HERDSMAN"}
 FA_DIGITS = str.maketrans("0123456789", "۰۱۲۳۴۵۶۷۸۹")
