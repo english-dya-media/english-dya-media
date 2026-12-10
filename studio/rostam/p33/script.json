@@ -1,0 +1,283 @@
+{
+ "episode": 17,
+ "part": 33,
+ "title_en": "Peace?",
+ "title_fa": "آشتی؟",
+ "next_label": "NEXT PART",
+ "next_en": "The Wrestling",
+ "next_fa": "کشتی",
+ "handle": "@english_dya",
+ "scenes": [
+  {
+   "id": "S01",
+   "lines": [
+    {
+     "role": "SOHRAB",
+     "en": "Throw down your mace, old man. Let us make peace.",
+     "fa": "گرزت را بینداز، پیرمرد. بیا آشتی کنیم.",
+     "pause": 0.4
+    },
+    {
+     "role": "ROSTAM",
+     "en": "No. I will not be tricked.",
+     "fa": "نه. فریب نمی‌خورم.",
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "id": "TITLE",
+   "card": "title",
+   "dur": 4.0,
+   "lines": []
+  },
+  {
+   "id": "S02",
+   "lines": [
+    {
+     "role": "NARRATOR",
+     "en": "The night before, in the White Fortress, Sohrab could not forget the old warrior.",
+     "fa": "شب پیش، در دژ سپید، سهراب نمی‌توانست آن جنگجوی پیر را از یاد ببرد.",
+     "pause": 0.4
+    },
+    {
+     "role": "SOHRAB",
+     "en": "Hooman, that old warrior is as tall as I am. His chest, his shoulders...",
+     "fa": "هومان، آن جنگجوی پیر هم‌قد من است. سینه‌اش، شانه‌هایش...",
+     "pause": 0.3
+    },
+    {
+     "role": "SOHRAB",
+     "en": "My mother told me the signs of my father.",
+     "fa": "مادرم نشانه‌های پدرم را به من گفته بود.",
+     "pause": 0.3
+    },
+    {
+     "role": "SOHRAB",
+     "verse": [
+      "گمانی برم من که او رستمست",
+      "که چون او بگیتی نبرده کمست"
+     ],
+     "pre": 2.0,
+     "en": "I think he is Rostam. There are few warriors in the world like him.",
+     "fa": "گمان می‌کنم او رستم است؛ در جهان جنگاوری چون او کم است.",
+     "pause": 0.3
+    },
+    {
+     "role": "SOHRAB",
+     "en": "And I must not fight my own father!",
+     "fa": "و من نباید با پدر خودم بجنگم!",
+     "pause": 0.6
+    },
+    {
+     "role": "HOOMAN",
+     "en": "No, my prince. This is not Rostam.",
+     "fa": "نه، شاهزاده. این رستم نیست.",
+     "pause": 0.3
+    },
+    {
+     "role": "HOOMAN",
+     "en": "I have faced Rostam in battle, my prince. I know him.",
+     "fa": "شاهزاده، من در جنگ با رستم روبه‌رو شده‌ام. او را می‌شناسم.",
+     "pause": 0.3
+    },
+    {
+     "role": "HOOMAN",
+     "en": "This horse looks like Rakhsh... but it does not have Rakhsh's stride.",
+     "fa": "این اسب به رخش می‌ماند... اما گام‌های رخش را ندارد.",
+     "pause": 0.4
+    },
+    {
+     "role": "NARRATOR",
+     "en": "Hooman knew Afrasiab's secret order: father and son must never know each other.",
+     "fa": "هومان فرمان پنهان افراسیاب را می‌دانست: پدر و پسر هرگز نباید یکدیگر را بشناسند.",
+     "pause": 0.6
+    }
+   ]
+  },
+  {
+   "id": "S03",
+   "lines": [
+    {
+     "role": "NARRATOR",
+     "en": "At dawn, Rostam put on his tiger skin and his iron helmet, tied his lasso to the saddle, and rode out to the field.",
+     "fa": "سپیده‌دم، رستم ببر بیان و کلاه‌خود آهنین را پوشید، کمندش را به زین بست و به میدان رفت.",
+     "pause": 0.3
+    },
+    {
+     "role": "NARRATOR",
+     "en": "Sohrab came roaring, his mace in his hand.",
+     "fa": "سهراب خروشان آمد، گرز در دست.",
+     "pause": 0.3
+    },
+    {
+     "role": "NARRATOR",
+     "en": "But when he saw the old warrior, he smiled... as if they had spent the night together.",
+     "fa": "اما چون جنگجوی پیر را دید، لبخند زد... گویی شب را با هم گذرانده بودند.",
+     "pause": 0.5
+    }
+   ]
+  },
+  {
+   "id": "S04",
+   "lines": [
+    {
+     "role": "SOHRAB",
+     "en": "Good morning, old man! How was your night?",
+     "fa": "صبح به خیر، پیرمرد! شب را چگونه گذراندی؟",
+     "pause": 0.3
+    },
+    {
+     "role": "SOHRAB",
+     "en": "Throw down your mace and your sword of vengeance.",
+     "fa": "گرز و شمشیر کین را از دست بینداز.",
+     "pause": 0.3
+    },
+    {
+     "role": "SOHRAB",
+     "en": "Let us get down from our horses, sit together... and drink wine.",
+     "fa": "بیا از اسب پیاده شویم، کنار هم بنشینیم... و می بنوشیم.",
+     "pause": 0.3
+    },
+    {
+     "role": "SOHRAB",
+     "en": "Let us make a promise before God, and wash this war from our hearts.",
+     "fa": "بیا پیش خدا پیمان ببندیم و جنگ را از دل‌هایمان بشوییم.",
+     "pause": 0.3
+    },
+    {
+     "role": "SOHRAB",
+     "en": "Let others come and fight. You and I will sit and feast together.",
+     "fa": "بگذار دیگران بیایند و بجنگند. من و تو کنار هم بزم می‌آراییم.",
+     "pause": 0.5
+    }
+   ]
+  },
+  {
+   "id": "S05",
+   "lines": [
+    {
+     "role": "SOHRAB",
+     "verse": [
+      "دل من همی با تو مهر آورد",
+      "همی آب شرمم به چهر آورد"
+     ],
+     "pre": 2.0,
+     "en": "My heart is full of love for you... and my face burns with shame.",
+     "fa": "دلم با تو مهر می‌ورزد... و شرم بر چهره‌ام می‌نشیند.",
+     "pause": 0.3
+    },
+    {
+     "role": "SOHRAB",
+     "en": "Surely you come from a family of heroes. Tell me who you are.",
+     "fa": "بی‌گمان از نژاد پهلوانانی. بگو کیستی.",
+     "pause": 0.3
+    },
+    {
+     "role": "SOHRAB",
+     "en": "Do not hide your name from me.",
+     "fa": "نامت را از من پنهان نکن.",
+     "pause": 0.6
+    }
+   ]
+  },
+  {
+   "id": "S06",
+   "lines": [
+    {
+     "role": "ROSTAM",
+     "verse": [
+      "ز کشتی گرفتن سخن بود دوش",
+      "نگیرم فریب تو زین در مکوش"
+     ],
+     "pre": 2.0,
+     "en": "Last night we spoke of wrestling. I will not be tricked. Do not try.",
+     "fa": "دیشب سخن از کشتی گرفتن بود. فریب تو را نمی‌خورم؛ بیهوده نکوش.",
+     "pause": 0.3
+    },
+    {
+     "role": "ROSTAM",
+     "en": "I am no child, even if you are young. I came here to wrestle.",
+     "fa": "من کودک نیستم، هرچند تو جوانی. آمده‌ام تا کشتی بگیرم.",
+     "pause": 0.3
+    },
+    {
+     "role": "ROSTAM",
+     "en": "Let us fight, and God will decide the end.",
+     "fa": "بیا بجنگیم؛ پایان کار را خدا رقم می‌زند.",
+     "pause": 0.3
+    },
+    {
+     "role": "ROSTAM",
+     "en": "I am not a man of sweet words and tricks.",
+     "fa": "من مرد گفتار و نیرنگ نیستم.",
+     "pause": 0.5
+    }
+   ]
+  },
+  {
+   "id": "S07",
+   "lines": [
+    {
+     "role": "SOHRAB",
+     "en": "Such words from an old man...",
+     "fa": "چنین سخنی از پیرمرد...",
+     "pause": 0.5
+    },
+    {
+     "role": "SOHRAB",
+     "en": "I wished that you would die one day in your bed, and your family would build your tomb.",
+     "fa": "آرزو داشتم روزی در بستر خود بمیری و خویشانت برایت آرامگاه بسازند.",
+     "pause": 0.3
+    },
+    {
+     "role": "SOHRAB",
+     "en": "But if your life is in my hands... so be it. It is God's will.",
+     "fa": "اما اگر جانت در دست من است... چنین باد. خواست خداست.",
+     "pause": 0.5
+    }
+   ]
+  },
+  {
+   "id": "S08",
+   "lines": [
+    {
+     "role": "NARRATOR",
+     "en": "So they got down from their horses, and tied them to a rock.",
+     "fa": "پس از اسب‌ها پیاده شدند و آن‌ها را به سنگی بستند.",
+     "pause": 0.3
+    },
+    {
+     "role": "SOHRAB",
+     "en": "Come then, old man!",
+     "fa": "پس بیا، پیرمرد!",
+     "pause": 0.3
+    },
+    {
+     "role": "ROSTAM",
+     "en": "Come, boy!",
+     "fa": "بیا، پسر!",
+     "pause": 0.4
+    },
+    {
+     "role": "NARRATOR",
+     "en": "Then they went at each other on foot, in armour and helmets...",
+     "fa": "آنگاه پیاده، با زره و کلاه‌خود، به هم درآویختند...",
+     "pause": 0.3
+    },
+    {
+     "role": "NARRATOR",
+     "en": "...and neither knew that he was wrestling with his own father, or his own son.",
+     "fa": "...و هیچ‌یک نمی‌دانست که با پدر، یا با پسر خود کشتی می‌گیرد.",
+     "pause": 1.2
+    }
+   ]
+  },
+  {
+   "id": "END",
+   "card": "end",
+   "dur": 6.0,
+   "lines": []
+  }
+ ]
+}
