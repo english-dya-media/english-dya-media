@@ -21,6 +21,13 @@ DIV = spec(kind="man", skin="div", hair="long_curly", hair_col="#3a2414", hair_h
            build=1.45, hs=1.3, bs=1.0, belt="#4a2c14", buckle=False, cuff="#3a2414", trim="#3a2414", trousers="#6a7fb0", boots="#6a7fb0",
            iris="#e8b020", brow_k=1.5)
 
+# Chehel Gis (part 3 on), the king's daughter held in the div's tower: black hair parted in the middle with a gold forehead chain and a ruby drop,
+# forty long braids (hair "braids40": plaits down her back to below the knees and three over each shoulder, gold ties), a red dress with small
+# gold diamonds, gold trim and sash, red slippers
+CHEHEL_GIS = spec(kind="woman", skin="light", hair="braids40", hair_col="#16100e", hair_hi="#5a4a44", beard=None, head="none", garment="dress",
+                  col="#b8222a", col2="#7a121a", pattern="brocade", hs=0.98, bs=0.86, build=0.9, belt=None, sash="#d8a64a", cuff="#e8b84e",
+                  trim="#e8b84e", boots="#8a1a1e", iris="#3a2414", braid_tie="#e8b84e", circlet="#e8b84e", jewel="#c4202a")
+
 # villagers (part 1: neighbours in the lane)
 NEIGHBOUR_W = spec(kind="woman", skin="tan", hair="none", beard=None, head="scarf", scarf_col="#2f5a5a", scarf_edge="#d8c8a0", garment="dress",
                    col="#8a3a2a", col2="#5a2418", pattern="plain", hs=0.95, bs=0.95, belt=None, cuff="#d8c8a0", trim="#d8c8a0")

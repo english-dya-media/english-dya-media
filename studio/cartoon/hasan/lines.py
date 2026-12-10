@@ -102,6 +102,54 @@ LINES = [
  ("p2s7c",2,7,"HASAN","Who's crying up there?","کی آن بالا گریه می‌کند؟",None),
  ("p2s7d",2,7,"DIV","No… nobody! Just the wind!","ه… هیچ‌کس! فقط باد است!","No... nobody! Just the wind!"),
  ("p2s7e",2,7,"HASAN","That's not the wind…","این صدای باد نیست…","That's not the wind..."),
+ # ---------------------------------------------------------------- part 3 · Chehel Gis
+ # s1 hook: night under the great plane tree; Hasan holds up the glowing glass bottle; the div's eyes behind him (the line comes back in s6)
+ ("p3s1a",3,1,"DIV","Little brother… what's that in your hand?","برادرِ کوچولو… آن چیست که در دستت داری؟",
+  "Little brother. What's that. In your hand?"),
+ # s3 the tower: Hasan climbs the stair and meets Chehel Gis
+ ("p3s3a",3,3,"NARRATOR","When the div went out to hunt, Hasan climbed the long stair… up to the tower.",
+  "وقتی دیو به شکار رفت، حسن از آن پله‌های بلند بالا رفت… تا بالای برج.",
+  "When the deev went out to hunt, Hassan climbed the long stair... up to the tower."),
+ ("p3s3b",3,3,"CHEHEL_GIS","Who's there? Stay back!","کی آن‌جاست؟ جلو نیا!",None),
+ ("p3s3c",3,3,"HASAN","Don't be afraid! I'm Hasan… Hasan Kachal.","نترس! من حسنم… حسن کچل.","Don't be afraid! I'm Hassan... Hassan Kachaal."),
+ ("p3s3d",3,3,"CHEHEL_GIS","I'm Chehel Gis… the king's daughter.","من چهل‌گیسم… دخترِ پادشاه.","I'm Chehell Geese... the king's daughter."),
+ ("p3s3e",3,3,"CHEHEL_GIS","The div stole me from my father's garden… a year ago.","دیو مرا از باغِ پدرم دزدید… یک سال پیش.",
+  "The deev stole me from my father's garden... a year ago."),
+ ("p3s3f",3,3,"HASAN","Chehel Gis… Forty Braids? Did you count them?","چهل‌گیس؟ یعنی چهل‌تا گیس؟ شمرده‌ای؟",
+  "Chehell Geese... Forty braids? Did you count them?"),
+ ("p3s3g",3,3,"CHEHEL_GIS","Every morning.","هر روز صبح.",None),
+ ("p3s3h",3,3,"HASAN","Don't cry any more. I'll beat that div!","دیگر گریه نکن. من آن دیو را شکست می‌دهم!","Don't cry any more. I'll beat that deev!"),
+ ("p3s3i",3,3,"CHEHEL_GIS","No sword can hurt him. Many heroes tried… and ran away!",
+  "هیچ شمشیری به او کارگر نیست. خیلی از پهلوان‌ها امتحان کردند… و فرار کردند!",
+  "No sword can hurt him. Many heroes tried... and ran away!"),
+ ("p3s3j",3,3,"CHEHEL_GIS","His life isn't in his body… It's in a glass bottle!","جانش در تنش نیست… در یک شیشه است!",
+  "His life isn't in his body... It's in a glass bottle!"),
+ ("p3s3k",3,3,"HASAN","A glass bottle? Where?","یک شیشه؟ کجا؟",None),
+ ("p3s3l",3,3,"CHEHEL_GIS","Nobody knows… only the div.","هیچ‌کس نمی‌داند… جز خودِ دیو.","Nobody knows... only the deev."),
+ ("p3s3m",3,3,"HASAN","Then he'll tell you… if you ask him sweetly!","پس به تو می‌گوید… اگر با زبانِ خوش بپرسی!",
+  "Then he'll tell you... if you ask him sweetly!"),
+ # s4 the sweet question: Chehel Gis combs the div's hair; Hasan listens behind the jar
+ ("p3s4a",3,4,"NARRATOR","That evening, Chehel Gis combed the div's wild hair.","آن شب، چهل‌گیس موهای ژولیده‌ی دیو را شانه کرد.",
+  "That evening, Chehell Geese combed the deev's wild hair."),
+ ("p3s4b",3,4,"CHEHEL_GIS","You're so big… and so strong!","تو چقدر بزرگی… و چقدر قوی!","You're so big... and so strong!"),
+ ("p3s4c",3,4,"DIV","Mmm… yes. I am.","اوهوم… آره. هستم.","Mmm... yes. I am."),
+ ("p3s4d",3,4,"CHEHEL_GIS","But I'm afraid. What if someone finds your glass bottle?","ولی می‌ترسم. اگر کسی شیشه‌ی عمرت را پیدا کند چه؟",None),
+ ("p3s4e",3,4,"DIV","Ho ho! Nobody can find it!","هو هو! هیچ‌کس پیدایش نمی‌کند!","Ho ho! Nobody can find it!"),
+ ("p3s4f",3,4,"DIV","It's in a little box… under the roots of the big plane tree!","در یک صندوقچه است… زیرِ ریشه‌های درختِ چنارِ بزرگ!",
+  "It's in a little box... under the roots... of the big plane tree!"),
+ ("p3s4g",3,4,"DIV","Shh! It's a secret.","هیس! این یک راز است.","Shhh! It's a secret."),
+ ("p3s4h",3,4,"HASAN_W","Not any more…","دیگر راز نیست…","Not any more..."),
+ ("p3s4i",3,4,"DIV","Tonight I hunt in the far mountains. I'll be back at sunrise!","امشب در کوه‌های دور شکار می‌کنم. طلوعِ آفتاب برمی‌گردم!",None),
+ # s5 the night: the shovel, the roots, the box, the glass
+ ("p3s5a",3,5,"NARRATOR","That night, when the div was gone, Hasan took a shovel… and ran to the plane tree.",
+  "آن شب، وقتی دیو رفت، حسن یک بیل برداشت… و به طرفِ درختِ چنار دوید.",
+  "That night, when the deev was gone, Hassan took a shovel... and ran to the plane tree."),
+ ("p3s5b",3,5,"HASAN","Dig, Hasan, dig! If Mother could see me now…","بکن، حسن، بکن! کاش مادرم الان مرا می‌دید…",
+  "Dig, Hassan, dig! If Mother could see me now..."),
+ ("p3s5c",3,5,"HASAN","A box!","یک صندوقچه!",None),
+ ("p3s5d",3,5,"HASAN","The glass of life…","شیشه‌ی عمر…","The glass of life..."),
+ # s6 the turn: the div is back early
+ ("p3s6a",3,6,"HASAN_W","Oh no… he's back early!","وای نه… زود برگشته!","Oh no... he's back early!"),
 ]
 # speaker -> (libritts speaker id, length_scale, semitone shift, volume). The narrator is the same in every series.
 # Pick ids that fit each role and differ from the other roles of the same part; "_W" roles are whispers.
@@ -113,9 +161,12 @@ VOICES = {
  "HASAN": (270, 1.0, 1, 1.0), "MOTHER": (75, 1.08, -1, 1.0), "DIV": (49, 1.5, -6, 1.0),
  # part 2: whispers ("_W" adds a low-pass): Hasan's tiny "Boo" and his plan at night; the div plotting under his breath
  "HASAN_W": (270, 1.05, 1, 0.85), "DIV_W": (49, 1.35, -5, 0.95),
+ # part 3: Chehel Gis, the king's daughter (590 one semitone up ≈ 227 Hz: a clear, lively young woman's voice with a wide range)
+ "CHEHEL_GIS": (590, 1.0, 1, 1.0),
 }
 # per-line length factors (slower takes)
-SPEED = {"p2s1a": 1.25, "p2s3c": 1.3, "p2s5a": 1.12}
+SPEED = {"p2s1a": 1.25, "p2s3c": 1.3, "p2s5a": 1.12,
+         "p3s1a": 1.3, "p3s4c": 1.2, "p3s4g": 1.1, "p3s5d": 1.2, "p3s4b": 1.1}
 # per-line ffmpeg filters
 _FOREST = "aecho=0.8:0.7:60:0.22"                       # the div in the forest: a light echo
 _CAVE = "aecho=0.8:0.8:80|160:0.3|0.18"                 # the div in his cave: a bigger one
@@ -123,4 +174,6 @@ FX = {
  "p1s6d": "atempo=0.9,aecho=0.8:0.8:70|140:0.35|0.2",
  "p2s1a": _CAVE, "p2s3b": _FOREST, "p2s3e": _FOREST, "p2s3h": _FOREST, "p2s3i": _FOREST, "p2s4a": _FOREST, "p2s4d": _FOREST,
  "p2s4f": _FOREST, "p2s4h": _FOREST, "p2s5b": _FOREST, "p2s5e": _CAVE, "p2s6c": _CAVE, "p2s7b": _CAVE, "p2s7d": _CAVE,
+ # part 3: the div at home (the cave) and under the plane tree at night (the forest)
+ "p3s1a": _FOREST, "p3s4c": _CAVE, "p3s4e": _CAVE, "p3s4f": _CAVE, "p3s4g": _CAVE, "p3s4i": _CAVE,
 }

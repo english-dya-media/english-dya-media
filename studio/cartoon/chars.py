@@ -74,8 +74,102 @@ def pose(**kw):
     return base
 
 # ============================================================== head parts
+def _braid(c, spine, w0, w1, col, hi, tie=None, seg=15):
+    """one plait along `spine` (a polyline from the root to the tip, any coords): a band tapering from w0 to w1 (half widths) with V-shaped
+    plait marks and a highlight, and a ribbon tie with a little tassel at the tip (Hasan Kachal: Chehel Gis's forty braids)"""
+    L_ = [0.0]
+    for i in range(1, len(spine)):
+        L_.append(L_[-1] + math.dist(spine[i - 1], spine[i]))
+    tot = L_[-1] or 1.0
+
+    def at(s_):
+        for i in range(1, len(spine)):
+            if s_ <= L_[i] or i == len(spine) - 1:
+                f = (s_ - L_[i - 1]) / ((L_[i] - L_[i - 1]) or 1)
+                (x0, y0), (x1, y1) = spine[i - 1], spine[i]
+                dx, dy = x1 - x0, y1 - y0; ln = math.hypot(dx, dy) or 1
+                return x0 + dx * f, y0 + dy * f, dx / ln, dy / ln
+        x, y = spine[-1]
+        return x, y, 0.0, 1.0
+    n = max(3, int(tot / seg))
+    left, right, marks, his = [], [], [], []
+    for k in range(n + 1):
+        u = k / n
+        x, y, tx, ty = at(u * tot)
+        nx, ny = -ty, tx
+        w = w0 + (w1 - w0) * u
+        left.append((x + nx * w, y + ny * w)); right.append((x - nx * w, y - ny * w))
+        if 0 < k < n:
+            a = (x + nx * w * 0.9 - tx * seg * 0.45, y + ny * w * 0.9 - ty * seg * 0.45)
+            b = (x + tx * seg * 0.15, y + ty * seg * 0.15)
+            e = (x - nx * w * 0.9 - tx * seg * 0.45, y - ny * w * 0.9 - ty * seg * 0.45)
+            marks.append(f"M {fmt(a[0])} {fmt(a[1])} L {fmt(b[0])} {fmt(b[1])} L {fmt(e[0])} {fmt(e[1])}")
+            his.append(f"M {fmt(x + nx * w * 0.55 - tx * seg * 0.1)} {fmt(y + ny * w * 0.55 - ty * seg * 0.1)} "
+                       f"L {fmt(x + nx * w * 0.15 + tx * seg * 0.2)} {fmt(y + ny * w * 0.15 + ty * seg * 0.2)}")
+    d = "M " + P(left + right[::-1]) + " Z"
+    o = (f'<path d="{d}" fill="{col}" stroke="{OUT}" stroke-width="{c.sw(2)}" stroke-linejoin="round"/>'
+         f'<path d="{" ".join(marks)}" stroke="{OUT}" stroke-width="{c.sw(1.6)}" fill="none" opacity="0.75"/>'
+         f'<path d="{" ".join(his)}" stroke="{hi}" stroke-width="{c.sw(2.4)}" fill="none" stroke-linecap="round" opacity="0.8"/>')
+    if tie:
+        x, y, tx, ty = at(tot)
+        nx, ny = -ty, tx
+        o += (f'<path d="M {fmt(x + nx * w1 * 1.5)} {fmt(y + ny * w1 * 1.5)} L {fmt(x - nx * w1 * 1.5)} {fmt(y - ny * w1 * 1.5)}" stroke="{OUT}" '
+              f'stroke-width="{c.sw(9)}" stroke-linecap="round"/><path d="M {fmt(x + nx * w1 * 1.5)} {fmt(y + ny * w1 * 1.5)} L {fmt(x - nx * w1 * 1.5)} '
+              f'{fmt(y - ny * w1 * 1.5)}" stroke="{tie}" stroke-width="{c.sw(6)}" stroke-linecap="round"/>'
+              f'<path d="M {fmt(x)} {fmt(y)} L {fmt(x + tx * w1 * 3.4 - nx * w1 * 0.8)} {fmt(y + ty * w1 * 3.4 - ny * w1 * 0.8)} M {fmt(x)} {fmt(y)} '
+              f'L {fmt(x + tx * w1 * 3.6 + nx * w1 * 0.6)} {fmt(y + ty * w1 * 3.6 + ny * w1 * 0.6)}" stroke="{col}" stroke-width="{c.sw(3.2)}" stroke-linecap="round"/>')
+    return o
+
+
+def _spine(x0, y0, x1, y1, bend, n=10):
+    """a hanging braid's spine: from the root (x0, y0) down to the tip (x1, y1), bowed sideways by `bend` in the middle"""
+    out = []
+    for k in range(n + 1):
+        u = k / n
+        out.append((x0 + (x1 - x0) * u ** 1.25 + bend * math.sin(math.pi * u), y0 + (y1 - y0) * u))
+    return out
+
+
+def braids_back(c, S, p, t):
+    """Chehel Gis (hair "braids40"): the long plaits hanging down her back to below the knees, fanning out so they show at both sides of the
+    body (head coords: drawn behind the neck and the body), with gold ties; they swing with the wind and the turn of the head"""
+    col = S["hair_col"]; hi = S.get("hair_hi", "#4a3a34"); tie = S.get("braid_tie", "#e8b84e")
+    wind = p.get("wind", 0.4); s = p["turn"]; L = S.get("braid_len", 1.0)
+    o = (f'<path d="{smooth_path([(-118, -150), (-122, -250), (-96, -330), (-40, -368), (40, -368), (96, -330), (122, -250), (118, -150), (70, -110), (-70, -110)])}" '
+         f'fill="{col}" stroke="{OUT}" stroke-width="{c.sw(2.6)}"/>')
+    roots = (-92, -70, -48, -26, 26, 48, 70, 92, -8, 8)
+    for i, rx in enumerate(roots):
+        side = -1 if rx < 0 else 1
+        k = abs(rx) / 92
+        x1 = rx * 1.7 + side * 40 + (60 * k if abs(rx) > 60 else 0) * side - 26 * s
+        y1 = (760 + 120 * (1 - k) - (60 if i >= 8 else 0)) * L
+        sway = 10 * wind * math.sin(t * 1.6 + i * 0.8) - 18 * s
+        sp = _spine(rx, -170, x1 + sway, y1, side * (14 + 10 * k), 12)
+        o += _braid(c, sp, 15, 10, col, hi, tie, seg=17)
+    return o
+
+
+def braids_front(c, S, p, t):
+    """Chehel Gis: three plaits on each side coming from under the hair at the jaw, falling over the shoulders and the chest (drawn over the
+    body, head coords)"""
+    col = S["hair_col"]; hi = S.get("hair_hi", "#4a3a34"); tie = S.get("braid_tie", "#e8b84e")
+    wind = p.get("wind", 0.4); s = p["turn"]; L = S.get("braid_len", 1.0)
+    o = ""
+    for side in (-1, 1):
+        for j in range(3):
+            x0 = side * (76 + 12 * j) + 10 * s
+            sway = 6 * wind * math.sin(t * 1.9 + side + j) + 16 * s
+            x1 = side * (62 + 24 * j) + sway
+            y1 = (300 + 44 * j) * L
+            sp = _spine(x0, -150 + 8 * j, x1, y1, side * (34 + 10 * j), 9)
+            o += _braid(c, sp, 13 - j, 9 - j * 0.6, col, hi, tie, seg=15)
+    return o
+
+
 def hair_back(c, S, p, t):
     st = S["hair"]
+    if st == "braids40":
+        return braids_back(c, S, p, t)
     if st not in ("long_curly", "teen_curly") or S["head"] == "scarf":
         return ""
     wind = p["wind"]
@@ -129,7 +223,7 @@ def face_shape(c, S, p):
             f'<stop offset="0" stop-color="{sh}" stop-opacity="0.75"/><stop offset="0.38" stop-color="{sh}" stop-opacity="0.0"/>'
             f'<stop offset="1" stop-color="{sh}" stop-opacity="0.0"/></linearGradient></defs><path d="{d}" fill="url(#{gid})"/>')
     out += f'<path d="M 70 -240 C 90 -200, 94 -160, 88 -128" stroke="{hi}" stroke-width="{c.sw(5)}" fill="none" stroke-linecap="round" opacity="0.6"/>'
-    if S["head"] not in ("none",) or S["hair"] in ("short", "boy_curly", "teen_curly", "long_curly"):
+    if S["head"] not in ("none",) or S["hair"] in ("short", "boy_curly", "teen_curly", "long_curly", "braids40"):
         out += '<path d="M -94 -252 C -40 -258, 40 -258, 94 -252 L 94 -228 C 40 -236, -40 -236, -94 -228 Z" fill="#7a4630" opacity="0.35"/>'
     blush = 0.32 if k in ("woman", "boy") else 0.22
     out += (f'<ellipse cx="{fmt(56+6*s)}" cy="-150" rx="22" ry="12" fill="#e07a6a" opacity="{blush}"/>'
@@ -145,7 +239,7 @@ def face_shape(c, S, p):
     return out
 
 def ears(c, S, p):
-    if S["head"] in ("scarf", "kufiya") or S["hair"] in ("long_curly",):
+    if S["head"] in ("scarf", "kufiya") or S["hair"] in ("long_curly", "braids40"):
         return ""
     sk, sh, hi = SKINS[S["skin"]]
     o = ""
@@ -349,6 +443,27 @@ def hair_top(c, S, p, t):
     if st == "short":
         d = smooth_path([(-100, -226), (-106, -290), (-70, -338), (0, -352), (70, -338), (106, -290), (100, -226), (84, -258), (30, -268), (-30, -268), (-84, -258)])
         return rimmed(c, d, col, dx=3, dy=-2)
+    if st == "braids40":    # Chehel Gis: smooth black hair parted in the middle, covering the ears, a gold forehead chain with a ruby drop
+        s = p["turn"]; hi = S.get("hair_hi", "#4a3a34"); g = S.get("circlet", "#e8b84e")
+        sx = 6 * s
+        d = smooth_path([(-98, -128), (-110, -200), (-108, -270), (-84, -330), (-40, -364), (sx, -372), (40, -364), (84, -330), (108, -270),
+                         (110, -200), (98, -128), (84, -150), (88, -214), (76, -256), (40, -276), (sx + 6, -300), (sx - 6, -300), (-40, -276),
+                         (-76, -256), (-88, -214), (-84, -150)])
+        o = rimmed(c, d, col, dx=3, dy=-2)
+        o += (f'<path d="M {fmt(sx)} -370 L {fmt(sx)} -302" stroke="{OUT}" stroke-width="{c.sw(2)}" opacity="0.8"/>'
+              f'<path d="M {fmt(sx + 10)} -360 C 50 -350, 82 -320, 94 -270 M {fmt(sx - 10)} -360 C -50 -350, -82 -320, -94 -270" stroke="{hi}" '
+              f'stroke-width="{c.sw(6)}" fill="none" stroke-linecap="round" opacity="0.75"/>'
+              f'<path d="M {fmt(sx + 18)} -330 C 50 -320, 70 -298, 78 -268 M {fmt(sx - 18)} -330 C -50 -320, -70 -298, -78 -268" stroke="{hi}" '
+              f'stroke-width="{c.sw(3)}" fill="none" stroke-linecap="round" opacity="0.6"/>')
+        if g:
+            o += (f'<path d="M -84 -248 C -50 -262, -20 -276, {fmt(sx)} -282 C 20 -276, 50 -262, 84 -248" stroke="{OUT}" stroke-width="{c.sw(6)}" fill="none"/>'
+                  f'<path d="M -84 -248 C -50 -262, -20 -276, {fmt(sx)} -282 C 20 -276, 50 -262, 84 -248" stroke="{g}" stroke-width="{c.sw(3.6)}" fill="none" '
+                  f'stroke-dasharray="{c.sw(5)} {c.sw(2)}"/>'
+                  f'<circle cx="{fmt(sx)}" cy="-280" r="5" fill="{g}" stroke="{OUT}" stroke-width="{c.sw(1.4)}"/>'
+                  f'<path d="M {fmt(sx)} -276 C {fmt(sx - 9)} -264, {fmt(sx - 8)} -252, {fmt(sx)} -248 C {fmt(sx + 8)} -252, {fmt(sx + 9)} -264, {fmt(sx)} -276 Z" '
+                  f'fill="{S.get("jewel", "#c4202a")}" stroke="{OUT}" stroke-width="{c.sw(1.6)}"/>'
+                  f'<circle cx="{fmt(sx - 2)}" cy="-262" r="2.2" fill="#ffffff" opacity="0.8"/>')
+        return o
     if st == "bald":        # Hasan Kachal: a big round shiny bald dome over the face, three stray hairs on top (p["shine"] 0..1 a gleam)
         sk, sh, hi = SKINS[S["skin"]]
         s = p["turn"]
@@ -699,6 +814,8 @@ def head(c, S, p, t):
         o += coin_band(c, S, p, t)
     if S.get("braids"):
         o += braids(c, S, p, t)
+    if S["hair"] == "braids40":
+        o += braids_front(c, S, p, t)
     if p["glow"] > 0:   # the omen: blood-red glow at the roots of the hair
         g = p["glow"]
         o += (f'<path d="M -104 -236 C -112 -290, -80 -336, 0 -356 C 80 -336, 112 -290, 104 -236" stroke="#ff2a1a" stroke-width="{c.sw(14)}" fill="none" opacity="{0.55*g:.2f}" filter="url(#glowf)"/>'
@@ -808,10 +925,13 @@ def garment(c, S, p, t):
     if g == "div":           # the div's loincloth of a spotted hide, from the belt to a ragged hem, swinging as he walks
         lc = S.get("cloth", "#c99a3c"); spot = S.get("cloth_spot", "#4a2a12")
         hw2 = 205 * b; yb = 380
-        hem2 = [(-hw2 + sway, 700)]
+        y0h, y1h, kd = (700, 712, 1.0) if not sit else (548, 556, 0.5)     # sitting (Hasan Kachal part 3): the hide spread over the lap
+        if sit:
+            hw2 = 250 * b
+        hem2 = [(-hw2 + sway, y0h)]
         for i, (u, dy) in enumerate(((0.12, 40), (0.25, -2), (0.38, 46), (0.5, 6), (0.63, 50), (0.76, 0), (0.88, 38))):
-            hem2.append((-hw2 + 2 * hw2 * u + sway * (1.1 + 0.15 * math.sin(t * 2 + i)), 712 + dy))
-        hem2.append((hw2 + sway, 700))
+            hem2.append((-hw2 + 2 * hw2 * u + sway * (1.1 + 0.15 * math.sin(t * 2 + i)), y1h + dy * kd))
+        hem2.append((hw2 + sway, y0h))
         lpts = [(-waist * 1.06, yb - 6), (-waist * 1.12, 470)] + hem2 + [(waist * 1.12, 470), (waist * 1.06, yb - 6)]
         ld = "M " + P(lpts) + " Z"
         lid = c.uid("lc")
@@ -1161,6 +1281,12 @@ def prop(c, name, x, y, ang, t, S=None):
                 + "".join(f'<circle cx="{x}" cy="{y}" r="5" fill="#f2e2c0" opacity="0.9"/>' for x, y in ((-40, 70), (-10, 96), (24, 72), (50, 108), (-30, 130), (8, 140), (40, 140), (-56, 104)))
                 + f'<path d="M -20 30 C -34 0, -30 -16, -12 -18 C -4 -8, -4 14, 0 26 Z M 20 30 C 34 2, 30 -14, 14 -18 C 6 -8, 4 14, 0 26 Z" fill="#b8322a" stroke="{OUT}" stroke-width="{c.sw(2.2)}"/>'
                 f'<ellipse cx="0" cy="24" rx="14" ry="10" fill="#9a2420" stroke="{OUT}" stroke-width="{c.sw(2)}"/></g></g>')
+    if name == "comb":       # Hasan Kachal part 3: a big wooden comb held by its back, the teeth pointing away from the fist (+y; turn it with the angle)
+        teeth = "".join(f'<path d="M {x} 22 L {x * 0.96:.1f} 78" stroke="{OUT}" stroke-width="{c.sw(7)}" stroke-linecap="round"/>'
+                        f'<path d="M {x} 22 L {x * 0.96:.1f} 78" stroke="#c89050" stroke-width="{c.sw(4)}" stroke-linecap="round"/>' for x in range(-60, 64, 12))
+        return (g + teeth + f'<path d="M -72 -6 C -74 -30, 74 -30, 72 -6 L 70 26 L -70 26 Z" fill="#b8783a" stroke="{OUT}" stroke-width="{c.sw(2.6)}"/>'
+                f'<path d="M -56 -14 C -20 -24, 20 -24, 56 -14" stroke="#e8b070" stroke-width="{c.sw(4)}" fill="none" opacity="0.8"/>'
+                f'<circle cx="0" cy="2" r="7" fill="#7a4a1e" stroke="{OUT}" stroke-width="{c.sw(1.4)}"/></g>')
     return ""
 
 def _kav_edges(t, n=8):

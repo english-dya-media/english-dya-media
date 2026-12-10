@@ -688,3 +688,269 @@ def cave_home(pal="dusk", zoom=None):
         cx, cy, k = zoom
         s = f'<rect width="{W}" height="{H}" fill="{P["wall"][1]}"/><g transform="translate({W / 2},{H / 2}) scale({k}) translate({-cx},{-cy})">{s}</g>'
     return svg_render(s)
+
+
+# ---------------------------------------------------------------- part 3: the tower room; the great plane tree's roots at night
+TR_FLOOR = 1190                      # the round wall's foot in the middle (it curves down to y ~1290 at the sides)
+TR_WIN = (712, 300, 968, 800)        # the barred window in the wall: x0, the arch's top, x1, the sill
+TR_DOOR = (66, 640, 290, 1270)       # the doorway at the left: x0, top, x1, sill (the scenes hang the door leaf in it with door_svg)
+TR_BED = (300, 660, 1146)            # her low bed against the wall: x0, x1, the mattress top
+TOWER = {"day": dict(wall=("#ad8f70", "#6e5644"), hi="#d8c09c", dk="#4a3a2e", floor=("#8e6c4c", "#5a4430"), sky=("#6aa4dc", "#d4e8f6"),
+                     beam=("#fff4d8", 0.22), tint=None, lamp=0.0),
+         "dusk": dict(wall=("#9a7458", "#5a4232"), hi="#c89c74", dk="#3a2a20", floor=("#7a5a3e", "#4a3424"), sky=("#d8786a", "#ffd0a0"),
+                      beam=("#ffc890", 0.16), tint=("#6a2a10", 0.08), lamp=1.0)}
+
+
+def _round_y(x, y, eye=880, k=0.13):
+    """a horizontal line at height y on a round wall seen from inside: it bends towards the eye line in the middle"""
+    u = (x - 540) / 600
+    return y + (eye - y) * k * (1 - u * u)
+
+
+def _wall_courses(seed, rows, y0, y1, col, dark, hi, eye=880):
+    """the round wall's rough stone courses from y0 to y1 (lines above the eye line sag in the middle, lines below it rise)"""
+    r = random.Random(seed); s = ""
+    hgt = (y1 - y0) / rows
+    for k in range(rows):
+        ya, yb = y0 + k * hgt, y0 + (k + 1) * hgt
+        x = -60 - r.uniform(0, 60)
+        while x < 1120:
+            w = r.uniform(80, 140) * (0.8 + 0.4 * abs((x - 540) / 600))
+            xa, xb = x + r.uniform(1, 4), x + w - r.uniform(1, 4)
+            pts = [(xa, _round_y(xa, ya, eye) + r.uniform(1, 4)), (xb, _round_y(xb, ya, eye) + r.uniform(1, 4)),
+                   (xb, _round_y(xb, yb, eye) - r.uniform(1, 3)), (xa, _round_y(xa, yb, eye) - r.uniform(1, 3))]
+            d = "M " + " L ".join(f"{a:.0f} {b:.0f}" for a, b in pts) + " Z"
+            s += f'<path d="{d}" fill="{r.choice((col, col, col, dark))}" stroke="#1e1610" stroke-width="2.6" stroke-linejoin="round"/>'
+            s += f'<path d="M {pts[0][0] + 5:.0f} {pts[0][1] + 5:.0f} L {pts[1][0] - 6:.0f} {pts[1][1] + 5:.0f}" stroke="{hi}" stroke-width="3" opacity="0.35"/>'
+            x += w
+    return s
+
+
+def tower_room(pal="day"):
+    """inside the round tower on the rock spire where the div keeps Chehel Gis: rough stone courses on the round wall, the barred arched window
+    at the right `TR_WIN` (the sky and far mountains beyond, a pot of red flowers on the sill, a beam of light falling to the floor), the doorway at
+    the left `TR_DOOR` (dark, the stair's torchlight beyond: the scenes draw the door leaf), her low bed with cushions `TR_BED`, a niche with a clay
+    lamp, a little brass mirror, a water jug, a round kilim on the stone floor; the wall's foot `TR_FLOOR` 1190. People stand at feet y 1380-1520
+    (scale ~0.5): lift them above the subtitles with a zoom ~1.1 about y 1900 and bg_par 1.0; pal day / dusk"""
+    P = TOWER[pal]
+    r = random.Random(3601)
+    s = ("<defs>" + FILTERS + lg("tws", [(0, P["sky"][0], 1), (1, P["sky"][1], 1)]) +
+         lg("twf", [(0, P["floor"][0], 1), (1, P["floor"][1], 1)]) +
+         lg("tww", [(0, P["dk"], 1), (0.18, P["wall"][1], 1), (0.55, P["wall"][0], 1), (0.85, P["wall"][1], 1), (1, P["dk"], 1)], vertical=False) + "</defs>")
+    s += f'<rect width="{W}" height="{H}" fill="url(#tww)"/>'
+    s += _wall_courses(3602, 15, 0, 1320, P["wall"][0], P["wall"][1], P["hi"])
+    s += f'<rect width="{W}" height="1320" fill="url(#tww)" opacity="0.45"/>'
+    # the ceiling: dark beams across the top
+    for k, y in enumerate((60, 170)):
+        s += (f'<path d="M -40 {y} C 300 {y + 40}, 780 {y + 40}, 1120 {y}" stroke="#3a2618" stroke-width="{46 - 10 * k}" fill="none"/>'
+              f'<path d="M -40 {y - 14} C 300 {y + 26}, 780 {y + 26}, 1120 {y - 14}" stroke="#6a4a30" stroke-width="5" fill="none" opacity="0.6"/>')
+    # the window: a deep arched opening with the sky beyond, its left reveal lit, iron bars, a stone sill with a pot of flowers
+    x0, y0, x1, y1 = TR_WIN
+    rad = (x1 - x0) / 2; cx = (x0 + x1) / 2
+    op = f"M {x0} {y1} L {x0} {y0 + rad} A {rad} {rad} 0 0 1 {x1} {y0 + rad} L {x1} {y1} Z"
+    s += f'<path d="M {x0 - 34} {y1 + 30} L {x0 - 34} {y0 + rad} A {rad + 34} {rad + 34} 0 0 1 {x1 + 34} {y0 + rad} L {x1 + 34} {y1 + 30} Z" fill="{P["hi"]}" stroke="#1e1610" stroke-width="4"/>'
+    s += _stones(3603, x0 - 34, y0 - 30, x1 + 34, y1 + 30, 6, P["hi"], P["wall"][0], "#fff4e0", sw=2) if False else ""
+    s += f'<path d="{op}" fill="url(#tws)" stroke="#1e1610" stroke-width="5"/>'
+    s += f'<clipPath id="twc"><path d="{op}"/></clipPath><g clip-path="url(#twc)">'
+    if pal == "day":
+        s += clouds(W, 3604, [y0 + 160, y0 + 260], "#ffffff", "#fff6e6", 0.7)
+    else:
+        s += clouds(W, 3604, [y0 + 160, y0 + 260], "#f0907a", "#ffd0a0", 0.6)
+    s += (f'<path d="M {x0} {y1 - 120} L {x0 + 60} {y1 - 210} L {x0 + 110} {y1 - 160} L {x0 + 170} {y1 - 250} L {x1} {y1 - 150} L {x1} {y1} L {x0} {y1} Z" '
+          f'fill="#8a9ac0" opacity="0.85"/>'
+          f'<path d="M {x0 + 150} {y1 - 236} L {x0 + 170} {y1 - 250} L {x0 + 196} {y1 - 226} Z" fill="#ffffff" opacity="0.9"/>'
+          f'<path d="M {x0} {y1 - 60} C {x0 + 80} {y1 - 100}, {x1 - 80} {y1 - 90}, {x1} {y1 - 70} L {x1} {y1} L {x0} {y1} Z" fill="#4a6a5a" opacity="0.9"/>')
+    s += (f'<path d="M {x0} {y1} L {x0} {y0 + rad} A {rad} {rad} 0 0 1 {cx - 10} {y0 + 4} L {cx - 40} {y0 + 30} A {rad - 40} {rad - 40} 0 0 0 {x0 + 44} {y0 + rad + 20} '
+          f'L {x0 + 44} {y1} Z" fill="{P["hi"]}" opacity="0.9"/>'
+          f'<path d="M {x0 + 44} {y1} L {x0 + 44} {y0 + rad + 20}" stroke="#1e1610" stroke-width="3" opacity="0.6"/></g>')
+    for bx in (cx - 64, cx, cx + 64):                                         # the iron bars
+        s += (f'<path d="M {bx:.0f} {y0 + 18 if abs(bx - cx) < 1 else y0 + 46} L {bx:.0f} {y1 + 4}" stroke="#1a1614" stroke-width="13"/>'
+              f'<path d="M {bx - 3:.0f} {y0 + 60} L {bx - 3:.0f} {y1}" stroke="#6a6a72" stroke-width="3" opacity="0.6"/>')
+    for by in (y0 + 230, y0 + 380):
+        s += f'<path d="M {x0 + 4} {by} L {x1 - 4} {by}" stroke="#1a1614" stroke-width="12"/><path d="M {x0 + 4} {by - 3} L {x1 - 4} {by - 3}" stroke="#6a6a72" stroke-width="3" opacity="0.6"/>'
+    s += (f'<path d="M {x0 - 50} {y1} L {x1 + 50} {y1} L {x1 + 64} {y1 + 34} L {x0 - 64} {y1 + 34} Z" fill="{P["hi"]}" stroke="#1e1610" stroke-width="4"/>'
+          f'<path d="M {x0 - 64} {y1 + 34} L {x1 + 64} {y1 + 34} L {x1 + 64} {y1 + 46} L {x0 - 64} {y1 + 46} Z" fill="#000" opacity="0.25"/>')
+    px, py = x1 - 40, y1                                                      # a clay pot of red flowers on the sill
+    s += (f'<path d="M {px - 26} {py - 46} L {px + 26} {py - 46} L {px + 18} {py} L {px - 18} {py} Z" fill="#b8643a" stroke="#1e1610" stroke-width="3"/>'
+          f'<path d="M {px - 30} {py - 52} L {px + 30} {py - 52} L {px + 28} {py - 42} L {px - 28} {py - 42} Z" fill="#9a4e2a" stroke="#1e1610" stroke-width="3"/>')
+    for k in range(5):
+        a = -2.4 + k * 0.42; fx, fy = px + 34 * math.cos(a), py - 60 + 34 * math.sin(a)
+        s += f'<path d="M {px} {py - 50} Q {(px + fx) / 2:.0f} {py - 70:.0f} {fx:.0f} {fy:.0f}" stroke="#3a6a2a" stroke-width="4" fill="none"/>'
+        s += f'<circle cx="{fx:.0f}" cy="{fy:.0f}" r="10" fill="#d8323a" stroke="#1e1610" stroke-width="2"/><circle cx="{fx:.0f}" cy="{fy:.0f}" r="3.5" fill="#ffd860"/>'
+    # the doorway at the left: dark, the stair's torchlight beyond, a stone frame
+    d0, dt, d1, db = TR_DOOR
+    rr = (d1 - d0) / 2
+    door = f"M {d0} {db} L {d0} {dt + rr} A {rr} {rr} 0 0 1 {d1} {dt + rr} L {d1} {db} Z"
+    s += f'<path d="M {d0 - 30} {db + 10} L {d0 - 30} {dt + rr} A {rr + 30} {rr + 30} 0 0 1 {d1 + 30} {dt + rr} L {d1 + 30} {db + 10} Z" fill="{P["hi"]}" stroke="#1e1610" stroke-width="4"/>'
+    s += f'<path d="{door}" fill="#120c08" stroke="#1e1610" stroke-width="4"/>'
+    s += (f'<clipPath id="tdc"><path d="{door}"/></clipPath><g clip-path="url(#tdc)">'
+          f'<ellipse cx="{d1 - 30}" cy="{dt + 260}" rx="140" ry="260" fill="#ff9a40" opacity="0.22" filter="url(#b20)"/>'
+          + "".join(f'<path d="M {d0 + 20 + k * 30} {db - 20 - k * 70} L {d1} {db - 20 - k * 70}" stroke="#5a3a24" stroke-width="10" opacity="0.6"/>' for k in range(5)) +
+          '</g>')
+    # her bed against the wall: a low wooden frame, a red and gold striped mattress, cushions, a folded quilt
+    bx0, bx1, bt = TR_BED
+    s += (f'<path d="M {bx0 - 10} {bt + 30} L {bx1 + 10} {bt + 30} L {bx1 + 10} {bt + 90} L {bx0 - 10} {bt + 90} Z" fill="#6a4426" stroke="#1e1610" stroke-width="4"/>'
+          f'<path d="M {bx0} {bt} L {bx1} {bt} L {bx1 + 6} {bt + 34} L {bx0 - 6} {bt + 34} Z" fill="#a8282a" stroke="#1e1610" stroke-width="4"/>'
+          + "".join(f'<path d="M {x} {bt + 2} L {x - 6} {bt + 32}" stroke="#e8b84e" stroke-width="6"/>' for x in range(bx0 + 20, bx1, 34)))
+    for k, (cx_, col) in enumerate(((bx0 + 60, "#2a4a8a"), (bx0 + 170, "#c8962a"), (bx0 + 270, "#a8282a"))):
+        s += (f'<path d="M {cx_ - 56} {bt + 4} C {cx_ - 66} {bt - 50}, {cx_ - 40} {bt - 86}, {cx_} {bt - 84} C {cx_ + 40} {bt - 86}, {cx_ + 66} {bt - 50}, {cx_ + 56} {bt + 4} Z" '
+              f'fill="{col}" stroke="#1e1610" stroke-width="4"/>'
+              f'<path d="M {cx_ - 30} {bt - 50} C {cx_ - 10} {bt - 62}, {cx_ + 14} {bt - 62}, {cx_ + 30} {bt - 50}" stroke="#f0d890" stroke-width="5" fill="none" opacity="0.7"/>')
+    s += (f'<path d="M {bx1 - 140} {bt - 36} L {bx1 - 10} {bt - 40} C {bx1 + 6} {bt - 26}, {bx1 + 6} {bt - 6}, {bx1 - 6} {bt + 6} L {bx1 - 140} {bt + 8} Z" fill="#5a6a8a" stroke="#1e1610" stroke-width="3"/>'
+          + "".join(f'<path d="M {bx1 - 138} {bt - 26 + 10 * k} L {bx1 - 6} {bt - 30 + 10 * k}" stroke="#d8c8a0" stroke-width="3" opacity="0.6"/>' for k in range(4)))
+    # a niche with a clay lamp, a little brass mirror on a nail, a shelf with a comb box
+    nx_, ny_ = 470, 820
+    s += (f'<path d="M {nx_ - 60} {ny_ + 70} L {nx_ - 60} {ny_ - 20} C {nx_ - 60} {ny_ - 80}, {nx_ + 60} {ny_ - 80}, {nx_ + 60} {ny_ - 20} L {nx_ + 60} {ny_ + 70} Z" fill="{P["dk"]}" stroke="#1e1610" stroke-width="4"/>'
+          f'<path d="M {nx_ - 30} {ny_ + 70} C {nx_ - 30} {ny_ + 44}, {nx_ + 30} {ny_ + 44}, {nx_ + 34} {ny_ + 58} L {nx_ + 50} {ny_ + 52} L {nx_ + 30} {ny_ + 70} Z" fill="#a8643a" stroke="#1e1610" stroke-width="3"/>')
+    if P["lamp"]:
+        s += (f'<path d="M {nx_ + 44} {ny_ + 46} C {nx_ + 36} {ny_ + 30}, {nx_ + 44} {ny_ + 18}, {nx_ + 48} {ny_ + 8} C {nx_ + 54} {ny_ + 20}, {nx_ + 58} {ny_ + 32}, {nx_ + 50} {ny_ + 46} Z" fill="#ffd060"/>'
+              f'<circle cx="{nx_ + 48}" cy="{ny_ + 30}" r="140" fill="#ffb050" opacity="0.3" filter="url(#b40)"/>')
+    mx_, my_ = 610, 760
+    s += (f'<circle cx="{mx_}" cy="{my_ - 70}" r="5" fill="#2a1a10"/><path d="M {mx_} {my_ - 70} L {mx_ - 22} {my_ - 40} M {mx_} {my_ - 70} L {mx_ + 22} {my_ - 40}" stroke="#6a5030" stroke-width="3"/>'
+          f'<circle cx="{mx_}" cy="{my_}" r="44" fill="#c8a050" stroke="#1e1610" stroke-width="4"/><circle cx="{mx_}" cy="{my_}" r="32" fill="#e8e4d8"/>'
+          f'<path d="M {mx_ - 18} {my_ - 12} L {mx_ + 6} {my_ - 22}" stroke="#ffffff" stroke-width="5" opacity="0.8"/>')
+    # the floor: big stone flags, a round kilim, a water jug and a cup, a little chest under the window
+    fl = "M -40 1290 " + " ".join(f"L {x} {_round_y(x, 1290, 880, 0.24):.0f}" for x in range(0, 1121, 60)) + " L 1120 1940 L -40 1940 Z"
+    s += f'<path d="{fl}" fill="url(#twf)" stroke="#1e1610" stroke-width="4"/>'
+    for k in range(6):
+        y = 1300 + k * 110 + k * k * 14
+        s += f'<path d="M -40 {y} C 300 {y - 30 + 6 * k}, 780 {y - 30 + 6 * k}, 1120 {y}" stroke="#2a1e14" stroke-width="3" opacity="0.5" fill="none"/>'
+    for k in range(18):
+        x = r.uniform(0, 1080); y = r.uniform(1260, 1900)
+        s += f'<path d="M {x:.0f} {y:.0f} l {r.uniform(-20, 20):.0f} {r.uniform(60, 120):.0f}" stroke="#2a1e14" stroke-width="3" opacity="0.4"/>'
+    s += (f'<ellipse cx="540" cy="1560" rx="470" ry="170" fill="#7a1a1e" stroke="#1e1610" stroke-width="5"/>'
+          f'<ellipse cx="540" cy="1560" rx="420" ry="140" fill="none" stroke="#e8c070" stroke-width="10"/>'
+          f'<ellipse cx="540" cy="1560" rx="360" ry="112" fill="#1e3a6a" opacity="0.9"/>'
+          f'<path d="M 360 1560 L 540 1490 L 720 1560 L 540 1630 Z" fill="#c8962a" stroke="#1e1610" stroke-width="3"/>'
+          f'<path d="M 450 1560 L 540 1526 L 630 1560 L 540 1594 Z" fill="#7a1a1e"/>'
+          + "".join(f'<path d="M {540 + 470 * math.cos(a):.0f} {1560 + 170 * math.sin(a):.0f} l {14 * math.cos(a):.0f} {10 * math.sin(a):.0f}" stroke="#e8d8b0" stroke-width="4"/>'
+                    for a in [k * 0.2 for k in range(32)]))
+    s += (f'<path d="M 690 1250 C 660 1180, 680 1130, 700 1110 L 696 1090 L 736 1090 L 732 1110 C 752 1130, 772 1180, 742 1250 Z" fill="#b8683a" stroke="#1e1610" stroke-width="4"/>'
+          f'<path d="M 702 1150 C 712 1180, 714 1210, 708 1238" stroke="#e8a070" stroke-width="5" fill="none" opacity="0.6"/>'
+          f'<path d="M 760 1250 L 764 1222 L 796 1222 L 800 1250 Z" fill="#a85a30" stroke="#1e1610" stroke-width="3"/>')
+    s += (f'<path d="M 830 1290 L 830 1196 L 1010 1196 L 1010 1290 Z" fill="#6a4426" stroke="#1e1610" stroke-width="4"/>'
+          f'<path d="M 822 1196 C 830 1160, 1010 1160, 1018 1196 Z" fill="#7a5030" stroke="#1e1610" stroke-width="4"/>'
+          f'<path d="M 830 1236 L 1010 1236" stroke="#c8a040" stroke-width="7"/><circle cx="920" cy="1214" r="9" fill="#c8a040" stroke="#1e1610" stroke-width="2"/>')
+    # light: the window's beam onto the floor, a warm patch where it lands
+    bcol, bop = P["beam"]
+    s += (f'<path d="M {x0 + 10} {y0 + 140} L {x1 - 10} {y0 + 120} L 640 1560 L 250 1470 Z" fill="{bcol}" opacity="{bop}" filter="url(#b20)"/>'
+          f'<ellipse cx="450" cy="1520" rx="230" ry="70" fill="{bcol}" opacity="{bop * 0.9:.2f}" filter="url(#b20)"/>')
+    if P["tint"]:
+        s += f'<rect width="{W}" height="{H}" fill="{P["tint"][0]}" opacity="{P["tint"][1]}"/>'
+    return svg_render(s)
+
+
+ROOTS_HOLE = (452, 952)              # tree_roots(): where the box is buried among the roots (the hole's centre: the scenes dig it)
+ROOTS_STAND = (300, 1000)            # where Hasan stands to dig (feet), scale ~0.36
+ROOTS_TOWER = (176, 626)             # the lit tower window on the far spire
+ROOTS_MOON = (402, 404)
+ROOTS = {"night": dict(sky=[(0, "#050a1c", 1), (0.32, "#0e1a3c", 1), (0.47, "#22325c", 1)], far="#141c34", far2="#0e1428", rock=("#1c1a2a", "#100e1a"),
+                       ground=("#1c2a22", "#0c140e"), bark=("#3e3e48", "#1e1e26", "#646676"), leaf=("#0c1812", "#13241a", "#1e3424", "#3a5a6a"),
+                       moss="#2a3e2e", moon=1.0, mist="#4a5a7a"),
+         "dawn": dict(sky=[(0, "#1c2450", 1), (0.32, "#5a4a7a", 1), (0.47, "#d88a7a", 1)], far="#3a3456", far2="#2a2844", rock=("#3a3046", "#241e30"),
+                      ground=("#2c3a2a", "#162016"), bark=("#7a6c60", "#4a3e36", "#a89a88"), leaf=("#1a2a1c", "#22361e", "#34502c", "#e8a080"),
+                      moss="#3e5a34", moon=0.3, mist="#b89aa8")}
+
+
+def _root(a, b, c, d, w, bark):
+    """a tapering root from (a) (w wide, at the trunk) to (d) (a thin end), along the cubic bezier a-b-c-d, with a moonlit upper edge"""
+    L, R, top = [], [], []
+    n = 16
+    for k in range(n + 1):
+        u = k / n
+        x = (1 - u) ** 3 * a[0] + 3 * (1 - u) ** 2 * u * b[0] + 3 * (1 - u) * u * u * c[0] + u ** 3 * d[0]
+        y = (1 - u) ** 3 * a[1] + 3 * (1 - u) ** 2 * u * b[1] + 3 * (1 - u) * u * u * c[1] + u ** 3 * d[1]
+        dx = 3 * (1 - u) ** 2 * (b[0] - a[0]) + 6 * (1 - u) * u * (c[0] - b[0]) + 3 * u * u * (d[0] - c[0])
+        dy = 3 * (1 - u) ** 2 * (b[1] - a[1]) + 6 * (1 - u) * u * (c[1] - b[1]) + 3 * u * u * (d[1] - c[1])
+        ln = math.hypot(dx, dy) or 1
+        nx, ny = -dy / ln, dx / ln
+        if ny > 0:
+            nx, ny = -nx, -ny
+        hw = (w * 0.5) * (1 - 0.82 * u ** 0.9) + 2 * math.sin(u * 19)
+        L.append((x + nx * hw, y + ny * hw)); R.append((x - nx * hw, y - ny * hw)); top.append((x + nx * hw * 0.55, y + ny * hw * 0.55))
+    d_ = "M " + " L ".join(f"{x:.0f} {y:.0f}" for x, y in L + R[::-1]) + " Z"
+    return (f'<path d="{d_}" fill="{bark[1]}" stroke="#0a0a0c" stroke-width="5" stroke-linejoin="round"/>'
+            f'<path d="M ' + " L ".join(f"{x:.0f} {y:.0f}" for x, y in top[:-3]) + f'" stroke="{bark[2]}" stroke-width="{max(3, w * 0.18):.0f}" fill="none" '
+            f'stroke-linecap="round" opacity="0.55"/>'
+            f'<path d="M ' + " L ".join(f"{x:.0f} {y:.0f}" for x, y in R[1:-3]) + f'" stroke="#0a0a0c" stroke-width="{max(2, w * 0.1):.0f}" fill="none" opacity="0.5"/>')
+
+
+def tree_roots(pal="night"):
+    """the great plane tree by the div's castle, close, at night: its huge pale trunk at the right (x ~620-940), its limbs and canopy across the
+    top, thick roots spreading over a mossy mound, the hollow among them where the box is buried `ROOTS_HOLE` (the scenes dig it), the div's
+    mountain far away at the left with the tower's lit window `ROOTS_TOWER`, the moon `ROOTS_MOON`; Hasan digs standing at `ROOTS_STAND`
+    (feet y ~1000, scale ~0.36), everything at work stays above the subtitles; pal night / dawn"""
+    P = ROOTS[pal]
+    r = random.Random(3701)
+    s = ("<defs>" + FILTERS + lg("trs", P["sky"]) + lg("trg", [(0, P["ground"][0], 1), (1, P["ground"][1], 1)]) +
+         lg("trb", [(0, P["bark"][1], 1), (0.35, P["bark"][0], 1), (0.62, P["bark"][2], 1), (1, P["bark"][1], 1)], vertical=False) + "</defs>")
+    s += f'<rect width="{W}" height="{H}" fill="url(#trs)"/>' + stars(3702, 90, 860)
+    mx, my = ROOTS_MOON
+    s += (f'<circle cx="{mx}" cy="{my}" r="230" fill="#c8d8ff" opacity="{0.16 * P["moon"]:.2f}" filter="url(#b40)"/>'
+          f'<circle cx="{mx}" cy="{my}" r="58" fill="#f6f0dc" opacity="{P["moon"]:.2f}"/>'
+          f'<circle cx="{mx - 16}" cy="{my - 12}" r="11" fill="#e0d6c0" opacity="{0.6 * P["moon"]:.2f}"/><circle cx="{mx + 18}" cy="{my + 14}" r="8" fill="#e0d6c0" opacity="{0.5 * P["moon"]:.2f}"/>')
+    # far away: ranges, the div's mountain with its spire and the little lit tower at the left, a forest of pines, mist
+    s += f'<path d="{ridge(W, 880, 160, 3703, rough=0.5)}" fill="{P["far"]}"/>'
+    tx, ty = ROOTS_TOWER
+    s += (f'<path d="M -40 900 L -40 760 C 20 740, 70 720, 120 700 L 150 640 L 162 560 L 190 556 L 204 640 L 240 700 C 300 720, 360 760, 420 800 '
+          f'C 470 830, 520 860, 560 900 Z" fill="{P["rock"][0]}"/>'
+          f'<path d="M {tx - 16} 650 L {tx - 14} 590 L {tx + 14} 590 L {tx + 16} 650 Z" fill="{P["rock"][1]}"/>'
+          f'<path d="M {tx - 20} 592 L {tx} 566 L {tx + 20} 592 Z" fill="{P["rock"][1]}"/>'
+          f'<circle cx="{tx}" cy="{ty - 8}" r="26" fill="#ffc060" opacity="0.35" filter="url(#b12)"/>'
+          f'<rect x="{tx - 5}" y="{ty - 18}" width="10" height="16" rx="4" fill="#ffd27a"/>')
+    s += f'<path d="{ridge(W, 930, 50, 3704, rough=0.6)}" fill="{P["far2"]}"/>'
+    for k in range(40):
+        x = r.uniform(-20, 1100); y = r.uniform(880, 940); h = r.uniform(50, 110)
+        s += pine(x, y, h, P["far2"], P["far"], P["far"])
+    s += f'<rect x="0" y="860" width="{W}" height="110" fill="{P["mist"]}" opacity="0.22" filter="url(#b20)"/>'
+    # the mound and the ground down to the bottom
+    s += f'<path d="M -40 980 C 160 940, 360 920, 560 930 C 760 940, 960 960, 1120 990 L 1120 1940 L -40 1940 Z" fill="url(#trg)" stroke="#060806" stroke-width="4"/>'
+    s += f'<path d="M -40 980 C 160 940, 360 920, 560 930 C 760 940, 960 960, 1120 990" stroke="{P["moss"]}" stroke-width="10" fill="none" opacity="0.6"/>'
+    for k in range(70):                                                       # grass and moss on the mound
+        x = r.uniform(-20, 1100); y = r.uniform(950, 1900); h = 10 + (y - 900) * 0.04
+        s += f'<path d="M {x:.0f} {y:.0f} l {r.uniform(-6, 6):.0f} {-h:.0f} M {x + 6:.0f} {y:.0f} l {r.uniform(-2, 10):.0f} {-h * 0.8:.0f}" stroke="{P["moss"]}" stroke-width="3" opacity="0.7"/>'
+    # the trunk: huge, pale, patchy plane bark, rising out of the frame at the top right; the great limbs and the canopy
+    trunk = ("M 600 1010 C 640 960, 660 880, 650 760 C 640 600, 620 420, 640 240 C 650 120, 640 40, 630 -40 L 1000 -40 C 990 80, 1000 220, 980 380 "
+             "C 960 560, 940 760, 960 900 C 970 960, 1000 1000, 1060 1030 Z")
+    s += f'<path d="{trunk}" fill="url(#trb)" stroke="#0a0a0c" stroke-width="6"/>'
+    for k in range(26):                                                       # the plane's patchy bark
+        px = r.uniform(670, 950); py = r.uniform(60, 960)
+        s += f'<ellipse cx="{px:.0f}" cy="{py:.0f}" rx="{r.uniform(14, 40):.0f}" ry="{r.uniform(24, 70):.0f}" fill="{r.choice((P["bark"][1], P["bark"][2], "#5a5a50"))}" opacity="0.45"/>'
+    s += f'<path d="M 690 980 C 700 800, 680 500, 700 120" stroke="{P["bark"][2]}" stroke-width="14" fill="none" opacity="0.5"/>'
+    s += (f'<path d="M 660 300 C 560 250, 440 200, 300 120 C 240 90, 180 70, 120 72" stroke="{P["bark"][1]}" stroke-width="50" fill="none" stroke-linecap="round"/>'
+          f'<path d="M 660 300 C 560 250, 440 200, 300 120 C 240 90, 180 70, 120 72" stroke="{P["bark"][0]}" stroke-width="36" fill="none" stroke-linecap="round"/>'
+          f'<path d="M 520 236 C 480 180, 470 120, 490 40" stroke="{P["bark"][0]}" stroke-width="22" fill="none" stroke-linecap="round"/>')
+    for col, n, k in ((P["leaf"][0], 26, 1.0), (P["leaf"][1], 24, 0.85), (P["leaf"][2], 12, 0.6)):
+        for j in range(n):
+            cx = r.uniform(80, 1140); cy = r.uniform(-120, 230) + (0 if cx > 400 else 60)
+            s += f'<circle cx="{cx:.0f}" cy="{cy:.0f}" r="{r.uniform(70, 130) * k:.0f}" fill="{col}"/>'
+    for j in range(18):                                                       # moonlit leaf edges
+        cx = r.uniform(120, 760); cy = r.uniform(150, 300) + (0 if cx > 400 else 40)
+        s += f'<path d="M {cx - 40:.0f} {cy:.0f} C {cx - 20:.0f} {cy - 24:.0f}, {cx + 20:.0f} {cy - 24:.0f}, {cx + 40:.0f} {cy:.0f}" stroke="{P["leaf"][3]}" stroke-width="5" fill="none" opacity="0.5"/>'
+    # the roots: thick and gnarled, spreading over the mound, framing the hollow where the box is buried
+    hx, hy = ROOTS_HOLE
+    roots = [((640, 990), (560, 960), (500, 930), (300, 926), 46), ((660, 1010), (580, 1010), (520, 1000), (360, 1000), 40),
+             ((700, 1020), (660, 1100), (580, 1180), (420, 1240), 52), ((900, 1000), (960, 1060), (1040, 1100), (1120, 1120), 44),
+             ((760, 1030), (760, 1160), (740, 1300), (700, 1440), 58), ((620, 960), (520, 900), (420, 900), (230, 940), 30)]
+    for (a, b, c_, d_, w) in roots:
+        s += _root(a, b, c_, d_, w, P["bark"])
+    s += f'<ellipse cx="{hx}" cy="{hy + 6}" rx="96" ry="22" fill="#0a0c08" opacity="0.45" filter="url(#b6)"/>'
+    for k in range(16):                                                       # dead leaves and twigs in the hollow
+        x = hx + r.uniform(-90, 90); y = hy + r.uniform(-10, 18)
+        s += f'<ellipse cx="{x:.0f}" cy="{y:.0f}" rx="{r.uniform(6, 12):.0f}" ry="{r.uniform(3, 5):.0f}" fill="{r.choice(("#4a3a24", "#3a2e1e", "#5a4a2e"))}" transform="rotate({r.uniform(-30, 30):.0f},{x:.0f},{y:.0f})"/>'
+    # the near ground: ferns, stones, mushrooms at the roots
+    for k in range(10):
+        x = r.choice((r.uniform(-20, 300), r.uniform(560, 1100))); y = r.uniform(1250, 1900); h = 60 + (y - 1200) * 0.25
+        for j in range(7):
+            a = math.radians(-160 + j * 23)
+            s += (f'<path d="M {x:.0f} {y:.0f} Q {x + math.cos(a) * h * 0.6:.0f} {y + math.sin(a) * h * 0.9 - 20:.0f} {x + math.cos(a) * h:.0f} {y + math.sin(a) * h * 0.6:.0f}" '
+                  f'stroke="{P["leaf"][1 + j % 2]}" stroke-width="{4 + h / 40:.1f}" fill="none" stroke-linecap="round"/>')
+    for x, y, rr_ in ((150, 1180, 40), (960, 1260, 52), (320, 1460, 60)):
+        s += boulder(x, y, rr_, seed=int(x), col="#3a3e44", dark="#22242a", lit="#6a7080")
+    for x, y in ((570, 1060), (600, 1074), (880, 1080)):
+        s += (f'<rect x="{x - 4}" y="{y - 26}" width="8" height="26" fill="#d8ccb0"/>'
+              f'<path d="M {x - 20} {y - 22} C {x - 18} {y - 44}, {x + 18} {y - 44}, {x + 20} {y - 22} Z" fill="#c8a870" stroke="#0a0a0c" stroke-width="2"/>')
+    # moonlight from the upper left, a dark vignette low down
+    s += f'<path d="M {mx - 40} {my} L {mx + 60} {my} L {hx + 260} 1100 L {hx - 260} 1100 Z" fill="#a8c0f0" opacity="{0.07 * P["moon"]:.2f}" filter="url(#b20)"/>'
+    s += f'<rect x="0" y="1300" width="{W}" height="640" fill="#000" opacity="0.25"/>'
+    return svg_render(s)
