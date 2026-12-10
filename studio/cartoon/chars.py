@@ -816,10 +816,41 @@ def head(c, S, p, t):
         o += braids(c, S, p, t)
     if S["hair"] == "braids40":
         o += braids_front(c, S, p, t)
+    if S.get("moon"):     # Mah Pishani: a silver crescent moon on the forehead and a small star on the chin (pose moon 0..1: how bright)
+        o += moon_mark(c, S, p, t)
     if p["glow"] > 0:   # the omen: blood-red glow at the roots of the hair
         g = p["glow"]
         o += (f'<path d="M -104 -236 C -112 -290, -80 -336, 0 -356 C 80 -336, 112 -290, 104 -236" stroke="#ff2a1a" stroke-width="{c.sw(14)}" fill="none" opacity="{0.55*g:.2f}" filter="url(#glowf)"/>'
               + "".join(f'<circle cx="{x}" cy="{y}" r="4" fill="#ff3020" opacity="{0.9*g:.2f}"/>' for x, y in [(-90, -262), (-60, -300), (-20, -322), (20, -326), (60, -306), (92, -266), (-100, -230), (100, -228)]))
+    return o
+
+def moon_mark(c, S, p, t):
+    """Mah Pishani: the crescent moon shining on the forehead (head coords; tilted, horns up to the right) and a small star on the chin.
+    pose moon 0..1 sets how strongly they shine (0: not there yet); spec star=False leaves the star out."""
+    k = p.get("moon", 1.0)
+    if k <= 0:
+        return ""
+    fx = 12 * p["turn"]
+    cx, cy = fx, -240
+    R, r2, d = 20.0, 18.0, 9.0
+    x = (R * R - r2 * r2 + d * d) / (2 * d); y = math.sqrt(max(1.0, R * R - x * x))
+    cres = (f"M {fmt(x)} {fmt(-y)} A {fmt(R)} {fmt(R)} 0 1 0 {fmt(x)} {fmt(y)} A {fmt(r2)} {fmt(r2)} 0 0 1 {fmt(x)} {fmt(-y)} Z")
+    tw = 0.85 + 0.15 * math.sin(t * 2.3) * math.sin(t * 1.7 + 0.6)
+    o = (f'<circle cx="{fmt(cx)}" cy="{fmt(cy)}" r="58" fill="#dfeeff" opacity="{0.22 * k * tw:.2f}" filter="url(#glowf)"/>'
+         f'<circle cx="{fmt(cx)}" cy="{fmt(cy)}" r="34" fill="#f4f9ff" opacity="{0.42 * k * tw:.2f}" filter="url(#glowf)"/>'
+         f'<g transform="translate({fmt(cx)},{fmt(cy)}) rotate(-35)" opacity="{min(1.0, 0.25 + 0.75 * k):.2f}">'
+         f'<path d="{cres}" fill="#f6faff" stroke="#8ea6c4" stroke-width="{c.sw(1.6)}"/>'
+         f'<path d="M {fmt(-R + 5)} -6 C {fmt(-R + 4)} 2, {fmt(-R + 6)} 8, {fmt(-R + 9)} 12" stroke="#ffffff" stroke-width="{c.sw(2.4)}" fill="none" opacity="0.9"/>'
+         f'</g>')
+    if S.get("star", True):
+        sx, sy = 4 * p["turn"] + 2, -80
+        pts = []
+        for i in range(10):
+            a = -math.pi / 2 + i * math.pi / 5
+            rr = 10 if i % 2 == 0 else 4.2
+            pts.append((sx + rr * math.cos(a), sy + rr * math.sin(a)))
+        o += (f'<circle cx="{fmt(sx)}" cy="{fmt(sy)}" r="16" fill="#fff6d0" opacity="{0.35 * k * tw:.2f}" filter="url(#glowf)"/>'
+              f'<path d="M {P(pts)} Z" fill="#fff8dc" stroke="#b8a46a" stroke-width="{c.sw(1.2)}" opacity="{min(1.0, 0.25 + 0.75 * k):.2f}"/>')
     return o
 
 # ============================================================== body
@@ -1449,6 +1480,16 @@ def arm(c, S, p, t, side, preset, bs):
     e, h = arm_pts(sh, a1, a2, 300, 270, side)
     sleeve = S["col"] if S["garment"] != "dress" else S["col"]
     out = limb(c, sh, e, 46 * S["build"], 40 * S["build"], sleeve) + limb(c, e, h, 40 * S["build"], 32, sleeve)
+    if S.get("bangles"):       # Mah Pishani: Molla Baji's gold bangles, three on each wrist above the cuff
+        fx_, fy_ = h[0] - e[0], h[1] - e[1]; L_ = math.hypot(fx_, fy_) or 1
+        nx_, ny_ = -fy_ / L_, fx_ / L_
+        for u_ in (0.60, 0.70, 0.80):
+            bx_, by_ = e[0] + fx_ * u_, e[1] + fy_ * u_
+            w_ = 40 * S["build"] + (32 - 40 * S["build"]) * u_ + 4
+            seg_ = f'M {fmt(bx_ - nx_ * w_)} {fmt(by_ - ny_ * w_)} L {fmt(bx_ + nx_ * w_)} {fmt(by_ + ny_ * w_)}'
+            out += (f'<path d="{seg_}" stroke="{OUT}" stroke-width="{c.sw(13)}" stroke-linecap="round"/>'
+                    f'<path d="{seg_}" stroke="{S["bangles"]}" stroke-width="{c.sw(8.5)}" stroke-linecap="round"/>'
+                    f'<path d="{seg_}" stroke="#fff4c0" stroke-width="{c.sw(2.5)}" stroke-linecap="round" opacity="0.7" transform="translate({fmt(-nx_ * 1.5)},{fmt(-ny_ * 1.5)})"/>')
     cuff = f'<circle cx="{fmt(h[0])}" cy="{fmt(h[1])}" r="34" fill="{S.get("cuff","#d8a64a")}" stroke="{OUT}" stroke-width="{c.sw(2)}"/>'
     fa = a1 - a2
     hx, hy = h[0] + side * math.sin(math.radians(fa)) * 26, h[1] + math.cos(math.radians(fa)) * 26

@@ -1,3 +1,51 @@
 # Looks of this series' characters, made with chars.spec() (see babak/cast.py for examples). Keep a look fixed once
 # a part with it is published.
 from chars import spec
+
+# the girl (12, parts 1-2): a child rig (kind "boy") with a woman's lashes, two dark braids over the chest from under a cream scarf with a
+# blue edge, a blue dress (patched from part 2, when she becomes the stepmother's servant), kind dark eyes
+GIRL = spec(kind="boy", skin="light", hair="none", hair_col="#140c08", hair_hi="#4a3426", beard=None, head="scarf", scarf_col="#f4eee2",
+            scarf_edge="#3a6ab8", braids=True, braid_tie="#3a6ab8", lashes=True, garment="dress", col="#3a6ab8", col2="#244a86",
+            pattern="plain", hs=1.08, bs=0.64, belt=None, cuff="#f4eee2", trim="#f4eee2", boots="#5a3a22", iris="#3a2414")
+GIRL_PATCHED = dict(GIRL, patches=True, patch="#8aa6d0", patch2="#b88a5a", col="#3a62a8", col2="#22427a")
+# the girl at 16 (the hook of part 1; parts 3-5): the same colours on a young woman, the patched dress, the silver crescent moon on her
+# forehead and the small star on her chin (spec moon=True; pose moon 0..1 sets their light)
+GIRL_MOON = spec(kind="woman", skin="light", hair="none", hair_col="#140c08", hair_hi="#4a3426", beard=None, head="scarf", scarf_col="#f4eee2",
+                 scarf_edge="#3a6ab8", braids=True, braid_tie="#3a6ab8", garment="dress", col="#3a62a8", col2="#22427a", pattern="plain",
+                 patches=True, patch="#8aa6d0", patch2="#b88a5a", hs=0.95, bs=0.92, build=0.9, belt=None, cuff="#f4eee2", trim="#f4eee2",
+                 boots="#5a3a22", iris="#3a2414", moon=True, star=True)
+
+# her mother (part 1): gentle, a sage-green scarf, a warm brown dress, amber eyes (the yellow cow has the same eyes)
+MOTHER = spec(kind="woman", skin="light", hair="none", beard=None, head="scarf", scarf_col="#5e7a4e", scarf_edge="#ead9a6", garment="dress",
+              col="#8a5a36", col2="#5e3c22", pattern="plain", hs=0.95, bs=0.95, belt=None, sash="#c8a050", cuff="#ead9a6", trim="#ead9a6",
+              boots="#3a2416", iris="#b0701e")
+MOTHER_EYES = "#b0701e"
+
+# her father: a quiet weaver, a short beard, a felt cap, a faded blue-grey robe
+FATHER = spec(kind="man", skin="tan", hair="short", hair_col="#2a1a10", beard="short", beard_col="#2a1a10", head="cap", head_col="#7a6a54",
+              garment="robe", col="#5a6a7a", col2="#3a4652", pattern="plain", belt="#3a2a1a", buckle=False, sash=None, cuff="#9aa4ae",
+              trim="#9aa4ae", trousers="#3a3430", boots="#2a1a10", iris="#3a2a1a", build=0.98)
+
+# Molla Baji, the girls' teacher (then the stepmother): a sweet smile and sharp green eyes, a purple scarf with a gold edge, a rich plum
+# dress, gold sash and trim, three gold bangles on each wrist (spec bangles)
+MOLLA_BAJI = spec(kind="woman", skin="light", hair="none", beard=None, head="scarf", scarf_col="#5a2a72", scarf_edge="#e0b84a", garment="dress",
+                  col="#7a2e5a", col2="#4e1a3a", pattern="brocade", hs=0.95, bs=0.95, build=1.05, belt=None, sash="#e0b84a", cuff="#e0b84a",
+                  trim="#e0b84a", boots="#3a1a2a", iris="#4f8a2a", bangles="#e8c050", brow_k=0.85)
+# the wedding (part 1): a white scarf with a gold edge and a diadem over the same dress
+MOLLA_BAJI_BRIDE = dict(MOLLA_BAJI, scarf_col="#f8f4ec", scarf_edge="#e0b84a", diadem=True)
+
+# her daughter, the stepsister: a spoiled child, a pink scarf with silver coins on its edge, an orange brocade dress, her mother's green eyes
+STEPSISTER = spec(kind="boy", skin="light", hair="none", hair_col="#2a1a10", beard=None, head="scarf", scarf_col="#e05a8a", scarf_edge="#f6d44a",
+                  coins=True, lashes=True, garment="dress", col="#e8862a", col2="#b0601a", pattern="brocade", hs=1.1, bs=0.62, belt=None,
+                  cuff="#f6d44a", trim="#f6d44a", boots="#8a2a2a", iris="#4f8a2a")
+
+# girls at the maktab
+CLASSMATE_A = spec(kind="boy", skin="tan", hair="none", beard=None, head="scarf", scarf_col="#3a7a5a", scarf_edge="#f0d890", garment="dress",
+                   col="#c8683a", col2="#94461e", pattern="plain", lashes=True, hs=1.08, bs=0.62, belt=None, cuff="#f0d890", trim="#f0d890",
+                   iris="#2a170c")
+CLASSMATE_B = spec(kind="boy", skin="olive", hair="none", beard=None, head="scarf", scarf_col="#2a3a7a", scarf_edge="#e8c8d8", garment="dress",
+                   col="#8a3a5a", col2="#5e223a", pattern="plain", lashes=True, hs=1.08, bs=0.6, belt=None, cuff="#e8c8d8", trim="#e8c8d8",
+                   iris="#2a170c")
+CLASSMATE_C = spec(kind="boy", skin="light", hair="none", beard=None, head="scarf", scarf_col="#e8dcc0", scarf_edge="#7a5aa0", garment="dress",
+                   col="#4a7a6a", col2="#2e5446", pattern="plain", lashes=True, hs=1.08, bs=0.61, belt=None, cuff="#e8dcc0", trim="#e8dcc0",
+                   iris="#2a170c")
