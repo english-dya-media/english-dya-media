@@ -150,6 +150,45 @@ LINES = [
  ("p3s5d",3,5,"HASAN","The glass of life…","شیشه‌ی عمر…","The glass of life..."),
  # s6 the turn: the div is back early
  ("p3s6a",3,6,"HASAN_W","Oh no… he's back early!","وای نه… زود برگشته!","Oh no... he's back early!"),
+ # ---------------------------------------------------------------- part 4 · The Glass of Life
+ # s1 hook: the div on his knees, Hasan on a big stone holding the glass up high (the line comes back in s4)
+ ("p4s1a",4,1,"DIV","Please, little brother… give it back!","خواهش می‌کنم، برادرِ کوچولو… پسش بده!","Please, little brother. Give it back!"),
+ # s3 the chase round the plane tree
+ ("p4s3a",4,3,"HASAN","This? Oh, nothing… just a mosquito trap!","این؟ آه، چیزی نیست… فقط یک تله‌ی پشه است!",
+  "This? Oh, nothing... just a mosquito trap!"),
+ ("p4s3b",4,3,"DIV","GIVE ME MY GLASS!","شیشه‌ام را بده!","Give me my glass!"),
+ ("p4s3c",4,3,"NARRATOR","The div was big and strong… but Hasan was small and quick.","دیو بزرگ و قوی بود… ولی حسن کوچک و فرز بود.",
+  "The deev was big and strong... but Hassan was small and quick."),
+ ("p4s3d",4,3,"HASAN","Stop! One more step… and I'll break it!","ایست! یک قدم دیگر بیایی… می‌شکنمش!","Stop! One more step... and I'll break it!"),
+ # s4 the div begs; the glass breaks; black smoke
+ ("p4s4a",4,4,"DIV","No! Please! I'll give you gold… all my gold!","نه! خواهش می‌کنم! به تو طلا می‌دهم… همه‌ی طلاهایم را!",
+  "No! Please! I'll give you gold... all my gold!"),
+ ("p4s4b",4,4,"HASAN","You stole the king's daughter… and you wanted to squash me!","تو دخترِ پادشاه را دزدیدی… و می‌خواستی مرا له کنی!",
+  "You stole the king's daughter... and you wanted to squash me!"),
+ ("p4s4c",4,4,"DIV","I'm sorry! I'll be good!","ببخشید! بچه‌ی خوبی می‌شوم!","I'm sorry! I'll be good!"),
+ ("p4s4d",4,4,"HASAN","Too late, brother. Goodbye!","دیگر دیر است، برادر. خداحافظ!","Too late, brother. Goodbye!"),
+ ("p4s4e",4,4,"NARRATOR","The glass broke… and the div turned into black smoke… and the wind blew it away.",
+  "شیشه شکست… و دیو دودی سیاه شد… و باد آن را با خودش برد.",
+  "The glass broke... and the deev turned into black smoke... and the wind blew it away."),
+ # s5 dawn; the gold; home to Mother
+ ("p4s5a",4,5,"CHEHEL_GIS","Hasan! You did it!","حسن! تو موفق شدی!","Hassan! You did it!"),
+ ("p4s5b",4,5,"HASAN","No… WE did it!","نه… ما موفق شدیم!","No... we did it!"),
+ ("p4s5c",4,5,"NARRATOR","They loaded a donkey with the div's gold… and went home.","آن‌ها طلاهای دیو را بار الاغی کردند… و به خانه برگشتند.",
+  "They loaded a donkey with the deev's gold... and went home."),
+ ("p4s5d",4,5,"MOTHER","Hasan?! Is that you?","حسن؟! خودتی؟","Hassan? Is that you?"),
+ ("p4s5e",4,5,"HASAN","Mother, look! I didn't come back with empty hands!","مادر، نگاه کن! دست‌خالی برنگشتم!",None),
+ ("p4s5f",4,5,"MOTHER","Gold?! And… a princess?!","طلا؟! و… یک شاهزاده‌خانم؟!","Gold? And... a princess?"),
+ # s6 the king; the wedding; still by the warm oven
+ ("p4s6a",4,6,"KING","My daughter! You're home!","دخترم! برگشتی!",None),
+ ("p4s6b",4,6,"KING","Brave young man… ask me for anything!","جوانِ شجاع… هر چه می‌خواهی از من بخواه!","Brave young man... ask me for anything!"),
+ ("p4s6c",4,6,"HASAN","Your Majesty… may I marry Chehel Gis?","قربان… اجازه می‌دهید با چهل‌گیس ازدواج کنم؟",
+  "Your Majesty... may I marry Chehell Geese?"),
+ ("p4s6d",4,6,"KING","Ha ha! If she says yes… then YES!","ها ها! اگر او بگوید بله… من هم می‌گویم بله!","Ha ha! If she says yes... then yes!"),
+ ("p4s6e",4,6,"NARRATOR","For seven days and seven nights, they sang and danced.","هفت شبانه‌روز جشن گرفتند و آواز خواندند و رقصیدند.",
+  "For seven days and seven nights, they sang and danced."),
+ ("p4s6f",4,6,"MOTHER","Hasan! The sun is up!","حسن! آفتاب درآمده!","Hassan! The sun is up!"),
+ ("p4s6g",4,6,"HASAN","Five more minutes, Mother…","پنج دقیقه‌ی دیگر، مادر…","Five more minutes, Mother..."),
+ ("p4s6h",4,6,"NARRATOR","Hasan wasn't lazy any more… well, almost!","حسن دیگر تنبل نبود… خب، تقریباً!","Hassan wasn't lazy any more... well, almost!"),
 ]
 # speaker -> (libritts speaker id, length_scale, semitone shift, volume). The narrator is the same in every series.
 # Pick ids that fit each role and differ from the other roles of the same part; "_W" roles are whispers.
@@ -163,10 +202,13 @@ VOICES = {
  "HASAN_W": (270, 1.05, 1, 0.85), "DIV_W": (49, 1.35, -5, 0.95),
  # part 3: Chehel Gis, the king's daughter (590 one semitone up ≈ 227 Hz: a clear, lively young woman's voice with a wide range)
  "CHEHEL_GIS": (590, 1.0, 1, 1.0),
+ # part 4: the king, Chehel Gis's father: round and jolly (720 one semitone down: an older man's warm voice)
+ "KING": (720, 1.05, -1, 1.0),
 }
 # per-line length factors (slower takes)
 SPEED = {"p2s1a": 1.25, "p2s3c": 1.3, "p2s5a": 1.12,
-         "p3s1a": 1.3, "p3s4c": 1.2, "p3s4g": 1.1, "p3s5d": 1.2, "p3s4b": 1.1}
+         "p3s1a": 1.3, "p3s4c": 1.2, "p3s4g": 1.1, "p3s5d": 1.2, "p3s4b": 1.1,
+         "p4s1a": 1.3, "p4s4c": 1.15, "p4s6g": 1.25}
 # per-line ffmpeg filters
 _FOREST = "aecho=0.8:0.7:60:0.22"                       # the div in the forest: a light echo
 _CAVE = "aecho=0.8:0.8:80|160:0.3|0.18"                 # the div in his cave: a bigger one
@@ -176,4 +218,6 @@ FX = {
  "p2s4f": _FOREST, "p2s4h": _FOREST, "p2s5b": _FOREST, "p2s5e": _CAVE, "p2s6c": _CAVE, "p2s7b": _CAVE, "p2s7d": _CAVE,
  # part 3: the div at home (the cave) and under the plane tree at night (the forest)
  "p3s1a": _FOREST, "p3s4c": _CAVE, "p3s4e": _CAVE, "p3s4f": _CAVE, "p3s4g": _CAVE, "p3s4i": _CAVE,
+ # part 4: the div under the plane tree at dawn (the forest)
+ "p4s1a": _FOREST, "p4s3b": _FOREST, "p4s4a": _FOREST, "p4s4c": _FOREST,
 }

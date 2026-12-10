@@ -33,3 +33,12 @@ NEIGHBOUR_W = spec(kind="woman", skin="tan", hair="none", beard=None, head="scar
                    col="#8a3a2a", col2="#5a2418", pattern="plain", hs=0.95, bs=0.95, belt=None, cuff="#d8c8a0", trim="#d8c8a0")
 NEIGHBOUR_M = spec(kind="old", skin="olive", hair="short", hair_col="#bdb6ad", beard="white", head="cap", head_col="#6a5a44", garment="robe",
                    col="#4a5a3a", col2="#2e3a24", pattern="plain", belt="#3a2414", buckle=False, cuff="#7a6a50", trim="#7a6a50")
+
+# part 4: the king, Chehel Gis's father: round and jolly, a white beard, a tall gold crown with rubies, a crimson robe with gold, a blue cloak
+KING = spec(kind="old", skin="light", hair="short", hair_col="#e8e2d8", beard="white", head="crown", crown_h=1.5, jewel="#c4202a", jewel2="#1c4aa8",
+            garment="robe", col="#a8202a", col2="#6a1018", pattern="brocade", cloak="#1e3a7a", cloak2="#12244e", cloak_hi="#e0b850", belt=None,
+            sash="#e0b850", cuff="#f0d48a", trim="#f0d48a", iris="#3a2a1a", build=1.38, hs=1.0, bs=0.98)
+# the wedding: Chehel Gis with a white veil and a gold band over her braids; Hasan in a new blue tunic with a gold sash (still bald)
+CHEHEL_GIS_BRIDE = dict(CHEHEL_GIS, head="scarf", scarf_col="#f8f4ec", scarf_edge="#e8b84e", diadem=True)
+HASAN_GROOM = dict(HASAN, col="#2a5a9a", col2="#1a3a6a", patches=False, sash="#e8b84e", belt=None, cuff="#e8b84e", trim="#e8b84e",
+                   trousers="#2a2a3a", boots="#5a2a1a")
