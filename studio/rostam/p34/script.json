@@ -1,0 +1,271 @@
+{
+ "episode": 17,
+ "part": 34,
+ "title_en": "The Wrestling",
+ "title_fa": "کشتی",
+ "next_label": "NEXT PART",
+ "next_en": "Rostam's Prayer",
+ "next_fa": "نیایش رستم",
+ "handle": "@english_dya",
+ "scenes": [
+  {
+   "id": "S01",
+   "lines": [
+    {
+     "role": "SOHRAB",
+     "en": "Your time has come, old man!",
+     "fa": "زمانت به سر آمده، پیرمرد!",
+     "pause": 0.3
+    },
+    {
+     "role": "ROSTAM",
+     "en": "Wait! Hear me first!",
+     "fa": "صبر کن! اول سخنم را بشنو!",
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "id": "TITLE",
+   "card": "title",
+   "dur": 4.0,
+   "lines": []
+  },
+  {
+   "id": "S02",
+   "lines": [
+    {
+     "role": "NARRATOR",
+     "en": "On the second day, Sohrab asked for peace. Rostam refused.",
+     "fa": "روز دوم، سهراب آشتی خواست. رستم نپذیرفت.",
+     "pause": 0.3
+    },
+    {
+     "role": "NARRATOR",
+     "en": "So father and son, who did not know each other, wrestled on foot.",
+     "fa": "پس پدر و پسر، که یکدیگر را نمی‌شناختند، پیاده کشتی گرفتند.",
+     "pause": 0.3
+    },
+    {
+     "role": "NARRATOR",
+     "en": "They locked together, and blood and sweat poured down their bodies.",
+     "fa": "به هم درآویختند و خون و عرق از تنشان روان شد.",
+     "pause": 0.5
+    }
+   ]
+  },
+  {
+   "id": "S03",
+   "lines": [
+    {
+     "role": "SOHRAB",
+     "en": "You are strong, old man... but not strong enough!",
+     "fa": "تو نیرومندی، پیرمرد... اما نه به اندازه‌ی کافی!",
+     "pause": 0.3
+    },
+    {
+     "role": "ROSTAM",
+     "en": "We will see, boy!",
+     "fa": "خواهیم دید، پسر!",
+     "pause": 0.4
+    },
+    {
+     "role": "NARRATOR",
+     "en": "For a long time, neither could move the other.",
+     "fa": "زمانی دراز، هیچ‌یک نتوانست دیگری را از جا بجنباند.",
+     "pause": 0.4
+    },
+    {
+     "role": "NARRATOR",
+     "verse": [
+      "بزد دست سهراب چون پیل مست",
+      "برآوردش از جای و بنهاد پست"
+     ],
+     "pre": 2.0,
+     "en": "Then, like a raging elephant, Sohrab lifted him up... and threw him down.",
+     "fa": "سهراب چون پیل مست، او را از جا برکند و بر زمین کوبید.",
+     "pause": 0.5
+    }
+   ]
+  },
+  {
+   "id": "S04",
+   "lines": [
+    {
+     "role": "NARRATOR",
+     "en": "Like a lion on its prey, he sat on Rostam's chest.",
+     "fa": "چون شیری بر شکار، بر سینه‌ی رستم نشست.",
+     "pause": 0.3
+    },
+    {
+     "role": "NARRATOR",
+     "en": "Rostam's hands and face were full of dust.",
+     "fa": "چنگ و روی و دهان رستم پر از خاک بود.",
+     "pause": 0.3
+    },
+    {
+     "role": "NARRATOR",
+     "en": "Sohrab drew a shining dagger, to cut off his head.",
+     "fa": "سهراب خنجری آبگون کشید تا سرش را از تن جدا کند.",
+     "pause": 0.5
+    },
+    {
+     "role": "SOHRAB",
+     "en": "Your time has come, old man!",
+     "fa": "زمانت به سر آمده، پیرمرد!",
+     "pause": 0.4
+    }
+   ]
+  },
+  {
+   "id": "S05",
+   "lines": [
+    {
+     "role": "ROSTAM",
+     "en": "Wait! O lion-hunting hero, hear me first.",
+     "fa": "صبر کن! ای پهلوان شیرگیر، اول سخنم را بشنو.",
+     "pause": 0.3
+    },
+    {
+     "role": "ROSTAM",
+     "en": "Our custom is different from yours.",
+     "fa": "آیین ما چیز دیگری است.",
+     "pause": 0.4
+    },
+    {
+     "role": "ROSTAM",
+     "verse": [
+      "نخستین که پشتش نهد بر زمین",
+      "نبرد سرش گرچه باشد به کین"
+     ],
+     "pre": 2.0,
+     "en": "When a wrestler first throws a great man down, he does not cut off his head... even in anger.",
+     "fa": "نخستین بار که پشت هماورد را به زمین می‌رساند، سرش را نمی‌بُرد، هرچند کینه داشته باشد.",
+     "pause": 0.3
+    },
+    {
+     "role": "ROSTAM",
+     "en": "Only if he throws him a second time may he kill him. Then they call him a lion.",
+     "fa": "تنها اگر بار دوم او را بر زمین بزند، می‌تواند بکشدش. آنگاه او را شیر می‌خوانند.",
+     "pause": 0.4
+    },
+    {
+     "role": "NARRATOR",
+     "en": "It was only a trick, to escape from the dragon's claws.",
+     "fa": "این تنها نیرنگی بود تا از چنگ آن اژدها رها شود.",
+     "pause": 0.5
+    }
+   ]
+  },
+  {
+   "id": "S06",
+   "lines": [
+    {
+     "role": "NARRATOR",
+     "en": "Out of courage, out of fate... and out of his noble heart, the young hero believed him.",
+     "fa": "از دلیری، از سرنوشت... و از جوانمردی، پهلوان جوان سخنش را باور کرد.",
+     "pause": 0.5
+    },
+    {
+     "role": "SOHRAB",
+     "en": "Then rise, old man. I will throw you again.",
+     "fa": "پس برخیز، پیرمرد. دوباره بر زمینت می‌زنم.",
+     "pause": 0.4
+    },
+    {
+     "role": "NARRATOR",
+     "en": "He let him go, and walked off to the plain, like a lion passing by a deer.",
+     "fa": "رهایش کرد و به دشت رفت، چون شیری که از کنار آهویی بگذرد.",
+     "pause": 0.3
+    },
+    {
+     "role": "NARRATOR",
+     "en": "He went hunting... and forgot his enemy.",
+     "fa": "به شکار رفت... و هماوردش را از یاد برد.",
+     "pause": 0.5
+    }
+   ]
+  },
+  {
+   "id": "S07",
+   "lines": [
+    {
+     "role": "NARRATOR",
+     "en": "Long after, Hooman came looking for him.",
+     "fa": "دیرزمانی بعد، هومان به جست‌وجوی او آمد.",
+     "pause": 0.3
+    },
+    {
+     "role": "HOOMAN",
+     "en": "Sohrab! What happened? Where is the old warrior?",
+     "fa": "سهراب! چه شد؟ آن جنگجوی پیر کجاست؟",
+     "pause": 0.3
+    },
+    {
+     "role": "SOHRAB",
+     "en": "I threw him down. But he said that in his land, a man must be thrown twice.",
+     "fa": "بر زمینش زدم. اما گفت در سرزمین آنان، مرد را باید دو بار بر زمین زد.",
+     "pause": 0.3
+    },
+    {
+     "role": "SOHRAB",
+     "en": "So I let him go.",
+     "fa": "پس رهایش کردم.",
+     "pause": 0.4
+    },
+    {
+     "role": "HOOMAN",
+     "en": "Alas, young man! Are you tired of life?",
+     "fa": "دریغ، ای جوان! از جان سیر شده‌ای؟",
+     "pause": 0.3
+    },
+    {
+     "role": "HOOMAN",
+     "verse": [
+      "هژبری که آورده بودی بدام",
+      "رها کردی از دام و شد کار خام"
+     ],
+     "pre": 2.0,
+     "en": "You had a lion in your trap... and you set him free!",
+     "fa": "شیری را که به دام آورده بودی، رها کردی و کار خام ماند.",
+     "pause": 0.3
+    },
+    {
+     "role": "HOOMAN",
+     "en": "Now see what this will bring you in the next fight.",
+     "fa": "حال ببین این کار در نبرد بعد چه بر سرت می‌آورد.",
+     "pause": 0.5
+    }
+   ]
+  },
+  {
+   "id": "S08",
+   "lines": [
+    {
+     "role": "NARRATOR",
+     "en": "Sohrab said nothing. Angry and full of sorrow, he rode back to his camp.",
+     "fa": "سهراب چیزی نگفت. خشمگین و اندوهگین به اردوگاهش بازگشت.",
+     "pause": 0.3
+    },
+    {
+     "role": "NARRATOR",
+     "en": "And Rostam, free from the young lion's claws, became like steel again.",
+     "fa": "و رستم، که از چنگ آن شیر جوان رها شده بود، دوباره چون پولاد شد.",
+     "pause": 0.3
+    },
+    {
+     "role": "NARRATOR",
+     "en": "He walked to a running stream...",
+     "fa": "او به سوی آبی روان رفت...",
+     "pause": 1.2
+    }
+   ]
+  },
+  {
+   "id": "END",
+   "card": "end",
+   "dur": 6.0,
+   "lines": []
+  }
+ ]
+}
