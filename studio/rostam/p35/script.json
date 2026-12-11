@@ -1,0 +1,246 @@
+{
+ "episode": 18,
+ "part": 35,
+ "title_en": "Rostam's Prayer",
+ "title_fa": "نیایش رستم",
+ "next_label": "NEXT PART",
+ "next_en": "The Armband",
+ "next_fa": "بازوبند",
+ "handle": "@english_dya",
+ "scenes": [
+  {
+   "id": "S01",
+   "lines": [
+    {
+     "role": "ROSTAM",
+     "en": "O Creator of the world... give me strength today. Give me victory!",
+     "fa": "ای آفریدگار جهان... امروز به من نیرو بده. پیروزی‌ام ده!",
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "id": "TITLE",
+   "card": "title",
+   "dur": 4.0,
+   "lines": []
+  },
+  {
+   "id": "S02",
+   "lines": [
+    {
+     "role": "NARRATOR",
+     "en": "On the second day, father and son wrestled on foot... and neither knew who the other was.",
+     "fa": "روز دوم، پدر و پسر پیاده کشتی گرفتند... و هیچ‌یک نمی‌دانست دیگری کیست.",
+     "pause": 0.3
+    },
+    {
+     "role": "NARRATOR",
+     "en": "Sohrab had thrown Rostam to the ground, and sat on his chest with a dagger.",
+     "fa": "سهراب رستم را بر زمین زده بود و با خنجر بر سینه‌اش نشسته بود.",
+     "pause": 0.3
+    },
+    {
+     "role": "NARRATOR",
+     "en": "But Rostam tricked him... and the young hero let him go.",
+     "fa": "اما رستم با نیرنگی فریبش داد... و پهلوان جوان رهایش کرد.",
+     "pause": 0.5
+    }
+   ]
+  },
+  {
+   "id": "S03",
+   "lines": [
+    {
+     "role": "NARRATOR",
+     "en": "Free again, Rostam walked to a running stream, like a man whose lost soul has come back.",
+     "fa": "رستم، رها از چنگ او، به سوی آب روان رفت، چون کسی که جانِ رفته‌اش بازگشته باشد.",
+     "pause": 0.4
+    },
+    {
+     "role": "NARRATOR",
+     "verse": [
+      "بخورد آب و روی و سر و تن بشست",
+      "به پیش جهان‌آفرین شد نخست"
+     ],
+     "pre": 2.0,
+     "en": "He drank, and washed his face, his head and his body... and then he turned to God.",
+     "fa": "آب نوشید و سر و روی و تن را شست... و آنگاه رو به درگاه جهان‌آفرین آورد.",
+     "pause": 0.5
+    }
+   ]
+  },
+  {
+   "id": "S04",
+   "lines": [
+    {
+     "role": "ROSTAM",
+     "en": "O Creator of the sun and the moon... you have stood by me in every battle.",
+     "fa": "ای آفریننده‌ی خورشید و ماه... در همه‌ی نبردها پشتیبانم بوده‌ای.",
+     "pause": 0.3
+    },
+    {
+     "role": "ROSTAM",
+     "en": "Today I face a young lion... and I am old.",
+     "fa": "امروز با شیری جوان روبه‌رو هستم... و من پیر شده‌ام.",
+     "pause": 0.3
+    },
+    {
+     "role": "ROSTAM",
+     "en": "Give me strength. Give me victory over this young Turk.",
+     "fa": "نیرویم ده. مرا بر این ترک جوان پیروز کن.",
+     "pause": 0.5
+    },
+    {
+     "role": "NARRATOR",
+     "verse": [
+      "همی خواست پیروزی و دستگاه",
+      "نبود آگه از بخشش هور و ماه"
+     ],
+     "pre": 2.0,
+     "en": "He asked for victory and power... not knowing what the sun and the moon had written for him:",
+     "fa": "پیروزی و توان می‌خواست... و نمی‌دانست خورشید و ماه چه سرنوشتی برایش نوشته‌اند:",
+     "pause": 0.3
+    },
+    {
+     "role": "NARRATOR",
+     "en": "that the turning sky would soon take the crown from his head.",
+     "fa": "که سپهر گردان به زودی کلاه سروری را از سرش خواهد ربود.",
+     "pause": 0.5
+    }
+   ]
+  },
+  {
+   "id": "S05",
+   "lines": [
+    {
+     "role": "NARRATOR",
+     "en": "From the stream he rode back to the battlefield, his heart full of worry, his face pale.",
+     "fa": "از کنار آب به میدان نبرد بازگشت؛ دلش پر از اندیشه بود و رویش زرد.",
+     "pause": 0.5
+    }
+   ]
+  },
+  {
+   "id": "S06",
+   "lines": [
+    {
+     "role": "NARRATOR",
+     "en": "And Sohrab came galloping like a raging elephant, a lasso on his arm, a bow in his hand.",
+     "fa": "و سهراب چون پیل مست می‌تاخت؛ کمندی به بازو و کمانی به دست.",
+     "pause": 0.3
+    },
+    {
+     "role": "NARRATOR",
+     "en": "He came roaring, and his horse shook the earth.",
+     "fa": "غرّان می‌آمد و اسبش زمین را به لرزه درمی‌آورد.",
+     "pause": 0.3
+    },
+    {
+     "role": "NARRATOR",
+     "en": "Rostam stared at him in wonder, and measured his strength.",
+     "fa": "رستم در شگفت به او می‌نگریست و نیرویش را می‌سنجید.",
+     "pause": 0.3
+    },
+    {
+     "role": "SOHRAB",
+     "en": "So... the old man who escaped the lion's claws has come back!",
+     "fa": "پس... پیرمردی که از چنگ شیر رست، بازگشته است!",
+     "pause": 0.3
+    },
+    {
+     "role": "ROSTAM",
+     "en": "Get down, boy. Let us finish this.",
+     "fa": "پیاده شو، پسر. بیا کار را تمام کنیم.",
+     "pause": 0.5
+    }
+   ]
+  },
+  {
+   "id": "S07",
+   "lines": [
+    {
+     "role": "NARRATOR",
+     "en": "Once again they tied their horses... and evil fate was turning above their heads.",
+     "fa": "دیگر بار اسبان را سخت بستند... و بخت بدخواه بر سرشان می‌چرخید.",
+     "pause": 0.3
+    },
+    {
+     "role": "NARRATOR",
+     "en": "They took hold of each other's belts, and wrestled.",
+     "fa": "کمربند یکدیگر را گرفتند و کشتی گرفتند.",
+     "pause": 0.5
+    }
+   ]
+  },
+  {
+   "id": "S08",
+   "lines": [
+    {
+     "role": "NARRATOR",
+     "verse": [
+      "هرآنگه که خشم آورد بخت شوم",
+      "کند سنگ خارا به کردار موم"
+     ],
+     "pre": 2.0,
+     "en": "When evil fate grows angry, it turns hard granite into wax.",
+     "fa": "هرگاه بخت شوم خشم گیرد، سنگ خارا را چون موم نرم می‌کند.",
+     "pause": 0.3
+    },
+    {
+     "role": "NARRATOR",
+     "en": "Sohrab was strong... but it was as if the high sky had tied his hands.",
+     "fa": "سهراب نیرومند بود... اما گویی سپهر بلند دستش را بسته بود.",
+     "pause": 0.3
+    },
+    {
+     "role": "SOHRAB",
+     "en": "Your strength... where did it come from, old man?",
+     "fa": "این نیرو... از کجا آمد، پیرمرد؟",
+     "pause": 0.3
+    },
+    {
+     "role": "ROSTAM",
+     "en": "From God, boy.",
+     "fa": "از خدا، پسر.",
+     "pause": 0.5
+    }
+   ]
+  },
+  {
+   "id": "S09",
+   "lines": [
+    {
+     "role": "NARRATOR",
+     "en": "Rostam reached out, and seized the young leopard by the chest and the neck.",
+     "fa": "رستم دست یازید و بر و یال آن پلنگ جنگی را گرفت.",
+     "pause": 0.3
+    },
+    {
+     "role": "NARRATOR",
+     "en": "He bent the young hero's back. His time had come... and his strength was gone.",
+     "fa": "پشت پهلوان جوان را خم کرد. زمانه‌اش فرا رسیده بود... و توانش رفته بود.",
+     "pause": 0.3
+    },
+    {
+     "role": "NARRATOR",
+     "en": "Like a lion, Rostam threw him to the ground.",
+     "fa": "رستم چون شیر او را بر زمین کوبید.",
+     "pause": 0.4
+    },
+    {
+     "role": "NARRATOR",
+     "en": "But he knew that this young lion would not stay down for long...",
+     "fa": "اما می‌دانست که این شیر جوان دیری بر زمین نمی‌ماند...",
+     "pause": 1.2
+    }
+   ]
+  },
+  {
+   "id": "END",
+   "card": "end",
+   "dur": 6.0,
+   "lines": []
+  }
+ ]
+}

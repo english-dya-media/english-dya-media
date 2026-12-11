@@ -1,0 +1,258 @@
+{
+ "episode": 18,
+ "part": 36,
+ "title_en": "The Armband",
+ "title_fa": "بازوبند",
+ "next_label": "NEXT PART",
+ "next_en": "The Antidote",
+ "next_fa": "نوشدارو",
+ "handle": "@english_dya",
+ "scenes": [
+  {
+   "id": "S01",
+   "lines": [
+    {
+     "role": "SOHRAB",
+     "en": "My father will take revenge for me... my father, Rostam!",
+     "fa": "پدرم کین مرا از تو خواهد گرفت... پدرم، رستم!",
+     "pause": 0.4
+    },
+    {
+     "role": "ROSTAM",
+     "en": "Rostam...?!",
+     "fa": "رستم...؟!",
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "id": "TITLE",
+   "card": "title",
+   "dur": 4.0,
+   "lines": []
+  },
+  {
+   "id": "S02",
+   "lines": [
+    {
+     "role": "NARRATOR",
+     "en": "For two days, father and son had fought... and neither knew who the other was.",
+     "fa": "دو روز بود که پدر و پسر می‌جنگیدند... و هیچ‌یک نمی‌دانست دیگری کیست.",
+     "pause": 0.3
+    },
+    {
+     "role": "NARRATOR",
+     "en": "Rostam had thrown Sohrab to the ground... and he knew the young lion would not stay down for long.",
+     "fa": "رستم سهراب را بر زمین زده بود... و می‌دانست این شیر جوان دیری بر زمین نمی‌ماند.",
+     "pause": 0.3
+    },
+    {
+     "role": "NARRATOR",
+     "en": "Quickly, he drew his sharp dagger... and tore open the young hero's chest.",
+     "fa": "به چابکی خنجر تیز را برکشید... و سینه‌ی پهلوان جوان را درید.",
+     "pause": 0.6
+    }
+   ]
+  },
+  {
+   "id": "S03",
+   "lines": [
+    {
+     "role": "NARRATOR",
+     "en": "Sohrab twisted in pain, and gave a long sigh.",
+     "fa": "سهراب از درد به خود پیچید و آهی کشید.",
+     "pause": 0.3
+    },
+    {
+     "role": "SOHRAB",
+     "en": "This came upon me from myself. I gave the key of my fate into your hand.",
+     "fa": "این بلا از خودم بر سرم آمد. کلید سرنوشتم را خودم به دست تو دادم.",
+     "pause": 0.3
+    },
+    {
+     "role": "SOHRAB",
+     "en": "You are not to blame. This crooked old sky raised me up... and quickly cut me down.",
+     "fa": "تو گناهی نداری. این آسمانِ گوژپشت مرا بالا برد... و زود به خاکم انداخت.",
+     "pause": 0.3
+    },
+    {
+     "role": "SOHRAB",
+     "en": "Boys my age are still playing games... and here I lie in the dust.",
+     "fa": "همسالانم هنوز سرگرم بازی‌اند... و من این‌چنین در خاک افتاده‌ام.",
+     "pause": 0.5
+    }
+   ]
+  },
+  {
+   "id": "S04",
+   "lines": [
+    {
+     "role": "SOHRAB",
+     "en": "My mother told me the signs of my father.",
+     "fa": "مادرم نشانه‌های پدرم را به من گفته بود.",
+     "pause": 0.3
+    },
+    {
+     "role": "SOHRAB",
+     "en": "Out of love for him, I came all this way... only to see his face.",
+     "fa": "از مهر او این همه راه آمدم... تنها برای دیدن رویش.",
+     "pause": 0.5
+    }
+   ]
+  },
+  {
+   "id": "S05",
+   "lines": [
+    {
+     "role": "SOHRAB",
+     "verse": [
+      "کنون گر تو در آب ماهی شوی",
+      "و گر چون شب اندر سیاهی شوی"
+     ],
+     "pre": 2.0,
+     "en": "Now, even if you become a fish in the sea... or hide in the dark like the night...",
+     "fa": "اکنون اگر چون ماهی در آب شوی... یا چون شب در سیاهی پنهان شوی...",
+     "pause": 0.2
+    },
+    {
+     "role": "SOHRAB",
+     "en": "...or become a star in the sky...",
+     "fa": "...یا چون ستاره به آسمان بروی...",
+     "pause": 0.2
+    },
+    {
+     "role": "SOHRAB",
+     "en": "my father will take revenge for me, when he sees that the dust is my pillow.",
+     "fa": "پدرم کین مرا از تو خواهد خواست، آنگاه که ببیند بالینم خاک است.",
+     "pause": 0.3
+    },
+    {
+     "role": "SOHRAB",
+     "en": "One of these heroes will take the news to Rostam: that Sohrab has been killed, and thrown down in the dust.",
+     "fa": "یکی از این گردنکشان به رستم خبر خواهد برد که سهراب کشته شد و خوار بر خاک افتاد.",
+     "pause": 0.5
+    }
+   ]
+  },
+  {
+   "id": "S06",
+   "lines": [
+    {
+     "role": "NARRATOR",
+     "verse": [
+      "چو بشنید رستم سرش خیره گشت",
+      "جهان پیش چشم اندرش تیره گشت"
+     ],
+     "pre": 2.0,
+     "en": "When Rostam heard this, his head spun... and the world went dark before his eyes.",
+     "fa": "چون رستم این را شنید، سرش خیره شد... و جهان پیش چشمش تیره گشت.",
+     "pause": 0.4
+    },
+    {
+     "role": "NARRATOR",
+     "en": "When he came to himself, he cried out:",
+     "fa": "چون به هوش آمد، با ناله و خروش گفت:",
+     "pause": 0.2
+    },
+    {
+     "role": "ROSTAM",
+     "en": "Tell me! What sign do you have of Rostam? May his name be lost among the heroes!",
+     "fa": "بگو! چه نشانی از رستم داری؟ که نامش از میان گردنکشان گم باد!",
+     "pause": 0.5
+    }
+   ]
+  },
+  {
+   "id": "S07",
+   "lines": [
+    {
+     "role": "SOHRAB",
+     "en": "If you are Rostam... then you killed me for nothing, out of cruelty.",
+     "fa": "اگر تو رستمی... پس مرا بیهوده و از بدخویی کشتی.",
+     "pause": 0.3
+    },
+    {
+     "role": "SOHRAB",
+     "en": "I tried in every way to show you the path... but not a grain of your love stirred.",
+     "fa": "به هر راهی رهنمایت شدم... اما ذره‌ای از مهرت نجنبید.",
+     "pause": 0.5
+    }
+   ]
+  },
+  {
+   "id": "S08",
+   "lines": [
+    {
+     "role": "SOHRAB",
+     "en": "When the drums of war sounded, my mother came to me, her cheeks wet with tears of blood.",
+     "fa": "وقتی آوای کوس جنگ برخاست، مادرم با رخساری خونین از اشک نزد من آمد.",
+     "pause": 0.3
+    },
+    {
+     "role": "SOHRAB",
+     "en": "She tied a jewel on my arm and said: \"This is from your father. Keep it... one day you will need it.\"",
+     "fa": "مهره‌ای بر بازویم بست و گفت: «این یادگار پدرت است. نگهش دار... روزی به کارت می‌آید.»",
+     "pause": 0.3
+    },
+    {
+     "role": "SOHRAB",
+     "en": "Now it is needed... now that the son lies dying before his father.",
+     "fa": "اکنون به کار آمد... اکنون که پسر پیش چشم پدر بر خاک افتاده است.",
+     "pause": 0.3
+    },
+    {
+     "role": "SOHRAB",
+     "en": "She sent a brave hero with me, to show me my father. He was killed... and my fortune turned.",
+     "fa": "پهلوانی دلیر را هم با من فرستاد تا پدرم را نشانم دهد. او کشته شد... و بختم برگشت.",
+     "pause": 0.3
+    },
+    {
+     "role": "NARRATOR",
+     "en": "And Rostam remembered the warrior he had struck down in the dark, with a single blow.",
+     "fa": "و رستم به یاد آن جنگاوری افتاد که در تاریکی با یک مشت از پا درآورده بود.",
+     "pause": 0.5
+    }
+   ]
+  },
+  {
+   "id": "S09",
+   "lines": [
+    {
+     "role": "SOHRAB",
+     "en": "Now open my armour... and look at my bare body.",
+     "fa": "اکنون بند جوشنم را بگشای... و تن برهنه‌ام را بنگر.",
+     "pause": 0.4
+    },
+    {
+     "role": "NARRATOR",
+     "verse": [
+      "چو بگشاد خفتان و آن مهره دید",
+      "همه جامه بر خویشتن بردرید"
+     ],
+     "pre": 2.0,
+     "en": "He opened the armour... and saw the jewel. And he tore all the clothes on his body.",
+     "fa": "خفتان را گشود و آن مهره را دید... و همه‌ی جامه را بر تن خود درید.",
+     "pause": 0.4
+    },
+    {
+     "role": "ROSTAM",
+     "en": "O you, who were killed by my own hand... brave, and praised in every gathering!",
+     "fa": "ای که به دست من کشته شدی... ای دلیرِ ستوده در هر انجمن!",
+     "pause": 0.4
+    },
+    {
+     "role": "NARRATOR",
+     "en": "He tore his hair, and poured dust on his head... and his face was wet with tears.",
+     "fa": "موی می‌کند و خاک بر سر می‌ریخت... و رویش از اشک خیس بود.",
+     "pause": 1.2
+    }
+   ]
+  },
+  {
+   "id": "END",
+   "card": "end",
+   "dur": 6.0,
+   "lines": []
+  }
+ ]
+}
