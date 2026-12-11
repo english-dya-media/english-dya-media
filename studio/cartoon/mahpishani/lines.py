@@ -57,6 +57,49 @@ LINES = [
  ("p1s7d",1,7,"NARRATOR","So the weaver married the teacher.","و این‌طور شد که بافنده با ملاباجی عروسی کرد.",None),
  ("p1s7e",1,7,"NARRATOR","Forty days passed. Then, one night…","چهل روز گذشت. تا این‌که یک شب…","Forty days passed. Then, one night..."),
  ("p1s7f",1,7,"GIRL_W","Those eyes… Mother? Is that you?","این چشم‌ها… مادر؟ تویی؟","Those eyes... Mother? Is that you?"),
+ # ---------------------------------------------------------------- part 2 · The Yellow Cow
+ # s1 hook: the storeroom that night (the end of part 1): the cow's face, glowing: she answers
+ ("p2s1a",2,1,"COW","Yes, my moon. It's me… your mother.","بله، ماهِ من. منم… مادرت.","Yes, my moon. It's me... your mother."),
+ # s3 the yard in the morning: the girl sweeps in her patched dress; Molla Baji and her daughter on the iwan; the father at his loom
+ ("p2s3a",2,3,"NARRATOR","No one else could hear the cow speak… only the girl.","هیچ‌کس دیگر صدای گاو را نمی‌شنید… جز دختر.",
+  "No one else could hear the cow speak... only the girl."),
+ ("p2s3b",2,3,"NARRATOR","And her new mother was not sweet anymore.","و نامادری‌اش دیگر شیرین نبود.",None),
+ ("p2s3c",2,3,"MOLLA_BAJI_SHARP","Faster, girl! This yard won't sweep itself!","تندتر، دختر! این حیاط خودش جارو نمی‌شود!",None),
+ ("p2s3d",2,3,"STEPSISTER","Mother, look! She missed a spot!","مادر، ببین! این‌جا را جا انداخت!",None),
+ ("p2s3e",2,3,"GIRL","I'm sorry… I'll sweep it again.","ببخشید… دوباره جارو می‌کنم.","I'm sorry... I'll sweep it again."),
+ ("p2s3f",2,3,"NARRATOR","Her father saw everything… but he said nothing.","پدرش همه‌چیز را می‌دید… امّا چیزی نمی‌گفت.",
+  "Her father saw everything... but he said nothing."),
+ ("p2s3g",2,3,"MOLLA_BAJI","Now take that yellow cow to the meadow… and spin all this cotton.",
+  "حالا آن گاوِ زرد را به چمنزار ببر… و همه‌ی این پنبه‌ها را بریس.","Now take that yellow cow to the meadow. And spin all of this cotton."),
+ ("p2s3h",2,3,"GIRL","All of it? But it's a mountain!","همه‌اش را؟ ولی این یک کوه است!",None),
+ ("p2s3i",2,3,"MOLLA_BAJI_SHARP","All of it, before sunset! No thread, no supper!","همه‌اش را، تا غروب! نخ نیاوری، شام نداری!",None),
+ ("p2s3j",2,3,"STEPSISTER","No supper! No supper!","شام نداری! شام نداری!",None),
+ # s4 the meadow by the stream: the mountain of cotton; the cow speaks; the thread
+ ("p2s4a",2,4,"NARRATOR","So every day, the girl took the cow to the meadow by the stream.","پس هر روز، دختر گاو را به چمنزارِ کنارِ نهر می‌برد.",None),
+ ("p2s4b",2,4,"GIRL","I'll never finish… never.","هیچ‌وقت تمامش نمی‌کنم… هیچ‌وقت.","I'll never finish... never."),
+ ("p2s4c",2,4,"COW","Don't cry, my moon. Put the cotton in my mouth.","گریه نکن، ماهِ من. پنبه را بگذار توی دهانم.",None),
+ ("p2s4d",2,4,"GIRL","In your mouth?","توی دهانت؟",None),
+ ("p2s4e",2,4,"GIRL","Thread! Look… fine white thread!","نخ! نگاه کن… نخِ سفیدِ نازک!","Thread! Look... fine white thread!"),
+ ("p2s4f",2,4,"COW","Take the thread, my moon. And tell no one.","نخ را بگیر، ماهِ من. و به هیچ‌کس نگو.",None),
+ ("p2s4g",2,4,"NARRATOR","By sunset, the mountain of cotton was all thread.","تا غروب، آن کوهِ پنبه همه نخ شده بود.",None),
+ # s5 home at dusk: Molla Baji looks at the thread
+ ("p2s5a",2,5,"MOLLA_BAJI","All of it? So fine… like silk.","همه‌اش را؟ این‌قدر نازک… مثلِ ابریشم.","All of it? So fine... like silk."),
+ ("p2s5b",2,5,"MOLLA_BAJI_SHARP","Who helped you?","کی کمکت کرد؟",None),
+ ("p2s5c",2,5,"GIRL","Nobody… Only the cow was with me.","هیچ‌کس… فقط گاو پیشم بود.","Nobody... Only the cow was with me."),
+ ("p2s5d",2,5,"MOLLA_BAJI","Then tomorrow… you will spin twice as much.","پس فردا… دو برابر می‌ریسی.","Then tomorrow, you will spin twice as much."),
+ ("p2s5e",2,5,"MOLLA_BAJI_W","Only the cow, hmm? We'll see.","فقط گاو، ها؟ خواهیم دید.",None),
+ # s6 the next day: the wind, the old well
+ ("p2s6a",2,6,"NARRATOR","The next day, a strong wind came.","روزِ بعد، بادِ تندی آمد.",None),
+ ("p2s6b",2,6,"GIRL","No! Come back!","نه! برگرد!",None),
+ ("p2s6c",2,6,"GIRL","It fell into the old well!","افتاد توی چاهِ قدیمی!",None),
+ ("p2s6d",2,6,"GIRL","If I go home without it…","اگر بی آن برگردم خانه…","If I go home without it..."),
+ ("p2s6e",2,6,"COW","Be careful, my moon! That well is very deep.","مواظب باش، ماهِ من! آن چاه خیلی عمیق است.",None),
+ ("p2s6f",2,6,"GIRL","I have to get it back.","باید پسش بگیرم.",None),
+ # s7 the bottom of the well: a little door; a voice behind it
+ ("p2s7a",2,7,"NARRATOR","At the bottom of the well, there was no water… only a little door.","تهِ چاه، آبی نبود… فقط یک درِ کوچک.",
+  "At the bottom of the well, there was no water... only a little door."),
+ ("p2s7b",2,7,"GIRL_W","A door? Down here?","یک در؟ این پایین؟",None),
+ ("p2s7c",2,7,"DIV","Who is knocking at my door?!","کیست که درِ خانه‌ی مرا می‌زند؟!","Who is knocking at my door?"),
 ]
 # speaker -> (libritts speaker id, length_scale, semitone shift, volume). The narrator is the same in every series.
 # Pick ids that fit each role and differ from the other roles of the same part; "_W" roles are whispers.
@@ -69,11 +112,23 @@ VOICES = {
  "MOTHER": (75, 1.05, 0, 1.0), "FATHER": (495, 1.08, 0, 1.0),
  "MOLLA_BAJI": (260, 1.05, 0, 1.0), "MOLLA_BAJI_SHARP": (260, 0.9, -1, 1.0), "MOLLA_BAJI_W": (260, 1.12, 0, 1.0),
  "STEPSISTER": (165, 1.0, 4, 0.95),
+ # part 2: the yellow cow speaks with her mother's voice (75, a little slower, a soft echo: see FX); the old she-div behind her door at the
+ # bottom of the well (711, the old woman of Khosrow & Shirin, five semitones down and slowed, with a hollow echo)
+ "COW": (75, 1.1, 0, 1.0),
+ "DIV": (711, 1.3, -5, 1.15),
 }
 # per-line length factors (slower takes)
-SPEED = {"p1s1a": 1.15, "p1s3d": 1.1, "p1s5e": 0.92, "p1s6e": 1.35, "p1s6g": 1.05, "p1s7e": 1.1, "p1s7f": 1.2}
+SPEED = {"p1s1a": 1.15, "p1s3d": 1.1, "p1s5e": 0.92, "p1s6e": 1.35, "p1s6g": 1.05, "p1s7e": 1.1, "p1s7f": 1.2,
+         "p2s1a": 1.1, "p2s4b": 1.35, "p2s5a": 1.1, "p2s5e": 1.05, "p2s7b": 1.15, "p2s7c": 1.3, "p2s3g": 1.08, "p2s5d": 1.1}
 # per-line ffmpeg filters
 FX = {
  "p1s1a": "aecho=0.8:0.6:90:0.25",             # the girl's whisper rising from the well
  "p1s6f": "aecho=0.8:0.5:40:0.2",              # her small voice in the dark storeroom
+ "p2s1a": "aecho=0.8:0.55:60:0.22",            # the cow's voice: soft magic
+ "p2s4c": "aecho=0.8:0.55:60:0.22",
+ "p2s4f": "aecho=0.8:0.55:60:0.22",
+ "p2s6e": "aecho=0.8:0.55:60:0.22",
+ "p2s4b": "vibrato=f=5.5:d=0.15",              # crying
+ "p2s7b": "aecho=0.8:0.6:70:0.3",              # down in the well
+ "p2s7c": "aecho=0.8:0.6:110:0.35",            # the div's voice behind the door
 }

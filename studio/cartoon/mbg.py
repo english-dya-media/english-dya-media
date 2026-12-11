@@ -10,11 +10,14 @@ little window `ST_WIN`, shelves of pots, sacks, garlic and herbs; the big vinega
 drawn by the scenes when jar_lid=False (`jar_lid_svg`); the floor from `ST_FLOOR` 1150, people at feet y 1350-1480 at scale ~0.55;
 pal lamp (lit only by a lamp: the scenes add it) / moon (a blue beam from the window)), well(pal) + well_front(pal) (a stone well in a
 meadow at night: posts, a crossbar with a pulley, a rope; the opening `WELL` (centre x, rim y, half width); the front half of the wall is
-the fg layer, so a girl can climb out from behind it; a big willow at the left, far hills, stars; pal night)."""
+the fg layer, so a girl can climb out from behind it; a big willow at the left, far hills, stars; pal night, and for part 2 day / windy).
+Part 2: meadow(pal) (the meadow by the stream with the big willow `MEADOW_WILLOW` and the old well `MEADOW_WELL`; people at feet y
+1300-1650, `meadow_scale(y)`; pal day / sunset / windy), well_bottom() (the dry bottom of the well with the div's little door `WB_DOOR`,
+a beam of daylight `WB_BEAM`, the floor from `WB_FLOOR`)."""
 import math, random
 from PIL import Image, ImageFilter
 from film import svg_render, W, H
-from bgs import FILTERS, lg, rg, ridge, hill, clouds, poplar, grass_tufts, oak, stars, puffy
+from bgs import FILTERS, lg, rg, ridge, hill, clouds, poplar, grass_tufts, oak, stars, puffy, boulder
 
 OUTL = "#2a1608"
 
@@ -415,10 +418,22 @@ WELL = (540, 1010, 250)                   # the opening: centre x, front rim y, 
 WELL_BACK = 930                           # the back rim y
 
 
-def _willow(x, y, h, seed, col, dark):
+def _willow(x, y, h, seed, col, dark, trunk=None):
+    """a weeping willow; trunk: the trunk's colour (default: the dark leaf colour, as at night)"""
     r = random.Random(seed)
-    s = (f'<path d="M {x - 50} {y} C {x - 30} {y - h * 0.3}, {x - 60} {y - h * 0.55}, {x - 10} {y - h * 0.7} L {x + 30} {y - h * 0.7} '
-         f'C {x + 10} {y - h * 0.5}, {x + 50} {y - h * 0.3}, {x + 60} {y} Z" fill="{dark}"/>')
+    if not trunk:
+        s = (f'<path d="M {x - 50} {y} C {x - 30} {y - h * 0.3}, {x - 60} {y - h * 0.55}, {x - 10} {y - h * 0.7} L {x + 30} {y - h * 0.7} '
+             f'C {x + 10} {y - h * 0.5}, {x + 50} {y - h * 0.3}, {x + 60} {y} Z" fill="{dark}"/>')
+    else:            # by day: a gnarled trunk that narrows and forks into branches under the leaves
+        s = (f'<path d="M {x - 70} {y} C {x - 40} {y - 30}, {x - 34} {y - h * 0.2:.0f}, {x - 40} {y - h * 0.36:.0f} C {x - 46} {y - h * 0.48:.0f}, {x - 90} {y - h * 0.6:.0f}, {x - 130} {y - h * 0.72:.0f} '
+             f'L {x - 104} {y - h * 0.74:.0f} C {x - 60} {y - h * 0.64:.0f}, {x - 20} {y - h * 0.56:.0f}, {x - 4} {y - h * 0.62:.0f} C {x + 4} {y - h * 0.68:.0f}, {x + 2} {y - h * 0.74:.0f}, {x - 2} {y - h * 0.8:.0f} '
+             f'L {x + 24} {y - h * 0.8:.0f} C {x + 26} {y - h * 0.7:.0f}, {x + 30} {y - h * 0.64:.0f}, {x + 50} {y - h * 0.6:.0f} C {x + 80} {y - h * 0.62:.0f}, {x + 110} {y - h * 0.68:.0f}, {x + 140} {y - h * 0.74:.0f} '
+             f'L {x + 150} {y - h * 0.7:.0f} C {x + 110} {y - h * 0.6:.0f}, {x + 50} {y - h * 0.5:.0f}, {x + 40} {y - h * 0.36:.0f} C {x + 34} {y - h * 0.2:.0f}, {x + 44} {y - 30}, {x + 76} {y} Z" '
+             f'fill="{trunk}" stroke="{OUTL}" stroke-width="4" stroke-linejoin="round"/>')
+        s += "".join(f'<path d="M {x - 24 + k * 16} {y - 8} C {x - 30 + k * 18} {y - h * 0.15:.0f}, {x - 22 + k * 16} {y - h * 0.3:.0f}, {x - 14 + k * 12} {y - h * 0.42:.0f}" '
+                     f'stroke="#2a1a10" stroke-width="3" fill="none" opacity="0.45"/>' for k in range(4))
+        s += f'<ellipse cx="{x + 6}" cy="{y - h * 0.24:.0f}" rx="9" ry="14" fill="#2a1a10" opacity="0.6"/>'
+
     for k in range(60):
         a = r.uniform(-1.3, 1.3); cx = x + math.sin(a) * h * 0.45; cy = y - h * 0.72 + abs(a) * h * 0.12
         L = r.uniform(h * 0.25, h * 0.55)
@@ -446,46 +461,286 @@ def _stones(x0, x1, ytop, ybot, seed, col, dark, light, rows=3, curve=0.0, cx=54
     return s
 
 
+# the well's colours: "night" (part 1's hook, keep as it is), "day" and "windy" (part 2: the meadow by day, the day of the wind)
+WELL_PAL = {
+    "night": dict(sky=[(0, "#060a1e", 1), (0.55, "#141e48", 1), (0.8, "#26346a", 1)], hills=("#1a2440", "#141c34"), ground=("#1a2a30", "#0a1418"),
+                  willow=("#1e3a3a", "#122626"), tufts=("#16302a", "#2a4a3a"), post="#3a2a1c", post_hi="#5a4430", bar="#4a3424", pulley="#5a4430",
+                  hub="#1a1008", rope="#8a7a5a", back="#3a3a44", rim="#5a5a66", hole="#030306", rim_hi="#7a7a88", bucket="#5a4026",
+                  handle="#2a2a2a", front="#44444e", stones=("#5a5a66", "#3a3a46", "#9a9aaa"), lip="#6a6a78", lip_hi="#a8a8b8",
+                  near="#0c1a1c", near_tufts=("#10241e", "#1e3a30")),
+    "day": dict(sky=[(0, "#5a92d4", 1), (0.55, "#a8cceb", 1), (0.8, "#e6efe8", 1)], hills=("#7ea65c", "#62904a"), ground=("#78a648", "#4a7a2c"),
+                willow=("#5e8e3a", "#3e6a28"), tufts=("#4a7a2c", "#8ab84a"), post="#6a4a2c", post_hi="#9a7a50", bar="#7a5434", pulley="#8a6a44",
+                hub="#3a2414", rope="#c8b48a", back="#86868e", rim="#a6a6ae", hole="#08080c", rim_hi="#d4d4dc", bucket="#8a5a30",
+                handle="#3a3a3a", front="#8a8a92", stones=("#a2a2aa", "#7c7c86", "#dcdce4"), lip="#b2b2ba", lip_hi="#eeeef4",
+                near="#4e7e2c", near_tufts=("#3e6a24", "#7aa846")),
+    "windy": dict(sky=[(0, "#56688a", 1), (0.55, "#97a8bc", 1), (0.8, "#cfd8dc", 1)], hills=("#6e9056", "#557a42"), ground=("#6c9444", "#42702a"),
+                  willow=("#54803a", "#386028"), tufts=("#42702a", "#7ea844"), post="#60442a", post_hi="#8a6e4a", bar="#6e4c30", pulley="#7a5e3e",
+                  hub="#3a2414", rope="#b8a47e", back="#7c7c84", rim="#9a9aa2", hole="#08080c", rim_hi="#c4c4cc", bucket="#7e5230",
+                  handle="#3a3a3a", front="#80808a", stones=("#96969e", "#72727c", "#ccccd4"), lip="#a6a6ae", lip_hi="#e0e0e8",
+                  near="#466e2a", near_tufts=("#386024", "#6e9a40")),
+}
+
+
 def well(pal="night"):
     cx, rim, hw = WELL
-    s = ("<defs>" + FILTERS + lg("wsky", [(0, "#060a1e", 1), (0.55, "#141e48", 1), (0.8, "#26346a", 1)]) +
-         lg("wgr", [(0, "#1a2a30", 1), (1, "#0a1418", 1)]) + "</defs>")
-    s += f'<rect width="{W}" height="{H}" fill="url(#wsky)"/>' + stars(7701, 220, 900)
-    s += f'<path d="{hill(W, 960, 120, 7702)}" fill="#1a2440"/><path d="{hill(W, 1010, 90, 7703)}" fill="#141c34"/>'
+    C = WELL_PAL[pal]
+    s = ("<defs>" + FILTERS + lg("wsky", C["sky"]) + lg("wgr", [(0, C["ground"][0], 1), (1, C["ground"][1], 1)]) + "</defs>")
+    s += f'<rect width="{W}" height="{H}" fill="url(#wsky)"/>'
+    if pal == "night":
+        s += stars(7701, 220, 900)
+    else:
+        s += clouds(W, 7708, [260, 380, 520], "#ffffff" if pal == "day" else "#c4cad6", "#fff8ee" if pal == "day" else "#e4e8f0", 0.6)
+        s += f'<path d="{ridge(W, 930, 150, 7709, rough=0.4)}" fill="{"#9ab0c8" if pal == "day" else "#8a96a8"}" opacity="0.8"/>'
+    s += f'<path d="{hill(W, 960, 120, 7702)}" fill="{C["hills"][0]}"/><path d="{hill(W, 1010, 90, 7703)}" fill="{C["hills"][1]}"/>'
     s += f'<path d="M -10 1000 C 300 980, 700 990, 1090 1000 L 1090 {H} L -10 {H} Z" fill="url(#wgr)"/>'
-    s += _willow(130, 1060, 900, 7704, "#1e3a3a", "#122626")
-    s += grass_tufts(7705, 1000, 1150, 60, "#16302a", "#2a4a3a")
+    s += _willow(130, 1060, 900, 7704, *C["willow"], trunk=None if pal == "night" else "#5a4430")
+    s += grass_tufts(7705, 1000, 1150, 60, *C["tufts"])
+    if pal != "night":           # poppies and daisies in the grass
+        r = random.Random(7710)
+        for k in range(40):
+            x = r.uniform(0, W); y = r.uniform(1010, 1160)
+            s += f'<circle cx="{x:.0f}" cy="{y:.0f}" r="{r.uniform(3, 6):.1f}" fill="{r.choice(["#e8342a", "#ffffff", "#f6d84a", "#e8342a"])}"/>'
     # the posts, the crossbar, the pulley and the rope
     for px in (cx - hw - 20, cx + hw + 20):
-        s += (f'<rect x="{px - 16}" y="560" width="32" height="{rim - 520}" fill="#3a2a1c" stroke="#0e0806" stroke-width="4"/>'
-              f'<path d="M {px - 10} 600 L {px - 10} {rim}" stroke="#5a4430" stroke-width="5" opacity="0.6"/>')
-    s += (f'<rect x="{cx - hw - 60}" y="540" width="{2 * hw + 120}" height="34" rx="10" fill="#4a3424" stroke="#0e0806" stroke-width="4"/>'
-          f'<circle cx="{cx}" cy="592" r="34" fill="#5a4430" stroke="#0e0806" stroke-width="4"/><circle cx="{cx}" cy="592" r="9" fill="#1a1008"/>'
-          f'<path d="M {cx + 28} 600 L {cx + 28} {WELL_BACK + 20}" stroke="#8a7a5a" stroke-width="5"/>')
+        s += (f'<rect x="{px - 16}" y="560" width="32" height="{rim - 520}" fill="{C["post"]}" stroke="#0e0806" stroke-width="4"/>'
+              f'<path d="M {px - 10} 600 L {px - 10} {rim}" stroke="{C["post_hi"]}" stroke-width="5" opacity="0.6"/>')
+    s += (f'<rect x="{cx - hw - 60}" y="540" width="{2 * hw + 120}" height="34" rx="10" fill="{C["bar"]}" stroke="#0e0806" stroke-width="4"/>'
+          f'<circle cx="{cx}" cy="592" r="34" fill="{C["pulley"]}" stroke="#0e0806" stroke-width="4"/><circle cx="{cx}" cy="592" r="9" fill="{C["hub"]}"/>'
+          f'<path d="M {cx + 28} 600 L {cx + 28} {WELL_BACK + 20}" stroke="{C["rope"]}" stroke-width="5"/>')
     # the back half of the wall and the dark opening
-    s += (f'<path d="M {cx - hw - 20} {rim - 10} C {cx - hw - 20} {WELL_BACK - 70}, {cx + hw + 20} {WELL_BACK - 70}, {cx + hw + 20} {rim - 10} Z" fill="#3a3a44" stroke="#0e0c10" stroke-width="4"/>'
-          f'<ellipse cx="{cx}" cy="{(rim + WELL_BACK) / 2 - 10:.0f}" rx="{hw + 6}" ry="{(rim - WELL_BACK) / 2 + 30:.0f}" fill="#5a5a66" stroke="#0e0c10" stroke-width="4"/>'
-          f'<ellipse cx="{cx}" cy="{(rim + WELL_BACK) / 2 - 6:.0f}" rx="{hw - 20}" ry="{(rim - WELL_BACK) / 2 + 12:.0f}" fill="#030306"/>')
-    s += f'<path d="M {cx - hw + 10} {WELL_BACK + 8} C {cx - 100} {WELL_BACK - 20}, {cx + 100} {WELL_BACK - 20}, {cx + hw - 10} {WELL_BACK + 8}" stroke="#7a7a88" stroke-width="5" fill="none" opacity="0.5"/>'
+    s += (f'<path d="M {cx - hw - 20} {rim - 10} C {cx - hw - 20} {WELL_BACK - 70}, {cx + hw + 20} {WELL_BACK - 70}, {cx + hw + 20} {rim - 10} Z" fill="{C["back"]}" stroke="#0e0c10" stroke-width="4"/>'
+          f'<ellipse cx="{cx}" cy="{(rim + WELL_BACK) / 2 - 10:.0f}" rx="{hw + 6}" ry="{(rim - WELL_BACK) / 2 + 30:.0f}" fill="{C["rim"]}" stroke="#0e0c10" stroke-width="4"/>'
+          f'<ellipse cx="{cx}" cy="{(rim + WELL_BACK) / 2 - 6:.0f}" rx="{hw - 20}" ry="{(rim - WELL_BACK) / 2 + 12:.0f}" fill="{C["hole"]}"/>')
+    s += f'<path d="M {cx - hw + 10} {WELL_BACK + 8} C {cx - 100} {WELL_BACK - 20}, {cx + 100} {WELL_BACK - 20}, {cx + hw - 10} {WELL_BACK + 8}" stroke="{C["rim_hi"]}" stroke-width="5" fill="none" opacity="0.5"/>'
     # a wooden bucket on the rim at the right
-    s += (f'<path d="M {cx + hw - 70} {WELL_BACK + 20} L {cx + hw - 64} {WELL_BACK - 50} L {cx + hw + 6} {WELL_BACK - 50} L {cx + hw + 12} {WELL_BACK + 20} Z" fill="#5a4026" stroke="#0e0806" stroke-width="4"/>'
-          f'<path d="M {cx + hw - 64} {WELL_BACK - 50} C {cx + hw - 56} {WELL_BACK - 110}, {cx + hw - 2} {WELL_BACK - 110}, {cx + hw + 6} {WELL_BACK - 50}" stroke="#2a2a2a" stroke-width="4" fill="none"/>')
+    s += (f'<path d="M {cx + hw - 70} {WELL_BACK + 20} L {cx + hw - 64} {WELL_BACK - 50} L {cx + hw + 6} {WELL_BACK - 50} L {cx + hw + 12} {WELL_BACK + 20} Z" fill="{C["bucket"]}" stroke="#0e0806" stroke-width="4"/>'
+          f'<path d="M {cx + hw - 64} {WELL_BACK - 50} C {cx + hw - 56} {WELL_BACK - 110}, {cx + hw - 2} {WELL_BACK - 110}, {cx + hw + 6} {WELL_BACK - 50}" stroke="{C["handle"]}" stroke-width="4" fill="none"/>')
     return svg_render(s)
 
 
 def well_front(pal="night"):
     """the front half of the well's wall and the grass in front of it (a fg layer: transparent above the rim)"""
     cx, rim, hw = WELL
+    C = WELL_PAL[pal]
     s = "<defs>" + FILTERS + "</defs>"
     wall = (f"M {cx - hw - 20} {rim - 40} C {cx - hw + 20} {rim + 26}, {cx + hw - 20} {rim + 26}, {cx + hw + 20} {rim - 40} "
             f"L {cx + hw + 24} {rim + 300} C {cx + hw - 20} {rim + 360}, {cx - hw + 20} {rim + 360}, {cx - hw - 24} {rim + 300} Z")
-    s += f'<path d="{wall}" fill="#44444e" stroke="#0e0c10" stroke-width="5"/>'
+    s += f'<path d="{wall}" fill="{C["front"]}" stroke="#0e0c10" stroke-width="5"/>'
     s += f'<clipPath id="wclip"><path d="{wall}"/></clipPath><g clip-path="url(#wclip)">'
-    s += _stones(cx - hw - 40, cx + hw + 40, rim - 20, rim + 380, 7706, "#5a5a66", "#3a3a46", "#9a9aaa", rows=5, curve=30, cx=cx, hw=hw)
+    s += _stones(cx - hw - 40, cx + hw + 40, rim - 20, rim + 380, 7706, *C["stones"], rows=5, curve=30, cx=cx, hw=hw)
     s += '</g>'
-    s += (f'<path d="M {cx - hw - 20} {rim - 40} C {cx - hw + 20} {rim + 26}, {cx + hw - 20} {rim + 26}, {cx + hw + 20} {rim - 40}" stroke="#6a6a78" stroke-width="22" fill="none"/>'
+    s += (f'<path d="M {cx - hw - 20} {rim - 40} C {cx - hw + 20} {rim + 26}, {cx + hw - 20} {rim + 26}, {cx + hw + 20} {rim - 40}" stroke="{C["lip"]}" stroke-width="22" fill="none"/>'
           f'<path d="M {cx - hw - 20} {rim - 40} C {cx - hw + 20} {rim + 26}, {cx + hw - 20} {rim + 26}, {cx + hw + 20} {rim - 40}" stroke="#0e0c10" stroke-width="3" fill="none" transform="translate(0,-11)"/>'
-          f'<path d="M {cx - hw} {rim - 30} C {cx - hw + 40} {rim + 22}, {cx} {rim + 30}, {cx + 60} {rim + 22}" stroke="#a8a8b8" stroke-width="5" fill="none" opacity="0.45" transform="translate(0,-14)"/>')
-    s += f'<path d="M -10 {rim + 330} C 300 {rim + 300}, 700 {rim + 320}, 1090 {rim + 300} L 1090 {H} L -10 {H} Z" fill="#0c1a1c"/>'
-    s += grass_tufts(7707, rim + 260, H - 200, 70, "#10241e", "#1e3a30")
+          f'<path d="M {cx - hw} {rim - 30} C {cx - hw + 40} {rim + 22}, {cx} {rim + 30}, {cx + 60} {rim + 22}" stroke="{C["lip_hi"]}" stroke-width="5" fill="none" opacity="0.45" transform="translate(0,-14)"/>')
+    s += f'<path d="M -10 {rim + 330} C 300 {rim + 300}, 700 {rim + 320}, 1090 {rim + 300} L 1090 {H} L -10 {H} Z" fill="{C["near"]}"/>'
+    s += grass_tufts(7707, rim + 260, H - 200, 70, *C["near_tufts"])
+    if pal != "night":
+        r = random.Random(7711)
+        for k in range(30):
+            x = r.uniform(0, W); y = r.uniform(rim + 330, H - 100)
+            s += f'<circle cx="{x:.0f}" cy="{y:.0f}" r="{r.uniform(5, 9):.1f}" fill="{r.choice(["#e8342a", "#ffffff", "#f6d84a"])}"/>'
+    return svg_render(s)
+
+
+# ---------------------------------------------------------------- part 2: the meadow by the stream
+MEADOW_FLOOR = 1180                       # the near bank of the stream: people stand at feet y 1300-1650 (meadow_scale(y))
+MEADOW_WELL = (905, 1236, 66)             # the old well in the meadow at the right: centre x, front rim y, half width
+MEADOW_WILLOW = (150, 1150)               # the big willow by the stream at the left (trunk foot)
+MD = {"day": dict(sky=[(0, "#5e96d8", 1), (0.5, "#b0d2ee", 1), (0.75, "#eef2e2", 1)], cloud=("#ffffff", "#fff8ee", 0.62), mount=("#93a8c6", "#7088a8"),
+                  snow="#f4f6fa", hills=("#8db462", "#71994c"), far="#7aa850", grass=("#86b04e", "#4e7e2c"), water=("#a6dcea", "#3c8ca4"),
+                  willow=("#5e8e3a", "#3e6a28"), tufts=("#4a7a2c", "#9ac458"), tint=None, glow=None),
+      "sunset": dict(sky=[(0, "#46508e", 1), (0.42, "#e0806a", 1), (0.66, "#ffc48a", 1), (0.78, "#ffe0aa", 1)], cloud=("#f08a7a", "#ffc49a", 0.55),
+                     mount=("#a07c98", "#7e5c7c"), snow="#ffd8c4", hills=("#a0a052", "#82843c"), far="#94983e", grass=("#9aa246", "#5a6a28"),
+                     water=("#f6c098", "#8a6a7e"), willow=("#5a6a2a", "#3a4a1c"), tufts=("#5a6a28", "#c4b45a"), tint=("#8a3a2a", 0.12),
+                     glow=(860, 760)),
+      "windy": dict(sky=[(0, "#56688a", 1), (0.5, "#98a8bc", 1), (0.75, "#d2d8da", 1)], cloud=("#c4cad6", "#e8ecf4", 0.72), mount=("#7c889a", "#5c687a"),
+                    snow="#e8ecf0", hills=("#7a9c5a", "#5e8044"), far="#6e9448", grass=("#7aa04a", "#46722a"), water=("#8cb2be", "#3a6a7c"),
+                    willow=("#54803a", "#386028"), tufts=("#42702a", "#86ac4a"), tint=("#26364a", 0.07), glow=None)}
+
+
+def meadow_scale(y):
+    """a person's scale for feet at y in meadow()"""
+    return 0.30 + (y - MEADOW_FLOOR) / (1700 - MEADOW_FLOOR) * 0.32
+
+
+def _mountains(seed, base, amp, n=9):
+    r = random.Random(seed)
+    pts = [(-60 + (W + 120) * i / n, base - amp * r.uniform(0.35, 1.0)) for i in range(n + 1)]
+    return pts
+
+
+def _small_well(cx, rim, hw, C, night=False):
+    """the old well far away: a round stone wall, two posts, a crossbar, a little bucket"""
+    h = hw * 0.9
+    s = ""
+    for px in (cx - hw - 6, cx + hw + 6):
+        s += f'<rect x="{px - 6:.0f}" y="{rim - h * 2.6:.0f}" width="12" height="{h * 2.6:.0f}" fill="#6a4a2c" stroke="{OUTL}" stroke-width="2.5"/>'
+    s += (f'<rect x="{cx - hw - 22:.0f}" y="{rim - h * 2.75:.0f}" width="{2 * hw + 44:.0f}" height="14" rx="5" fill="#7a5434" stroke="{OUTL}" stroke-width="2.5"/>'
+          f'<circle cx="{cx}" cy="{rim - h * 2.5:.0f}" r="10" fill="#8a6a44" stroke="{OUTL}" stroke-width="2"/>'
+          f'<path d="M {cx + 8} {rim - h * 2.45:.0f} L {cx + 8} {rim - h * 0.5:.0f}" stroke="#c8b48a" stroke-width="2.5"/>')
+    s += (f'<ellipse cx="{cx}" cy="{rim - h * 0.45:.0f}" rx="{hw + 4}" ry="{h * 0.32:.0f}" fill="#a6a6ae" stroke="{OUTL}" stroke-width="2.5"/>'
+          f'<ellipse cx="{cx}" cy="{rim - h * 0.45:.0f}" rx="{hw - 8}" ry="{h * 0.2:.0f}" fill="#141418"/>'
+          f'<path d="M {cx - hw - 4} {rim - h * 0.45:.0f} L {cx - hw - 4} {rim + h * 0.5:.0f} C {cx - hw * 0.4} {rim + h * 0.75:.0f}, {cx + hw * 0.4} {rim + h * 0.75:.0f}, '
+          f'{cx + hw + 4} {rim + h * 0.5:.0f} L {cx + hw + 4} {rim - h * 0.45:.0f} C {cx + hw * 0.4} {rim - h * 0.1:.0f}, {cx - hw * 0.4} {rim - h * 0.1:.0f}, {cx - hw - 4} {rim - h * 0.45:.0f} Z" '
+          f'fill="#8a8a92" stroke="{OUTL}" stroke-width="2.5"/>')
+    r = random.Random(int(cx))
+    for k in range(3):
+        yy = rim - h * 0.2 + k * h * 0.26
+        x = cx - hw - 4 + (k % 2) * 12
+        while x < cx + hw:
+            w = r.uniform(18, 28)
+            s += f'<path d="M {x:.0f} {yy:.0f} L {x:.0f} {yy + h * 0.24:.0f}" stroke="#5a5a62" stroke-width="2" opacity="0.7"/>'
+            x += w
+        s += f'<path d="M {cx - hw - 4} {yy:.0f} C {cx - hw * 0.4} {yy + h * 0.24:.0f}, {cx + hw * 0.4} {yy + h * 0.24:.0f}, {cx + hw + 4} {yy:.0f}" stroke="#5a5a62" stroke-width="2" fill="none" opacity="0.7"/>'
+    s += (f'<path d="M {cx + hw - 30} {rim - h * 0.5:.0f} L {cx + hw - 27} {rim - h * 0.95:.0f} L {cx + hw + 2} {rim - h * 0.95:.0f} L {cx + hw + 5} {rim - h * 0.5:.0f} Z" '
+          f'fill="#8a5a30" stroke="{OUTL}" stroke-width="2"/>')
+    return s
+
+
+def meadow(pal="day"):
+    """the meadow by the stream where the girl takes the cow: snowy mountains and green hills far away, a village and poplars, the stream
+    winding across (y ~1110-1200), the big willow at the left `MEADOW_WILLOW`, the old well at the right `MEADOW_WELL`, poppies; people at
+    feet y 1300-1650 (meadow_scale), lifted with a zoom ~1.12-1.3 about y 1900; pal day / sunset / windy"""
+    C = MD[pal]
+    r = random.Random(7801)
+    s = ("<defs>" + FILTERS + lg("msky", C["sky"]) + lg("mgr", [(0, C["grass"][0], 1), (1, C["grass"][1], 1)]) +
+         lg("mwat", [(0, C["water"][0], 1), (1, C["water"][1], 1)]) + "</defs>")
+    s += f'<rect width="{W}" height="{H}" fill="url(#msky)"/>'
+    if C["glow"]:
+        gx, gy = C["glow"]
+        s += (f'<circle cx="{gx}" cy="{gy}" r="260" fill="#ffd8a0" opacity="0.45" filter="url(#b40)"/>'
+              f'<circle cx="{gx}" cy="{gy}" r="70" fill="#fff0c8" opacity="0.9"/>')
+    s += clouds(W, 7802, [250, 340, 470, 560], *C["cloud"])
+    # far mountains with snow on the peaks
+    pts = _mountains(7803, 900, 260)
+    d = f"M -60 1100 L " + " L ".join(f"{x:.0f} {y:.0f}" for x, y in pts) + " L 1140 1100 Z"
+    s += f'<path d="{d}" fill="{C["mount"][0]}"/>'
+    for i in range(1, len(pts) - 1):
+        (xa, ya), (x, y), (xb, yb) = pts[i - 1], pts[i], pts[i + 1]
+        if y < ya and y < yb:                      # a peak: a cap of snow down its two slopes
+            u = 0.28
+            s += (f'<path d="M {x:.0f} {y:.0f} L {x + (xb - x) * u:.0f} {y + (yb - y) * u:.0f} L {x + (xb - x) * u * 0.6:.0f} {y + (yb - y) * u + 18:.0f} '
+                  f'L {x + (xb - x) * u * 0.2:.0f} {y + (yb - y) * u * 0.7 + 4:.0f} L {x - (x - xa) * u * 0.3:.0f} {y + (ya - y) * u + 14:.0f} '
+                  f'L {x - (x - xa) * u:.0f} {y + (ya - y) * u:.0f} Z" fill="{C["snow"]}" opacity="0.9"/>')
+    s += f'<path d="{ridge(W, 960, 90, 7804, rough=0.5)}" fill="{C["mount"][1]}" opacity="0.75"/>'
+    # green hills, the far meadow
+    s += f'<path d="{hill(W, 1010, 100, 7805)}" fill="{C["hills"][0]}"/>'
+    s += f'<path d="{hill(W, 1060, 70, 7806)}" fill="{C["hills"][1]}"/>'
+    # a far village with poplars on the hill at the right
+    from bgs import flat_house
+    for x, w, h in ((640, 60, 34), (708, 48, 40), (764, 66, 30)):
+        s += flat_house(x, 1032, w, h, wall="#c8a478", shade="#a07e58", roof="#7a5a3e")
+    for px in (610, 690, 750, 840, 300, 330):
+        s += poplar(px, 1046, r.uniform(90, 130), col=C["willow"][0], dark=C["willow"][1])
+    s += f'<path d="M -40 1070 C 300 1060, 700 1080, 1120 1066 L 1120 1220 L -40 1220 Z" fill="{C["far"]}"/>'
+    # the stream, winding from the left across to the right, with its banks
+    top = [(-40, 1112), (200, 1118), (420, 1132), (620, 1128), (840, 1146), (1120, 1150)]
+    bot = [(1120, 1196), (860, 1192), (640, 1176), (420, 1182), (200, 1166), (-40, 1162)]
+    d = "M " + " L ".join(f"{x} {y}" for x, y in top + bot) + " Z"
+    s += f'<path d="M -40 1104 C 300 1112, 700 1124, 1120 1142 L 1120 1204 C 700 1186, 300 1176, -40 1170 Z" fill="#6a5a3a" opacity="0.5"/>'
+    s += f'<path d="{d}" fill="url(#mwat)" stroke="#2a4a3a" stroke-width="3"/>'
+    for k in range(40):
+        u = r.random(); x = -20 + u * 1120; y0 = 1118 + 30 * u; y = y0 + r.uniform(4, 40)
+        s += f'<path d="M {x:.0f} {y:.0f} q 18 -3 36 0" stroke="#f0fafa" stroke-width="2.4" fill="none" opacity="{r.uniform(0.3, 0.7):.2f}"/>'
+    for k, (x, y) in enumerate(((330, 1160), (390, 1166), (452, 1170))):        # stepping stones
+        s += boulder(x, y, 16, seed=7810 + k, col="#8a8a80", dark="#5a5a52", lit="#c0c0b4")
+    # the near meadow
+    s += f'<path d="M -40 1166 C 200 1172, 420 1188, 640 1182 C 860 1198, 1000 1200, 1120 1200 L 1120 1940 L -40 1940 Z" fill="url(#mgr)"/>'
+    s += f'<path d="M -40 1166 C 200 1172, 420 1188, 640 1182 C 860 1198, 1000 1200, 1120 1200" stroke="#3e6a28" stroke-width="5" fill="none" opacity="0.6"/>'
+    # the big willow by the stream at the left
+    wx, wy = MEADOW_WILLOW
+    s += _willow(wx, wy, 760, 7807, *C["willow"], trunk="#5a4430" if pal != "sunset" else "#4a3424")
+    # the old well at the right, a little stone wall and its posts
+    s += _small_well(*MEADOW_WELL, C)
+    s += grass_tufts(7808, 1190, 1900, 90, *C["tufts"])
+    for k in range(70):        # poppies, daisies, yellow flowers
+        x = r.uniform(0, W); y = r.uniform(1196, 1900); sc = 0.6 + (y - 1196) / 700
+        col = r.choice(["#e8342a", "#e8342a", "#ffffff", "#f6d84a"])
+        s += (f'<path d="M {x:.0f} {y + 10 * sc:.0f} l 0 {-16 * sc:.0f}" stroke="#3e6a28" stroke-width="{2 * sc:.1f}"/>'
+              f'<circle cx="{x:.0f}" cy="{y - 8 * sc:.0f}" r="{4.5 * sc:.1f}" fill="{col}"/>')
+    if C["tint"]:
+        s += f'<rect width="{W}" height="{H}" fill="{C["tint"][0]}" opacity="{C["tint"][1]}"/>'
+    return svg_render(s)
+
+
+# ---------------------------------------------------------------- part 2: the bottom of the well
+WB_FLOOR = 1240                           # the back of the floor (people at feet y 1330-1480, scale ~0.5-0.58; lift with a zoom about y 1900)
+WB_DOOR = (412, 700, 668, 1262)           # the div's little door in the wall: x0, top of the arch, x1, sill y
+WB_BEAM = (540, 210)                      # where the beam of daylight from the opening far above is centred (x, half width at the floor)
+
+
+def well_bottom(pal="dim"):
+    """the dry bottom of the deep well: the curved stone wall all round, moss and roots, a beam of daylight falling from the opening far
+    above onto the floor, and in the wall an old little wooden door `WB_DOOR` with warm light leaking round it (the div's house); cobwebs,
+    a cracked pot; pal dim"""
+    r = random.Random(7901)
+    x0, top, x1, sill = WB_DOOR
+    s = ("<defs>" + FILTERS + lg("wbw", [(0, "#14161c", 1), (0.5, "#2a2c34", 1), (1, "#1c1c22", 1)]) +
+         lg("wbf", [(0, "#2a2a2c", 1), (1, "#121214", 1)]) +
+         lg("wbbeam", [(0, "#dff0ff", 0.5), (0.7, "#c8dcf0", 0.18), (1, "#c8dcf0", 0.1)]) + "</defs>")
+    s += f'<rect width="{W}" height="{H}" fill="url(#wbw)"/>'
+    # stone courses of the round wall: they bend up at the sides above the eye (y 900) and down below it
+    eye = 900
+    for k in range(-16, 16):
+        y = eye + k * 46
+        bend = (y - eye) * 0.22
+        s += f'<path d="M -20 {y - bend:.0f} Q 540 {y + bend * 0.6:.0f} 1100 {y - bend:.0f}" stroke="#0a0a0e" stroke-width="4" fill="none" opacity="0.8"/>'
+        x = -40 + (k % 2) * 40
+        while x < W + 40:
+            w = r.uniform(80, 130)
+            u = (x - 540) / 560
+            yy = y - bend * (u * u) + bend * 0.6 * (1 - u * u)
+            col = r.choice(["#3a3a42", "#33343c", "#40404a", "#2c2d34"])
+            s += (f'<path d="M {x + 4:.0f} {yy + 4:.0f} L {x + w - 4:.0f} {yy + 4:.0f} L {x + w - 4:.0f} {yy + 42:.0f} L {x + 4:.0f} {yy + 42:.0f} Z" fill="{col}" opacity="0.85"/>'
+                  f'<path d="M {x + 10:.0f} {yy + 10:.0f} L {x + w - 16:.0f} {yy + 10:.0f}" stroke="#5a5c66" stroke-width="3" opacity="0.4"/>')
+            if r.random() < 0.18:     # moss
+                s += f'<ellipse cx="{x + w / 2:.0f}" cy="{yy + 40:.0f}" rx="{w * 0.4:.0f}" ry="9" fill="#3a5a2a" opacity="0.7"/>'
+            x += w
+    # the darkness gathers at the sides of the round wall
+    s += (f'<rect x="0" y="0" width="260" height="{H}" fill="#000" opacity="0.35" filter="url(#b40)"/>'
+          f'<rect x="{W - 260}" y="0" width="260" height="{H}" fill="#000" opacity="0.35" filter="url(#b40)"/>')
+    # roots hanging from the cracks
+    for k in range(9):
+        x = r.uniform(60, 1020); y = r.uniform(80, 520); L = r.uniform(120, 300)
+        s += f'<path d="M {x:.0f} {y:.0f} c {r.uniform(-30, 30):.0f} {L * 0.3:.0f}, {r.uniform(-30, 30):.0f} {L * 0.6:.0f}, {r.uniform(-20, 20):.0f} {L:.0f}" stroke="#4a3626" stroke-width="{r.uniform(4, 8):.0f}" fill="none" stroke-linecap="round"/>'
+    # the floor: damp earth and pebbles, a puddle
+    s += f'<path d="M -20 {WB_FLOOR} Q 540 {WB_FLOOR - 40} 1100 {WB_FLOOR} L 1100 {H + 20} L -20 {H + 20} Z" fill="url(#wbf)"/>'
+    for k in range(70):
+        x = r.uniform(0, W); y = r.uniform(WB_FLOOR + 10, H)
+        rr = r.uniform(5, 16) * (0.6 + (y - WB_FLOOR) / 700)
+        s += f'<ellipse cx="{x:.0f}" cy="{y:.0f}" rx="{rr:.0f}" ry="{rr * 0.55:.0f}" fill="{r.choice(["#4a4a50", "#3a3a40", "#5a5a60"])}" stroke="#0a0a0c" stroke-width="2"/>'
+    s += f'<ellipse cx="760" cy="1560" rx="150" ry="34" fill="#1a2a3a" opacity="0.8"/><ellipse cx="740" cy="1552" rx="90" ry="12" fill="#8ab0d0" opacity="0.25"/>'
+    # the door: a rough stone arch, an old door of planks with iron bands and a ring, light leaking through the cracks
+    m = (x0 + x1) / 2
+    s += f'<path d="{_pointed_arch(x0 - 40, x1 + 40, top - 46, sill + 4)}" fill="#4a4a52" stroke="#0a0a0c" stroke-width="5"/>'
+    s += _bricks(x0 - 40, top - 30, x1 + 40, sill, 56, 30, "#5a5a62", "#1a1a1e", 7902, 0.5)
+    s += f'<path d="{_pointed_arch(x0 - 6, x1 + 6, top - 8, sill + 4)}" fill="#ffb84a" opacity="0.9"/>'
+    s += f'<path d="{_pointed_arch(x0 - 18, x1 + 18, top - 22, sill + 6)}" fill="#ffa040" opacity="0.35" filter="url(#b20)"/>'
+    s += f'<path d="{_pointed_arch(x0, x1, top, sill)}" fill="#5a3a22" stroke="#120a06" stroke-width="5"/>'
+    for k in range(1, 5):
+        xx = x0 + k * (x1 - x0) / 5
+        s += f'<path d="M {xx:.0f} {top + 40:.0f} L {xx:.0f} {sill}" stroke="#ffc060" stroke-width="3" opacity="0.7"/><path d="M {xx - 3:.0f} {top + 40:.0f} L {xx - 3:.0f} {sill}" stroke="#2a180c" stroke-width="3"/>'
+    for yy in (top + 150, sill - 120):
+        s += (f'<rect x="{x0 + 2}" y="{yy}" width="{x1 - x0 - 4}" height="22" fill="#2a2a2e" stroke="#0a0a0c" stroke-width="3"/>'
+              + "".join(f'<circle cx="{x0 + 24 + j * (x1 - x0 - 48) / 4:.0f}" cy="{yy + 11}" r="5" fill="#6a6a70"/>' for j in range(5)))
+    s += (f'<circle cx="{m + 70:.0f}" cy="{(top + sill) / 2 + 40:.0f}" r="22" fill="none" stroke="#1a1a1e" stroke-width="8"/>'
+          f'<circle cx="{m + 70:.0f}" cy="{(top + sill) / 2 + 40:.0f}" r="22" fill="none" stroke="#7a7a80" stroke-width="3"/>'
+          f'<path d="M {m - 70:.0f} {(top + sill) / 2 + 30:.0f} m -7 0 a 7 7 0 1 1 14 0 l 5 26 l -24 0 Z" fill="#ffd070"/>')
+    s += f'<rect x="{x0 + 6}" y="{sill - 6}" width="{x1 - x0 - 12}" height="8" fill="#ffd070"/>'
+    s += f'<ellipse cx="{m:.0f}" cy="{sill + 20}" rx="{(x1 - x0) * 0.75:.0f}" ry="40" fill="#ffb050" opacity="0.4" filter="url(#b20)"/>'
+    # cobwebs in the corners of the arch, a cracked pot by the door
+    for sd, cx_ in ((-1, x0 - 30), (1, x1 + 30)):
+        cy_ = top + 120
+        for j in range(5):
+            a = math.radians(-90 - sd * (10 + j * 18))
+            s += f'<path d="M {cx_} {cy_} l {110 * math.cos(a):.0f} {110 * math.sin(a) * -1 + 60:.0f}" stroke="#c8c8d0" stroke-width="1.6" opacity="0.5"/>'
+        for j in range(1, 4):
+            s += f'<path d="M {cx_} {cy_ - 22 * j} q {-sd * 30 * j} {14 * j} {-sd * 46 * j} {38 * j}" stroke="#c8c8d0" stroke-width="1.4" fill="none" opacity="0.45"/>'
+    s += (f'<path d="M 790 1330 C 760 1290, 770 1236, 806 1222 L 860 1222 C 896 1236, 906 1290, 876 1330 Z" fill="#7a4a2a" stroke="#0a0604" stroke-width="4"/>'
+          f'<path d="M 812 1222 l 8 30 l -10 22 l 14 26" stroke="#0a0604" stroke-width="3" fill="none"/>'
+          f'<path d="M 800 1222 L 866 1222 L 870 1210 L 796 1210 Z" fill="#5a3418" stroke="#0a0604" stroke-width="3"/>')
+    # the beam of daylight from far above, falling on the floor in front of the door
+    bx, bw = WB_BEAM
+    s += f'<path d="M {bx - 70} -10 L {bx + 70} -10 L {bx + bw} {WB_FLOOR + 260} L {bx - bw} {WB_FLOOR + 260} Z" fill="url(#wbbeam)" filter="url(#b12)"/>'
+    s += f'<ellipse cx="{bx}" cy="{WB_FLOOR + 240}" rx="{bw + 40}" ry="70" fill="#dceeff" opacity="0.18" filter="url(#b20)"/>'
     return svg_render(s)
