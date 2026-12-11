@@ -8,12 +8,15 @@ GIRL = spec(kind="boy", skin="light", hair="none", hair_col="#140c08", hair_hi="
             scarf_edge="#3a6ab8", braids=True, braid_tie="#3a6ab8", lashes=True, garment="dress", col="#3a6ab8", col2="#244a86",
             pattern="plain", hs=1.08, bs=0.64, belt=None, cuff="#f4eee2", trim="#f4eee2", boots="#5a3a22", iris="#3a2414")
 GIRL_PATCHED = dict(GIRL, patches=True, patch="#8aa6d0", patch2="#b88a5a", col="#3a62a8", col2="#22427a")
-# the girl at 16 (the hook of part 1; parts 3-5): the same colours on a young woman, the patched dress, the silver crescent moon on her
+# the girl at 16 (the hook of part 1; parts 3-5; part 2 from the windy day on as GIRL_16, without the moon): the same colours on a young woman, the patched dress, the silver crescent moon on her
 # forehead and the small star on her chin (spec moon=True; pose moon 0..1 sets their light)
 GIRL_MOON = spec(kind="woman", skin="light", hair="none", hair_col="#140c08", hair_hi="#4a3426", beard=None, head="scarf", scarf_col="#f4eee2",
                  scarf_edge="#3a6ab8", braids=True, braid_tie="#3a6ab8", garment="dress", col="#3a62a8", col2="#22427a", pattern="plain",
                  patches=True, patch="#8aa6d0", patch2="#b88a5a", hs=0.95, bs=0.92, build=0.9, belt=None, cuff="#f4eee2", trim="#f4eee2",
                  boots="#5a3a22", iris="#3a2414", moon=True, star=True)
+
+# the girl at 16 before the moon (part 2 from the windy day on, part 3 until the white water): the same look without the moon and star
+GIRL_16 = dict(GIRL_MOON, moon=False, star=False)
 
 # her mother (part 1): gentle, a sage-green scarf, a warm brown dress, amber eyes (the yellow cow has the same eyes)
 MOTHER = spec(kind="woman", skin="light", hair="none", beard=None, head="scarf", scarf_col="#5e7a4e", scarf_edge="#ead9a6", garment="dress",

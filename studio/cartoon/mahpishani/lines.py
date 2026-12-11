@@ -88,17 +88,17 @@ LINES = [
  ("p2s5c",2,5,"GIRL","Nobody… Only the cow was with me.","هیچ‌کس… فقط گاو پیشم بود.","Nobody... Only the cow was with me."),
  ("p2s5d",2,5,"MOLLA_BAJI","Then tomorrow… you will spin twice as much.","پس فردا… دو برابر می‌ریسی.","Then tomorrow, you will spin twice as much."),
  ("p2s5e",2,5,"MOLLA_BAJI_W","Only the cow, hmm? We'll see.","فقط گاو، ها؟ خواهیم دید.",None),
- # s6 the next day: the wind, the old well
- ("p2s6a",2,6,"NARRATOR","The next day, a strong wind came.","روزِ بعد، بادِ تندی آمد.",None),
- ("p2s6b",2,6,"GIRL","No! Come back!","نه! برگرد!",None),
- ("p2s6c",2,6,"GIRL","It fell into the old well!","افتاد توی چاهِ قدیمی!",None),
- ("p2s6d",2,6,"GIRL","If I go home without it…","اگر بی آن برگردم خانه…","If I go home without it..."),
+ # s6 years later (the girl is 16 now), a windy day: the old well
+ ("p2s6a",2,6,"NARRATOR","Years went by. Then, one windy day…","سال‌ها گذشت. تا این‌که یک روزِ پرباد…","Years went by. Then, one windy day..."),
+ ("p2s6b",2,6,"GIRL_16","No! Come back!","نه! برگرد!",None),
+ ("p2s6c",2,6,"GIRL_16","It fell into the old well!","افتاد توی چاهِ قدیمی!",None),
+ ("p2s6d",2,6,"GIRL_16","If I go home without it…","اگر بی آن برگردم خانه…","If I go home without it..."),
  ("p2s6e",2,6,"COW","Be careful, my moon! That well is very deep.","مواظب باش، ماهِ من! آن چاه خیلی عمیق است.",None),
- ("p2s6f",2,6,"GIRL","I have to get it back.","باید پسش بگیرم.",None),
+ ("p2s6f",2,6,"GIRL_16","I have to get it back.","باید پسش بگیرم.",None),
  # s7 the bottom of the well: a little door; a voice behind it
  ("p2s7a",2,7,"NARRATOR","At the bottom of the well, there was no water… only a little door.","تهِ چاه، آبی نبود… فقط یک درِ کوچک.",
   "At the bottom of the well, there was no water... only a little door."),
- ("p2s7b",2,7,"GIRL_W","A door? Down here?","یک در؟ این پایین؟",None),
+ ("p2s7b",2,7,"GIRL_16_W","A door? Down here?","یک در؟ این پایین؟",None),
  ("p2s7c",2,7,"DIV","Who is knocking at my door?!","کیست که درِ خانه‌ی مرا می‌زند؟!","Who is knocking at my door?"),
 ]
 # speaker -> (libritts speaker id, length_scale, semitone shift, volume). The narrator is the same in every series.
@@ -114,12 +114,12 @@ VOICES = {
  "STEPSISTER": (165, 1.0, 4, 0.95),
  # part 2: the yellow cow speaks with her mother's voice (75, a little slower, a soft echo: see FX); the old she-div behind her door at the
  # bottom of the well (711, the old woman of Khosrow & Shirin, five semitones down and slowed, with a hollow echo)
- "COW": (75, 1.1, 0, 1.0),
+ "COW": (75, 1.1, 0, 1.0), "GIRL_16_W": (849, 1.2, 1, 0.8),
  "DIV": (711, 1.3, -5, 1.15),
 }
 # per-line length factors (slower takes)
 SPEED = {"p1s1a": 1.15, "p1s3d": 1.1, "p1s5e": 0.92, "p1s6e": 1.35, "p1s6g": 1.05, "p1s7e": 1.1, "p1s7f": 1.2,
-         "p2s1a": 1.1, "p2s4b": 1.35, "p2s5a": 1.1, "p2s5e": 1.05, "p2s7b": 1.15, "p2s7c": 1.3, "p2s3g": 1.08, "p2s5d": 1.1}
+         "p2s1a": 1.1, "p2s4b": 1.35, "p2s5a": 1.1, "p2s5e": 1.05, "p2s7b": 1.15, "p2s7c": 1.3, "p2s3g": 1.08, "p2s5d": 1.1, "p2s6a": 1.15}
 # per-line ffmpeg filters
 FX = {
  "p1s1a": "aecho=0.8:0.6:90:0.25",             # the girl's whisper rising from the well

@@ -60,6 +60,7 @@ def wellb(blur=0):
 
 
 GP = GIRL_PATCHED
+G16 = GIRL_16                 # the girl at 16 (from the windy day on)
 CLOSE_L = dict(rim=(6, -2), rim_col=(1.0, 0.86, 0.62), rim_str=0.6, ramp=(0, W, 0.9, 1.06))
 MEADOW_L = dict(rim=(5, -3), rim_col=(1.0, 0.94, 0.78), rim_str=0.6, ramp=(0, W, 0.96, 1.04))
 SUNSET_L = dict(rim=(6, -2), rim_col=(1.0, 0.7, 0.42), rim_str=0.85, ramp=(0, W, 0.86, 1.08), ambient=(1.0, 0.9, 0.84))
@@ -804,7 +805,7 @@ def s5():
     return [A, B, C, D, E, F1, F2]
 
 
-# ================================================================ S6 the wind and the well (94.2-115.8)
+# ================================================================ S6 years later (the girl is 16 now): the wind and the well (94.2-115.8)
 WHEAP = (250, 1432)                      # the heap of cotton in the windy meadow (x, foot)
 
 
@@ -833,8 +834,8 @@ def s6():
     # A: the windy meadow: she spins by the heap, the cow grazes; a gust snatches a ball of cotton (narration)
     durA = AU.CHASE - AU.WIND
     camA = cam_push(1.14, 1.17, 540, LIFT, durA)
-    gx_, gfeet = 470, 1446; gs = mbg.meadow_scale(gfeet)
-    gyn = feet_neck(GP, gfeet, gs)
+    gx_, gfeet = 470, 1446; gs = mbg.meadow_scale(gfeet) * 0.92
+    gyn = feet_neck(G16, gfeet, gs)
     gt = AU.GUST_T - AU.WIND
     pathA = [(WHEAP[0] + 40, WHEAP[1] - 160), (560, 1380), (760, 1400), (980, 1370), (1250, 1390)]
 
@@ -842,9 +843,9 @@ def s6():
         o = cotton_heap(*WHEAP, 300, 260, seed=61, uid="a")
         o += cow_at(t, 860, 1400, 0.9, head_down=0.8 * (1 - ease((t - gt) / 0.4)), look=0.3 * ease((t - gt) / 0.4), gx=0.6, ear=0.8)
         turn = ease((t - gt - 0.2) / 0.4)
-        q, tuftp, pinchp = spinner_q(GP, gx_, gyn, gs, t, turn=lerp(-0.1, 0.4, turn), gx=lerp(0.0, 0.9, turn), gy=0.2, brow=0.3 + 0.6 * turn,
+        q, tuftp, pinchp = spinner_q(G16, gx_, gyn, gs, t, turn=lerp(-0.1, 0.4, turn), gx=lerp(0.0, 0.9, turn), gy=0.2, brow=0.3 + 0.6 * turn,
                                      mouth_o=0.3 * turn, wind=1.0, blink=blink_at(t, 81))
-        o += at_neck(GP, P(**q), t, gx_, gyn, gs) + tuft(tuftp[0], tuftp[1], 26 * gs / 0.45, 8)
+        o += at_neck(G16, P(**q), t, gx_, gyn, gs) + tuft(tuftp[0], tuftp[1], 26 * gs / 0.45, 8)
         o += thread([tuftp, ((tuftp[0] + pinchp[0]) / 2 + 12 * math.sin(t * 5), (tuftp[1] + pinchp[1]) / 2), pinchp], width=1.8)
         o += thread([pinchp, (pinchp[0] + 10 * math.sin(t * 3), pinchp[1] + 6)], width=1.8) + spindle(pinchp[0] + 10 * math.sin(t * 3), pinchp[1] + 6,
                                                                                                     0.62 * gs, spin=t * 13, wound=0.5, ang=6 * math.sin(t * 3))
@@ -866,9 +867,9 @@ def s6():
         u = t / durB
         bx, by = ball_path(min(1.0, 0.15 + u * 0.95), pathB)
         o = cotton_ball(bx, by - 30, 44, rot=t * 500)
-        x = lerp(-120, 760, ease(u * 0.95)); feet = 1720; s = 0.74
+        x = lerp(-120, 760, ease(u * 0.95)); feet = 1720; s = 0.62
         q = talk_pose(LB, t, 83, dict(turn=0.45, gx=0.9, gy=0.2, brow=0.9, furrow=0.2, legs="walk", phase=t * 12, armL="reach", armR=(30, 40), wind=1.0))
-        o += at_feet(GP, P(**q), t, x, feet, s)
+        o += at_feet(G16, P(**q), t, x, feet, s)
         return o
     B = Shot(durB, bgB, midB, cam=cam_push(1.0, 1.03, 540, 900, durB), light=WINDY_L, grade=None, bloom=0.4, fx=[Gusts(40, 84, strength=gust)])
 
@@ -879,8 +880,8 @@ def s6():
     cxw, rim, hw = mbg.WELL
     hole_cy = (rim + mbg.WELL_BACK) / 2 - 6; hole_rx = hw - 20; hole_ry = (rim - mbg.WELL_BACK) / 2 + 12
     drop = AU.DROP_T - AU.FALL
-    bfeet, bs_ = 1060, 0.5
-    byn = feet_neck(GP, bfeet, bs_)
+    bs_ = 0.44
+    byn = 700                                # her neck when she stands behind the well (her feet are hidden by it)
 
     def midC(t):
         o = ""
@@ -889,9 +890,9 @@ def s6():
         lean = ease((t - drop - 1.0) / 0.4)
         q = talk_pose(LC, t, 85, dict(turn=lerp(0.45, 0.0, lean), gx=lerp(0.9, 0.0, lean), gy=lerp(0.2, 0.9, lean), brow=0.8, sad=0.4 * lean, tilt=0,
                                       nod=16 * lean, legs="walk" if arrive < 0.98 else "stand", phase=t * 12, wind=1.0,
-                                      armL=neck_ik(GP, x, byn, bs_, cxw + 80, 898) if lean > 0.2 else "reach",
-                                      armR=neck_ik(GP, x, byn, bs_, cxw - 80, 898) if lean > 0.2 else (30, 40)))
-        o += behind_well(at_neck(GP, P(**q), t, x, byn, bs_))
+                                      armL=neck_ik(G16, x, byn, bs_, cxw + 80, 898) if lean > 0.2 else "reach",
+                                      armR=neck_ik(G16, x, byn, bs_, cxw - 80, 898) if lean > 0.2 else (30, 40)))
+        o += behind_well(at_neck(G16, P(**q), t, x, byn, bs_))
         if t < drop:
             u = t / drop
             bx, by = ball_path(u, [(-60, 1440), (180, 1470), (430, 985), (520, 960)])
@@ -912,9 +913,9 @@ def s6():
     dx_, dyn, ds = zx(cxw), zy(byn), bs_ * ZW[2]
 
     def midD(t):
-        q = tp(LD, t, 87, turn=0.0, gx=0.1, gy=0.9, sad=0.8, brow=0.8, furrow=-0.3, nod=16, armL=neck_ik(GP, dx_, dyn, ds, zx(cxw + 80), zy(898)),
-               armR=neck_ik(GP, dx_, dyn, ds, zx(cxw - 80), zy(898)), wind=0.8)
-        return behind_well(at_neck(GP, q, t, dx_, dyn, ds), ZW)
+        q = tp(LD, t, 87, turn=0.0, gx=0.1, gy=0.9, sad=0.8, brow=0.8, furrow=-0.3, nod=16, armL=neck_ik(G16, dx_, dyn, ds, zx(cxw + 80), zy(898)),
+               armR=neck_ik(G16, dx_, dyn, ds, zx(cxw - 80), zy(898)), wind=0.8)
+        return behind_well(at_neck(G16, q, t, dx_, dyn, ds), ZW)
     D = Shot(durD, bgW, midD, cam=cam_push(1.0, 1.04, 540, 900, durD), bg_par=1.0, light=WINDY_L, grade=None, bloom=0.4,
              fx=[Gusts(20, 88, strength=gust)])
 
@@ -936,8 +937,8 @@ def s6():
     def midF1(t):
         firm = ease((t - 1.4) / 0.3)
         q = tp(LF, t, 90, turn=0.05, gx=0.15, gy=-0.3 + 0.2 * firm, sad=0.1, brow=-0.2 - 0.2 * firm, furrow=0.8, smile=-0.1, nod=6 + 8 * firm,
-               armL=neck_ik(GP, dx_, dyn, ds, zx(cxw + 80), zy(898)), armR=neck_ik(GP, dx_, dyn, ds, zx(cxw - 80), zy(898)), wind=0.8)
-        return behind_well(at_neck(GP, P(**q), t, dx_, dyn, ds), ZW)
+               armL=neck_ik(G16, dx_, dyn, ds, zx(cxw + 80), zy(898)), armR=neck_ik(G16, dx_, dyn, ds, zx(cxw - 80), zy(898)), wind=0.8)
+        return behind_well(at_neck(G16, P(**q), t, dx_, dyn, ds), ZW)
     F1 = Shot(durF1, bgW, midF1, cam=cam_push(1.04, 1.08, 540, 900, durF1), bg_par=1.0, light=WINDY_L, grade=None, bloom=0.4,
               fx=[Gusts(20, 91, strength=gust)])
 
@@ -948,10 +949,10 @@ def s6():
 
     def midF2(t):
         u = ease(t / 2.6)
-        yn = lerp(700, 1300, u)
-        s = 0.5
+        yn = lerp(720, 1340, u)
+        s = 0.44
         q = P(turn=0.1, gx=0.1, gy=-0.6, brow=0.6, furrow=0.3, armR=("ik", -6, -470), armL=("ik", 8, -360), wind=0.6, blink=blink_at(t, 92))
-        return rope((rx_, 600), (rx_, 1500), sag=0, col="#b8a47e", w=5) + at_neck(GP, q, t, rx_ - 2, yn, s)
+        return rope((rx_, 600), (rx_, 1500), sag=0, col="#b8a47e", w=5) + at_neck(G16, q, t, rx_ - 2, yn, s)
     F2 = Shot(durF2, mp("well_windy", lambda: mbg.well("windy")), midF2, fg=mp("wellfront_windy", lambda: mbg.well_front("windy")), cam=camF, bg_par=1.0,
               light=WINDY_L, grade=None, bloom=0.4, fade_out=0.8, fx=[Gusts(20, 93, strength=gust)])
     return [A, B, C, D, E, F1, F2]
@@ -959,7 +960,7 @@ def s6():
 
 # ================================================================ S7 the bottom of the well (115.8-134.4): the little door
 ROPE_X = 360
-GB = (330, 1400, 0.56)          # the girl at the bottom: x, feet, scale (background coordinates)
+GB = (330, 1400, 0.5)           # the girl at the bottom: x, feet, scale (background coordinates)
 
 
 def wisp(x, y, k=1.0):
@@ -977,12 +978,12 @@ def s7():
 
     def midA(t):
         o = rope((ROPE_X, -60), (ROPE_X + 6 * math.sin(t * 1.5) * (t > land), 1430), sag=0, col="#b8a47e", w=5)
-        yn_land = feet_neck(GP, gfeet, gs)
+        yn_land = feet_neck(G16, gfeet, gs)
         if t < land:
             u = ease(t / land)
             yn = lerp(-200, yn_land, u)
             q = P(turn=0.1, gx=0.0, gy=0.6, brow=0.4, armR=("ik", 30 - 6, -470), armL=("ik", 30 + 8, -360), wind=0.3, blink=blink_at(t, 101))
-            o += at_neck(GP, q, t, ROPE_X - 30 * gs * 0.64, yn, gs)
+            o += at_neck(G16, q, t, ROPE_X - 30 * gs * G16["bs"], yn, gs)
         else:
             dip = math.sin(min(1.0, (t - land) / 0.35) * math.pi) * 12
             look = t - land
@@ -990,7 +991,7 @@ def s7():
             q = P(turn=max(-0.6, min(0.6, turn)), gx=max(-1, min(1, turn * 1.6)), gy=-0.3 + 0.3 * ease((look - 1.6) / 0.5), brow=0.6 + 0.3 * ease((look - 1.6) / 0.5),
                   mouth_o=0.2 * ease((look - 1.8) / 0.4), armR="relaxed", armL=("ik", 120, -300) if look < 0.3 else "relaxed", wind=0.1,
                   blink=blink_at(t, 102))
-            o += at_neck(GP, q, t, gx_, yn_land + dip, gs)
+            o += at_neck(G16, q, t, gx_, yn_land + dip, gs)
         o += wisp(560, sill - 10)
         return o
     A = Shot(durA, wellb(), midA, cam=camA, bg_par=1.0, light=WELLB_L, grade="night", bloom=0.8, fade_in=0.6,
@@ -999,10 +1000,10 @@ def s7():
 
     # B/C/D: the door close (zoom about (540, 1900) keeps the sill above the subtitles)
     camB = lambda k0, k1, d: cam_push(k0, k1, 540, LIFT, d)
-    gyn = feet_neck(GP, gfeet, gs)
+    gyn = feet_neck(G16, gfeet, gs)
     durB = AU.KNOCK_T - AU.DOOR
     LB = L(AU.DOOR, "p2s7b")
-    cB = camB(1.34, 1.38, durB)
+    cB = camB(1.27, 1.3, durB)
 
     def midB(t):
         step = ease(t / 0.9)
@@ -1010,13 +1011,13 @@ def s7():
         down = ease((t - 1.5) / 0.4)
         q = tp(LB, t, 104, turn=0.45, gx=0.85, gy=lerp(-0.1, 0.7, down), brow=0.8, furrow=-0.3, legs="walk" if t < 0.9 else "stand", phase=t * 6,
                armR="relaxed", armL="relaxed", wind=0.1)
-        return at_neck(GP, q, t, x, gyn, gs) + wisp(560, sill - 10)
+        return at_neck(G16, q, t, x, gyn, gs) + wisp(560, sill - 10)
     B = Shot(durB, wellb(), midB, cam=cB, bg_par=1.0, light=WELLB_L, grade="night", bloom=0.8,
              fx=[Glow(lambda t: cam_xy(cB, t, (x0 + x1) / 2, sill - 30), 220, (255, 180, 90), 0.4),
                  Motes(30, 105, (220, 236, 255), (300, 0, 760, 1500), (2, 12), (1.2, 2.6), 100)])
 
     durC = AU.VOICE - AU.KNOCK_T
-    cC = camB(1.38, 1.4, durC)
+    cC = camB(1.3, 1.32, durC)
     kn = [AU.KNOCK_T + 0.6 - AU.KNOCK_T, 1.0, 1.4]
 
     def midC(t):
@@ -1024,27 +1025,27 @@ def s7():
         hit = max([max(0.0, 1 - abs(t - k) / 0.12) for k in kn])
         reach = ease((t - 0.2) / 0.35) * (1 - ease((t - 1.7) / 0.3))
         hand = (lerp(x + 60, x0 + 24 - 26 * hit, reach), lerp(gyn + 260, 980, reach))
-        q = P(turn=0.45, gx=0.85, gy=0.0, brow=0.7, furrow=0.2, armL=neck_ik(GP, x, gyn, gs, *hand) if reach > 0.05 else "relaxed", armR="chest",
+        q = P(turn=0.45, gx=0.85, gy=0.0, brow=0.7, furrow=0.2, armL=neck_ik(G16, x, gyn, gs, *hand) if reach > 0.05 else "relaxed", armR="chest",
               wind=0.1, blink=blink_at(t, 106))
-        return at_neck(GP, q, t, x, gyn, gs) + wisp(560, sill - 10)
+        return at_neck(G16, q, t, x, gyn, gs) + wisp(560, sill - 10)
     C = Shot(durC, wellb(), midC, cam=cC, bg_par=1.0, light=WELLB_L, grade="night", bloom=0.8,
              fx=[Glow(lambda t: cam_xy(cC, t, (x0 + x1) / 2, sill - 30), 220, (255, 180, 90), 0.4)])
 
     # D: the voice: the light flares, dust falls, the ground shakes; she jumps back (the end card comes on this picture)
     durD = AU.TOTAL - AU.VOICE
     LV = AU.LINES[-1][1] - AU.VOICE
-    cD = shake(camB(1.4, 1.46, durD), [LV - 0.1, LV + 0.9], amp=9, dur=0.6)
+    cD = shake(camB(1.32, 1.37, durD), [LV - 0.1, LV + 0.9], amp=9, dur=0.6)
 
     def midD(t):
         jump = ease((t - LV - 0.05) / 0.25)
         x = lerp(330, 268, jump)
         hop = 40 * math.sin(min(1.0, max(0.0, (t - LV - 0.05) / 0.3)) * math.pi)
         trem = 3 * math.sin(t * 40) * ease((t - LV) / 0.3)
-        ex, ey = head_xy(GP, x, gyn, gs, 0, -150)
+        ex, ey = head_xy(G16, x, gyn, gs, 0, -150)
         q = P(turn=lerp(0.45, 0.35, jump), gx=0.9, gy=-0.2, brow=0.4 + 0.6 * jump, furrow=-0.8 * jump, mouth_o=0.7 * jump, smile=-0.3,
               armL="chest" if jump > 0.5 else "relaxed", armR="chest",
               tilt=-6 * jump, nod=-6 * jump, wind=0.2, blink=0.0 if jump > 0.3 else blink_at(t, 107))
-        o = at_neck(GP, P(**q), t, x + trem, gyn - hop, gs) + wisp(560, sill - 10, 1.0)
+        o = at_neck(G16, P(**q), t, x + trem, gyn - hop, gs) + wisp(560, sill - 10, 1.0)
         # a huge shadow passes behind the light under the door
         sh = (t - LV - 1.4) / 1.6
         if 0 < sh < 1:

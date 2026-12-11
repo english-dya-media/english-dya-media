@@ -10,7 +10,7 @@ lifts her head: "Don't cry, my moon. Put the cotton in my mouth." "In your mouth
 her mouth and the girl winds it on her spindle: "Thread! Look… fine white thread!" "Take the thread, my moon. And tell no one."; sunset: a
 basket of thread balls, the heap gone, she hugs the cow), s5 76.8 (home at dusk: Molla Baji with her hands on her hips; a ball of thread:
 "All of it? So fine… like silk." "Who helped you?" "Nobody… Only the cow was with me." "Then tomorrow… you will spin twice as much."; she
-looks at the cow: "Only the cow, hmm? We'll see."), s6 94.2 (the next day, the wind: a ball of cotton flies off the heap and bounces away;
+looks at the cow: "Only the cow, hmm? We'll see."), s6 94.2 ("Years went by. Then, one windy day…": the girl is 16 now; a ball of cotton flies off the heap and bounces away;
 "No! Come back!"; it drops into the old well: "It fell into the old well!" "If I go home without it…" the cow: "Be careful, my moon! That
 well is very deep." "I have to get it back."; she climbs down the rope), s7 115.8 (the dry bottom of the well, a beam of daylight: "At the
 bottom of the well, there was no water… only a little door."; a wisp of her cotton under it: "A door? Down here?"; she knocks; the light
@@ -51,7 +51,7 @@ WHO = 82.6                     # "Who helped you?"
 NOBODY = 83.9                  # the girl: "Nobody… Only the cow was with me."
 TWICE = 86.4                   # Molla Baji: "Then tomorrow… you will spin twice as much."
 SEE = 89.4                     # Molla Baji looks at the cow: "Only the cow, hmm? We'll see."
-WIND = 94.2                    # the windy meadow (narration); a gust snatches a ball of cotton
+WIND = 94.2                    # years later (the girl is 16), the windy meadow (narration); a gust snatches a ball of cotton
 GUST_T = 96.8
 CHASE = 98.2                   # the girl runs after it: "No! Come back!"
 FALL = 100.6                    # the old well: the ball bounces on the rim and drops in; she leans over: "It fell into the old well!"
