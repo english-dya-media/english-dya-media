@@ -149,6 +149,65 @@ LINES = [
   "She hid her shining face under her scarf..."),
  ("p3s8b",3,8,"MOLLA_BAJI_SHARP","Where were you all day? What are you hiding?","تمامِ روز کجا بودی؟ چه چیزی را قایم کرده‌ای؟",None),
  ("p3s8c",3,8,"MOLLA_BAJI_SHARP","Where did you get that?!","این را از کجا آورده‌ای؟!","Where did you get that?"),
+ # ---------------------------------------------------------------- part 4 · The Stepsister
+ # s1 hook: the yard at dusk: the stepsister (16) pulls back her scarf, proud… and a donkey's tail flops down from her forehead
+ ("p4s1a",4,1,"STEPSISTER_16","Mother, look! Do I shine like the moon?","مادر، ببین! من هم مثلِ ماه می‌درخشم؟",None),
+ # s3 the yard at night, where part 3 ended: the girl tells the truth; Molla Baji's plan
+ ("p4s3a",4,3,"GIRL_16","An old div gave it to me… at the bottom of the well.","یک دیوِ پیر این را به من داد… تهِ چاه.",
+  "An old deev gave it to me... at the bottom of the well."),
+ ("p4s3b",4,3,"MOLLA_BAJI_W","A div… who gives moons?","دیوی… که ماه می‌بخشد؟","A deev... who gives moons?"),
+ ("p4s3c",4,3,"MOLLA_BAJI","Daughter! Tomorrow, you are going down that well.","دخترم! فردا، تو می‌روی تهِ آن چاه.",None),
+ ("p4s3d",4,3,"STEPSISTER_16","Me? Down a dirty old well?","من؟ تهِ یک چاهِ کثیفِ قدیمی؟",None),
+ ("p4s3e",4,3,"MOLLA_BAJI","Do you want a moon on your forehead, or not?","ماه روی پیشانی‌ات می‌خواهی، یا نه؟",None),
+ ("p4s3f",4,3,"STEPSISTER_16","A moon? …Yes!","ماه؟ …آره!","A moon? ... Yes!"),
+ # s4 the next morning: down the well; the little door
+ ("p4s4a",4,4,"NARRATOR","So the next morning, the stepsister climbed down the old well.","پس صبحِ فردا، دخترِ نامادری از چاهِ قدیمی پایین رفت.",None),
+ ("p4s4b",4,4,"STEPSISTER_16","Ugh! It's dark and dirty down here!","اَه! این پایین تاریک و کثیف است!",None),
+ ("p4s4c",4,4,"STEPSISTER_16","Hey! Old div! Open this door!","آهای! دیوِ پیر! این در را باز کن!","Hey! Old deev! Open this door!"),
+ ("p4s4d",4,4,"DIV","Who is banging on my door?!","کیست که این‌طور به درِ من می‌کوبد؟!","Who is banging on my door?"),
+ ("p4s4e",4,4,"STEPSISTER_16","Me! Now give me a moon!","من! حالا یک ماه به من بده!",None),
+ # s5 the div's house (clean since part 3): "Knock it down!" — and she does; the hair; the rules
+ ("p4s5a",4,5,"DIV","Hmph. This is my house. Knock it down! Break everything!","هوم. این خانه‌ی من است. خرابش کن! همه‌چیز را بشکن!",
+  "Hmm. This is my house. Knock it down! Break everything!"),
+ ("p4s5b",4,5,"STEPSISTER_16","Fine!","باشه!",None),
+ ("p4s5c",4,5,"NARRATOR","And she did. She broke the pots, the jars… everything.","و همین کار را کرد. کوزه‌ها، خمره‌ها… همه‌چیز را شکست.",
+  "And she did. She broke the pots, the jars... everything."),
+ ("p4s5d",4,5,"DIV","Now, look in my hair. Is it full of lice?","حالا، توی موهایم را نگاه کن. پر از شپش است؟",None),
+ ("p4s5e",4,5,"STEPSISTER_16","Ew! Yes! It's full of lice! Disgusting!","ایش! آره! پر از شپش است! حال‌به‌هم‌زن!",None),
+ ("p4s5f",4,5,"DIV","Hmph. On your way up, a yellow water will come. Don't touch it.","هوم. سرِ راهت، یک آبِ زرد می‌آید. به آن دست نزن.",
+  "Hmm. On your way up, a yellow water will come. Don't touch it."),
+ ("p4s5g",4,5,"DIV","Then a white water will come. Wash your face in it.","بعد یک آبِ سفید می‌آید. صورتت را با آن بشوی.",None),
+ ("p4s5h",4,5,"STEPSISTER_16","Yeah, yeah.","باشه، باشه.",None),
+ # s6 the shaft: the yellow water
+ ("p4s6a",4,6,"STEPSISTER_16","Gold water! She wants to keep it for herself!","آبِ طلا! می‌خواهد آن را برای خودش نگه دارد!",None),
+ ("p4s6b",4,6,"NARRATOR","She didn't listen… and washed her face in the yellow water.","او گوش نکرد… و صورتش را با آبِ زرد شست.",
+  "She didn't listen... and washed her face in the yellow water."),
+ # s7 home at dusk: the donkey's tail
+ ("p4s7a",4,7,"MOLLA_BAJI","My daughter! Show me your moon!","دخترم! ماهت را نشانم بده!",None),
+ ("p4s7b",4,7,"STEPSISTER_16","Mother, look! Do I shine like the moon?","مادر، ببین! من هم مثلِ ماه می‌درخشم؟",None),
+ ("p4s7c",4,7,"MOLLA_BAJI_SHARP","Aaah! A donkey's tail!","وای! دُمِ خر!","Ahhh! A donkey's tail!"),
+ ("p4s7d",4,7,"STEPSISTER_16","A WHAT?!","یک چی؟!","A what?!"),
+ # s8 the plot: Molla Baji blames the cow; in bed she pretends to be ill; the weak father
+ ("p4s8a",4,8,"MOLLA_BAJI_W","That yellow cow… she is the one who helps that girl.","آن گاوِ زرد… اوست که به آن دختر کمک می‌کند.",
+  "That yellow cow... she is the one who helps that girl."),
+ ("p4s8b",4,8,"MOLLA_BAJI_ILL","Oh… I'm so sick… Only the yellow cow's meat can cure me.","آخ… خیلی مریضم… فقط گوشتِ گاوِ زرد مرا خوب می‌کند.",
+  "Oh... I'm so sick... Only the yellow cow's meat can cure me."),
+ ("p4s8c",4,8,"FATHER","The cow? …If it will make you well… all right.","گاو؟ …اگر حالت را خوب می‌کند… باشد.",
+  "The cow? ... If it will make you well... all right."),
+ # s9 the cow's goodbye at night; the morning after (the cow is led away, not shown); the jar under the tree
+ ("p4s9a",4,9,"GIRL_16","Mother! They want to take you away!","مادر! می‌خواهند تو را ببرند!",None),
+ ("p4s9b",4,9,"COW","Don't be sad, my moon. Don't eat my meat.","غصه نخور، ماهِ من. از گوشتِ من نخور.",None),
+ ("p4s9c",4,9,"COW","Keep my bones in a jar, and bury them under the tree.","استخوان‌هایم را توی یک کوزه بگذار، و زیرِ درخت چالشان کن.",None),
+ ("p4s9d",4,9,"NARRATOR","In the morning, the yellow cow was taken away… and the girl did as her mother said.",
+  "صبح، گاوِ زرد را بردند… و دختر همان کاری را کرد که مادرش گفته بود.",
+  "In the morning, the yellow cow was taken away... and the girl did as her mother said."),
+ # s10 the king's festival; the rice and the lentils
+ ("p4s10a",4,10,"NARRATOR","Then one day, the king held a great festival… and every girl in town was invited.",
+  "تا این‌که یک روز، پادشاه جشنِ بزرگی گرفت… و همه‌ی دخترهای شهر دعوت بودند.",
+  "Then one day, the king held a great festival... and every girl in town was invited."),
+ ("p4s10b",4,10,"MOLLA_BAJI_SHARP","Sort the rice from the lentils before we come back!","تا برگردیم، برنج‌ها را از عدس‌ها جدا کن!",None),
+ ("p4s10c",4,10,"STEPSISTER_16","Every grain! Ha!","تک‌تکِ دانه‌ها را! ها!","Every grain! Ha ha!"),
+ ("p4s10d",4,10,"GIRL_16","Before night? It's impossible…","تا شب؟ غیرممکن است…","Before night? It's impossible..."),
 ]
 # speaker -> (libritts speaker id, length_scale, semitone shift, volume). The narrator is the same in every series.
 # Pick ids that fit each role and differ from the other roles of the same part; "_W" roles are whispers.
@@ -165,6 +224,9 @@ VOICES = {
  # bottom of the well (711, the old woman of Khosrow & Shirin, five semitones down and slowed, with a hollow echo)
  "COW": (75, 1.1, 0, 1.0), "GIRL_16_W": (849, 1.2, 1, 0.8),
  "DIV": (711, 1.3, -5, 1.15),
+ # part 4: the stepsister at 16 (165 as when she was a child, two semitones up instead of four: still whiny); Molla Baji pretending to be
+ # ill (260 slowed, a weak tremble: see FX)
+ "STEPSISTER_16": (165, 1.0, 2, 1.0), "MOLLA_BAJI_ILL": (260, 1.2, 0, 1.0),
 }
 # per-line length factors (slower takes)
 SPEED = {"p1s1a": 1.15, "p1s3d": 1.1, "p1s5e": 0.92, "p1s6e": 1.35, "p1s6g": 1.05, "p1s7e": 1.1, "p1s7f": 1.2,
@@ -172,7 +234,10 @@ SPEED = {"p1s1a": 1.15, "p1s3d": 1.1, "p1s5e": 0.92, "p1s6e": 1.35, "p1s6g": 1.0
          # part 3: the div speaks a little faster than behind her door (she is talking now, not booming); the white water and the light slower
          "p3s1a": 0.85, "p3s3e": 0.85, "p3s3g": 0.82, "p3s4b": 0.82, "p3s4e": 0.8, "p3s4g": 1.0, "p3s5a": 0.85, "p3s5c": 0.82, "p3s5d": 0.85,
          "p3s6a": 0.82, "p3s6b": 0.82, "p3s3d": 1.1, "p3s4c": 1.15, "p3s6c": 1.1, "p3s7b": 1.05, "p3s7c": 1.05, "p3s7d": 1.4, "p3s7e": 1.05,
-         "p3s8a": 1.05, "p3s8c": 1.4}
+         "p3s8a": 1.05, "p3s8c": 1.4,
+         # part 4: the div as in part 3; the stepsister quick and bossy; the cow's goodbye slow
+         "p4s4d": 0.85, "p4s5a": 0.82, "p4s5d": 0.85, "p4s5f": 0.82, "p4s5g": 0.82, "p4s3a": 1.05, "p4s3b": 1.1, "p4s3f": 1.1,
+         "p4s7d": 1.1, "p4s8a": 1.05, "p4s8c": 1.1, "p4s9b": 1.08, "p4s9c": 1.08, "p4s10d": 1.15}
 # per-line ffmpeg filters
 FX = {
  "p1s1a": "aecho=0.8:0.6:90:0.25",             # the girl's whisper rising from the well
@@ -195,4 +260,13 @@ FX = {
  "p3s6c": "aecho=0.8:0.5:45:0.12", "p3s6d": "aecho=0.8:0.5:45:0.12",
  "p3s7d": "aecho=0.8:0.6:90:0.25",             # the same words as the hook of part 1, at the rim of the well
  "p3s7e": "aecho=0.8:0.55:60:0.22",            # the cow's soft magic
+ # part 4: the bottom of the well; the div's door; her house; the shaft; the cow; Molla Baji's fake illness (a weak tremble)
+ "p4s4b": "aecho=0.8:0.6:70:0.3", "p4s4c": "aecho=0.8:0.6:70:0.3", "p4s4e": "aecho=0.8:0.6:70:0.28",
+ "p4s4d": "aecho=0.8:0.6:110:0.32",
+ "p4s5a": "aecho=0.8:0.5:45:0.16", "p4s5b": "aecho=0.8:0.5:45:0.12", "p4s5d": "aecho=0.8:0.5:45:0.16", "p4s5e": "aecho=0.8:0.5:45:0.12",
+ "p4s5f": "aecho=0.8:0.5:45:0.16", "p4s5g": "aecho=0.8:0.5:45:0.16", "p4s5h": "aecho=0.8:0.5:45:0.12",
+ "p4s6a": "aecho=0.8:0.6:70:0.26",
+ "p4s9b": "aecho=0.8:0.55:60:0.22", "p4s9c": "aecho=0.8:0.55:60:0.22",
+ "p4s8b": "vibrato=f=5:d=0.22",
+ "p4s9a": "vibrato=f=5.5:d=0.12",              # the girl near tears
 }

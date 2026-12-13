@@ -933,6 +933,8 @@ def head(c, S, p, t):
         o += moon_mark(c, S, p, t)
     if p.get("veil", 0) > 0 and S["head"] == "scarf":     # Mah Pishani part 3: the scarf pulled down over the brow and up over the chin
         o += veil(c, S, p, t)
+    if S.get("donkey_tail") and p.get("tail", 1.0) > 0:  # Mah Pishani part 4: the stepsister's donkey's tail (over the veil's edge)
+        o += donkey_tail(c, S, p, t)
     if p["glow"] > 0:   # the omen: blood-red glow at the roots of the hair
         g = p["glow"]
         o += (f'<path d="M -104 -236 C -112 -290, -80 -336, 0 -356 C 80 -336, 112 -290, 104 -236" stroke="#ff2a1a" stroke-width="{c.sw(14)}" fill="none" opacity="{0.55*g:.2f}" filter="url(#glowf)"/>'
@@ -993,6 +995,49 @@ def moon_mark(c, S, p, t):
         o += (f'<circle cx="{fmt(sx)}" cy="{fmt(sy)}" r="16" fill="#fff6d0" opacity="{0.35 * k * tw:.2f}" filter="url(#glowf)"/>'
               f'<path d="M {P(pts)} Z" fill="#fff8dc" stroke="#b8a46a" stroke-width="{c.sw(1.2)}" opacity="{min(1.0, 0.25 + 0.75 * k):.2f}"/>')
     return o
+
+def donkey_tail(c, S, p, t):
+    """Mah Pishani part 4: a donkey's tail growing from the middle of the forehead (spec donkey_tail=True). It flops over to the picture's
+    right, past the outer corner of the eye, and hangs down beside the cheek to below the jaw, ending in a dark tuft, so the eyes and
+    mouth stay free. pose tail 0..1: how much of it there is (it grows out of the forehead); tail_wag: extra swing of the end (-1..1, +
+    outwards), on top of a slow sway of its own; with veil > 0 its root comes out from under the scarf's brow band."""
+    k = max(0.0, min(1.0, p.get("tail", 1.0)))
+    fx = 12 * p["turn"]
+    yr = -250.0
+    if p.get("veil", 0) > 0 and S["head"] == "scarf":
+        yr = max(yr, -262 + 50 * min(1.0, p["veil"]) - 2)
+    wag = p.get("tail_wag", 0.0) + 0.18 * math.sin(t * 2.3) + 0.08 * math.sin(t * 5.1 + 1.0)
+    col = S.get("tail_col", "#8d7c6a"); dark = S.get("tail_dark", "#5e4f42"); hi = S.get("tail_hi", "#b4a490"); tuft = S.get("tail_tuft", "#2a1c14")
+    sp = [(fx + 2, yr), (fx + 64, yr + 2), (fx + 110 + 10 * wag, yr + 64), (fx + 118 + 46 * wag, yr + 246)]
+    n = 18
+    pts = [_bez(*sp, u * k / n) for u in range(n + 1)]
+    L_, R_ = [], []
+    for i, (x, y) in enumerate(pts):
+        (xa, ya), (xb, yb) = pts[max(0, i - 1)], pts[min(n, i + 1)]
+        dx, dy = xb - xa, yb - ya; ln = math.hypot(dx, dy) or 1
+        nx, ny = -dy / ln, dx / ln
+        w = lerp(15, 9, i / n)
+        L_.append((x + nx * w, y + ny * w)); R_.append((x - nx * w, y - ny * w))
+    body = "M " + P(L_ + R_[::-1]) + " Z"
+    o = (f'<path d="{body}" fill="{col}" stroke="{OUT}" stroke-width="{c.sw(2.4)}" stroke-linejoin="round"/>'
+         f'<path d="M {P(pts[1:-1])}" stroke="{hi}" stroke-width="{c.sw(3)}" fill="none" opacity="0.6" transform="translate(-3,-2)"/>')
+    for i in range(2, n - 1, 3):          # little bands of hair along it
+        (x, y), (xb, yb) = pts[i], pts[i + 1]
+        o += f'<path d="M {fmt(x - 6)} {fmt(y)} q 6 4 12 0" stroke="{dark}" stroke-width="{c.sw(1.8)}" fill="none" opacity="0.8"/>'
+    o += f'<ellipse cx="{fmt(fx + 2)}" cy="{fmt(yr + 2)}" rx="16" ry="9" fill="{dark}" stroke="{OUT}" stroke-width="{c.sw(1.8)}"/>'
+    if k > 0.55:                          # the tuft at its end: a dark brush of hair
+        (ex, ey), (px_, py_) = pts[-1], pts[-3]
+        ang = math.degrees(math.atan2(ey - py_, ex - px_)) - 90
+        sz = min(1.0, (k - 0.55) / 0.45)
+        sway = 6 * math.sin(t * 4.0)
+        tf = (f"M -12 -6 C -26 20, -24 52, -10 {fmt(70 * sz)} C -4 {fmt(80 * sz)}, 6 {fmt(80 * sz)}, 12 {fmt(68 * sz)} "
+              f"C 26 50, 24 18, 12 -6 Z")
+        strands = "".join(f'<path d="M {sx} 6 Q {fmt(sx * 1.4 + sway * 0.3)} {fmt(40 * sz)} {fmt(sx * 1.2 + sway)} {fmt(74 * sz)}" stroke="#4a3a2c" '
+                          f'stroke-width="{c.sw(1.6)}" fill="none" opacity="0.8"/>' for sx in (-8, -2, 4, 9))
+        o += (f'<g transform="translate({fmt(ex)},{fmt(ey)}) rotate({fmt(ang)})">'
+              f'<path d="{tf}" fill="{tuft}" stroke="{OUT}" stroke-width="{c.sw(2)}"/>{strands}</g>')
+    return o
+
 
 # ============================================================== body
 FEET = 1290

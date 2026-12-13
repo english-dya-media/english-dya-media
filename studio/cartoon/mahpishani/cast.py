@@ -61,3 +61,15 @@ CLASSMATE_B = spec(kind="boy", skin="olive", hair="none", beard=None, head="scar
 CLASSMATE_C = spec(kind="boy", skin="light", hair="none", beard=None, head="scarf", scarf_col="#e8dcc0", scarf_edge="#7a5aa0", garment="dress",
                    col="#4a7a6a", col2="#2e5446", pattern="plain", lashes=True, hs=1.08, bs=0.61, belt=None, cuff="#e8dcc0", trim="#e8dcc0",
                    iris="#2a170c")
+
+# the stepsister at 16 (part 4 on): the child's colours on a young woman: the pink scarf with silver coins on its edge, the orange brocade dress,
+# her mother's green eyes, a pout (low brows)
+STEPSISTER_16 = spec(kind="woman", skin="light", hair="none", hair_col="#2a1a10", beard=None, head="scarf", scarf_col="#e05a8a", scarf_edge="#f6d44a",
+                     coins=True, garment="dress", col="#e8862a", col2="#b0601a", pattern="brocade", hs=0.97, bs=0.9, build=0.95, belt=None,
+                     cuff="#f6d44a", trim="#f6d44a", boots="#8a2a2a", iris="#4f8a2a", brow_k=1.1)
+# after the yellow water: the donkey's tail on her forehead (chars spec donkey_tail; pose tail 0..1, tail_wag)
+STEPSISTER_TAIL = dict(STEPSISTER_16, donkey_tail=True)
+# the festival (part 4 end, part 5): her best dress, a long rose veil (pulled down with pose veil: the tail still hangs out under it)
+STEPSISTER_FEST = dict(STEPSISTER_TAIL, scarf_col="#f07aa8", scarf_edge="#ffe070", col="#d8402a", col2="#9a2a1a", trim="#ffe070", cuff="#ffe070")
+# Molla Baji dressed for the king's festival: her gold diadem over the purple scarf
+MOLLA_BAJI_FEST = dict(MOLLA_BAJI, diadem=True)
