@@ -17,7 +17,7 @@ a beam of daylight `WB_BEAM`, the floor from `WB_FLOOR`)."""
 import math, random
 from PIL import Image, ImageFilter
 from film import svg_render, W, H
-from bgs import FILTERS, lg, rg, ridge, hill, clouds, poplar, grass_tufts, oak, stars, puffy, boulder
+from bgs import FILTERS, lg, rg, ridge, hill, clouds, poplar, grass_tufts, oak, stars, puffy, boulder, oil_lamp
 
 OUTL = "#2a1608"
 
@@ -743,4 +743,284 @@ def well_bottom(pal="dim"):
     bx, bw = WB_BEAM
     s += f'<path d="M {bx - 70} -10 L {bx + 70} -10 L {bx + bw} {WB_FLOOR + 260} L {bx - bw} {WB_FLOOR + 260} Z" fill="url(#wbbeam)" filter="url(#b12)"/>'
     s += f'<ellipse cx="{bx}" cy="{WB_FLOOR + 240}" rx="{bw + 40}" ry="70" fill="#dceeff" opacity="0.18" filter="url(#b20)"/>'
+    return svg_render(s)
+
+
+# ---------------------------------------------------------------- part 3: the old she-div's house under the well
+DH_FLOOR = 1180                           # the foot of the back wall: people at feet y 1300-1650 (house_scale(y)); lift with a zoom about y 1900
+DH_HEARTH = (60, 640, 430, 1172)          # the clay hearth at the left: x0, top of its hood, x1, the floor of the fire box
+DH_FIRE = (245, 1150)                     # where the scenes draw the fire (clean house)
+DH_DOOR = (462, 836, 622, 1186)           # the little door to the well, at the back: x0, top of the arch, x1, sill
+DH_SHELVES = (690, 1062, (700, 870))      # the shelves at the right: x0, x1, the boards' y
+DH_BED = (700, 1040, 1080, 1212)          # the old bed at the back right: x0, top of the heap of quilts, x1, foot
+DH_LAMP = (560, 452)                      # the hanging oil lamp's flame
+DH = {"messy": dict(wall=("#5e4c3c", "#3c3026"), floor=("#4c3e30", "#251c14"), vault="#1e1712", tint=("#141c2c", 0.28)),
+      "clean": dict(wall=("#7e6046", "#54402e"), floor=("#6e563c", "#3a2c1e"), vault="#2a2018", tint=("#ff9a40", 0.05))}
+
+
+def house_scale(y):
+    """a person's scale for feet at y in div_house()"""
+    return 0.30 + (y - DH_FLOOR) / (1700 - DH_FLOOR) * 0.32
+
+
+def _pot(x, base, h, col="#a8643a", dark="#6a3a1e", kind=0, tilt=0.0, broken=False):
+    """a clay pot / jar / bowl standing on its base at (x, base): kind 0 a round pot, 1 a tall jar with a neck, 2 a wide bowl, 3 a jug"""
+    w = h * (0.8 if kind == 0 else (0.55 if kind == 1 else (1.5 if kind == 2 else 0.6)))
+    if kind == 2:
+        d = f"M {x - w / 2:.0f} {base - h:.0f} C {x - w / 2:.0f} {base - h * 0.1:.0f}, {x + w / 2:.0f} {base - h * 0.1:.0f}, {x + w / 2:.0f} {base - h:.0f} Z"
+    elif kind == 1:
+        d = (f"M {x - w * 0.22:.0f} {base - h:.0f} L {x - w * 0.22:.0f} {base - h * 0.82:.0f} C {x - w * 0.7:.0f} {base - h * 0.7:.0f}, {x - w * 0.6:.0f} {base - h * 0.1:.0f}, "
+             f"{x - w * 0.3:.0f} {base:.0f} L {x + w * 0.3:.0f} {base:.0f} C {x + w * 0.6:.0f} {base - h * 0.1:.0f}, {x + w * 0.7:.0f} {base - h * 0.7:.0f}, "
+             f"{x + w * 0.22:.0f} {base - h * 0.82:.0f} L {x + w * 0.22:.0f} {base - h:.0f} Z")
+    else:
+        d = (f"M {x - w * 0.3:.0f} {base - h:.0f} C {x - w * 0.75:.0f} {base - h * 0.8:.0f}, {x - w * 0.62:.0f} {base - h * 0.05:.0f}, {x - w * 0.25:.0f} {base:.0f} "
+             f"L {x + w * 0.25:.0f} {base:.0f} C {x + w * 0.62:.0f} {base - h * 0.05:.0f}, {x + w * 0.75:.0f} {base - h * 0.8:.0f}, {x + w * 0.3:.0f} {base - h:.0f} Z")
+    o = f'<g transform="rotate({tilt:.1f},{x:.0f},{base:.0f})"><path d="{d}" fill="{col}" stroke="{OUTL}" stroke-width="3"/>'
+    o += f'<path d="M {x - w * 0.3:.0f} {base - h * 0.75:.0f} C {x - w * 0.45:.0f} {base - h * 0.5:.0f}, {x - w * 0.4:.0f} {base - h * 0.3:.0f}, {x - w * 0.28:.0f} {base - h * 0.18:.0f}" stroke="#f0c090" stroke-width="4" fill="none" opacity="0.35"/>'
+    o += f'<ellipse cx="{x:.0f}" cy="{base - h:.0f}" rx="{w * (0.5 if kind == 2 else 0.3):.0f}" ry="{h * 0.07 + 2:.0f}" fill="{dark}" stroke="{OUTL}" stroke-width="2.5"/>'
+    if kind == 3:      # a handle
+        o += f'<path d="M {x + w * 0.3:.0f} {base - h * 0.85:.0f} C {x + w * 0.9:.0f} {base - h * 0.85:.0f}, {x + w * 0.9:.0f} {base - h * 0.4:.0f}, {x + w * 0.45:.0f} {base - h * 0.4:.0f}" stroke="{OUTL}" stroke-width="7" fill="none"/>' \
+             f'<path d="M {x + w * 0.3:.0f} {base - h * 0.85:.0f} C {x + w * 0.9:.0f} {base - h * 0.85:.0f}, {x + w * 0.9:.0f} {base - h * 0.4:.0f}, {x + w * 0.45:.0f} {base - h * 0.4:.0f}" stroke="{col}" stroke-width="3.5" fill="none"/>'
+    if broken:         # a jagged bite out of the rim and a crack
+        o += (f'<path d="M {x - w * 0.1:.0f} {base - h - 4:.0f} l 10 26 l 12 -12 l 10 22 l 8 -36 Z" fill="#2a1c12"/>'
+              f'<path d="M {x + w * 0.05:.0f} {base - h * 0.8:.0f} l -8 20 l 10 16 l -6 22" stroke="{OUTL}" stroke-width="2.5" fill="none"/>')
+    return o + '</g>'
+
+
+def _cobweb(cx, cy, sd, size=150, op=0.5):
+    """a cobweb in a corner: (cx, cy) the corner, sd +1 opens to the right, -1 to the left"""
+    o = ""
+    for j in range(6):
+        a = math.radians(4 + j * 17)
+        o += f'<path d="M {cx} {cy} l {sd * size * math.cos(a):.0f} {size * math.sin(a):.0f}" stroke="#d8d4cc" stroke-width="1.8" opacity="{op}"/>'
+    for k in range(1, 5):
+        rr = size * k / 5
+        pts = [(cx + sd * rr * math.cos(math.radians(4 + j * 17)), cy + rr * math.sin(math.radians(4 + j * 17))) for j in range(6)]
+        o += f'<path d="M ' + " Q ".join(f"{(pts[i][0] + pts[i + 1][0]) / 2 - sd * 6:.0f} {(pts[i][1] + pts[i + 1][1]) / 2 - 4:.0f} {pts[i + 1][0]:.0f} {pts[i + 1][1]:.0f}" if i else f"{pts[0][0]:.0f} {pts[0][1]:.0f}" for i in range(len(pts) - 1)).replace("M Q", "M") + f'" stroke="#d8d4cc" stroke-width="1.4" fill="none" opacity="{op * 0.9:.2f}"/>'
+    return o
+
+
+def div_house(pal="messy"):
+    """the old she-div's house under the well: a low earthen room with stones in its walls and roots hanging from the vault, a clay hearth
+    at the left `DH_HEARTH` (the fire at `DH_FIRE`, drawn by the scenes in the clean house), the little door to the well at the back
+    `DH_DOOR`, shelves at the right `DH_SHELVES` over an old bed `DH_BED`, an oil lamp hanging from the vault `DH_LAMP`; the floor from
+    `DH_FLOOR` 1180, people at feet y 1300-1650 (house_scale), lifted with a zoom ~1.12-1.25 about y 1900.
+    pal "messy": cold and dim, pots broken and scattered, rags, dust, cobwebs, the cauldron upset, the shelves crooked; "clean": swept,
+    pots in rows on the shelves, herbs hanging, the bed made, a kilim on the floor, the hearth glowing (the scenes add the fire)"""
+    C = DH[pal]; clean = pal == "clean"
+    r = random.Random(8101)
+    s = ("<defs>" + FILTERS + lg("dhw", [(0, C["wall"][0], 1), (1, C["wall"][1], 1)]) + lg("dhf", [(0, C["floor"][0], 1), (1, C["floor"][1], 1)]) +
+         lg("dhv", [(0, "#000000", 1), (1, C["vault"], 1)]) + "</defs>")
+    s += f'<rect width="{W}" height="{H}" fill="url(#dhw)"/>'
+    # stones set in the earthen wall, and patches of daub
+    s += _plaster(8102, 0, 300, W, DH_FLOOR, 60, "#3a2a1c", "#a8865e", straw=True)
+    for k in range(46):
+        x = r.uniform(-20, W + 20); y = r.uniform(330, DH_FLOOR - 30); rr = r.uniform(16, 40)
+        s += (f'<ellipse cx="{x:.0f}" cy="{y:.0f}" rx="{rr:.0f}" ry="{rr * 0.7:.0f}" fill="{r.choice(["#7a6a5a", "#6a5a4c", "#8a7a68"])}" stroke="{OUTL}" stroke-width="2.5" opacity="0.85"/>'
+              f'<path d="M {x - rr * 0.5:.0f} {y - rr * 0.35:.0f} q {rr * 0.4:.0f} -6 {rr * 0.8:.0f} 0" stroke="#c8b8a0" stroke-width="3" fill="none" opacity="0.4"/>')
+    # the vault: a dark earthen ceiling bending down at the sides, roots hanging from it
+    s += f'<path d="M -20 -20 L {W + 20} -20 L {W + 20} 420 C 900 250, 180 250, -20 420 Z" fill="url(#dhv)"/>'
+    s += f'<path d="M -20 420 C 180 250, 900 250, {W + 20} 420" stroke="{OUTL}" stroke-width="5" fill="none" opacity="0.7"/>'
+    for k in range(14):
+        x = r.uniform(30, W - 30); y0 = 300 + 90 * abs(x - 540) / 540 - 10; L = r.uniform(90, 230)
+        s += (f'<path d="M {x:.0f} {y0:.0f} c {r.uniform(-25, 25):.0f} {L * 0.35:.0f}, {r.uniform(-25, 25):.0f} {L * 0.7:.0f}, {r.uniform(-15, 15):.0f} {L:.0f}" '
+              f'stroke="#4a3424" stroke-width="{r.uniform(4, 8):.0f}" fill="none" stroke-linecap="round"/>')
+    # the oil lamp hanging from the vault
+    lx, ly = DH_LAMP
+    s += oil_lamp(lx, ly, chain=ly - 290)
+    # the clay hearth: a hood up the wall, a big arched fire box, a raised clay sill
+    x0, top, x1, fb = DH_HEARTH
+    m = (x0 + x1) / 2
+    s += (f'<path d="M {m - 70:.0f} {top - 300} L {m + 70:.0f} {top - 300} L {m + 90:.0f} {top} L {x1} {top + 150} L {x1} {fb + 20} L {x0} {fb + 20} L {x0} {top + 150} L {m - 90:.0f} {top} Z" '
+          f'fill="#a8784e" stroke="{OUTL}" stroke-width="5"/>'
+          f'<path d="M {m - 60:.0f} {top - 300} L {m - 76:.0f} {top} L {x0 + 14} {top + 150} L {x0 + 14} {fb + 20} L {x0} {fb + 20} L {x0} {top + 150} L {m - 90:.0f} {top} Z" fill="#7a5434" opacity="0.6"/>'
+          + _plaster(8103, x0, top - 300, x1, fb, 14, "#6a4428", "#e0b080", straw=False) +
+          f'<path d="M {x0 - 10} {top + 140} L {x1 + 10} {top + 140} L {x1 + 10} {top + 170} L {x0 - 10} {top + 170} Z" fill="#8a5e3a" stroke="{OUTL}" stroke-width="4"/>')
+    bx0, bx1, btop = x0 + 50, x1 - 50, top + 290
+    box = _pointed_arch(bx0, bx1, btop, fb)
+    if clean:
+        s += (f'<path d="{box}" fill="#2a1208" stroke="{OUTL}" stroke-width="5"/>'
+              f'<path d="{_pointed_arch(bx0 + 16, bx1 - 16, btop + 30, fb)}" fill="#c8501e" opacity="0.55" filter="url(#b20)"/>'
+              f'<ellipse cx="{m:.0f}" cy="{fb - 20}" rx="{(bx1 - bx0) * 0.45:.0f}" ry="40" fill="#ffb040" opacity="0.6" filter="url(#b12)"/>'
+              f'<circle cx="{m:.0f}" cy="{fb - 120}" r="260" fill="#ff9a40" opacity="0.18" filter="url(#b40)"/>')
+        # the cauldron hanging over the fire on a chain
+        s += (f'<path d="M {m:.0f} {btop + 20} L {m:.0f} {fb - 150}" stroke="#2a2a2a" stroke-width="5"/>'
+              f'<path d="M {m - 70:.0f} {fb - 150} C {m - 86:.0f} {fb - 60}, {m + 86:.0f} {fb - 60}, {m + 70:.0f} {fb - 150} Z" fill="#1e1e22" stroke="{OUTL}" stroke-width="4"/>'
+              f'<ellipse cx="{m:.0f}" cy="{fb - 150}" rx="74" ry="14" fill="#2e2e34" stroke="{OUTL}" stroke-width="3"/>'
+              f'<path d="M {m - 50:.0f} {fb - 128} C {m - 40:.0f} {fb - 100}, {m - 20:.0f} {fb - 90}, {m:.0f} {fb - 88}" stroke="#ff8a3a" stroke-width="4" fill="none" opacity="0.5"/>')
+    else:
+        s += (f'<path d="{box}" fill="#1a1410" stroke="{OUTL}" stroke-width="5"/>'
+              f'<path d="M {bx0 + 20} {fb - 4} C {m - 40:.0f} {fb - 40}, {m + 40:.0f} {fb - 46}, {bx1 - 20} {fb - 4} Z" fill="#6a6660" opacity="0.9"/>'
+              + "".join(f'<path d="M {m - 70 + k * 30:.0f} {fb - 10} l {r.uniform(-20, 20):.0f} -{r.uniform(10, 26):.0f}" stroke="#2a2018" stroke-width="7" stroke-linecap="round"/>' for k in range(5)))
+    s += f'<path d="M {x0 - 20} {fb + 20} L {x1 + 20} {fb + 20} L {x1 + 30} {DH_FLOOR + 8} L {x0 - 30} {DH_FLOOR + 8} Z" fill="#9a6c44" stroke="{OUTL}" stroke-width="4"/>'
+    # the little door to the well, at the back
+    dx0, dtop, dx1, dsill = DH_DOOR
+    s += (f'<path d="{_pointed_arch(dx0 - 30, dx1 + 30, dtop - 40, dsill)}" fill="#6a5a4a" stroke="{OUTL}" stroke-width="4"/>'
+          + _bricks(dx0 - 30, dtop - 20, dx1 + 30, dsill, 42, 24, "#8a7a68", "#3a2e24", 8104, 0.5) +
+          f'<path d="{_pointed_arch(dx0, dx1, dtop, dsill)}" fill="#5a3a22" stroke="{OUTL}" stroke-width="4"/>'
+          + "".join(f'<path d="M {dx0 + k * (dx1 - dx0) / 4:.0f} {dtop + 30} L {dx0 + k * (dx1 - dx0) / 4:.0f} {dsill}" stroke="#3a2414" stroke-width="3"/>' for k in range(1, 4)) +
+          f'<rect x="{dx0 + 2}" y="{dtop + 90}" width="{dx1 - dx0 - 4}" height="14" fill="#2a2a2e"/><rect x="{dx0 + 2}" y="{dsill - 80}" width="{dx1 - dx0 - 4}" height="14" fill="#2a2a2e"/>'
+          f'<circle cx="{dx0 + 30}" cy="{(dtop + dsill) / 2 + 20:.0f}" r="12" fill="none" stroke="#2a2a2e" stroke-width="5"/>')
+    # the shelves at the right, and the bed under them
+    sx0, sx1, boards = DH_SHELVES
+    for j, by in enumerate(boards):
+        tilt = 0 if clean else (5 if j == 0 else -3)
+        s += (f'<g transform="rotate({tilt},{(sx0 + sx1) / 2:.0f},{by})"><rect x="{sx0}" y="{by}" width="{sx1 - sx0}" height="22" fill="#6a4a2c" stroke="{OUTL}" stroke-width="3"/>'
+              f'<path d="M {sx0 + 30} {by + 22} l 14 34 M {sx1 - 30} {by + 22} l -14 34" stroke="#4a3018" stroke-width="9"/></g>')
+    if clean:
+        k = 0
+        for by in boards:
+            x = sx0 + 34
+            while x < sx1 - 30:
+                kind = [0, 1, 2, 3, 0, 1][k % 6]; h = [58, 84, 34, 64, 50, 76][k % 6]
+                col = ["#b86a3a", "#a85a32", "#d0a060", "#8a5a8a", "#4a7aa0", "#b87a3a"][k % 6]
+                s += _pot(x + 20, by, h, col, "#4a2a14", kind)
+                x += [62, 52, 86, 58, 56, 50][k % 6] + 8; k += 1
+        for x in range(sx0 + 40, sx1 - 20, 64):      # bunches of herbs and garlic under the top board
+            s += (f'<path d="M {x} {boards[0] + 22} l 0 30" stroke="#6a5a3a" stroke-width="3"/>'
+                  + "".join(f'<path d="M {x} {boards[0] + 50} l {dx} 60" stroke="{c}" stroke-width="7" stroke-linecap="round"/>' for dx, c in ((-14, "#5a7a3a"), (0, "#6a8a42"), (14, "#4a6a30")))
+                  if (x // 64) % 2 else f'<path d="M {x} {boards[0] + 22} l 0 26" stroke="#6a5a3a" stroke-width="3"/>' + "".join(
+                      f'<circle cx="{x + dx}" cy="{boards[0] + 62 + dy}" r="13" fill="#efe8d8" stroke="{OUTL}" stroke-width="2"/>' for dx, dy in ((-10, 0), (10, 4), (0, 18))))
+    else:
+        s += _pot(sx0 + 70, boards[0] - 2, 56, "#8a5a3a", "#3a2414", 0, tilt=8, broken=True)
+        s += _pot(sx0 + 250, boards[1] + 4, 70, "#7a4a2a", "#3a2414", 1, tilt=-4)
+        s += _pot(sx1 - 60, boards[1] - 4, 30, "#a08060", "#3a2414", 2, tilt=-10, broken=True)
+        s += _cobweb(sx1 - 6, boards[0] + 24, -1, 120, 0.55)
+    bx0_, btop_, bx1_, bfoot = DH_BED
+    s += (f'<rect x="{bx0_}" y="{btop_ + 70}" width="{bx1_ - bx0_ + 20}" height="{bfoot - btop_ - 70}" fill="#5a3a20" stroke="{OUTL}" stroke-width="4"/>'
+          f'<rect x="{bx0_ + 10}" y="{bfoot - 30}" width="24" height="40" fill="#4a2e18" stroke="{OUTL}" stroke-width="3"/>')
+    if clean:
+        s += (f'<path d="M {bx0_ - 6} {btop_ + 80} C {bx0_ + 20} {btop_ + 20}, {bx1_ - 40} {btop_ + 16}, {bx1_ + 20} {btop_ + 40} L {bx1_ + 20} {btop_ + 96} L {bx0_ - 6} {btop_ + 96} Z" '
+              f'fill="#8a3a3a" stroke="{OUTL}" stroke-width="4"/>'
+              f'<path d="M {bx0_ + 10} {btop_ + 70} L {bx1_} {btop_ + 70}" stroke="#e0b060" stroke-width="6" stroke-dasharray="18 10"/>'
+              f'<ellipse cx="{bx1_ - 60}" cy="{btop_ + 30}" rx="70" ry="30" fill="#e8dcc0" stroke="{OUTL}" stroke-width="3"/>'
+              f'<path d="M {bx0_ + 30} {btop_ + 50} L {bx0_ + 190} {btop_ + 40} L {bx0_ + 200} {btop_ + 66} L {bx0_ + 34} {btop_ + 74} Z" fill="#3a5a8a" stroke="{OUTL}" stroke-width="3"/>')
+    else:
+        for k in range(7):        # a heap of ragged quilts and rags
+            x = r.uniform(bx0_ - 20, bx1_ - 60); y = r.uniform(btop_ - 10, btop_ + 60); w_ = r.uniform(110, 200)
+            col = r.choice(["#6a4a5a", "#5a5a3a", "#7a4a3a", "#4a4a5a", "#8a6a4a"])
+            s += (f'<path d="M {x:.0f} {y + 40:.0f} C {x + 20:.0f} {y - 10:.0f}, {x + w_ * 0.6:.0f} {y + 10:.0f}, {x + w_:.0f} {y - 4:.0f} L {x + w_ - 10:.0f} {y + 70:.0f} '
+                  f'C {x + w_ * 0.6:.0f} {y + 90:.0f}, {x + 30:.0f} {y + 80:.0f}, {x:.0f} {y + 40:.0f} Z" fill="{col}" stroke="{OUTL}" stroke-width="3"/>'
+                  f'<path d="M {x + 20:.0f} {y + 30:.0f} q {w_ * 0.3:.0f} 10 {w_ * 0.6:.0f} -4" stroke="#2a1a14" stroke-width="2.5" fill="none" opacity="0.6"/>')
+        s += (f'<path d="M {bx0_ + 20} {bfoot - 8} C {bx0_ - 20} {bfoot + 40}, {bx0_ - 90} {bfoot + 60}, {bx0_ - 140} {bfoot + 70} L {bx0_ - 120} {bfoot + 96} '
+              f'C {bx0_ - 60} {bfoot + 90}, {bx0_} {bfoot + 70}, {bx0_ + 50} {bfoot + 30} Z" fill="#6a4a5a" stroke="{OUTL}" stroke-width="3"/>')
+    # the floor
+    s += f'<path d="M -20 {DH_FLOOR} L {W + 20} {DH_FLOOR} L {W + 20} {H + 20} L -20 {H + 20} Z" fill="url(#dhf)"/>'
+    s += f'<rect x="0" y="{DH_FLOOR}" width="{W}" height="18" fill="#000" opacity="0.25"/>'
+    for k in range(50):
+        x = r.uniform(0, W); y = r.uniform(DH_FLOOR + 20, H); rr = r.uniform(4, 10) * (0.6 + (y - DH_FLOOR) / 600)
+        s += f'<ellipse cx="{x:.0f}" cy="{y:.0f}" rx="{rr:.0f}" ry="{rr * 0.5:.0f}" fill="#2a2018" opacity="0.5"/>'
+    if clean:
+        # a kilim on the swept floor: red ground, indigo border, a row of diamonds
+        k0, k1, ky0, ky1 = 210, 870, 1270, 1500
+        s += (f'<path d="M {k0 + 40} {ky0} L {k1 - 40} {ky0} L {k1 + 30} {ky1} L {k0 - 30} {ky1} Z" fill="#a8302a" stroke="{OUTL}" stroke-width="4"/>'
+              f'<path d="M {k0 + 58} {ky0 + 14} L {k1 - 58} {ky0 + 14} L {k1 + 4} {ky1 - 16} L {k0 - 4} {ky1 - 16} Z" fill="none" stroke="#2a3a6a" stroke-width="14"/>'
+              + "".join(f'<path d="M {k0 + 60 + j * 104} {(ky0 + ky1) / 2:.0f} l 40 -50 l 40 50 l -40 50 Z" fill="#e8c060" stroke="#2a3a6a" stroke-width="4"/>' for j in range(6)) +
+              "".join(f'<path d="M {k0 - 30 + j * 26} {ky1} l -4 16" stroke="#e8dcc0" stroke-width="3"/>' for j in range(30)))
+        # a broom leaning by the hearth, a basket of wool
+        s += (f'<path d="M {x1 + 40} {DH_FLOOR - 340} L {x1 + 62} {DH_FLOOR + 40}" stroke="#8a5a2e" stroke-width="9"/>'
+              f'<path d="M {x1 + 46} {DH_FLOOR - 60} L {x1 + 30} {DH_FLOOR + 50} L {x1 + 100} {DH_FLOOR + 50} L {x1 + 76} {DH_FLOOR - 60} Z" fill="#d8b860" stroke="{OUTL}" stroke-width="3"/>')
+    else:
+        # dust, rags, broken crockery, an upset cauldron, a tipped stool, a broom on the floor, spilled grain
+        for k in range(9):
+            x = r.uniform(40, W - 40); y = r.uniform(DH_FLOOR + 40, 1640)
+            s += f'<ellipse cx="{x:.0f}" cy="{y:.0f}" rx="{r.uniform(60, 130):.0f}" ry="{r.uniform(14, 26):.0f}" fill="#8a7a66" opacity="0.32" filter="url(#b6)"/>'
+        s += (f'<path d="M 560 {DH_FLOOR + 110} C 640 {DH_FLOOR + 70}, 760 {DH_FLOOR + 90}, 800 {DH_FLOOR + 140} L 720 {DH_FLOOR + 170} C 680 {DH_FLOOR + 150}, 600 {DH_FLOOR + 150}, 560 {DH_FLOOR + 110} Z" '
+              f'fill="#5a4a6a" stroke="{OUTL}" stroke-width="3"/>')
+        s += (f'<g transform="rotate(-70,{x1 + 70},{DH_FLOOR + 90})"><path d="M {x1 + 10} {DH_FLOOR + 10} C {x1 - 6} {DH_FLOOR + 100}, {x1 + 146} {DH_FLOOR + 100}, {x1 + 130} {DH_FLOOR + 10} Z" '
+              f'fill="#1e1e22" stroke="{OUTL}" stroke-width="4"/><ellipse cx="{x1 + 70}" cy="{DH_FLOOR + 10}" rx="62" ry="12" fill="#2e2e34" stroke="{OUTL}" stroke-width="3"/></g>'
+              f'<path d="M {x1 + 120} {DH_FLOOR + 140} C {x1 + 180} {DH_FLOOR + 130}, {x1 + 230} {DH_FLOOR + 150}, {x1 + 260} {DH_FLOOR + 170}" stroke="#4a4038" stroke-width="16" stroke-linecap="round" opacity="0.6"/>')
+        for k, (x, y, h, kind, tilt) in enumerate(((140, 1380, 50, 0, 70), (330, 1560, 40, 2, 20), (820, 1420, 60, 1, -80), (960, 1600, 44, 0, 100), (650, 1660, 36, 3, 60))):
+            s += _pot(x, y, h, r.choice(["#a8643a", "#8a5a3a", "#b07040"]), "#3a2414", kind, tilt=tilt, broken=k % 2 == 0)
+        for k in range(14):       # shards
+            x = r.uniform(80, W - 80); y = r.uniform(DH_FLOOR + 60, 1700)
+            s += f'<path d="M {x:.0f} {y:.0f} l {r.uniform(10, 24):.0f} {r.uniform(-8, 4):.0f} l {r.uniform(-4, 6):.0f} {r.uniform(8, 16):.0f} Z" fill="#a8643a" stroke="{OUTL}" stroke-width="2"/>'
+        s += (f'<g transform="rotate(90,900,{DH_FLOOR + 230})"><rect x="840" y="{DH_FLOOR + 190}" width="120" height="22" rx="5" fill="#6a4a2c" stroke="{OUTL}" stroke-width="3"/>'
+              f'<path d="M 856 {DH_FLOOR + 212} l -10 60 M 944 {DH_FLOOR + 212} l 10 60" stroke="#4a3018" stroke-width="10"/></g>')
+        s += (f'<path d="M 240 {DH_FLOOR + 380} L 520 {DH_FLOOR + 300}" stroke="#8a5a2e" stroke-width="9"/>'
+              f'<path d="M 470 {DH_FLOOR + 300} L 600 {DH_FLOOR + 240} L 640 {DH_FLOOR + 300} L 520 {DH_FLOOR + 340} Z" fill="#b8984a" stroke="{OUTL}" stroke-width="3"/>')
+        for k in range(60):       # spilled grain
+            x = 700 + r.gauss(0, 60); y = 1540 + r.gauss(0, 20)
+            s += f'<ellipse cx="{x:.0f}" cy="{y:.0f}" rx="4" ry="2.5" fill="#d8b860" opacity="0.9"/>'
+        s += _cobweb(-4, 300, 1, 210, 0.5) + _cobweb(W + 4, 300, -1, 210, 0.5) + _cobweb(dx0 - 30, dtop + 10, -1, 90, 0.45)
+    s += f'<rect width="{W}" height="{H}" fill="{C["tint"][0]}" opacity="{C["tint"][1]}"/>'
+    return svg_render(s)
+
+
+# ---------------------------------------------------------------- part 3: looking up the well from its bottom
+SHAFT_SKY = (540, 520, 150)               # the opening far above: centre x, y, radius (the cow looks down over its rim, drawn by the scenes)
+
+
+def shaft_up(pal="day"):
+    """the view straight up the dry well from its bottom: rings of stone narrowing to a small bright circle of sky `SHAFT_SKY`, roots and
+    moss hanging from the cracks, daylight spilling down the upper courses; pal day (a blue sky with a cloud) / dusk (a pink-orange sky)"""
+    cx, cy, R = SHAFT_SKY
+    r = random.Random(8201)
+    sky = [(0, "#cfe6f8", 1), (1, "#7ab0e0", 1)] if pal == "day" else [(0, "#ffd8b0", 1), (1, "#e08a7a", 1)]
+    s = "<defs>" + FILTERS + rg("ssky", cx, cy, R, sky) + "</defs>"
+    s += f'<rect width="{W}" height="{H}" fill="#121216"/>'
+    rings = [R * 1.24 ** k for k in range(16)]
+    lit, dark = (148, 146, 152), (20, 20, 26)
+    for k in range(len(rings) - 1, -1, -1):
+        r0 = rings[k]
+        u = min(1.0, k / 9)
+        col = tuple(int(lit[i] + (dark[i] - lit[i]) * u ** 0.7) for i in range(3))
+        s += f'<circle cx="{cx}" cy="{cy}" r="{r0 * 1.24:.0f}" fill="rgb{col}"/>'
+        n = int(10 + 3 * k)
+        off = r.uniform(0, 6.3)
+        for j in range(n):
+            a = off + j * 2 * math.pi / n
+            x0_, y0_ = cx + r0 * math.cos(a), cy + r0 * math.sin(a)
+            x1_, y1_ = cx + r0 * 1.24 * math.cos(a), cy + r0 * 1.24 * math.sin(a)
+            s += f'<path d="M {x0_:.0f} {y0_:.0f} L {x1_:.0f} {y1_:.0f}" stroke="#0a0a0e" stroke-width="{2 + k * 0.6:.1f}" opacity="0.75"/>'
+        s += f'<circle cx="{cx}" cy="{cy}" r="{r0 * 1.24:.0f}" fill="none" stroke="#0a0a0e" stroke-width="{2.5 + k * 0.7:.1f}" opacity="0.8"/>'
+        if k < 7:          # a highlight on the lower lip of each course, lit from above
+            s += f'<circle cx="{cx}" cy="{cy}" r="{r0 * 1.2:.0f}" fill="none" stroke="#d8d6dc" stroke-width="{2 + k * 0.5:.1f}" opacity="{0.35 * (1 - k / 7):.2f}" stroke-dasharray="{20 + 8 * k} {14 + 6 * k}"/>'
+        if 1 < k < 9 and r.random() < 0.8:   # moss
+            a = r.uniform(0, 6.3)
+            s += f'<ellipse cx="{cx + r0 * 1.1 * math.cos(a):.0f}" cy="{cy + r0 * 1.1 * math.sin(a):.0f}" rx="{14 + 5 * k:.0f}" ry="{6 + 2 * k:.0f}" transform="rotate({math.degrees(a) + 90:.0f},{cx + r0 * 1.1 * math.cos(a):.0f},{cy + r0 * 1.1 * math.sin(a):.0f})" fill="#3a5a2a" opacity="0.7"/>'
+    # the sky in the opening, with a cloud, and the daylight spilling down the stones
+    s += (f'<circle cx="{cx}" cy="{cy}" r="{R * 2.2:.0f}" fill="#e8f0ff" opacity="0.18" filter="url(#b40)"/>'
+          f'<circle cx="{cx}" cy="{cy}" r="{R}" fill="url(#ssky)" stroke="#2a2a30" stroke-width="5"/>'
+          f'<ellipse cx="{cx - 40}" cy="{cy + 50}" rx="70" ry="26" fill="#ffffff" opacity="0.85"/><ellipse cx="{cx - 4}" cy="{cy + 36}" rx="44" ry="24" fill="#ffffff" opacity="0.85"/>')
+    for k in range(10):           # roots hanging in from the rim (towards the middle)
+        a = r.uniform(0, 6.3); rr = R * r.uniform(1.25, 2.6)
+        x0_, y0_ = cx + rr * math.cos(a), cy + rr * math.sin(a)
+        L = r.uniform(60, 140)
+        s += f'<path d="M {x0_:.0f} {y0_:.0f} q {-math.cos(a) * L * 0.5 + r.uniform(-20, 20):.0f} {-math.sin(a) * L * 0.5 + r.uniform(-20, 20):.0f} {-math.cos(a) * L:.0f} {-math.sin(a) * L:.0f}" stroke="#3a2a1c" stroke-width="{r.uniform(4, 7):.0f}" fill="none" stroke-linecap="round"/>'
+    s += f'<rect width="{W}" height="{H}" fill="#000" opacity="0.0"/>'
+    return svg_render(s)
+
+
+def shaft_side():
+    """the round stone wall of the dry well seen while climbing its rope: curved courses of stone, moss, roots hanging from the cracks, the
+    beam of daylight from the opening far above (no door, no floor: the upper shaft of well_bottom())"""
+    r = random.Random(7911)
+    s = ("<defs>" + FILTERS + lg("ssw", [(0, "#1c1e26", 1), (0.5, "#2a2c34", 1), (1, "#18181e", 1)]) +
+         lg("ssbeam", [(0, "#dff0ff", 0.42), (1, "#c8dcf0", 0.16)]) + "</defs>")
+    s += f'<rect width="{W}" height="{H}" fill="url(#ssw)"/>'
+    eye = 960
+    for k in range(-22, 23):
+        y = eye + k * 50
+        bend = (y - eye) * 0.18
+        s += f'<path d="M -20 {y - bend:.0f} Q 540 {y + bend * 0.6:.0f} 1100 {y - bend:.0f}" stroke="#0a0a0e" stroke-width="4" fill="none" opacity="0.8"/>'
+        x = -40 + (k % 2) * 46
+        while x < W + 40:
+            w = r.uniform(84, 136)
+            u = (x - 540) / 560
+            yy = y - bend * (u * u) + bend * 0.6 * (1 - u * u)
+            col = r.choice(["#3a3a42", "#33343c", "#40404a", "#2c2d34", "#38363e"])
+            s += (f'<path d="M {x + 4:.0f} {yy + 4:.0f} L {x + w - 4:.0f} {yy + 4:.0f} L {x + w - 4:.0f} {yy + 46:.0f} L {x + 4:.0f} {yy + 46:.0f} Z" fill="{col}" opacity="0.88"/>'
+                  f'<path d="M {x + 10:.0f} {yy + 10:.0f} L {x + w - 16:.0f} {yy + 10:.0f}" stroke="#5a5c66" stroke-width="3" opacity="0.4"/>')
+            if r.random() < 0.16:
+                s += f'<ellipse cx="{x + w / 2:.0f}" cy="{yy + 44:.0f}" rx="{w * 0.4:.0f}" ry="9" fill="#3a5a2a" opacity="0.7"/>'
+            x += w
+    s += (f'<rect x="0" y="0" width="240" height="{H}" fill="#000" opacity="0.4" filter="url(#b40)"/>'
+          f'<rect x="{W - 240}" y="0" width="240" height="{H}" fill="#000" opacity="0.4" filter="url(#b40)"/>')
+    for k in range(12):
+        x = r.uniform(60, 1020); y = r.uniform(60, 1500); L = r.uniform(110, 260)
+        if 700 < x < 960 and 200 < y < 1400:
+            continue                     # keep the scenes' crack and water at the right clear of roots
+        s += f'<path d="M {x:.0f} {y:.0f} c {r.uniform(-30, 30):.0f} {L * 0.3:.0f}, {r.uniform(-30, 30):.0f} {L * 0.6:.0f}, {r.uniform(-20, 20):.0f} {L:.0f}" stroke="#4a3626" stroke-width="{r.uniform(4, 8):.0f}" fill="none" stroke-linecap="round"/>'
+    s += f'<path d="M 400 -10 L 560 -10 L 640 {H} L 340 {H} Z" fill="url(#ssbeam)" filter="url(#b12)"/>'
     return svg_render(s)

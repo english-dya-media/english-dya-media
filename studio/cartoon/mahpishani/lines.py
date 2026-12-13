@@ -100,6 +100,55 @@ LINES = [
   "At the bottom of the well, there was no water... only a little door."),
  ("p2s7b",2,7,"GIRL_16_W","A door? Down here?","یک در؟ این پایین؟",None),
  ("p2s7c",2,7,"DIV","Who is knocking at my door?!","کیست که درِ خانه‌ی مرا می‌زند؟!","Who is knocking at my door?"),
+ # ---------------------------------------------------------------- part 3 · The Div in the Well
+ # s1 hook: the div's house by firelight: the old she-div bends her wild grey head down to the girl
+ ("p3s1a",3,1,"DIV","Look in my hair, girl. Is it full of lice?","توی موهایم را نگاه کن، دختر. پر از شپش است؟",
+  "Look in my hair, girl. Is it full of lice?"),
+ # s3 the bottom of the well: the cow calls down from the bright opening far above; the little door opens: the old div
+ ("p3s3a",3,3,"COW","My moon! Can you hear me?","ماهِ من! صدایم را می‌شنوی؟",None),
+ ("p3s3b",3,3,"GIRL_16","Mother! Someone is behind this door!","مادر! پشتِ این در یک نفر هست!",None),
+ ("p3s3c",3,3,"COW","Listen, my moon. Be polite to her… and do the opposite of what she says.",
+  "گوش کن، ماهِ من. با او مؤدب باش… و برعکسِ هرچه گفت، عمل کن.","Listen, my moon. Be polite to her... and do the opposite of what she says."),
+ ("p3s3d",3,3,"GIRL_16_W","Be polite… and do the opposite.","مؤدب باشم… و برعکسش را انجام بدهم.","Be polite... and do the opposite."),
+ ("p3s3e",3,3,"DIV","Well, well… a girl in my well!","به‌به… یک دختر، توی چاهِ من!","Well, well... a girl, in my well!"),
+ ("p3s3f",3,3,"GIRL_16","Hello, Grandmother. The wind took my cotton…","سلام، مادربزرگ. باد پنبه‌ام را برد…","Hello, Grandmother. The wind took my cotton..."),
+ ("p3s3g",3,3,"DIV","Hmph! Polite, aren't you? Come in.","هوم! چه مؤدب! بیا تو.","Hmm! Polite, aren't you? Come in."),
+ # s4 inside: the div's messy house; "Knock it down!"; she does the opposite: sweeps, washes, tidies
+ ("p3s4a",3,4,"NARRATOR","Inside, the div's house was a terrible mess.","داخلِ خانه‌ی دیو، همه‌چیز به‌هم‌ریخته بود.",
+  "Inside, the deev's house was a terrible mess."),
+ ("p3s4b",3,4,"DIV","This is my house. Knock it down! Break everything!","این خانه‌ی من است. خرابش کن! همه‌چیز را بشکن!",None),
+ ("p3s4c",3,4,"GIRL_16_W","The opposite…","برعکس…","The opposite..."),
+ ("p3s4d",3,4,"NARRATOR","So the girl did the opposite. She swept, and washed, and tidied…","پس دختر برعکس عمل کرد. جارو کرد، شست، و مرتب کرد…",
+  "So the girl did the opposite. She swept, and washed, and tidied..."),
+ ("p3s4e",3,4,"DIV","What?! You didn't break anything!","چی؟! هیچ‌چیز را نشکستی!","What? You didn't break anything!"),
+ ("p3s4f",3,4,"GIRL_16","I'm sorry, Grandmother. I cleaned it for you.","ببخشید، مادربزرگ. برایت تمیزش کردم.",None),
+ ("p3s4g",3,4,"DIV","Hmph.","هوم.","Hmm."),
+ # s5 by the hearth: the hair; the pearls; the cotton given back
+ ("p3s5a",3,5,"DIV","Now, look in my hair. Is it full of lice?","حالا، توی موهایم را نگاه کن. پر از شپش است؟",None),
+ ("p3s5b",3,5,"GIRL_16","No, Grandmother. It's full of pearls.","نه، مادربزرگ. پر از مروارید است.",None),
+ ("p3s5c",3,5,"DIV","Pearls! Ha! You are a kind girl.","مروارید! ها! تو دخترِ مهربانی هستی.","Pearls! Ha ha! You are a kind girl."),
+ ("p3s5d",3,5,"DIV","Here is your cotton. Now listen…","این هم پنبه‌ات. حالا گوش کن…","Here is your cotton. Now, listen..."),
+ # s6 the div's instructions
+ ("p3s6a",3,6,"DIV","On your way up, a yellow water will come. Don't touch it!","سرِ راهت، یک آبِ زرد می‌آید. به آن دست نزن!",None),
+ ("p3s6b",3,6,"DIV","Then a white water will come. Wash your face in it.","بعد یک آبِ سفید می‌آید. صورتت را با آن بشوی.",None),
+ ("p3s6c",3,6,"GIRL_16","Yellow: don't touch. White: wash my face.","زرد: دست نزنم. سفید: صورتم را بشویم.",
+  "Yellow... don't touch. White... wash my face."),
+ ("p3s6d",3,6,"GIRL_16","Thank you, Grandmother!","ممنونم، مادربزرگ!",None),
+ # s7 the waters at the bottom of the well; the white water; she climbs out at night, shining; the cow
+ ("p3s7a",3,7,"NARRATOR","First came the yellow water… but she didn't touch it.","اوّل آبِ زرد آمد… امّا او به آن دست نزد.",
+  "First came the yellow water... but she didn't touch it."),
+ ("p3s7b",3,7,"NARRATOR","Then came the white water… and she washed her face.","بعد آبِ سفید آمد… و او صورتش را شست.",
+  "Then came the white water... and she washed her face."),
+ ("p3s7c",3,7,"NARRATOR","When she climbed out of the well, it was night…","وقتی از چاه بالا آمد، شب شده بود…",
+  "When she climbed out of the well, it was night..."),
+ ("p3s7d",3,7,"GIRL_16","This light… is it coming from me?","این نور… از خودِ من است؟","This light... is it coming from me?"),
+ ("p3s7e",3,7,"COW","My moon… now you shine like the moon in the sky.","ماهِ من… حالا مثلِ ماهِ آسمان می‌درخشی.",
+  "My moon... now you shine like the moon in the sky."),
+ # s8 home at night: the scarf pulled low; Molla Baji pulls it back
+ ("p3s8a",3,8,"NARRATOR","She hid her shining face under her scarf…","او صورتِ درخشانش را زیرِ روسری‌اش پنهان کرد…",
+  "She hid her shining face under her scarf..."),
+ ("p3s8b",3,8,"MOLLA_BAJI_SHARP","Where were you all day? What are you hiding?","تمامِ روز کجا بودی؟ چه چیزی را قایم کرده‌ای؟",None),
+ ("p3s8c",3,8,"MOLLA_BAJI_SHARP","Where did you get that?!","این را از کجا آورده‌ای؟!","Where did you get that?"),
 ]
 # speaker -> (libritts speaker id, length_scale, semitone shift, volume). The narrator is the same in every series.
 # Pick ids that fit each role and differ from the other roles of the same part; "_W" roles are whispers.
@@ -119,7 +168,11 @@ VOICES = {
 }
 # per-line length factors (slower takes)
 SPEED = {"p1s1a": 1.15, "p1s3d": 1.1, "p1s5e": 0.92, "p1s6e": 1.35, "p1s6g": 1.05, "p1s7e": 1.1, "p1s7f": 1.2,
-         "p2s1a": 1.1, "p2s4b": 1.35, "p2s5a": 1.1, "p2s5e": 1.05, "p2s7b": 1.15, "p2s7c": 1.3, "p2s3g": 1.08, "p2s5d": 1.1, "p2s6a": 1.15}
+         "p2s1a": 1.1, "p2s4b": 1.35, "p2s5a": 1.1, "p2s5e": 1.05, "p2s7b": 1.15, "p2s7c": 1.3, "p2s3g": 1.08, "p2s5d": 1.1, "p2s6a": 1.15,
+         # part 3: the div speaks a little faster than behind her door (she is talking now, not booming); the white water and the light slower
+         "p3s1a": 0.85, "p3s3e": 0.85, "p3s3g": 0.82, "p3s4b": 0.82, "p3s4e": 0.8, "p3s4g": 1.0, "p3s5a": 0.85, "p3s5c": 0.82, "p3s5d": 0.85,
+         "p3s6a": 0.82, "p3s6b": 0.82, "p3s3d": 1.1, "p3s4c": 1.15, "p3s6c": 1.1, "p3s7b": 1.05, "p3s7c": 1.05, "p3s7d": 1.4, "p3s7e": 1.05,
+         "p3s8a": 1.05, "p3s8c": 1.4}
 # per-line ffmpeg filters
 FX = {
  "p1s1a": "aecho=0.8:0.6:90:0.25",             # the girl's whisper rising from the well
@@ -131,4 +184,15 @@ FX = {
  "p2s4b": "vibrato=f=5.5:d=0.15",              # crying
  "p2s7b": "aecho=0.8:0.6:70:0.3",              # down in the well
  "p2s7c": "aecho=0.8:0.6:110:0.35",            # the div's voice behind the door
+ # part 3: the cow far above (thin, a long echo down the shaft); voices at the bottom of the well; the div's room (a little reverb)
+ "p3s3a": "lowpass=f=3000,aecho=0.8:0.6:130:0.38",
+ "p3s3c": "lowpass=f=3000,aecho=0.8:0.6:130:0.38",
+ "p3s3b": "aecho=0.8:0.6:70:0.3", "p3s3d": "aecho=0.8:0.6:70:0.26", "p3s3f": "aecho=0.8:0.6:70:0.28",
+ "p3s3e": "aecho=0.8:0.55:70:0.25", "p3s3g": "aecho=0.8:0.55:70:0.25",
+ "p3s1a": "aecho=0.8:0.5:45:0.16", "p3s4b": "aecho=0.8:0.5:45:0.16", "p3s4c": "aecho=0.8:0.5:45:0.12", "p3s4e": "aecho=0.8:0.5:45:0.16",
+ "p3s4f": "aecho=0.8:0.5:45:0.12", "p3s4g": "aecho=0.8:0.5:45:0.16", "p3s5a": "aecho=0.8:0.5:45:0.16", "p3s5b": "aecho=0.8:0.5:45:0.12",
+ "p3s5c": "aecho=0.8:0.5:45:0.16", "p3s5d": "aecho=0.8:0.5:45:0.16", "p3s6a": "aecho=0.8:0.5:45:0.16", "p3s6b": "aecho=0.8:0.5:45:0.16",
+ "p3s6c": "aecho=0.8:0.5:45:0.12", "p3s6d": "aecho=0.8:0.5:45:0.12",
+ "p3s7d": "aecho=0.8:0.6:90:0.25",             # the same words as the hook of part 1, at the rim of the well
+ "p3s7e": "aecho=0.8:0.55:60:0.22",            # the cow's soft magic
 }

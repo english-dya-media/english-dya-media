@@ -56,6 +56,7 @@ SKINS = {
     "old": ("#c08661", "#8f5a3e", "#d9a37f"),
     "pale": ("#e4c4ab", "#b9937c", "#f2dac6"),      # Leyli & Majnun part 7: Leyli grown pale with grief and fever
     "div": ("#6a7fb0", "#4a5c8c", "#93a8d4"),       # Hasan Kachal: the div's dusky blue hide (spec div=True)
+    "div_old": ("#8e9c7c", "#66745a", "#b4c2a0"),   # Mah Pishani part 3: the old she-div of the well, mossy grey-green
 }
 
 def spec(**kw):
@@ -166,10 +167,105 @@ def braids_front(c, S, p, t):
     return o
 
 
+def _pearls(c, pts, k, t):
+    """small pearls caught in hair (Mah Pishani part 3: the div's hair "full of pearls"): pts [(x, y, r)], k 0..1 how many show / how bright"""
+    if k <= 0.01:
+        return ""
+    o = ""
+    n = len(pts)
+    for i, (x, y, r) in enumerate(pts):
+        a = max(0.0, min(1.0, k * 1.6 - i / n * 0.6))
+        if a <= 0:
+            continue
+        tw = 0.6 + 0.4 * math.sin(t * 5.3 + i * 1.9)
+        o += (f'<circle cx="{fmt(x)}" cy="{fmt(y)}" r="{fmt(r + 2.2)}" fill="{OUT}" opacity="{0.6 * a:.2f}"/>'
+              f'<circle cx="{fmt(x)}" cy="{fmt(y)}" r="{fmt(r)}" fill="#f6f2ea" opacity="{a:.2f}"/>'
+              f'<circle cx="{fmt(x + r * 0.15)}" cy="{fmt(y + r * 0.2)}" r="{fmt(r * 0.7)}" fill="#e4dccc" opacity="{0.6 * a:.2f}"/>'
+              f'<circle cx="{fmt(x - r * 0.35)}" cy="{fmt(y - r * 0.35)}" r="{fmt(r * 0.32)}" fill="#ffffff" opacity="{a * tw:.2f}"/>')
+    return o
+
+
+_WILD_BACK_PEARLS = [(-210, -160, 9), (-190, 40, 8), (205, -110, 9), (226, -10, 8), (-150, -330, 8), (150, -350, 9), (-236, -60, 7),
+                     (190, 110, 8), (-150, 120, 7), (236, -230, 7)]
+_WILD_TOP_PEARLS = [(-70, -330, 9), (10, -370, 10), (80, -340, 9), (-100, -270, 8), (110, -280, 8), (40, -310, 7), (-30, -300, 7)]
+
+
+def _lock(c, x0, y0, cx, cy, x1, y1, w0, col, n=9):
+    """one pointed lock of hair: a tapered quadratic curve from (x0, y0) (w0 wide) through the control (cx, cy) to a point at (x1, y1)"""
+    L, R = [], []
+    for k in range(n + 1):
+        u = k / n
+        x = (1 - u) ** 2 * x0 + 2 * (1 - u) * u * cx + u * u * x1; y = (1 - u) ** 2 * y0 + 2 * (1 - u) * u * cy + u * u * y1
+        dx = 2 * (1 - u) * (cx - x0) + 2 * u * (x1 - cx); dy = 2 * (1 - u) * (cy - y0) + 2 * u * (y1 - cy)
+        ln = math.hypot(dx, dy) or 1
+        w = w0 * (1 - u) ** 0.85
+        L.append((x - dy / ln * w, y + dx / ln * w)); R.append((x + dy / ln * w, y - dx / ln * w))
+    return f'<path d="M {P(L + R[::-1])} Z" fill="{col}" stroke="{OUT}" stroke-width="{c.sw(2.2)}" stroke-linejoin="round"/>'
+
+
+def wild_back(c, S, p, t):
+    """the old she-div's wild grey hair behind the face (hair "wild", head coords): a big messy mop that puffs out at the sides and falls
+    to the shoulders, locks hanging from its edge (they sway with the wind), a few flyaway strands on top; pose pearls 0..1 sets pearls in it"""
+    col = S["hair_col"]; hi = S.get("hair_hi", "#ecebe6"); wind = p.get("wind", 0.4); s = p["turn"]; ox = -14 * s
+    dark = S.get("hair_dark", "#8e8a80")
+    r = random.Random(47)
+    o = ""
+    edge = [(-150, 190), (-232, 130), (-262, 24), (-268, -92), (-252, -206), (-222, -302), (-170, -380), (-92, -430), (0, -444), (92, -430),
+            (170, -380), (222, -302), (252, -206), (268, -92), (262, 24), (232, 130), (150, 190)]
+    for i in range(len(edge) - 1):              # locks hanging from the edge of the mop, pointing out and down
+        (xa, ya), (xb, yb) = edge[i], edge[i + 1]
+        for j in range(2):
+            u = (j + 0.5) / 2
+            bx, by = xa + (xb - xa) * u, ya + (yb - ya) * u
+            sd = -1 if bx < 0 else 1
+            top = by < -330
+            L_ = r.uniform(40, 80) if top else r.uniform(80, 150) * (1.15 if by > -100 else 0.9)
+            ang = math.atan2(by + 150, bx)          # outward from the middle of the head
+            ux, uy = math.cos(ang), math.sin(ang)
+            droop = 0.15 if top else 0.75
+            ex = bx + ux * L_ * (1 - droop * 0.5) + (8 + 12 * max(0.0, (by + 200) / 400)) * wind * math.sin(t * 1.8 + i + j)
+            ey = by + uy * L_ * (1 - droop) + droop * L_
+            cx_ = bx + ux * L_ * 0.55 + sd * r.uniform(-14, 14); cy_ = by + uy * L_ * 0.55 + droop * L_ * 0.2
+            o += _lock(c, bx + ox, by, cx_ + ox, cy_, ex + ox, ey, r.uniform(24, 34), dark if (i + j) % 3 == 0 else col)
+    pts = [(x + ox + 5 * wind * math.sin(t * 1.9 + i * 1.3) * max(0.0, (y + 200) / 400), y) for i, (x, y) in enumerate(edge)]
+    body = bumpy(pts, 12)[:-1] + [(70, 160), (0, 150), (-70, 160)]
+    o += rimmed(c, smooth_path(body), col, dx=3, dy=-2)
+    for k in range(16):                        # strands in the mass, flowing down the sides
+        sd = -1 if k % 2 else 1
+        y0 = r.uniform(-380, 60); x0 = sd * r.uniform(150, 230) * (0.75 if y0 < -300 else 1.0)
+        L_ = r.uniform(70, 130)
+        x1 = x0 + sd * r.uniform(5, 25); y1 = y0 + L_
+        o += (f'<path d="M {fmt(x0 + ox)} {fmt(y0)} Q {fmt((x0 + x1) / 2 + sd * 16 + ox)} {fmt((y0 + y1) / 2)} {fmt(x1 + ox)} {fmt(y1)}" '
+              f'stroke="{hi if k % 3 else dark}" stroke-width="{c.sw(3)}" fill="none" stroke-linecap="round" opacity="0.8"/>')
+    pr = [(x + ox, y, rr) for x, y, rr in _WILD_BACK_PEARLS]
+    return o + _pearls(c, pr, p.get("pearls", 0.0), t)
+
+
+def wild_top(c, S, p, t):
+    """the old she-div's shaggy grey fringe over the top of her head, pointed locks falling over the forehead (hair "wild", over the face)"""
+    col = S["hair_col"]; hi = S.get("hair_hi", "#ecebe6"); wind = p.get("wind", 0.4); s = p["turn"]; sx = 8 * s
+    dark = S.get("hair_dark", "#8e8a80")
+    top = [(-116, -232), (-130, -300), (-104, -364), (-50, -404), (sx + 10, -414), (78, -396), (124, -352), (134, -286), (118, -232)]
+    d = smooth_path(bumpy(top, 15)[:-1] + [(70, -252), (sx, -262), (-70, -252)])
+    o = ""
+    for i, (x0, ex, ey, w0) in enumerate(((-84, -112, -214, 20), (-44, -70, -228, 18), (0, 22, -234, 17), (44, 70, -230, 18), (84, 112, -214, 20))):
+        sw_ = 4 * wind * math.sin(t * 2.2 + i)  # messy locks over the forehead, swept to the sides (they stop above the brows); their
+        y0 = -300                               # roots are hidden under the fringe, drawn over them
+        o += _lock(c, x0 + sx, y0, (x0 + ex) / 2 + sx + (8 if ex < x0 else -8), -262, ex + sx + sw_, ey, w0, col if i % 2 == 0 else dark, n=8)
+    o += rimmed(c, d, col, dx=3, dy=-2)
+    for k, (x0, y0, x1, y1) in enumerate(((-90, -330, -40, -268), (-30, -384, 10, -280), (40, -384, 60, -276), (96, -330, 100, -258))):
+        o += (f'<path d="M {fmt(x0 + sx)} {fmt(y0)} Q {fmt((x0 + x1) / 2 + 16 + sx)} {fmt((y0 + y1) / 2)} {fmt(x1 + sx)} {fmt(y1)}" stroke="{hi}" '
+              f'stroke-width="{c.sw(3.2)}" fill="none" stroke-linecap="round" opacity="0.75"/>')
+    pr = [(x + sx, y, rr) for x, y, rr in _WILD_TOP_PEARLS]
+    return o + _pearls(c, pr, p.get("pearls", 0.0), t)
+
+
 def hair_back(c, S, p, t):
     st = S["hair"]
     if st == "braids40":
         return braids_back(c, S, p, t)
+    if st == "wild":
+        return wild_back(c, S, p, t)
     if st not in ("long_curly", "teen_curly") or S["head"] == "scarf":
         return ""
     wind = p["wind"]
@@ -239,7 +335,7 @@ def face_shape(c, S, p):
     return out
 
 def ears(c, S, p):
-    if S["head"] in ("scarf", "kufiya") or S["hair"] in ("long_curly", "braids40"):
+    if S["head"] in ("scarf", "kufiya") or S["hair"] in ("long_curly", "braids40", "wild"):
         return ""
     sk, sh, hi = SKINS[S["skin"]]
     o = ""
@@ -434,6 +530,8 @@ def hair_top(c, S, p, t):
     st = S["hair"]; col = S["hair_col"]
     if S["head"] in ("helmet", "fur_hat", "turban", "scarf", "kufiya"):
         return ""
+    if st == "wild":
+        return wild_top(c, S, p, t)
     if st in ("long_curly", "teen_curly", "boy_curly"):
         pts = [(-104, -236), (-112, -290), (-80, -336), (-30, -356), (30, -356), (80, -336), (112, -290), (104, -236), (70, -262), (20, -270), (-30, -268), (-74, -258)]
         pts = bumpy(pts, 12)
@@ -572,6 +670,10 @@ def headwear(c, S, p, t):
                 f'<stop offset="1" stop-color="{g3}"/></linearGradient></defs>' + spikes + tips + rimmed(c, band, f"url(#{gid})", dx=3, dy=-1) +
                 f'<path d="M -104 -300 C -50 -314, 50 -314, 104 -300" stroke="{g1}" stroke-width="{c.sw(3)}" fill="none" opacity="0.8"/>' + jewels)
     if h == "horns":        # Hasan Kachal: the div's two ivory horns, curving out of the shaggy hair and up
+        k = S.get("horn_k", 1.0)       # Mah Pishani part 3: the old she-div's small horns (horn_k < 1 shrinks them about their roots)
+        if k != 1.0:
+            return "".join(f'<g transform="translate({sd * 64},-318) scale({k:.3f}) translate({-sd * 64},318)">' + _horn(c, sd, S) + '</g>'
+                           for sd in (-1, 1))
         return _horn(c, -1, S) + _horn(c, 1, S)
     if h == "cap":
         col = S["head_col"]
@@ -629,10 +731,14 @@ def div_mouth(c, S, p):
     d = (f"M {fmt(mx - hw)} {fmt(my - up)} C {fmt(mx - hw * 0.5)} {fmt(my - 6)}, {fmt(mx + hw * 0.5)} {fmt(my - 6)}, {fmt(mx + hw)} {fmt(my - up)} "
          f"C {fmt(mx + hw * 0.7)} {fmt(yb)}, {fmt(mx - hw * 0.7)} {fmt(yb)}, {fmt(mx - hw)} {fmt(my - up)} Z")
     out = ""
+    one = S.get("one_tooth")     # Mah Pishani part 3: the old she-div has a single big tooth, standing up from her lower jaw
+    if one:
+        hw = 28 * w + 10 * o; d = (f"M {fmt(mx - hw)} {fmt(my - up)} C {fmt(mx - hw * 0.5)} {fmt(my - 6)}, {fmt(mx + hw * 0.5)} {fmt(my - 6)}, {fmt(mx + hw)} {fmt(my - up)} "
+                                   f"C {fmt(mx + hw * 0.7)} {fmt(yb)}, {fmt(mx - hw * 0.7)} {fmt(yb)}, {fmt(mx - hw)} {fmt(my - up)} Z")
     if o > 0.06:
         cid = c.uid("dm")
         teeth = "".join(f'<path d="M {fmt(mx - hw * 0.8 + k * hw * 0.32)} {fmt(my - 6)} l {fmt(hw * 0.08)} {fmt(10 + 6 * o)} l {fmt(hw * 0.08)} {fmt(-10 - 6 * o)} Z" fill="#f2ead6"/>'
-                        for k in range(6))
+                        for k in range(6)) if not one else ""
         out += (f'<path d="{d}" fill="#4a0e14" stroke="{OUT}" stroke-width="{c.sw(2.4)}"/>'
                 f'<clipPath id="{cid}"><path d="{d}"/></clipPath><g clip-path="url(#{cid})">{teeth}'
                 f'<ellipse cx="{fmt(mx)}" cy="{fmt(yb + 4)}" rx="{fmt(hw * 0.5)}" ry="{fmt(6 + 7 * o)}" fill="#b03a44"/></g>')
@@ -642,6 +748,12 @@ def div_mouth(c, S, p):
             f'C {fmt(mx + hw * 0.5)} {fmt(my - 4)}, {fmt(mx - hw * 0.5)} {fmt(my - 4)}, {fmt(mx - hw - 3)} {fmt(my - up)} Z" fill="{sh}"/>'
             f'<path d="M {fmt(mx - hw * 0.75)} {fmt(yb + 1)} C {fmt(mx - hw * 0.4)} {fmt(yb + 11)}, {fmt(mx + hw * 0.4)} {fmt(yb + 11)}, {fmt(mx + hw * 0.75)} {fmt(yb + 1)} '
             f'C {fmt(mx + hw * 0.4)} {fmt(yb + 4)}, {fmt(mx - hw * 0.4)} {fmt(yb + 4)}, {fmt(mx - hw * 0.75)} {fmt(yb + 1)} Z" fill="{sh}"/>')
+    if one:                      # the tooth: from the lower lip up over the upper lip (a little crooked)
+        tx = mx + hw * 0.3; base = yb + 3; tip = min(my - 16, yb - 24)
+        out += (f'<path d="M {fmt(tx - 9)} {fmt(base)} C {fmt(tx - 10)} {fmt(base - 10)}, {fmt(tx - 9)} {fmt(tip + 6)}, {fmt(tx - 4)} {fmt(tip)} '
+                f'C {fmt(tx + 2)} {fmt(tip - 2)}, {fmt(tx + 8)} {fmt(tip + 2)}, {fmt(tx + 9)} {fmt(tip + 8)} C {fmt(tx + 10)} {fmt(base - 10)}, {fmt(tx + 9)} {fmt(base - 4)}, '
+                f'{fmt(tx + 8)} {fmt(base)} Z" fill="#f0e6c8" stroke="{OUT}" stroke-width="{c.sw(2.2)}" stroke-linejoin="round" transform="rotate(6,{fmt(tx)},{fmt(base)})"/>'
+                f'<path d="M {fmt(tx + 3)} {fmt(tip + 6)} L {fmt(tx + 4)} {fmt(base - 6)}" stroke="#c8b890" stroke-width="{c.sw(2)}" opacity="0.8" transform="rotate(6,{fmt(tx)},{fmt(base)})"/>')
     return out
 
 
@@ -799,8 +911,9 @@ def head(c, S, p, t):
          f'<ellipse cx="{fmt(40+face_x)}" cy="-182" rx="30" ry="19" fill="#7a4630" opacity="0.12"/>')
     if p.get("red", 0) > 0:
         o += red_face(c, S, p)
-    if S.get("div"):
-        o += div_ears(c, S, p) + div_fur(c, S, p, t) + div_mouth(c, S, p) + tusks(c, S, p)
+    if S.get("div"):        # (the old she-div of Mah Pishani part 3: div_fur=False, tusks=False, one_tooth=True)
+        o += (div_ears(c, S, p) + (div_fur(c, S, p, t) if S.get("div_fur", True) else "") + div_mouth(c, S, p) +
+              (tusks(c, S, p) if S.get("tusks", True) else ""))
     elif S["beard"]:
         o += beard(c, S, p, t)
     else:
@@ -818,11 +931,39 @@ def head(c, S, p, t):
         o += braids_front(c, S, p, t)
     if S.get("moon"):     # Mah Pishani: a silver crescent moon on the forehead and a small star on the chin (pose moon 0..1: how bright)
         o += moon_mark(c, S, p, t)
+    if p.get("veil", 0) > 0 and S["head"] == "scarf":     # Mah Pishani part 3: the scarf pulled down over the brow and up over the chin
+        o += veil(c, S, p, t)
     if p["glow"] > 0:   # the omen: blood-red glow at the roots of the hair
         g = p["glow"]
         o += (f'<path d="M -104 -236 C -112 -290, -80 -336, 0 -356 C 80 -336, 112 -290, 104 -236" stroke="#ff2a1a" stroke-width="{c.sw(14)}" fill="none" opacity="{0.55*g:.2f}" filter="url(#glowf)"/>'
               + "".join(f'<circle cx="{x}" cy="{y}" r="4" fill="#ff3020" opacity="{0.9*g:.2f}"/>' for x, y in [(-90, -262), (-60, -300), (-20, -322), (20, -326), (60, -306), (92, -266), (-100, -230), (100, -228)]))
     return o
+
+def veil(c, S, p, t):
+    """Mah Pishani part 3: the girl hides her moon and star: the scarf pulled down over the brow and its end wrapped up over the chin.
+    pose veil 0..1 (1: covered, 0: pulled back); while the moon shines, its light leaks out along the cloth's edges"""
+    k = max(0.0, min(1.0, p.get("veil", 0.0)))
+    col = S["scarf_col"]; ed = S["scarf_edge"]; s = p["turn"]; fx = 10 * s
+    yl = -262 + 50 * k                         # the lower edge of the brow band
+    brow_d = (f"M -100 -268 C -60 -298, 60 -298, 100 -268 L {fmt(98)} {fmt(yl + 6)} C {fmt(60 + fx)} {fmt(yl - 6)}, {fmt(-60 + fx)} {fmt(yl - 6)}, "
+              f"-98 {fmt(yl + 6)} Z")
+    yt = -52 - 40 * k                          # the upper edge of the chin wrap
+    chin_d = (f"M -96 {fmt(yt + 16)} C {fmt(-50 + fx)} {fmt(yt - 2)}, {fmt(50 + fx)} {fmt(yt - 2)}, 96 {fmt(yt + 16)} L 84 -20 "
+              f"C 40 4, -40 4, -84 -20 Z")
+    lit = S.get("moon") and p.get("moon", 0) > 0
+    m = p.get("moon", 0.0) if lit else 0.0
+    o = ""
+    for d, edge_y, sign in ((brow_d, yl, 1), (chin_d, yt, -1)):
+        o += f'<path d="{d}" fill="{col}" stroke="{OUT}" stroke-width="{c.sw(2.4)}" stroke-linejoin="round"/>'
+        e = f"M -96 {fmt(edge_y + 4 + (0 if sign > 0 else 12))} C {fmt(-50 + fx)} {fmt(edge_y - 8 + (0 if sign > 0 else 6))}, {fmt(50 + fx)} {fmt(edge_y - 8 + (0 if sign > 0 else 6))}, 96 {fmt(edge_y + 4 + (0 if sign > 0 else 12))}"
+        if m > 0:
+            tw = 0.8 + 0.2 * math.sin(t * 2.3)
+            o += (f'<path d="{e}" stroke="#e6f2ff" stroke-width="{c.sw(14)}" fill="none" opacity="{0.45 * m * tw:.2f}" filter="url(#glowf)"/>'
+                  f'<path d="{e}" stroke="#f4faff" stroke-width="{c.sw(3)}" fill="none" opacity="{0.6 * m * tw:.2f}"/>')
+        o += f'<path d="{e}" stroke="{ed}" stroke-width="{c.sw(4)}" fill="none" opacity="0.9"/>'
+    o += f'<path d="M -70 -282 C -30 -292, 30 -292, 70 -282" stroke="#ffffff" stroke-width="{c.sw(4)}" fill="none" opacity="0.15"/>'
+    return o
+
 
 def moon_mark(c, S, p, t):
     """Mah Pishani: the crescent moon shining on the forehead (head coords; tilted, horns up to the right) and a small star on the chin.
@@ -871,14 +1012,27 @@ def limb(c, a, b, w0, w1, fill, sw=2.6):
     return (f'<path d="M {P(pts)} Z" fill="{fill}" stroke="{OUT}" stroke-width="{c.sw(sw)}" stroke-linejoin="round"/>'
             f'<circle cx="{fmt(bx)}" cy="{fmt(by)}" r="{fmt(w1)}" fill="{fill}"/>')
 
+def _nail(c, x, y, ang, ln=22):
+    """a long curved fingernail from (x, y) pointing at angle ang (degrees, 0 = up, + = to the right): the old she-div's"""
+    a = math.radians(ang)
+    ux, uy = math.sin(a), -math.cos(a); nx, ny = -uy, ux
+    tx, ty = x + ux * ln + nx * ln * 0.35, y + uy * ln + ny * ln * 0.35
+    return (f'<path d="M {fmt(x - nx * 5)} {fmt(y - ny * 5)} Q {fmt(x + ux * ln * 0.7 - nx * 3)} {fmt(y + uy * ln * 0.7 - ny * 3)} {fmt(tx)} {fmt(ty)} '
+            f'Q {fmt(x + ux * ln * 0.55 + nx * 6)} {fmt(y + uy * ln * 0.55 + ny * 6)} {fmt(x + nx * 5)} {fmt(y + ny * 5)} Z" fill="#e8dcae" stroke="{OUT}" '
+            f'stroke-width="{c.sw(1.8)}" stroke-linejoin="round"/>')
+
+
 def hand(c, S, x, y, ang, side, closed=True):
     sk, sh, hi = SKINS[S["skin"]]
     r = 24
+    nails = S.get("nails")     # Mah Pishani part 3: the old she-div's long nails
     if not closed:      # an open palm, fingers up (a "stop" sign, a blessing): pose openR / openL
         out = f'<path d="M {fmt(x - 22)} {fmt(y - 14)} C {fmt(x - 26)} {fmt(y + 22)}, {fmt(x + 26)} {fmt(y + 22)}, {fmt(x + 22)} {fmt(y - 14)} Z" fill="{sk}" stroke="{OUT}" stroke-width="{c.sw(2.4)}"/>'
         for k, (dx, ln, a) in enumerate(((-16, 30, -10), (-5, 38, -3), (6, 36, 3), (16, 28, 10))):
             bx, by = x + dx, y - 10
             ex, ey = bx + math.sin(math.radians(a)) * ln, by - math.cos(math.radians(a)) * ln
+            if nails:
+                out += _nail(c, ex, ey - 4, a + 8 * side, 24)
             out += (f'<path d="M {fmt(bx)} {fmt(by)} L {fmt(ex)} {fmt(ey)}" stroke="{OUT}" stroke-width="{c.sw(14)}" stroke-linecap="round"/>'
                     f'<path d="M {fmt(bx)} {fmt(by)} L {fmt(ex)} {fmt(ey)}" stroke="{sk}" stroke-width="{c.sw(9.6)}" stroke-linecap="round"/>')
         tx = x - side * 24
@@ -888,7 +1042,8 @@ def hand(c, S, x, y, ang, side, closed=True):
     d = (f"M {fmt(x-r*0.9)} {fmt(y-r*0.4)} C {fmt(x-r)} {fmt(y+r*0.9)}, {fmt(x+r)} {fmt(y+r*0.9)}, {fmt(x+r*0.9)} {fmt(y-r*0.4)} "
          f"C {fmt(x+r*0.6)} {fmt(y-r)}, {fmt(x-r*0.6)} {fmt(y-r)}, {fmt(x-r*0.9)} {fmt(y-r*0.4)} Z")
     thumb = f'<ellipse cx="{fmt(x+side*-r*0.9)}" cy="{fmt(y-r*0.1)}" rx="{fmt(r*0.35)}" ry="{fmt(r*0.5)}" fill="{sk}" stroke="{OUT}" stroke-width="{c.sw(2)}"/>'
-    return f'<g transform="rotate({fmt(ang)},{fmt(x)},{fmt(y)})">' + thumb + f'<path d="{d}" fill="{sk}" stroke="{OUT}" stroke-width="{c.sw(2.4)}"/>' + "</g>"
+    claws = "".join(_nail(c, x - r * 0.55 + k * r * 0.55, y + r * 0.62, 180 - side * (12 - 10 * k), 18) for k in range(3)) if nails else ""
+    return f'<g transform="rotate({fmt(ang)},{fmt(x)},{fmt(y)})">' + claws + thumb + f'<path d="{d}" fill="{sk}" stroke="{OUT}" stroke-width="{c.sw(2.4)}"/>' + "</g>"
 
 def garment(c, S, p, t):
     """torso + skirt of the garment, in neck-base coords (already body-scaled by the caller)"""

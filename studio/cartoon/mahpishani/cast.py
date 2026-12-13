@@ -42,6 +42,15 @@ STEPSISTER = spec(kind="boy", skin="light", hair="none", hair_col="#2a1a10", bea
                   coins=True, lashes=True, garment="dress", col="#e8862a", col2="#b0601a", pattern="brocade", hs=1.1, bs=0.62, belt=None,
                   cuff="#f6d44a", trim="#f6d44a", boots="#8a2a2a", iris="#4f8a2a")
 
+# the old she-div at the bottom of the well (part 3): huge and stooped, a mossy grey-green hide (skin "div_old"), a wild tangle of grey hair
+# (hair "wild"; pose pearls 0..1 sets pearls shining in it), two small horns in the hair, pointed ears, a big nose, heavy grey brows, amber eyes,
+# a single big tooth (one_tooth), long yellowish nails (nails), a ragged old dress of faded indigo with a patch, bare clawed feet (div=True).
+# Draw her ~1.5x the girl's scale.
+OLD_DIV = spec(kind="woman", skin="div_old", hair="wild", hair_col="#bdb9b0", hair_hi="#efede6", beard=None, head="horns", horn_k=0.62,
+               horn_cols=("#e6dcc0", "#b4a684", "#8a7a5a"), garment="dress", col="#4a4866", col2="#2e2c44", pattern="plain", rags=True,
+               patch="#8a6a4a", div=True, div_fur=False, tusks=False, one_tooth=True, nails=True, wrinkles=True, build=1.3, hs=1.22, bs=1.0,
+               belt=None, sash="#6a4a3a", cuff="#2e2c44", trim="#6a6888", iris="#e09a2a", brow_k=1.8, fur_col="#5a5a50")
+
 # girls at the maktab
 CLASSMATE_A = spec(kind="boy", skin="tan", hair="none", beard=None, head="scarf", scarf_col="#3a7a5a", scarf_edge="#f0d890", garment="dress",
                    col="#c8683a", col2="#94461e", pattern="plain", lashes=True, hs=1.08, bs=0.62, belt=None, cuff="#f0d890", trim="#f0d890",
