@@ -1,0 +1,241 @@
+{
+ "episode": 19,
+ "part": 38,
+ "title_en": "Too Late",
+ "title_fa": "دیر شد",
+ "next_label": "NEXT PART",
+ "next_en": "Rostam's Grief",
+ "next_fa": "سوگ رستم",
+ "handle": "@english_dya",
+ "scenes": [
+  {
+   "id": "S01",
+   "lines": [
+    {
+     "role": "GUDARZ",
+     "en": "My king... the boy is dying!",
+     "fa": "شاها... آن جوان دارد می‌میرد!",
+     "pause": 0.3
+    },
+    {
+     "role": "KAVUS",
+     "en": "The antidote? For that boy? Never!",
+     "fa": "نوشدارو؟ برای آن پسر؟ هرگز!",
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "id": "TITLE",
+   "card": "title",
+   "dur": 4.0,
+   "lines": []
+  },
+  {
+   "id": "S02",
+   "lines": [
+    {
+     "role": "NARRATOR",
+     "en": "Rostam had struck down his own son, Sohrab... not knowing who he was.",
+     "fa": "رستم پسر خود، سهراب را از پا انداخته بود... بی‌آنکه بداند او کیست.",
+     "pause": 0.3
+    },
+    {
+     "role": "NARRATOR",
+     "en": "He knew him only when he saw the jewel on his arm... the jewel he had given Tahmineh.",
+     "fa": "تنها وقتی او را شناخت که مهره را بر بازویش دید... همان مهره‌ای که به تهمینه داده بود.",
+     "pause": 0.3
+    },
+    {
+     "role": "NARRATOR",
+     "en": "Now Sohrab lay dying, and Gudarz rode through the night to King Kavus, to ask for the antidote.",
+     "fa": "اکنون سهراب در حال مرگ بود، و گودرز شبانه به سوی کاووس شاه می‌تاخت تا نوشدارو بخواهد.",
+     "pause": 0.5
+    }
+   ]
+  },
+  {
+   "id": "S03",
+   "lines": [
+    {
+     "role": "GUDARZ",
+     "en": "My king! Rostam has wounded his own son, without knowing him.",
+     "fa": "شاها! رستم پسر خودش را ناشناخته زخمی کرده است.",
+     "pause": 0.3
+    },
+    {
+     "role": "GUDARZ",
+     "en": "He says: if you remember anything I have done for you, share my pain now.",
+     "fa": "می‌گوید: اگر از کارهایی که برایت کرده‌ام چیزی به یاد داری، اکنون در رنج من شریک شو.",
+     "pause": 0.3
+    },
+    {
+     "role": "GUDARZ",
+     "en": "He begs you: send the antidote from your treasury, now... with a cup of wine.",
+     "fa": "از تو خواهش می‌کند: نوشداروی گنجت را همین حالا، با جامی می، برایش بفرست.",
+     "pause": 0.5
+    }
+   ]
+  },
+  {
+   "id": "S04",
+   "lines": [
+    {
+     "role": "NARRATOR",
+     "en": "But Kavus answered, before all the nobles:",
+     "fa": "اما کاووس پیش همه‌ی بزرگان پاسخ داد:",
+     "pause": 0.3
+    },
+    {
+     "role": "KAVUS",
+     "en": "If that young elephant lives, Rostam will grow even stronger... and one day, he will destroy me.",
+     "fa": "اگر آن پیل‌تن زنده بماند، پشت رستم نیرومندتر می‌شود... و روزی مرا نابود می‌کند.",
+     "pause": 0.3
+    },
+    {
+     "role": "KAVUS",
+     "verse": [
+      "کجا گنجد او در جهان فراخ",
+      "بدان فر و آن برز و آن یال و شاخ"
+     ],
+     "pre": 2.0,
+     "en": "How could such a man fit in this wide world... with such glory, such height, such strength?",
+     "fa": "چنین کسی با آن شکوه و آن قامت و آن یال و کوپال، در این جهان فراخ کجا می‌گنجد؟",
+     "pause": 0.5
+    }
+   ]
+  },
+  {
+   "id": "S05",
+   "lines": [
+    {
+     "role": "KAVUS",
+     "en": "You heard Rostam in my hall. \"Who is Kavus?\" he said. \"If he is a king, then who is Tus?\"",
+     "fa": "خودت سخن رستم را در تالارم شنیدی. گفت: «کاووس کیست؟ اگر او شاه است، پس توس کیست؟»",
+     "pause": 0.3
+    },
+    {
+     "role": "KAVUS",
+     "en": "Would such a man ever bow before my throne? No. I will not give it.",
+     "fa": "چنین مردی هرگز پیش تخت من سر فرود می‌آورد؟ نه. نوشدارو نمی‌دهم.",
+     "pause": 0.5
+    }
+   ]
+  },
+  {
+   "id": "S06",
+   "lines": [
+    {
+     "role": "NARRATOR",
+     "en": "Gudarz hurried back to Rostam, like smoke in the wind.",
+     "fa": "گودرز چون دود، شتابان نزد رستم بازگشت.",
+     "pause": 0.3
+    },
+    {
+     "role": "GUDARZ",
+     "en": "He will not give it, Rostam.",
+     "fa": "نمی‌دهد، رستم.",
+     "pause": 0.4
+    },
+    {
+     "role": "GUDARZ",
+     "en": "The king's heart is dark, Rostam. His bad nature is a tree that always bears bitter fruit.",
+     "fa": "دل شاه تیره است، رستم. خوی بد او درختی است که همیشه بار تلخ می‌دهد.",
+     "pause": 0.3
+    },
+    {
+     "role": "GUDARZ",
+     "en": "You must go to him yourself. Perhaps you can bring light to his dark heart.",
+     "fa": "باید خودت نزد او بروی. شاید بتوانی دل تاریکش را روشن کنی.",
+     "pause": 0.3
+    },
+    {
+     "role": "ROSTAM",
+     "en": "Then I will go to him myself.",
+     "fa": "پس خودم نزد او می‌روم.",
+     "pause": 0.5
+    }
+   ]
+  },
+  {
+   "id": "S07",
+   "lines": [
+    {
+     "role": "ROSTAM",
+     "en": "Spread a robe by the stream, and lay him on it... gently.",
+     "fa": "جامه‌ای کنار جویبار بگسترید و او را آرام بر آن بخوابانید.",
+     "pause": 0.3
+    },
+    {
+     "role": "ROSTAM",
+     "en": "Wait for me, my son. I will bring the antidote myself.",
+     "fa": "منتظرم بمان، پسرم. خودم نوشدارو را می‌آورم.",
+     "pause": 0.4
+    },
+    {
+     "role": "NARRATOR",
+     "en": "Rostam turned toward the king's tent... but a rider came after him.",
+     "fa": "رستم رو به سوی سراپرده‌ی شاه نهاد... اما سواری از پی او رسید.",
+     "pause": 0.4
+    }
+   ]
+  },
+  {
+   "id": "S08",
+   "lines": [
+    {
+     "role": "MESSENGER",
+     "verse": [
+      "که سهراب شد زین جهان فراخ",
+      "همی از تو تابوت خواهد نه کاخ"
+     ],
+     "pre": 2.0,
+     "en": "Rostam... Sohrab has left this wide world. Now he needs a coffin from you... not a palace.",
+     "fa": "رستم... سهراب از این جهان فراخ رفت. اکنون از تو تابوت می‌خواهد، نه کاخ.",
+     "pause": 0.8
+    }
+   ]
+  },
+  {
+   "id": "S09",
+   "lines": [
+    {
+     "role": "NARRATOR",
+     "en": "The father gave a cold sigh, and closed his eyes.",
+     "fa": "پدر آهی سرد کشید و مژگان بر هم نهاد.",
+     "pause": 0.5
+    },
+    {
+     "role": "ROSTAM",
+     "en": "O brave young lion, of a line of heroes... The sun and the moon will never see another like you.",
+     "fa": "ای شیر جوان دلیر، از تخمه‌ی پهلوانان... خورشید و ماه دیگر کسی چون تو نخواهند دید.",
+     "pause": 0.4
+    },
+    {
+     "role": "ROSTAM",
+     "en": "What father ever did such a thing? I deserve to lose both my hands.",
+     "fa": "کدام پدر چنین کاری کرده است؟ سزاوارم که هر دو دستم بریده شود.",
+     "pause": 0.4
+    },
+    {
+     "role": "ROSTAM",
+     "en": "What will Zal say... and Rudabeh, my mother?",
+     "fa": "زال چه خواهد گفت... و رودابه، مادرم؟",
+     "pause": 0.4
+    },
+    {
+     "role": "ROSTAM",
+     "en": "And his mother... what will I say to his mother?",
+     "fa": "و مادرش... به مادرش چه بگویم؟",
+     "pause": 1.2
+    }
+   ]
+  },
+  {
+   "id": "END",
+   "card": "end",
+   "dur": 6.0,
+   "lines": []
+  }
+ ]
+}

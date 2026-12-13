@@ -1,0 +1,264 @@
+{
+ "episode": 19,
+ "part": 37,
+ "title_en": "The Antidote",
+ "title_fa": "نوشدارو",
+ "next_label": "NEXT PART",
+ "next_en": "Too Late",
+ "next_fa": "دیر شد",
+ "handle": "@english_dya",
+ "scenes": [
+  {
+   "id": "S01",
+   "lines": [
+    {
+     "role": "ROSTAM",
+     "en": "This hand killed my son... now let it kill me too!",
+     "fa": "این دست پسرم را کشت... حالا بگذار مرا هم بکشد!",
+     "pause": 0.3
+    },
+    {
+     "role": "GUDARZ",
+     "en": "Hold him! Hold his hands!",
+     "fa": "بگیریدش! دستانش را بگیرید!",
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "id": "TITLE",
+   "card": "title",
+   "dur": 4.0,
+   "lines": []
+  },
+  {
+   "id": "S02",
+   "lines": [
+    {
+     "role": "NARRATOR",
+     "en": "At sunset, Rostam knelt over the young hero he had struck down... his own son, Sohrab.",
+     "fa": "هنگام غروب، رستم بالای سر پهلوان جوانی که از پا انداخته بود زانو زده بود... پسر خودش، سهراب.",
+     "pause": 0.3
+    },
+    {
+     "role": "SOHRAB",
+     "en": "Do not weep, Father. Tears will not help now.",
+     "fa": "گریه نکن پدر. اکنون اشک سودی ندارد.",
+     "pause": 0.3
+    },
+    {
+     "role": "SOHRAB",
+     "verse": [
+      "ازین خویشتن کشتن اکنون چه سود",
+      "چنین رفت و این بودنی کار بود"
+     ],
+     "pre": 2.0,
+     "en": "What use is it to kill yourself now? It happened as it was meant to be.",
+     "fa": "اکنون خود را کشتن چه سود دارد؟ چنین رفت، و این کاری بود که باید می‌شد.",
+     "pause": 0.5
+    }
+   ]
+  },
+  {
+   "id": "S03",
+   "lines": [
+    {
+     "role": "NARRATOR",
+     "en": "The sun went down... and Rostam did not come back from the field.",
+     "fa": "خورشید فرو رفت... و رستم از دشت بازنگشت.",
+     "pause": 0.3
+    },
+    {
+     "role": "NARRATOR",
+     "en": "Riders went out to look for him. They found Rakhsh standing alone, without his rider.",
+     "fa": "سوارانی به جستجوی او رفتند. رخش را دیدند که تنها ایستاده بود، بی‌سوار.",
+     "pause": 0.3
+    },
+    {
+     "role": "NOBLE",
+     "en": "Rakhsh... without Rostam! Rostam is dead!",
+     "fa": "رخش... بی‌رستم! رستم کشته شده!",
+     "pause": 0.5
+    }
+   ]
+  },
+  {
+   "id": "S04",
+   "lines": [
+    {
+     "role": "NARRATOR",
+     "en": "The news reached King Kavus... and a cry rose from the whole army.",
+     "fa": "خبر به کاووس شاه رسید... و از همه‌ی لشکر خروش برخاست.",
+     "pause": 0.3
+    },
+    {
+     "role": "KAVUS",
+     "en": "Sound the drums! Tus, ride to the field, and see what has happened.",
+     "fa": "کوس‌ها را بکوبید! توس، به دشت برو و ببین چه شده است.",
+     "pause": 0.3
+    },
+    {
+     "role": "KAVUS",
+     "en": "If Rostam is dead... who in Iran will stand against Sohrab?",
+     "fa": "اگر رستم کشته شده باشد... در ایران چه کسی برابر سهراب می‌ایستد؟",
+     "pause": 0.5
+    }
+   ]
+  },
+  {
+   "id": "S05",
+   "lines": [
+    {
+     "role": "NARRATOR",
+     "en": "On the field, Sohrab heard the drums of Iran.",
+     "fa": "در دشت، سهراب آوای کوس‌های ایران را شنید.",
+     "pause": 0.3
+    },
+    {
+     "role": "SOHRAB",
+     "en": "My day is over, Father. Now, be kind to the Turks.",
+     "fa": "روزگار من به سر آمد، پدر. اکنون با ترکان مهربان باش.",
+     "pause": 0.3
+    },
+    {
+     "role": "SOHRAB",
+     "en": "They came to this war because of me. Do not let the king attack them.",
+     "fa": "آنان به خاطر من به این جنگ آمدند. مگذار شاه به آنان بتازد.",
+     "pause": 0.3
+    },
+    {
+     "role": "SOHRAB",
+     "en": "I gave them hope. Let no one harm them on the road home.",
+     "fa": "من به آنان امید داده بودم. مگذار کسی در راه بازگشت آزارشان دهد.",
+     "pause": 0.5
+    }
+   ]
+  },
+  {
+   "id": "S06",
+   "lines": [
+    {
+     "role": "NARRATOR",
+     "en": "Rostam rode back to the army, his face pale, his clothes torn, his head covered in dust.",
+     "fa": "رستم به سوی لشکر تاخت؛ رخساره زرد، جامه دریده و سر پر از خاک.",
+     "pause": 0.3
+    },
+    {
+     "role": "NARRATOR",
+     "en": "When the army saw him alive, they fell to the ground and thanked God.",
+     "fa": "چون لشکر او را زنده دید، همه بر خاک افتادند و خدا را سپاس گفتند.",
+     "pause": 0.3
+    },
+    {
+     "role": "NOBLE",
+     "en": "Rostam! You are alive! But what has happened to you?",
+     "fa": "رستم! تو زنده‌ای! اما چه بر سرت آمده است؟",
+     "pause": 0.3
+    },
+    {
+     "role": "ROSTAM",
+     "en": "I have killed... my own son.",
+     "fa": "من... پسر خودم را کشتم.",
+     "pause": 0.5
+    },
+    {
+     "role": "ROSTAM",
+     "en": "Do not fight the Turks. What I have done today is enough.",
+     "fa": "با ترکان مجنگید. آنچه امروز من کردم بس است.",
+     "pause": 0.5
+    }
+   ]
+  },
+  {
+   "id": "S07",
+   "lines": [
+    {
+     "role": "NARRATOR",
+     "en": "He went back to his son, and the nobles went with him.",
+     "fa": "نزد پسرش بازگشت و بزرگان نیز با او رفتند.",
+     "pause": 0.3
+    },
+    {
+     "role": "NARRATOR",
+     "en": "Then he drew a dagger, to cut off his own head...",
+     "fa": "آنگاه دشنه‌ای برکشید تا سر از تن خود جدا کند...",
+     "pause": 0.3
+    },
+    {
+     "role": "NARRATOR",
+     "en": "But the nobles caught his hands, and tears ran down their faces.",
+     "fa": "اما بزرگان دستش را گرفتند و اشک از دیدگانشان روان شد.",
+     "pause": 0.5
+    }
+   ]
+  },
+  {
+   "id": "S08",
+   "lines": [
+    {
+     "role": "GUDARZ",
+     "en": "What use is this, Rostam? If you hurt yourself a hundred times, will it ease his pain?",
+     "fa": "این چه سودی دارد، رستم؟ اگر صد بار به خود زخم بزنی، دردی از او کم می‌شود؟",
+     "pause": 0.3
+    },
+    {
+     "role": "GUDARZ",
+     "en": "If he is meant to live, he will live. If not... who stays in this world forever?",
+     "fa": "اگر زندگی‌اش مانده باشد، زنده می‌ماند. وگرنه... چه کسی در این جهان جاودان است؟",
+     "pause": 0.3
+    },
+    {
+     "role": "GUDARZ",
+     "verse": [
+      "شکاریم یکسر همه پیش مرگ",
+      "سری زیر تاج و سری زیر ترگ"
+     ],
+     "pre": 2.0,
+     "en": "We are all hunted by death... one head under a crown, another under a helmet.",
+     "fa": "ما همه شکار مرگیم... سری زیر تاج و سری زیر کلاه‌خود.",
+     "pause": 0.5
+    }
+   ]
+  },
+  {
+   "id": "S09",
+   "lines": [
+    {
+     "role": "ROSTAM",
+     "en": "Gudarz... go to the king. Quickly!",
+     "fa": "گودرز... نزد شاه برو. شتاب کن!",
+     "pause": 0.3
+    },
+    {
+     "role": "ROSTAM",
+     "verse": [
+      "ازان نوشدارو که در گنج تست",
+      "کجا خستگان را کند تن درست"
+     ],
+     "pre": 2.0,
+     "en": "Tell him: \"Send me the antidote from your treasury... the one that heals the wounded.\"",
+     "fa": "به او بگو: «از آن نوشدارو که در گنج توست و زخمیان را تندرست می‌کند... برایم بفرست.»",
+     "pause": 0.3
+    },
+    {
+     "role": "ROSTAM",
+     "en": "Perhaps my son will live... and serve his throne, as I have.",
+     "fa": "شاید پسرم زنده بماند... و چون من خدمتگزار تخت او شود.",
+     "pause": 0.4
+    },
+    {
+     "role": "NARRATOR",
+     "en": "Gudarz rode off like the wind. But would the king give it?",
+     "fa": "گودرز چون باد تاخت. اما آیا شاه آن را می‌داد؟",
+     "pause": 1.2
+    }
+   ]
+  },
+  {
+   "id": "END",
+   "card": "end",
+   "dur": 6.0,
+   "lines": []
+  }
+ ]
+}
