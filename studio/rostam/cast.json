@@ -80,7 +80,8 @@
     "Nowzar": "Nowzaar",
     "Keshvad": "Keshvaad",
     "Zavareh": "Zaavaareh",
-    "Rudabeh": "Roodaabeh"
+    "Rudabeh": "Roodaabeh",
+    "Alborz": "Aalborz"
   },
   "HERDSMAN": {
     "voice": "bm_fable",
@@ -129,5 +130,9 @@
   "ZAVAREH": {
     "voice": "am_adam",
     "speed": 0.93
+  },
+  "ZAL": {
+    "voice": "am_onyx",
+    "speed": 0.84
   }
 }

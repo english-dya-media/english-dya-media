@@ -1,0 +1,245 @@
+{
+ "episode": 20,
+ "part": 39,
+ "title_en": "Rostam's Grief",
+ "title_fa": "سوگ رستم",
+ "next_label": "NEXT PART",
+ "next_en": "Tahmineh's Grief",
+ "next_fa": "سوگ تهمینه",
+ "handle": "@english_dya",
+ "scenes": [
+  {
+   "id": "S01",
+   "lines": [
+    {
+     "role": "ROSTAM",
+     "en": "Burn it! The tent, the throne... burn it all!",
+     "fa": "بسوزانیدش! سراپرده، تخت... همه را بسوزانید!",
+     "pause": 0.3
+    },
+    {
+     "role": "ROSTAM",
+     "en": "What use is a throne to me now... without my son?",
+     "fa": "بی پسرم، دیگر تخت به چه کارم می‌آید؟",
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "id": "TITLE",
+   "card": "title",
+   "dur": 4.0,
+   "lines": []
+  },
+  {
+   "id": "S02",
+   "lines": [
+    {
+     "role": "NARRATOR",
+     "en": "Rostam had killed his own son, Sohrab, in battle... without knowing who he was.",
+     "fa": "رستم پسر خود، سهراب را در نبرد کشته بود... بی‌آنکه بداند او کیست.",
+     "pause": 0.3
+    },
+    {
+     "role": "NARRATOR",
+     "en": "King Kavus would not send the antidote... and by the moonlit stream, Sohrab died.",
+     "fa": "کاووس شاه نوشدارو را نفرستاد... و سهراب کنار جویبار، زیر نور ماه، جان داد.",
+     "pause": 0.5
+    }
+   ]
+  },
+  {
+   "id": "S03",
+   "lines": [
+    {
+     "role": "ROSTAM",
+     "en": "What can I say? I killed him for nothing. I turned his bright day into night.",
+     "fa": "چه بگویم؟ او را بی‌گناه کشتم. روز روشنش را شب کردم.",
+     "pause": 0.4
+    },
+    {
+     "role": "ROSTAM",
+     "en": "The whole family of Sam will curse me... and call me a man without faith.",
+     "fa": "همه‌ی خاندان سام نفرینم خواهند کرد... و مرا بی‌وفا خواهند خواند.",
+     "pause": 0.4
+    },
+    {
+     "role": "ROSTAM",
+     "en": "Who could have known that my little boy would grow as tall as a cypress... so soon?",
+     "fa": "که می‌دانست پسرک من به این زودی چون سرو بلند می‌شود؟",
+     "pause": 0.5
+    }
+   ]
+  },
+  {
+   "id": "S04",
+   "lines": [
+    {
+     "role": "NARRATOR",
+     "en": "He had them cover his son's face with royal silk.",
+     "fa": "فرمود تا دیبای خسروانی بر روی پسرش بکشند.",
+     "pause": 0.3
+    },
+    {
+     "role": "NARRATOR",
+     "verse": [
+      "همی آرزوگاه و شهر آمدش",
+      "یکی تنگ تابوت بهر آمدش"
+     ],
+     "pre": 2.0,
+     "en": "He had longed for a throne and a kingdom... and all he got was a narrow coffin.",
+     "fa": "آرزوی تخت و شهر داشت... و تنها تابوتی تنگ نصیبش شد.",
+     "pause": 0.5
+    }
+   ]
+  },
+  {
+   "id": "S05",
+   "lines": [
+    {
+     "role": "NARRATOR",
+     "en": "They carried the coffin from the field, back to Rostam's tent.",
+     "fa": "تابوت را از آن دشت بردند و رو به سراپرده‌ی رستم نهادند.",
+     "pause": 0.3
+    },
+    {
+     "role": "NARRATOR",
+     "en": "Then they set the great tent on fire... the coloured silks, the golden throne... everything.",
+     "fa": "آنگاه سراپرده را آتش زدند... دیباهای رنگارنگ، تخت زرین... همه را.",
+     "pause": 0.3
+    },
+    {
+     "role": "NARRATOR",
+     "en": "And all his army threw dust on their heads.",
+     "fa": "و همه‌ی لشکرش خاک بر سر ریختند.",
+     "pause": 0.4
+    }
+   ]
+  },
+  {
+   "id": "S06",
+   "lines": [
+    {
+     "role": "ROSTAM",
+     "en": "Alas for your face, my son... alas for your strength, and your wisdom!",
+     "fa": "دریغ آن روی تو، پسرم... دریغ آن دلاوری و خرد تو!",
+     "pause": 0.4
+    },
+    {
+     "role": "ROSTAM",
+     "en": "Torn from your mother... and your father's heart burned forever.",
+     "fa": "از مادر جدا شدی... و دل پدرت برای همیشه داغدار شد.",
+     "pause": 0.5
+    }
+   ]
+  },
+  {
+   "id": "S07",
+   "lines": [
+    {
+     "role": "NARRATOR",
+     "en": "All the heroes of King Kavus sat with him in the dust, and tried to comfort him.",
+     "fa": "همه‌ی پهلوانان کاووس شاه با او بر خاک نشستند و دلداری‌اش دادند.",
+     "pause": 0.3
+    },
+    {
+     "role": "NARRATOR",
+     "verse": [
+      "چنینست کردار چرخ بلند",
+      "به دستی کلاه و به دیگر کمند"
+     ],
+     "pre": 2.0,
+     "en": "Such is the way of the turning sky: a crown in one hand... and a noose in the other.",
+     "fa": "کار چرخ بلند چنین است: به یک دست تاج دارد... و به دست دیگر کمند.",
+     "pause": 0.3
+    },
+    {
+     "role": "NARRATOR",
+     "en": "When a man sits happy under his crown, the noose pulls him down from his throne.",
+     "fa": "وقتی کسی شادمان با تاجش نشسته، کمند او را از تخت پایین می‌کشد.",
+     "pause": 0.5
+    }
+   ]
+  },
+  {
+   "id": "S08",
+   "lines": [
+    {
+     "role": "KAVUS",
+     "en": "Rostam... from the mountains of Alborz to the smallest reed, the turning sky takes everything.",
+     "fa": "رستم... از کوه البرز تا برگ نی، چرخ گردون همه را با خود می‌برد.",
+     "pause": 0.3
+    },
+    {
+     "role": "KAVUS",
+     "verse": [
+      "اگر آسمان بر زمین بر زنی",
+      "وگر آتش اندر جهان در زنی"
+     ],
+     "pre": 2.0,
+     "en": "Even if you brought the sky down to the earth... or set the whole world on fire...",
+     "fa": "اگر آسمان را بر زمین بکوبی... یا همه‌ی جهان را به آتش بکشی...",
+     "pause": 0.2
+    },
+    {
+     "role": "KAVUS",
+     "en": "...you could not bring him back. His soul has gone to another house.",
+     "fa": "...او را باز نمی‌گردانی. روانش به سرای دیگر رفته است.",
+     "pause": 0.3
+    },
+    {
+     "role": "KAVUS",
+     "en": "Fate brought him here with an army, to die by your hand. How long will you weep?",
+     "fa": "سرنوشت او را با لشکری به اینجا آورد تا به دست تو کشته شود. تا کی می‌خواهی بگریی؟",
+     "pause": 0.5
+    }
+   ]
+  },
+  {
+   "id": "S09",
+   "lines": [
+    {
+     "role": "ROSTAM",
+     "en": "He is gone. But Hooman and the Turanians are still on this plain. Hold no grudge against them, my king.",
+     "fa": "او رفت. اما هومان و تورانیان هنوز در این دشت‌اند. کینه‌ای از آنان به دل نگیر، شاها.",
+     "pause": 0.3
+    },
+    {
+     "role": "ROSTAM",
+     "en": "Let my brother Zavareh lead them safely home.",
+     "fa": "بگذار برادرم زواره آنان را به سلامت به خانه برساند.",
+     "pause": 0.3
+    },
+    {
+     "role": "KAVUS",
+     "en": "They brought fire and smoke to Iran... but your pain fills my heart. For you, I let them go.",
+     "fa": "آنان دود و آتش به ایران آوردند... اما درد تو دلم را پر کرده است. به خاطر تو، رهایشان می‌کنم.",
+     "pause": 0.5
+    }
+   ]
+  },
+  {
+   "id": "S10",
+   "lines": [
+    {
+     "role": "NARRATOR",
+     "en": "So the king led his army home to Iran. But Rostam stayed, with his son's coffin, waiting for his brother.",
+     "fa": "پس شاه لشکرش را به ایران بازگرداند. اما رستم ماند، با تابوت پسرش، چشم به راه برادر.",
+     "pause": 0.4
+    },
+    {
+     "role": "NARRATOR",
+     "en": "And far away in Samangan... a mother was still waiting for her son.",
+     "fa": "و آن دورها در سمنگان... مادری هنوز چشم به راه پسرش بود.",
+     "pause": 1.2
+    }
+   ]
+  },
+  {
+   "id": "END",
+   "card": "end",
+   "dur": 6.0,
+   "lines": []
+  }
+ ]
+}

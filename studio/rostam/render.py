@@ -36,7 +36,7 @@ ROLE_FA = {"ROSTAM": "رستم", "SOHRAB": "سهراب", "TAHMINEH": "تهمین
            "ZHENDEH": "ژنده‌رزم", "RIDER": "سوار تورانی", "RIDER2": "سوار تورانی",
            "HERDSMAN": "گله‌بان پیر", "GUARD": "نگهبان", "MAID": "ندیمه", "MOBED": "موبد",
            "NOBLE": "یکی از بزرگان", "BOY": "پسربچه", "BARMAN": "بارمان", "GAZHDAHAM": "گژدهم",
-           "GIV": "گیو", "MESSENGER": "پیک", "ZAVAREH": "زواره"}
+           "GIV": "گیو", "MESSENGER": "پیک", "ZAVAREH": "زواره", "ZAL": "زال"}
 ROLE_EN = {"KING_SAMANGAN": "KING OF SAMANGAN", "RIDER": "TURANIAN RIDER",
            "RIDER2": "TURANIAN RIDER", "ZHENDEH": "ZHENDEH RAZM", "HERDSMAN": "OLD HERDSMAN"}
 FA_DIGITS = str.maketrans("0123456789", "۰۱۲۳۴۵۶۷۸۹")
@@ -200,9 +200,25 @@ def title_card(ep, en_title, fa_title, word="EPISODE"):  # ep: episode or part n
     return im
 
 
-def end_card(en_next, fa_next, handle, label="NEXT EPISODE"):
+def end_card(en_next, fa_next, handle, label="NEXT EPISODE", final=None):
     im = Image.new("RGBA", (W, H), (0, 0, 0, 150))
     d = ImageDraw.Draw(im)
+    if final:   # a story's last part: THE END over the name of the next story
+        fin = final if isinstance(final, dict) else {}
+        d.text((W / 2, 380), fin.get("en", "THE END"), font=font(TI, 96, 700), fill=GOLD + (255,), anchor="mm")
+        d.text((W / 2, 480), fin.get("fa", "پایان"), font=font(FAB, 50), fill=VGOLD + (255,), anchor="mm", **RTL)
+        d.line([(W / 2 - 200, 548), (W / 2 + 200, 548)], fill=GOLD + (180,), width=2)
+        d.text((W / 2, 612), label, font=font(TI, 34, 600), fill=CREAM + (255,), anchor="mm")
+        d.text((W / 2, 684), en_next.upper(), font=fit(d, en_next.upper(), TI, 70, 700), fill=GOLD + (255,), anchor="mm")
+        d.text((W / 2, 764), f"داستان بعد: {fa_next}", font=font(FAB, 46), fill=VGOLD + (255,), anchor="mm", **RTL)
+        d.text((W / 2, 866), "برای دیدن داستان بعدی فالو کن", font=font(FAB, 58), fill=(255, 255, 255, 255), anchor="mm", **RTL)
+        d.text((W / 2, 936), "Follow for the next story", font=font(EN, 46, 500), fill=CREAM + (255,), anchor="mm")
+        bw, bh, by = 400, 100, 1036
+        d.rounded_rectangle([(W - bw) / 2, by - bh / 2, (W + bw) / 2, by + bh / 2], radius=50, fill=GOLD + (255,))
+        d.text((W / 2, by), "+ FOLLOW", font=font(TI, 42, 800), fill=(24, 18, 10, 255), anchor="mm")
+        if handle:
+            d.text((W / 2, 1146), handle, font=font(FA, 46), fill=CREAM + (255,), anchor="mm")
+        return im
     d.text((W / 2, 420), label, font=font(TI, 38, 600), fill=CREAM + (255,), anchor="mm")
     d.text((W / 2, 510), en_next.upper(), font=fit(d, en_next.upper(), TI, 88, 700), fill=GOLD + (255,), anchor="mm")
     d.text((W / 2, 610), f"قسمت بعد: {fa_next}", font=font(FAB, 50), fill=VGOLD + (255,),
@@ -470,7 +486,8 @@ class Ctx:
             ov = self.overlay(("end",), lambda: end_card(self.script["next_en"],
                                                           self.script["next_fa"],
                                                           self.script.get("handle"),
-                                                          self.script.get("next_label", "NEXT EPISODE")), a)
+                                                          self.script.get("next_label", "NEXT EPISODE"),
+                                                          self.script.get("final")), a)
             if ov:
                 img.alpha_composite(ov)
             return img.convert("RGB")

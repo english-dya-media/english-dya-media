@@ -1,0 +1,243 @@
+{
+ "episode": 20,
+ "part": 40,
+ "title_en": "Tahmineh's Grief",
+ "title_fa": "سوگ تهمینه",
+ "next_label": "NEXT STORY",
+ "next_en": "Babak Khorramdin",
+ "next_fa": "بابک خرمدین",
+ "final": {
+  "en": "THE END",
+  "fa": "پایان داستان رستم و سهراب"
+ },
+ "handle": "@english_dya",
+ "scenes": [
+  {
+   "id": "S01",
+   "lines": [
+    {
+     "role": "TAHMINEH",
+     "en": "No... not my Sohrab! Not my son!",
+     "fa": "نه... سهرابم نه! پسرم نه!",
+     "pause": 0.3
+    },
+    {
+     "role": "TAHMINEH",
+     "en": "Why didn't I go with you, my son? Why?",
+     "fa": "چرا با تو نیامدم، پسرم؟ چرا؟",
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "id": "TITLE",
+   "card": "title",
+   "dur": 4.0,
+   "lines": []
+  },
+  {
+   "id": "S02",
+   "lines": [
+    {
+     "role": "NARRATOR",
+     "en": "Rostam had killed his son Sohrab, without knowing him.",
+     "fa": "رستم پسرش سهراب را ناشناخته کشته بود.",
+     "pause": 0.3
+    },
+    {
+     "role": "NARRATOR",
+     "en": "Now he was taking him home to Zabol... in a coffin.",
+     "fa": "اکنون او را به زابل می‌برد... در تابوت.",
+     "pause": 0.5
+    }
+   ]
+  },
+  {
+   "id": "S03",
+   "lines": [
+    {
+     "role": "NARRATOR",
+     "en": "All of Zabol came out to meet them, broken with grief.",
+     "fa": "همه‌ی زابلستان با درد و اندوه به پیشواز آمدند.",
+     "pause": 0.3
+    },
+    {
+     "role": "NARRATOR",
+     "en": "When old Zal saw the coffin, he got down from his golden saddle.",
+     "fa": "زال پیر چون تابوت را دید، از اسب زرین‌ستام فرود آمد.",
+     "pause": 0.3
+    },
+    {
+     "role": "NARRATOR",
+     "en": "Rostam walked before it on foot, his clothes torn... and the warriors bowed to the ground.",
+     "fa": "رستم پیاده پیشاپیش آن می‌رفت، جامه دریده... و پهلوانان سر بر خاک نهادند.",
+     "pause": 0.5
+    }
+   ]
+  },
+  {
+   "id": "S04",
+   "lines": [
+    {
+     "role": "ZAL",
+     "en": "A wonder... so young, and he could lift a heavy mace!",
+     "fa": "شگفتا... چنین جوان، و گرز گران برمی‌داشت!",
+     "pause": 0.4
+    },
+    {
+     "role": "ZAL",
+     "en": "He will be a legend among heroes. No mother will ever bear another like him.",
+     "fa": "او در میان پهلوانان افسانه خواهد شد. هیچ مادری دیگر چون او نخواهد زاد.",
+     "pause": 0.5
+    }
+   ]
+  },
+  {
+   "id": "S05",
+   "lines": [
+    {
+     "role": "NARRATOR",
+     "en": "In his hall, Rostam opened the coffin before his father, and showed his son to the nobles.",
+     "fa": "رستم در ایوانش تابوت را پیش پدر گشود و پسرش را به بزرگان نشان داد.",
+     "pause": 0.3
+    },
+    {
+     "role": "NARRATOR",
+     "en": "The nobles tore their clothes, and the whole palace mourned around the coffin.",
+     "fa": "بزرگان جامه دریدند و همه‌ی کاخ گرد تابوت به سوگ نشست.",
+     "pause": 0.3
+    },
+    {
+     "role": "NARRATOR",
+     "verse": [
+      "تو گفتی که سام است با یال و سفت",
+      "غمی شد ز جنگ اندر آمد بخفت"
+     ],
+     "pre": 2.0,
+     "en": "You would think it was Sam himself, with his great shoulders... tired from battle, asleep.",
+     "fa": "گویی سام بود با آن یال و کتف... که از جنگ خسته شده و به خواب رفته است.",
+     "pause": 0.5
+    }
+   ]
+  },
+  {
+   "id": "S06",
+   "lines": [
+    {
+     "role": "ROSTAM",
+     "en": "If I build him a tomb of gold, and fill it with black musk... it will not last when I am gone.",
+     "fa": "اگر برایش دخمه‌ای زرین بسازم و از مشک سیاه پرش کنم... پس از من نمی‌ماند.",
+     "pause": 0.3
+    },
+    {
+     "role": "NARRATOR",
+     "verse": [
+      "یکی دخمه کردش ز سم ستور",
+      "جهانی ز زاری همی گشت کور"
+     ],
+     "pre": 2.0,
+     "en": "So he built him a tomb in the shape of a horse's hoof... and the whole world wept until it went blind.",
+     "fa": "پس برایش دخمه‌ای به شکل سم اسب ساخت... و جهانی از زاری کور شد.",
+     "pause": 0.5
+    }
+   ]
+  },
+  {
+   "id": "S07",
+   "lines": [
+    {
+     "role": "NARRATOR",
+     "en": "Far away in Samangan, the news reached his mother: Sohrab was dead... killed by his own father.",
+     "fa": "آن دورها در سمنگان، خبر به مادرش رسید: سهراب مرده بود... به دست پدر خودش.",
+     "pause": 0.4
+    },
+    {
+     "role": "TAHMINEH",
+     "en": "My son... I watched the road for you, day and night.",
+     "fa": "پسرم... شب و روز چشم به راهت بودم.",
+     "pause": 0.3
+    },
+    {
+     "role": "TAHMINEH",
+     "en": "I thought you would find your father... and come home to me with him.",
+     "fa": "فکر می‌کردم پدرت را پیدا می‌کنی... و با او پیش من برمی‌گردی.",
+     "pause": 0.5
+    }
+   ]
+  },
+  {
+   "id": "S08",
+   "lines": [
+    {
+     "role": "TAHMINEH",
+     "en": "Rostam! Did your heart not tell you? Could you not see that he was your son?",
+     "fa": "رستم! دلت چیزی به تو نگفت؟ ندیدی که او پسر توست؟",
+     "pause": 0.4
+    },
+    {
+     "role": "TAHMINEH",
+     "en": "And you, my son... why did you go so far? Why did you leave me all alone?",
+     "fa": "و تو، پسرم... چرا این‌همه دور رفتی؟ چرا مرا تنها گذاشتی؟",
+     "pause": 0.4
+    },
+    {
+     "role": "TAHMINEH",
+     "en": "I tied your father's jewel on your arm, my son... and still it could not save you.",
+     "fa": "مهره‌ی پدرت را به بازویت بستم، پسرم... و باز هم نجاتت نداد.",
+     "pause": 0.5
+    }
+   ]
+  },
+  {
+   "id": "S09",
+   "lines": [
+    {
+     "role": "NARRATOR",
+     "en": "She held his armour and his clothes to her heart, and cut the tail of his horse, as mourners do.",
+     "fa": "جوشن و جامه‌اش را در آغوش گرفت و دم اسبش را، به رسم سوگواران، برید.",
+     "pause": 0.3
+    },
+    {
+     "role": "NARRATOR",
+     "en": "She gave all his things to the poor.",
+     "fa": "و همه‌ی دارایی‌اش را به تهیدستان بخشید.",
+     "pause": 0.3
+    },
+    {
+     "role": "NARRATOR",
+     "en": "She lived one more year after her son... then she died of grief, and her soul went to Sohrab.",
+     "fa": "پس از پسرش تنها یک سال زنده ماند... سپس از اندوه درگذشت و روانش به نزد سهراب رفت.",
+     "pause": 0.6
+    }
+   ]
+  },
+  {
+   "id": "S10",
+   "lines": [
+    {
+     "role": "NARRATOR",
+     "verse": [
+      "یکی داستانست پر آب چشم",
+      "دل نازک از رستم آید بخشم"
+     ],
+     "pre": 2.0,
+     "en": "This is a story full of tears... and every tender heart is angry with Rostam.",
+     "fa": "این داستانی پر از اشک است... و دل‌های نازک از رستم به خشم می‌آیند.",
+     "pause": 0.4
+    },
+    {
+     "role": "NARRATOR",
+     "en": "So ends the story of Rostam and Sohrab, from the Shahnameh of Ferdowsi.",
+     "fa": "و این‌چنین داستان رستم و سهراب از شاهنامه‌ی فردوسی به پایان می‌رسد.",
+     "pause": 1.2
+    }
+   ]
+  },
+  {
+   "id": "END",
+   "card": "end",
+   "dur": 6.0,
+   "lines": []
+  }
+ ]
+}
