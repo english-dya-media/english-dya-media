@@ -73,3 +73,34 @@ STEPSISTER_TAIL = dict(STEPSISTER_16, donkey_tail=True)
 STEPSISTER_FEST = dict(STEPSISTER_TAIL, scarf_col="#f07aa8", scarf_edge="#ffe070", col="#d8402a", col2="#9a2a1a", trim="#ffe070", cuff="#ffe070")
 # Molla Baji dressed for the king's festival: her gold diadem over the purple scarf
 MOLLA_BAJI_FEST = dict(MOLLA_BAJI, diadem=True)
+
+# ---- part 5
+# the girl at the festival (from the jar under the tree): a dress like the night sky sprinkled with silver stars (chars pattern "stars"), a
+# fine white silk scarf with a gold edge pushed back so the moon shows, gold ties on her braids, the golden shoes (boots)
+GIRL_GOWN = dict(GIRL_MOON, scarf_col="#f6f6fc", scarf_edge="#e0c060", col="#1e2c6a", col2="#121a48", pattern="stars", star_col="#e8eeff",
+                 patches=False, braid_tie="#e0c060", cuff="#e0c060", trim="#e0c060", boots="#e8b83a")
+# the bride: white and gold, a crown of small gold leaves over the scarf, the moon on her forehead
+GIRL_BRIDE = dict(GIRL_GOWN, scarf_col="#fbf8f0", scarf_edge="#e0b84a", col="#f6f2ea", col2="#d8ccb4", pattern="brocade", leaf_crown=True)
+# the king's son: young and kind, a light beard, a low gold crown with green stones, a green brocade robe with gold, a dark green cloak
+PRINCE = spec(kind="man", skin="light", hair="short", hair_col="#1a120c", beard="light", beard_col="#1a120c", head="crown", crown_h=0.7,
+              jewel="#1e8a5a", jewel2="#1e8a5a", garment="robe", col="#1e6a4a", col2="#0e4a30", pattern="brocade", cloak="#103a2a",
+              cloak2="#082a1e", cloak_hi="#e0b84a", belt=None, sash="#e0b84a", cuff="#f0d48a", trim="#f0d48a", iris="#2a1a10", boots="#3a2414")
+# the queen, his mother: dignified, a deep green scarf with a gold edge under a crown of gold leaves, a teal brocade dress, a few lines on her face
+QUEEN = spec(kind="woman", skin="light", hair="none", hair_col="#5a4a3e", beard=None, head="scarf", scarf_col="#1e5a4a", scarf_edge="#e0b84a",
+             leaf_crown=True, garment="dress", col="#2a6a5a", col2="#164a3e", pattern="brocade", hs=0.95, bs=0.97, build=1.05, belt=None,
+             sash="#e0b84a", cuff="#e0b84a", trim="#e0b84a", iris="#3a2a1a", wrinkles=True, brow_k=0.9)
+# the queen's maid, who carries the shoe on a cushion
+MAID = spec(kind="woman", skin="tan", hair="none", beard=None, head="scarf", scarf_col="#e8dcc0", scarf_edge="#2a6a5a", garment="dress",
+            col="#7aa0b8", col2="#4a7088", pattern="plain", hs=0.95, bs=0.93, belt=None, cuff="#e8dcc0", trim="#e8dcc0", iris="#2a170c")
+# women and girls at the king's festival and the wedding
+FEST_A = spec(kind="woman", skin="tan", hair="none", beard=None, head="scarf", scarf_col="#c83a5a", scarf_edge="#f0d890", garment="dress",
+              col="#e08a3a", col2="#a85a1a", pattern="brocade", hs=0.95, bs=0.94, belt=None, cuff="#f0d890", trim="#f0d890", iris="#2a170c")
+FEST_B = spec(kind="woman", skin="olive", hair="none", beard=None, head="scarf", scarf_col="#2a4a8a", scarf_edge="#e8c8d8", garment="dress",
+              col="#8a3a6a", col2="#5e2246", pattern="plain", hs=0.95, bs=0.92, belt=None, cuff="#e8c8d8", trim="#e8c8d8", iris="#2a170c")
+FEST_C = spec(kind="woman", skin="light", hair="none", beard=None, head="scarf", scarf_col="#f0e6c8", scarf_edge="#3a8a6a", garment="dress",
+              col="#3a8a6a", col2="#1e5a44", pattern="brocade", hs=0.95, bs=0.95, belt=None, cuff="#f0e6c8", trim="#f0e6c8", iris="#2a170c")
+FEST_D = spec(kind="woman", skin="tan", hair="none", beard=None, head="scarf", scarf_col="#7a3aa0", scarf_edge="#f6d44a", garment="dress",
+              col="#d8b84a", col2="#a8882a", pattern="plain", hs=0.95, bs=0.93, belt=None, cuff="#f6d44a", trim="#f6d44a", iris="#2a170c")
+# a girl of the town who tries the shoe (it is too big for her)
+TOWN_GIRL = spec(kind="woman", skin="olive", hair="none", beard=None, head="scarf", scarf_col="#e8a03a", scarf_edge="#7a2a2a", garment="dress",
+                 col="#a83a3a", col2="#7a2020", pattern="plain", hs=0.97, bs=0.9, build=0.92, belt=None, cuff="#e8a03a", trim="#e8a03a", iris="#2a170c")

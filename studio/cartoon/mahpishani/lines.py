@@ -208,6 +208,55 @@ LINES = [
  ("p4s10b",4,10,"MOLLA_BAJI_SHARP","Sort the rice from the lentils before we come back!","تا برگردیم، برنج‌ها را از عدس‌ها جدا کن!",None),
  ("p4s10c",4,10,"STEPSISTER_16","Every grain! Ha!","تک‌تکِ دانه‌ها را! ها!","Every grain! Ha ha!"),
  ("p4s10d",4,10,"GIRL_16","Before night? It's impossible…","تا شب؟ غیرممکن است…","Before night? It's impossible..."),
+ # ---------------------------------------------------------------- part 5 · The Shoe
+ # s1 hook: the family rooster on the oven's lid in the yard, crowing the truth
+ ("p5s1a",5,1,"ROOSTER","Cock-a-doodle-doo! The moon is in the oven!","قوقولی‌قوقو! ماه توی تنور است!","Cock a doodle doo! The moon is in the oven!"),
+ # s3 the heap of rice and lentils (where part 4 ended): her mother's voice from the tree; the hen and her chicks sort the grains
+ ("p5s3a",5,3,"COW","Don't cry, my moon.","گریه نکن، ماهِ من.",None),
+ ("p5s3b",5,3,"GIRL_16","Mother…?","مادر…؟","Mother...?"),
+ ("p5s3c",5,3,"NARRATOR","Then a little hen and her chicks came… and grain by grain, they sorted it all.",
+  "آن‌وقت یک مرغِ کوچک با جوجه‌هایش آمد… و دانه به دانه، همه را جدا کردند.",
+  "Then a little hen and her chicks came... and grain by grain, they sorted it all."),
+ ("p5s3d",5,3,"GIRL_16","Thank you, little ones!","ممنونم، کوچولوها!",None),
+ ("p5s3e",5,3,"COW","Now, go to the jar under the tree.","حالا، برو سراغِ کوزه‌ی زیرِ درخت.",None),
+ # s4 the jar under the pomegranate tree: a dress like the night sky and a pair of golden shoes
+ ("p5s4a",5,4,"GIRL_16","A dress… and golden shoes!","یک لباس… و کفش‌های طلایی!","A dress... and golden shoes!"),
+ ("p5s4b",5,4,"COW","Go to the festival, my moon. But come home before them.","برو به جشن، ماهِ من. امّا پیش از آن‌ها به خانه برگرد.",None),
+ # s5 the king's festival at night
+ ("p5s5a",5,5,"NARRATOR","At the king's festival, everyone turned to look… The girl shone like the moon.",
+  "در جشنِ پادشاه، همه برگشتند و نگاه کردند… دختر مثلِ ماه می‌درخشید.",
+  "At the king's festival, everyone turned to look... The girl shone like the moon."),
+ ("p5s5b",5,5,"MOLLA_BAJI","Who is that girl?","آن دختر کیست؟",None),
+ ("p5s5c",5,5,"STEPSISTER_16","She looks like… no. It can't be her!","شبیهِ… نه. امکان ندارد خودش باشد!","She looks like... no. It can't be her!"),
+ ("p5s5d",5,5,"GIRL_16_W","I must go home… before them!","باید به خانه بروم… پیش از آن‌ها!","I must go home... before them!"),
+ # s6 the stream at night: a shoe slips off; home before them
+ ("p5s6a",5,6,"GIRL_16","My shoe!","کفشم!",None),
+ ("p5s6b",5,6,"GIRL_16","No time!","وقت نیست!",None),
+ ("p5s6c",5,6,"MOLLA_BAJI_SHARP","You… sorted it ALL?!","تو… همه‌اش را جدا کردی؟!","You... sorted it all?!"),
+ # s7 the next morning: the king's son at the stream; the queen's search
+ ("p5s7a",5,7,"NARRATOR","The next morning, the king's son came to the stream… but his horse would not drink.",
+  "صبحِ روزِ بعد، پسرِ پادشاه کنارِ نهر آمد… امّا اسبش آب نمی‌خورد.",
+  "The next morning, the king's son came to the stream... but his horse would not drink."),
+ ("p5s7b",5,7,"PRINCE","A golden shoe… Who does it belong to?","یک لنگه کفشِ طلایی… مالِ کیست؟","A golden shoe... Who does it belong to?"),
+ ("p5s7c",5,7,"NARRATOR","So the queen went from house to house… and tried the shoe on every girl.",
+  "پس ملکه خانه به خانه رفت… و کفش را پای همه‌ی دخترها امتحان کرد.",
+  "So the queen went from house to house... and tried the shoe on every girl."),
+ # s8 the yard: the girl hidden in the cold oven; the stepsister tries the shoe
+ ("p5s8a",5,8,"MOLLA_BAJI_SHARP","The queen is coming! Quick… into the oven!","ملکه دارد می‌آید! زود… برو توی تنور!","The queen is coming! Quick... into the oven!"),
+ ("p5s8b",5,8,"MOLLA_BAJI_W","And not a sound!","و صدایت درنیاید!",None),
+ ("p5s8c",5,8,"STEPSISTER_16","It fits! It fits perfectly!","اندازه است! کاملاً اندازه است!",None),
+ ("p5s8d",5,8,"QUEEN","No. It does not. Is there no other girl here?","نه. اندازه نیست. دخترِ دیگری این‌جا نیست؟",None),
+ ("p5s8e",5,8,"MOLLA_BAJI","No other girl, Your Majesty!","هیچ دخترِ دیگری نیست، علیاحضرت!",None),
+ # s9 the rooster tells; the oven is opened; the shoe fits
+ ("p5s9a",5,9,"ROOSTER","Cock-a-doodle-doo! The moon is in the oven!","قوقولی‌قوقو! ماه توی تنور است!","Cock a doodle doo! The moon is in the oven!"),
+ ("p5s9b",5,9,"MOLLA_BAJI_SHARP","Shoo! Silly bird!","کیش! پرنده‌ی احمق!",None),
+ ("p5s9c",5,9,"QUEEN","Open the oven.","تنور را باز کنید.",None),
+ ("p5s9d",5,9,"NARRATOR","And the golden shoe fit her… perfectly.","و کفشِ طلایی… درست اندازه‌ی پایش بود.","And the golden shoe fit her... perfectly."),
+ # s10 the wedding; the stepmother and her daughter walk away
+ ("p5s10a",5,10,"NARRATOR","And so the girl with the moon on her forehead married the king's son.",
+  "و این‌طور شد که دختری که ماه روی پیشانی‌اش بود، با پسرِ پادشاه عروسی کرد.",None),
+ ("p5s10b",5,10,"NARRATOR","And Molla Baji and her daughter? They walked away… in shame.","و ملاباجی و دخترش؟ سرافکنده رفتند…",
+  "And Molla Baajee and her daughter? They walked away... in shame."),
 ]
 # speaker -> (libritts speaker id, length_scale, semitone shift, volume). The narrator is the same in every series.
 # Pick ids that fit each role and differ from the other roles of the same part; "_W" roles are whispers.
@@ -227,6 +276,9 @@ VOICES = {
  # part 4: the stepsister at 16 (165 as when she was a child, two semitones up instead of four: still whiny); Molla Baji pretending to be
  # ill (260 slowed, a weak tremble: see FX)
  "STEPSISTER_16": (165, 1.0, 2, 1.0), "MOLLA_BAJI_ILL": (260, 1.2, 0, 1.0),
+ # part 5: the king's son (620: a young, gentle man), the queen his mother (240 a semitone down, a little slow: dignified), the family's
+ # rooster (270 five semitones up and quick: a cocky little crower)
+ "PRINCE": (620, 1.05, 0, 1.0), "QUEEN": (240, 1.1, -1, 1.0), "ROOSTER": (270, 0.95, 5, 1.05),
 }
 # per-line length factors (slower takes)
 SPEED = {"p1s1a": 1.15, "p1s3d": 1.1, "p1s5e": 0.92, "p1s6e": 1.35, "p1s6g": 1.05, "p1s7e": 1.1, "p1s7f": 1.2,
@@ -237,7 +289,10 @@ SPEED = {"p1s1a": 1.15, "p1s3d": 1.1, "p1s5e": 0.92, "p1s6e": 1.35, "p1s6g": 1.0
          "p3s8a": 1.05, "p3s8c": 1.4,
          # part 4: the div as in part 3; the stepsister quick and bossy; the cow's goodbye slow
          "p4s4d": 0.85, "p4s5a": 0.82, "p4s5d": 0.85, "p4s5f": 0.82, "p4s5g": 0.82, "p4s3a": 1.05, "p4s3b": 1.1, "p4s3f": 1.1,
-         "p4s7d": 1.1, "p4s8a": 1.05, "p4s8c": 1.1, "p4s9b": 1.08, "p4s9c": 1.08, "p4s10d": 1.15}
+         "p4s7d": 1.1, "p4s8a": 1.05, "p4s8c": 1.1, "p4s9b": 1.08, "p4s9c": 1.08, "p4s10d": 1.15,
+         # part 5: her mother's voice slow and soft; the narrator's last lines unhurried
+         "p5s3a": 1.12, "p5s3b": 1.2, "p5s3e": 1.08, "p5s4a": 1.1, "p5s4b": 1.06, "p5s5d": 1.0, "p5s6c": 1.1, "p5s7b": 1.08, "p5s8b": 1.05,
+         "p5s9d": 1.12, "p5s10a": 1.05, "p5s10b": 1.08}
 # per-line ffmpeg filters
 FX = {
  "p1s1a": "aecho=0.8:0.6:90:0.25",             # the girl's whisper rising from the well
@@ -269,4 +324,7 @@ FX = {
  "p4s9b": "aecho=0.8:0.55:60:0.22", "p4s9c": "aecho=0.8:0.55:60:0.22",
  "p4s8b": "vibrato=f=5:d=0.22",
  "p4s9a": "vibrato=f=5.5:d=0.12",              # the girl near tears
+ # part 5: her mother's voice from the jar under the tree (the cow's soft magic); the girl's breathless whisper at the festival
+ "p5s3a": "aecho=0.8:0.55:60:0.22", "p5s3e": "aecho=0.8:0.55:60:0.22", "p5s4b": "aecho=0.8:0.55:60:0.22",
+ "p5s3b": "vibrato=f=5.5:d=0.1",
 }

@@ -1127,6 +1127,15 @@ def garment(c, S, p, t):
             for cc in range(-7, 8):
                 x = cc * 36 + (18 if r % 2 else 0); y = 40 + r * 36
                 pat += f'<path d="M {x-18} {y} C {x-18} {y+24}, {x+18} {y+24}, {x+18} {y}" stroke="{sc}" stroke-width="{c.sw(2.4)}" fill="none" opacity="0.5"/>'
+    elif S["pattern"] == "stars":           # Mah Pishani part 5: a dress like the night sky, sprinkled with little silver stars (star_col)
+        sc = S.get("star_col", "#e8eeff")
+        for r in range(int(hem_y / 52) + 1):
+            for cc in range(-6, 7):
+                x = cc * 44 + (22 if r % 2 else 0) + 9 * math.sin(r * 2.3 + cc); y = 46 + r * 52 + 8 * math.cos(cc * 1.7 + r)
+                a = 6 + 4 * ((r * 7 + cc * 3) % 3)
+                pat += (f'<path d="M {fmt(x)} {fmt(y - a)} Q {fmt(x + a * 0.16)} {fmt(y - a * 0.16)} {fmt(x + a)} {fmt(y)} Q {fmt(x + a * 0.16)} {fmt(y + a * 0.16)} '
+                        f'{fmt(x)} {fmt(y + a)} Q {fmt(x - a * 0.16)} {fmt(y + a * 0.16)} {fmt(x - a)} {fmt(y)} Q {fmt(x - a * 0.16)} {fmt(y - a * 0.16)} {fmt(x)} {fmt(y - a)} Z" '
+                        f'fill="{sc}" opacity="0.9"/>')
     elif S["pattern"] == "stripes":
         for cc in range(-8, 9):
             pat += f'<path d="M {cc*34} 0 L {cc*34 + 20} {hem_y+20}" stroke="{col2}" stroke-width="{c.sw(6)}" opacity="0.5"/>'

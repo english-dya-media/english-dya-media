@@ -1024,3 +1024,365 @@ def shaft_side():
         s += f'<path d="M {x:.0f} {y:.0f} c {r.uniform(-30, 30):.0f} {L * 0.3:.0f}, {r.uniform(-30, 30):.0f} {L * 0.6:.0f}, {r.uniform(-20, 20):.0f} {L:.0f}" stroke="#4a3626" stroke-width="{r.uniform(4, 8):.0f}" fill="none" stroke-linecap="round"/>'
     s += f'<path d="M 400 -10 L 560 -10 L 640 {H} L 340 {H} Z" fill="url(#ssbeam)" filter="url(#b12)"/>'
     return svg_render(s)
+
+
+# ---------------------------------------------------------------- part 5: the ford (the stream with stepping stones) and the king's garden
+FORD_L = [(474, 760), (432, 820), (382, 880), (334, 960), (296, 1010), (246, 1100), (172, 1300), (90, 1560), (0, 1940)]
+FORD_R = [(590, 760), (640, 820), (700, 880), (760, 960), (800, 1010), (850, 1100), (922, 1300), (992, 1560), (1080, 1940)]
+FORD_STONES = [(388, 1004), (546, 994), (704, 1006)]     # the stepping stones' flat tops (x, y): feet stand here
+FORD_BANK_Y = 1012                        # the path on both banks (feet y), up to x ~290 on the left and from ~800 on the right
+FORD_SHOE = (330, 1090)                   # the lost shoe in the shallows by the left bank (where the prince's horse drinks)
+FORD_MOON = (800, 360)
+FORD = {"night": dict(sky=[(0, "#0a1030", 1), (0.55, "#1c2a5c", 1), (0.72, "#2e3c74", 1)], hills=("#18203e", "#222c50"), far="#243458",
+                      grass=("#2a3c4a", "#16222c"), water=("#2c4c7a", "#142644"), stone=("#6a7488", "#3a4252", "#a8b4c8"), reed=("#1c2c30", "#2e4440"),
+                      willow=("#1c2c34", "#121c22"), bank="#1e2426", tint=("#0c1440", 0.18), flower="#c8d0f0"),
+          "morning": dict(sky=[(0, "#86aedc", 1), (0.5, "#d4e2ea", 1), (0.72, "#f6e6c8", 1)], hills=("#8aa0b4", "#9cb09a"), far="#8eae6a",
+                          grass=("#7eaa4a", "#4c7a2a"), water=("#9cd2e0", "#3a8aa4"), stone=("#a8a49a", "#6a665e", "#e0dcd0"), reed=("#5a7a32", "#8aa64a"),
+                          willow=("#6a9a42", "#4a7a30"), bank="#6a5a3e", tint=None, flower="#e8342a")}
+
+
+def _edge_x(pts, y):
+    for (x0, y0), (x1, y1) in zip(pts, pts[1:]):
+        if y0 <= y <= y1:
+            return x0 + (x1 - x0) * (y - y0) / (y1 - y0)
+    return pts[-1][0] if y > pts[-1][1] else pts[0][0]
+
+
+def ford_edges(y):
+    """the stream's left and right water edges at y (it comes round the far bend at y ~870 and widens towards us)"""
+    u = max(0.0, (y - 760) / 1180)
+    w = (12 + 40 * u) * math.sin(y / 150.0 + 0.8) + 8 * math.sin(y / 61.0)
+    return _edge_x(FORD_L, y) + w, _edge_x(FORD_R, y) + w * 0.8
+
+
+def ford_scale(y):
+    """a person's scale for feet at y in ford()"""
+    return 0.36 + (y - 1000) * 0.00048
+
+
+def ford(pal="night"):
+    """the stream below the town: it comes round a bend from the far meadow (y ~870) and widens towards us; three flat stepping stones
+    across it `FORD_STONES` (feet y ~980), the path on both banks at `FORD_BANK_Y`, reeds, a willow over the top left; far away on the hill
+    at the left the town with the king's palace (its festival lamps at night); pal night (stars, the moon `FORD_MOON` and its path on the
+    water) / morning (mist, the sun low at the left)"""
+    C = FORD[pal]; night = pal == "night"
+    r = random.Random(8101)
+    s = ("<defs>" + FILTERS + lg("fsky", C["sky"]) + lg("fgr", [(0, C["grass"][0], 1), (1, C["grass"][1], 1)]) +
+         lg("fwat", [(0, C["water"][0], 1), (1, C["water"][1], 1)]) + "</defs>")
+    s += f'<rect width="{W}" height="{H}" fill="url(#fsky)"/>'
+    if night:
+        mx, my = FORD_MOON
+        s += stars(8102, 150, 620) + (f'<circle cx="{mx}" cy="{my}" r="170" fill="#dfe8ff" opacity="0.2" filter="url(#b40)"/>'
+                                      f'<circle cx="{mx}" cy="{my}" r="54" fill="#f4f2e6"/><circle cx="{mx - 14}" cy="{my - 12}" r="11" fill="#dcd8c4" opacity="0.6"/>'
+                                      f'<circle cx="{mx + 16}" cy="{my + 14}" r="8" fill="#dcd8c4" opacity="0.5"/>')
+    else:
+        s += (f'<circle cx="170" cy="660" r="300" fill="#fff0c8" opacity="0.55" filter="url(#b40)"/><circle cx="170" cy="660" r="60" fill="#fff6dc"/>'
+              + clouds(W, 8103, [300, 390, 470], "#ffffff", "#fff4e0", 0.5))
+    # far hills; the town on the hill at the left with the palace (a dome, a talar), lamps lit at night
+    s += f'<path d="{hill(W, 720, 110, 8104)}" fill="{C["hills"][0]}"/>'
+    s += f'<path d="M 40 770 C 140 620, 340 580, 520 650 C 620 690, 720 720, 780 770 Z" fill="{C["hills"][1]}"/>'
+    for k, (x, w, h) in enumerate(((190, 60, 40), (250, 52, 52), (304, 70, 36), (380, 48, 44), (430, 64, 30), (160, 46, 30))):
+        y = 680 - 40 * math.sin((x - 140) / 300 * math.pi)
+        wall = "#2a3450" if night else "#d8bc94"
+        s += f'<rect x="{x}" y="{y - h:.0f}" width="{w}" height="{h}" fill="{wall}" stroke="#141a2a" stroke-width="2"/>'
+        if night and k % 2 == 0:
+            s += f'<rect x="{x + w * 0.4:.0f}" y="{y - h * 0.6:.0f}" width="9" height="11" fill="#ffc860"/>'
+    px, py = 336, 612
+    s += (f'<rect x="{px - 70}" y="{py - 30}" width="140" height="50" fill="{"#2e3a5a" if night else "#e4ccA4"}" stroke="#141a2a" stroke-width="2"/>'
+          f'<path d="M {px - 46} {py - 30} C {px - 46} {py - 96}, {px + 46} {py - 96}, {px + 46} {py - 30} Z" fill="{"#2a4a6a" if night else "#4a9aaa"}" stroke="#141a2a" stroke-width="2"/>'
+          f'<path d="M {px} {py - 92} L {px} {py - 112}" stroke="#c8a040" stroke-width="3"/>')
+    if night:
+        s += f'<ellipse cx="{px}" cy="{py}" rx="150" ry="60" fill="#ffb050" opacity="0.4" filter="url(#b20)"/>'
+        for k in range(12):
+            s += f'<circle cx="{px - 64 + k * 11.6:.0f}" cy="{py - 18 + 6 * math.sin(k):.0f}" r="3" fill="#ffd27a"/>'
+    for x in (380, 430, 470, 660, 720):
+        s += poplar(x, 780 + r.uniform(-6, 6), r.uniform(80, 120), col=C["willow"][0], dark=C["willow"][1])
+    # the far meadow and the whole ground
+    s += f'<path d="M -40 750 C 300 742, 700 756, 1120 746 L 1120 1940 L -40 1940 Z" fill="{C["far"]}"/>'
+    s += f'<path d="M -40 784 C 300 776, 700 790, 1120 780 L 1120 1940 L -40 1940 Z" fill="url(#fgr)"/>'
+    # the water: muddy banks first, then the stream
+    L = [(x - 10 * 0, y) for x, y in FORD_L]
+    ys = list(range(760, 1941, 12))
+    left = [(ford_edges(y)[0], y) for y in ys]; right = [(ford_edges(y)[1], y) for y in ys]
+    bank = "M " + " L ".join(f"{x - 14 - (y - 760) * 0.02:.0f} {y}" for x, y in left) + " L " + " L ".join(f"{x + 14 + (y - 760) * 0.02:.0f} {y}" for x, y in right[::-1]) + " Z"
+    s += f'<path d="{bank}" fill="{C["bank"]}" opacity="0.85"/>'
+    d = "M " + " L ".join(f"{x:.0f} {y}" for x, y in left) + " L " + " L ".join(f"{x:.0f} {y}" for x, y in right[::-1]) + " Z"
+    s += f'<path d="{d}" fill="url(#fwat)" stroke="#0e1a22" stroke-width="3"/>'
+    for k in range(70):                                           # ripples, longer towards us
+        y = r.uniform(772, 1900); l0, r0 = ford_edges(y)
+        x = r.uniform(l0 + 10, r0 - 40); L_ = 16 + (y - 770) * 0.05
+        s += f'<path d="M {x:.0f} {y:.0f} q {L_ / 2:.0f} -4 {L_:.0f} 0" stroke="{"#c8d8f8" if night else "#f0fafa"}" stroke-width="{2 + (y - 880) / 500:.1f}" fill="none" opacity="{r.uniform(0.25, 0.6):.2f}"/>'
+    if night:                                                     # the moon's path on the water
+        for k in range(26):
+            y = 790 + k * 42 + r.uniform(-8, 8); l0, r0 = ford_edges(y)
+            x = min(r0 - 30, max(l0 + 20, FORD_MOON[0] - 40 + (y - 900) * 0.02 + r.uniform(-30, 30)))
+            s += f'<path d="M {x - 26 - k:.0f} {y:.0f} L {x + 26 + k:.0f} {y:.0f}" stroke="#f4f2e6" stroke-width="{3 + k * 0.2:.1f}" opacity="{0.5 - k * 0.012:.2f}" stroke-linecap="round"/>'
+    else:                                                         # morning mist over the water
+        s += '<path d="M -40 790 C 200 750, 500 790, 700 770 C 860 756, 1000 780, 1120 770 L 1120 850 C 800 880, 400 850, -40 880 Z" fill="#ffffff" opacity="0.35" filter="url(#b20)"/>'
+    # pebbles along both water edges
+    for k in range(60):
+        y = r.uniform(790, 1900); l0, r0 = ford_edges(y); side = r.choice((-1, 1))
+        x = (l0 - r.uniform(0, 14)) if side < 0 else (r0 + r.uniform(0, 14)); rr = 3 + (y - 770) * 0.008
+        s += f'<ellipse cx="{x:.0f}" cy="{y:.0f}" rx="{rr * 1.4:.1f}" ry="{rr:.1f}" fill="{C["stone"][r.choice((0, 1, 2))]}" stroke="#10161c" stroke-width="1.5"/>'
+    # the stepping stones: flat-topped rocks, foam round their feet
+    for k, (x, y) in enumerate(FORD_STONES):
+        w = 124 + 6 * k % 3; h = 50
+        s += (f'<ellipse cx="{x}" cy="{y + 30}" rx="{w * 0.62:.0f}" ry="14" fill="#e8f0f8" opacity="0.45"/>'
+              f'<path d="M {x - w / 2:.0f} {y + 2} C {x - w / 2 - 6:.0f} {y + 22}, {x - w / 2 + 6:.0f} {y + h:.0f}, {x - w * 0.3:.0f} {y + h + 4:.0f} L {x + w * 0.32:.0f} {y + h + 6:.0f} '
+              f'C {x + w / 2 + 4:.0f} {y + h:.0f}, {x + w / 2 + 6:.0f} {y + 20}, {x + w / 2:.0f} {y} Z" fill="{C["stone"][1]}" stroke="#10161c" stroke-width="3"/>'
+              f'<ellipse cx="{x}" cy="{y}" rx="{w / 2:.0f}" ry="16" fill="{C["stone"][0]}" stroke="#10161c" stroke-width="3"/>'
+              f'<path d="M {x - w * 0.3:.0f} {y - 6} q {w * 0.25:.0f} -6 {w * 0.5:.0f} 0" stroke="{C["stone"][2]}" stroke-width="4" fill="none" opacity="0.7"/>'
+              f'<path d="M {x - w * 0.62:.0f} {y + 34} q 14 -6 28 0 M {x + w * 0.36:.0f} {y + 36} q 14 -6 28 0" stroke="#f0f6fa" stroke-width="2.5" fill="none" opacity="0.6"/>')
+    # reeds and cattails on both banks; a few flowers
+    for k in range(46):
+        side = k % 2; y = r.uniform(800, 1500) if k < 30 else r.uniform(1500, 1900)
+        l0, r0 = ford_edges(y)
+        x = (l0 - r.uniform(20, 120)) if side == 0 else (r0 + r.uniform(20, 120))
+        hgt = 40 + (y - 790) * 0.15
+        for j in range(3):
+            dx = r.uniform(-14, 14); lean = r.uniform(-0.2, 0.2) * hgt
+            s += f'<path d="M {x + dx:.0f} {y:.0f} Q {x + dx + lean * 0.3:.0f} {y - hgt * 0.6:.0f} {x + dx + lean:.0f} {y - hgt:.0f}" stroke="{C["reed"][j % 2]}" stroke-width="{2 + (y - 790) / 300:.1f}" fill="none"/>'
+        if k % 3 == 0:
+            s += f'<rect x="{x - 4 - hgt * 0.02:.0f}" y="{y - hgt * 0.92:.0f}" width="{8 + hgt * 0.04:.0f}" height="{hgt * 0.24:.0f}" rx="5" fill="#4a3020" stroke="#140c08" stroke-width="1.5"/>'
+    for k in range(40):
+        y = r.uniform(820, 1900); l0, r0 = ford_edges(y)
+        x = r.choice((r.uniform(-20, l0 - 60), r.uniform(r0 + 60, W + 20))); sc = 0.5 + (y - 820) / 700
+        s += (f'<path d="M {x:.0f} {y + 10 * sc:.0f} l 0 {-16 * sc:.0f}" stroke="{C["reed"][0]}" stroke-width="{2 * sc:.1f}"/>'
+              f'<circle cx="{x:.0f}" cy="{y - 8 * sc:.0f}" r="{4.5 * sc:.1f}" fill="{C["flower"] if r.random() < 0.6 else "#f6f0e0"}" opacity="{0.6 if night else 1}"/>')
+    for k in range(110):
+        y = r.uniform(900, 1900); l0, r0 = ford_edges(y)
+        x = r.choice((r.uniform(-20, l0 - 30), r.uniform(r0 + 30, W + 20))); sc = 0.4 + (y - 900) / 500
+        col = r.choice(C["reed"] if night else ("#4a7a2c", "#9ac458"))
+        s += "".join(f'<path d="M {x + dx * sc:.0f} {y:.0f} q {dx * 0.3 * sc:.0f} {-14 * sc:.0f} {dx * 0.8 * sc:.0f} {-26 * sc:.0f}" stroke="{col}" stroke-width="{2 * sc:.1f}" fill="none"/>' for dx in (-8, -3, 2, 7))
+    for k, y in enumerate((1100, 1260, 1440, 1660, 1860)):
+        l0, r0 = ford_edges(y); sc = 0.6 + (y - 1000) / 500
+        for x, sd in ((l0 - 6, -1), (r0 + 6, 1)):
+            s += boulder(x + sd * 20 * sc, y, 22 * sc, seed=8120 + k * 2 + (sd > 0), col=C["stone"][1], dark="#1a2026" if night else "#4a463e", lit=C["stone"][2])
+            s += "".join(f'<ellipse cx="{x + sd * (60 + j * 34) * sc:.0f}" cy="{y - (10 + 14 * (j % 2)) * sc:.0f}" rx="{(40 - j * 6) * sc:.0f}" ry="{(26 - j * 3) * sc:.0f}" fill="{C["reed"][j % 2] if night else C["willow"][j % 2]}" stroke="#10161c" stroke-width="2"/>' for j in range(3))
+    # the path on both banks to the stones
+    for x0, x1 in ((-40, 310), (782, 1120)):
+        s += f'<path d="M {x0} {FORD_BANK_Y + 16} C {x0 + 100} {FORD_BANK_Y - 4}, {x1 - 100} {FORD_BANK_Y - 2}, {x1} {FORD_BANK_Y + 8} L {x1} {FORD_BANK_Y + 20} C {x1 - 100} {FORD_BANK_Y + 16}, {x0 + 100} {FORD_BANK_Y + 22}, {x0} {FORD_BANK_Y + 36} Z" fill="{C["bank"]}" opacity="0.45" filter="url(#b3)"/>'
+    # a willow leaning over the top left, its branches hanging into the picture
+    s += _willow(-150, 900, 700, 8106, *C["willow"], trunk=None if night else "#5a4430")
+    if C["tint"]:
+        s += f'<rect width="{W}" height="{H}" fill="{C["tint"][0]}" opacity="{C["tint"][1]}"/>'
+    return svg_render(s)
+
+
+# ---------------------------------------------------------------- the king's garden: a talar of slender columns over a long pool
+GARDEN_TERRACE = 930                      # the front of the talar's terrace, where the garden floor begins
+GARDEN_POOL = (474, 606, 960, 330, 750)   # the long pool: far x0, far x1, far y, near x0, near x1 (at the bottom of the picture)
+GARDEN_MOON = (880, 330)
+GARDEN = {"night": dict(sky=[(0, "#0a0e2a", 1), (0.5, "#1a2250", 1), (0.7, "#2a3266", 1)], trees="#0e1620", ground=("#4a4a5e", "#2c2c3a"),
+                        hall="#f0b860", stone="#8a8aa0", cyp=("#101c1a", "#0a1210"), lawn=("#1e3026", "#142018"), tint=("#0a1238", 0.12), moon=True),
+          "dusk": dict(sky=[(0, "#3a3a7a", 1), (0.45, "#a85a7a", 1), (0.72, "#f0a070", 1)], trees="#2a2232", ground=("#9a8478", "#6a564c"),
+                       hall="#ffc870", stone="#c8b4a0", cyp=("#1e2a22", "#141c16"), lawn=("#3a4a2a", "#26341c"), tint=("#5a2a3a", 0.08), moon=False)}
+
+
+def garden_scale(y):
+    """a person's scale for feet at y in palace_garden()"""
+    return 0.22 + (y - GARDEN_TERRACE) * 0.00052
+
+
+def pool_edges(y):
+    fx0, fx1, fy, nx0, nx1 = GARDEN_POOL
+    u = max(0.0, (y - fy) / (H - fy))
+    return fx0 + (nx0 - fx0) * u, fx1 + (nx1 - fx1) * u
+
+
+def _talar(pal):
+    """the royal pavilion: a deep porch under a flat painted roof on slender wooden columns, the lit hall behind with a mirror-work iwan"""
+    C = GARDEN[pal]; s = ""
+    roof, floor = 560, 900
+    # the hall's back wall, lit, with arched doors and windows and the iwan of mirror-work in the middle
+    s += f'<rect x="120" y="{roof}" width="840" height="{floor - roof}" fill="#5a3a24"/>'
+    s += f'<rect x="120" y="{roof}" width="840" height="{floor - roof}" fill="{C["hall"]}" opacity="0.55"/>'
+    for x0 in (150, 260, 760, 870):
+        s += (f'<path d="{_pointed_arch(x0, x0 + 70, roof + 120, floor - 10)}" fill="#ffd890" stroke="#3a2010" stroke-width="3"/>'
+              f'<path d="{_pointed_arch(x0 + 10, x0 + 60, roof + 134, floor - 10)}" fill="#ffe8b0"/>')
+    s += (f'<path d="{_pointed_arch(380, 700, roof + 20, floor)}" fill="#c89a40" stroke="#3a2010" stroke-width="4"/>'
+          f'<path d="{_pointed_arch(404, 676, roof + 44, floor)}" fill="#ffe6a0" stroke="#8a6020" stroke-width="3"/>')
+    r = random.Random(8201)
+    for k in range(70):                                    # glints of mirror-work in the iwan
+        x = r.uniform(420, 660); y = r.uniform(roof + 80, floor - 20)
+        s += f'<path d="M {x:.0f} {y - 7:.0f} L {x + 5:.0f} {y:.0f} L {x:.0f} {y + 7:.0f} L {x - 5:.0f} {y:.0f} Z" fill="#ffffff" opacity="{r.uniform(0.4, 0.95):.2f}"/>'
+    for x in (480, 540, 600):                              # hanging lamps in the iwan
+        s += (f'<path d="M {x} {roof + 60} L {x} {roof + 150}" stroke="#6a4a20" stroke-width="2"/>'
+              f'<circle cx="{x}" cy="{roof + 160}" r="30" fill="#fff0b0" opacity="0.6" filter="url(#b6)"/><ellipse cx="{x}" cy="{roof + 160}" rx="10" ry="13" fill="#ffe080" stroke="#8a5a10" stroke-width="2"/>')
+    # the terrace and its steps down to the pool
+    s += (f'<path d="M 80 {floor} L 1000 {floor} L 1030 {GARDEN_TERRACE} L 50 {GARDEN_TERRACE} Z" fill="{C["stone"]}" stroke="#2a2430" stroke-width="3"/>'
+          f'<path d="M 80 {floor + 10} L 1000 {floor + 10}" stroke="#ffffff" stroke-width="3" opacity="0.35"/>')
+    for k in range(3):
+        s += f'<rect x="{440 - k * 10}" y="{floor + k * 10}" width="{200 + k * 20}" height="10" fill="#b0aab8" stroke="#2a2430" stroke-width="1.5"/>'
+    # the slender columns (a carved base, a tall fluted shaft, a stalactite capital) and the deep roof with its painted eave
+    for x in (130, 255, 380, 700, 825, 950):
+        s += (f'<rect x="{x - 9}" y="{roof + 20}" width="18" height="{floor - roof - 40}" fill="#7a5030" stroke="#2a1608" stroke-width="2.5"/>'
+              f'<path d="M {x - 3} {roof + 30} L {x - 3} {floor - 30}" stroke="#c8925a" stroke-width="3" opacity="0.8"/>'
+              f'<path d="M {x - 22} {floor - 4} L {x + 22} {floor - 4} L {x + 14} {floor - 30} L {x - 14} {floor - 30} Z" fill="#c8b48a" stroke="#2a1608" stroke-width="2"/>'
+              f'<path d="M {x - 26} {roof + 20} L {x + 26} {roof + 20} L {x + 12} {roof + 46} L {x - 12} {roof + 46} Z" fill="#a8783a" stroke="#2a1608" stroke-width="2"/>')
+    s += (f'<rect x="70" y="{roof - 40}" width="940" height="60" fill="#4a2a1a" stroke="#1e0e08" stroke-width="3"/>'
+          f'<rect x="70" y="{roof - 40}" width="940" height="14" fill="#c89a40"/>')
+    for k in range(24):                                    # painted panels on the eave
+        x = 80 + k * 39
+        s += f'<rect x="{x}" y="{roof - 22}" width="32" height="34" rx="3" fill="{["#2a6a8a", "#a83a2a", "#2a4a6a"][k % 3]}" stroke="#c89a40" stroke-width="2"/>'
+    s += f'<path d="M 60 {roof - 44} L 1020 {roof - 44} L 1000 {roof - 66} L 80 {roof - 66} Z" fill="#3a2218" stroke="#1e0e08" stroke-width="3"/>'
+    return s
+
+
+def palace_garden(pal="night"):
+    """the king's garden: the talar (a porch of slender wooden columns under a painted roof, the lit hall behind with a mirror-work iwan) on its
+    terrace (`GARDEN_TERRACE` 930), a long pool `GARDEN_POOL` running from the terrace towards us, rows of cypresses on both sides, flower
+    beds, lamp stands along the pool and strings of lamps between the trees; people on the walks either side of the pool at feet y 1000-1400
+    (`garden_scale`), lifted with a zoom ~1.1-1.2 about y 1900; pal night (stars, the moon `GARDEN_MOON`) / dusk (rose sky: the wedding)"""
+    from zbg import cypress
+    C = GARDEN[pal]
+    r = random.Random(8202)
+    s = ("<defs>" + FILTERS + lg("gsky", C["sky"]) + lg("ggr", [(0, C["ground"][0], 1), (1, C["ground"][1], 1)]) +
+         lg("gwat", [(0, "#1a2a5a", 1), (1, "#0e1838", 1)]) + rg("gwarm", 540, 760, 700, [(0, "#ffb060", 0.4), (0.5, "#a05a28", 0.12), (1, "#000", 0)]) + "</defs>")
+    s += f'<rect width="{W}" height="{H}" fill="url(#gsky)"/>'
+    if C["moon"]:
+        mx, my = GARDEN_MOON
+        s += stars(8203, 120, 600) + (f'<circle cx="{mx}" cy="{my}" r="150" fill="#dfe8ff" opacity="0.18" filter="url(#b40)"/>'
+                                      f'<circle cx="{mx}" cy="{my}" r="50" fill="#f4f2e6"/><circle cx="{mx - 14}" cy="{my - 10}" r="10" fill="#dcd8c4" opacity="0.6"/>')
+    else:
+        s += clouds(W, 8204, [300, 380, 450], "#f08a9a", "#ffc49a", 0.45)
+    # the dark trees of the garden behind the talar, a dome beyond
+    s += (f'<path d="M 470 520 C 470 400, 610 380, 610 380 C 610 380, 750 400, 750 520 Z" fill="#1e3a5a" stroke="#0a1424" stroke-width="3" opacity="0.9"/>'
+          f'<path d="M 610 382 L 610 340" stroke="#c8a040" stroke-width="4"/>')
+    for k in range(16):
+        x = -40 + k * 76 + r.uniform(-20, 20)
+        s += f'<ellipse cx="{x:.0f}" cy="{560 + r.uniform(-30, 20):.0f}" rx="{r.uniform(60, 90):.0f}" ry="{r.uniform(80, 140):.0f}" fill="{C["trees"]}"/>'
+    s += _talar(pal)
+    # the garden floor, lawns either side of the walks
+    s += f'<path d="M -40 {GARDEN_TERRACE} L 1120 {GARDEN_TERRACE} L 1120 1940 L -40 1940 Z" fill="url(#ggr)"/>'
+    for sd in (-1, 1):
+        xa = 540 + sd * 200; xb = 540 + sd * 530
+        s += (f'<path d="M {xa} {GARDEN_TERRACE + 16} L {540 + sd * 640} {GARDEN_TERRACE + 16} L {540 + sd * 1400} 1940 L {xb} 1940 Z" fill="{C["lawn"][0]}" stroke="{C["lawn"][1]}" stroke-width="3"/>'
+              f'<path d="M {xa} {GARDEN_TERRACE + 16} L {xb} 1940" stroke="{C["stone"]}" stroke-width="10" opacity="0.8"/>')
+        for k in range(1, 9):                     # the paving joints of the walk
+            y = GARDEN_TERRACE + 16 + (1940 - GARDEN_TERRACE) * (k / 9) ** 1.6
+            x0_, x1_ = pool_edges(y); xo = xa + (xb - xa) * (y - GARDEN_TERRACE - 16) / (1940 - GARDEN_TERRACE - 16)
+            xi = x0_ - 40 if sd < 0 else x1_ + 40
+            s += f'<path d="M {xi:.0f} {y:.0f} L {xo:.0f} {y:.0f}" stroke="{C["ground"][1]}" stroke-width="2" opacity="0.6"/>'
+        for k in range(1, 4):
+            s += f'<path d="M {540 + sd * (76 + 41 * k)} {GARDEN_TERRACE + 16} L {540 + sd * (210 + 107 * k)} 1940" stroke="{C["ground"][1]}" stroke-width="2" opacity="0.5"/>'
+    # the pool: a stone rim, dark water with the lights in it, little fountains
+    fx0, fx1, fy, nx0, nx1 = GARDEN_POOL
+    s += (f'<path d="M {fx0 - 16} {fy - 8} L {fx1 + 16} {fy - 8} L {nx1 + 40} 1940 L {nx0 - 40} 1940 Z" fill="{C["stone"]}" stroke="#2a2430" stroke-width="3"/>'
+          f'<path d="M {fx0} {fy} L {fx1} {fy} L {nx1} 1940 L {nx0} 1940 Z" fill="url(#gwat)" stroke="#0a0e1a" stroke-width="3"/>')
+    for x in (130, 255, 380, 700, 825, 950):              # the columns reflected in the water
+        u0, u1 = 0.02, 0.5
+        xa = fx0 + (x - 80) / 920 * (fx1 - fx0)
+        s += f'<path d="M {xa:.0f} {fy + 6} L {xa + (x - 540) * 0.3:.0f} {fy + 400}" stroke="{C["hall"]}" stroke-width="5" opacity="0.35"/>'
+    s += f'<path d="M {fx0 + 40} {fy + 10} L {fx1 - 40} {fy + 10} L {nx1 - 120} 1940 L {nx0 + 120} 1940 Z" fill="{C["hall"]}" opacity="0.14" filter="url(#b12)"/>'
+    for k in range(5):                                     # fountains along the middle
+        y = fy + 60 + k * k * 34 + k * 60; x0_, x1_ = pool_edges(y); xm = (x0_ + x1_) / 2; h = 30 + y * 0.03 - 20
+        s += (f'<path d="M {xm - h * 0.4:.0f} {y:.0f} Q {xm:.0f} {y - h * 1.6:.0f} {xm + h * 0.4:.0f} {y:.0f}" stroke="#dfe8ff" stroke-width="{1.5 + k * 0.6:.1f}" fill="none" opacity="0.6"/>'
+              f'<ellipse cx="{xm:.0f}" cy="{y:.0f}" rx="{h * 0.5:.0f}" ry="{h * 0.12:.0f}" fill="#dfe8ff" opacity="0.4"/>')
+    if C["moon"]:
+        s += f'<ellipse cx="{fx1 + 60}" cy="{fy + 260}" rx="26" ry="9" fill="#f4f2e6" opacity="0.5"/>'
+    # flower beds along the outer edges of the walks
+    for k in range(120):
+        y = r.uniform(960, 1900); sd = r.choice((-1, 1))
+        x0_, x1_ = pool_edges(y)
+        u = (y - GARDEN_TERRACE) / (1940 - GARDEN_TERRACE)
+        x = (340 - 330 * u - r.uniform(4, 70) * (0.5 + u)) if sd < 0 else (740 + 330 * u + r.uniform(4, 70) * (0.5 + u))
+        sc = 0.5 + (y - 930) / 600
+        col = r.choice(["#e8342a", "#f06a9a", "#ffffff", "#f6d84a", "#c83a6a"])
+        s += f'<circle cx="{x:.0f}" cy="{y:.0f}" r="{4 * sc:.1f}" fill="{col}" opacity="{0.75 if pal == "night" else 0.95}"/>'
+    # rows of cypresses either side, nearer ones bigger
+    for k, (x, y, h) in enumerate(((330, 950, 250), (250, 990, 320), (160, 1050, 420), (40, 1150, 560), (-90, 1300, 760))):
+        for sd in (-1, 1):
+            xx = 540 + sd * (540 - x)
+            s += cypress(xx, y, h, col=C["cyp"][0], dark=C["cyp"][1], rim="#5a6a8a" if pal == "night" else "#c88a6a")
+    # strings of lamps between the cypresses and across the top
+    from lbg import lamp_string
+    s += lamp_string(130, 620, 540, 680, 9, sag=24, seed=1) + lamp_string(540, 680, 950, 620, 9, sag=24, seed=2)
+    s += lamp_string(-20, 700, 250, 680, 6, sag=20, seed=3) + lamp_string(830, 680, 1100, 700, 6, sag=20, seed=4)
+    # lamp stands along the pool's rim
+    for k, y in enumerate((990, 1080, 1220, 1440)):
+        x0_, x1_ = pool_edges(y); sc = 0.4 + (y - 930) / 700
+        for x in (x0_ - 34 * sc - 10, x1_ + 34 * sc + 10):
+            s += (f'<path d="M {x:.0f} {y:.0f} L {x:.0f} {y - 120 * sc:.0f}" stroke="#6a5020" stroke-width="{5 * sc:.1f}"/>'
+                  f'<circle cx="{x:.0f}" cy="{y - 130 * sc:.0f}" r="{60 * sc:.0f}" fill="#ffb050" opacity="0.4" filter="url(#b20)"/>'
+                  f'<path d="M {x - 14 * sc:.0f} {y - 122 * sc:.0f} L {x + 14 * sc:.0f} {y - 122 * sc:.0f} L {x + 9 * sc:.0f} {y - 108 * sc:.0f} L {x - 9 * sc:.0f} {y - 108 * sc:.0f} Z" fill="#c8922e" stroke="#1b0f0a" stroke-width="2"/>'
+                  f'<path d="M {x - 6 * sc:.0f} {y - 124 * sc:.0f} Q {x:.0f} {y - 160 * sc:.0f} {x + 6 * sc:.0f} {y - 124 * sc:.0f} Z" fill="#ffd060"/>')
+    s += f'<rect width="{W}" height="{H}" fill="url(#gwarm)"/>'
+    if C["tint"]:
+        s += f'<rect width="{W}" height="{H}" fill="{C["tint"][0]}" opacity="{C["tint"][1]}"/>'
+    return svg_render(s)
+
+
+# ---------------------------------------------------------------- a house gate in the town (the queen's search)
+GATE_FLOOR = 1180                         # the foot of the facade; people in the lane at feet y 1260-1500 (`gate_scale`)
+GATE_DOOR = (424, 770, 656, 1180)         # the double door inside the portal (x0, y0, x1, y1)
+GATE_BENCH = (346, 418, 662, 734, 1104)   # the stone benches either side of the door inside the portal: x0, x1 (left), x0, x1 (right), seat y
+
+
+def gate_scale(y):
+    """a person's scale for feet at y in house_gate()"""
+    return 0.30 + (y - GATE_FLOOR) / (1700 - GATE_FLOOR) * 0.32
+
+
+def house_gate(pal="morning"):
+    """a house in the town seen from the lane: a mud-brick facade, a tiled pointed portal with stone benches (sakku) either side of a studded
+    double door with two knockers, a lattice window above it; a windcatcher and a dome over the wall, a vine at the right"""
+    r = random.Random(8301)
+    s = ("<defs>" + FILTERS + lg("hgsky", [(0, "#7aa6d8", 1), (0.6, "#cfe0ec", 1), (1, "#f6e6c8", 1)]) +
+         lg("hgw", [(0, "#d8aa7a", 1), (1, "#b08058", 1)]) + lg("hgf", [(0, "#c49a70", 1), (1, "#8a6646", 1)]) + "</defs>")
+    s += f'<rect width="{W}" height="{H}" fill="url(#hgsky)"/>' + clouds(W, 8302, [230, 320], "#ffffff", "#fff6ea", 0.55)
+    # a windcatcher and a dome beyond the wall
+    s += ('<rect x="760" y="250" width="110" height="200" fill="#c89a6a" stroke="#2a1608" stroke-width="3"/>'
+          + "".join(f'<rect x="{770 + k * 26}" y="270" width="14" height="90" fill="#4a2e18"/>' for k in range(4)) +
+          '<rect x="752" y="240" width="126" height="18" fill="#a87a4a" stroke="#2a1608" stroke-width="3"/>'
+          '<path d="M 120 470 C 120 360, 300 340, 300 340 C 300 340, 480 360, 480 470 Z" fill="#3a8a9a" stroke="#2a1608" stroke-width="3"/>'
+          '<path d="M 300 342 L 300 300" stroke="#c8a040" stroke-width="4"/>')
+    s += f'<rect x="0" y="440" width="{W}" height="{GATE_FLOOR - 440}" fill="url(#hgw)"/>' + _plaster(8303, 0, 460, W, GATE_FLOOR, 60, "#6a4428", "#f0d0a0")
+    s += f'<rect x="0" y="430" width="{W}" height="30" fill="#9a6a44" stroke="{OUTL}" stroke-width="3"/>'
+    s += _bricks(0, 460, 300, GATE_FLOOR, 60, 26, "#c89a6a", "#8a6040", 8304, 0.25) + _bricks(780, 460, W, GATE_FLOOR, 60, 26, "#c89a6a", "#8a6040", 8305, 0.25)
+    # the portal: a tiled frame, a deep pointed recess
+    s += (f'<rect x="300" y="470" width="480" height="{GATE_FLOOR - 470}" fill="#2a6a8a" stroke="{OUTL}" stroke-width="4"/>'
+          f'<rect x="316" y="486" width="448" height="{GATE_FLOOR - 486}" fill="#e8dcc0" stroke="{OUTL}" stroke-width="3"/>')
+    for k in range(18):                       # blue and white tiles round the frame
+        x = 304 + k * 26.4
+        s += f'<rect x="{x:.0f}" y="474" width="22" height="10" fill="{"#f0e8d0" if k % 2 else "#1e4a7a"}"/>'
+    s += (f'<path d="{_pointed_arch(330, 750, 520, GATE_FLOOR)}" fill="#3a6a8a" stroke="{OUTL}" stroke-width="4"/>'
+          f'<path d="{_pointed_arch(346, 734, 540, GATE_FLOOR)}" fill="#8a5a36" stroke="{OUTL}" stroke-width="3"/>'
+          f'<path d="{_pointed_arch(346, 734, 540, GATE_FLOOR)}" fill="#000" opacity="0.25"/>')
+    for k in range(14):                       # muqarnas-like cells in the arch head
+        x = 380 + (k % 7) * 46; y = 600 + (k // 7) * 50
+        s += f'<path d="M {x} {y} q 20 -26 40 0" stroke="#e8c070" stroke-width="3" fill="none" opacity="0.6"/>'
+    # the lattice window over the door
+    s += (f'<rect x="470" y="660" width="140" height="80" fill="#3a2414" stroke="{OUTL}" stroke-width="3"/>'
+          + "".join(f'<path d="M {470 + k * 23} 660 L {470 + k * 23} 740" stroke="#8a5a36" stroke-width="4"/>' for k in range(1, 6)) +
+          "".join(f'<path d="M 470 {660 + k * 20} L 610 {660 + k * 20}" stroke="#8a5a36" stroke-width="4"/>' for k in range(1, 4)))
+    # the double door: planks, studs, a ring knocker (left) and a hammer knocker (right)
+    x0, y0, x1, y1 = GATE_DOOR
+    s += (f'<rect x="{x0 - 10}" y="{y0 - 10}" width="{x1 - x0 + 20}" height="{y1 - y0 + 10}" fill="#4a2e18" stroke="{OUTL}" stroke-width="4"/>'
+          f'<rect x="{x0}" y="{y0}" width="{x1 - x0}" height="{y1 - y0}" fill="#7a4e2c" stroke="{OUTL}" stroke-width="3"/>'
+          f'<path d="M {(x0 + x1) / 2:.0f} {y0} L {(x0 + x1) / 2:.0f} {y1}" stroke="{OUTL}" stroke-width="5"/>'
+          + "".join(f'<path d="M {x0 + k * 29} {y0 + 4} L {x0 + k * 29} {y1}" stroke="#5a361c" stroke-width="2.5"/>' for k in range(1, 8)))
+    for yy in (y0 + 60, (y0 + y1) / 2, y1 - 70):
+        for xx in range(x0 + 14, x1 - 6, 26):
+            s += f'<circle cx="{xx}" cy="{yy:.0f}" r="5" fill="#c8a050" stroke="{OUTL}" stroke-width="1.5"/>'
+    cx = (x0 + x1) / 2
+    s += (f'<circle cx="{cx - 40:.0f}" cy="{y0 + 170}" r="20" fill="none" stroke="#2a2a2a" stroke-width="7"/>'
+          f'<rect x="{cx + 32:.0f}" y="{y0 + 150}" width="16" height="44" rx="6" fill="#2a2a2a"/>')
+    # the stone benches either side of the door
+    lx0, lx1, rx0, rx1, sy = GATE_BENCH
+    for a, b in ((lx0, lx1), (rx0, rx1)):
+        s += (f'<rect x="{a}" y="{sy}" width="{b - a}" height="{GATE_FLOOR - sy}" fill="#b8a88a" stroke="{OUTL}" stroke-width="3"/>'
+              f'<rect x="{a - 4}" y="{sy - 10}" width="{b - a + 8}" height="14" fill="#d8c8a8" stroke="{OUTL}" stroke-width="3"/>')
+    # a vine over the wall at the right
+    for k in range(30):
+        x = r.uniform(860, 1100); y = r.uniform(420, 760); rr = r.uniform(22, 44)
+        s += f'<ellipse cx="{x:.0f}" cy="{y:.0f}" rx="{rr:.0f}" ry="{rr * 0.7:.0f}" fill="{r.choice(["#3a6a2a", "#4a7a32", "#2e5a22"])}" stroke="{OUTL}" stroke-width="2"/>'
+    s += '<path d="M 1000 760 C 980 900, 1010 1000, 990 1180" stroke="#4a3020" stroke-width="12" fill="none"/>'
+    # the lane: packed earth, a gutter, pebbles
+    s += f'<path d="M -10 {GATE_FLOOR} L {W + 10} {GATE_FLOOR} L {W + 10} {H + 10} L -10 {H + 10} Z" fill="url(#hgf)"/>'
+    s += f'<rect x="0" y="{GATE_FLOOR}" width="{W}" height="14" fill="#000" opacity="0.18"/>'
+    s += f'<path d="M -10 {GATE_FLOOR + 60} L {W + 10} {GATE_FLOOR + 50}" stroke="#7a5a3a" stroke-width="10" opacity="0.5"/>'
+    for k in range(60):
+        x = r.uniform(0, W); y = r.uniform(GATE_FLOOR + 30, H)
+        s += f'<ellipse cx="{x:.0f}" cy="{y:.0f}" rx="{r.uniform(4, 12):.0f}" ry="{r.uniform(2, 5):.0f}" fill="#6a4a30" opacity="0.35"/>'
+    return svg_render(s)
