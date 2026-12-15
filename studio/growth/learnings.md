@@ -4,31 +4,32 @@ Written by the daily check, read by the weekly run before it writes a week. Keep
 Goal: **+5,000 followers a month** (≈ +167 a day net). Numbers: `python3 growth/update.py`.
 
 ## Where we are
-- 13 Dec: 64,203 followers (−3 vs 12 Dec, −51 on 12 Dec). **December so far −272** (since 30 Nov); last 7 days
-  −30/day, projection ≈ −800 for the month; +5,000 now needs ≈ +293/day. Net negative every day since 2 Nov.
-  Unfollows: 17/day on 6–8 Dec, 58/97/70 on 9–11 Dec (from the day promo1209 went out), **back down to 35 on 12 Dec**;
-  follows 7–24/day (24 on 12 Dec, the best since early Dec). 13 Dec gained/lost not in yet.
-- Account reach 744–1,964 on 6–13 Dec (1,036 on 13 Dec); 7,179 on 4 Dec (promo1204) still gave +7/−26.
+- 14 Dec: 64,193 followers (−10 vs 13 Dec). **December so far −282** (since 30 Nov); last 7 days −29/day, projection
+  ≈ −775 for the month; +5,000 now needs ≈ +311/day. Net negative every day since 2 Nov.
+  Unfollows: 17/day on 7–8 Dec, 58/97/70 on 9–11 Dec (from the day promo1209 went out), 35 on 12 Dec, **27 on 13 Dec**;
+  follows 7–24/day (18 on 13 Dec). 14 Dec gained/lost not in yet.
+- Account reach 744–1,964 a day on 7–14 Dec (1,505 on 14 Dec); 7,179 on 4 Dec (promo1204) still gave +7/−26.
 
-## Reels (IG views; 14-day averages: series 471, quote 520, daily 398, trial 83 — trial avg pulled down by zeros)
-- Best ever: **promo1204** (outside Metricool, 4 Dec 18:04 UTC) 13,627 views, 69.0% view rate, 12.8 s, 61 shares.
-  **promo1209** (9 Dec 19:50 UTC) 3,086, 57.7%, 9.0 s, 51 shares, 91 likes. promo1210 (10 Dec 08:45 UTC) 1,093, 39.7%.
-  The three promos beat every scheduled format on every metric.
-- Rostam: rostam25 825, rostam32 794 best; rostam34 470. Parts 37–38 back on 13 Dec after the 12 Dec gap:
-  **rostam38 457 in <1 day with 30.8% view rate** (best series rate lately), rostam37 239 (5.2 s avg watch).
-- Daily reels: day37 «honey/onion» 419 (29.7%, 6 saves) and day38 «guest/guard» 408 (28.9%) top of the last week;
-  day39 309, day40 307, day41 «thirteen/thirty» 232 in <1 day; day36 «Thursday» 216 the low.
-- Quotes steady: quote32 787, quote35 631, quote34 582, quote38 503, quote39 469; quote40 369, quote41 269 (<1 day).
-- Trial reels on IG: **12 of 22 since 3 Dec got 0–2 views** (31a/b, 32b, 34a/b, 35a, 36a, 37b, 39a/b, 40a, 41a);
-  every "a" (15:00 Tehran) trial since 11 Dec got 0. The rest 103–135. Late Nov they were 150–170.
+## Reels (IG views; 14-day averages: quote 515, series 493, daily 383, trial 81 — trial avg pulled down by zeros)
+- Best ever: **promo1204** (outside Metricool, 4 Dec 18:04 UTC) 13,647 views, 69.0% view rate, 12.8 s, 61 shares.
+  **promo1209** (9 Dec 19:50 UTC) 3,121, 57.3%, 9.0 s, 51 shares, 91 likes. promo1210 (10 Dec 08:45 UTC) 1,127, 39.7%.
+- Rostam (finished with part 40 on 14 Dec): **rostam38 1,279, 35.0% view rate, 12 saves, 15 shares** is the best
+  scheduled reel of the 14 days; then rostam25 826, rostam32 800. The last parts in <1 day: rostam39 314 (32.2%),
+  rostam40 280 (20.1%). Babak Khorramdin starts 15 Dec in the same slots.
+- Daily reels: day33 503 (29.7%), day37 «honey/onion» 425 (29.6%, 6 saves), day38 «guest/guard» 415 (28.7%);
+  day39–41 282–325; day36 «Thursday» 222 the low. day42 brand names (IKEA/Huawei) only 121 in <1 day (21.6%).
+- Quotes steady: quote32 795, quote35 636, quote34 587, quote38 509; quote41 417, quote42 343 (25.1%, <1 day).
+- Trial reels on IG: **12 of 24 since 3 Dec got 0–2 views** (31a/b, 32b, 34a/b, 35a, 36a, 37b, 39a/b, 40a, 41a).
+  On 14 Dec both were shown: 42a «IDK/BRB chat abbreviations» 120 (**47.7% view rate, best trial of the 14 days**,
+  4 saves, 2 shares), 42b word order 120 (41.3%, 4 saves). The shown ones get 105–139 (late Nov 157–171).
 
 ## YouTube (every video as a Short since 14 Nov 18:10 Rome)
-- Subscribers (Metricool): 188 (1 Dec) → 196 (4–5) → 201 (7–11) → 203 (12) → 204 (13) → 206 (14 Dec).
-  Channel views 809–1,333 a day on 6–11 Dec (vs 270–750 on 20–29 Nov). Shorts data only up to 10 Dec so far.
-- Best Shorts: trial30a «say these 4 words American» 816 (IG 167); trial34a 427 (IG 0); trial32a/33a 333;
-  day32 325. 14-day averages: trial 283, daily 237, quote 142, series 51.
-- Trials are the one kind that beats IG on YouTube (283 vs 83); trials with 0 IG views got 97–427 there.
-  Daily reels are steadier on YouTube (day37/38 269/287). Quotes are swiped (≈1 s avg; 3–222). Rostam parts 12–127.
+- Subscribers (Metricool): 188 (1 Dec) → 201 (7–11) → 203 (12) → 204 (13) → 206 (14) → 207 (15 Dec), ≈ +0.9/day.
+  Channel views 809–1,333 a day on 7–12 Dec (1,141 on 12 Dec). Shorts data only up to 12 Dec so far.
+- Best Shorts: trial30a «say these 4 words American» 816 (IG 167); trial34a 429 (IG 0); trial39a 340 (IG 0);
+  trial32a/33a 333; day32 326. 14-day averages: trial 288, daily 259, quote 159, series 72.
+- Trials are the one kind that beats IG on YouTube (288 vs 81); trials with 0–2 IG views got 97–429 there.
+  Daily reels are steady (day37–40 293–301). Quotes are swiped (≈1 s avg; 3–222). Rostam parts 24–145.
 
 ## Changes made
 - 2026-11-08: trial reels started (one a day at 19:00 Tehran, alternating "mistakes" and "vocab"), shown to non-followers.
@@ -42,11 +43,10 @@ Goal: **+5,000 followers a month** (≈ +167 a day net). Numbers: `python3 growt
 
 ## For the next weekly run
 - Find out what promo1204, promo1209 and promo1210 were (posted outside Metricool, ~21:30, ~23:20 and ~12:15 Tehran)
-  and make more in that format: 13.6k/3.0k views, 58–69% view rate, 51–61 shares.
-- Unfollows ran 58/97/70 on 9–11 Dec (35 on 12 Dec, vs 17/day before): look at what went out those days.
-- Rostam: keep two parts a day without gaps (none on 3–5, 8–9 and 12 Dec); 37–38 back on 13 Dec.
-- Trial reels: over half got 0 IG views since 3 Dec (every 15:00 one since 11 Dec) — check in Instagram whether they
-  are shown at all. Their
-  YouTube copies are the best kind there (avg 280), especially «American English» vocab (trial30a 816).
-- Daily reels: odd-vowel / silent-letter themes with everyday words (honey/onion, guest/guard) did best this week.
-- Quote reels do well on IG (520 avg) but get 1-second views on YouTube: consider IG-only quotes.
+  and make more in that format: promo1204/1209 had 13.6k/3.1k views, 57–69% view rate, 51–61 shares.
+- Unfollows ran 58/97/70 on 9–11 Dec (back to 35 and 27 since, vs 17/day before): look at what went out those days.
+- Story series: compare Babak parts 1–8 (from 15 Dec) with Rostam's 493 average; keep two parts a day without gaps.
+- Trial reels: half got 0–2 IG views since 3 Dec — check in Instagram whether they are shown at all. Their YouTube
+  copies are the best kind there (avg 288). Try more chat/everyday-American vocab (trial42a 47.7%, trial30a 816 on YT).
+- Daily reels: odd-vowel / silent-letter themes with everyday words (honey/onion, guest/guard) did best lately.
+- Quote reels do well on IG (515 avg) but get 1-second views on YouTube: consider IG-only quotes.
