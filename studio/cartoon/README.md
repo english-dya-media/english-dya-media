@@ -119,7 +119,8 @@ The scheduled job "Story series: next part" runs this twice a day. Work in `stud
    in `S/parts.json`, `python3 plan_parts.py S N …` and `createScheduledPost` for each (blogId "7830959", date = item
    date, info = item info). Expect PENDING on both networks (Instagram reel + YouTube Short) with the media copied to
    static.metricool.com. Commit.
-4. **Clean up**: delete `media-<series>-*` branches whose parts are all published.
+4. **Clean up**: delete `media-<series>-*` branches whose parts are all published (scheduled runs are refused: `git push
+   --delete` answers 403; then leave them for the owner, Metricool keeps its own copy of the media).
 5. **Final reply** (goes to Salar's phone; English): He wants no reports or analysis of Instagram or YouTube unless he asks. If nothing failed and nothing needs him, reply only "No action needed." Otherwise one or two short lines: what failed and what he has to do. When all 48 parts are scheduled, say this job can be turned off.
 
 If you can't finish a part, schedule nothing half-done and report what's missing. Never schedule a part twice or out of
