@@ -4,7 +4,7 @@ The meeting stays modest: Leyli stops ten steps away and nobody comes nearer. Ib
 import math, random
 from PIL import Image, ImageFilter, ImageDraw
 from film import Shot, W, H, ease, lerp, blink_at, cam_push, Motes, svg_render
-from chars import Ctx, FEET, SKINS, OUT, ARM_PRESETS, arm_pts, ik_angles
+from chars import Ctx, FEET, SKINS, OUT, ARM_PRESETS, arm_pts, ik_angles, arm_joints
 from stage import at_neck, at_feet, lw_for, Glow
 import bgs, lbg
 from cast import *
@@ -37,13 +37,7 @@ def hand_at(S, preset, side, x, y, s, neck=False):
     bs = S["bs"]
     if neck:
         y = y + FEET * bs * s
-    shw = (150 if S["kind"] == "woman" else 172) * S["build"]
-    sh = (side * shw * 0.92, 60)
-    if isinstance(preset, tuple) and preset and preset[0] == "ik":
-        a1, a2 = ik_angles(sh, (preset[1], preset[2]), 300, 270, side, len(preset) > 3 and preset[3] == "down")
-    else:
-        a1, a2 = ARM_PRESETS.get(preset, preset) if isinstance(preset, str) else preset
-    e, h = arm_pts(sh, a1, a2, 300, 270, side)
+    _, _, h, a1, a2 = arm_joints(S, preset, side)
     fa = a1 - a2
     hx, hy = h[0] + side * math.sin(math.radians(fa)) * 26, h[1] + math.cos(math.radians(fa)) * 26
     return x + s * bs * hx, y + s * (-FEET * bs + bs * hy)
@@ -434,10 +428,10 @@ def s3():
         m_take = ease((t - 0.5) / 0.5)
         m_hand = (lerp(mx + 150, meet[0] - 20, m_take), lerp(my - 120, meet[1] + 10, m_take)) if not handed else \
             (lerp(meet[0] - 20, mx + 60, ease((t - 1.3) / 0.7)), lerp(meet[1] + 10, my - 330, ease((t - 1.3) / 0.7)))
-        oq = tp([], t, 31, turn=-0.35, gx=-0.7, gy=0.4, brow=0.4, smile=0.25, armR=feet_ik(OLD_MSG, ox, oy, os_, *o_hand, down=True),
+        oq = tp([], t, 31, turn=-0.35, gx=-0.7, gy=0.4, brow=0.4, smile=0.25, armR=feet_ik(OLD_MSG, ox, oy, os_, *o_hand, down="auto"),
                 propR=None if handed else ("scroll", 70), armL=("ik", 190, 520), propL="staff", wind=0.6)
         mq = tp([], t, 32, legs="sit", turn=0.35, gx=0.7, gy=0.3 - 0.4 * m_take * (0 if handed else 1) + (0.5 if handed else 0), sad=0.3,
-                brow=0.6 + 0.3 * m_take, furrow=-0.3, armL=seat_ik(MAJNUN, mx, my, ms, *m_hand, down=True), propL=("scroll", 70) if handed else None,
+                brow=0.6 + 0.3 * m_take, furrow=-0.3, armL=seat_ik(MAJNUN, mx, my, ms, *m_hand, down="auto"), propL=("scroll", 70) if handed else None,
                 armR=("ik", -170, 460), wind=0.6)
         return (seat_shadow(mx, my, 160) + seated(MAJNUN, mq, t, mx, my, ms)
                 + walk_shadow(ox, oy, os_, right=False, a=0.18) + at_feet(OLD_MSG, oq, t, ox, oy, os_))

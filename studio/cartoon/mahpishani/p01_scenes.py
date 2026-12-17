@@ -41,7 +41,7 @@ def neck_ik(S, x, yn, s, X, Y, down=False, flip=False):
     bx, by = (X - x) / (s * S["bs"]), (Y - yn) / (s * S["bs"])
     if flip:
         bx = -bx
-    return ("ik", bx, by, "down") if down else ("ik", bx, by)
+    return ("ik", bx, by, down if down == "auto" else "down") if down else ("ik", bx, by)
 
 
 def feet_neck(S, feet, s):
@@ -700,8 +700,8 @@ def s6():
         hx, hy = JAR_X - 70 + 14 * dip, MOUTH_Y + 30 + 24 * dip
         mq = tp(LBm, t, 83, turn=0.55, gx=0.9, gy=0.8 - 1.0 * startle, tilt=-4 + 8 * startle, nod=10 - 14 * startle, brow=1.0 * startle,
                 mouth_o=0.6 * startle, furrow=-0.5 * startle,
-                armL=neck_ik(MOTHER, mx_, myn, ms, hx, hy - 50 * startle, down=True), propL="bowl",
-                armR=neck_ik(MOTHER, mx_, myn, ms, JAR_X - 128, MOUTH_Y + 18 - 40 * startle, down=True), wind=0.1)
+                armL=neck_ik(MOTHER, mx_, myn, ms, hx, hy - 50 * startle, down="auto"), propL="bowl",
+                armR=neck_ik(MOTHER, mx_, myn, ms, JAR_X - 128, MOUTH_Y + 18 - 40 * startle, down="auto"), wind=0.1)
         shout = ease((t - boo + 0.1) / 0.1) * (1 - ease((t - boo - 0.9) / 0.3))
         gq = tp(LBg, t, 84, turn=0.4, gx=0.8, gy=0.2, smile=0.8 * (1 - shout), brow=0.4 + 0.5 * shout, furrow=0.6 * shout,
                 armL=neck_ik(GIRL, gx_, gyn, gs, *lamp_hand, down=True), propL="lantern", armR="raise" if shout > 0.5 else "relaxed", wind=0.1)
@@ -801,7 +801,7 @@ def s7():
                brow=0.3, legs="sit", armR=(14, 62), armL=(14, 62), blink=blink_at(t, 91), wind=0.1)
         jar = (mx_ - 60 * ms * 2.4, myn + 300 * ms)
         mq = P(turn=-0.4, gx=-0.8, gy=0.3, smile=0.8, legs="walk" if walking else "stand", phase=t * 5.4,
-               armR=neck_ik(MOLLA_BAJI, mx_, myn, ms, jar[0] - 10, jar[1] + 10, down=True), armL=neck_ik(MOLLA_BAJI, mx_, myn, ms, jar[0] + 40, jar[1] + 14, down=True),
+               armR=neck_ik(MOLLA_BAJI, mx_, myn, ms, jar[0] - 10, jar[1] + 10, down="auto"), armL=neck_ik(MOLLA_BAJI, mx_, myn, ms, jar[0] + 40, jar[1] + 14, down="auto"),
                wind=0.2)
         return (at_neck(FATHER, fq, t, fx_, fyn, fs) + at_neck(MOLLA_BAJI, mq, t, mx_, myn, ms) + honey_jar(jar[0] + 14, jar[1] + 30, ms * 1.1))
     A = Shot(durA, yard("day"), midA, cam=camA, bg_par=1.0, light=DAY, grade="warm", bloom=0.5, fade_in=0.4,
@@ -817,8 +817,8 @@ def s7():
     def midB(t):
         jar = (mx2 - 210, myn2 + 300)
         mq = tp(LBm, t, 92, turn=-0.35, gx=-0.8, gy=0.45, smile=0.8, brow=0.4, tilt=-4,
-                armR=neck_ik(MOLLA_BAJI, mx2, myn2, ms2, jar[0] - 10, jar[1] + 10, down=True),
-                armL=neck_ik(MOLLA_BAJI, mx2, myn2, ms2, jar[0] + 48, jar[1] + 20, down=True), wind=0.1)
+                armR=neck_ik(MOLLA_BAJI, mx2, myn2, ms2, jar[0] - 10, jar[1] + 10, down="auto"),
+                armL=neck_ik(MOLLA_BAJI, mx2, myn2, ms2, jar[0] + 48, jar[1] + 20, down="auto"), wind=0.1)
         lookdown = ease((t - 3.0) / 0.4)
         fq = tp(LBf, t, 93, turn=0.3, gx=0.7 - 0.6 * lookdown, gy=-0.4 + 1.0 * lookdown, sad=0.7, brow=0.3, legs="sit",
                 armR="relaxed", armL="relaxed", nod=6 * lookdown, wind=0.1)

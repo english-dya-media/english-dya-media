@@ -64,6 +64,7 @@ Engine (this folder):
 | `audio.py`, `mix.py` | synthesized music and sound effects; mixing a part's lines, music and effects |
 | `subs.py` | subtitle and caption events → .ass |
 | `render.py`, `prev.py` | render a part's scenes in parallel; contact sheet of a scene |
+| `repair.py` | re-renders single shots of a finished part and puts them into its mp4; every other frame and the sound stay bit for bit the same (`python3 repair.py S N list in.mp4`, then `python3 repair.py S N s3#1,s3#4 in.mp4 out.mp4`; needs `voices.py S N` once and `pip install av`). Upload the result to a new branch `media-S-pNNb` and change `media` in `S/parts.json`; only for parts that are not in Metricool yet |
 | `cards.py`, `encode.py`, `assemble.py` | header/title/end cards; final encode (~3 Mbit/s, ~50 MB a part: GitHub takes < 100 MB); join scenes → `build/<series>/out/<series>_partNN.mp4` |
 | `plan_parts.py`, `queue.json`, `series.py`, `paths.py` | captions, slots, status and Metricool items; series order; series selection; folders |
 
@@ -133,7 +134,9 @@ order, never before Rostam & Sohrab's part 40, never publish immediately; never 
 - The page name visits y 300 and 860 at the left and right edges: hide it (`wm_off`) while a caption sits there.
 - People stand on the ground line of the background; set the scale with `at_feet` so feet never float; children's
   heads sit on their necks, riders sit in the saddle, nobody stands on an animal's back.
-- Arms: use presets or `("ik", x, y)` for hands that hold or point; check elbows bend the natural way.
+- Arms: use a preset, or `("ik", x, y, "auto")` for a hand at any point (helpers: `down="auto"`): the elbow then hangs out and down like a real
+  arm, never across the chest or the face and never as a wing beside the head. The older `("ik", x, y)` and `("ik", x, y, "down")` give the two
+  stiff solutions of a straight-armed puppet: use them only when a pose needs exactly that. Use the arm on the side where the hand goes.
 - Holding something small in front of the body (a letter, a cup): use the presets `hold_baby`, `hold_bread` or `chest` (or an angle
   pair between presets, e.g. `(lerp(22, 12, u), lerp(122, 80, u))` to lower the hands); an `("ik", x, y)` target close to the
   shoulder folds the arm into a wing (default elbow) or an X (`"down"`). Seated hands on the knees: `("ik", ±170, 460)`.

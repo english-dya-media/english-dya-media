@@ -275,7 +275,7 @@ def s3():
             q = dict(legs="walk" if walking else "stand", phase=t * 4.4 + seed, turn=-0.3, gx=-0.5, gy=0.0, smile=0.5, brow=0.4, wind=0.4,
                      armL="relaxed", armR="relaxed", blink=blink_at(t, seed), breathe=math.sin(t * 2 + seed))
             if S is LADY_C:
-                q.update(armR=("ik", -60 + 14 * math.sin(t * 9), 360), armL=("ik", 210, 20), propR="tanbur", smile=0.6)
+                q.update(armR=("ik", -60 + 14 * math.sin(t * 9), 360), armL=("ik", 210, 20, "auto"), propR="tanbur", smile=0.6)
             if S is SHIRIN:
                 q.update(smile=0.75 * ease((t - 2.4) / 0.6) + 0.3, gx=-0.5 if t < 3.6 else 0.6, turn=-0.3 if t < 3.6 else 0.2)
             if S is LADY_A:
@@ -319,7 +319,7 @@ def s3():
         u = ease(t / 0.9)
         x = lerp(1060, 820, u)
         q = tp(LD, t, 42, legs="walk" if t < 0.9 else "stand", phase=t * 5, turn=-0.4, gx=-0.8, gy=-0.6, brow=0.9, furrow=-0.3, smile=0.3,
-               armR=("ik", -330, -60) if t > 0.7 else "relaxed", armL="relaxed", wind=0.4)
+               armR=("ik", lerp(-200, -400, ease((t - 0.6) / 0.35)), lerp(520, -60, ease((t - 0.6) / 0.35)), "auto"), armL="relaxed", wind=0.4)
         return hanging(t + 5.4, th, K, seed=3) + shadow(x, 1660, 0.62) + at_feet(LADY_A, q, t, x, 1660, 0.62)
     D = Shot(2.6, tree(), midD, fg=trunk(), cam=cam_push(1.0, 1.02, 640, 900, 2.6), bg_par=1.0, light=TREEL, sun=SUN_MORNING, bloom=0.5,
              fx=[Petals(14, 303)], fade_in=0.2)
@@ -583,14 +583,14 @@ def s5():
     PX, PYF, PS = 410, 1690, 0.66
     SX, SYF, SS = 800, 1700, 0.66
     GIVE = AU.RING_GIVEN - 91.6
-    hand_p = hand_at(SHAPUR, ("ik", 260, 330), 1, PX, PYF, PS)
+    hand_p = hand_at(SHAPUR, ("ik", 250, 320, "auto"), 1, PX, PYF, PS)
     restS = hand_at(SHIRIN, "relaxed", -1, SX, SYF, SS)
-    chestS = hand_at(SHIRIN, ("ik", -40, 260), -1, SX, SYF, SS)
+    chestS = hand_at(SHIRIN, ("ik", -215, 130, "auto"), -1, SX, SYF, SS)          # beside the painting, so the ring stays in view
 
     def midE(t):
         offer = ease((t - 0.3) / 0.6)
         pq = tp(LE, t, 65, turn=0.35, gx=0.75, gy=0.1 if t < 1.6 else 0.4, smile=0.55, brow=0.5,
-                armL=("ik", lerp(140, 260, offer), lerp(480, 330, offer)) if t < GIVE + 0.6 else "relaxed", openL=True,
+                armL=("ik", lerp(200, 250, offer), lerp(540, 320, offer), "auto") if t < GIVE + 0.6 else "relaxed", openL=True,
                 propL="ring" if t < GIVE else None, armR="chest" if t > 2.6 else "relaxed", wind=0.4)
         reach = ease((t - (GIVE - 0.8)) / 0.8)
         back = ease((t - GIVE) / 0.7)
@@ -598,12 +598,13 @@ def s5():
             tgt = (lerp(restS[0], hand_p[0] + 20, reach), lerp(restS[1], hand_p[1] - 40, reach))
         else:
             tgt = (lerp(hand_p[0] + 20, chestS[0], back), lerp(hand_p[1] - 40, chestS[1], back))
-        armR = feet_ik(SHIRIN, SX, SYF, SS, *tgt, down=True)
+        armR = feet_ik(SHIRIN, SX, SYF, SS, *tgt, down="auto")
         sq = P(turn=-0.35, gx=-0.75, gy=0.25 if 1.0 < t < GIVE + 0.4 else 0.0, brow=0.8, furrow=-0.3, smile=0.2 + 0.3 * ease((t - GIVE) / 0.6),
                armR=armR, armL="chest", propR="ring" if t >= GIVE else None, wind=0.4, blink=blink_at(t, 66), breathe=math.sin(t * 2))
         return (shadow(PX, PYF, PS) + at_feet(SHAPUR, pq, t, PX, PYF, PS)
                 + shadow(SX, SYF, SS) + at_feet(SHIRIN, sq, t, SX, SYF, SS) + hugged(SHIRIN, sq, SX, SYF, SS))
-    ring_pos = lambda t: hand_at(SHAPUR, ("ik", 260, 330), 1, PX, PYF, PS) if t < GIVE else hand_at(SHIRIN, ("ik", -40, 260), -1, SX, SYF, SS)
+    ring_pos = lambda t: hand_at(SHAPUR, ("ik", 250, 320, "auto"), 1, PX, PYF, PS) if t < GIVE else tuple(
+        lerp(hand_p[i] + (20, -40)[i], chestS[i], ease((t - GIVE) / 0.7)) for i in (0, 1))
     camE = cam_push(1.16, 1.22, 600, 820, 4.4)
     E = Shot(4.4, tree(), midE, fg=trunk(), cam=camE, bg_par=1.0, light=TREEL, sun=SUN_MORNING, bloom=0.6,
              fx=[Petals(12, 501), SoftLight(lambda t: cam_xy(camE, t, ring_pos(t)[0], ring_pos(t)[1] - 40), 60,
@@ -613,7 +614,7 @@ def s5():
     LF = L(96.0, "p2s5f")
 
     def ring_arm(t):
-        return ("ik", -90, -30 + 6 * math.sin(t * 1.3))
+        return ("ik", -190, -10 + 6 * math.sin(t * 1.3), "auto")
 
     def midF(t):
         q = tp(LF, t, 67, turn=-0.2, gx=-0.45 if t < 2.2 else -0.7, gy=0.3 if t < 2.2 else -0.05, brow=0.6 + 0.3 * ease((t - 2.2) / 0.4), furrow=-0.4,

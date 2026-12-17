@@ -461,7 +461,7 @@ def s4():
         o = mbg._pot(jx, jb, 190, "#b8643a", "#6a3a1e", 0) + f'<ellipse cx="{jx}" cy="{jb - 190}" rx="48" ry="14" fill="#fff0b0" opacity="0.9"/>'
         o += gown_float(jx + 30, lerp(jb - 260, 330, k), 1.35, t, k)
         q = talk_pose(LB, t, 661, dict(turn=0.45, gx=0.8, gy=-0.8, smile=0.8, brow=0.9, furrow=-0.5, moon=1.0, veil=0.0, legs="sit",
-                                        armL=("ik", 170, 40), armR=("ik", 40, 70), openL=True, openR=True, wind=0.2))
+                                        armL=("ik", 190, 70, "auto"), armR=("ik", -60, 90, "auto"), openL=True, openR=True, wind=0.2))
         if t < LB[0][1]:
             q["mouth_o"] = max(q["mouth_o"], 0.4 * ease(t / 0.6))
         return at_neck(GM, P(**q), t, 230, 740, 1.0) + o
@@ -763,7 +763,7 @@ def s7():
         sx_, sy_, ang = shoe_pos(t)
         hand = (sx_ - 30, sy_ + 26)
         q = talk_pose(LB, t, 781, dict(turn=0.45, gx=lerp(0.6, 0.9, u), gy=lerp(0.9, -0.1, u), smile=0.5 * u, brow=0.6 + 0.3 * u, furrow=-0.3 * u, legs="sit",
-                                        armR=neck_ik(PRINCE, x, yn, s, *hand), armL=(12, 75), nod=10 * (1 - u), wind=0.25))
+                                        armL=neck_ik(PRINCE, x, yn, s, *hand, down="auto"), armR=(12, 75), nod=10 * (1 - u), wind=0.25))
         o = ""
         if u < 0.4:
             o += gold_shoe(sx_, sy_, 1.7, ang=ang, dim=0.2 * (1 - u)) + water_over(980, t, col=(70, 150, 180), a=0.3)
@@ -863,8 +863,8 @@ def s8():
         lean = ease((t - 0.9) / 0.4)
         x, yn, s = 930 - 30 * lean, 590, 0.88
         q = talk_pose(LB, t, 812, dict(turn=-0.45, gx=-0.7, gy=0.7, furrow=1.0, brow=-0.4, smile=-0.3, nod=8 * lean,
-                                        armL=neck_ik(MB, x, yn, s, ox + 150, ob - 300 * os_ - 10),
-                                        armR=neck_ik(MB, x, yn, s, ox + 70, ob - 300 * os_ - 16), openR=True, openL=True, wind=0.1))
+                                        armL=neck_ik(MB, x, yn, s, ox + 150, ob - 300 * os_ - 10, down="auto"),
+                                        armR=neck_ik(MB, x, yn, s, ox + 70, ob - 300 * os_ - 16, down="auto"), openR=True, openL=True, wind=0.1))
         return o + at_neck(MB, P(**q), t, x, yn, s)
     B = Shot(durB, bgB, midB, cam=cam_push(1.05, 1.1, 640, 760, durB), light=MORNING_CLOSE, grade="warm", bloom=0.5,
              fx=[Motes(10, 813, (255, 244, 210), (0, 300, W, 1100), (-4, -3), amax=50)])
@@ -973,7 +973,7 @@ def s9():
         wave = math.sin(t * 12)
         x, yn, s = 330, 760, 0.95
         q = talk_pose(LB, t, 911, dict(turn=0.45, gx=0.9, gy=0.1, furrow=1.0, brow=-0.5, smile=-0.4,
-                                        armL=("ik", 250, 110 + 90 * wave), armR=("ik", 210, 170 - 90 * wave),
+                                        armL=("ik", 250, 110 + 90 * wave, "auto"), armR=("ik", 210, 170 - 90 * wave, "auto"),
                                         openL=True, openR=True, legs="walk", phase=t * 6, wind=0.3))
         o = oven(o2x, o2b, o2s) + silver_leak(o2x, o2b, o2s, 0.8) + oven_lid(o2x, o2b, o2s)
         o += rooster(o2x + 10, o2b - 300 * o2s, 1.55, t, flap=0.7 + 0.3 * math.sin(t * 30), crow=0.2, flip=True, beak=0.5 * max(0.0, math.sin(t * 7)))
@@ -1008,8 +1008,8 @@ def s9():
         lid = oven_lid(o3x, o3b, o3s, lift=0.55 * lift, tilt=-28 * lift, dx=-330 * lift)
         mx_, myn, ms = 210, 640, 0.9
         mq = P(turn=0.4, gx=0.7 + 0.3 * lift, gy=0.5 - 0.6 * lift, brow=0.3 + 0.7 * lift, mouth_o=0.3 * lift, furrow=-0.5 * lift,
-               armL=neck_ik(MAID, mx_, myn, ms, lx + 110 * o3s, o3b - 300 * o3s - 140 * lift * o3s),
-               armR=neck_ik(MAID, mx_, myn, ms, lx + 40 * o3s, o3b - 300 * o3s - 150 * lift * o3s), wind=0.2, blink=blink_at(t, 931))
+               armL=neck_ik(MAID, mx_, myn, ms, lx + 110 * o3s, o3b - 300 * o3s - 140 * lift * o3s, down="auto"),
+               armR=neck_ik(MAID, mx_, myn, ms, lx + 40 * o3s, o3b - 300 * o3s - 150 * lift * o3s, down="auto"), wind=0.2, blink=blink_at(t, 931))
         x, yn, s = gpos(t)
         look = ease((t - r0 - 1.2) / 0.5)
         gq = P(turn=lerp(0.1, -0.35, look), gx=lerp(0.0, -0.8, look), gy=lerp(-0.6, 0.1, look), smile=0.5 * look, brow=0.7, sad=0.2, moon=1.0,

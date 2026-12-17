@@ -5,7 +5,7 @@ import math, random
 import numpy as np
 from PIL import Image, ImageFilter, ImageDraw
 from film import Shot, W, H, ease, lerp, talk_pose, blink_at, cam_push, Motes, svg_render
-from chars import pose, horse, Ctx, FEET, OUT, ARM_PRESETS, ik_angles, arm_pts
+from chars import pose, horse, Ctx, FEET, OUT, ARM_PRESETS, ik_angles, arm_pts, arm_joints
 from stage import at_neck, at_feet, rider, lw_for, Glow, glow_img, random_spec
 import bgs, zbg, lbg, kbg
 from cast import *
@@ -70,7 +70,7 @@ def body_xy(S, xf, yf, s, X, Y):
 
 def feet_ik(S, x, yf, s, X, Y, down=False):
     bx, by = body_xy(S, x, yf, s, X, Y)
-    return ("ik", bx, by, "down") if down else ("ik", bx, by)
+    return ("ik", bx, by, down if down == "auto" else "down") if down else ("ik", bx, by)
 
 
 def hand_at(S, preset, side, x, y, s, neck=False):
@@ -78,13 +78,7 @@ def hand_at(S, preset, side, x, y, s, neck=False):
     bs = S["bs"]
     if neck:
         y = y + FEET * bs * s
-    shw = (150 if S["kind"] == "woman" else 172) * S["build"]
-    sh = (side * shw * 0.92, 60)
-    if isinstance(preset, tuple) and preset and preset[0] == "ik":
-        a1, a2 = ik_angles(sh, (preset[1], preset[2]), 300, 270, side, len(preset) > 3 and preset[3] == "down")
-    else:
-        a1, a2 = ARM_PRESETS.get(preset, preset) if isinstance(preset, str) else preset
-    e, h = arm_pts(sh, a1, a2, 300, 270, side)
+    _, _, h, a1, a2 = arm_joints(S, preset, side)
     fa = a1 - a2
     hx, hy = h[0] + side * math.sin(math.radians(fa)) * 26, h[1] + math.cos(math.radians(fa)) * 26
     return x + s * bs * hx, y + s * (-FEET * bs + bs * hy)
@@ -301,7 +295,7 @@ def s3():
     camB = cam_push(1.0, 1.04, 520, 860, 3.2)
 
     def midB(t):
-        q = tp([], t, 34, turn=0.25, gx=0.7 if t < 1.6 else 0.2, gy=-0.2, smile=0.45, brow=0.3, furrow=-0.1, armL=("ik", 250, 70), propL="falcon",
+        q = tp([], t, 34, turn=0.25, gx=0.7 if t < 1.6 else 0.2, gy=-0.2, smile=0.45, brow=0.3, furrow=-0.1, armL=("ik", 250, 70, "auto"), propL="falcon",
                armR="relaxed", wind=0.4)
         return at_neck(KHOSROW, q, t, 470, 900, 0.95)
     B = Shot(3.2, mdb, midB, cam=camB, light=DAYK, sun=SUN_DAYK)
@@ -602,7 +596,7 @@ def s5():
 
     def midF(t):
         sweep = ease((t - 2.4) / 0.6)
-        return shapur_close(t, LF, 56, smile=0.65, brow=0.8, armR=("ik", lerp(-120, -320, sweep), lerp(200, -40, sweep)), propR="brush")
+        return shapur_close(t, LF, 56, smile=0.65, brow=0.8, armR=("ik", lerp(-120, -320, sweep), lerp(200, -40, sweep), "auto"), propR="brush")
     F = Shot(4.6, gvb, midF, cam=cam_push(1.0, 1.05, 540, 860, 4.6), light=GARDENL, sun=SUN_GARDEN)
 
     # G: Khosrow close, amazed: "A black horse…? Then my dream was true!"

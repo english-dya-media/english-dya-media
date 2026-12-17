@@ -559,11 +559,11 @@ def s5():
         swing = 0.5 + 0.5 * math.sin(t * 5.2)
         throw = ease((t - (dt - 0.9)) / 0.35)
         if t < dt - 0.9:
-            hand = (lerp(700, 1000, swing), lerp(720, 880, (int(t * 5.2 / math.pi) % 2)))
-            armR = neck_ik(SS, sx, syn, ss, *hand, down=True); armL = "hip"
+            hand = (lerp(880, 1030, swing), lerp(740, 880, 0.5 + 0.5 * math.sin(t * 2.6)))      # the arm by the shelves, clear of her face
+            armL = neck_ik(SS, sx, syn, ss, *hand, down="auto"); armR = "hip"
         else:
             armR = (lerp(40, 150, throw), lerp(60, -30, throw)); armL = "relaxed"
-        q = P(turn=lerp(0.35, -0.4, throw), gx=lerp(0.8, -0.9, throw), gy=0.1, smile=0.6, furrow=0.9, brow=-0.2, armR=armR, openR=True, armL=armL,
+        q = P(turn=lerp(0.35, -0.4, throw), gx=lerp(0.8, -0.9, throw), gy=0.1, smile=0.6, furrow=0.9, brow=-0.2, armR=armR, openR=t >= dt - 0.9, openL=t < dt - 0.9, armL=armL,
               wind=0.1, blink=blink_at(t, 448), mouth_o=0.25 * max(0.0, math.sin(t * 7)))
         o += at_feet(SS, q, t, sx, sfeet, ss)
         return o
@@ -849,7 +849,7 @@ def s8():
         gasp = ease((t - 0.2) / 0.25)
         mouth_pt = head_xy(GM, x, yn, s, 4, -110, dict(turn=0.35))
         q = P(turn=0.35, gx=0.8, gy=0.0, brow=1.0, furrow=-0.6, sad=0.6, moon=1.0, veil=1.0,
-              armR=neck_ik(GM, x, yn, s, mouth_pt[0], mouth_pt[1] + 20, down=True) if gasp > 0.1 else "relaxed", openR=True, armL="chest", wind=0.1,
+              armR=neck_ik(GM, x, yn, s, mouth_pt[0], mouth_pt[1] + 20, down="auto") if gasp > 0.1 else "relaxed", openR=True, armL="chest", wind=0.1,
               blink=0.0)
         return at_neck(GM, q, t, x, yn, s)
     D = Shot(durD, bgD, midD, cam=cam_push(1.0, 1.05, 540, 860, durD), light=dict(rim=(6, -2), rim_col=(1.0, 0.7, 0.42), rim_str=0.9, ambient=(0.72, 0.76, 0.96)),
@@ -880,7 +880,7 @@ def s9():
         q = talk_pose(LA, t, 491, dict(turn=0.4, gx=0.8, gy=0.2, sad=0.8, brow=0.8, furrow=-0.4, moon=1.0, legs="walk" if t < kneel else "sit",
                                         phase=t * 10, wind=0.2, tilt=6 * hug,
                                         armL=neck_ik(GM, x, yn_, gs_, hx + 60, hy + 10) if hug > 0.1 else "relaxed",
-                                        armR=neck_ik(GM, x, yn_, gs_, hx + 30, hy + 60, down=True) if hug > 0.1 else "relaxed"))
+                                        armR=neck_ik(GM, x, yn_, gs_, hx + 30, hy + 60, down="auto") if hug > 0.1 else "relaxed"))
         o = cow_at(t, CX2, CF2, CS2, look=0.5, gx=-0.6, blink=0.85 if t > 1.6 else 0.0, ear=0.2, glow=0.25, head_down=0.3 * hug)
         return o + at_neck(GM, P(**q), t, x, yn_, gs_)
 
@@ -933,7 +933,7 @@ def s9():
         hand = (fxp - 40 * fsc, fyn + 330 * fsc)
         head = cow_point(cxp, 1330, 0.84, -320, -270)
         fq = P(turn=-0.35, gx=-0.7, gy=0.6, sad=0.7, nod=12, legs="walk", phase=t * 5.2, armL="relaxed",
-               armR=neck_ik(FATHER, fxp, fyn, fsc, *hand, down=True), wind=0.2, blink=blink_at(t, 493))
+               armR=neck_ik(FATHER, fxp, fyn, fsc, *hand, down="auto"), wind=0.2, blink=blink_at(t, 493))
         gq = P(turn=0.3, gx=0.6, gy=0.2, sad=0.8, brow=0.7, moon=1.0, veil=1.0, armL="chest", armR="chest", wind=0.2, blink=blink_at(t, 494))
         o = at_feet(GM, gq, t, 300, 1190, mbg.yard_scale(1190))
         o += cow_at(t, cxp, 1330, 0.84, walk=True, phase=t * 5.2, look=0.1, ear=0.1, head_down=0.3)

@@ -31,14 +31,14 @@ def seat_ik(S, x, floor, s, X, Y, down=False):
     """an ("ik", …) arm that puts the hand of a person drawn with seated(S, …, x, floor, s) at the screen point (X, Y)"""
     yf = floor - 575 * S["bs"] * s + FEET * S["bs"] * s
     bx, by = body_xy(S, x, yf, s, X, Y)
-    return ("ik", bx, by, "down") if down else ("ik", bx, by)
+    return ("ik", bx, by, down if down == "auto" else "down") if down else ("ik", bx, by)
 
 
 def feet_ik(S, x, yf, s, X, Y, down=False, flip=False):
     """the same for a person drawn with at_feet(S, …, x, yf, s)"""
     bx, by = body_xy(S, x, yf, s, X, Y)
     bx = -bx if flip else bx
-    return ("ik", bx, by, "down") if down else ("ik", bx, by)
+    return ("ik", bx, by, down if down == "auto" else "down") if down else ("ik", bx, by)
 
 
 def gz(t, x, y, s, face=1.0, **kw):

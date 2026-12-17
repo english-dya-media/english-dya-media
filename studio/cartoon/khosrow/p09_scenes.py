@@ -202,7 +202,7 @@ def s3():
         u = ease(min(1.0, t / arrive))
         x = lerp(-260, kx, u)
         q = tp(LB, t, 33, turn=0.35, gx=lerp(0.8, 0.3, ease((t - 1.2) / 0.5)), gy=lerp(0.0, -0.8, ease((t - 1.2) / 0.5)), nod=-8 * ease((t - 1.2) / 0.5),
-               brow=0.7, furrow=0.2, armL="forward", armR="forward" if t < 1.8 else ("ik", -150, -260), openR=t >= 1.8, wind=1.0)
+               brow=0.7, furrow=0.2, armL="forward", armR="forward" if t < 1.8 else ("ik", -150, -260, "auto"), openR=t >= 1.8, wind=1.0)
         return khosrow_horse(t, x, ky, ks, q, gait="walk" if t < arrive else "stand", seed=2)
     B = gate_wide(durB, midB, 34, cam=cam_push(1.0, 1.03, 540, 1000, durB))
 
@@ -350,7 +350,7 @@ def nakisa_playing(t, seed, x=None, floor=None, s=None, flip=False, play=True, *
 def lute_q(t, seed, play=True, **kw):
     """a seated lute player's pose (Barbad): the right hand strums at the body of the lute, the left hand on its neck"""
     base = dict(legs="sit", turn=0.32, gx=0.6, gy=0.2, brow=0.5, furrow=-0.2, smile=0.2, wind=0.2,
-                armR=("ik", -60 + 14 * math.sin(t * 9), 360) if play else ("ik", -60, 360), armL=("ik", 210, 20), propR="tanbur",
+                armR=("ik", -60 + 14 * math.sin(t * 9), 360) if play else ("ik", -60, 360), armL=("ik", 210, 20, "auto"), propR="tanbur",
                 blink=blink_at(t, seed), breathe=math.sin(t * 2))
     base.update(kw)
     return P(**base)

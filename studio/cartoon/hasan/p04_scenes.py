@@ -359,7 +359,7 @@ def s3():
         else:
             up = ramp(t, h1, h1 + 0.4)
             g, _ = raised_glass(t, HST[0], HST[1], HST[2], up=up, lines=LD, seed=27, gx=0.8, gy=0.3, furrow=0.6, brow=0.2, openR=True,
-                                armR=arm_mix(HASAN, "relaxed", ("ik", -300, 60), up, -1))
+                                armR=arm_mix(HASAN, "relaxed", ("ik", -300, 60, "down"), up, -1))
             o += g
         return o
     shots.append(Shot(d, roots("dawn"), midD, cam=cam_push(1.0, 1.05, 470, 800, d), bg_par=1.0, light=DAWN_T, grade="warm", bloom=0.6, fade_in=0.3))

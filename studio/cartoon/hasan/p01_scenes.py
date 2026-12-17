@@ -74,7 +74,7 @@ def forest_fg(pal="dusk"):
 def neck_ik(S, x, yn, s, X, Y, down=False):
     """an "ik" arm target for a screen point, for a person whose neck is at (x, yn) at scale s"""
     bx, by = (X - x) / (s * S["bs"]), (Y - yn) / (s * S["bs"])
-    return ("ik", bx, by, "down") if down else ("ik", bx, by)
+    return ("ik", bx, by, down if down == "auto" else "down") if down else ("ik", bx, by)
 
 
 def seat_neck(S, floor, s):
@@ -632,7 +632,7 @@ def s5():
     def midC2(t):
         point = ease((t - 4.4) / 0.3)
         hk_ = dict(blink=0.0, tilt=-2, gx=0.7, gy=0.0, brow=0.8, furrow=-0.4, smile=0.9 * (1 - ease((t - 2.4) / 0.5)) + 0.1, sad=0.3 * ease((t - 2.6) / 0.5),
-                   armL=("ik", 120, 40, "down"), propL="bundle", armR="chest", quilt_on=False)
+                   armL=("ik", 230, 120, "auto"), propL="bundle", armR="chest", quilt_on=False)
         o = hasan_seated(t, TWO_H[0], TWO_H[1], TWO_H[2], LCh, seed=56, **hk_)
         mq = dict(turn=-0.35 + 0.6 * point, gx=-0.8 + 1.4 * point, gy=0.2, brow=-0.1, furrow=0.8, wind=0.0, armL=("point" if point > 0.5 else "hip"),
                   armR="hip")

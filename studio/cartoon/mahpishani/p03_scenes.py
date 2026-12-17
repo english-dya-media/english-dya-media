@@ -273,7 +273,7 @@ def s3():
     def midB(t):
         pt_ = ease((t - 1.0) / 0.4)
         q = tp(LB, t, 323, turn=0.15, gx=0.2, gy=-1.0, brow=0.9, furrow=-0.4, sad=0.2, nod=-8,
-               armL=("ik", lerp(140, 330, pt_), lerp(300, 110, pt_)), armR="relaxed", wind=0.1)
+               armL=("ik", lerp(140, 330, pt_), lerp(300, 110, pt_), "auto"), armR="relaxed", wind=0.1)
         return at_neck(G16, q, t, 540, 1050, 1.3)
     B = Shot(durB, bgB, midB, cam=cam_push(1.0, 1.04, 540, 880, durB), light=SKY_L, grade="night", bloom=0.8,
              fx=[Glow(lambda t: (560, 380), 420, (220, 236, 255), 0.3)])
@@ -375,7 +375,7 @@ def s3():
         beck = ease((t - (LG[0][1] + 1.4)) / 0.3)
         wag = math.sin(t * 9) * beck
         q = tp(LG, t, 331, turn=-0.28, gx=-0.7, gy=0.45, nod=8 + 4 * sniff, tilt=-4, brow=0.3 - 0.4 * sniff, furrow=0.7, smile=0.1 + 0.2 * beck,
-               armR=neck_ik(DV, 560, 1046, 0.98, lerp(380, 300 + 30 * wag, beck), lerp(1200, 900 - 20 * wag, beck), down=True), openR=beck > 0.5,
+               armR=neck_ik(DV, 560, 1046, 0.98, lerp(380, 300 + 30 * wag, beck), lerp(1200, 900 - 20 * wag, beck), down="auto"), openR=beck > 0.5,
                armL="relaxed", wind=0.1)
         if sniff > 0.1:
             q["blink"] = max(q["blink"], 0.6 * sniff)
@@ -621,7 +621,7 @@ def s5():
         part = math.sin(t * 2.5)
         hl = (640 + 14 * part, 640 + 10 * math.cos(t * 2.5)); hr = (690 - 14 * part, 760)
         gq = talk_pose(LB, t, 364, dict(turn=-0.35, gx=-0.8, gy=0.6, brow=0.5 + 0.3 * k, furrow=0.1, smile=0.2 + 0.5 * k, nod=8,
-                                         armR=neck_ik(G16, gx_, gyn, gs, *hl, down=True), armL=neck_ik(G16, gx_, gyn, gs, *hr), wind=0.05))
+                                         armR=neck_ik(G16, gx_, gyn, gs, *hl, down="auto"), armL=neck_ik(G16, gx_, gyn, gs, *hr, down="auto"), wind=0.05))
         o += at_neck(G16, P(**gq), t, gx_, gyn, gs)
         return o
     B = Shot(durB, bgB, midB, cam=cam_push(1.0, 1.05, 560, 820, durB), light=CLOSE_FIRE, grade="fire", bloom=0.7,
@@ -919,7 +919,7 @@ def s8():
         u = ease(t / 2.6)
         x = lerp(-20, 520, u); feet = 1330; s = mbg.yard_scale(feet)
         q = P(turn=0.25, gx=0.5, gy=0.4, nod=8, sad=0.3, brow=0.4, legs="walk" if t < 2.6 else "stand", phase=t * 6, moon=1.0, veil=1.0,
-              armL=("ik", 46, -40, "down"), armR="relaxed", wind=0.2, blink=blink_at(t, 391))
+              armL=("ik", 46, -40, "auto"), armR="relaxed", wind=0.2, blink=blink_at(t, 391))
         return x, feet, s, q
 
     def midA(t):

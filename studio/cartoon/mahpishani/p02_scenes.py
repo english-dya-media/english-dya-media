@@ -407,7 +407,7 @@ def s3():
 
     def midB(t):
         reach = 0.5 + 0.5 * math.sin(t * 2.2)
-        mq = P(turn=-0.2, gx=-0.4, gy=0.2, smile=0.6, legs="sit", armR=neck_ik(MOLLA_BAJI, mx_, myn, ms, bowl[0] + 10, bowl[1] + 14, down=True),
+        mq = P(turn=-0.2, gx=-0.4, gy=0.2, smile=0.6, legs="sit", armR=neck_ik(MOLLA_BAJI, mx_, myn, ms, bowl[0] + 10, bowl[1] + 14, down="auto"),
                armL=(12, 75), blink=blink_at(t, 41), wind=0.05)
         hand = (lerp(bowl[0] - 10, sx_ + 60, reach), lerp(bowl[1] - 18, syn + 120, reach))
         sq = P(turn=0.3, gx=0.5, gy=0.3, smile=0.7, legs="sit", armL=neck_ik(STEPSISTER, sx_, syn, ss, *hand), armR=(12, 75),
@@ -528,7 +528,7 @@ def body_pt(S, x, yn, s, bx, by):
 def spinner_q(S, x, yn, s, t, tuft_xy=(300, -220), pinch=(-130, 260), **kw):
     """a girl spinning with a drop spindle: her left hand raised out to the side with the cotton (armL), the right hand pinching the
     thread (armR)"""
-    q = dict(armL=("ik",) + tuple(tuft_xy) + ("down",), armR=("ik",) + tuple(pinch) + ("down",))
+    q = dict(armL=("ik",) + tuple(tuft_xy) + ("auto",), armR=("ik",) + tuple(pinch) + ("auto",))
     q.update(kw)
     tx, ty = body_pt(S, x, yn, s, *tuft_xy); px, py = body_pt(S, x, yn, s, *pinch)
     return q, (tx + 6 * s, ty - 46 * s), (px - 4 * s, py + 14 * s)
@@ -573,7 +573,7 @@ def s4():
                                      sad=0.3 + 0.6 * ease((t - brk) / 0.5), brow=0.4 + 0.4 * ease((t - brk) / 0.5), furrow=-0.2, wind=0.2)
         if cry > 0:       # she wipes her eyes with her sleeve
             (e1x, e1y), (e2x, e2y) = eye_xy(GP, x, yn, s, q)
-            q["armR"] = neck_ik(GP, x, yn, s, e1x - 6 * s + 8 * s * math.sin(t * 5), e1y + 34 * s, down=True)
+            q["armR"] = neck_ik(GP, x, yn, s, e1x - 6 * s + 8 * s * math.sin(t * 5), e1y + 34 * s, down="auto")
             q["nod"] = 10 * cry; q["blink"] = 1.0; q["gy"] = 0.8
         qq = talk_pose(LB, t, 63, q)
         if cry > 0:
@@ -611,8 +611,8 @@ def s4():
         wonder = ease((t - 1.2) / 0.5)
         ex, ey = head_xy(GP, gx_, gyn, gs_, 0, -170)
         q = P(turn=0.4, gx=0.8, gy=lerp(0.6, -0.5, down), sad=0.6 - 0.4 * wonder, brow=0.5 + 0.5 * wonder, furrow=-0.4, mouth_o=0.25 * wonder, legs="sit",
-              armL=neck_ik(GP, gx_, gyn, gs_, lerp(ex + 30 * gs_, gx_ + 120 * gs_, down), lerp(ey, gyn + 300 * gs_, down), down=True),
-              armR=neck_ik(GP, gx_, gyn, gs_, lerp(ex - 30 * gs_, gx_ - 60 * gs_, down), lerp(ey, gyn + 330 * gs_, down), down=True),
+              armL=neck_ik(GP, gx_, gyn, gs_, lerp(ex + 30 * gs_, gx_ + 120 * gs_, down), lerp(ey, gyn + 300 * gs_, down), down="auto"),
+              armR=neck_ik(GP, gx_, gyn, gs_, lerp(ex - 30 * gs_, gx_ - 60 * gs_, down), lerp(ey, gyn + 330 * gs_, down), down="auto"),
               blink=1.0 if t < 0.3 else blink_at(t, 64), wind=0.15)
         o += at_neck(GP, q, t, gx_, gyn, gs_)
         (e1x, e1y), (e2x, e2y) = eye_xy(GP, gx_, gyn, gs_, q)
@@ -663,7 +663,7 @@ def s4():
         look_cam = ease((t - (LE[0][1] - 0.2)) / 0.4)
         q = talk_pose(LE, t, 66, dict(turn=lerp(0.4, 0.15, look_cam), gx=lerp(0.8, 0.1, look_cam), gy=lerp(0.1, 0.0, look_cam) - 0.3 * joy * (1 - look_cam),
                                       smile=0.2 + 0.7 * joy, brow=0.4 + 0.5 * joy, sad=0.3 * (1 - joy), furrow=-0.4,
-                                      armL=neck_ik(GP, ex_, eyn, es, *hand, down=t > th + 0.3), armR=neck_ik(GP, ex_, eyn, es, ex_ - 40 * es, eyn + 330 * es, down=True),
+                                      armL=neck_ik(GP, ex_, eyn, es, *hand, down="auto"), armR=neck_ik(GP, ex_, eyn, es, ex_ - 40 * es, eyn + 330 * es, down="auto"),
                                       wind=0.2))
         o += at_neck(GP, P(**q), t, ex_, eyn, es)
         if not took:
@@ -732,7 +732,7 @@ def s5():
                      t, 905, 1346, mbg.yard_scale(1346))
         bx, by = x + 10 * s, yn + 320 * s
         q = P(turn=0.3, gx=0.7, gy=0.1, sad=0.2, legs="walk" if t < 2.4 else "stand", phase=t * 6.5, wind=0.2, blink=blink_at(t, 73),
-              armR=neck_ik(GP, x, yn, s, bx - 90 * s, by + 20 * s, down=True), armL=neck_ik(GP, x, yn, s, bx + 90 * s, by + 20 * s, down=True))
+              armR=neck_ik(GP, x, yn, s, bx - 90 * s, by + 20 * s, down="auto"), armL=neck_ik(GP, x, yn, s, bx + 90 * s, by + 20 * s, down="auto"))
         o += at_feet(GP, q, t, x, feet, s) + thread_basket(bx, by, 0.75 * s / 0.45 * 0.6, n=9)
         return o
     A = Shot(durA, yard("dusk"), midA, cam=camA, bg_par=1.0, light=DUSKY, grade="fire", bloom=0.6, fade_in=0.4,

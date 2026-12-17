@@ -31,7 +31,7 @@ def ik_feet(S, x, feet, s, X, Y, down=False, flip=False):
     """an "ik" arm target for the screen point (X, Y), for a person standing with the feet at (x, feet) at scale s"""
     yn = feet - FEET * S["bs"] * s
     bx = (X - x) / (s * S["bs"]) * (-1 if flip else 1); by = (Y - yn) / (s * S["bs"])
-    return ("ik", bx, by, "down") if down else ("ik", bx, by)
+    return ("ik", bx, by, down if down == "auto" else "down") if down else ("ik", bx, by)
 
 
 def head_top(S, yn, s, nod=0.0):
@@ -523,7 +523,7 @@ def s3():
         lick = pulse(t, 3.0, 3.6)
         rub = 14 * math.sin(t * 8)
         q = tpm(LB, t, 33, mo=0.45 * lick, turn=-0.25, gx=-0.6, gy=1.2, brow=-0.3 + 0.5 * lick, furrow=1.0, smile=0.5, nod=8,
-                armL=neck_ik(DIV, xB, ynB, sB, xB + 120 + rub, ynB + 330, down=True), armR=("ik", -300, 120), propR=("club", -10), wind=0.3)
+                armL=neck_ik(DIV, xB, ynB, sB, xB + 120 + rub, ynB + 330, down="auto"), armR=("ik", -300, 120), propR=("club", -10), wind=0.3)
         return at_neck(DIV, q, t, xB, ynB, sB)
     shots.append(Shot(d, forest("dusk", blur=8), midB, cam=cam_push(1.0, 1.05, 540, 820, d), light=CLOSE_F, grade="night", bloom=0.6))
 
@@ -620,7 +620,7 @@ def s3():
         jit = 4 * math.sin(t * 47) * strain
         open_ = ramp(t, tcr + 0.5, tcr + 0.9)
         X, Y = lerp(780, 770, lift) + jit, lerp(1320, 800, lift) + jit
-        armL = neck_ik(DIV, xF, ynF, sF, X, Y + 30, down=True)
+        armL = neck_ik(DIV, xF, ynF, sF, X, Y + 30, down="auto")
         q = tpm(LF, t, 38, mo=0.6 * (1 - lift) * ramp(t, 0.0, 0.3), turn=-0.15, gx=-0.3 + 1.1 * lift, gy=0.6 - 0.6 * lift,
                 brow=0.9 * (1 - lift) - 0.3 * strain, furrow=0.3 + 1.2 * strain + 0.6 * open_, nod=6, armL=armL, openL=open_ > 0.5,
                 armR=("ik", -300, 120), propR=("club", -10), wind=0.3, tilt=jit * 0.3)
@@ -724,7 +724,7 @@ def s4():
         hips = ramp(t, 5.4, 5.8)
         lean = cup
         if cup > 0.4:
-            armL = ik_feet(HASAN, HR[0], HR[1], HR[2], HR[0] + 44, ynH + 18, down=True); armR = ik_feet(HASAN, HR[0], HR[1], HR[2], HR[0] + 26, ynH + 30, down=True)
+            armL = ik_feet(HASAN, HR[0], HR[1], HR[2], HR[0] + 44, ynH + 18, down="auto"); armR = ik_feet(HASAN, HR[0], HR[1], HR[2], HR[0] + 26, ynH + 30, down="auto")
         else:
             armL = "hip" if hips > 0.5 else "relaxed"; armR = "hip" if hips > 0.5 else ("ik", -60, 300)
         hq = dict(gy=-0.8, brow=0.5, furrow=-0.3, smile=0.3 + 0.5 * ramp(t, 1.5, 2.0), armL=armL, armR=armR, openL=cup > 0.4, openR=cup > 0.4,
@@ -877,7 +877,7 @@ def s5():
                   openL=wide > 0.5, openR=wide > 0.5, nod=6)
         o = _club_lying(DR[0] - 230, DR[1] - 10, 0.68) + div_two(t, LCd, 52, **dq)
         rub = pulse(t, 5.1, 7.4, 0.2)
-        hq = dict(gy=-0.5, brow=0.7, smile=0.5 + 0.4 * ramp(t, 5.0, 5.4), armL=(ik_feet(HASAN, HR[0], HR[1], HR[2], HR[0] + 20 + 14 * math.sin(t * 9), ynH + 160, down=True)
+        hq = dict(gy=-0.5, brow=0.7, smile=0.5 + 0.4 * ramp(t, 5.0, 5.4), armL=(ik_feet(HASAN, HR[0], HR[1], HR[2], HR[0] + 20 + 14 * math.sin(t * 9), ynH + 160, down="auto")
                                                                             if rub > 0.5 else "relaxed"), armR=("ik", -60, 300))
         o += hasan_two(t, LCh, 53, **hq)
         return o

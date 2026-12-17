@@ -39,7 +39,7 @@
    "episode": 1,
    "date": null,
    "slot": null,
-   "media": "media-hasan-p01/media/hasan_part01.mp4",
+   "media": "media-hasan-p01b/media/hasan_part01.mp4",
    "cover_ms": 9300,
    "duration": 120.0,
    "cards": {
@@ -99,7 +99,7 @@
    "episode": 2,
    "date": null,
    "slot": null,
-   "media": "media-hasan-p02/media/hasan_part02.mp4",
+   "media": "media-hasan-p02b/media/hasan_part02.mp4",
    "cover_ms": 8300,
    "duration": 150.4,
    "cards": {
@@ -159,7 +159,7 @@
    "episode": 3,
    "date": null,
    "slot": null,
-   "media": "media-hasan-p03/media/hasan_part03.mp4",
+   "media": "media-hasan-p03b/media/hasan_part03.mp4",
    "cover_ms": 8300,
    "duration": 129.0,
    "cards": {

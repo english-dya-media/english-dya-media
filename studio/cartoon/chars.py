@@ -1679,14 +1679,51 @@ def ik_angles(sh, target, l1, l2, side, elbow_down=False):
     fa = math.atan2(side * (tx - ex), (ty - ey))
     return math.degrees(a1), math.degrees(a1 - fa)
 
-def arm(c, S, p, t, side, preset, bs):
+def natural_elbow(sh, target, side, l1=300, l2=270):
+    """where the elbow of a relaxed, natural arm is when the hand is at `target`: hanging out and down, never across the chest or over the
+    face, above the shoulder only for a hand held high. The two parts of the arm may look shorter than they are (an elbow pointing at the
+    viewer), so hands near the shoulder, the chest or the chin are fine and the elbow never snaps from one side to the other."""
+    sx, sy = side * sh[0], sh[1]; tx, ty = side * target[0], target[1]          # work on one side: + = outward
+    up = min(1.0, max(0.06, (ty + 260) / 260))                                  # a hand held high may lift the elbow
+
+    def cost(ex, ey):
+        u, f = math.hypot(ex - sx, ey - sy) / l1, math.hypot(tx - ex, ty - ey) / l2
+        return (sum((v - 1) ** 2 * (9.0 if v > 1 else 0.8) for v in (u, f)) + 2.2 * (max(0.0, sx - ex) / 100) ** 2
+                + 1.4 * up * (max(0.0, sy + 90 - ey) / 100) ** 2 + 0.03 * ((ex - sx - 70) ** 2 + (ey - sy - 270) ** 2) / 1e4)
+    best = min(((cost(x, y), x, y) for x in range(int(sx) - 120, int(sx) + 321, 40) for y in range(int(sy) - 300, int(sy) + 341, 40)))
+    st = 20.0
+    while st > 0.4:                                                             # refine: a few steps downhill
+        cand = min((cost(best[1] + dx * st, best[2] + dy * st), best[1] + dx * st, best[2] + dy * st) for dx in (-1, 0, 1) for dy in (-1, 0, 1))
+        if cand[0] < best[0] - 1e-9:
+            best = cand
+        else:
+            st /= 2
+    return side * best[1], best[2]
+
+def arm_joints(S, preset, side):
+    """an arm pose in the person's own units: (shoulder, elbow, hand, angle of the upper arm, bend of the forearm). Poses: a name from
+    ARM_PRESETS, a pair of angles, ("ik", x, y) (the hand at x, y; the elbow up and out), ("ik", x, y, "down") (the other elbow), ("ik", x, y,
+    "auto") (a natural elbow: use this one unless the pose needs something special), ("to", hand x, hand y, elbow x, elbow y)."""
     shw = (150 if S["kind"] == "woman" else 172) * S["build"]
     sh = (side * shw * 0.92, 60)
-    if isinstance(preset, tuple) and preset and preset[0] == "ik":      # ("ik", x, y) or ("ik", x, y, "down"): the other elbow solution
+    kind = preset[0] if isinstance(preset, tuple) and preset else None
+    if kind == "to" or (kind == "ik" and len(preset) > 3 and preset[3] == "auto"):
+        h = (preset[1], preset[2])
+        far = math.hypot(h[0] - sh[0], h[1] - sh[1]) / 567
+        if kind == "ik" and far > 1:                                            # out of reach: a straight arm towards it
+            h = (sh[0] + (h[0] - sh[0]) / far, sh[1] + (h[1] - sh[1]) / far)
+        e = (preset[3], preset[4]) if kind == "to" else natural_elbow(sh, h, side)
+        a1 = math.degrees(math.atan2(side * (e[0] - sh[0]), e[1] - sh[1]))
+        return sh, e, h, a1, a1 - math.degrees(math.atan2(side * (h[0] - e[0]), h[1] - e[1]))
+    if kind == "ik":
         a1, a2 = ik_angles(sh, (preset[1], preset[2]), 300, 270, side, len(preset) > 3 and preset[3] == "down")
     else:
         a1, a2 = ARM_PRESETS.get(preset, preset) if isinstance(preset, str) else preset
     e, h = arm_pts(sh, a1, a2, 300, 270, side)
+    return sh, e, h, a1, a2
+
+def arm(c, S, p, t, side, preset, bs):
+    sh, e, h, a1, a2 = arm_joints(S, preset, side)
     sleeve = S["col"] if S["garment"] != "dress" else S["col"]
     out = limb(c, sh, e, 46 * S["build"], 40 * S["build"], sleeve) + limb(c, e, h, 40 * S["build"], 32, sleeve)
     if S.get("bangles"):       # Mah Pishani: Molla Baji's gold bangles, three on each wrist above the cuff

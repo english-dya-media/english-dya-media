@@ -575,7 +575,7 @@ def s4():
     def midE(t):
         tilt = ease((t - (pour_t - 0.4)) / 0.5)
         oq = P(turn=0.35, gx=0.7, gy=0.4 * tilt, brow=0.4, smile=0.3, armL=("ik", lerp(300, 380, tilt), lerp(140, 80, tilt), "down"),
-               propL=("jug", lerp(0, 75, tilt)), armR=("ik", 120, 260, "down"), wind=0.5, blink=blink_at(t, 51), breathe=math.sin(t * 2))
+               propL=("jug", lerp(0, 75, tilt)), armR=("ik", 60, 270, "auto"), wind=0.5, blink=blink_at(t, 51), breathe=math.sin(t * 2))
         yq = tp(LE, t, 52, turn=-0.35, gx=-0.7, gy=0.2, smile=0.6, brow=0.7, armR="raise" if 0.2 < t < 1.6 else "relaxed", openR=True, armL="relaxed", wind=0.5)
         fill = ease((t - pour_t) / 1.0)
         o = ('<path d="M 640 1214 C 740 1236, 880 1262, 1120 1300" stroke="#2a1a12" stroke-width="46" fill="none"/>'
@@ -656,7 +656,7 @@ def s5():
         if t > give:
             back = ease((t - give) / 0.6)
             s_tgt = (lerp(meet[0] + 30, s_rest[0], back), lerp(meet[1], s_rest[1], back))
-        armR = feet_ik(SHIRIN, SXN, sy_, SSN, *s_tgt, down=True)
+        armR = feet_ik(SHIRIN, SXN, sy_, SSN, *s_tgt, down="auto")
         sq = tp(LB, t, 62, turn=-0.35, gx=-0.75, gy=0.25 if t < give else 0.0, smile=0.45, brow=0.55, furrow=-0.2, armR=armR,
                 propR="earrings" if t < give else None, armL="relaxed", wind=0.5)
         f_rest = hand_at(FARHAD, "relaxed", 1, FXN, fy_, FSN)
@@ -665,7 +665,7 @@ def s5():
         if t > give:
             up = ease((t - give) / 0.7)
             f_tgt = (lerp(meet[0] - 20, FXN + 60, up), lerp(meet[1] + 10, FYN + 260, up))
-        armL = feet_ik(FARHAD, FXN, fy_, FSN, *f_tgt, down=True)
+        armL = feet_ik(FARHAD, FXN, fy_, FSN, *f_tgt, down="auto")
         fq = P(turn=0.35, gx=0.75 if t < give else 0.4, gy=0.0 if t < give else 0.5, brow=0.7, furrow=-0.3, smile=0.0, sad=0.15, armL=armL,
                propL="earrings" if t >= give else None, armR="relaxed", wind=0.5, blink=blink_at(t, 63), breathe=math.sin(t * 2))
         return at_neck(FARHAD, fq, t, FXN, FYN, FSN) + at_neck(SHIRIN, sq, t, SXN, SYN, SSN)

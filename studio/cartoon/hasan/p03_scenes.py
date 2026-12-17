@@ -308,7 +308,7 @@ def hasan_glass(t, lines=(), seed=0, x=None, yn=None, s=None, glass_k=1.0, lift=
     sx_, sy_ = src or (x + 150, yn + 330)
     gx_, gy_ = lerp(sx_, GL[0], lift) + jit, lerp(sy_, GL[1], lift) + jit
     q = dict(turn=0.1, gx=0.4, gy=-0.6, brow=0.6, furrow=-0.3, smile=0.7,
-             armL=neck_ik(HASAN, x, yn, s, gx_ - 10, gy_ + 30, down=True), openL=True, armR="chest", wind=0.15)
+             armL=neck_ik(HASAN, x, yn, s, gx_ - 10, gy_ + 30, down="auto"), openL=True, armR="chest", wind=0.15)
     q.update(kw)
     o = at_neck(HASAN, tpm(lines, t, seed, mo, mw, **q), t, x + jit * 0.3, yn, s)
     o += life_glass(gx_, gy_, 1.0, t, glass_k, seed=1)
@@ -410,12 +410,12 @@ def s3():
         if comb_t > 0.5:
             armR = "relaxed"; propR = None
         elif raise_ > 0.02:
-            armR = ik_feet(CHEHEL_GIS, cx_, cy_, sC, cx_ - lerp(60, 150, raise_), lerp(cy_ - 520, cy_ - 720, raise_), down=True); propR = ("comb", lerp(90, 160, raise_))
+            armR = ik_feet(CHEHEL_GIS, cx_, cy_, sC, cx_ - lerp(60, 150, raise_), lerp(cy_ - 520, cy_ - 720, raise_), down="auto"); propR = ("comb", lerp(90, 160, raise_))
         else:
             armR = "chest"; propR = ("comb", 70)
         q = cg_pose(LBc, t, 22, turn=lerp(0.45, -0.4, turn), gx=lerp(0.9, -1.0, turn), gy=lerp(0.4, 0.0, turn), sad=0.6 * comb_t + 0.2,
                     brow=0.3 + 0.8 * turn * (1 - ramp(t, tst + 1.4, tst + 2.4)), furrow=-0.3 * turn, armR=armR, propR=propR,
-                    armL=("chest" if turn > 0.5 else ik_feet(CHEHEL_GIS, cx_, cy_, sC, cx_ + 46, lerp(cy_ - 470, cy_ - 370, stroke_), down=True)),
+                    armL=("chest" if turn > 0.5 else ik_feet(CHEHEL_GIS, cx_, cy_, sC, cx_ + 46, lerp(cy_ - 470, cy_ - 370, stroke_), down="auto")),
                     propL=("comb", 70) if comb_t > 0.5 else None)
         if comb_t > 0.5:
             q["blink"] = max(q["blink"], 0.35)
@@ -429,7 +429,7 @@ def s3():
         sH = tr_scale(fy)
         hq = hasan_pose(LBh, t, 23, legs="walk" if tst < t < tst + 1.0 else "stand", phase=t * 5, turn=0.35, gx=0.8, gy=0.1, tilt=lerp(14, 0, step) * peek,
                         brow=0.6, smile=0.4 + 0.3 * ramp(t, tst + 1.0, tst + 1.6),
-                        armL=("ik", 330, 150) if t > tst + 0.6 else "relaxed", armR=("ik", -330, 150) if t > tst + 0.6 else "relaxed",
+                        armL=("ik", 300, 200, "auto") if t > tst + 0.6 else "relaxed", armR=("ik", -300, 200, "auto") if t > tst + 0.6 else "relaxed",
                         openL=t > tst + 0.6, openR=t > tst + 0.6)
         hb = at_feet(HASAN, hq, t, fx, fy, sH)
         if step < 0.35:
@@ -452,7 +452,7 @@ def s3():
         proud = pulse(t, 0.6, t_sad - 0.2, 0.3)
         sad = ramp(t, t_sad - 0.2, t_sad + 0.6)
         q = cg_pose(LC, t, 24, turn=-0.15, gx=-0.4 + 0.3 * sad, gy=0.1 + 0.5 * sad, brow=0.3 + 0.3 * sad, furrow=-0.2, sad=0.7 * sad, smile=0.2 * proud,
-                    nod=-6 * proud + 6 * sad, armR=neck_ik(CHEHEL_GIS, xC, ynC, sC, lerp(xC - 160, xC - 70, lower), lerp(ynC - 120, ynC + 250, lower), down=True),
+                    nod=-6 * proud + 6 * sad, armR=neck_ik(CHEHEL_GIS, xC, ynC, sC, lerp(xC - 160, xC - 70, lower), lerp(ynC - 120, ynC + 250, lower), down="auto"),
                     propR=("comb", lerp(150, 80, lower)), armL=("chest" if proud > 0.5 else ("ik", 60, 430)))
         return at_neck(CHEHEL_GIS, q, t, xC, ynC, sC)
     shots.append(Shot(d, tower("day", blur=8), midC, cam=cam_push(1.0, 1.04, 540, 820, d), light=DAY_CLOSE, grade="warm", bloom=0.5))
@@ -466,8 +466,8 @@ def s3():
         count = pulse(t, 1.8, 3.5, 0.2)
         tap = abs(math.sin((t - 1.8) * 9.0)) * count
         q = hasan_pose(LD, t, 25, turn=0.2, gx=0.8 - 0.6 * count, gy=-0.6 - 0.8 * count, brow=0.7, furrow=-0.3, smile=0.4,
-                       armR=neck_ik(HASAN, xD, ynD, sD, xD - 150, ynD + 70, down=True) if count > 0.05 else "relaxed", openR=count > 0.05,
-                       armL=neck_ik(HASAN, xD, ynD, sD, xD - 40 + 16 * tap, ynD + 130 - 40 * tap, down=True) if count > 0.05 else "relaxed")
+                       armR=neck_ik(HASAN, xD, ynD, sD, xD - 150, ynD + 70, down="auto") if count > 0.05 else "relaxed", openR=count > 0.05,
+                       armL=neck_ik(HASAN, xD, ynD, sD, xD - 40 + 16 * tap, ynD + 130 - 40 * tap, down="auto") if count > 0.05 else "relaxed")
         return at_neck(HASAN, q, t, xD, ynD, sD)
     shots.append(Shot(d, tower("day", blur=8), midD, cam=cam_push(1.0, 1.04, 540, 820, d), light=DAY_CLOSE, grade="warm", bloom=0.5))
 
@@ -524,7 +524,7 @@ def s3():
     def midG(t):
         up = ramp(t, 0.6, 1.0)
         q = hasan_pose(LG, t, 29, turn=0.2, gx=0.7, gy=0.0, brow=0.8, furrow=-0.4, smile=0.1,
-                       armL=("ik", lerp(60, 300, up), lerp(430, 230, up), "down"), armR=("ik", lerp(-60, -300, up), lerp(430, 230, up), "down"),
+                       armL=("ik", lerp(60, 300, up), lerp(430, 230, up), "auto"), armR=("ik", lerp(-60, -300, up), lerp(430, 230, up), "auto"),
                        openL=up > 0.5, openR=up > 0.5)
         return at_neck(HASAN, q, t, xG, ynG, sG)
     shots.append(Shot(d, tower("day", blur=8), midG, cam=cam_push(1.0, 1.04, 540, 820, d), light=DAY_CLOSE, grade="warm", bloom=0.5))
@@ -550,7 +550,7 @@ def s3():
         idea = ramp(t, tg, tg + 0.3)
         point = pulse(t, tg + 1.2, tg + 3.0, 0.25)
         q = hasan_pose(LI, t, 31, turn=0.2, gx=0.6 - 0.9 * (1 - idea), gy=-0.6 + 0.6 * idea, brow=0.3 + 0.5 * idea, furrow=0.6 * (1 - idea), smile=0.8 * idea,
-                       armL=(neck_ik(HASAN, xI, ynI, sI, xI + 30, ynI - 60, down=True) if idea < 0.5 else ("point" if point > 0.5 else "relaxed")),
+                       armL=(neck_ik(HASAN, xI, ynI, sI, xI + 30, ynI - 60, down="auto") if idea < 0.5 else ("point" if point > 0.5 else "relaxed")),
                        armR="relaxed", shine=max(0.0, 1 - abs(t - tg - 0.05) / 0.35))
         if idea > 0.5 and t > d - 0.8:
             q["blink"] = max(q["blink"], 0.55)
@@ -728,8 +728,8 @@ def s5():
         x = lerp(-120, HS[0], run)
         spit = pulse(t, trun + 2.7, trun + 3.5, 0.15)
         q = P(legs="walk" if 0.01 < run < 1 else "stand", phase=t * 9, turn=0.4, gx=0.8, gy=0.1 - 0.4 * spit, brow=0.5, furrow=-0.2, smile=0.5,
-              armR=("ik", -60, -60) if spit < 0.5 else ("ik", 40, 300, "down"), propR=("shovel", 160) if spit < 0.5 else None,
-              armL="relaxed" if spit < 0.5 else ("ik", -40, 300, "down"), wind=0.3, blink=blink_at(t, 51), nod=8 * spit)
+              armR=("ik", -60, -60, "auto") if spit < 0.5 else ("ik", 20, 320, "auto"), propR=("shovel", 160) if spit < 0.5 else None,
+              armL="relaxed" if spit < 0.5 else ("ik", -20, 300, "auto"), wind=0.3, blink=blink_at(t, 51), nod=8 * spit)
         if run > 0:
             o += at_feet(HASAN, q, t, x, HS[1], HS[2])
         if spit > 0.5:                                                       # the shovel leaning on a root meanwhile
@@ -805,7 +805,7 @@ def s5():
             bx, by = lerp(HD[0], HS[0] + 70, lift_), lerp(HD[1] + 20, HS[1] - 250, lift_)
             yn = HS[1] - FEET * HASAN["bs"] * HS[2]
             q = dict(turn=0.3, gx=0.5, gy=0.3 - 0.6 * lift_, brow=0.9, furrow=-0.4, smile=0.7 * lift_,
-                     armL=ik_feet(HASAN, HS[0], HS[1], HS[2], bx + 60, by - 30, down=True), armR=ik_feet(HASAN, HS[0], HS[1], HS[2], bx - 60, by - 30, down=True))
+                     armL=ik_feet(HASAN, HS[0], HS[1], HS[2], bx + 60, by - 30, down="auto"), armR=ik_feet(HASAN, HS[0], HS[1], HS[2], bx - 60, by - 30, down="auto"))
             o += shovel_between((HS[0] - 140, HS[1] - 10), (HS[0] - 40, HS[1] + 4), 1.0)
             o += at_feet(HASAN, tp(LC, t, 53, **q), t, HS[0], HS[1], HS[2])
             o += life_box(bx, by, 0.55, 0.0, t, k=0.4 * lift_, dirt=1.0)
@@ -827,7 +827,7 @@ def s5():
         if t < tlg:
             gasp = ramp(t, tli + 0.2, tli + 0.5)
             q = dict(turn=0.1, gx=0.2, gy=1.2 - 0.6 * gasp, brow=0.4 + 0.8 * gasp, furrow=-0.5 * gasp, smile=0.2 * (1 - gasp),
-                     armL=neck_ik(HASAN, x0, yn0, s0, BX[0] + 100, BX[1] - 40, down=True), armR=neck_ik(HASAN, x0, yn0, s0, BX[0] - 100, BX[1] - 40, down=True),
+                     armL=neck_ik(HASAN, x0, yn0, s0, BX[0] + 100, BX[1] - 40, down="auto"), armR=neck_ik(HASAN, x0, yn0, s0, BX[0] - 100, BX[1] - 40, down="auto"),
                      wind=0.15, nod=-6 * gasp)
             o = at_neck(HASAN, tpm((), t, 54, 0.45 * gasp, 0.8, **q), t, x0, yn0, s0)
             o += life_box(BX[0], BX[1], 1.0, lid, t, k=0.3 + 0.7 * k, dirt=1.0)
