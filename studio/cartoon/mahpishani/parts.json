@@ -44,7 +44,7 @@
    "episode": 1,
    "date": null,
    "slot": null,
-   "media": "media-mahpishani-p01/media/mahpishani_part01.mp4",
+   "media": "media-mahpishani-p01b/media/mahpishani_part01.mp4",
    "cover_ms": 9300,
    "duration": 149.4,
    "cards": {
@@ -104,7 +104,7 @@
    "episode": 2,
    "date": null,
    "slot": null,
-   "media": "media-mahpishani-p02/media/mahpishani_part02.mp4",
+   "media": "media-mahpishani-p02b/media/mahpishani_part02.mp4",
    "cover_ms": 8700,
    "duration": 134.4,
    "cards": {
@@ -164,7 +164,7 @@
    "episode": 3,
    "date": null,
    "slot": null,
-   "media": "media-mahpishani-p03/media/mahpishani_part03.mp4",
+   "media": "media-mahpishani-p03b/media/mahpishani_part03.mp4",
    "cover_ms": 8800,
    "duration": 137.6,
    "cards": {
@@ -224,7 +224,7 @@
    "episode": 4,
    "date": null,
    "slot": null,
-   "media": "media-mahpishani-p04/media/mahpishani_part04.mp4",
+   "media": "media-mahpishani-p04b/media/mahpishani_part04.mp4",
    "cover_ms": 8100,
    "duration": 146.4,
    "cards": {
@@ -284,7 +284,7 @@
    "episode": 5,
    "date": null,
    "slot": null,
-   "media": "media-mahpishani-p05/media/mahpishani_part05.mp4",
+   "media": "media-mahpishani-p05b/media/mahpishani_part05.mp4",
    "cover_ms": 5900,
    "duration": 145.4,
    "cards": {

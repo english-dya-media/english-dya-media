@@ -817,7 +817,7 @@ def s7():
     def midB(t):
         jar = (mx2 - 210, myn2 + 300)
         mq = tp(LBm, t, 92, turn=-0.35, gx=-0.8, gy=0.45, smile=0.8, brow=0.4, tilt=-4,
-                armR=neck_ik(MOLLA_BAJI, mx2, myn2, ms2, jar[0] - 10, jar[1] + 10, down="auto"),
+                armR=("to",) + neck_ik(MOLLA_BAJI, mx2, myn2, ms2, jar[0] - 10, jar[1] + 10)[1:3] + (-165, 335),     # the elbow at her side, clear of his face
                 armL=neck_ik(MOLLA_BAJI, mx2, myn2, ms2, jar[0] + 48, jar[1] + 20, down="auto"), wind=0.1)
         lookdown = ease((t - 3.0) / 0.4)
         fq = tp(LBf, t, 93, turn=0.3, gx=0.7 - 0.6 * lookdown, gy=-0.4 + 1.0 * lookdown, sad=0.7, brow=0.3, legs="sit",
