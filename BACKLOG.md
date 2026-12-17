@@ -1,12 +1,11 @@
 # Backlog of Shorts
 
-Made so far: see `episodes.json` (01 Effective stress, 02 Consolidation). Take the first number that is not there.
+Made so far: see `episodes.json` (01 Effective stress, 02 Consolidation, 03 Liquefaction). Take the first number that is not there.
 Each row gives the hook, the idea, an example to **recompute in code** and a picture to build it around. The figures
 in the examples were worked by hand on 17 Dec 2026; `node episode.js info` must reproduce them before use.
 
 | # | topic | hook | idea and worked example | picture |
 |---|---|---|---|---|
-| 03 | Liquefaction | Why can solid ground turn to liquid in an earthquake? | Loose saturated sand wants to pack tighter when shaken, but the water cannot escape in seconds, so pore pressure rises. When the excess pore pressure equals the starting effective stress, the grains lose contact and the strength is gone. Example: 5 m deep, water table at the surface, γsat = 19 kN/m³ → σ = 95, u = 49, σ′ = 46 kPa; shaking adds 46 kPa of pore pressure → σ′ = 0. | The grain view of Short 01: contact chains fade as the pressure ratio climbs to 1; a building tilts and sinks. |
 | 04 | Factor of safety of a slope | How close is this slope to sliding? | FoS = resisting ÷ driving. Dry infinite slope with c′ = 0: FoS = tan φ′ / tan β. φ′ = 32°: β = 25° → 1.34; 30° → 1.08; 32° → 1.00. Engineers usually ask for 1.3 to 1.5. | A block on a tilting plane next to a slope with a slip surface, and a FoS gauge. |
 | 05 | Rain and slopes | Why do slopes fail after rain, not in the dry season? | Infinite slope with seepage parallel to the surface and the water table at the surface: FoS = (γ′/γsat)·tan φ′/tan β. Same slope (β = 25°, φ′ = 32°, γsat = 20, γw = 9.81): 1.34 dry → 0.68 wet. Drainage is the cheapest slope repair. | Rain, a rising water table in the slope, the FoS gauge dropping through 1, drains bringing it back. |
 | 06 | Inclinometer | How do we see a landslide moving 20 m underground? | A grooved casing is grouted in a borehole; a probe measures tilt θ every 0.5 m; each step adds L·sin θ; summing from the stable bottom gives the profile. Example: tilts of 0.2°, 0.6°, 1.0° over 0.5 m → 1.7 + 5.2 + 8.7 = 15.7 mm. The kink marks the slip surface. No product or device names. | Borehole and casing bending at the slip surface, the probe travelling up, the displacement profile growing beside it. |

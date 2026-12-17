@@ -1,0 +1,13 @@
+Why can solid ground turn to liquid in an earthquake?
+
+Loose sand below the water table carries load through the contacts between its grains. Shaking makes the grains try to pack tighter, but the water in the pores cannot escape in a few seconds, so the pore pressure rises instead. When the water carries the whole load, the grains lose contact. That is liquefaction.
+
+The example in the video: a point 5 m below ground, water table at the surface, γsat = 19 kN/m³.
+• Total stress: σ = 19 × 5 = 95 kPa
+• Pore pressure: u = 9.81 × 5 = 49 kPa
+• Effective stress: σ′ = 95 − 49 = 46 kPa
+• Shaking adds 46 kPa of excess pore pressure: u = 95 kPa, σ′ = 0
+
+Strength follows effective stress (τf = σ′·tan φ′ with c′ = 0), so no effective stress means no strength. The sand flows like a liquid, and buildings sink and tilt.
+
+#Liquefaction #SoilMechanics #GeotechnicalEngineering #EarthquakeEngineering
