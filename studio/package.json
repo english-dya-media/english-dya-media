@@ -1,0 +1,6 @@
+{
+  "name": "geoworks-studio",
+  "private": true,
+  "description": "Schematic geotechnical Shorts for GeoWorks: drawn in code, narrated, rendered to MP4",
+  "dependencies": { "@napi-rs/canvas": "^0.1.60" }
+}

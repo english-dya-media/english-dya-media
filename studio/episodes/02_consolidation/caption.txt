@@ -1,0 +1,11 @@
+Why does clay keep settling for years?
+
+Picture the clay as a spring in a cylinder of water. Put a load on top and, at first, the water carries all of it: that is excess pore pressure. The water can only leak out slowly, and as it drains, the spring (the soil grains) takes over the load. That slow squeeze is consolidation.
+
+The example in the video: a clay layer 4 m thick with cv = 2 m²/year, loaded by 100 kPa of new fill.
+• Sand above and below (drainage path d = 2 m): 90% of the settlement takes about 1.7 years
+• Rock below (d = 4 m): about 6.8 years, four times longer
+
+The time follows t = Tv·d²/cv, with Tv = 0.848 for 90% consolidation, so it grows with the square of the drainage path. That is why engineers add vertical drains to soft clay.
+
+#Consolidation #SoilMechanics #GeotechnicalEngineering #Clay

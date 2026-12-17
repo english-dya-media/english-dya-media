@@ -1,0 +1,12 @@
+Why does soil get weaker when the water table rises?
+
+Soil carries load in two ways: through the contacts between its grains (effective stress) and through the water in its pores (pore pressure). Terzaghi's principle ties them together: σ′ = σ − u.
+
+The example in the video: point A sits 5 m below ground and the water table rises from that level to the surface.
+• Total stress goes up a little: 90 → 100 kPa
+• Pore pressure jumps: 0 → 49 kPa
+• Effective stress falls: 90 → 51 kPa, a 43% drop
+
+Strength follows effective stress, so with φ′ = 30° and c′ = 0 the shear strength falls from 52 to 29 kPa. The soil hasn't changed, but it is 43% weaker. That is why slopes fail after heavy rain.
+
+#EffectiveStress #SoilMechanics #GeotechnicalEngineering #SlopeStability
