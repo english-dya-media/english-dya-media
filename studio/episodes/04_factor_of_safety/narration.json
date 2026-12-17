@@ -1,0 +1,42 @@
+{
+ "title": "Factor of safety of a slope",
+ "voice": "af_heart",
+ "speed": 1.0,
+ "lines": {
+  "L0": "How close is this slope to sliding?",
+  "L1": "Picture a block of soil resting on a slope.",
+  "L2": "Its weight pulls it downhill. That's the driving force.",
+  "L3": "Friction holds it back, up to a limit. That's the resisting force.",
+  "L4": "The factor of safety is resisting divided by driving.",
+  "L5": "For dry sand, that's the tangent of the friction angle over the tangent of the slope angle.",
+  "L6": "Take a friction angle of thirty-two degrees.",
+  "L7": "On a twenty-five degree slope, the factor of safety is one point three four.",
+  "L8": "At thirty degrees, it drops to one point zero eight.",
+  "L9": "At thirty-two degrees it reaches one, and the slope slides.",
+  "L10": "That's why engineers usually ask for one point three to one point five."
+ },
+ "timeline": [
+  ["cue", "L0", {"at": 0.2}],
+  ["seg", 3.8, {"until": ["L0", "end", 0.8], "min": 2.8}], ["seg", 4.3],
+  ["cue", "L1", {"offset": 0.05}],
+  ["seg", 5.0], ["seg", 6.9, {"until": ["L1", "end", 0.25], "min": 0.3}], ["seg", 7.25],
+  ["cue", "L2", {"offset": 0.05}],
+  ["seg", 8.55], ["seg", 8.6, {"until": ["L2", "phrase", -1, -0.1], "min": 0.05}], ["seg", 9.2], ["seg", 10.7, {"until": ["L2", "end", 0.25], "min": 0.2}], ["seg", 11.05],
+  ["cue", "L3", {"offset": 0.05}],
+  ["seg", 12.45], ["seg", 12.5, {"until": ["L3", "phrase", -1, -0.1], "min": 0.05}], ["seg", 13.1], ["seg", 14.9, {"until": ["L3", "end", 0.25], "min": 0.2}], ["seg", 15.25],
+  ["cue", "L4", {"offset": 0.05}],
+  ["seg", 16.0], ["seg", 18.6, {"until": ["L4", "end", 0.35], "min": 0.5}], ["seg", 18.95],
+  ["cue", "L5", {"offset": 0.05}],
+  ["seg", 19.9], ["seg", 23.7, {"until": ["L5", "end", 0.1], "min": 3.0}], ["seg", 24.0, {"until": ["L5", "end", 0.4], "min": 0.1}], ["seg", 24.8],
+  ["cue", "L6", {"offset": 0.0}],
+  ["seg", 26.3], ["seg", 27.3, {"until": ["L6", "end", 0.3], "min": 0.2}], ["seg", 27.65],
+  ["cue", "L7", {"offset": 0.05}],
+  ["seg", 28.45], ["seg", 28.5, {"until": ["L7", "phrase", -1, -0.15], "min": 0.05}], ["seg", 30.0], ["seg", 32.3, {"until": ["L7", "end", 0.4], "min": 0.3}], ["seg", 32.65],
+  ["cue", "L8", {"offset": 0.05}],
+  ["seg", 33.0], ["seg", 34.8, {"until": ["L8", "end", -0.5], "min": 1.2}], ["seg", 36.3, {"until": ["L8", "end", 0.4], "min": 0.3}], ["seg", 36.65],
+  ["cue", "L9", {"offset": 0.05}],
+  ["seg", 37.0], ["seg", 38.2, {"until": ["L9", "phrase", -1, -0.35], "min": 0.9}], ["seg", 38.4, {"until": ["L9", "phrase", -1, -0.05], "min": 0.1}], ["seg", 40.4], ["seg", 40.7, {"until": ["L9", "end", 0.5], "min": 0.2}], ["seg", 41.05],
+  ["cue", "L10", {"offset": 0.05}],
+  ["seg", 41.65], ["seg", 41.7, {"until": ["L10", "start", 1.2], "min": 0.05}], ["seg", 42.6], ["seg", 45.0, {"until": ["L10", "end", 1.3], "min": 1.0}]
+ ]
+}
