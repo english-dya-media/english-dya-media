@@ -63,8 +63,9 @@ shows a magnified grain view. How an episode works:
 
 ## Daily run
 
-Work in `studio/`. Do the steps in order; fix problems before moving on. If a step cannot be fixed, stop and
-schedule nothing.
+Do the steps in order; fix problems before moving on. If a step cannot be fixed, stop and schedule nothing.
+Run the Python tools and scripts from `studio/` (`python3 lib/voice.py episodes/NN_slug`), and `node episode.js …`
+from inside the episode's own folder.
 
 1. **Setup**: `bash setup.sh` (drawing library, voice and recognition models, about 0.5 GB, a few minutes).
 2. **Buffer check**: `getScheduledPosts` for brand `8620116`, from now to 10 days ahead. Count the LinkedIn posts
@@ -89,7 +90,12 @@ schedule nothing.
 11. **Schedule** with `createScheduledPost`: brand `8620116`, providers `[{"network":"linkedin"}]`,
     `autoPublish` true, `media` = that URL, `text` = `caption.txt`, `linkedinData` `{"previewIncluded": true,
     "type": "post"}`, date = **11:00 Europe/Rome on the first day that has no GeoWorks post yet**, tomorrow at the
-    earliest (never today, never two posts on one day). The result must show status `PENDING` and a media URL on
+    earliest (never today, never two posts on one day). The `info` argument looks like this:
+    `{"autoPublish": true, "descendants": [], "draft": false, "firstCommentText": "", "hasNotReadNotes": false,
+    "media": ["<URL>"], "mediaAltText": [], "providers": [{"network": "linkedin"}], "publicationDate":
+    {"dateTime": "2026-12-19T11:00:00", "timezone": "Europe/Rome"}, "shortener": false, "text": "<caption>",
+    "linkedinData": {"previewIncluded": true, "type": "post"}}`, with `date` = the same moment with its offset
+    (`2026-12-19T11:00:00+01:00`; +02:00 in summer time). The result must show status `PENDING` and a media URL on
     `static.metricool.com`.
 12. **Record**: add the episode to `episodes.json` (number, slug, title, post id, date, seconds, status
     `scheduled`); set earlier entries whose date has passed to `published`. Commit the episode folder (never
