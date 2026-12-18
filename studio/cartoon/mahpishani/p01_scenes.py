@@ -228,6 +228,13 @@ def well_glow(k_fn, cx=540, cy=962):
 
 
 # ================================================================ S1 the hook (0-7): a girl climbs out of a well, the moon on her forehead
+def in_well(svg):
+    """someone standing in the well: below its rim only what is inside the walls can be seen (no elbows beside the well)"""
+    cx, rim, hw = mbg.WELL
+    return (f'<defs><clipPath id="in_well"><rect x="0" y="-400" width="{W}" height="{rim + 396}"/><rect x="{cx - hw + 12}" y="{rim - 10}" width="{2 * hw - 24}" '
+            f'height="1400"/></clipPath></defs><g clip-path="url(#in_well)">{svg}</g>')
+
+
 def s1():
     bg = mp("well_night", lambda: mbg.well("night"))
     fg = mp("well_front_night", lambda: mbg.well_front("night"))
@@ -268,7 +275,7 @@ def s1():
 
     def midB(t):
         yn, q = poseB(t)
-        return at_neck(S, P(**q), t, cx, yn, sB)
+        return in_well(at_neck(S, P(**q), t, cx, yn, sB))
 
     def moonpos(t):
         yn, q = poseB(t)
