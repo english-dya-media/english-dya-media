@@ -667,7 +667,7 @@ def s5():
         hx, hy = lerp(CHEST_R[0], MOUTH_R[0], up), lerp(CHEST_R[1], MOUTH_R[1], up)
         return farhad_close(t, LD, 65, x=600, y=920, turn=-0.3, gx=-0.7, gy=-0.05 + 0.25 * up, brow=0.6, furrow=-0.3,
                             smile=0.45 * ease((t - 1.2) / 0.5), blink=0.9 if (0.35 < t < 0.95) else 0.0,
-                            armR=("ik", hx, hy), propR=("milk_bowl", 28 * up), armL="relaxed", wind=0.5)
+                            armR=("ik", hx, hy, "auto"), propR=("milk_bowl", 28 * up), armL="relaxed", wind=0.5)
     D = Shot(AU.SLIP - AU.SIP, lb, midD, cam=cam_push(1.0, 1.05, 560, 860, AU.SLIP - AU.SIP), light=DAYB, sun=SUN_B, bloom=0.6)
 
     # E: dusk: Shirin rides down along the ledge; the horse slips; she cries out; Farhad drops his pick and runs to her
@@ -739,7 +739,7 @@ def s6():
     # C: the courtier close, leaning in, slyly: "There is a way, my king… send him false news."
     LC = L(AU.FALSE, "p7s6c")
     C = Shot(AU.END_CARD - AU.FALSE, hnb, lambda t: at_neck(COURTIER, tp(LC, t, 84, turn=0.3, gx=0.75, gy=-0.1, smile=0.5, furrow=0.8, brow=-0.3,
-                                                                            tilt=4, armL="relaxed", armR=("ik", 30, 20), openR=True, wind=0.0),
+                                                                            tilt=4, armL="relaxed", armR=("ik", 30, 20, "auto"), openR=True, wind=0.0),
                                                                        t, 560, 980, 1.0),
              cam=cam_push(1.0, 1.06, 540, 860, AU.END_CARD - AU.FALSE), light=HALLN, grade="night", bloom=0.6, fade_out=0.3)
 

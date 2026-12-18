@@ -10,7 +10,7 @@ import math, random
 import numpy as np
 from PIL import Image, ImageFilter, ImageDraw
 from film import Shot, W, H, ease, lerp, talk_pose, blink_at, cam_push, Motes, Embers, svg_render
-from chars import pose, Ctx, FEET, OUT, fmt
+from chars import pose, Ctx, FEET, OUT, fmt, arm_joints
 from stage import at_neck, at_feet, Glow, lw_for, back_heads
 import bgs, mbg
 from cast import *
@@ -314,8 +314,8 @@ def mother_girl_yard(t, fix=1.0, mlines=(), glines=(), mkw=None, gkw=None):
                                                   wind=0.2), **(gkw or {})))
     hand_r = (lerp(MX_ - 140, ghx - 6, fix), lerp(myn + 240, ghy + 6, fix))
     hand_l = (lerp(MX_ + 40, ghx + 40, fix), lerp(myn + 260, ghy + 10, fix))
-    mq = talk_pose(list(mlines), t, 32, dict(dict(turn=-0.35, gx=-0.8, gy=0.6, smile=0.6, armR=neck_ik(MOTHER, MX_, myn, MS_, *hand_r, down=True),
-                                                  armL=neck_ik(MOTHER, MX_, myn, MS_, *hand_l, down=True), wind=0.2), **(mkw or {})))
+    mq = talk_pose(list(mlines), t, 32, dict(dict(turn=-0.35, gx=-0.8, gy=0.6, smile=0.6, armR=neck_ik(MOTHER, MX_, myn, MS_, *hand_r, down="auto"),
+                                                  armL=neck_ik(MOTHER, MX_, myn, MS_, *hand_l, down="auto"), wind=0.2), **(mkw or {})))
     return at_neck(MOTHER, P(**mq), t, MX_, myn, MS_) + at_neck(GIRL, P(**gq), t, GX_, gyn, GS_)
 
 
@@ -353,7 +353,7 @@ def s3():
         fix = 1 - ease((t - 2.4) / 0.5)
         ghx, ghy = head_xy(GIRL, gx_, gyn, gs, 0, -186)
         hand = (lerp(gx_ + 150, ghx + 88, fix), lerp(myn + 330, ghy + 4, fix))
-        mq = tp(LBm, t, 33, turn=-0.32, gx=-0.7, gy=0.55, smile=0.65, brow=0.2, armR=neck_ik(MOTHER, mx_, myn, ms, *hand, down=True),
+        mq = tp(LBm, t, 33, turn=-0.32, gx=-0.7, gy=0.55, smile=0.65, brow=0.2, armR=neck_ik(MOTHER, mx_, myn, ms, *hand, down="auto"),
                 armL="relaxed", wind=0.2)
         look_up = ease((t - 2.6) / 0.4)
         gq = tp(LBg, t, 34, turn=0.3, gx=0.6, gy=-0.3 - 0.4 * look_up, smile=0.55, brow=0.3 + 0.4 * look_up, armR="hold_bread",
@@ -472,14 +472,24 @@ def s4():
     tyn = seat_neck(MOLLA_BAJI, tseat, ts_); gyn = seat_neck(GIRL, gseat, ts_)
     bowl = (528, tyn + 205)
 
+    def girl_arm(X, Y, take, has):
+        """the girl's arm beside the bowl and the screen point of her hand: in her lap, reaching for (X, Y) (take 0..1), then (has) holding the
+        two sweets at her chest; her elbow stays at her side, so the arm neither crosses her chest nor hides the bowl"""
+        k = ts_ * GIRL["bs"]
+        rest = arm_joints(GIRL, "hold_bread" if has > 0.5 else (12, 75), 1)
+        reach = arm_joints(GIRL, ("ik", (X - gx_) / k, (Y - gyn) / k, "auto"), 1)
+        (ex, ey), (ax, ay) = (tuple(lerp(a, b, take) for a, b in zip(u, v)) for u, v in zip(rest[1:3], reach[1:3]))
+        d = math.hypot(ax - ex, ay - ey) or 1.0
+        return ("to", ax, ay, ex, ey), gx_ + k * (ax + 26 * (ax - ex) / d), gyn + k * (ay + 26 * (ay - ey) / d)
+
     def two(t, tlines=(), glines=(), offer=1.0, take=0.0, has=0.0, lean=0.0, tkw=None, gkw=None):
         bx, by = lerp(tx_ - 150, bowl[0], offer), lerp(tyn + 300, bowl[1], offer)
         tq = talk_pose(list(tlines), t, 62, dict(dict(turn=-0.3, gx=-0.75, gy=0.45, smile=0.8, legs="sit", tilt=-5 * lean, nod=4 * lean,
-                                                       armR=neck_ik(MOLLA_BAJI, tx_, tyn, ts_, bx, by + 18, down=True), armL=(12, 75), wind=0.0),
+                                                       armR=neck_ik(MOLLA_BAJI, tx_, tyn, ts_, bx, by + 18, down="auto"), armL=(12, 75), wind=0.0),
                                                   **(tkw or {})))
-        hx, hy = (lerp(gx_ + 110, bx - 16, take), lerp(gyn + 190, by - 30, take)) if has < 0.5 else (gx_ + 70, gyn + 170)
+        arm, hx, hy = girl_arm(bx - 16, by - 30, take, has)
         gq = talk_pose(list(glines), t, 63, dict(dict(turn=0.35, gx=0.75, gy=-0.25, smile=0.6, legs="sit",
-                                                       armL=neck_ik(GIRL, gx_, gyn, ts_, hx, hy, down=True), armR=(12, 75), wind=0.0),
+                                                       armL=arm, armR=(12, 75), wind=0.0),
                                                   **(gkw or {})))
         o = at_neck(MOLLA_BAJI, P(**tq), t, tx_, tyn, ts_) + sweets_bowl(bx, by, 0.75)
         o += at_neck(GIRL, P(**gq), t, gx_, gyn, ts_)
@@ -492,7 +502,7 @@ def s4():
 
     def midC(t):
         offer = ease(t / 0.5); take = ease((t - 1.4) / 0.4) * (1 - ease((t - 2.1) / 0.3))
-        has = 1.0 if t > 2.2 else 0.0
+        has = 1.0 if t > 1.95 else 0.0
         return two(t, LC, (), offer, take, has, gkw=dict(smile=0.5 + 0.4 * ease((t - 2.3) / 0.4), brow=0.4))
     C = Shot(durC, bgTwo, midC, cam=cam_push(1.0, 1.03, 540, 900, durC), light=MAKTAB_L, grade="warm", bloom=0.5)
 
@@ -577,7 +587,7 @@ def s5():
         sh = (lerp(700 - 80, 588, hold), lerp(myn + 200, gyn + 18, hold))
         gq = P(turn=-0.2 + 0.5 * hold, gx=-0.6 + 1.3 * hold, gy=-0.4 * hold, smile=0.3, armR="hold_bread", armL="hold_bread", propL="tablet",
                brow=0.4 * hold, wind=0.2)
-        mq = P(turn=-0.35, gx=-0.7, gy=0.5, smile=0.7, armR=neck_ik(MOLLA_BAJI, 700, myn, 0.45, *sh, down=True), armL="relaxed", wind=0.2)
+        mq = P(turn=-0.35, gx=-0.7, gy=0.5, smile=0.7, armR=neck_ik(MOLLA_BAJI, 700, myn, 0.45, *sh, down="auto"), armL="relaxed", wind=0.2)
         o += at_neck(MOLLA_BAJI, mq, t, 700, myn, 0.45) + at_neck(GIRL, gq, t, 560, gyn, 0.45)
         return o
     A = Shot(durA, maktab("afternoon"), midA, cam=camA, bg_par=1.0, light=AFTERNOON, grade="warm", bloom=0.6, fade_in=0.3,
@@ -594,7 +604,7 @@ def s5():
         excited = ease((t - 2.6) / 0.3)
         shx, shy = gx_ + 120, gyn + 40
         tq = tp(LBt, t, 71, turn=-0.4, gx=-0.85, gy=-0.2, smile=0.7, tilt=-6, nod=6, brow=0.3, legs="sit",
-                armR=neck_ik(MOLLA_BAJI, tx_, tyn, ts, shx, shy, down=True), armL="relaxed", wind=0.1)
+                armR=neck_ik(MOLLA_BAJI, tx_, tyn, ts, shx, shy, down="auto"), armL="relaxed", wind=0.1)
         gq = tp(LBg, t, 72, turn=0.35, gx=0.75, gy=0.35, smile=0.4 + 0.5 * excited, brow=0.3 + 0.6 * excited, armR="hold_bread",
                 armL="hold_bread", propL="tablet", wind=0.1)
         return at_neck(GIRL, gq, t, gx_, gyn, gs) + at_neck(MOLLA_BAJI, tq, t, tx_, tyn, ts)
