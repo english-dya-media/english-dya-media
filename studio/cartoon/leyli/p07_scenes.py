@@ -72,7 +72,7 @@ def leaf_at(x, y, s, ang, col="#e8b43a"):
 BED = (60, 660, 1300)          # the mattress on the rug in front of the silk hanging: x0, x1, top (her seat); its front down to +52
 LB_AT = (250, 1300, 0.6)       # Leyli sitting up against her pillows (x, floor, scale), facing right
 MB_AT = (600, 1420, 0.66)      # her mother sitting on the rug beside the bed, facing left
-HOLD = (360, 1196)             # where their hands meet: her hand on the blanket, her mother's over it
+HOLD = (430, 1202)             # where their hands meet, halfway between them: her hand on the blanket, her mother's over it
 
 
 def bed_back():
@@ -133,7 +133,7 @@ def sickroom(t, seed, leyli=None, mother=None, lines_l=(), lines_m=(), hold=0.0,
     lx, lf, ls = LB_AT
     mx, mf, ms = MB_AT
     lq = dict(legs="sit", turn=0.3, gx=0.6, gy=0.2, sad=0.7, brow=0.8, furrow=-0.4, armR="relaxed" if hold > 0.5 else "hold_baby", wind=0.1,
-              armL=seat_ik(LEYLI_PALE, lx, lf, ls, *HOLD, down=True) if hold > 0.5 else "hold_baby")
+              armL=seat_ik(LEYLI_PALE, lx, lf, ls, *HOLD, down="auto") if hold > 0.5 else "hold_baby")
     lq.update(leyli or {})
     l = tp(list(lines_l), t, seed, **lq)
     l["blink"] = max(l["blink"], 0.25 + 0.75 * asleep)
@@ -141,7 +141,7 @@ def sickroom(t, seed, leyli=None, mother=None, lines_l=(), lines_m=(), hold=0.0,
     l["tilt"] += -7 * asleep
     l["breathe"] = math.sin(t * (2.6 if asleep < 0.5 else 1.1))
     mq = dict(legs="sit", turn=-0.3, gx=-0.6, gy=0.2, sad=0.75, brow=0.8, furrow=-0.4, armL="chest", wind=0.1,
-              armR=seat_ik(MOTHER, mx, mf, ms, HOLD[0] + 16, HOLD[1] - 6, down=True) if hold > 0.5 else ("ik", -60, 330))
+              armR=seat_ik(MOTHER, mx, mf, ms, HOLD[0] + 16, HOLD[1] - 6, down="auto") if hold > 0.5 else ("ik", -60, 330))
     mq.update(mother or {})
     m = tp(list(lines_m), t, seed + 1, **mq)
     m["nod"] += 14 * asleep
@@ -658,7 +658,7 @@ def s6():
     def midA(t):
         x, y, s = 330, 1222, 0.62
         look = ease((t - 1.0) / 0.8)
-        q = P(legs="sit", turn=0.3, gx=0.3 + 0.4 * look, gy=0.2 - 1.1 * look, sad=0.6, brow=0.8 + 0.2 * look, furrow=-0.3, armL=("ik", 260, 330),
+        q = P(legs="sit", turn=0.3, gx=0.3 + 0.4 * look, gy=0.2 - 1.1 * look, sad=0.6, brow=0.8 + 0.2 * look, furrow=-0.3, armL=("ik", 300, 250, "auto"),     # his hand on her shoulder
               armR="relaxed", wind=0.6, blink=blink_at(t, 61), breathe=math.sin(t * 1.4))
         cx = lerp(560, 860, t / 5.2)
         return (cloud_svg(cx, MOON[1] + 10, 1.0) + gazelles(t, [(620, 1262, 0.9, 0.3), (175, 1236, 0.72, 0.6)])
