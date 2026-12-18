@@ -229,7 +229,7 @@ GZ = [(600, 1262, 1.0, 0.0), (790, 1232, 0.86, 0.6)]
 
 
 def majnun_sit_q(t, seed, look=0.3, **kw):
-    base = dict(legs="sit", turn=0.3, gx=look, gy=0.2, sad=0.4, brow=0.4, furrow=-0.2, armL=("ik", 260, 330), armR="relaxed", wind=0.5,
+    base = dict(legs="sit", turn=0.3, gx=look, gy=0.2, sad=0.4, brow=0.4, furrow=-0.2, armL=("ik", 300, 250, "auto"), armR="relaxed", wind=0.5,
                 blink=blink_at(t, seed), breathe=math.sin(t * 1.4))
     base.update(kw)
     return P(**base)

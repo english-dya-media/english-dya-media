@@ -111,14 +111,14 @@ def mourner(t, lines, seed, u=0.0, s=0.52, reach=True, bow=0.0, lean=0.0, **kw):
     x, fl = lbg.GRAVE_SEAT
     hx, hy = lbg.GRAVE_HEAD
     rr = (hx + 34, hy + 64) if reach else (x - 105, 964)
-    ll = (x + 100, 962)
+    ll = (x + 165, 955)
     a = math.radians(-lean)                 # the hands' targets turned back by the lean, so that they land on the grave after it
 
     def unlean(X, Y):
         dx, dy = X - x, Y - fl
         return x + dx * math.cos(a) - dy * math.sin(a), fl + dx * math.sin(a) + dy * math.cos(a)
     base = dict(legs="sit", turn=-0.12, gx=-0.45 if reach else 0.0, gy=0.55, sad=0.85, brow=0.9, furrow=-0.5,
-                armR=seat_ik(MAJNUN, x, fl, s, *unlean(*rr), down=True), armL=seat_ik(MAJNUN, x, fl, s, *unlean(*ll), down=True), wind=0.5)
+                armR=seat_ik(MAJNUN, x, fl, s, *unlean(*rr), down="auto"), armL=seat_ik(MAJNUN, x, fl, s, *unlean(*ll), down="auto"), wind=0.5)
     base.update(kw)
     q = tp(list(lines), t, seed, **base)
     q["nod"] += 40 * bow
