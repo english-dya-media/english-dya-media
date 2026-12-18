@@ -105,7 +105,8 @@ light, sound and captions are done. Every command takes the series first: `pytho
    take finished parts with `git fetch --depth 1 origin media-S-pNN` + `git show FETCH_HEAD:media/S_partNN.mp4` and compare
    an upload with `gh api "repos/…/contents/media?ref=media-S-pNN"` (size, and `sha` = `git hash-object` of the file).
 8. **Save**: commit `S/` and engine changes to `main` (`git pull --rebase origin main` first). Never commit audio,
-   renders, the voice model or `build/`.
+   renders, the voice model or `build/`. Always name the branch in `git fetch`/`git pull`: a bare `git fetch origin` downloads
+   every media branch (5 GB) and hangs the run.
 
 ## Daily run
 
