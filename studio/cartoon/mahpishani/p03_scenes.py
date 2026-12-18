@@ -10,13 +10,13 @@ import math, random
 import numpy as np
 from PIL import Image, ImageFilter, ImageDraw
 from film import Shot, W, H, ease, lerp, talk_pose, blink_at, cam_push, Motes, mouth
-from chars import pose, FEET, OUT, fmt
+from chars import pose, FEET, OUT, fmt, arm_between
 from stage import at_neck, at_feet, Glow, lw_for, fire_svg
 import bgs, mbg
 from cast import *
 from mp_cow import ycow, cow_face
 from p01_scenes import (P, cam_xy, neck_ik, feet_neck, seat_neck, head_xy, eye_xy, mp, zoomed, yard, glint, flash, rays, well_glow,
-                        lamp_light, NIGHT_L, LIFT)
+                        lamp_light, NIGHT_L, LIFT, in_well)
 from p02_scenes import cow_at, cow_point, wellb, cotton_ball, tuft, sweeper, rope, tear, shake, wisp, lip, WELLB_L
 import p03_audio as AU
 
@@ -573,7 +573,7 @@ def s4():
         tap = ease((t - 1.2) / 0.4)
         sm = ease((t - 1.9) / 0.5)
         q = tp(LG, t, 358, turn=-0.35 + 0.4 * tap, gx=-0.8 + 1.3 * tap, gy=0.3, brow=0.2 + 0.4 * sm, furrow=0.9 - 0.8 * sm, smile=-0.2 + 0.8 * sm,
-               armR=neck_ik(DV, 520, 1050, 1.0, lerp(400, 880, tap), lerp(1200, 820, tap)), openR=tap > 0.5, armL="hip", wind=0.05)
+               armL=arm_between(DV, "hip", neck_ik(DV, 520, 1050, 1.0, 880, 820, down="auto"), tap, 1), openL=tap > 0.5, armR="hip", wind=0.05)
         o = at_neck(DV, q, t, 520, 1050, 1.0)
         o += glint(900, 790, max(0.0, 1 - abs(t - 1.75) / 0.3), 30)
         return o
@@ -655,15 +655,17 @@ def s5():
         gs = mbg.house_scale(gfeet); gyn = feet_neck(G16, gfeet, gs)
         offer = ease((t - 0.3) / 0.5)
         take = ease((t - 1.8) / 0.4)
-        ball = (lerp(dx + 80, 650, offer), lerp(dyn + 200, gyn + 260 * gs, offer))
+        ball = held = (lerp(dx + 80, 650, offer), lerp(dyn + 200, gyn + 260 * gs, offer))
         if take > 0:
             ball = (lerp(ball[0], gx_ + 10, take), lerp(ball[1], gyn + 230 * gs, take))
         q = talk_pose(LD, t, 366, dict(turn=0.35, gx=0.7, gy=0.2, smile=0.5, brow=0.3, furrow=0.3, legs="sit", pearls=1.0,
-                                        armL=neck_ik(DV, dx, dyn, ds, ball[0] - 10, ball[1] + 20, down=True) if take < 0.5 else (12, 75), openL=True,
-                                        armR=(12, 75), wind=0.05))
+                                        armL=arm_between(DV, neck_ik(DV, dx, dyn, ds, held[0] - 10, held[1] + 20, down="auto"), (12, 75), ease((t - 2.0) / 0.4), 1),
+                                        openL=True, armR=(12, 75), wind=0.05))
+        # the arm on the div's side takes it, the other hand comes to it
         gq = P(turn=-0.3, gx=-0.7, gy=0.3 - 0.4 * take, smile=0.3 + 0.5 * take, brow=0.6,
-               armL=neck_ik(G16, gx_, gyn, gs, ball[0] + 20, ball[1]) if offer > 0.8 else "chest",
-               armR=neck_ik(G16, gx_, gyn, gs, ball[0] - 20, ball[1] + 10) if take > 0.3 else "relaxed", wind=0.05, blink=blink_at(t, 367))
+               armR=arm_between(G16, "chest", neck_ik(G16, gx_, gyn, gs, ball[0] + 16, ball[1] + 8, down="auto"), ease((t - 1.1) / 0.4), -1),
+               armL=arm_between(G16, "relaxed", neck_ik(G16, gx_, gyn, gs, ball[0] + 34, ball[1] + 12, down="auto"), ease((t - 1.9) / 0.3), 1),
+               wind=0.05, blink=blink_at(t, 367))
         return (fire_at(t) + at_neck(DV, P(**q), t, dx, dyn, ds) + at_feet(G16, gq, t, gx_, gfeet, gs) + cotton_ball(ball[0], ball[1] - 14, 26, rot=0, seed=3))
     D = Shot(durD, house("clean"), midD, cam=camD, bg_par=1.0, light=HEARTH_NEAR, grade="fire", bloom=0.5,
              fx=[Glow(lambda t: cam_xy(camD, t, *mbg.DH_FIRE), 220, (255, 150, 70), 0.22)])
@@ -858,7 +860,7 @@ def s7():
 
     def midD(t):
         yn, q = poseD(t)
-        return at_neck(GM, P(**q), t, cx, yn, sB)
+        return in_well(at_neck(GM, P(**q), t, cx, yn, sB))
 
     def moonpos(t):
         yn, q = poseD(t)
@@ -966,14 +968,14 @@ def s8():
         fpt = head_xy(GM, gx_, gyn, gs, 0, -250, q)
         mx = mx_ + 50 * back
         hand = (lerp(mx_ - 120, fpt[0] + 50, reach) + 70 * pull, lerp(myn + 300, fpt[1] + 10, reach) - 40 * pull)
-        armR = neck_ik(MOLLA_BAJI, mx, myn, ms, *hand, down=True) if back < 0.5 else "chest"
+        armR = arm_between(MOLLA_BAJI, neck_ik(MOLLA_BAJI, mx, myn, ms, *hand, down="auto"), "chest", back, -1)
         mq = talk_pose(LC, t, 394, dict(turn=-0.35 + 0.1 * back, gx=-0.85, gy=0.2, smile=-0.4, furrow=1.0 - 1.4 * back, brow=-0.3 + 1.3 * back,
-                                         armR=armR, armL="hip" if back < 0.5 else "chest", nod=-6 * back, wind=0.1))
+                                         armR=armR, armL=arm_between(MOLLA_BAJI, "hip", "chest", back, 1), nod=-6 * back, wind=0.1))
         if back > 0.5:
             mq["blink"] = 0.0
         o = at_neck(GM, q, t, gx_, gyn, gs)
         o += at_neck(MOLLA_BAJI, P(**mq), t, mx, myn, ms)
-        if 0.2 < pull and back < 0.5:      # the scarf's edge in her fingers
+        if 0.2 < pull and back < 0.02:     # the scarf's edge in her fingers
             o += f'<path d="M {hand[0] - 24:.1f} {hand[1] + 8:.1f} q 30 -14 54 4" stroke="{GM["scarf_col"]}" stroke-width="16" fill="none" stroke-linecap="round"/>'
         return o
 
