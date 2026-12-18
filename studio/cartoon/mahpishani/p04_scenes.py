@@ -10,14 +10,14 @@ import math, random
 import numpy as np
 from PIL import Image, ImageFilter, ImageDraw
 from film import Shot, W, H, ease, lerp, talk_pose, blink_at, cam_push, Motes, mouth
-from chars import pose, FEET, OUT, fmt
+from chars import pose, FEET, OUT, fmt, arm_between
 from stage import at_neck, at_feet, Glow, lw_for, fire_svg
 import bgs, mbg
 from cast import *
 from mp_cow import ycow, cow_face
 from p01_scenes import (P, cam_xy, neck_ik, feet_neck, seat_neck, head_xy, eye_xy, mp, zoomed, yard, glint, flash, rays, lamp_light, pigeons,
                         NIGHT_L, MORNING, MORNING_CLOSE, DUSK_L, DAY, LIFT)
-from p02_scenes import (cow_at, cow_point, wellb, cotton_ball, tuft, rope, tear, shake, lip, behind_well, sweeper, WELLB_L, CLOSE_L,
+from p02_scenes import (cow_at, cow_point, wellb, cotton_ball, tuft, rope, tear, shake, lip, behind_well, sweeper, let_go, WELLB_L, CLOSE_L,
                         CX2, CF2, CS2)
 from p03_scenes import (well_door, house_door_open, waterfall, splash_drops, dust_puffs, fire_at, house, zhouse, house_mix, shaft_wall,
                         climber, GB, CAM_DOOR, DIV_K, HEARTH_L, HEARTH_NEAR, CLOSE_FIRE, MESSY_L, DOOR_L, YNIGHT)
@@ -387,7 +387,7 @@ def s4():
         u = ease((t - 0.8) / 3.4)
         yn = lerp(690, 1380, u) + 8 * math.sin(t * 6) * (0 < u < 1)
         s = 0.44
-        q = P(turn=0.25, gx=0.8 - 0.4 * u, gy=-0.1, smile=-0.5, furrow=1.0, brow=-0.2, armR=("ik", -6, -470), armL=("ik", 8, -360), wind=0.3,
+        q = P(turn=0.25, gx=0.8 - 0.4 * u, gy=-0.1, smile=-0.5, furrow=1.0, brow=-0.2, armR=("ik", -6, -470, "down"), armL=("ik", 8, -360, "down"), wind=0.3,
               mouth_o=0.22 * max(0.0, math.sin(t * 5)), blink=blink_at(t, 421))
         g = at_neck(SS, q, t, rx_ - 2, yn, s)
         mq = P(turn=-0.35, gx=-0.8, gy=0.4, smile=0.5, brow=0.3, armL="hip", armR="hip", wind=0.2, blink=blink_at(t, 422))
@@ -411,14 +411,17 @@ def s4():
         o = rope((ROPE2, -60), (ROPE2 + 6 * math.sin(t * 1.5) * (t > land), 1430), sag=0, col="#b8a47e", w=5)
         if t < land:
             yn = lerp(gyn - 500, gyn, ease(t / land))
-            q = P(turn=0.1, gx=0.0, gy=0.6, brow=0.4, furrow=0.6, armR=("ik", 24, -470), armL=("ik", 38, -360), wind=0.3, blink=blink_at(t, 424))
+            q = P(turn=0.1, gx=0.0, gy=0.6, brow=0.4, furrow=0.6, armR=("ik", 24, -470, "down"), armL=("ik", 38, -360, "down"), wind=0.3, blink=blink_at(t, 424))
             o += at_neck(SS, q, t, ROPE2 - 30 * gs * SS["bs"], yn, gs)
         else:
             dip = math.sin(min(1.0, (t - land) / 0.35) * math.pi) * 12
             look = math.sin(min(1.0, max(0.0, (t - land - 0.2) / 1.6)) * math.pi)
             dust = math.sin(t * 9) * ease((t - land - 1.9) / 0.2)
             q = talk_pose(LB1, t, 425, dict(turn=0.1 - 0.5 * look, gx=0.2 - 0.9 * look, gy=-0.4, smile=-0.6, furrow=0.9, brow=0.5,
-                                             armL=("ik", 100 + 30 * dust, 420) if t > land + 1.9 else "chest", armR="chest" if t < land + 1.9 else ("ik", -90 - 30 * dust, 430),
+                                             armL=arm_between(SS, let_go(SS, 38, -360, "chest", ease((t - land - 0.1) / 0.5), 1),
+                                                              ("ik", 100 + 30 * dust, 420, "auto"), ease((t - land - 1.8) / 0.3), 1),
+                                             armR=arm_between(SS, let_go(SS, 24, -470, "chest", ease((t - land) / 0.5), -1),
+                                                              ("ik", -90 - 30 * dust, 430, "auto"), ease((t - land - 1.8) / 0.3), -1),
                                              wind=0.1))
             o += at_neck(SS, P(**q), t, gx_, gyn + dip, gs)
         return o
@@ -604,7 +607,7 @@ def s5():
         x, yn, s = 560, 1050, 1.3
         nose = head_xy(SS, x, yn, s, 6, -140, dict(turn=0.2, nod=-6))
         q = tp(LE, t, 454, turn=0.2, gx=-0.6, gy=0.1, smile=-0.8, furrow=1.0, brow=0.6, nod=-6, tilt=6 * math.sin(t * 3),
-               armR=neck_ik(SS, x, yn, s, nose[0] + 20, nose[1] + 10, down=True), armL=("ik", 160, 120), openL=True, wind=0.05)
+               armR=neck_ik(SS, x, yn, s, nose[0] + 6, nose[1] + 24, down="auto"), armL=("ik", 250, 130, "auto"), openL=True, wind=0.05)
         return at_neck(SS, q, t, x, yn, s)
     E = Shot(durE, bgE, midE, cam=cam_push(1.0, 1.04, 540, 860, durE), light=dict(rim=(5, -3), rim_col=(1.0, 0.8, 0.55), rim_str=0.6, ambient=(0.84, 0.84, 0.94)),
              grade="night", bloom=0.5)
@@ -821,7 +824,7 @@ def s8():
         q = tp(LB, t, 482, turn=0.25, gx=0.2 + 0.6 * peek, gy=-0.3 + 0.3 * peek, sad=0.9 - 0.5 * peek, brow=0.8 - 0.5 * peek, furrow=-0.3, tilt=-6, legs="sit",
                armR=neck_ik(MB, mx_, myn, ms_, brow_pt[0] + 10, brow_pt[1] + 30 + 8 * moan, down=True), openR=True, armL=(12, 75), wind=0.05)
         q["blink"] = max(q["blink"], 0.55 - 0.45 * peek)
-        fq = P(turn=-0.35, gx=-0.8, gy=0.2, sad=0.6, brow=0.6, furrow=-0.2, legs="sit", armL=("ik", -150, 470), armR=("ik", 170, 460), wind=0.05,
+        fq = P(turn=-0.35, gx=-0.8, gy=0.2, sad=0.6, brow=0.6, furrow=-0.2, legs="sit", armL=(12, 75), armR=(12, 75), wind=0.05,
                blink=blink_at(t, 483))
         return (bolster(mx_ + 10, myn + 250, 480, 140) + at_neck(MB, P(**q), t, mx_, myn, ms_) + brow_cloth(MB, mx_, myn, ms_, q) +
                 quilt(120, myn + 400, 700, 1960, bump=40) + at_neck(FATHER, fq, t, fx_, fyn, fs))

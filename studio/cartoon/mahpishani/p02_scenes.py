@@ -10,7 +10,7 @@ import math, random
 import numpy as np
 from PIL import Image, ImageFilter, ImageDraw
 from film import Shot, W, H, ease, lerp, talk_pose, blink_at, cam_push, Motes, mouth
-from chars import pose, FEET, OUT, fmt
+from chars import pose, FEET, OUT, fmt, arm_between
 from stage import at_neck, at_feet, Glow, lw_for
 import bgs, mbg
 from cast import *
@@ -746,7 +746,8 @@ def s5():
         hand = (lerp(x + 170, x + 270, up), lerp(yn + 320, yn + 10, up) + 200 * toss)
         q = talk_pose(lines, t, seed, dict(turn=lerp(0.1, -0.3, sharp), gx=lerp(0.6, -0.85, sharp), gy=lerp(-0.1, 0.1, sharp),
                                            smile=0.15 - 0.6 * sharp + 0.7 * sly, furrow=0.6 + 0.4 * sharp - 0.2 * sly, brow=0.1 - 0.3 * sharp + 0.2 * sly,
-                                           armL=neck_ik(MOLLA_BAJI, x, yn, s, *hand, down=True), armR="hip", wind=0.1))
+                                           armL=arm_between(MOLLA_BAJI, neck_ik(MOLLA_BAJI, x, yn, s, x + 170, yn + 320 + 200 * toss, down="auto"),
+                                                            neck_ik(MOLLA_BAJI, x, yn, s, x + 270, yn + 10 + 200 * toss, down=True), up, 1), armR="hip", wind=0.1))
         if ball > 0.3 and sharp < 0.5:
             q["blink"] = max(q["blink"], 0.35)
         return at_neck(MOLLA_BAJI, P(**q), t, x, yn, s) + thread_ball(hand[0] + 6, hand[1] - 44, 32, 5)
@@ -951,7 +952,7 @@ def s6():
         u = ease(t / 2.6)
         yn = lerp(720, 1340, u)
         s = 0.44
-        q = P(turn=0.1, gx=0.1, gy=-0.6, brow=0.6, furrow=0.3, armR=("ik", -6, -470), armL=("ik", 8, -360), wind=0.6, blink=blink_at(t, 92))
+        q = P(turn=0.1, gx=0.1, gy=-0.6, brow=0.6, furrow=0.3, armR=("ik", -6, -470, "down"), armL=("ik", 8, -360, "down"), wind=0.6, blink=blink_at(t, 92))
         return rope((rx_, 600), (rx_, 1500), sag=0, col="#b8a47e", w=5) + at_neck(G16, q, t, rx_ - 2, yn, s)
     F2 = Shot(durF2, mp("well_windy", lambda: mbg.well("windy")), midF2, fg=mp("wellfront_windy", lambda: mbg.well_front("windy")), cam=camF, bg_par=1.0,
               light=WINDY_L, grade=None, bloom=0.4, fade_out=0.8, fx=[Gusts(20, 93, strength=gust)])
@@ -968,6 +969,12 @@ def wisp(x, y, k=1.0):
     return (f'<g opacity="{k:.2f}">' + tuft(x, y, 18, 21) + f'<path d="M {x + 14} {y + 6} q 30 -4 46 6" stroke="#f6f4ec" stroke-width="5" fill="none" stroke-linecap="round"/></g>')
 
 
+def let_go(S, x, y, end, u, side):
+    """a hand letting go of the rope above the head (at x, y) and coming down to the pose `end` past the side of the head, not over the face"""
+    out = ("ik", side * 330, -150, "auto")
+    return arm_between(S, arm_between(S, ("ik", x, y, "down"), out, min(1.0, 2 * u), side), end, max(0.0, 2 * u - 1), side)
+
+
 def s7():
     x0, top, x1, sill = mbg.WB_DOOR
     # A: she slides down the rope into the beam of light and lands; looks around; sees the door (narration)
@@ -982,14 +989,15 @@ def s7():
         if t < land:
             u = ease(t / land)
             yn = lerp(-200, yn_land, u)
-            q = P(turn=0.1, gx=0.0, gy=0.6, brow=0.4, armR=("ik", 30 - 6, -470), armL=("ik", 30 + 8, -360), wind=0.3, blink=blink_at(t, 101))
+            q = P(turn=0.1, gx=0.0, gy=0.6, brow=0.4, armR=("ik", 30 - 6, -470, "down"), armL=("ik", 30 + 8, -360, "down"), wind=0.3, blink=blink_at(t, 101))
             o += at_neck(G16, q, t, ROPE_X - 30 * gs * G16["bs"], yn, gs)
         else:
             dip = math.sin(min(1.0, (t - land) / 0.35) * math.pi) * 12
             look = t - land
             turn = 0.1 + 0.5 * math.sin(min(1.0, look / 1.4) * math.pi) * (-1) + 0.6 * ease((look - 1.6) / 0.5)
             q = P(turn=max(-0.6, min(0.6, turn)), gx=max(-1, min(1, turn * 1.6)), gy=-0.3 + 0.3 * ease((look - 1.6) / 0.5), brow=0.6 + 0.3 * ease((look - 1.6) / 0.5),
-                  mouth_o=0.2 * ease((look - 1.8) / 0.4), armR="relaxed", armL=("ik", 120, -300) if look < 0.3 else "relaxed", wind=0.1,
+                  mouth_o=0.2 * ease((look - 1.8) / 0.4), armR=let_go(G16, 24, -470, "relaxed", ease(look / 0.5), -1),
+                  armL=let_go(G16, 38, -360, "relaxed", ease((look - 0.15) / 0.5), 1), wind=0.1,
                   blink=blink_at(t, 102))
             o += at_neck(G16, q, t, gx_, yn_land + dip, gs)
         o += wisp(560, sill - 10)
