@@ -9,7 +9,7 @@ import math, random
 import numpy as np
 from PIL import Image, ImageFilter, ImageDraw
 from film import Shot, W, H, ease, lerp, talk_pose, blink_at, cam_push, Motes, Snow, svg_render
-from chars import pose, Ctx, FEET, OUT, SKINS
+from chars import pose, Ctx, FEET, OUT, SKINS, arm_between
 from stage import at_neck, at_feet, rider, Glow
 import bgs, zbg, lbg, kbg
 from cast import *
@@ -540,8 +540,8 @@ def s5():
         mq = P(turn=-0.4, gx=-0.8, gy=0.1, brow=0.4, furrow=0.3, nod=8, armR=("ik", -330, 170, "down"), propR="scroll", armL="relaxed", wind=0.0,
                blink=blink_at(t, 54), breathe=math.sin(t * 2))
         reach = ease((t - 1.2) / 0.6)
-        sq = P(turn=0.35, gx=0.75, gy=0.2, sad=0.6, brow=0.8, furrow=-0.3, armL=("ik", lerp(170, 330, reach), lerp(560, 190, reach), "down"), armR="relaxed",
-               openL=True, wind=0.0, blink=blink_at(t, 55), breathe=math.sin(t * 2))
+        sq = P(turn=0.35, gx=0.75, gy=0.2, sad=0.6, brow=0.8, furrow=-0.3, armL=arm_between(SHIRIN, "relaxed", ("ik", 330, 190, "auto"), reach, 1), armR="relaxed",
+               openL=reach > 0.3, wind=0.0, blink=blink_at(t, 55), breathe=math.sin(t * 2))
         return (shadow(330, 1610, 0.56, col="#3a1a10", a=0.25) + at_feet(SHIRIN, sq, t, 330, 1610, 0.56)
                 + shadow(760, 1600, 0.55, col="#3a1a10", a=0.25) + at_feet(MESSENGER, mq, t, 760, 1600, 0.55))
     C = Shot(durC, hl, midC, cam=cam_push(1.12, 1.18, 560, 1300, durC), bg_par=1.0, light=CURTL, sun=SUN_CURT, bloom=0.7)

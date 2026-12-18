@@ -10,7 +10,7 @@ import math, random
 import numpy as np
 from PIL import Image, ImageFilter, ImageDraw
 from film import Shot, W, H, ease, lerp, talk_pose, blink_at, cam_push, Motes, svg_render
-from chars import pose, Ctx, FEET, OUT
+from chars import pose, Ctx, FEET, OUT, arm_between
 from stage import at_neck, at_feet, rider, Glow
 import bgs, zbg, kbg
 from cast import *
@@ -526,10 +526,8 @@ def s4():
     def midE(t):
         yf = FYN + FEET * FARHAD["bs"] * FSN
         reach = ease((t - 0.3) / 0.9)
-        rest = hand_at(FARHAD, "relaxed", 1, FXN, yf, FSN)
-        tgt = (lerp(rest[0], cheek[0], reach), lerp(rest[1], cheek[1], reach))
-        q = tp(LE, t, 51, turn=0.35, gx=0.75, gy=-0.15, smile=0.3, sad=0.25, brow=0.7, furrow=-0.4, armL=feet_ik(FARHAD, FXN, yf, FSN, *tgt, down=True),
-               openL=True, armR="relaxed", wind=0.2)
+        q = tp(LE, t, 51, turn=0.35, gx=0.75, gy=-0.15, smile=0.3, sad=0.25, brow=0.7, furrow=-0.4,
+               armL=arm_between(FARHAD, "relaxed", feet_ik(FARHAD, FXN, yf, FSN, *cheek, down="auto"), reach, 1), openL=True, armR="relaxed", wind=0.2)
         return at_neck(FARHAD, q, t, FXN, FYN, FSN)
     E = Shot(AU.VISIT - AU.WAX, rb, midE, cam=cam_push(1.0, 1.05, 560, 760, AU.VISIT - AU.WAX), light=WALLL, sun=SUN_WALL, bloom=0.6, fade_out=0.5,
              fx=[Motes(30, 704, (255, 236, 200), (0, 200, W, 1500), (10, -6), amax=60)])
