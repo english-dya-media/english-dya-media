@@ -5,7 +5,7 @@ painted backdrop and Khosrow's own figure, clipped, so the face in the painting 
 import itertools, math, random
 from PIL import Image, ImageFilter, ImageDraw
 from film import Shot, W, H, ease, lerp, talk_pose, blink_at, cam_push, Motes, svg_render
-from chars import pose, horse, Ctx, FEET, OUT, SKINS
+from chars import pose, horse, Ctx, FEET, OUT, SKINS, arm_between
 from stage import at_neck, at_feet, rider, lw_for, Glow, glow_img
 import bgs, zbg, lbg, kbg
 from cast import *
@@ -299,12 +299,14 @@ def s3():
         yf = lerp(1740, 1700, back) if t < 3.0 else lerp(1700, 1640, go)
         s = lerp(0.72, 0.69, back) if t < 3.0 else lerp(0.69, 0.62, go)
         knot = (th[0] + 6 * math.sin(t * 6) * (1 if tie else 0), th[1] + 10)
-        corner = (th[0] + PW * K * 0.45, th[1] + 100 * K + 40)
+        corner = (th[0] + PW * K * 0.42, th[1] + 100 * K + PH * K * 0.94)      # the lower corner: his arm passes below his face
         if tie:
-            armR = feet_ik(SHAPUR, x, yf, s, *knot)
-            armL = feet_ik(SHAPUR, x, yf, s, *corner)
-        else:
-            armR = "relaxed"; armL = "relaxed"
+            armR = feet_ik(SHAPUR, x, yf, s, *knot, down="auto")
+            armL = feet_ik(SHAPUR, x, yf, s, *corner, down="auto")
+        else:                                        # done: the arms come down
+            k_ = ease((t - 2.2) / 0.3)
+            armR = arm_between(SHAPUR, feet_ik(SHAPUR, 720, 1740, 0.72, *knot, down="auto"), "relaxed", k_, -1)
+            armL = arm_between(SHAPUR, feet_ik(SHAPUR, 720, 1740, 0.72, *corner, down="auto"), "relaxed", k_, 1)
         walking = t > 3.0
         q = tp(LC, t, 41, legs="walk" if walking else "stand", phase=t * 4.4, turn=-0.35 if not walking else -0.4, gx=-0.6 if tie else -0.4,
                gy=-0.6 if tie else -0.2, smile=0.5 + 0.3 * back, brow=0.5, furrow=-0.2, armR=armR, armL=armL, wind=0.3)
@@ -371,7 +373,7 @@ def s3():
         edge = (lerp(cx + PW * K / 2 - 6, cx - PW * kk_ / 2 + 6, v), cy - PH * kk_ * 0.15)
         hug = ease((t - 2.0) / 0.4)
         if t < 2.1:
-            armR = feet_ik(LADY_A, AX, AYF, AS, lerp(rest_r[0], edge[0], reach), lerp(rest_r[1], edge[1], reach), down=True)
+            armR = feet_ik(LADY_A, AX, AYF, AS, lerp(rest_r[0], edge[0], reach), lerp(rest_r[1], edge[1], reach), down="auto")
             armL = "relaxed"
         else:
             armR = "chest"; armL = "chest"
@@ -424,9 +426,10 @@ def s4():
         v = ease((t - 0.8) / 0.4)                  # swung round towards her back
         cx = lerp(top0[0] + 2 * u, BX - 60, v); top = lerp(top0[1] - 20 * u, neck_b + 120, v)
         edge = (cx + PW * K / 2 - 6, top + PH * K * 0.3)
-        armR = feet_ik(LADY_B, BX, BYF, BS, lerp(rest[0], edge[0], reach), lerp(rest[1], edge[1], reach), down=True) if t < 1.2 else "relaxed"
+        armR = arm_between(LADY_B, feet_ik(LADY_B, BX, BYF, BS, lerp(rest[0], edge[0], reach), lerp(rest[1], edge[1], reach), down="auto"), "relaxed",
+                           ease((t - 1.1) / 0.3), -1)
         bq = P(turn=-0.3 if t < 1.0 else 0.3, gx=-0.6 if t < 1.0 else 0.8, gy=-0.5 if t < 0.9 else 0.0, brow=0.8, furrow=-0.2, sad=0.3, armR=armR,
-               armL="relaxed" if t < 1.2 else "hip", wind=0.4, blink=blink_at(t, 51), breathe=math.sin(t * 3))
+               armL=arm_between(LADY_B, "relaxed", "hip", ease((t - 1.1) / 0.3), 1), wind=0.4, blink=blink_at(t, 51), breathe=math.sin(t * 3))
         aq = tp(LB, t, 52, legs="walk" if t < 0.6 else "stand", phase=t * 6, turn=0.35, gx=0.9, gy=-0.1, brow=0.85, furrow=-0.3,
                 armL="relaxed", armR="chest", wind=0.5)
         ax = lerp(150, 250, ease(t / 0.6))
@@ -476,7 +479,7 @@ def s4():
         reach = ease((t - 0.1) / 0.6)
         hug = t > 3.9
         edge = (cx + PW * kk / 2 - 6, cy - PH * kk * 0.1)
-        armR = feet_ik(SHIRIN, SX, SYF, SS, lerp(restS[0], edge[0], reach), lerp(restS[1], edge[1], reach), down=True) if not hug else "chest"
+        armR = feet_ik(SHIRIN, SX, SYF, SS, lerp(restS[0], edge[0], reach), lerp(restS[1], edge[1], reach), down="auto") if not hug else "chest"
         armL = "chest" if hug else "relaxed"
         q = tp(LD, t, 54, turn=-0.3, gx=-0.75, gy=-0.5 if t < 1.2 else -0.1, brow=0.6, furrow=-0.3, smile=0.2 + 0.35 * ease((t - 1.6) / 0.8),
                armR=armR, armL=armL, wind=0.4)
