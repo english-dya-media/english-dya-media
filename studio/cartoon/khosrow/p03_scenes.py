@@ -116,8 +116,8 @@ def shirin_at_pool(t, wash_t=(), lines=(), seed=0, look_up=0.0, look_left=0.0, r
         if w - 0.5 < t < w + 0.6:
             hands = max(hands, ease((t - (w - 0.5)) / 0.35) * (1 - ease((t - (w + 0.2)) / 0.4)))
     down = (40, 470); face = (30, 40)
-    armR = ("ik", lerp(-down[0], -face[0], hands), lerp(down[1], face[1], hands))
-    armL = ("ik", lerp(down[0], face[0], hands), lerp(down[1], face[1], hands))
+    armR = ("ik", lerp(-down[0], -face[0], hands), lerp(down[1], face[1], hands), "auto")
+    armL = ("ik", lerp(down[0], face[0], hands), lerp(down[1], face[1], hands), "auto")
     base = dict(legs="sit", turn=0.25 - 0.55 * look_left, gx=0.3 - 0.9 * look_left - 0.2 * look_up, gy=0.5 - 0.95 * look_up,
                 brow=0.3 + 0.6 * look_up, furrow=-0.2, smile=0.2, armR=armR, armL=armL, wind=0.4,
                 blink=1.0 if hands > 0.6 else 0.0)
@@ -172,7 +172,7 @@ def s3():
         o = king_on_throne(t, 31, gx=-0.5, gy=0.2, furrow=0.6 + 0.3 * ease((t - 2.5) / 1.0), brow=-0.1)
         for k, (xx, yy, ss, side) in enumerate(((400, 1080, 0.34, 1), (680, 1086, 0.34, -1))):
             q = P(turn=0.45 * side, gx=0.8 * side, gy=-0.1, smile=0.35, furrow=0.6, brow=0.2, nod=6 * lean, tilt=4 * side * lean,
-                  armL="chest" if side > 0 else ("ik", -40, 0), armR=("ik", 40, 0) if side > 0 else "chest", wind=0.2, blink=blink_at(t, 32 + k),
+                  armL="chest" if side > 0 else ("ik", -40, 0, "auto"), armR=("ik", 40, 0, "auto") if side > 0 else "chest", wind=0.2, blink=blink_at(t, 32 + k),
                   mouth_o=0.3 * max(0.0, math.sin(t * 7 + k)) if (k == 0) == (int(t) % 2 == 0) else 0.0)
             o += at_feet(COURTIER, q, t, xx, yy, ss)
         return o + court(t, 40)
@@ -182,7 +182,7 @@ def s3():
     # B: a courtier close, slyly: "My king… the prince wants your throne!"
     LB = L(16.4, "p3s3b")
     B = Shot(2.6, hallb, lambda t: at_neck(COURTIER, tp(LB, t, 33, turn=0.3, gx=0.75, gy=-0.1, smile=0.3, furrow=0.7, brow=-0.1, armL="relaxed",
-                                                         armR=("ik", 30, 20), openR=True, wind=0.2), t, 560, 980, 1.0),
+                                                         armR=("ik", 30, 20, "auto"), openR=True, wind=0.2), t, 560, 980, 1.0),
              cam=cam_push(1.0, 1.04, 540, 860, 2.6), light=HALLDAY, sun=SUNBEAM)
 
     # C: King Hormoz close, angry: "My own son? Bring him to me!"

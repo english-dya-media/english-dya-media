@@ -366,11 +366,11 @@ def s3():
         f_hand = (lerp(fx_ + 140, mid_x - 10, reach), lerp(fy - 420, mid_y, reach)) if not handed else (lerp(mid_x - 10, fx_ + 50, ease((t - 1.8) / 0.5)),
                                                                                                          lerp(mid_y, fy - 500, ease((t - 1.8) / 0.5)))
         kq = P(legs="walk" if t < 1.0 else "stand", phase=t * 4.4, turn=-0.35, gx=-0.7, gy=0.2, smile=0.2, brow=0.4, armL="relaxed",
-               armR=feet_ik(KHOSROW, kx, ky, ks, *k_hand) if t < 2.4 else "relaxed", propR=None if handed else "purse", wind=0.2,
+               armR=feet_ik(KHOSROW, kx, ky, ks, *k_hand, down="auto") if t < 2.4 else "relaxed", propR=None if handed else "purse", wind=0.2,
                blink=blink_at(t, 41), breathe=math.sin(t * 2))
         bow = ease((t - 2.2) / 0.4)
         fq = P(turn=0.35, gx=0.6, gy=0.1 + 0.5 * bow, nod=14 * bow, smile=0.5 * ease((t - 1.9) / 0.5), brow=0.5, furrow=-0.2,
-               armL=feet_ik(FARMER, fx_, fy, fs, *f_hand, down=not handed), propL="purse" if handed else None, armR="chest" if bow > 0.3 else "relaxed",
+               armL=feet_ik(FARMER, fx_, fy, fs, *f_hand, down="auto"), propL="purse" if handed else None, armR="chest" if bow > 0.3 else "relaxed",
                wind=0.2, blink=blink_at(t, 42), breathe=math.sin(t * 2))
         return (king_on_throne(t + 11.2, 35, gx=0.2, gy=0.5, furrow=0.3, smile=0.2)
                 + at_feet(FARMER, fq, t, fx_, fy, fs) + at_feet(KHOSROW, kq, t, kx, ky, ks))

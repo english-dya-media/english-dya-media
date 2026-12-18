@@ -1,0 +1,75 @@
+"""Find arms that look wrong in a part before it is rendered or scheduled: an elbow lying across the chest, or an arm standing out like a wing.
+python3 armscan.py leyli 8      -> one line per shot and arm: what is wrong, the pose, when (seconds of the part, samples every 0.5 s)
+Needs no voices and renders nothing (about 10-30 s a part). It only points at shots: look at each with prev.py and decide. Sweeping, digging,
+climbing, combing, working at the loom and a carried club are flagged too and are meant to look like that. The cure is nearly always the natural elbow,
+("ik", x, y, "auto") or helpers with down="auto"; when a finished part needs it, re-render only those shots with repair.py."""
+import importlib, os, sys
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import series; NAME = series.from_argv()
+import chars, film
+import cast
+
+N, STEP = int(sys.argv[1]), 0.5
+_lips = film.lips_data
+
+
+def lips_data(lid):
+    """a line whose voice is not made yet: a mouth that talks for two seconds"""
+    try:
+        return _lips(lid)
+    except FileNotFoundError:
+        return {"db": [-12.0] * 60, "cen": [1500.0] * 60}
+
+
+film.lips_data = lips_data
+drawn, _arm = [], chars.arm
+
+
+def arm(c, S, p, t, side, preset, bs):
+    drawn.append((S, side, preset) + tuple(chars.arm_joints(S, preset, side)[:3]))
+    return _arm(c, S, p, t, side, preset, bs)
+
+
+chars.arm = arm
+
+
+def fault(side, shoulder, elbow, hand):
+    out, drop = (elbow[0] - shoulder[0]) * side, elbow[1] - shoulder[1]        # the elbow outward from and below the shoulder
+    if out < -45:
+        return f"elbow {-out:.0f} across the chest"
+    if out > 230 and drop < 110 and hand[1] > elbow[1] + 60:
+        return f"wing: elbow {out:.0f} out, only {drop:.0f} down"
+    if drop < -40 and hand[1] > shoulder[1] - 60:
+        return f"elbow {-drop:.0f} above the shoulder"
+
+
+def main():
+    mod = importlib.import_module(f"p{N:02d}_scenes")
+    names = {id(v): k for m in (cast, mod) for k, v in vars(m).items() if isinstance(v, dict) and "kind" in v}
+    found, broken, t0 = {}, {}, 0.0
+    for scene, fn in mod.SCENES.items():
+        for k, sh in enumerate(fn()):
+            for i in range(int((sh.dur - 0.15) / STEP) + 1):
+                t = 0.15 + i * STEP
+                drawn.clear()
+                for layer in (sh.mid, sh.fg):
+                    if callable(layer):
+                        try:
+                            layer(t)
+                        except Exception as e:                                  # never skip a shot silently
+                            broken[f"{scene}#{k}"] = f"{type(e).__name__}: {e}"
+                for S, side, preset, shoulder, elbow, hand in drawn:
+                    why = fault(side, shoulder, elbow, hand)
+                    if why:
+                        d = found.setdefault((f"{scene}#{k}", names.get(id(S), S["kind"]), "armR" if side < 0 else "armL"), [why, preset, t0 + t, t0 + t, 0])
+                        d[3] = t0 + t; d[4] += 1
+            t0 += sh.dur
+    for (shot, who, which), (why, preset, a, b, n) in found.items():
+        pose = preset if isinstance(preset, str) else tuple(round(v) if isinstance(v, float) else v for v in preset)
+        print(f"{shot:7} {who:16} {which}  {why:40} {str(pose):34} {a:6.1f}-{b:.1f} s ({n * STEP:.1f} s)")
+    for shot, e in broken.items():
+        print(f"{shot:7} could not be drawn: {e[:120]}")
+    print(f"{NAME} part {N}: {len(found)} arms to look at, {t0:.1f} s scanned")
+
+
+main()

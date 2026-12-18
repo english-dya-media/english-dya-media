@@ -64,7 +64,8 @@ Engine (this folder):
 | `audio.py`, `mix.py` | synthesized music and sound effects; mixing a part's lines, music and effects |
 | `subs.py` | subtitle and caption events → .ass |
 | `render.py`, `prev.py` | render a part's scenes in parallel; contact sheet of a scene |
-| `repair.py` | re-renders single shots of a finished part and puts them into its mp4; every other frame and the sound stay bit for bit the same (`python3 repair.py S N list in.mp4`, then `python3 repair.py S N s3#1,s3#4 in.mp4 out.mp4`; needs `voices.py S N` once and `pip install av`). Upload the result to a new branch `media-S-pNNb` and change `media` in `S/parts.json` (the old branch is then unused); only for parts that are not in Metricool yet |
+| `armscan.py` | finds arms that look wrong in a part (`python3 armscan.py S N`: an elbow across the chest, an arm standing out like a wing) without voices or rendering; look at each shot it names with `prev.py`, cure it with the `"auto"` elbow. Leyli 6 to Mah Pishani 5 (the parts not yet in Metricool) were checked with it on 18 Dec 2026; what it still flags there was looked at and is meant (sweeping, digging, climbing, the loom, the div's club, short gestures) |
+| `repair.py` | re-renders single shots of a finished part and puts them into its mp4; every other frame and the sound stay bit for bit the same (`python3 repair.py S N list in.mp4`, then `python3 repair.py S N s3#1,s3#4 in.mp4 out.mp4`; needs `voices.py S N` once and `pip install av`). Upload the result to a new branch `media-S-pNNb` (a second repair: `pNNc`) and change `media` in `S/parts.json` (the old branch is then unused); only for parts that are not in Metricool yet |
 | `cards.py`, `encode.py`, `assemble.py` | header/title/end cards; final encode (~3 Mbit/s, ~50 MB a part: GitHub takes < 100 MB); join scenes → `build/<series>/out/<series>_partNN.mp4` |
 | `plan_parts.py`, `queue.json`, `series.py`, `paths.py` | captions, slots, status and Metricool items; series order; series selection; folders |
 
@@ -100,7 +101,9 @@ light, sound and captions are done. Every command takes the series first: `pytho
    6 frames spread over the part (title card, subtitles, end card).
 7. **Upload** to a new branch `media-S-pNN` from a fresh empty folder (as in `../RUNBOOK.md` step 9, one file per
    push) and check `https://raw.githubusercontent.com/english-dya-media/english-dya-media/media-S-pNN/media/S_partNN.mp4`
-   answers 200/206.
+   answers 200/206 (ask for a few bytes: `curl -r 0-1023`). That host answers 429 for some minutes after many big downloads:
+   take finished parts with `git fetch --depth 1 origin media-S-pNN` + `git show FETCH_HEAD:media/S_partNN.mp4` and compare
+   an upload with `gh api "repos/…/contents/media?ref=media-S-pNN"` (size, and `sha` = `git hash-object` of the file).
 8. **Save**: commit `S/` and engine changes to `main` (`git pull --rebase origin main` first). Never commit audio,
    renders, the voice model or `build/`.
 
