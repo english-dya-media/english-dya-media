@@ -306,7 +306,7 @@ def hasan_glass(t, lines=(), seed=0, x=None, yn=None, s=None, glass_k=1.0, lift=
     x = x if x is not None else GH[0]; yn = yn if yn is not None else GH[1]; s = s or GH[2]
     jit = tremble * (3 * math.sin(t * 43) + 2 * math.sin(t * 61))
     sx_, sy_ = src or (x + 150, yn + 330)
-    gx_, gy_ = lerp(sx_, GL[0], lift) + jit, lerp(sy_, GL[1], lift) + jit
+    gx_, gy_ = lerp(sx_, GL[0] + x - GH[0], lift) + jit, lerp(sy_, GL[1], lift) + jit        # it goes with him when he moves
     q = dict(turn=0.1, gx=0.4, gy=-0.6, brow=0.6, furrow=-0.3, smile=0.7,
              armL=neck_ik(HASAN, x, yn, s, gx_ - 10, gy_ + 30, down="auto"), openL=True, armR="chest", wind=0.15)
     q.update(kw)

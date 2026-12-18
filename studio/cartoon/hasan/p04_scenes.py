@@ -8,7 +8,7 @@ import math, random
 import numpy as np
 from PIL import Image, ImageFilter, ImageDraw
 from film import Shot, W, H, ease, lerp, talk_pose, blink_at, cam_push, Motes, svg_render
-from chars import pose, FEET, OUT, SKINS, Ctx, horse, ik_angles, ARM_PRESETS
+from chars import pose, FEET, OUT, SKINS, Ctx, horse, arm_between
 from stage import at_neck, at_feet, Glow, lw_for, back_heads
 import bgs, hbg, zbg, lbg
 from cast import *
@@ -36,25 +36,7 @@ MORNING_V = dict(rim=(5, -3), rim_col=(1.0, 0.9, 0.7), rim_str=0.6, ramp=(0, W, 
 HALL_L = dict(rim=(5, -3), rim_col=(1.0, 0.92, 0.75), rim_str=0.55, ramp=(0, W, 0.95, 1.05))
 WED_L = dict(point=(540, 900, 1100, 0.72, 1.12, (1.0, 0.7, 0.4)), rim=(4, -3), rim_col=(1.0, 0.75, 0.45), rim_str=0.6)
 
-def arm_angles(S, a, side):
-    """an arm pose (preset name, (a1, a2) angles or ("ik", x, y[, "down"])) as (a1, a2) angles; side -1 armR, 1 armL"""
-    if isinstance(a, str):
-        return ARM_PRESETS[a]
-    if a and a[0] == "ik":
-        shw = (150 if S["kind"] == "woman" else 172) * S["build"]
-        return ik_angles((side * shw * 0.92, 60), (a[1], a[2]), 300, 270, side, len(a) > 3 and a[3] == "down")
-    return a
-
-
-def arm_mix(S, a, b, k, side):
-    """the arm moving smoothly from pose a to pose b as k goes 0 -> 1 (no snapping between poses)"""
-    if k <= 0.0:
-        return a
-    if k >= 1.0:
-        return b
-    a1, a2 = arm_angles(S, a, side)
-    b1, b2 = arm_angles(S, b, side)
-    return (lerp(a1, b1, k), lerp(a2, b2, k))
+arm_mix = arm_between                # the arm moving smoothly from pose a to pose b as k goes 0 -> 1 (it used to turn the angles, which swung it across the face)
 
 
 # ---------------------------------------------------------------- the stone, the kneeling div, the raised glass
@@ -119,7 +101,8 @@ def raised_glass(t, x, feet, s, up=1.0, lines=(), seed=0, glass=True, arm=None, 
     body-coords target instead)"""
     yn = feet - FEET * HASAN["bs"] * s
     bx, by = arm or (lerp(120, 170, up), lerp(160, -430, up))
-    q = dict(turn=0.25, gx=0.6, gy=-0.3, brow=0.3, furrow=0.4, armL=("ik", bx, by, "down"), armR="relaxed", wind=0.3)
+    armL = ("ik", bx, by, "down") if arm else arm_between(HASAN, ("ik", 120, 160, "auto"), ("ik", 170, -430, "down"), up, 1)
+    q = dict(turn=0.25, gx=0.6, gy=-0.3, brow=0.3, furrow=0.4, armL=armL, armR="relaxed", wind=0.3)
     q.update(kw)
     hx, hy = hand_xy(HASAN, x, yn, s, bx, by)
     o = life_glass(hx + 2 * s / 0.34, hy + 40 * s / 0.34, s * 1.6, t, 1.0, seed=seed + 1) if glass else ""
@@ -285,7 +268,7 @@ def s3():
         walk = ramp(t, th + 1.4, d)
         x = lerp(DX, DX + 500, walk)
         # the club raised high at his side (the fist out past the mane, the club leaning away), so it never covers his face as he roars
-        armL = ("ik", lerp(lerp(330, 430, up), 520, hit), lerp(lerp(250, -330, up), 120, hit), "down")
+        armL = arm_between(DIV, arm_between(DIV, ("ik", 330, 250, "auto"), ("ik", 430, -330, "down"), up, 1), ("ik", 520, 120, "down"), hit, 1)
         q = dict(legs="walk" if walk > 0.01 else "stand", phase=t * 3.4, turn=0.4, gx=0.8, gy=0.2, brow=-0.4, furrow=1.2, armL=armL,
                  propL=("club", lerp(lerp(5, 12, up), 85, hit)), armR=(30, 40), nod=6 * hit)
         o += at_feet(DIV, tpm(LB, t, 22, 0.6 * pulse(t, 0.25, 1.6, 0.2), None, **q), t, x, DF, DSs)
@@ -442,7 +425,8 @@ def s4():
             u = t - tt
             o += life_glass(hx + 60 + 300 * u, hy + 90 + 2600 * u * u + 600 * u, 1.0, t, 1.0, tilt=200 * u, seed=36)
         q = hasan_pose(LD, t, 37, turn=0.25, gx=0.9 - 0.4 * throw, gy=0.4 + 0.8 * throw, brow=-0.2 + 0.2 * throw, furrow=1.0, smile=0.0,
-                       armL=("ik", bx, by), armR="hip", wind=0.3, nod=10 * throw)
+                       armL=arm_between(HASAN, arm_between(HASAN, ("ik", 190, -560), ("ik", 120, -620), wind_up, 1), ("ik", 330, 160, "auto"), throw, 1),
+                       armR="hip", wind=0.3, nod=10 * throw)
         return o + at_neck(HASAN, q, t, xD, ynD, sD)
     shots.append(Shot(d, roots("dawn", blur=8), midD, cam=cam_push(1.0, 1.05, 540, 800, d), light=DAWN_CLOSE, grade="warm", bloom=0.6))
 
@@ -570,10 +554,9 @@ def s5():
 
     def midD(t):
         cheeks = ramp(t, 0.1, 0.4)
-        hx = lambda sd: xD + sd * lerp(230, 112, cheeks)
+        to = lambda sd: arm_between(MOTHER, "relaxed", neck_ik(MOTHER, xD, ynD, sD, xD + sd * 112, ynD - 100, down="auto"), cheeks, sd)
         q = tpm(LD, t, 60, 0.3, 0.8, turn=0.2, gx=0.6 * math.sin(t * 3), gy=0.0, brow=1.4, furrow=-0.9, sad=0.0, nod=-4,
-                armL=neck_ik(MOTHER, xD, ynD, sD, hx(1), lerp(ynD + 300, ynD - 100, cheeks), down=True),
-                armR=neck_ik(MOTHER, xD, ynD, sD, hx(-1), lerp(ynD + 300, ynD - 100, cheeks), down=True), openL=True, openR=True, wind=0.2)
+                armL=to(1), armR=to(-1), openL=True, openR=True, wind=0.2)
         q["blink"] = 0.0
         return at_neck(MOTHER, q, t, xD, ynD, sD)
     shots.append(Shot(d, village(True, blur=8), midD, cam=cam_push(1.0, 1.05, 540, 820, d), light=MORNING_V, grade="warm", bloom=0.5, fade_out=0.4))
