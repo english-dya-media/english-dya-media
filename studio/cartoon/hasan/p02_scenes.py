@@ -9,7 +9,7 @@ import math, random
 import numpy as np
 from PIL import Image, ImageFilter, ImageDraw
 from film import Shot, W, H, ease, lerp, talk_pose, blink_at, cam_push, Motes, svg_render
-from chars import pose, FEET, OUT, smooth_path
+from chars import pose, FEET, OUT, smooth_path, arm_between
 from stage import at_neck, at_feet, Glow
 import bgs, hbg
 from cast import *
@@ -447,9 +447,10 @@ def strike_pose(t, raise_t, strike_t, hits, x, feet, s):
     up = ramp(t, raise_t, raise_t + 0.7)
     hit = club_hits(t, hits) if t >= hits[0] - 0.2 else 0.0
     # before the raise: the club held up at his side, the arm out to the left and clear of his face (like ("ik", -300, 120))
-    hx = lerp(lerp(x - 190, x - 260, up), x - 420, hit); hy = lerp(lerp(feet - 726, feet - 1230, up), feet - 1000, hit)
+    held, raised = ik_feet(DIV, x, feet, s, x - 190, feet - 726), ik_feet(DIV, x, feet, s, x - 260, feet - 1230)
+    landed = ik_feet(DIV, x, feet, s, x - 420, feet - 1000, down=True)
     ang = lerp(lerp(-10, 40, up), -180, hit)          # landed: the arm stretched out over the bed, the club hammering straight down on it
-    return ik_feet(DIV, x, feet, s, hx, hy, down=hit > 0.05), ang
+    return arm_between(DIV, arm_between(DIV, held, raised, up, -1), landed, hit, -1), ang
 
 
 def s1():
@@ -593,12 +594,8 @@ def s3():
         squeeze = ramp(t, tc - 0.15, tc)
         shake_ = 3 * math.sin(t * 50) * pulse(t, tc - 0.4, tc + 0.1, 0.1)
         X, Y = UP[0] + shake_, UP[1] + shake_
-        if up > 0:
-            armL = neck_ik(HASAN, xE, ynE, sE, lerp(BUNDLE_AT[0] + 40, X, up), lerp(BUNDLE_AT[1], Y, up), down=True)
-        elif reach > 0:
-            armL = neck_ik(HASAN, xE, ynE, sE, lerp(xE + 200, BUNDLE_AT[0] + 40, reach), lerp(ynE + 280, BUNDLE_AT[1], reach), down=True)
-        else:
-            armL = "hip"
+        in_bundle = neck_ik(HASAN, xE, ynE, sE, BUNDLE_AT[0] + 40, BUNDLE_AT[1], down="auto")
+        armL = arm_between(HASAN, arm_between(HASAN, "hip", in_bundle, reach, 1), neck_ik(HASAN, xE, ynE, sE, X, Y, down=True), up, 1)
         q = tp(LE, t, 37, turn=0.25, gx=0.6 + 0.3 * up, gy=-0.6 - 0.8 * up, brow=0.5, furrow=-0.2 - 0.6 * squeeze * (1 - ramp(t, tc + 0.4, tc + 0.8)),
                smile=0.5 + 0.4 * ramp(t, tc + 0.6, tc + 1.0), armL=armL, propL="egg" if (up > 0.05 and squeeze < 1) else None,
                armR=("ik", -60, 330), propR="bundle", wind=0.3)
@@ -711,12 +708,8 @@ def s4():
     def midC(t):
         cover = ramp(t, e0, e1) * (1 - ramp(t, tp_ + 0.4, tp_ + 0.9))
         shut = ramp(t, e0, e1) * (1 - ramp(t, tp_, tp_ + 0.3))
-        if cover > 0.02:
-            ex = lambda sd: DR[0] + sd * lerp(150, 92, cover)
-            armL = ik_feet(DIV, DR[0], DR[1], DR[2], ex(1), lerp(ynD + 180, ynD - 130, cover), down=True)
-            armR = ik_feet(DIV, DR[0], DR[1], DR[2], ex(-1) - 16, lerp(ynD + 180, ynD - 130, cover), down=True)
-        else:
-            armL, armR = (18, 30), (18, 30)
+        armL = arm_between(DIV, (18, 30), ik_feet(DIV, DR[0], DR[1], DR[2], DR[0] + 92, ynD - 130, down=True), cover, 1)
+        armR = arm_between(DIV, (18, 30), ik_feet(DIV, DR[0], DR[1], DR[2], DR[0] - 108, ynD - 130, down=True), cover, -1)
         dq = dict(furrow=1.3 * shut + 0.2, brow=-0.3 + 1.0 * (1 - shut) * ramp(t, tp_, tp_ + 0.3), gy=0.6, armL=armL, armR=armR, nod=6)
         dq["blink"] = 0.95 * shut
         o = _club_lying(DR[0] - 230, DR[1] - 10, 0.68) + div_two(t, LCd, 44, **dq)
@@ -743,7 +736,7 @@ def s4():
     ynH = hasan_neck_two()
     topH = head_top(HASAN, ynH, HR[2])
     R = 92                                   # the rock's radius
-    P0, P1, P2 = (DR[0] + 30, DR[1] - 330), (DR[0] + 250, ynD - 40), (DR[0] + 10, ynD - 390)
+    P0, P1, P2 = (DR[0] + 30, DR[1] - 330), (DR[0] + 90, ynD - 40), (DR[0] + 10, ynD - 390)
 
     def rock_at(t):
         pick = ramp(t, 0.3, 0.9)
@@ -761,13 +754,13 @@ def s4():
         throw = ramp(t, th - 0.1, th + 0.12)
         follow = ramp(t, th, th + 0.25) * (1 - ramp(t, th + 0.7, th + 1.0))
         shade = ramp(t, th + 0.75, th + 1.05)
-        if t < th:
-            armL = ik_feet(DIV, DR[0], DR[1], DR[2], rx + R * 0.75, ry + R * 0.35, down=True)
-            armR = ik_feet(DIV, DR[0], DR[1], DR[2], rx - R * 0.75, ry + R * 0.35, down=True)
-        elif shade > 0.02:
-            armR = ik_feet(DIV, DR[0], DR[1], DR[2], DR[0] - 46, ynD - 236, down=True); armL = (18, 30)
-        else:
-            armL, armR = (lerp(150, 70, follow), 10), (lerp(150, 120, follow), 10)
+        rk = rock_at(min(t, th))
+        armL = ik_feet(DIV, DR[0], DR[1], DR[2], rk[0] + R * 0.75, rk[1] + R * 0.35, down="auto")
+        armR = ik_feet(DIV, DR[0], DR[1], DR[2], rk[0] - R * 0.75, rk[1] + R * 0.35, down="auto")
+        if t >= th:                                                          # the arms fly out after the rock, then down and up to shade his eyes
+            out = ramp(t, th, th + 0.12)
+            armL = arm_between(DIV, arm_between(DIV, armL, (lerp(150, 70, follow), 10), out, 1), (18, 30), shade, 1)
+            armR = arm_between(DIV, arm_between(DIV, armR, (lerp(150, 120, follow), 10), out, -1), ik_feet(DIV, DR[0], DR[1], DR[2], DR[0] - 46, ynD - 236, down=True), shade, -1)
         dq = dict(gx=-0.6 - 0.4 * max(throw, shade), gy=0.6 - 2.4 * max(throw, shade), nod=-10 * max(throw, shade) + 8 * ramp(t, 0.3, 0.9) * (1 - ramp(t, 0.9, 1.6)),
                   furrow=1.0 + 0.4 * ramp(t, 1.0, 2.2) * (1 - throw), brow=-0.2 + 0.5 * shade, armL=armL, armR=armR, turn=-0.35 - 0.1 * shade)
         o = _club_lying(DR[0] - 230, DR[1] - 10, 0.68) + div_two(t, LD, 46, mo=0.35 * pulse(t, th - 0.15, th + 0.4, 0.1), **dq)
@@ -806,7 +799,10 @@ def s4():
         # the hand: up to the head, down in front with the bird on the fist, back for the throw, up and open
         X = lerp(lerp(lerp(lerp(560, xE + 40, reach), 650, down_), 600, windup), 740, toss)
         Y = lerp(lerp(lerp(lerp(1100, topE + 30, reach), 780, down_), 900, windup), 520, toss)
-        armL = neck_ik(HASAN, xE, ynE, sE, X, Y, down=True)
+        at = lambda x_, y_, down="auto": neck_ik(HASAN, xE, ynE, sE, x_, y_, down=down)
+        armL = arm_between(HASAN, at(560, 1100), at(xE + 40, topE + 30, True), reach, 1)      # the elbow out beside his head, never over his eyes
+        for pose_, k_ in ((at(650, 780), down_), (at(600, 900), windup), (at(740, 520), toss)):
+            armL = arm_between(HASAN, armL, pose_, k_, 1)
         q = tp(LE, t, 48, turn=0.25, gx=0.6 - 0.9 * (1 - reach) * ramp(t, 0.0, 0.2), gy=-0.8 - 1.4 * (1 - reach) - 0.8 * toss, brow=0.6, furrow=-0.3, smile=0.6,
                armL=armL, openL=toss > 0.5, armR=("ik", -60, 330), propR="bundle", wind=0.3)
         o = at_neck(HASAN, q, t, xE, ynE, sE)
@@ -929,8 +925,8 @@ def s6():
     def midA(t):
         rub = pulse(t, 2.6, 3.4, 0.15)
         X = xA + 10 * math.sin(t * 22) * rub
-        q = tp(LA, t, 61, legs="sit", turn=0.15, gx=-0.6, gy=0.1, brow=-0.2, furrow=0.9, smile=0.6, armL=(neck_ik(HASAN, xA, ynA, sA, X + 10, ynA + 170, down=True) if rub > 0.3 else "chest"),
-               armR=(neck_ik(HASAN, xA, ynA, sA, X - 10, ynA + 170, down=True) if rub > 0.3 else "chest"), wind=0.0)
+        rubbing = lambda sd: arm_between(HASAN, "chest", neck_ik(HASAN, xA, ynA, sA, X + sd * 22, ynA + 250 - sd * 8, down="auto"), rub, sd)
+        q = tp(LA, t, 61, legs="sit", turn=0.15, gx=-0.6, gy=0.1, brow=-0.2, furrow=0.9, smile=0.6, armL=rubbing(1), armR=rubbing(-1), wind=0.0)
         q["blink"] = max(q["blink"], 0.3)
         seat = seat_neck(HASAN, 0, sA) * -1 + ynA          # the mattress he sits on, right under him
         mat = (f'<rect x="-60" y="{seat - 30:.0f}" width="1200" height="150" rx="40" fill="#b8503a" stroke="{OUT}" stroke-width="6"/>'
@@ -1078,10 +1074,9 @@ def s7():
     def midB(t):
         jit = 3 * math.sin(t * 45) + 2 * math.sin(t * 61)
         cheeks = ramp(t, 0.1, 0.4)
-        hx = lambda sd: xB + sd * lerp(260, 128, cheeks)
+        to = lambda sd: arm_between(DIV, (18, 30), neck_ik(DIV, xB, ynB, sB, xB + sd * 128, ynB - 90, down="auto"), cheeks, sd)
         q = tpm(LB, t, 73, mo=0.45, turn=-0.1, gx=-0.3, gy=0.2, brow=1.5, furrow=-1.0, nod=-4, tilt=jit * 0.4,
-                armL=neck_ik(DIV, xB, ynB, sB, hx(1), lerp(ynB + 300, ynB - 90, cheeks), down=True),
-                armR=neck_ik(DIV, xB, ynB, sB, hx(-1), lerp(ynB + 300, ynB - 90, cheeks), down=True), openL=True, openR=True, wind=0.3)
+                armL=to(1), armR=to(-1), openL=True, openR=True, wind=0.3)
         q["blink"] = min(q["blink"], 0.3)
         o = at_neck(DIV, q, t, xB + jit, ynB, sB)
         o += "".join(f'<path d="M {xB + sd * (150 + 30 * ((t * 1.3 + k * 0.5) % 1)):.0f} {ynB - 340 + 260 * ((t * 1.3 + k * 0.5) % 1):.0f} c {sd * 10} 10, {sd * 10} 22, 0 26 '
@@ -1105,8 +1100,8 @@ def s7():
         glance = pulse(t, 1.0, 2.4, 0.2) + pulse(t, 4.4, 5.0, 0.15)
         wv = 40 * math.sin(t * 13)
         dq = dict(gx=-0.8 + 0.4 * min(1, glance), gy=0.4 - 2.4 * min(1, glance), brow=0.9, furrow=-0.5, smile=0.4 * wave,
-                  armL=("ik", lerp(300, 340 + wv, wave), lerp(560, -40, wave), "down") if wave > 0.02 else (18, 30),
-                  armR=("ik", lerp(-300, -340 + wv, wave), lerp(560, -40, wave), "down") if wave > 0.02 else (18, 30), openL=wave > 0.5, openR=wave > 0.5)
+                  armL=arm_between(DIV, (18, 30), ("ik", 340 + wv, -40, "down"), wave, 1),
+                  armR=arm_between(DIV, (18, 30), ("ik", -340 + wv, -40, "down"), wave, -1), openL=wave > 0.5, openR=wave > 0.5)
         o += div_cave(t, LCd, 75, **dq)
         return o
     shots.append(Shot(d, cave("morning"), midC, fg=jar_img("morning"), cam=cam_push(1.04, 1.0, 540, 900, d), bg_par=1.0, light=MORN_C, grade="warm", bloom=0.6,
