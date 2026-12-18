@@ -1722,6 +1722,17 @@ def arm_joints(S, preset, side):
     e, h = arm_pts(sh, a1, a2, 300, 270, side)
     return sh, e, h, a1, a2
 
+def arm_between(S, a, b, k, side):
+    """the arm on its way from pose a to pose b (k 0..1; side -1 armR, 1 armL): hand and elbow go straight from one place to the other, so the arm
+    never flips across the chest or the face on the way, as an "ik" target or the angles moved in steps do (a and b: any pose arm_joints takes).
+    The hand's path is the straight line between the two hands: a prop drawn by the scene can follow the same lerp."""
+    if k <= 0.0:
+        return a
+    if k >= 1.0:
+        return b
+    (_, e0, h0, *_), (_, e1, h1, *_) = arm_joints(S, a, side), arm_joints(S, b, side)
+    return ("to", lerp(h0[0], h1[0], k), lerp(h0[1], h1[1], k), lerp(e0[0], e1[0], k), lerp(e0[1], e1[1], k))
+
 def arm(c, S, p, t, side, preset, bs):
     sh, e, h, a1, a2 = arm_joints(S, preset, side)
     sleeve = S["col"] if S["garment"] != "dress" else S["col"]

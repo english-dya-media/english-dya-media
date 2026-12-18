@@ -7,7 +7,7 @@ import math, random
 import numpy as np
 from PIL import Image, ImageFilter, ImageDraw, ImageOps
 from film import Shot, W, H, ease, lerp, blink_at, cam_push, Motes, svg_render
-from chars import FEET, OUT
+from chars import FEET, OUT, arm_between
 from stage import at_neck, at_feet, Glow, glow_img
 import bgs, lbg
 from cast import *
@@ -278,8 +278,8 @@ def s3():
         nod = ease((t - 2.6) / 0.3) * (1 - ease((t - 3.1) / 0.3))
         reach = ease((t - 2.4) / 0.7)
         shoulder = (mx + ms * 150, my - FEET * ms + ms * 64)
-        hand = (lerp(zx - 150, shoulder[0] + 6, reach), lerp(zy - 560, shoulder[1] + 4, reach))
-        zq = zayd_q(t, [], 40, turn=-0.35, gx=-0.75, gy=0.2, sad=0.8, armR=feet_ik(ZAYD, zx, zy, zs, *hand, down=True) if reach > 0.01 else "relaxed")
+        zq = zayd_q(t, [], 40, turn=-0.35, gx=-0.75, gy=0.2, sad=0.8,
+                    armR=arm_between(ZAYD, "relaxed", feet_ik(ZAYD, zx, zy, zs, shoulder[0] + 6, shoulder[1] + 4, down=True), reach, -1))
         zq["nod"] += 14 * nod
         return (o + walk_shadow(mx, my, ms, right=True, a=0.18) + walk_shadow(zx, zy, zs, right=True, a=0.18)
                 + at_feet(MAJNUN, mq, t, mx, my, ms) + at_feet(ZAYD, zq, t, zx, zy, zs))
