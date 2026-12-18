@@ -1,0 +1,17 @@
+How does a satellite about 700 km up notice a slope creeping by a few millimetres?
+
+InSAR compares two radar images of the same ground, taken from the same orbit a few days apart. If the ground moved in between, the echo comes back slightly out of step with the first one. That offset is the phase shift, and it is what the figure is built around.
+
+Reading the figure:
+
+• The phase shift grows with the movement along the radar's line of sight: Δφ = 4π·d / λ.
+• One full colour cycle on an interferogram (one fringe) is half a wavelength. For the C-band radar of Sentinel-1 (5.55 cm) that is about 2.8 cm.
+• The radar only senses the part of the movement that points towards it or away from it. A slope moving across the beam can look stable.
+• Stacks of many images, over months and years, bring this down to millimetres per year.
+
+Good at: slow movement over wide areas, with nothing installed on the slope, and an archive to look back on.
+Blind to: fast movement (the phase wraps), dense vegetation and snow, and movement in the north–south direction.
+
+It shows where the surface moves and how fast. What happens at depth still needs instruments in the ground.
+
+#InSAR #Landslides #SlopeStability #GeotechnicalEngineering

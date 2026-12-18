@@ -1,0 +1,149 @@
+# GeoWorks concept figures: topic pool
+
+One figure a day on the GeoWorks LinkedIn Page, next to the daily Short. The owner's instruction (18 Dec 2026):
+**concept figures only, drawn from general knowledge, related to the themes of his research, no software, posted
+automatically, every day, topic and time picked at random.** The rules and the daily steps are in `RUNBOOK.md`
+("Daily figure"). `python3 studio/lib/pick.py YYYY-MM-DD` draws the topic and the time for a date.
+
+Each entry says what to draw and which standard facts carry it. "Check" means: confirm it with a web search in the
+same run before it goes on the figure; if it cannot be confirmed, leave it out. Entries marked "verified" were
+confirmed on the date given, but check again whatever you add beyond them.
+
+## Monitoring
+
+### F06 · Monitoring across scales
+One slope seen three ways: from orbit (radar satellites: wide area, surface only, days between passes), from the
+ground (radar, total station, GNSS: one slope, surface points), and in boreholes (inclinometers, extensometers,
+piezometers: one line, but at depth). The point: no single method sees everything. No performance numbers unless checked.
+
+### F07 · How an inclinometer builds a profile
+A grooved casing in a borehole. Tilt θ is measured over each interval of length L; the sideways offset of that
+interval is L·sin θ; the offsets are added from the bottom up, and the kink in the summed profile marks the slip surface.
+
+### F08 · Manual probe vs in-place chain
+Manual: one probe pulled through the casing by a person, a full profile, but only on the days someone visits.
+In-place: sensors left in the hole, read automatically, alarms possible, positions fixed at installation.
+Generic only: no product, no maker, nothing about any particular device.
+
+### F13 · Inclinometers must reach stable ground
+Two boreholes on the same slide. One stops inside the moving mass and moves with it, so its profile shows nothing.
+The other is anchored below the slip surface and shows the step. The profile is relative to the bottom of the casing.
+
+### F14 · Piezometer types
+Open standpipe (simple, but slow to respond in clay: time lag) and sealed electric sensors such as the vibrating-wire
+type (fast, automatic). What each reads, and why response time matters on a slope. Check any name or date used.
+
+### F25 · Accuracy, precision, resolution
+The target picture (accurate and precise, precise but biased, scattered), plus resolution as the smallest change an
+instrument can show. For watching a trend, repeatability matters more than absolute accuracy.
+
+### F26 · MEMS tilt sensing
+A tiny proof mass on springs feels the part of gravity along its axis: a = g·sin θ, so θ = asin(a / g). Three axes
+give the tilt in any direction. The principle only: nothing about any particular sensor or device.
+
+### F27 · InSAR in one picture
+Two radar passes, phase shift Δφ = 4π·d / λ along the line of sight, one fringe = λ / 2 (Sentinel-1: λ = 5.55 cm,
+one fringe ≈ 2.8 cm; repeat cycle 12 days per satellite, 6 with two; verified 18 Dec 2026). Made on 18 Dec 2026.
+
+## Landslide behaviour
+
+### F01 · Anatomy of a landslide
+Cross-section of a rotational slide with the standard names: crown, main scarp, head, minor scarp, main body,
+surface of rupture, foot, toe. Check the names against the international nomenclature (Varnes 1978; IAEG/WP-WLI) first.
+
+### F02 · Landslide velocity classes
+The seven-class ladder: extremely rapid > 5 m/s, very rapid > 3 m/min, rapid > 1.8 m/h, moderate > 13 m/month,
+slow > 1.6 m/year, very slow > 16 mm/year, extremely slow below that (Cruden & Varnes 1996; verified 18 Dec 2026).
+Each class spans a factor of 100.
+
+### F03 · Types of landslide movement
+Fall, topple, slide (rotational and translational), spread, flow: one small sketch each (Varnes 1978; Cruden & Varnes 1996).
+
+### F04 · Three stages of creep
+Displacement against time: primary (slowing down), secondary (steady rate), tertiary (speeding up to failure), with
+the velocity curve underneath. No numbers.
+
+### F05 · Inverse velocity forecast
+Plot 1 / velocity against time; when a slope accelerates towards failure the points fall towards zero, and the
+crossing of the trend with the time axis estimates the failure time (Fukuzono 1985; Voight 1988: check before
+naming). Only for an accelerating slope; noisy data and changing rain break the trend.
+
+### F16 · Displacement, velocity, acceleration
+Three stacked curves for the same slope. Velocity is the slope of the displacement curve, acceleration the slope of
+the velocity curve. Why warnings are set on velocity and acceleration rather than on total displacement.
+
+### F18 · Shallow vs deep-seated landslides
+Shallow: a few metres of soil, short intense rain, fast, often turn into debris flows. Deep-seated: tens of metres,
+long wet periods and groundwater, slow, active for years. No fixed depth limit (definitions differ).
+
+### F28 · Causes vs triggers
+What prepares a slope (geology, weathering, steepening, loss of vegetation) and what sets it off (intense or long
+rain, snowmelt, earthquakes, erosion at the toe, excavation or loading, rapid drawdown).
+
+## Water and climate
+
+### F09 · From rain to failure
+The chain: rain infiltrates → pore pressure rises (or suction is lost) → effective stress falls → shear strength
+falls → factor of safety drops below 1.
+
+### F10 · Rainfall intensity–duration threshold
+Log–log plot of mean intensity against duration with the line I = α·D^(−β). Caine (1980): I = 14.82·D^(−0.39), I in
+mm/h and D in hours, from 73 events worldwide (verified 18 Dec 2026). Below the line slides are unlikely. Thresholds
+are regional, and the wetness of the ground before the storm matters.
+
+### F17 · Climate change and slopes
+Warmer air holds more water, so rain comes in heavier bursts → more shallow slides and debris flows. Thawing
+permafrost and retreating glaciers → rock-slope failures in high mountains. Long dry spells, then heavy rain →
+cracks and fast infiltration. Qualitative only; check any number or source before using it.
+
+### F22 · Drainage as a stabiliser
+The same slope with a high and a lowered water table. Lower pore pressure → higher effective stress → more strength →
+higher factor of safety. Kinds of drain: surface ditches, trench drains, sub-horizontal drains, wells.
+
+### F24 · Suction in unsaturated slopes
+Above the water table the pore water is in tension and pulls the grains together (extra strength). Rain fills the
+pores, the suction goes, and the strength drops without any rise of the water table. Extended Mohr–Coulomb
+(Fredlund et al. 1978): τ = c′ + (σ − u_a)·tan φ′ + (u_a − u_w)·tan φ_b. Check before use.
+
+## Stability analysis and design
+
+### F11 · Limit equilibrium vs strength reduction
+Limit equilibrium: a slip surface is assumed, the mass is cut into slices, FS = resisting / driving, and the search
+keeps the lowest. Strength reduction with finite elements: c′ and tan φ′ are divided by a factor until the model
+fails; that factor is FS and the failure surface appears by itself. No program names.
+
+### F12 · Peak and residual strength
+Shear stress against displacement for a stiff clay: a peak, a drop, then the residual value after large movement,
+when the particles have lined up along the slip surface. A first-time slide and a reactivated one sit at different
+points of the curve (Skempton 1964: check before naming). No numbers.
+
+### F15 · Early-warning loop
+Monitor → transmit → compare with thresholds → warn → respond → review the thresholds. The four elements of a
+people-centred system (risk knowledge, monitoring and warning, communication, response capability): check the
+wording against the UN source before use.
+
+### F21 · Slope stabilisation toolbox
+Four families: change the geometry (unload the head, add a berm at the toe), drain, support (walls, piles, anchors,
+nails), protect the surface (vegetation, erosion control). One small sketch each.
+
+### F23 · The observational method
+Design for the most probable conditions, decide in advance what to measure and what to do if a limit is passed,
+monitor during construction, act on the readings (Peck 1969: check his steps before listing them).
+
+## Soil–structure
+
+### F19 · The Winkler spring model
+A footing on a bed of independent springs: p = k_s·w, with k_s in kN/m³. The springs do not talk to each other, so
+the ground beside the footing does not move: the model's known weakness.
+
+### F20 · Size effect in plate load tests
+k_s is not a soil constant: a wider loaded area stresses the ground deeper and settles more under the same pressure.
+Terzaghi (1955): clay k_s = k_1·(B_1 / B); sand k_s = k_1·((B + B_1) / (2B))², with B_1 the plate width, usually
+0.3 m (verified 18 Dec 2026). A short worked example is welcome, computed in the code and checked by hand.
+
+## When the pool runs low
+
+When fewer than 5 topics are left, add 8 new ones in the same form (next free numbers, never a repeat), in the same
+commit as the day's figure. Stay inside these themes: landslide behaviour and forecasting, displacement and pore
+pressure monitoring, slope stability analysis, water and climate effects on slopes, soil–structure basics. Concepts
+only.

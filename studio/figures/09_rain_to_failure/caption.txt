@@ -1,0 +1,14 @@
+Why do slopes fail in the rain? Not mainly because the soil gets heavier.
+
+The figure follows the water. Rain soaks into the slope and the water table rises. On the potential slip surface the pore pressure u goes up, so the grains press on each other less: the effective stress σ′ = σ − u falls. Friction depends on that stress, so the shear strength τf = c′ + σ′·tan φ′ falls with it.
+
+Reading the figure:
+
+• The load on the slip surface barely changes during the storm. The strength does.
+• The factor of safety, strength divided by load, drifts down towards 1.
+• Water needs time to travel through the soil, so failure can come hours or days after the rain has peaked.
+• Above the water table the same story runs through suction: wetting removes it, and the strength it gave goes with it.
+
+This is why pore pressure is measured on unstable slopes, and why drainage is one of the most effective repairs.
+
+#Landslides #SlopeStability #SoilMechanics #GeotechnicalEngineering

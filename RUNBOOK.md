@@ -47,7 +47,11 @@ This branch has nothing to do with the Instagram page whose studio lives on `mai
 | `studio/lib/voice.py` | narration lines → clips + recognition check (`build/clips/`) |
 | `studio/lib/timeline.py` | fits the animation to the clips (read its header: `cue`, `seg`, `until`) → `build/warp.json`, `build/narration_raw.wav` |
 | `studio/lib/finish.py` | renders, mixes, verifies → `build/final.mp4`, `build/final_sheet.jpg`, prints `VERIFY OK` |
-| `studio/lib/publish.sh` | uploads a video to the `geoworks-media` branch (overwritten each time) and prints its URL |
+| `studio/lib/publish.sh` | uploads a video to the `geoworks-media` branch, or a figure to `geoworks-figures` (each overwritten every time), and prints its URL |
+| `studio/lib/fig.js` | figures: page frame, `text`, `lines`, `label`, `card`, `heading`, `scene`, `ground`, `surface`, `axes`, `keep`, and the layout check |
+| `studio/lib/pick.py` | draws the figure topic and posting time for a date |
+| `studio/figures/NN_slug/` | `figure.js` (drawing), `caption.txt` |
+| `figures.json`, `FIGURES.md` | figures made (post id, date), and the pool of figure topics |
 | `studio/episodes/NN_slug/` | `episode.js` (drawing), `narration.json` (lines + timeline), `caption.txt` |
 | `episodes.json` | what has been made, its Metricool post id and date |
 | `BACKLOG.md` | the ordered list of topics still to make |
@@ -68,9 +72,11 @@ Run the Python tools and scripts from `studio/` (`python3 lib/voice.py episodes/
 from inside the episode's own folder.
 
 1. **Setup**: `bash setup.sh` (drawing library, voice and recognition models, about 0.5 GB, a few minutes).
-2. **Buffer check**: `getScheduledPosts` for brand `8620116`, from now to 10 days ahead. Count the LinkedIn posts
-   still to go. **3 or more: stop** (final reply "No action needed."). Otherwise make one episode; make a second
-   one in the same run only if fewer than 2 were waiting and there is time to do both well.
+2. **Buffer check**: `getScheduledPosts` for brand `8620116`, from now to 10 days ahead. Count the **videos**
+   still to go: LinkedIn posts whose media is an `.mp4`. The Page also gets one concept figure a day (media `.png`,
+   see "Daily figure"): figure posts are never counted here and never block a day. **3 or more videos: stop**
+   (final reply "No action needed."). Otherwise make one episode; make a second one in the same run only if fewer
+   than 2 videos were waiting and there is time to do both well.
 3. **Topic**: the first row of `BACKLOG.md` whose number is not in `episodes.json`. If fewer than 7 topics are left,
    add 10 more standard topics to the end of the backlog (none repeated) in the same commit.
 4. **Write the episode** in `episodes/NN_slug/`: `episode.js`, `narration.json`, `caption.txt`. Keep the format
@@ -89,8 +95,8 @@ from inside the episode's own folder.
 10. **Upload**: `bash lib/publish.sh episodes/NN_slug/build/final.mp4 NN` prints the URL.
 11. **Schedule** with `createScheduledPost`: brand `8620116`, providers `[{"network":"linkedin"}]`,
     `autoPublish` true, `media` = that URL, `text` = `caption.txt`, `linkedinData` `{"previewIncluded": true,
-    "type": "post"}`, date = **11:00 Europe/Rome on the first day that has no GeoWorks post yet**, tomorrow at the
-    earliest (never today, never two posts on one day). The `info` argument looks like this:
+    "type": "post"}`, date = **11:00 Europe/Rome on the first day that has no GeoWorks video yet**, tomorrow at the
+    earliest (never today, never two videos on one day; a figure on that day does not matter). The `info` argument looks like this:
     `{"autoPublish": true, "descendants": [], "draft": false, "firstCommentText": "", "hasNotReadNotes": false,
     "media": ["<URL>"], "mediaAltText": [], "providers": [{"network": "linkedin"}], "publicationDate":
     {"dateTime": "2026-12-19T11:00:00", "timezone": "Europe/Rome"}, "shortener": false, "text": "<caption>",
@@ -104,10 +110,61 @@ from inside the episode's own folder.
     `Short 03 (Liquefaction) is scheduled for 19 Dec, 11:00.` plus the post's `plannerUrl`, so he can look before it
     goes out. If something failed: one or two short lines saying what failed and what he has to do.
 
+## Daily figure
+
+Besides the Short, the Page gets **one concept figure a day**. The owner's words (18 Dec 2026): a figure with a
+description, from what he works on, no software, at random; then, when asked: concept figures only, from general
+knowledge but related to his topics, posted automatically, every day.
+
+**What a figure may contain.** A concept anyone can find in textbooks and standards, explained in one picture and
+drawn from scratch. Never his results, data, sites, papers in progress, devices, partners or companies. Never any
+software: no program named, shown or hinted at. Never a figure, layout or sentence copied from a book, paper or
+website. Every number, formula, name and date on the figure or in the caption is confirmed by a web search in the
+same run (a primary source, or two that agree); what cannot be confirmed is left out. Write the facts and where
+they were checked as a comment at the top of `figure.js`.
+
+**Format.** 1080 x 1350 (4:5), written at twice that size. A topic chip, a title of one or two lines with one
+orange word or phrase, one main picture, and two to four cards with the few facts that matter: about 70 words on
+the whole figure, body text 21 px or larger, nothing below 19 px. Orange = movement, load, the thing to notice;
+blue = water or the measuring signal. `figures/27_insar/` and `figures/09_rain_to_failure/` are the references
+(a picture with fact cards; a picture with numbered steps and a small chart). Use the helpers in `lib/fig.js`
+(`text`, `lines`, `label`, `card`, `heading`) for every piece of text so the layout check sees it, give texts a
+`maxWidth` inside cards, and mark drawings that text must stay off with `keep`.
+
+**Steps** (run from `studio/`; only `bash setup.sh figures` is needed, not the voice models):
+
+1. `getScheduledPosts` for brand `8620116`, from now to 3 days ahead, and read `figures.json`. A figure post is a
+   LinkedIn post whose media is a `.png`. Decide which days need one: **today**, if it has none and the time drawn
+   for today is still at least 45 minutes away; **tomorrow**, if it has none. Normally that is one figure
+   (tomorrow's). Nothing needed: final reply "No action needed."
+2. For each day needed: `python3 lib/pick.py YYYY-MM-DD` gives the topic and the time. Use exactly those.
+3. Read the topic's entry in `FIGURES.md`, check its facts on the web, then write `figures/NN_slug/figure.js`
+   (NN = the topic number) and `caption.txt`.
+4. `node figure.js` inside the folder must print `LAYOUT OK`. Then open `build/preview.png` and look at it: text on
+   top of drawings, arrows through labels, clipped shapes, a box where a symbol should be (the font lacks it: draw
+   it or rephrase), empty areas, anything a reader would misread. Fix and repeat until it is clean. Check the
+   picture against the facts once more: directions of arrows, which side is higher, units.
+5. Caption (`caption.txt`): it describes the figure. A first line that asks the question the figure answers, two or
+   three sentences on what it shows, "Reading the figure:" with three or four points, one closing line, three or
+   four hashtags. Plain text, 120 to 220 words, no links, no emojis, nothing about the Page, no claims about the
+   owner's work.
+6. `bash lib/publish.sh figures/NN_slug/build/figure.png NN` prints the URL.
+7. `createScheduledPost` exactly as for a video (same `info` shape, brand `8620116`, LinkedIn only, `autoPublish`
+   true), with `media` = that URL, `mediaAltText` = one sentence describing the picture, `text` = the caption, and
+   the date and time from step 2. The result must show `PENDING` and a media URL on `static.metricool.com`.
+8. Add the figure to `figures.json` (`id`, `slug`, `title`, `post`, `date`, `status` `scheduled`); set earlier
+   entries whose time has passed to `published`. Commit the figure folder (never `build/`), `figures.json` and
+   `FIGURES.md` to `geoworks-studio` and push.
+9. Final reply, one line: the title, the date and the time of each figure scheduled.
+
+If a step cannot be done properly, schedule nothing for that day and say so in the final reply: a missed day is
+better than a wrong figure.
+
 ## Never
 
 - Never publish immediately, never edit or delete posts that are already in Metricool, never schedule an episode
-  twice or a half-finished one, never post on a day that already has a GeoWorks post.
+  or a figure twice or half-finished, never put a second video on a day that already has one, nor a second figure
+  on a day that already has one (one video and one figure on the same day is the plan).
 - Never touch the Instagram brand (`7830959`), `main`, or the `media-*` branches. Do not spend money.
 - Never reuse a topic, and never copy figures, text or examples from a book, paper or website.
 
@@ -115,6 +172,8 @@ from inside the episode's own folder.
 
 - 6 Dec 2026: the channel is English, about his own software and geotechnical teaching, with schematic Shorts.
 - 17 Dec 2026: post such videos every day on the GeoWorks LinkedIn Page; the caption describes the video.
+- 18 Dec 2026: also one concept figure a day with a description: concepts only, from general knowledge, related to
+  his research themes, no software, posted automatically, random topic and time.
 - Branches cannot be deleted from this environment (`git push --delete` does nothing), which is why uploads go to
   one branch that is overwritten. Two leftovers from the first day, `media-geoworks` and `geoworks-media-02`, can
   be deleted by the owner on GitHub at any time.
