@@ -1,16 +1,19 @@
 """Find arms that look wrong in a part before it is rendered or scheduled: an elbow lying across the chest, or an arm standing out like a wing.
 python3 armscan.py leyli 8            -> one line per shot and arm: what is wrong, the pose, when (seconds of the part, samples every 0.5 s)
 python3 armscan.py leyli 8 sheet      -> also build/leyli/prev/arms_p08.jpg: one still of every shot it names, to look at them
+python3 armscan.py leyli 8 fine       -> 15 looks a second instead of 2: also arms that cross the chest or the face for a moment on their way from one
+                                         pose to another (cure: chars.arm_between), and arms lying over the face
 Needs no voices (about 10-30 s a part). It only points at shots: look at each and decide. Sweeping, digging,
 climbing, combing, working at the loom and a carried club are flagged too and are meant to look like that. The cure is nearly always the natural elbow,
 ("ik", x, y, "auto") or helpers with down="auto"; when a finished part needs it, re-render only those shots with repair.py."""
-import importlib, os, sys
+import importlib, math, os, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import series; NAME = series.from_argv()
 import chars, film
 import cast
 
-N, STEP = int(sys.argv[1]), 0.5
+FINE = "fine" in sys.argv[2:]
+N, STEP = int(sys.argv[1]), 1 / 15 if FINE else 0.5
 _lips = film.lips_data
 
 
@@ -27,7 +30,7 @@ drawn, _arm = [], chars.arm
 
 
 def arm(c, S, p, t, side, preset, bs):
-    drawn.append((S, side, preset) + tuple(chars.arm_joints(S, preset, side)[:3]))
+    drawn.append((S, side, preset, p.get("nod", 0)) + tuple(chars.arm_joints(S, preset, side)[:3]))
     return _arm(c, S, p, t, side, preset, bs)
 
 
@@ -42,6 +45,15 @@ def fault(side, shoulder, elbow, hand):
         return f"wing: elbow {out:.0f} out, only {drop:.0f} down"
     if drop < -40 and hand[1] > shoulder[1] - 60:
         return f"elbow {-drop:.0f} above the shoulder"
+
+
+def over_face(S, nod, a, b, rx, ry):
+    """does the part of the arm from a to b lie over the face?"""
+    k = S["hs"] / S["bs"]; cy = -150 * k + ({"boy": 34, "woman": 14}.get(S["kind"], 0) + nod) / S["bs"]
+    (ax, ay), (bx, by) = ((x / (rx * k), (y - cy) / (ry * k)) for x, y in (a[:2], b[:2]))
+    dx, dy = bx - ax, by - ay
+    u = max(0.0, min(1.0, -(ax * dx + ay * dy) / (dx * dx + dy * dy or 1)))
+    return math.hypot(ax + u * dx, ay + u * dy) < 1
 
 
 def main():
@@ -60,8 +72,10 @@ def main():
                             layer(t)
                         except Exception as e:                                  # never skip a shot silently
                             broken[f"{scene}#{k}"] = f"{type(e).__name__}: {e}"
-                for S, side, preset, shoulder, elbow, hand in drawn:
+                for S, side, preset, nod, shoulder, elbow, hand in drawn:
                     why = fault(side, shoulder, elbow, hand)
+                    if FINE and not why and (over_face(S, nod, elbow, hand, 55, 75) or over_face(S, nod, shoulder, elbow, 70, 95)):
+                        why = "over the face"
                     if why:
                         d = found.setdefault((f"{scene}#{k}", names.get(id(S), S["kind"]), "armR" if side < 0 else "armL"), [why, preset, t0 + t, t0 + t, 0, []])
                         d[3] = t0 + t; d[4] += 1; d[5].append(t)

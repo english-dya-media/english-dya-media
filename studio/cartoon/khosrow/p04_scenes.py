@@ -472,18 +472,18 @@ def s4():
 
     # F: Mahin Banu's feast at night: she sits under the canopy, Khosrow at her right, Shirin at her left; a lady plays the tanbur, the others
     # clap (narration)
-    wed = kbgc("wedding", lbg.wedding)
+    wed = kbgc("wedding_free", lambda: lbg.wedding(stands=False))      # no lamp stands: the two ladies would seem to sit on them
     cx, fy = lbg.WED_SEAT
     camF = cam_push(1.0, 1.06, 540, 1050, 4.6)
 
     def midF(t):
         o = seated(MAHIN_BANU, P(legs="sit", turn=0.0, gx=0.4 if t < 2.4 else -0.4, gy=0.1, smile=0.5, armL="relaxed", armR="relaxed",
                                  blink=blink_at(t, 61), breathe=math.sin(t * 2)), t, cx, fy, 0.33)
-        o += seated(KHOSROW_KING, P(legs="sit", turn=0.3, gx=0.7, gy=0.0, smile=0.45, brow=0.4, armL="relaxed", armR="relaxed",
+        o += seated(KHOSROW_KING, P(legs="sit", turn=0.3, gx=0.7, gy=0.0, smile=0.45, brow=0.4, armL="relaxed", armR="relaxed", cloak_len=0.64,
                                     blink=blink_at(t, 62), breathe=math.sin(t * 2 + 1)), t, 315, fy + 36, 0.33)
         o += seated(SHIRIN, P(legs="sit", turn=-0.3, gx=-0.7, gy=0.0 if t < 3.0 else 0.3, smile=0.55, brow=0.4, armL="relaxed", armR="relaxed",
                               blink=blink_at(t, 63), breathe=math.sin(t * 2 + 2)), t, 765, fy + 36, 0.32)
-        tq = P(legs="sit", turn=0.25, gx=0.5, gy=0.3, smile=0.6, armR=("ik", -60 + 14 * math.sin(t * 9), 360), armL=("ik", 210, 20), propR="tanbur",
+        tq = P(legs="sit", turn=0.25, gx=0.5, gy=0.3, smile=0.6, armR=("ik", -60 + 14 * math.sin(t * 9), 360), armL=("ik", 210, 20, "auto"), propR="tanbur",
                blink=blink_at(t, 64), breathe=math.sin(t * 2 + 3))
         o += seated(LADY_C, tq, t, 105, fy + 52, 0.3)
         clap_ = abs(math.sin(t * math.pi * 2))

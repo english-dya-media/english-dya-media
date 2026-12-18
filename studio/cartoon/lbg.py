@@ -672,10 +672,10 @@ def lamp_string(x0, y0, x1, y1, n, sag=40, seed=0):
     return o
 
 
-def wedding():
+def wedding(stands=True):
     """the wedding at night in Leyli's tribe: stars and a moon over dark dunes, the big black tent open and lit from inside (rugs, cushions,
     the bride's and groom's seat WED_SEAT under a gold-edged canopy), strings of lamps along its front and between tall poles, lamp stands
-    at the sides, carpets laid on the sand in front for the guests (WED_GROUND)"""
+    at the sides (stands=False: without them, when people sit at x ~105 / ~975), carpets laid on the sand in front for the guests (WED_GROUND)"""
     s = "<defs>" + FILTERS + _sky("night")
     gdefs, gs = _ground(WED_GROUND - 80, "night", 4400)
     s += gdefs + rg("warm", 540, 1250, 900, [(0, "#ffb060", 0.45), (0.5, "#a05a28", 0.15), (1, "#000", 0)]) + "</defs>"
@@ -700,7 +700,7 @@ def wedding():
         s += f'<path d="M {px} {WED_GROUND + 60} L {px} 760" stroke="#4a3018" stroke-width="9"/>'
     s += lamp_string(20, 770, 300, 860, 6, sag=30) + lamp_string(780, 860, 1060, 770, 6, sag=30)
     # lamp stands at the sides
-    for lx in (120, 960):
+    for lx in (120, 960) if stands else ():
         s += (f'<path d="M {lx} 1150 L {lx} {WED_GROUND + 40} M {lx - 40} {WED_GROUND + 40} L {lx + 40} {WED_GROUND + 40}" stroke="#8a6a2a" stroke-width="8"/>'
               f'<path d="M {lx - 40} 1140 C {lx - 36} 1170, {lx + 36} 1170, {lx + 46} 1136 L {lx + 64} 1128 L {lx + 36} 1134 Z" fill="#c8922e" stroke="#1b0f0a" stroke-width="3"/>'
               f'<circle cx="{lx + 50}" cy="1110" r="60" fill="#ffb050" opacity="0.35" filter="url(#b20)"/>'
