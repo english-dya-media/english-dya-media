@@ -141,12 +141,31 @@ def hands_over(S, s, *hands):
     return o
 
 
-def hugged(S, q, x, yf, s, lean=8):
-    """the painting pressed to the chest with the far (left) arm, its back to us: draw after the person, then the hand on top"""
+HUG_R, HUG_L = ("ik", -126, 262, "auto"), ("ik", 126, 262, "auto")       # the hands at the two side edges of a board held to the chest
+
+
+def grip(S, s, x, y, side, ang=0.0):
+    """a hand closing round the side edge of a board held to the chest: the edge at (x, y), side -1 = the board's left edge, 1 = its right one:
+    four fingers lying on the board, the back of the hand outside it. (Never draw two fists on a board in front of the chest.)"""
+    sk = SKINS[S["skin"]][0]
+    o = (f'<ellipse cx="{x + side * 13 * s:.1f}" cy="{y:.1f}" rx="{19 * s:.1f}" ry="{35 * s:.1f}" fill="{sk}" stroke="{OUT}" stroke-width="{max(1.2, 2.6 * s):.1f}"/>')
+    for k, ln in enumerate((27, 34, 35, 29)):
+        yy = y + (k - 1.5) * 16.5 * s
+        d = f'M {x + side * 12 * s:.1f} {yy:.1f} L {x - side * ln * s:.1f} {yy + 2.5 * s:.1f}'
+        o += (f'<path d="{d}" stroke="{OUT}" stroke-width="{18.5 * s:.1f}" stroke-linecap="round"/>'
+              f'<path d="{d}" stroke="{sk}" stroke-width="{max(1.0, 13.8 * s):.1f}" stroke-linecap="round"/>')
+    return f'<g transform="rotate({ang:.1f},{x:.1f},{y:.1f})">{o}</g>'
+
+
+def hugged(S, q, x, yf, s, lean=6):
+    """the painting held to the chest with the left arm (armL=HUG_L) round its side edge, its back to us; the other hand is free: draw after the person"""
+    k = s * 0.95
     hl = hand_at(S, q["armL"], 1, x, yf, s)
-    k = s * 1.0
-    cx, top = hl[0] + 30 * s, hl[1] - PH * k * 0.6
-    return portrait(cx, top, k, lean, back=True) + hands_over(S, s, (hl, 1))
+    ex, ey = hl[0] - 12 * s, hl[1]                                            # the edge the hand holds
+    cx, top = ex - PW * k / 2, ey - PH * k * 0.56
+    a = math.radians(lean)
+    gx, gy = cx + (ex - cx) * math.cos(a) - (ey - top) * math.sin(a), top + (ex - cx) * math.sin(a) + (ey - top) * math.cos(a)
+    return f'<g transform="translate({ex - gx:.1f},{ey - gy:.1f})">{portrait(cx, top, k, lean, back=True)}{grip(S, s, gx, gy, 1, lean)}</g>'
 
 
 def ring_svg(x, y, s=1.0):
@@ -351,9 +370,9 @@ def s3():
     hang_top = (th[0], th[1] + 100 * K)
     neck_a = AYF - 1290 * LADY_A["bs"] * AS
 
-    chest_r = hand_at(LADY_A, "chest", -1, AX, AYF, AS)
-    chest_l = hand_at(LADY_A, "chest", 1, AX, AYF, AS)
-    hug_c = ((chest_r[0] + chest_l[0]) / 2, (chest_r[1] + chest_l[1]) / 2 - 20)
+    chest_r = hand_at(LADY_A, HUG_R, -1, AX, AYF, AS)
+    chest_l = hand_at(LADY_A, HUG_L, 1, AX, AYF, AS)
+    hug_c = ((chest_r[0] + chest_l[0]) / 2, (chest_r[1] + chest_l[1]) / 2 - 20 * AS)
 
     def frame_c(t):
         """the painting's centre: hanging, lifted off its cord (1.0-1.4), brought to her chest (1.4-2.1)"""
@@ -370,13 +389,10 @@ def s3():
         reach = ease(t / 0.8)
         v = ease((t - 1.4) / 0.7)
         kk_ = lerp(K, AS * 0.95, v)
-        edge = (lerp(cx + PW * K / 2 - 6, cx - PW * kk_ / 2 + 6, v), cy - PH * kk_ * 0.15)
-        hug = ease((t - 2.0) / 0.4)
-        if t < 2.1:
-            armR = feet_ik(LADY_A, AX, AYF, AS, lerp(rest_r[0], edge[0], reach), lerp(rest_r[1], edge[1], reach), down="auto")
-            armL = "relaxed"
-        else:
-            armR = "chest"; armL = "chest"
+        edge = (cx + PW * kk_ / 2 + 6, cy - PH * kk_ * 0.1)                     # she holds the frame by its right side
+        armR = feet_ik(LADY_A, AX, AYF, AS, lerp(rest_r[0], edge[0], reach), lerp(rest_r[1], edge[1], reach), down="auto")
+        armR = arm_between(LADY_A, armR, HUG_R, ease((t - 1.85) / 0.45), -1)
+        armL = arm_between(LADY_A, "relaxed", HUG_L, ease((t - 1.6) / 0.6), 1)
         q = tp(LG, t, 46, turn=-0.25 if t < 2.4 else 0.25, gx=-0.5 if t < 2.4 else 0.7, gy=-0.6 if t < 1.6 else 0.0, brow=0.6, furrow=0.2,
                armR=armR, armL=armL, wind=0.4)
         sq = P(turn=-0.35, gx=-0.7, gy=-0.4 if t < 1.6 else -0.1, sad=0.25 + 0.35 * ease((t - 1.6) / 0.8), brow=0.6, furrow=-0.3, armL="relaxed",
@@ -388,9 +404,10 @@ def s3():
         kk = lerp(K, AS * 0.95, ease((t - 1.4) / 0.7))
         flip = ease((t - 1.9) / 0.4)
         o += flipped(cx, cy, kk, flip)
-        if t < 2.1:
-            return o + hands_over(LADY_A, AS, (hand_at(LADY_A, armR, -1, AX, AYF, AS), -1))
-        return o + hands_over(LADY_A, AS, (hand_at(LADY_A, "chest", -1, AX, AYF, AS), -1), (hand_at(LADY_A, "chest", 1, AX, AYF, AS), 1))
+        half = PW * kk / 2 * max(0.03, abs(math.cos(math.pi * flip)))
+        if flip < 0.5:
+            return o + grip(LADY_A, AS, cx + half, cy - PH * kk * 0.1, 1)
+        return o + grip(LADY_A, AS, cx - half, cy + 20 * AS, -1) + grip(LADY_A, AS, cx + half, cy + 20 * AS, 1)
     G = Shot(3.4, tree(), midG, fg=trunk(), cam=cam_push(1.0, 1.03, 640, 900, 3.4), bg_par=1.0, light=TREEL, sun=SUN_MORNING, bloom=0.5,
              fx=[Petals(12, 305)])
 
@@ -462,8 +479,8 @@ def s4():
     SX, SYF, SS = 790, 1700, 0.66
     neck_s = SYF - 1290 * SHIRIN["bs"] * SS
     restS = hand_at(SHIRIN, "relaxed", -1, SX, SYF, SS)
-    chestS = [hand_at(SHIRIN, "chest", sd, SX, SYF, SS) for sd in (-1, 1)]
-    hugS = ((chestS[0][0] + chestS[1][0]) / 2, (chestS[0][1] + chestS[1][1]) / 2 - 20)
+    chestS = [hand_at(SHIRIN, h, sd, SX, SYF, SS) for h, sd in ((HUG_R, -1), (HUG_L, 1))]
+    hugS = ((chestS[0][0] + chestS[1][0]) / 2, (chestS[0][1] + chestS[1][1]) / 2 - 20 * SS)
     ht = (th[0], th[1] + 100 * K)
 
     def picD(t):
@@ -477,10 +494,11 @@ def s4():
     def midD(t):
         cx, cy, kk = picD(t)
         reach = ease((t - 0.1) / 0.6)
-        hug = t > 3.9
-        edge = (cx + PW * kk / 2 - 6, cy - PH * kk * 0.1)
-        armR = feet_ik(SHIRIN, SX, SYF, SS, lerp(restS[0], edge[0], reach), lerp(restS[1], edge[1], reach), down="auto") if not hug else "chest"
-        armL = "chest" if hug else "relaxed"
+        turn = ease((t - 3.7) / 0.4)                                             # the board turns its back to us
+        edge = (cx + PW * kk / 2 + 6, cy - PH * kk * 0.1)
+        armR = feet_ik(SHIRIN, SX, SYF, SS, lerp(restS[0], edge[0], reach), lerp(restS[1], edge[1], reach), down="auto")
+        armR = arm_between(SHIRIN, armR, HUG_R, ease((t - 3.6) / 0.55), -1)
+        armL = arm_between(SHIRIN, "relaxed", HUG_L, ease((t - 3.5) / 0.6), 1)
         q = tp(LD, t, 54, turn=-0.3, gx=-0.75, gy=-0.5 if t < 1.2 else -0.1, brow=0.6, furrow=-0.3, smile=0.2 + 0.35 * ease((t - 1.6) / 0.8),
                armR=armR, armL=armL, wind=0.4)
         o = ""
@@ -488,11 +506,12 @@ def s4():
             o += hanging(t + 3.0, th, K, seed=1, amp=1.0)
         o += shadow(SX, SYF, SS) + at_feet(SHIRIN, q, t, SX, SYF, SS)
         if t >= 0.8:
-            o += flipped(cx, cy, kk, ease((t - 3.7) / 0.4))
-            hands = [(hand_at(SHIRIN, armR, -1, SX, SYF, SS), -1)]
-            if armL != "relaxed":
-                hands.append((hand_at(SHIRIN, armL, 1, SX, SYF, SS), 1))
-            o += hands_over(SHIRIN, SS, *hands)
+            o += flipped(cx, cy, kk, turn)
+            half = PW * kk / 2 * max(0.03, abs(math.cos(math.pi * turn)))
+            if turn < 0.5:
+                o += grip(SHIRIN, SS, cx + half, cy - PH * kk * 0.1, 1)
+            else:
+                o += grip(SHIRIN, SS, cx - half, cy + 20 * SS, -1) + grip(SHIRIN, SS, cx + half, cy + 20 * SS, 1)
         return o
     D = Shot(4.6, tree(), midD, fg=trunk(), cam=cam_push(1.0, 1.06, 700, 820, 4.6), bg_par=1.0, light=TREEL, sun=SUN_MORNING, bloom=0.5,
              fx=[Petals(12, 404)])
@@ -502,8 +521,8 @@ def s4():
 
     def midE(t):
         look = math.sin(t * 1.5)
-        q = tp(LE, t, 55, turn=-0.3 + 0.35 * look, gx=-0.8 + 1.2 * (0.5 + 0.5 * look), gy=-0.1, brow=0.8, furrow=0.1, smile=0.0, armR="chest",
-               armL="chest", wind=0.5)
+        q = tp(LE, t, 55, turn=-0.3 + 0.35 * look, gx=-0.8 + 1.2 * (0.5 + 0.5 * look), gy=-0.1, brow=0.8, furrow=0.1, smile=0.0, armR=HUG_R,
+               armL=HUG_L, wind=0.5)
         return shadow(SX, SYF, SS) + at_feet(SHIRIN, q, t, SX, SYF, SS) + hugged_both(SHIRIN, q, SX, SYF, SS)
     E = Shot(4.2, tree(), midE, fg=trunk(), cam=cam_push(1.25, 1.3, 790, 760, 4.2), bg_par=1.0, light=TREEL, sun=SUN_MORNING, bloom=0.5,
              fx=[Petals(12, 405)])
@@ -517,8 +536,8 @@ def s4():
         bow = ease((t - 1.5) / 0.4) * (1 - ease((t - 2.4) / 0.5))
         pq = tp(LF, t, 56, legs="walk" if 0.05 < t < 1.2 else "stand", phase=t * 4.4, turn=0.35, gx=0.75, gy=0.0 + 0.5 * bow, nod=14 * bow, smile=0.6,
                 brow=0.5, armR="chest" if t > 1.4 else "relaxed", armL="relaxed", wind=0.4)
-        q = P(turn=-0.35, gx=-0.8, gy=0.0, brow=0.95 - 0.4 * ease((t - 2.4) / 0.8), furrow=-0.4, mouth_o=0.25 * (1 - ease((t - 1.0) / 0.6)), armR="chest",
-              armL="chest", wind=0.4, blink=blink_at(t, 57), breathe=math.sin(t * 2.4))
+        q = P(turn=-0.35, gx=-0.8, gy=0.0, brow=0.95 - 0.4 * ease((t - 2.4) / 0.8), furrow=-0.4, mouth_o=0.25 * (1 - ease((t - 1.0) / 0.6)), armR=HUG_R,
+              armL=HUG_L, wind=0.4, blink=blink_at(t, 57), breathe=math.sin(t * 2.4))
         return (shadow(x, 1680, 0.66) + at_feet(SHAPUR, pq, t, x, 1680, 0.66)
                 + shadow(830, 1700, SS) + at_feet(SHIRIN, q, t, 830, 1700, SS) + hugged_both(SHIRIN, q, 830, 1700, SS))
     F = Shot(4.2, tree(), midF, fg=trunk(), cam=cam_push(1.0, 1.04, 600, 900, 4.2), bg_par=1.0, light=TREEL, sun=SUN_MORNING, bloom=0.5,
@@ -540,11 +559,11 @@ def dust_trail(t, x, y, s, flip=False, col="#d8c8a4"):
 
 
 def hugged_both(S, q, x, yf, s):
-    """the painting pressed to the chest with both arms ("chest"), its back to us, the hands over it"""
-    hr = hand_at(S, "chest", -1, x, yf, s); hl = hand_at(S, "chest", 1, x, yf, s)
-    cx, cy = (hr[0] + hl[0]) / 2, (hr[1] + hl[1]) / 2 - 20
+    """the painting held to the chest with both arms (armR=HUG_R, armL=HUG_L), its back to us, the fingers round its side edges"""
+    hr = hand_at(S, HUG_R, -1, x, yf, s); hl = hand_at(S, HUG_L, 1, x, yf, s)
+    cx, cy = (hr[0] + hl[0]) / 2, (hr[1] + hl[1]) / 2 - 20 * s
     k = s * 0.95
-    return portrait(cx, cy - PH * k / 2, k, 0.0, back=True) + hands_over(S, s, (hr, -1), (hl, 1))
+    return (portrait(cx, cy - PH * k / 2, k, 0.0, back=True) + grip(S, s, cx - PW * k / 2, cy + 20 * s, -1) + grip(S, s, cx + PW * k / 2, cy + 20 * s, 1))
 
 
 # ================================================================ S5 the prince's ring (74.4-105.2)
@@ -556,8 +575,8 @@ def s5():
     LA = L(74.4, "p2s5a")
 
     def midA(t):
-        q = tp(LA, t, 61, turn=-0.25, gx=-0.6 if t < 2.2 else 0.0, gy=0.0 if t < 2.2 else 0.55, brow=0.7, furrow=-0.3, smile=0.1, armR="chest",
-               armL="chest", wind=0.4)
+        q = tp(LA, t, 61, turn=-0.25, gx=-0.6 if t < 2.2 else 0.0, gy=0.0 if t < 2.2 else 0.55, brow=0.7, furrow=-0.3, smile=0.1, armR=HUG_R,
+               armL=HUG_L, wind=0.4)
         return at_neck(SHIRIN, q, t, 560, 1000, 1.05) + hugged_both(SHIRIN, q, 560, yf_c(1000, 1.05, SHIRIN), 1.05)
     A = Shot(3.8, tb, midA, cam=cam_push(1.0, 1.04, 560, 860, 3.8), light=TREEL, sun=SUN_MORNING)
 
@@ -571,7 +590,7 @@ def s5():
     LC = L(83.4, "p2s5c")
 
     def midC(t):
-        q = tp(LC, t, 63, turn=-0.25, gx=-0.6, gy=-0.05, brow=0.95, furrow=-0.5, smile=0.15 * ease((t - 1.8) / 0.6), armR="chest", armL="chest", wind=0.4)
+        q = tp(LC, t, 63, turn=-0.25, gx=-0.6, gy=-0.05, brow=0.95, furrow=-0.5, smile=0.15 * ease((t - 1.8) / 0.6), armR=HUG_R, armL=HUG_L, wind=0.4)
         return at_neck(SHIRIN, q, t, 560, 1000, 1.05) + hugged_both(SHIRIN, q, 560, yf_c(1000, 1.05, SHIRIN), 1.05)
     C = Shot(3.0, tb, midC, cam=cam_push(1.0, 1.04, 560, 860, 3.0), light=TREEL, sun=SUN_MORNING)
 
@@ -603,7 +622,7 @@ def s5():
             tgt = (lerp(hand_p[0] + 20, chestS[0], back), lerp(hand_p[1] - 40, chestS[1], back))
         armR = feet_ik(SHIRIN, SX, SYF, SS, *tgt, down="auto")
         sq = P(turn=-0.35, gx=-0.75, gy=0.25 if 1.0 < t < GIVE + 0.4 else 0.0, brow=0.8, furrow=-0.3, smile=0.2 + 0.3 * ease((t - GIVE) / 0.6),
-               armR=armR, armL="chest", propR="ring" if t >= GIVE else None, wind=0.4, blink=blink_at(t, 66), breathe=math.sin(t * 2))
+               armR=armR, armL=HUG_L, propR="ring" if t >= GIVE else None, wind=0.4, blink=blink_at(t, 66), breathe=math.sin(t * 2))
         return (shadow(PX, PYF, PS) + at_feet(SHAPUR, pq, t, PX, PYF, PS)
                 + shadow(SX, SYF, SS) + at_feet(SHIRIN, sq, t, SX, SYF, SS) + hugged(SHIRIN, sq, SX, SYF, SS))
     ring_pos = lambda t: hand_at(SHAPUR, ("ik", 250, 320, "auto"), 1, PX, PYF, PS) if t < GIVE else tuple(
@@ -621,7 +640,7 @@ def s5():
 
     def midF(t):
         q = tp(LF, t, 67, turn=-0.2, gx=-0.45 if t < 2.2 else -0.7, gy=0.3 if t < 2.2 else -0.05, brow=0.6 + 0.3 * ease((t - 2.2) / 0.4), furrow=-0.4,
-               smile=0.3 if t < 2.0 else 0.05, sad=0.15 * ease((t - 2.2) / 0.4), armR=ring_arm(t), propR="ring", armL="chest", wind=0.4)
+               smile=0.3 if t < 2.0 else 0.05, sad=0.15 * ease((t - 2.2) / 0.4), armR=ring_arm(t), propR="ring", armL=HUG_L, wind=0.4)
         return at_neck(SHIRIN, q, t, 560, 1000, 1.05) + hugged(SHIRIN, q, 560, yf_c(1000, 1.05, SHIRIN), 1.05)
     camF = cam_push(1.0, 1.05, 560, 860, 4.0)
     ringF = lambda t: hand_at(SHIRIN, ring_arm(t), -1, 560, 1000, 1.05, neck=True)

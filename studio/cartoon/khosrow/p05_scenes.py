@@ -237,7 +237,7 @@ def s4():
 
     # C: Bahram's men lower their spears and walk over to the king (to the left); Bahram, alone, turns his black horse and gallops away
     # to the east (narration)
-    soldiers = [(700 - 75 * k + r.uniform(-15, 15), 1330 + 50 * (k % 3), 0.3 + 0.03 * (k % 3), r.uniform(0, 6), k) for k in range(9)]
+    soldiers = [(530 - 75 * k + r.uniform(-15, 15), 1330 + 50 * (k % 3), 0.3 + 0.03 * (k % 3), r.uniform(0, 6), k) for k in range(9)]
 
     def midC(t):
         o = ""
@@ -250,14 +250,14 @@ def s4():
                   blink=blink_at(t, 60 + k), breathe=math.sin(t * 2 + ph))
             o += shadow(x, y, s, col="#5a4020", a=0.2) + at_feet(REBEL, q, t, x, y, s)
         turn_ = ease((t - 2.4) / 0.4)
-        bx = 870 + (0 if t < 2.6 else 160 * (t - 2.6) + 60 * (t - 2.6) ** 2)
+        bx = 852 + (0 if t < 2.6 else 160 * (t - 2.6) + 60 * (t - 2.6) ** 2)
         bq = P(turn=-0.4 if turn_ < 0.5 else 0.4, gx=-0.85 if turn_ < 0.5 else 0.85, gy=0.0, furrow=0.9, brow=-0.2, armL="forward", armR="forward",
                wind=0.9, blink=blink_at(t, 70), legs="none")
         gait = "stand" if t < 2.6 else "gallop"
-        o += dust_trail(t, bx - 40, 1300, 0.4) if t > 2.6 else ""
-        o += mounted2(BAHRAM, bq, t, bx, 1300, 0.4, col="#141418", mane="#050508", blanket="#2a1a1e", gait=gait, seed=71, flip=turn_ < 0.5,
-                      far_col="#08080c")
-        return o
+        b = dust_trail(t, bx - 80, 1300, 0.74) if t > 2.6 else ""
+        b += mounted2(BAHRAM, bq, t, bx, 1300, 0.78, col="#141418", mane="#050508", blanket="#2a1a1e", gait=gait, seed=71, flip=turn_ < 0.5,
+                      far_col="#08080c")                                  # a little further back than his men, so as big as they are (rider = 0.31 x horse)
+        return b + o
     C = Shot(7.2, pl, midC, cam=cam_push(1.25, 1.29, 540, 1900, 7.2), bg_par=1.0, light=PLAINL, sun=SUN_PLAIN, bloom=0.5,
              fx=[Motes(30, 402, (240, 220, 190), (0, 400, W, 1500), (-20, -4), amax=60)], fade_out=0.5)
 

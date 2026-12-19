@@ -5,6 +5,8 @@
  jump    an arm or a head changes its pose from one frame to the next (film.Glide softens it when the shot is rendered again)
 python3 layoutscan.py khosrow 4          -> one line per finding: shot, what, who, when (seconds in the shot), measures
 python3 layoutscan.py khosrow 4 sheet    -> also build/khosrow/prev/layout_p04.jpg: a still of every shot it names (except jumps), to look at them
+python3 layoutscan.py khosrow 4 glide    -> also build/khosrow/prev/glide_p04.jpg: seven frames of every jump as it looks now, gliding (needs voices.py)
+Its last line lists the shots with jumps as repair.py takes them.
 It only points at shots: look at each and decide (a dream, a child, somebody far up a hill may be meant). Cure: move or scale the people, lift the
 camera (py < 0) or zoom, then repair.py for the shots of a finished part."""
 import importlib, math, os, re, sys
@@ -122,8 +124,10 @@ def main():
                 for j, S, what in (sh.glide.jumps() if sh.glide else ()):
                     found.setdefault((lab, "jump", f"{who(S)} {what}"), []).append((j / film.FPS, ""))
             t0 += sh.dur
-    look = {}
+    look, jumps = {}, {}
     for (lab, kind, w), v in found.items():
+        if kind == "jump":
+            jumps.setdefault(lab, []).extend(int(round(t * film.FPS)) for t, _ in v)
         if kind != "jump" and len(v) < 3:
             continue                                        # less than three quarters of a second: somebody walking past
         print(f"{lab:7} {kind:7} {w:44} {v[0][0]:.1f}-{v[-1][0]:.1f} s  {v[len(v) // 2][1]}")
@@ -142,6 +146,26 @@ def main():
             S.paste(im, (i % c * 274, i // c * 484))
         os.makedirs(f"{BUILD}/prev", exist_ok=True); S.save(f"{BUILD}/prev/layout_p{N:02d}.jpg", quality=90)
         print(f"{BUILD}/prev/layout_p{N:02d}.jpg", len(ims), "stills")
+    if "glide" in sys.argv[2:] and jumps:
+        from PIL import Image, ImageDraw
+        from paths import BUILD
+        rows = []
+        for lab, fr in jumps.items():
+            last = -99
+            for j in sorted(fr):
+                if j - last >= 4:
+                    rows.append((lab, j)); last = j
+        c = 2 if len(rows) > 5 else 1; per = -(-len(rows) // c)
+        S = Image.new("RGB", (c * 1130, per * 180), (20, 20, 20)); d = ImageDraw.Draw(S)
+        for r, (lab, j) in enumerate(rows):
+            x0, y0 = r // per * 1130, r % per * 180
+            d.text((x0 + 4, y0 + 70), f"{lab}\n{j / film.FPS:.2f}s", fill=(255, 255, 0))
+            for k, o in enumerate((-5, -2, 0, 1, 3, 5, 8)):
+                sh = shots[lab]; i = min(max(0, j + o), int(round(sh.dur * film.FPS)) - 1)
+                S.paste(Image.fromarray(sh.frame(i / film.FPS)).crop((0, 250, 1080, 1500)).resize((152, 176)), (x0 + 48 + k * 154, y0))
+        os.makedirs(f"{BUILD}/prev", exist_ok=True); S.save(f"{BUILD}/prev/glide_p{N:02d}.jpg", quality=90)
+        print(f"{BUILD}/prev/glide_p{N:02d}.jpg", len(rows), "jumps")
+    print("shots with jumps:", ",".join(jumps) or "none")
 
 
 if __name__ == "__main__":

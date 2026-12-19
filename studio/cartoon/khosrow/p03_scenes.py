@@ -309,31 +309,34 @@ def s4():
                                                        blink=blink_at(t, 47)),
               cam=cam_push(1.0, 1.03, 520, 860, 2.2), light=DAYV, sun=SUN_V)
 
-    # F: "A stranger! Quick, Shabdiz… let's go!" — she leaps up and gallops away out of the valley
+    # F1, F2: "A stranger! Quick, Shabdiz… let's go!" — cut closer: she is in the saddle and gallops away out of the valley
     LF = L(59.0, "p3s4f")
-    camF = cam_push(1.25, 1.3, 600, 1250, 4.4, 0, 0, -120, -120)
 
-    def midF(t):
-        if t < 1.2:
-            sx, sfl, ss = V_SHIRIN
-            q = tp(LF, t, 48, turn=-0.3, gx=-0.8, gy=-0.4, brow=0.9, furrow=-0.3, armL="relaxed", armR="relaxed", wind=0.5)
-            hx, hy, hs = V_SHAB
-            c = Ctx(lw_for(hs))
-            return (f'<g transform="translate({hx},{hy}) scale({hs})">{shabdiz(c, t, head_down=0.3)}</g>'
-                    + at_feet(SHIRIN, q, t, sx + 40, sfl + 34, ss))
-        u = ease((t - 1.2) / 3.0)
-        x = lerp(560, 1400, u)
+    def midF1(t):
+        sx, sfl, ss = V_SHIRIN
+        q = tp(LF, t, 48, turn=-0.3, gx=-0.8, gy=-0.4, brow=0.9, furrow=-0.3, armL="relaxed", armR="relaxed", wind=0.5)
+        hx, hy, hs = V_SHAB
+        c = Ctx(lw_for(hs))
+        return (f'<g transform="translate({hx},{hy}) scale({hs})">{shabdiz(c, t, head_down=0.3)}</g>'
+                + at_feet(SHIRIN, q, t, sx + 40, sfl + 34, ss))
+    F1 = Shot(1.2, vb, midF1, cam=cam_push(1.25, 1.27, 600, 1250, 1.2, 0, 0, -120, -120), bg_par=1.0, light=DAYV, sun=SUN_V, bloom=0.5,
+              fx=[Motes(30, 407, (255, 244, 220), (0, 600, W, 1500), (6, -3), amax=60)])
+
+    def midF2(t_):
+        t = t_ + 1.2
+        x = lerp(430, 1330, ease((t_ + 0.5) / 4.2))
         q = tp(LF, t, 48, turn=0.4, gx=0.85, gy=0.0, brow=0.8, furrow=0.0, armL="forward", armR="forward", wind=1.0)
         q["legs"] = "none"
         return dust_trail(t, x - 40, 1300, 0.8) + on_shabdiz(SHIRIN, q, t, x, 1300, 0.8, gait="gallop", seed=5)
-    F = Shot(4.4, vb, midF, cam=camF, bg_par=1.0, light=DAYV, sun=SUN_V, bloom=0.5, fx=[Motes(30, 407, (255, 244, 220), (0, 600, W, 1500), (6, -3), amax=60)])
+    F2 = Shot(3.2, vb, midF2, cam=cam_push(1.6, 1.66, 600, 1250, 3.2, 0, 0, -150, -150), bg_par=1.0, light=DAYV, sun=SUN_V, bloom=0.5,
+              fx=[Motes(30, 408, (255, 244, 220), (0, 600, W, 1500), (6, -3), amax=60)])
 
     # G: Khosrow close: "Wait…! She's gone."
     LG = L(63.4, "p3s4g")
     G = Shot(3.2, valley(7), lambda t: khosrow_riding(t, LG, 49, gait="stand", gx=0.9, gy=0.2, brow=0.9, furrow=-0.2, sad=0.3 * ease((t - 1.2) / 0.6),
                                                       armR="offer" if t < 1.0 else "forward", openR=True),
              cam=cam_push(1.0, 1.04, 520, 860, 3.2), light=DAYV, sun=SUN_V, fade_out=0.6)
-    return [A, B, C, D, E1, E2, F, G]
+    return [A, B, C, D, E1, E2, F1, F2, G]
 
 
 def on_shabdiz_flip(S, q, t, x, y, s, gait="walk", seed=0):
@@ -382,13 +385,13 @@ def s5():
 
     def midF(t):
         u = ease(t / 2.8)
-        x = lerp(-120, 300, u)
+        x = lerp(-330, 300, u)
         q = P(turn=0.4, gx=0.8, gy=0.0, smile=0.2, brow=0.5, armL="forward", armR="forward", wind=0.5, blink=blink_at(t, 56), legs="none")
         o = ""
-        for S_, xx, yy, ss, sd in ((LADY_A, 680, 1330, 0.3, 57), (MAHIN_BANU, 790, 1345, 0.32, 58), (LADY_C, 900, 1330, 0.3, 59)):
+        for S_, xx, yy, ss, sd in ((LADY_A, 742, 1400, 0.25, 57), (MAHIN_BANU, 838, 1412, 0.265, 58), (LADY_C, 936, 1400, 0.25, 59)):
             o += shadow(xx, yy, ss) + at_feet(S_, P(turn=-0.35, gx=-0.7, gy=0.0, smile=0.4, armL="relaxed", armR="relaxed", wind=0.4,
                                                     blink=blink_at(t, sd), breathe=math.sin(t * 2 + sd)), t, xx, yy, ss)
-        return o + shadow(x, 1452, 0.42) + mounted2(KHOSROW, q, t, x, 1450, 0.42, gait="walk", seed=7, far_col=KHOSROW_FAR, **KHOSROW_HORSE)
+        return o + shadow(x, 1482, 0.86) + mounted2(KHOSROW, q, t, x, 1480, 0.86, gait="walk", seed=7, far_col=KHOSROW_FAR, **KHOSROW_HORSE)
     F = Shot(2.8, armday(tall=True), midF, cam=camF, bg_par=1.0, light=ARMDAY, bloom=0.5, fade_in=0.4,
              fx=[Motes(30, 502, (255, 240, 210), (0, 600, W, 1500), (6, -3), amax=60)])
 
@@ -442,11 +445,11 @@ def s6():
     camE1 = cam_push(1.0, 1.03, 540, 1300, 1.8, 0, 0, -300, -300)
 
     def midE1(t):
-        x = lerp(1300, 700, ease(t / 1.8))
+        x = lerp(1500, 800, ease(t / 1.8))
         q = P(turn=0.4, gx=0.8, gy=0.0, brow=0.8, furrow=0.6, armL="forward", armR="forward", wind=1.0, blink=0.0, legs="none")
         kq = P(turn=0.4, gx=0.85, gy=0.0, brow=0.7, furrow=0.2, armL="relaxed", armR="relaxed", wind=0.5, blink=blink_at(t, 75))
-        return (shadow(330, 1480, 0.44) + at_feet(KHOSROW, kq, t, 330, 1480, 0.44)
-                + dust_trail(t, x + 50, 1452, 0.42, flip=True) + mounted2(MESSENGER, q, t, x, 1450, 0.42, gait="gallop", seed=8, flip=True,
+        return (shadow(270, 1480, 0.36) + at_feet(KHOSROW, kq, t, 270, 1480, 0.36)
+                + dust_trail(t, x + 120, 1472, 0.95, flip=True) + mounted2(MESSENGER, q, t, x, 1470, 1.0, gait="gallop", seed=8, flip=True,
                                                                                col="#5a3a22", mane="#1d120c", blanket="#9a2a26"))
     E1 = Shot(1.8, armday(tall=True), midE1, cam=camE1, bg_par=1.0, light=ARMDAY, bloom=0.5, fade_in=0.2)
 

@@ -236,11 +236,12 @@ def main():
             if os.environ.get("REUSE") and os.path.exists(mid):
                 ready = True
             p = None if ready else subprocess.Popen(["ffmpeg", "-y", "-hide_banner", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-",
-                                  "-c:v", "libx264", "-preset", "veryfast", "-crf", "12", "-pix_fmt", "yuv420p", mid], stdin=subprocess.PIPE)
+                                  "-c:v", "libx264", "-preset", "veryfast", "-crf", "12", "-pix_fmt", "yuv420p", mid[:-4] + ".part.mkv"], stdin=subprocess.PIPE)
             if not ready:
                 for b in pool.imap(_frame, [(lab, i) for i in range(f1 - f0)], chunksize=2):
                     p.stdin.write(b)
                 p.stdin.close(); assert p.wait() == 0
+                os.replace(mid[:-4] + ".part.mkv", mid)                  # only whole shots are kept: after a break REUSE=1 goes on where it stopped
             yuv = f"{tmp}/{lab.replace('#', '_')}.yuv"
             subprocess.run(overlay_cmd(mid, os.path.join(OUT, f"{tag}.ass"), cdir, c, f0 / FPS, f1 - f0, yuv), check=True)
             assert os.path.getsize(yuv) == (f1 - f0) * W * H * 3 // 2, (os.path.getsize(yuv) / (W * H * 1.5), f1 - f0)
