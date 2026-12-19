@@ -1,0 +1,12 @@
+Why do slopes fail after rain, not in the dry season?
+
+A slope stands because friction on a potential slip surface resists the weight that pulls the soil downhill. That friction comes from the grains pressing on each other, so it follows the effective stress: σ′ = σ − u. When rain raises the water table, pore pressure u carries part of the load. The grains press less and friction drops, but the pull downhill does not.
+
+The example in the video: a long, uniform 25° slope in sand with φ′ = 32°, c′ = 0 and γsat = 20 kN/m³.
+• Dry: factor of safety = tan 32° / tan 25° = 1.34
+• Water table at the surface, seepage parallel to the slope: pore pressure is γw/γsat = 9.81/20 = 49% of the normal stress on the slip surface
+• Factor of safety = (1 − 0.49) × 1.34 = 0.68. Below 1, the slope slides
+
+The soil did not change, only the water did. That is why engineers drain slopes: keep the water table below the slip surface and the friction stays.
+
+#SlopeStability #SoilMechanics #GeotechnicalEngineering #Landslides

@@ -1,12 +1,11 @@
 # Backlog of Shorts
 
-Made so far: see `episodes.json` (01 Effective stress, 02 Consolidation, 03 Liquefaction, 04 Factor of safety of a slope). Take the first number that is not there.
+Made so far: see `episodes.json` (01 Effective stress, 02 Consolidation, 03 Liquefaction, 04 Factor of safety of a slope, 05 Rain and slopes). Take the first number that is not there.
 Each row gives the hook, the idea, an example to **recompute in code** and a picture to build it around. The figures
 in the examples were worked by hand on 17 Dec 2026; `node episode.js info` must reproduce them before use.
 
 | # | topic | hook | idea and worked example | picture |
 |---|---|---|---|---|
-| 05 | Rain and slopes | Why do slopes fail after rain, not in the dry season? | Infinite slope with seepage parallel to the surface and the water table at the surface: FoS = (γ′/γsat)·tan φ′/tan β. Same slope (β = 25°, φ′ = 32°, γsat = 20, γw = 9.81): 1.34 dry → 0.68 wet. Drainage is the cheapest slope repair. | Rain, a rising water table in the slope, the FoS gauge dropping through 1, drains bringing it back. |
 | 06 | Inclinometer | How do we see a landslide moving 20 m underground? | A grooved casing is grouted in a borehole; a probe measures tilt θ every 0.5 m; each step adds L·sin θ; summing from the stable bottom gives the profile. Example: tilts of 0.2°, 0.6°, 1.0° over 0.5 m → 1.7 + 5.2 + 8.7 = 15.7 mm. The kink marks the slip surface. No product or device names. | Borehole and casing bending at the slip surface, the probe travelling up, the displacement profile growing beside it. |
 | 07 | Plate load test | How stiff is the ground under a slab? | Modulus of subgrade reaction ks = pressure ÷ settlement. Example: 300 mm plate, 150 kPa, 3.0 mm → ks = 50 MN/m³. A larger foundation stresses deeper soil, so ks is not a soil constant: it depends on size. Do not mention any software. | Plate, jack and dial gauge; the load-settlement curve; small and large loaded areas with their pressure bulbs. |
 | 08 | Bearing capacity | How much load can soil take before it fails? | General shear: a wedge under the footing pushes soil sideways and up. qu = c′Nc + qNq + ½γBNγ. Strip footing B = 2 m, depth 1 m, sand φ′ = 30°, γ = 18, c′ = 0: Nq = e^(π tan φ)·tan²(45° + φ/2) = 18.40, Nγ (Vesić) = 2(Nq + 1)tan φ = 22.40 → qu = 331 + 403 = 734 kPa; with a factor of 3, 245 kPa. Say which Nγ is used. | The failure wedge and the two curved zones lifting the surface; the three terms stacking into a bar. |
