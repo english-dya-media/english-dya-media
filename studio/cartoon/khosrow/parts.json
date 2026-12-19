@@ -63,9 +63,9 @@
    "title_fa": "شاپور نقاش",
    "title_en": "Shapur the Painter",
    "episode": 1,
-   "date": null,
-   "slot": null,
-   "media": "media-khosrow-p01c/media/khosrow_part01.mp4",
+   "date": "2026-12-29",
+   "slot": "20:00",
+   "media": "media-khosrow-p01d/media/khosrow_part01.mp4",
    "cover_ms": 9100,
    "duration": 128.6,
    "cards": {
@@ -384,7 +384,7 @@
     [
      "🗣️",
      "voice",
-     "وویس",
+     "وُیس",
      "صدا"
     ],
     [
@@ -468,7 +468,7 @@
     [
      "🔨",
      "carve",
-     "کارو",
+     "کارْو",
      "کندن، حکاکی کردن"
     ],
     [

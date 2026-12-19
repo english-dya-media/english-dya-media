@@ -5,7 +5,7 @@ import math, random
 import numpy as np
 from PIL import Image, ImageFilter, ImageDraw
 from film import Shot, W, H, ease, lerp, talk_pose, blink_at, cam_push, Motes, svg_render
-from chars import pose, horse, Ctx, FEET, OUT, ARM_PRESETS, ik_angles, arm_pts, arm_joints
+from chars import pose, horse, Ctx, FEET, OUT, ARM_PRESETS, ik_angles, arm_pts, arm_joints, prop
 from stage import at_neck, at_feet, rider, lw_for, Glow, glow_img, random_spec
 import bgs, zbg, lbg, kbg
 from cast import *
@@ -350,13 +350,14 @@ def s3():
                                                armR="offer" if 0.4 < t < 2.2 else "relaxed", openR=True), cam=camG, light=HALLDAY, sun=SUNBEAM)
 
     # G2: Khosrow gives the farmer a purse; the farmer bows, smiling
-    camG2 = cam_push(1.25, 1.28, 540, 1050, 3.2)
+    camG2 = cam_push(1.25, 1.28, 540, 1050, 3.2, 62, 62)
 
     def midG2(t):
         fx_, fy, fs = FARMER_AT
+        fx_ = 150                                                          # left of the throne: the king behind them stays in view
         kx0, ky, ks = KHOS_AT
         walk_u = ease(t / 1.1)
-        kx = lerp(kx0, 560, walk_u)
+        kx = lerp(kx0 - 110, 408, walk_u)
         mid_x, mid_y = (fx_ + kx) / 2, fy - 450
         give = ease((t - 1.0) / 0.5)
         handed = t > 1.8
@@ -405,17 +406,22 @@ def s4():
     # A: night: Khosrow asleep; the dream begins (a warm light grows)
     room = bg("bedroom", bgs.bedroom, 8)
     camA = cam_push(1.0, 1.05, 540, 900, 4.0)
+    UP = -236                                                            # the sleeper's whole face above the subtitles
     pillow = ('<path d="M 150 1420 C 120 1120, 220 880, 540 870 C 860 880, 960 1120, 930 1420 Z" fill="#e8dcc8" stroke="#1b0f0a" stroke-width="5"/>'
               '<path d="M 210 1180 C 380 1080, 700 1080, 870 1180" stroke="#c9a24a" stroke-width="9" fill="none"/>')
-    blanket = ('<path d="M -40 1330 C 200 1280, 800 1270, 1120 1310 L 1120 1920 L -40 1920 Z" fill="#1e2e6a" stroke="#0c1230" stroke-width="5"/>'
-               '<path d="M -40 1360 C 200 1310, 800 1300, 1120 1340" stroke="#c9a24a" stroke-width="10" fill="none"/>')
+    blanket = ('<path d="M -40 1330 C 200 1280, 800 1270, 1120 1310 L 1120 2240 L -40 2240 Z" fill="#1e2e6a" stroke="#0c1230" stroke-width="5"/>'
+               '<path d="M -40 1360 C 200 1310, 800 1300, 1120 1340" stroke="#c9a24a" stroke-width="10" fill="none"/>'
+               + "".join(f'<path d="M {x} {y - 20} L {x + 14} {y} L {x} {y + 20} L {x - 14} {y} Z" fill="#c9a24a" opacity="0.55"/>'
+                         for k in range(8) for x in range(60 + 65 * (k % 2), 1080, 130) for y in (1440 + 100 * k - 30 * math.sin(math.pi * x / 1080),))
+               + "".join(f'<path d="M {x} 1372 C {x - 26} 1560, {x + 30} 1800, {x - 10} 2240" stroke="#141e4c" stroke-width="9" fill="none" opacity="0.75"/>'
+                         for x in (210, 455, 700, 905)))
 
     def midA(t):
         q = P(turn=0.1, gx=0.0, gy=0.3, blink=1.0, tilt=-7, nod=6, smile=0.15 * ease((t - 2.6) / 0.8), armL="relaxed", armR="relaxed", wind=0.1,
               breathe=math.sin(t * 1.1))
-        return pillow + at_neck(KHOSROW_NIGHT, q, t, 540, 1180, 1.05) + blanket
+        return f'<g transform="translate(0,{UP})">{pillow}' + at_neck(KHOSROW_NIGHT, q, t, 540, 1180, 1.05) + blanket + "</g>"
     A = Shot(4.0, room, midA, cam=camA, light=BEDNIGHT, grade="night", bloom=0.6, fade_in=0.4,
-             fx=[SoftLight(lambda t: (540, 760), 700, lambda t: 0.8 * ease((t - 2.2) / 1.6), col=(255, 224, 160), a=0.6)])
+             fx=[SoftLight(lambda t: (540, 760 + UP), 700, lambda t: 0.8 * ease((t - 2.2) / 1.6), col=(255, 224, 160), a=0.6)])
 
     # B: the garden of light: Anushirvan appears at the end of the path; Khosrow looks: "Khosrow, my child. You said sorry like a true king."
     dg = bg("dream_garden", dream_garden)
@@ -516,6 +522,12 @@ def khosrow_close(t, lines, seed, crown=True, **kw):
     return at_neck(KHOSROW if crown else KHOSROW_NIGHT, tp(list(lines), t, seed, **base), t, 540, 1000, 1.05)
 
 
+def brush_over(S, q, t, x, y, s, ang):
+    """the paintbrush in the right hand of a person placed with at_neck(S, q, t, x, y, s), drawn over everything he holds in the other hand"""
+    hx, hy = hand_at(S, q["armR"], -1, x, y, s, neck=True)
+    return f'<g transform="translate({hx:.2f},{hy:.2f}) scale({s * S["bs"]:.4f})">{prop(Ctx(lw_for(s)), "paintbrush", 0, 0, ang, t, S)}</g>'
+
+
 def portrait(t, t0=0.3, step=0.55):
     """the portrait Shapur paints on his board as he speaks: a face like the moon, dark eyes, long black hair, a crown of gold leaves;
     each part appears in turn (t0 + k * step) and a brush moves to it"""
@@ -559,15 +571,16 @@ def s5():
 
     def midA(t):
         x, fl, s = SH_AT
-        stroke = math.sin(t * 5)
-        sq = P(legs="sit", turn=-0.3, gx=-0.4 if t < 3.4 else -0.8, gy=0.4 if t < 3.4 else -0.1, smile=0.45, brow=0.4, armL=("ik", 120, 330),
-               propL=("tablet", -10), armR=("ik", 60 + 30 * stroke, 230 + 20 * stroke), propR="brush", wind=0.3, blink=blink_at(t, 51),
+        stroke = math.sin(t * 5) * (1 - ease((t - 3.4) / 0.5))              # he stops painting when Khosrow stands before him
+        sq = P(legs="sit", turn=-0.3, gx=-0.4 if t < 3.4 else -0.8, gy=0.4 if t < 3.4 else -0.1, smile=0.45, brow=0.4, armL=("ik", 150, 320, "auto"),
+               propL=("tablet", -10), armR=("ik", -58 + 20 * stroke, 372 + 8 * stroke, "auto"), wind=0.3, blink=blink_at(t, 51),
                breathe=math.sin(t * 1.6))
         u = ease(t / walk_in)
         kx = lerp(60, KG_AT[0], u)
         kq = P(legs="walk" if t < walk_in else "stand", phase=t * 4.4, turn=0.35, gx=0.7, gy=0.1, smile=0.3, brow=0.5, armL="relaxed", armR="relaxed",
                wind=0.3, blink=blink_at(t, 52), breathe=math.sin(t * 2))
         return (f'<ellipse cx="{x + 40}" cy="{fl + 6}" rx="150" ry="18" fill="#2a3a10" opacity="0.25"/>' + seated(SHAPUR, sq, t, x, fl, s)
+                + brush_over(SHAPUR, sq, t, x, fl - 575 * SHAPUR["bs"] * s, s, 44 + 5 * stroke)
                 + walk_shadow(kx, KG_AT[1], KG_AT[2], right=True, col="#2a3a10", a=0.18) + at_feet(KHOSROW, kq, t, kx, KG_AT[1], KG_AT[2]))
     A = Shot(5.4, gv, midA, cam=camA, light=GARDENL, sun=SUN_GARDEN, bloom=0.5, fade_in=0.5,
              fx=[Motes(30, 501, (255, 244, 220), (0, 400, W, 1400), (6, -3), amax=60)])
@@ -580,7 +593,7 @@ def s5():
     # C: Shapur close, delighted: "Sweet as sugar? I know her! Her name is Shirin."
     LC = L(79.0, "p1s5c")
     C = Shot(6.0, gvb, lambda t: shapur_close(t, LC, 54, x=lerp(540, 640, ease((t - 1.8) / 0.6)), smile=0.6, brow=0.7, armR="wave" if t > 2.2 else "relaxed",
-                                         propR="brush" if t > 2.2 else None),
+                                         propR=("paintbrush", 6 + 9 * math.sin(t * 6)) if t > 2.2 else None),
              cam=cam_push(1.0, 1.05, 540, 860, 6.0), light=GARDENL, sun=SUN_GARDEN)
 
     # D: Shapur: "Her aunt, Mahin Banu, is the queen of Armenia."
@@ -596,7 +609,8 @@ def s5():
 
     def midF(t):
         sweep = ease((t - 2.4) / 0.6)
-        return shapur_close(t, LF, 56, smile=0.65, brow=0.8, armR=("ik", lerp(-120, -320, sweep), lerp(200, -40, sweep), "auto"), propR="brush")
+        return shapur_close(t, LF, 56, smile=0.65, brow=0.8, armR=("ik", lerp(-120, -320, sweep), lerp(200, -40, sweep), "auto"),
+                            propR=("paintbrush", lerp(34, -22, sweep) + 4 * math.sin(t * 6)))
     F = Shot(4.6, gvb, midF, cam=cam_push(1.0, 1.05, 540, 860, 4.6), light=GARDENL, sun=SUN_GARDEN)
 
     # G: Khosrow close, amazed: "A black horse…? Then my dream was true!"
@@ -635,7 +649,8 @@ def s6():
 
     def midC(t):
         bow = ease((t - 0.2) / 0.4) * (1 - ease((t - 1.2) / 0.4))
-        q = dict(smile=0.7, brow=0.6, gx=-0.4, gy=0.0 + 0.4 * bow, nod=14 * bow, armR="wave" if t > 1.4 else "relaxed", propR="brush" if t > 1.4 else None)
+        q = dict(smile=0.7, brow=0.6, gx=-0.4, gy=0.0 + 0.4 * bow, nod=14 * bow, armR="wave" if t > 1.4 else "relaxed",
+                 propR=("paintbrush", 6 + 9 * math.sin(t * 6)) if t > 1.4 else None)
         return shapur_close(t, LC, 64, x=lerp(540, 640, ease((t - 1.0) / 0.6)), **q)
     C = Shot(3.8, gvb, midC, cam=cam_push(1.0, 1.05, 540, 860, 3.8), light=GARDENL, sun=SUN_GARDEN, fade_out=0.4)
 
