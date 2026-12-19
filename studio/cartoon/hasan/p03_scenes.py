@@ -655,12 +655,12 @@ def s4():
         else:
             armL = (lerp(18, 70, big), lerp(30, 10, big)); armR = (lerp(18, 70, big), lerp(30, 10, big))
         dart = math.sin((t - tsh) * 7.0) * shh
-        q = tpm(LC, t, 46, turn=-0.1 + 0.15 * shh, gx=-0.2 + 0.9 * dart, gy=-0.4 + 0.6 * shh, brow=0.6 - 0.3 * shh, furrow=0.0 + 0.8 * shh, smile=0.7, nod=-6 * big + 8 * shh,
+        q = tpm(LC, t, 46, legs="sit", turn=-0.1 + 0.15 * shh, gx=-0.2 + 0.9 * dart, gy=-0.4 + 0.6 * shh, brow=0.6 - 0.3 * shh, furrow=0.0 + 0.8 * shh, smile=0.7, nod=-6 * big + 8 * shh,
                 armL=armL, armR=armR, openL=big > 0.5 or shh > 0.3, openR=big > 0.5, wind=0.0)
         if shh < 0.5:
             q["blink"] = max(q["blink"], 0.85)
-        o = at_neck(DIV, q, t, xC, ynC, sC)
-        return o
+        fl = ynC + 575 * DIV["bs"] * sC                                      # he sits on the floor, as in the shots before and after
+        return f'<ellipse cx="{xC}" cy="{fl - 4:.0f}" rx="{430 * sC:.0f}" ry="{34 * sC:.0f}" fill="#1a0a06" opacity="0.35"/>' + at_neck(DIV, q, t, xC, ynC, sC)
     shots.append(Shot(d, cave("dusk", blur=8), midC, cam=cam_push(1.0, 1.05, 560, 820, d), light=dict(TORCH_C, rim_str=0.8), grade="fire", bloom=0.5))
 
     # D: Hasan behind the jar, close: "Not any more…" — a sly grin

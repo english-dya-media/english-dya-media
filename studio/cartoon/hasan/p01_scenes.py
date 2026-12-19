@@ -9,7 +9,7 @@ import numpy as np
 from PIL import Image, ImageFilter, ImageDraw
 from film import Shot, W, H, ease, lerp, talk_pose, blink_at, cam_push, Motes, Embers, svg_render
 from chars import pose, Ctx, FEET, OUT, SKINS, fmt
-from stage import at_neck, at_feet, Glow, lw_for
+from stage import at_neck, at_feet, Glow, lw_for, rising
 import bgs, hbg
 from cast import *
 import p01_audio as AU
@@ -562,17 +562,20 @@ def s5():
     camA = cam_push(LIFTK[0], LIFTK[1] + 0.02, 540, LIFT, durA)
 
     def midA(t):
-        up = ease((t - 0.6) / 0.6)
+        up = ease((t - 0.75) / 0.5)
         u = ease((t - 1.3) / (durA - 1.5))
         o = smoke(205, 930, t, 0.8, 0.2, seed=3, col="#d8dce0", drift=20)
         o += hasan_seated(t, HX, HFL, HS, seed=51, blink=1.0, tilt=-12, mouth_o=0.15, nod=6)
-        if up < 0.5:
+        if t < 0.75:
             o += mother_wheel(t, MX, MFL, MS, seed=52, wheel_dx=400 * MS, stop_at=0.6, brow=-0.3, furrow=0.9)
         else:
             o += spinning_wheel(MX + 400 * MS, MFL + 10 * MS, MS, -0.6 * 1.3 * 360)[0]
             q = P(legs="walk" if 0 < u < 1 else "stand", phase=t * 5.0, turn=-0.4, gx=-0.9, gy=0.2, brow=-0.3, furrow=1.0, armL="relaxed",
                   armR="relaxed", wind=0.0, blink=blink_at(t, 53))
-            o += at_feet(MOTHER, q, t, lerp(MX, 600, u), lerp(1350, 1360, u), 0.46)
+            if up < 1:                                                        # she gets up from the floor
+                o += rising(MOTHER, q, t, MX, lerp(MFL, 1350, up), lerp(MS, 0.46, up), up)
+            else:
+                o += at_feet(MOTHER, q, t, lerp(MX, 600, u), lerp(1350, 1360, u), 0.46)
         return o
     A = Shot(durA, hut("cold"), midA, cam=camA, bg_par=1.0, light=COLD_L, grade="night", bloom=0.5, fade_in=0.4,
              fx=[Glow(lambda t: cam_xy(camA, t, 205, 1150), 120, (255, 140, 60), 0.2)])

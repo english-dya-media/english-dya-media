@@ -8,8 +8,8 @@ import math, random
 import numpy as np
 from PIL import Image, ImageFilter, ImageDraw
 from film import Shot, W, H, ease, lerp, talk_pose, blink_at, cam_push, Motes, svg_render
-from chars import pose, FEET, OUT, SKINS, Ctx, horse, arm_between
-from stage import at_neck, at_feet, Glow, lw_for, back_heads
+from chars import pose, FEET, OUT, SKINS, Ctx, horse, arm_between, prop
+from stage import at_neck, at_feet, Glow, lw_for, back_heads, rising
 import bgs, hbg, zbg, lbg
 from cast import *
 import p04_audio as AU
@@ -296,6 +296,9 @@ def s3():
     def midC(t):
         ang = 2 * math.pi * max(0.0, t - 0.4) / 1.5
         circling = t < tbu - 0.4
+        stop = ramp(t, tbu - 0.4, tbu - 0.12)                                # from his last step round the div to his place beside the tree
+        if not circling:
+            ang = 2 * math.pi * max(0.0, tbu - 0.4 - 0.4) / 1.5
         hx = CX + 300 * math.cos(ang); hy = CF + 30 + 46 * math.sin(ang)
         front = math.sin(ang) > 0
         sat = t >= tbu
@@ -306,18 +309,24 @@ def s3():
             div_svg = at_neck(DIV, dq, t, CX, seat_neck(DIV, CF, CS), CS)
             div_svg += dizzy(CX, seat_neck(DIV, CF, CS) - 330 * DIV["hs"] * CS, t, 1.0)
         else:
-            look = math.cos(ang) if circling else 0.0
+            look = math.cos(ang) * (1 - stop)
             dq = P(turn=0.6 * look, gx=0.9 * look, gy=0.4, brow=0.2 + 0.6 * ramp(t, tsp, tbu), furrow=0.8 - 1.0 * ramp(t, tsp, tbu), tilt=wob,
                    armL=(30, 40), armR=("ik", -300, 120), propR=("club", -10), blink=blink_at(t, 24))
-            div_svg = at_feet(DIV, dq, t, CX + 14 * math.sin(t * 2), CF, CS)
+            fall = max(0.0, (t - (tbu - 0.22)) / 0.22) ** 2                   # his legs give way: down he goes
+            dx = CX + 14 * math.sin(t * 2) * (1 - fall)
+            div_svg = at_feet(DIV, dq, t, dx, CF, CS) if fall <= 0 else rising(DIV, dict(dq, propR=None), t, dx, CF, CS, 1 - fall)
+        if t > tbu - 0.22:                                                    # the club flies out of his hand and lies on the ground
+            v = ramp(t, tbu - 0.22, tbu + 0.12)
+            div_svg = (f'<g transform="translate({lerp(CX - 175, CX - 250, v):.1f},{lerp(CF - 540, CF + 16, v * v):.1f}) scale({CS})">'
+                       f'{prop(Ctx(lw_for(CS)), "club", 0, 0, lerp(-10, -97, v), t, DIV)}</g>') + div_svg
         if circling:
             hq = P(legs="walk", phase=t * 10, turn=0.6 * (-1 if math.sin(ang) > 0 else 1), gx=0.8, gy=-0.4, smile=0.7, brow=0.5, armL="relaxed",
                    armR="chest", wind=0.4)
             h_svg = at_feet(HASAN, hq, t, hx, hy, 0.36 * (1 + 0.06 * math.sin(ang)))
         else:
-            hq = P(turn=-0.3, gx=-0.7, gy=0.0, smile=0.8 * ramp(t, tbu, tbu + 0.4), brow=0.6, armL="hip", armR="chest", wind=0.3, blink=blink_at(t, 25),
-                   nod=4 * math.sin(t * 12) * ramp(t, tbu, tbu + 0.4))
-            h_svg = at_feet(HASAN, hq, t, 860, CF + 20, 0.36)
+            hq = P(legs="walk" if stop < 1 else "stand", phase=t * 10, turn=-0.3, gx=-0.7, gy=0.0, smile=0.8 * ramp(t, tbu, tbu + 0.4), brow=0.6, armL="hip",
+                   armR="chest", wind=0.3, blink=blink_at(t, 25), nod=4 * math.sin(t * 12) * ramp(t, tbu, tbu + 0.4))
+            h_svg = at_feet(HASAN, hq, t, lerp(hx, 860, stop), lerp(hy, CF + 20, stop), 0.36)
         return (h_svg + div_svg) if (circling and not front) else (div_svg + h_svg)
     shots.append(Shot(d, roots("night"), midC, cam=camC, bg_par=1.0, light=NIGHT_T, grade="night", bloom=0.6))
 

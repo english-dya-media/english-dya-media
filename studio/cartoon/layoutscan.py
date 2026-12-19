@@ -2,6 +2,7 @@
  size    a person nearer to us (lower on the ground) is much smaller than one further away: a rider like a toy beside people on foot, a giant behind a tent
  words   a face lies where the subtitles are (y 1040-1240) while somebody speaks
  hidden  a face is covered by somebody standing in front of it
+ pop     somebody is suddenly elsewhere in the same picture (sits, the next frame stands), or appears or vanishes in the middle of a shot
  jump    an arm or a head changes its pose from one frame to the next (film.Glide softens it when the shot is rendered again)
 python3 layoutscan.py khosrow 4          -> one line per finding: shot, what, who, when (seconds in the shot), measures
 python3 layoutscan.py khosrow 4 sheet    -> also build/khosrow/prev/layout_p04.jpg: a still of every shot it names (except jumps), to look at them
@@ -74,20 +75,21 @@ def people(sh, t):
             m.person = real
         chars.GLIDE = None
     k, cx, cy, px, py = sh.cam(t)
-    stack, out = [(k, 0, 0, k, cx + px - k * cx, cy + py - k * cy)], []
+    stack, out, op = [(k, 0, 0, k, cx + px - k * cx, cy + py - k * cy)], [], [1.0]
     for g in TAG.finditer(body or ""):
         if g.group(0) == "</g>":
             if len(stack) > 1:
-                stack.pop()
+                stack.pop(); op.pop()
         elif g.group(2) is not None:
             S, p = lk.people[int(g.group(2))]; m = stack[-1]
             s = math.sqrt(abs(m[0] * m[3] - m[1] * m[2])); bs = S["bs"]; fy = -chars.FEET * bs
             at = lambda x, y: (m[0] * x + m[2] * y + m[4], m[1] * x + m[3] * y + m[5])
             face = at(0, fy - 150 * S["hs"] + {"boy": 34, "woman": 14}.get(S["kind"], 0) + p.get("nod", 0))
             ground = at(0, 0)[1] if p["legs"] in ("stand", "walk") else (stack[-2][5] if p["legs"] == "none" and len(stack) > 2 else None)
-            out.append((S, p, s * bs, face, 78 * S["hs"] * s, ground, 150 * S["build"] * bs * s, at(0, fy + 800 * bs)[1]))
+            out.append((S, p, s * bs, face, 78 * S["hs"] * s, ground, 150 * S["build"] * bs * s, at(0, fy + 800 * bs)[1], op[-1]))
         else:
             stack.append(mul(stack[-1], matrix(g.group(1))))
+            o = re.search(r'(?<![-\w])opacity="([\d.]+)"', g.group(1)); op.append(op[-1] * (float(o.group(1)) if o else 1.0))
     return out
 
 
@@ -108,12 +110,12 @@ def main():
                     t = 0.1 + i * 0.25
                     ps = people(sh, t)
                     talk = any(a - 0.1 <= t0 + t <= a + 1.6 for _, a in AU.LINES)
-                    for a, (S, p, s, f, r, g, hw, hem) in enumerate(ps):
+                    for a, (S, p, s, f, r, g, hw, hem, _) in enumerate(ps):
                         if not (-20 < f[0] < film.W + 20 and 0 < f[1] < film.H) or p.get("blink", 0) > 5:
                             continue
                         if talk and r > 26 and 1030 < f[1] + 0.45 * r and f[1] - 0.2 * r < 1200 and 150 < f[0] < 930:
                             found.setdefault((lab, "words", who(S)), []).append((t, f"face y {f[1]:.0f}, radius {r:.0f}"))
-                        for b, (S2, p2, s2, f2, r2, g2, hw2, hem2) in enumerate(ps):
+                        for b, (S2, p2, s2, f2, r2, g2, hw2, hem2, _) in enumerate(ps):
                             if a != b and g is not None and g2 is not None and g > 930 and s2 > 0.12 and S["kind"] != "boy" and g2 < film.H \
                                     and s < 0.6 * s2 * min(1.0, (g - 880) / max(1.0, g2 - 880)):        # a person's size grows with the way below the horizon
                                 found.setdefault((lab, "size", f"{who(S)} beside {who(S2)}"), []).append((t, f"{s:.2f} at y {g:.0f} / {s2:.2f} at y {g2:.0f}"))
@@ -121,6 +123,25 @@ def main():
                             if b > a and r > 20 and top < f[1] + 0.7 * r < hem2 and p2["legs"] != "lie":
                                 if abs(f[0] - f2[0]) < (0.8 * r2 if f[1] < f2[1] + r2 else 0.7 * hw2):
                                     found.setdefault((lab, "hidden", f"{who(S)} behind {who(S2)}"), []).append((t, f"face {f[0]:.0f},{f[1]:.0f}"))
+                n = int(round(sh.dur * film.FPS)); track = []
+                for i in range(n):                                          # every frame: where everybody's face is
+                    d, c = {}, {}
+                    for S, p, s, f, r, g, hw, hem, o in people(sh, i / film.FPS):
+                        key = (film._Look.who(S), c.get(film._Look.who(S), 0)); c[key[0]] = key[1] + 1
+                        d[key] = (f, r, o, S)
+                    track.append(d)
+                on = lambda q: 0 < q[0][0] < film.W and 60 < q[0][1] < 1700 and q[1] > 9
+                step = lambda i, key: math.dist(track[i][key][0], track[i + 1][key][0]) if 0 <= i < n - 1 and key in track[i] and key in track[i + 1] else None
+                for i in range(n - 1):
+                    for key in set(track[i]) | set(track[i + 1]):
+                        a, b = track[i].get(key), track[i + 1].get(key)
+                        if a and b:
+                            v = step(i, key)
+                            if v > max(12, 0.45 * a[1]) and (on(a) or on(b)) and min(a[2], b[2]) > 0.3 and \
+                                    all(x is None or x < 0.4 * v for x in (step(i - 1, key), step(i + 1, key))):
+                                found.setdefault((lab, "pop", who(a[3])), []).append((i / film.FPS, f"{v:.0f} px in one frame"))
+                        elif on(a or b) and (a or b)[2] > 0.35 and 0 < i < n - 2:
+                            found.setdefault((lab, "pop", who((a or b)[3])), []).append((i / film.FPS, "vanishes" if a else "appears"))
                 for j, S, what in (sh.glide.jumps() if sh.glide else ()):
                     found.setdefault((lab, "jump", f"{who(S)} {what}"), []).append((j / film.FPS, ""))
             t0 += sh.dur
@@ -128,7 +149,7 @@ def main():
     for (lab, kind, w), v in found.items():
         if kind == "jump":
             jumps.setdefault(lab, []).extend(int(round(t * film.FPS)) for t, _ in v)
-        if kind != "jump" and len(v) < 3:
+        if kind not in ("jump", "pop") and len(v) < 3:
             continue                                        # less than three quarters of a second: somebody walking past
         print(f"{lab:7} {kind:7} {w:44} {v[0][0]:.1f}-{v[-1][0]:.1f} s  {v[len(v) // 2][1]}")
         if kind != "jump":

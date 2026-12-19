@@ -1,5 +1,5 @@
 """staging helpers: placing characters, crowds, fire, foreground silhouettes"""
-import math, random
+import itertools, math, random
 from PIL import Image, ImageFilter
 from chars import person, lying_person, horse, elephant, cow, Ctx, fmt, FEET, spec, pose, prop, tanbur, smooth_path
 from film import svg_render, W, H
@@ -15,6 +15,15 @@ def at_neck(S, p, t, x, y, s, flip=False, lws=None):
 def at_feet(S, p, t, x, y, s, flip=False):
     sx = -s if flip else s
     return f'<g transform="translate({x:.1f},{y:.1f}) scale({sx:.4f},{s:.4f})">{person(S, p, t, lw_for(s))}</g>'
+
+_RID = itertools.count()
+
+def rising(S, p, t, x, y, s, k, flip=False):
+    """a person between sitting on the floor (k 0) and standing (k 1), feet on the ground at y: use it for the quarter to half second of getting up
+    or sitting down instead of changing from one to the other in one frame (p: the standing pose; what is still below the ground is hidden)"""
+    k = min(1.0, max(0.0, k)); drop = (1 - k) * (FEET - 575) * S["bs"] * s; c = f"rise{next(_RID)}"
+    return (f'<defs><clipPath id="{c}"><rect x="{x - 1200 * s:.1f}" y="{y - 2600 * s:.1f}" width="{2400 * s:.1f}" height="{2612 * s:.1f}"/></clipPath></defs>'
+            f'<g clip-path="url(#{c})">{at_feet(S, p, t, x, y + drop, s, flip)}</g>')
 
 def lying_at(S, p, t, x, y, s, flip=False):
     sx = -s if flip else s
