@@ -11,7 +11,7 @@ import numpy as np
 from PIL import Image, ImageFilter, ImageDraw
 from film import Shot, W, H, ease, lerp, talk_pose, blink_at, cam_push, Motes, mouth
 from chars import pose, FEET, OUT, fmt, arm_between
-from stage import at_neck, at_feet, Glow, lw_for, fire_svg
+from stage import at_neck, at_feet, Glow, lw_for, fire_svg, rising
 import bgs, mbg
 from cast import *
 from mp_cow import ycow, cow_face
@@ -462,11 +462,13 @@ def s4():
         q = P(turn=0.4, gx=0.85, gy=-0.2 * back, brow=0.3 + 0.5 * back, furrow=0.6 - 0.4 * back, mouth_o=0.2 * back, armL="chest", armR="chest",
               legs="walk" if 0.3 < t - ct < 0.8 else "stand", phase=t * 8, wind=0.1, blink=blink_at(t, 428))
         o = well_door(k)
-        u = ease((t - ot) / 0.9)
+        u = ease((t - ot + 0.2) / 1.1)                                     # she comes from the side into the doorway, then her hand takes the frame
         if u > 0:
-            dx_, dyn_ = lerp(700, 560, u), 1000 - 40 * u
+            dx_, dyn_ = lerp(960, 560, u), 1000 - 40 * u
+            hv = ease((t - ot - 0.35) / 0.5)
             dq = talk_pose(LC, t, 429, dict(turn=-0.3, gx=-0.7, gy=0.4, nod=22, tilt=-6, brow=-0.3, furrow=1.0, smile=-0.4,
-                                             armR=neck_ik(DV, dx_, dyn_, 0.56, x0 + 30, 900, down=True), openR=True, armL="relaxed", wind=0.1))
+                                             armR=neck_ik(DV, dx_, dyn_, 0.56, lerp(dx_ - 70, x0 + 30, hv), lerp(1090, 900, hv), down=True), openR=True,
+                                             armL="relaxed", wind=0.1))
             body = at_neck(DV, P(**dq), t, dx_, dyn_, 0.56)
             o += f'<clipPath id="dwc4"><path d="{mbg._pointed_arch(x0, x1, top, sill)}"/></clipPath><g clip-path="url(#dwc4)">{body}</g>'
         o += at_neck(SS, q, t, gx_ - 60 * back, gyn, gs)
@@ -874,17 +876,18 @@ def s9():
 
     def gpos(t):
         x = lerp(200, hx - 130, ease(t / kneel))
-        yn_ = feet_neck(GM, gfeet, gs_) if t < kneel else seat_neck(GM, gfeet, gs_)
-        return x, yn_
+        return x, lerp(feet_neck(GM, gfeet, gs_), seat_neck(GM, gfeet, gs_), ease((t - kneel) / 0.35))      # she sinks to her knees
 
     def midA(t):
         x, yn_ = gpos(t)
-        hug = ease((t - kneel) / 0.3)
-        q = talk_pose(LA, t, 491, dict(turn=0.4, gx=0.8, gy=0.2, sad=0.8, brow=0.8, furrow=-0.4, moon=1.0, legs="walk" if t < kneel else "sit",
+        hug = ease((t - kneel - 0.05) / 0.4)
+        q = talk_pose(LA, t, 491, dict(turn=0.4, gx=0.8, gy=0.2, sad=0.8, brow=0.8, furrow=-0.4, moon=1.0, legs="walk" if t < kneel else "stand" if t < kneel + 0.35 else "sit",
                                         phase=t * 10, wind=0.2, tilt=6 * hug,
                                         armL=neck_ik(GM, x, yn_, gs_, hx + 60, hy + 10) if hug > 0.1 else "relaxed",
                                         armR=neck_ik(GM, x, yn_, gs_, hx + 30, hy + 60, down="auto") if hug > 0.1 else "relaxed"))
         o = cow_at(t, CX2, CF2, CS2, look=0.5, gx=-0.6, blink=0.85 if t > 1.6 else 0.0, ear=0.2, glow=0.25, head_down=0.3 * hug)
+        if kneel <= t < kneel + 0.35:
+            return o + rising(GM, P(**q), t, x, gfeet, gs_, 1 - ease((t - kneel) / 0.35))
         return o + at_neck(GM, P(**q), t, x, yn_, gs_)
 
     def moonA(t):

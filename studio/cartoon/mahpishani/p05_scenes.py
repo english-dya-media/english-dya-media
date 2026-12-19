@@ -11,7 +11,7 @@ import numpy as np
 from PIL import Image, ImageFilter, ImageDraw
 from film import Shot, W, H, ease, lerp, talk_pose, blink_at, cam_push, Motes, mouth
 from chars import pose, FEET, OUT, fmt, horse
-from stage import at_neck, at_feet, Glow, lw_for, rider
+from stage import at_neck, at_feet, Glow, lw_for, rider, rising
 import bgs, mbg, hbg
 from cast import *
 from mp_birds import hen, chick, rooster
@@ -758,16 +758,29 @@ def s7():
         u = ease((t - 0.5) / 1.0)
         return lerp(740, 610, u), lerp(1010, 560, u), lerp(160, 10, u)
 
+    FLB = yn + 575 * PRINCE["bs"] * s                        # the ground he kneels on
+    rb = random.Random(782)
+    bank = (f'<path d="M -80 {FLB - 70:.0f} C 110 {FLB - 96:.0f}, 330 {FLB - 84:.0f}, 480 {FLB - 46:.0f} C 590 {FLB - 14:.0f}, 640 {FLB + 70:.0f}, 668 {FLB + 190:.0f} '
+            f'C 690 {FLB + 330:.0f}, 742 {FLB + 480:.0f}, 800 {FLB + 760:.0f} L -80 {FLB + 760:.0f} Z" fill="#7a8f3e"/>'
+            f'<path d="M -80 {FLB - 70:.0f} C 110 {FLB - 96:.0f}, 330 {FLB - 84:.0f}, 470 {FLB - 44:.0f} C 566 {FLB - 10:.0f}, 606 {FLB + 70:.0f}, 632 {FLB + 190:.0f} '
+            f'C 652 {FLB + 330:.0f}, 700 {FLB + 480:.0f}, 756 {FLB + 760:.0f} L -80 {FLB + 760:.0f} Z" fill="#86ac48"/>'
+            + "".join(f'<path d="M {gx:.0f} {gy:.0f} q {rb.uniform(-9, 9):.0f} -{rb.uniform(22, 44):.0f} {rb.uniform(-15, 15):.0f} -{rb.uniform(40, 66):.0f}" stroke="{rb.choice(("#5f8a34", "#6f9a3c", "#9cc05a"))}" '
+                      f'stroke-width="5" fill="none" stroke-linecap="round"/>'
+                      for gx, gy in ((rb.uniform(-20, 560), rb.uniform(FLB + 40, FLB + 560)) for _ in range(34)) for _k in range(2))
+            + "".join(f'<ellipse cx="{gx}" cy="{FLB + gy:.0f}" rx="{r}" ry="{r * 0.6:.0f}" fill="{c}" stroke="#4a4238" stroke-width="3"/>'
+                      for gx, gy, r, c in ((604, 60, 24, "#b8ac98"), (640, 150, 30, "#a89c8a"), (652, 262, 22, "#c8bca6"), (690, 372, 32, "#b0a48e")))
+            + f'<ellipse cx="{x + 10}" cy="{FLB + 4:.0f}" rx="290" ry="30" fill="#2c3a14" opacity="0.35"/>')
+
     def midB(t):
         u = ease((t - 0.5) / 1.0)
         sx_, sy_, ang = shoe_pos(t)
         hand = (sx_ - 30, sy_ + 26)
-        q = talk_pose(LB, t, 781, dict(turn=0.45, gx=lerp(0.6, 0.9, u), gy=lerp(0.9, -0.1, u), smile=0.5 * u, brow=0.6 + 0.3 * u, furrow=-0.3 * u, legs="sit",
+        q = talk_pose(LB, t, 781, dict(turn=0.45, gx=lerp(0.6, 0.9, u), gy=lerp(0.9, -0.1, u), smile=0.5 * u, brow=0.6 + 0.3 * u, furrow=-0.3 * u, legs="sit", cloak_len=0.62,
                                         armL=neck_ik(PRINCE, x, yn, s, *hand, down="auto"), armR=(12, 75), nod=10 * (1 - u), wind=0.25))
         o = ""
         if u < 0.4:
             o += gold_shoe(sx_, sy_, 1.7, ang=ang, dim=0.2 * (1 - u)) + water_over(980, t, col=(70, 150, 180), a=0.3)
-        o += at_neck(PRINCE, P(**q), t, x, yn, s)
+        o += bank + at_neck(PRINCE, P(**q), t, x, yn, s)
         if u >= 0.4:
             o += gold_shoe(sx_, sy_, 1.7, ang=ang, glint_k=max(0.0, math.sin((t - 1.6) * 2.0)) * (t > 1.6))
             for k in range(4):                                # drips
@@ -878,8 +891,8 @@ def s8():
         o = oven_yard(t, leak=0.5)
         bow = ease((t - 0.2) / 0.5)
         mq = P(turn=0.4, gx=0.6, gy=0.6 * bow, nod=18 * bow, smile=0.8, brow=0.4, armL="chest", armR="chest", wind=0.1, blink=blink_at(t, 821))
-        sit = ease((t - 0.6) / 0.4)
-        sq = P(turn=0.4, gx=0.7, gy=0.2, smile=0.9, brow=0.6, veil=1.0, tail=1.0, tail_wag=0.3 * math.sin(t * 6), legs="sit" if sit > 0.5 else "stand",
+        sit = ease((t - 0.6) / 0.28)
+        sq = P(turn=0.4, gx=0.7, gy=0.2, smile=0.9, brow=0.6, veil=1.0, tail=1.0, tail_wag=0.3 * math.sin(t * 6), legs="sit" if sit >= 1 else "stand",
                armL="relaxed", armR="relaxed", wind=0.15, blink=blink_at(t, 822))
         qq = P(turn=-0.4, gx=-0.7, gy=0.1, brow=0.2, furrow=0.3, legs="walk" if u < 1 else "stand", phase=t * 4, armL="chest", armR="relaxed", wind=0.2,
                blink=blink_at(t, 823))
@@ -887,8 +900,10 @@ def s8():
                blink=blink_at(t, 824))
         sf = 1334; ss = mbg.yard_scale(sf)
         o += stool(400, sf - 140 * ss / 0.4, 0.55)
-        if sit > 0.5:
+        if sit >= 1:
             o += at_neck(ST, sq, t, 400, seat_neck(ST, sf - 120 * ss / 0.4, ss), ss)
+        elif sit > 0:                                                       # plop: down onto the stool (its seat is 120 * ss / 0.4 above the ground)
+            o += rising(ST, sq, t, 400, sf, ss, 1 - sit * (1 - 300 / ((FEET - 575) * ST["bs"])))
         else:
             o += at_feet(ST, sq, t, 400, sf, ss)
         o += at_feet(MB, mq, t, 600, 1336, mbg.yard_scale(1336))
@@ -910,10 +925,14 @@ def s8():
              f'<path d="M 300 560 C 360 600, 460 600, 540 580" stroke="{SF["trim"]}" stroke-width="12" fill="none"/>')
         o += bare_foot(330 + 40 * push + shake_, 860, 1.7, ang=4, skin="#e6ae86", big=1.15)
         o += gold_shoe(sx_, sy_, 2.2, ang=-2)
-        for sd, hx_ in ((-1, sx_ - 120), (1, sx_ + 150)):     # the maid's hands holding the shoe
-            o += (f'<path d="M {hx_ + sd * 200:.0f} {sy_ + 260:.0f} Q {hx_ + sd * 90:.0f} {sy_ + 150:.0f} {hx_:.0f} {sy_ + 30:.0f}" stroke="{OUT}" stroke-width="66" fill="none" stroke-linecap="round"/>'
-                  f'<path d="M {hx_ + sd * 200:.0f} {sy_ + 260:.0f} Q {hx_ + sd * 90:.0f} {sy_ + 150:.0f} {hx_:.0f} {sy_ + 30:.0f}" stroke="{MAID["col"]}" stroke-width="58" fill="none" stroke-linecap="round"/>'
-                  f'<circle cx="{hx_:.0f}" cy="{sy_ + 20:.0f}" r="30" fill="#c08a62" stroke="{OUT}" stroke-width="4"/>')
+        for hx_, hy_, y0, bend in ((sx_ - 96, sy_ + 18, sy_ + 420, 250), (sx_ + 168, sy_ + 6, sy_ + 190, 70)):      # the maid's hands from the right
+            x0 = 1150
+            d = f'M {x0} {y0:.0f} Q {(hx_ + x0) / 2:.0f} {hy_ + bend:.0f} {hx_ + 42:.0f} {hy_ + 16:.0f}'
+            o += (f'<path d="{d}" stroke="{OUT}" stroke-width="74" fill="none" stroke-linecap="round"/>'
+                  f'<path d="{d}" stroke="{MAID["col"]}" stroke-width="66" fill="none" stroke-linecap="round"/>'
+                  f'<ellipse cx="{hx_ + 40:.0f}" cy="{hy_ + 14:.0f}" rx="14" ry="36" fill="{MAID["cuff"]}" stroke="{OUT}" stroke-width="3" transform="rotate(24,{hx_ + 40:.0f},{hy_ + 14:.0f})"/>'
+                  f'<ellipse cx="{hx_:.0f}" cy="{hy_:.0f}" rx="36" ry="28" fill="#c08a62" stroke="{OUT}" stroke-width="4"/>'
+                  f'<path d="M {hx_ - 30:.0f} {hy_ - 6:.0f} l -14 -4 M {hx_ - 28:.0f} {hy_ + 8:.0f} l -14 2" stroke="{OUT}" stroke-width="3"/>')
         return o
     C2 = Shot(durC2, bgC2, midC2, cam=cam_push(1.0, 1.04, 540, 800, durC2), light=MORNING_CLOSE, grade="warm", bloom=0.4)
 
@@ -1000,7 +1019,7 @@ def s9():
 
     def gpos(t):
         u = ease((t - r0) / 2.0)
-        return o3x, lerp(mouth_y + 220, mouth_y - 250, u), 0.9
+        return o3x, lerp(mouth_y + 310, mouth_y - 250, u), 0.9              # from deep inside: her head comes up over the rim
 
     def midC1(t):
         lift = ease((t - lt) / 0.7)
@@ -1070,17 +1089,17 @@ def s10():
     durA = AU.SHAME - AU.WED
     bgA = zoomed("garden_dusk", lambda: mbg.palace_garden("dusk"), 540, 820, 1.55, 3)
     camA = cam_push(1.0, 1.06, 540, 760, durA)
-    BR = (488, 1060, 0.44)
-    PR = (612, 1060, 0.46)
+    BR = (446, 1066, 0.45)
+    PR = (636, 1060, 0.46)
 
     def midA(t):
         o = ""
         fq = P(turn=0.3, gx=0.7, gy=0.1, smile=1.0, brow=0.5, sad=0.2, armL="chest", armR="chest", wind=0.2, blink=blink_at(t, 955))
         qq = P(turn=-0.3, gx=-0.7, gy=0.1, smile=0.7, brow=0.3, armL="chest", armR="chest", wind=0.2, blink=blink_at(t, 956))
-        o += at_feet(FATHER, fq, t, 330, 1030, 0.37) + at_feet(QUEEN, qq, t, 772, 1030, 0.37)
+        o += at_feet(FATHER, fq, t, 316, 1030, 0.37) + at_feet(QUEEN, qq, t, 786, 1030, 0.37)
         bq = P(turn=0.3, gx=0.7, gy=0.2, smile=0.8, brow=0.4, moon=1.0, veil=0.0, armL="chest", armR="relaxed", wind=0.25, blink=blink_at(t, 957))
         pq = P(turn=-0.3, gx=-0.7, gy=0.1, smile=0.8, brow=0.3, armL="relaxed", armR="chest", wind=0.25, blink=blink_at(t, 958))
-        o += at_feet(GB_, bq, t, *BR) + at_feet(PRINCE, pq, t, *PR)
+        o += at_feet(PRINCE, pq, t, *PR) + at_feet(GB_, bq, t, *BR)                 # she stands before his cloak: her whole face and her moon are seen
         for S_, x, f, s, seed, d in ((FEST_C, 70, 1150, 0.5, 951, 1), (FEST_A, 190, 1210, 0.54, 952, 1), (FEST_D, 900, 1200, 0.54, 953, -1),
                                      (FEST_B, 1020, 1140, 0.5, 954, -1)):
             clap = abs(math.sin(t * 5 + seed)) * 30
@@ -1107,7 +1126,7 @@ def s10():
 
     def midB(t):
         o = ""
-        for S_, x, f, s, seed in ((GB_, 520, 950, 0.23, 971), (PRINCE, 600, 950, 0.24, 972), (FEST_C, 380, 960, 0.23, 973), (FEST_D, 720, 960, 0.23, 974)):
+        for S_, x, f, s, seed in ((PRINCE, 606, 950, 0.24, 972), (GB_, 506, 952, 0.235, 971), (FEST_C, 380, 960, 0.23, 973), (FEST_D, 720, 960, 0.23, 974)):
             q = P(turn=0.0, gx=0.0, smile=0.8, moon=1.0, veil=0.0, armL="chest", armR="chest", wind=0.2, blink=blink_at(t, seed))
             o += at_feet(S_, q, t, x, f, s)
         flick = math.sin(math.pi * min(1.0, max(0.0, (t - br + 0.5) / 0.6)))

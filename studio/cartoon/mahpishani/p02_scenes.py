@@ -568,7 +568,8 @@ def s4():
         o += cotton_heap(150, 1190, 460, 620, seed=41)
         cry = ease((t - (LB[0][1] + 2.0)) / 0.4)
         look_heap = ease((t - (brk + 0.7)) / 0.4)
-        q, tuftp, pinchp = spinner_q(GP, x, yn, s, t, tuft_xy=(300, -220) if t < brk + 0.6 else (150, 300), pinch=(-130, 260) if t < brk + 0.6 else (-60, 300),
+        w = ease((t - brk - 0.45) / 0.4)                                     # her hands sink into her lap, the cotton with them
+        q, tuftp, pinchp = spinner_q(GP, x, yn, s, t, tuft_xy=(lerp(300, 150, w), lerp(-220, 300, w)), pinch=(lerp(-130, -60, w), lerp(260, 300, w)),
                                      turn=lerp(-0.1, -0.35, look_heap), gx=lerp(0.0, -0.8, look_heap), gy=lerp(0.4, 0.3, look_heap), legs="sit",
                                      sad=0.3 + 0.6 * ease((t - brk) / 0.5), brow=0.4 + 0.4 * ease((t - brk) / 0.5), furrow=-0.2, wind=0.2)
         if cry > 0:       # she wipes her eyes with her sleeve
@@ -579,15 +580,14 @@ def s4():
         if cry > 0:
             qq["blink"] = 1.0; qq["nod"] += 3 * math.sin(t * 9) * cry
         o += at_neck(GP, P(**qq), t, x, yn, s)
-        if cry <= 0:
-            o += tuft(tuftp[0], tuftp[1], 30 * s, 7)
-            if t < brk:
-                o += thread([tuftp, ((tuftp[0] + pinchp[0]) / 2 + 10, (tuftp[1] + pinchp[1]) / 2), pinchp], width=2.2)
-                sx, sy = pinchp[0], pinchp[1] + 6
-                o += thread([pinchp, (sx, sy)], width=2.2) + spindle(sx, sy, 0.85 * s, spin=t * 13, wound=0.35 + 0.05 * t)
-            else:
-                u = ease((t - brk) / 0.35)
-                o += thread([tuftp, (tuftp[0] - 20 + 30 * math.sin(t * 7), tuftp[1] + 60 - 20 * u)], width=2.0)
+        o += tuft(tuftp[0], tuftp[1], 30 * s, 7)
+        if t < brk:
+            o += thread([tuftp, ((tuftp[0] + pinchp[0]) / 2 + 10, (tuftp[1] + pinchp[1]) / 2), pinchp], width=2.2)
+            sx, sy = pinchp[0], pinchp[1] + 6
+            o += thread([pinchp, (sx, sy)], width=2.2) + spindle(sx, sy, 0.85 * s, spin=t * 13, wound=0.35 + 0.05 * t)
+        else:
+            u = ease((t - brk) / 0.35)
+            o += thread([tuftp, (tuftp[0] - 20 + 30 * math.sin(t * 7), tuftp[1] + 60 - 20 * u)], width=2.0)
         if t >= brk:      # the spindle has fallen on the grass
             u = ease((t - brk) / 0.3)
             o += spindle(lerp(x - 130 * s * 0.64, x - 230, u), lerp(yn + 270 * s * 0.64, fl - 10, u), 0.85 * s, spin=0.5, wound=0.55, ang=lerp(0, 78, u))

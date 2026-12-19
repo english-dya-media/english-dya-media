@@ -258,8 +258,18 @@ def s4():
         b += mounted2(BAHRAM, bq, t, bx, 1300, 0.78, col="#141418", mane="#050508", blanket="#2a1a1e", gait=gait, seed=71, flip=turn_ < 0.5,
                       far_col="#08080c")                                  # a little further back than his men, so as big as they are (rider = 0.31 x horse)
         return b + o
-    C = Shot(7.2, pl, midC, cam=cam_push(1.25, 1.29, 540, 1900, 7.2), bg_par=1.0, light=PLAINL, sun=SUN_PLAIN, bloom=0.5,
-             fx=[Motes(30, 402, (240, 220, 190), (0, 400, W, 1500), (-20, -4), amax=60)], fade_out=0.5)
+    C = Shot(3.8, pl, midC, cam=cam_push(1.25, 1.27, 540, 1900, 3.8), bg_par=1.0, light=PLAINL, sun=SUN_PLAIN, bloom=0.5,
+             fx=[Motes(30, 402, (240, 220, 190), (0, 400, W, 1500), (-20, -4), amax=60)])
+
+    # C2: far away on the plain Bahram gallops on alone, looks back once, and is gone ("…and Bahram fled to the east.")
+    def midC2(t):
+        x = 420 + 150 * t
+        back = ease((t - 0.7) / 0.25) * (1 - ease((t - 1.7) / 0.25))
+        q = P(turn=lerp(0.4, -0.45, back), gx=lerp(0.85, -0.9, back), gy=0.0, furrow=0.9, brow=-0.1, armL="forward", armR="forward", wind=1.0, blink=0.0, legs="none")
+        return (dust_trail(t, x - 40, 1150, 0.44) + shadow(x, 1152, 0.4, col="#5a4020", a=0.2)
+                + mounted2(BAHRAM, q, t, x, 1150, 0.44, col="#141418", mane="#050508", blanket="#2a1a1e", gait="gallop", seed=73, far_col="#08080c"))
+    C2 = Shot(3.4, pl, midC2, cam=cam_push(1.5, 1.56, 760, 1180, 3.4, 0, 0, -250, -250), bg_par=1.0, light=PLAINL, sun=SUN_PLAIN, bloom=0.5,
+              fx=[Motes(30, 403, (240, 220, 190), (0, 400, W, 1500), (-20, -4), amax=60)], fade_out=0.5)
 
     # D: Mada'in, the throne hall: Khosrow on his throne again, Maryam standing beside him (narration)
     hall = kbgc("palace_hall", zbg.palace_hall)
@@ -281,7 +291,7 @@ def s4():
         return o
     D = Shot(5.6, hall, midD, cam=cam_push(1.0, 1.08, 540, 1000, 5.6), light=HALLDAY, sun=SUNBEAM, bloom=0.5, fade_in=0.4, fade_out=0.5,
              fx=[Motes(40, 403, (255, 240, 210), (200, 300, 900, 1500), (8, 14), amax=70)])
-    return [A, B, C, D]
+    return [A, B, C, C2, D]
 
 
 # ================================================================ S5 Armenia: the empty seat, the queen, the news (64.0-89.6)

@@ -317,10 +317,12 @@ def s3():
         q = P(turn=0.4, gx=0.85, gy=-0.2 * back, brow=0.6 + 0.4 * back, furrow=-0.5 * back, mouth_o=0.3 * back, armL="chest", armR="chest",
               legs="walk" if 0.3 < t - ct < 0.9 else "stand", phase=t * 8, wind=0.1, blink=blink_at(t, 326))
         o = well_door(k)
-        u = ease((t - ot) / 0.9)
+        u = ease((t - ot + 0.2) / 1.1)                                     # she comes from the side into the doorway, then her hand takes the frame
         if u > 0:
-            dx_, dyn_ = lerp(700, 560, u), 1000 - 40 * u
-            dq = P(turn=-0.3, gx=-0.7, gy=0.4, nod=22, tilt=-6, brow=0.2, furrow=0.8, armR=neck_ik(DV, dx_, dyn_, 0.56, x0 + 30, 900, down=True),
+            dx_, dyn_ = lerp(960, 560, u), 1000 - 40 * u
+            hv = ease((t - ot - 0.35) / 0.5)
+            dq = P(turn=-0.3, gx=-0.7, gy=0.4, nod=22, tilt=-6, brow=0.2, furrow=0.8,
+                   armR=neck_ik(DV, dx_, dyn_, 0.56, lerp(dx_ - 70, x0 + 30, hv), lerp(1090, 900, hv), down=True),
                    openR=True, armL="relaxed", wind=0.1, blink=blink_at(t, 327))
             body = at_neck(DV, dq, t, dx_, dyn_, 0.56)
             o += (f'<clipPath id="dwc"><path d="{mbg._pointed_arch(x0, x1, top, sill)}"/></clipPath><g clip-path="url(#dwc)">{body}</g>')
@@ -494,19 +496,23 @@ def s4():
         return o
     D2 = Shot(durD2, bgD2, midD2, cam=cam_push(1.0, 1.04, 540, 900, durD2), light=MESSY_L, grade="warm", bloom=0.5)
 
-    # D3: the pots go up on the shelves; she kneels at the hearth and blows on the embers: the fire catches
+    # D3, D3b: the pots go up on the shelves; cut closer: she kneels at the hearth and blows on the embers: the fire catches
     durD3 = AU.SHINE - AU.SHELF
-    camD3 = cam_push(1.24, 1.3, 520, LIFT, durD3)
+    CUT = 1.3
+    camD3 = cam_push(1.24, 1.27, 520, LIFT, CUT)
+    camD3b = cam_push(1.62, 1.7, 440, 1620, durD3 - CUT)
 
     def midD3(t):
-        u = ease(t / 1.2)
-        if t < 1.3:     # at the shelves: a pot lifted up onto the lower board, at her right
-            x, feet = 610, 1330
-            s = mbg.house_scale(feet); yn = feet_neck(G16, feet, s)
-            hand = (lerp(x + 50, 724, u), lerp(yn + 170, 852, u))
-            q = P(turn=0.35, gx=0.8, gy=-0.3, smile=0.4, armL=neck_ik(G16, x, yn, s, hand[0], hand[1] + 6, down=True), armR="relaxed",
-                  wind=0.05, blink=blink_at(t, 352))
-            return at_feet(G16, q, t, x, feet, s) + held_pot(hand[0], hand[1] - 22, 0.42, 0, "#4a7aa0", 1)
+        u = ease(t / 1.2)                                                    # at the shelves: a pot lifted up onto the lower board, at her right
+        x, feet = 610, 1330
+        s = mbg.house_scale(feet); yn = feet_neck(G16, feet, s)
+        hand = (lerp(x + 50, 724, u), lerp(yn + 170, 852, u))
+        q = P(turn=0.35, gx=0.8, gy=-0.3, smile=0.4, armL=neck_ik(G16, x, yn, s, hand[0], hand[1] + 6, down=True), armR="relaxed",
+              wind=0.05, blink=blink_at(t, 352))
+        return at_feet(G16, q, t, x, feet, s) + held_pot(hand[0], hand[1] - 22, 0.42, 0, "#4a7aa0", 1)
+
+    def midD3b(t_):
+        t = t_ + CUT
         k = ease((t - 1.5) / 1.0)
         x, fl = 470, 1250
         s = mbg.house_scale(fl + 60); yn = seat_neck(G16, fl, s)
@@ -514,10 +520,9 @@ def s4():
               mouth_o=0.35 * (1 - k) * (0.5 + 0.5 * math.sin(t * 6)), blink=blink_at(t, 353))
         return fire_at(t, 0.2 + 0.8 * k) + at_neck(G16, q, t, x, yn, s)
 
-    def fire_glow(t):
-        return cam_xy(camD3, t, *mbg.DH_FIRE) if t > 1.3 else None
-    D3 = Shot(durD3, lambda t: house_mix(0.65 + 0.3 * t / durD3), midD3, cam=camD3, bg_par=1.0,
-              light=FIRE_CATCH_L, grade="fire", bloom=0.6, fx=[Glow(fire_glow, 360, (255, 150, 70), 0.4)])
+    D3 = Shot(CUT, lambda t: house_mix(0.65 + 0.3 * t / durD3), midD3, cam=camD3, bg_par=1.0, light=FIRE_CATCH_L, grade="fire", bloom=0.6)
+    D3b = Shot(durD3 - CUT, lambda t: house_mix(0.65 + 0.3 * (t + CUT) / durD3), midD3b, cam=camD3b, bg_par=1.0, light=FIRE_CATCH_L, grade="fire", bloom=0.6,
+               fx=[Glow(lambda t: cam_xy(camD3b, t, *mbg.DH_FIRE), 420, (255, 150, 70), 0.4)])
 
     # D4: the room shines: wide, the fire lit; she stands proud, hands on her hips
     durD4 = AU.WHAT - AU.SHINE
@@ -578,7 +583,7 @@ def s4():
         o += glint(900, 790, max(0.0, 1 - abs(t - 1.75) / 0.3), 30)
         return o
     G = Shot(durG, bgG, midG, cam=cam_push(1.0, 1.05, 540, 820, durG), light=CLOSE_FIRE, grade="fire", bloom=0.6, fade_out=0.5)
-    return [A, B, C, D1, D2, D3, D4, E, F, G]
+    return [A, B, C, D1, D2, D3, D3b, D4, E, F, G]
 
 
 # ================================================================ S5 the hair; the pearls (69.6-85.4)
