@@ -5,6 +5,7 @@ from PIL import Image, ImageDraw, ImageFilter
 
 W, H, FPS = 1080, 1920, 30
 from paths import LIPS as LIPDIR
+import chars
 
 def ease(u):
     u = min(1.0, max(0.0, u)); return u * u * (3 - 2 * u)
@@ -180,11 +181,136 @@ def light_mid(mid, L):
         C = C + rim[..., None] * np.array(L.get("rim_col", (1.0, 0.7, 0.4)), np.float32) * L.get("rim_str", 0.85)
     return np.clip(C, 0, 1), A
 
+# ------------------------------------------------------------------ people never jump from one pose to another
+class _Look:
+    """draws nobody, only notes who is drawn and how (chars.GLIDE while Glide looks at a frame)"""
+    def __init__(self):
+        self.people, self.count = [], {}
+
+    @staticmethod
+    def who(S):
+        return tuple(str(S.get(k)) for k in ("kind", "skin", "col", "head", "head_col", "scarf_col", "hair", "beard", "build", "bs"))
+
+    def key(self, S):
+        f = self.who(S); self.count[f] = self.count.get(f, -1) + 1
+        return f, self.count[f]
+
+    def pose(self, S, p):
+        self.people.append((self.key(S), S, p))
+
+    def swap(self, S, preset, side):
+        return preset
+
+
+class _Draw(_Look):
+    """hands the poses of one frame to chars.person, with the gliding ones put in (chars.GLIDE while a frame is drawn)"""
+    def __init__(self, new, arms):
+        super().__init__(); self.new, self.arms = new, arms
+
+    def pose(self, S, p):
+        n = self.new.get(self.key(S))
+        return dict(p, **n) if n else p
+
+    def swap(self, S, preset, side):
+        return self.arms.get((self.who(S), side, str(preset)), preset) if self.arms else preset
+
+
+class Glide:
+    """Where a pose changes from one frame to the next (armR="chest" if t > 1.6 else "relaxed"), the person moves from the old pose to the new one
+    in a quarter to half a second around that moment instead of jumping: hand and elbow go straight from one place to the other. It looks at the
+    poses a few frames before and after, so the scenes need nothing. Moves that take several frames (a blow, a clap, a wave) stay as they are.
+    Shot(…, glide=False) or GLIDE=0 turns it off."""
+    SOFT = dict(turn=0.2, tilt=5.0, nod=8.0, smile=0.3, sad=0.3, brow=0.5, furrow=0.4)          # a jump bigger than this is softened too
+
+    def __init__(self, shot):
+        self.shot, self.n, self.seen = shot, int(round(shot.dur * FPS)), {}
+
+    def look(self, i):
+        """{person: (S, pose, the arms' hands and elbows)} of frame i"""
+        if i not in self.seen:
+            lk = _Look(); chars.GLIDE = lk
+            try:
+                self.shot.mid(i / FPS)
+            finally:
+                chars.GLIDE = None
+            d = {}
+            for key, S, p in lk.people:
+                j = []
+                for side, a in ((-1, "armR"), (1, "armL")):
+                    _, e, h, *_ = chars.arm_joints(S, p[a], side)
+                    j.append((h[0], h[1], e[0], e[1]))
+                d[key] = (S, p, j)
+            self.seen[i] = d
+        return self.seen[i]
+
+    @staticmethod
+    def jump(v, j, big, dist):
+        """how far the value v[frame] jumps between the frames j and j + 1, if that is a jump (big, and calm before and after), else 0"""
+        if j not in v or j + 1 not in v:
+            return 0
+        d = dist(v[j], v[j + 1])
+        if d < big or any(a in v and b in v and dist(v[a], v[b]) > 0.35 * d for a, b in ((j - 1, j), (j + 1, j + 2))):
+            return 0
+        return d
+
+    def blend(self, v, i, big, dist, frames, mix):
+        """v at frame i, gliding over the nearest jump (None: no jump near)"""
+        for r in range(0, 10):                                                    # the nearest jump first
+            for j in {i - r, i + r - 1}:
+                d = self.jump(v, j, big, dist)
+                if not d:
+                    continue
+                n = frames(d); b = int(round(0.4 * n))
+                if j - b < i < j - b + n + 1:
+                    return mix(v[min(i, j)], v[max(i, j + 1)], ease((i - j + b) / (n + 1)))
+        return None
+
+    def jumps(self):
+        """[(frame, person's look, what)] of the whole shot"""
+        out = []
+        for j in range(self.n - 1):
+            now = self.look(j)
+            for key, (S, p, arms) in now.items():
+                near = {q: self.look(q)[key] for q in (j - 1, j, j + 1, j + 2) if 0 <= q < self.n and key in self.look(q)}
+                for k, a in ((0, "armR"), (1, "armL")):
+                    if self.jump({q: x[2][k] for q, x in near.items()}, j, 55, self._far):
+                        out.append((j, S, a))
+                for f, big in self.SOFT.items():
+                    if self.jump({q: float(x[1].get(f, 0.0)) for q, x in near.items()}, j, big, lambda a, b: abs(a - b)):
+                        out.append((j, S, f))
+        return out
+
+    @staticmethod
+    def _far(a, b):
+        return max(math.hypot(a[0] - b[0], a[1] - b[1]), math.hypot(a[2] - b[2], a[3] - b[3]))
+
+    def at(self, i):
+        """the poses to draw in frame i (an object for chars.GLIDE)"""
+        near = {q: self.look(q) for q in range(max(0, i - 10), min(self.n, i + 9))}
+        new, arms = {}, {}
+        for key in near.get(i, {}):
+            S, p, _ = near[i][key]
+            mine = {q: d[key] for q, d in near.items() if key in d}; n = {}
+            for k, (side, a) in enumerate(((-1, "armR"), (1, "armL"))):
+                r = self.blend({q: x[2][k] for q, x in mine.items()}, i, 55, self._far, lambda d: int(min(13, max(6, 5 + d / 75))),
+                               lambda u, v, w: tuple(lerp(x, y, w) for x, y in zip(u, v)))
+                if r:
+                    n[a] = ("to",) + r; arms[(_Look.who(S), side, str(p[a]))] = n[a]
+            for f, big in self.SOFT.items():
+                r = self.blend({q: float(x[1].get(f, 0.0)) for q, x in mine.items()}, i, big, lambda a, b: abs(a - b), lambda d: 8, lerp)
+                if r is not None:
+                    n[f] = r
+            if n:
+                new[key] = n
+        return _Draw(new, arms)
+
+
 # ------------------------------------------------------------------ shot
 class Shot:
     def __init__(self, dur, bg, mid=None, fg=None, cam=None, light=None, fx=(), pre_fx=(), sun=None, bloom=0.5, grade="warm",
-                 fade_in=0.0, fade_out=0.0, bg_par=0.6, mid_blur=0.0):
+                 fade_in=0.0, fade_out=0.0, bg_par=0.6, mid_blur=0.0, glide=True):
         self.dur, self.bg, self.mid, self.fg = dur, bg, mid, fg
+        self.glide = Glide(self) if glide and mid and os.environ.get("GLIDE", "1") != "0" else None
         self.cam = cam or cam_static()
         self.light = light or {}
         self.fx, self.pre_fx = fx, pre_fx
@@ -203,7 +329,12 @@ class Shot:
                 fx(im, t)
             f = np.asarray(im.convert("RGB")).astype(np.float32) / 255
         if self.mid:
-            body = self.mid(t)
+            g = self.glide.at(int(round(t * FPS))) if self.glide else None
+            chars.GLIDE = g
+            try:
+                body = self.mid(t)
+            finally:
+                chars.GLIDE = None
             if body:
                 camt = f"translate({px:.2f},{py:.2f}) translate({cx:.2f},{cy:.2f}) scale({k:.5f}) translate({-cx:.2f},{-cy:.2f})"
                 mid = svg_render(f'<g transform="{camt}">{body}</g>')

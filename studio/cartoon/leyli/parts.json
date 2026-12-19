@@ -474,9 +474,9 @@
    "title_fa": "کنار مزار",
    "title_en": "At Her Grave",
    "episode": 8,
-   "date": null,
-   "slot": null,
-   "media": "media-leyli-p08c/media/leyli_part08.mp4",
+   "date": "2026-12-29",
+   "slot": "18:00",
+   "media": "media-leyli-p08d/media/leyli_part08.mp4",
    "cover_ms": 8900,
    "duration": 142.0,
    "cards": {
@@ -525,7 +525,7 @@
     [
      "💞",
      "apart",
-     "اَپارت",
+     "اِپارت",
      "جدا (از هم)"
     ]
    ]

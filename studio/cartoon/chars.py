@@ -1300,6 +1300,17 @@ def prop(c, name, x, y, ang, t, S=None):
     if name == "brush":
         return (g + f'<rect x="-34" y="-14" width="68" height="28" rx="10" fill="#7a5130" stroke="{OUT}" stroke-width="{c.sw(2.4)}"/>'
                 f'<path d="M -30 14 L 30 14 L 30 30 L -30 30 Z" fill="#c9b07a" stroke="{OUT}" stroke-width="{c.sw(2)}"/></g>')
+    if name == "paintbrush":    # a painter's brush held like a pen, its tip up (turn it with the angle): a wooden handle, a brass ferrule, dark hair with
+                                # a little red paint; two fingers close over the handle (Khosrow & Shirin part 1: Shapur the painter)
+        sk = SKINS[S["skin"]][0] if S else SKINS["olive"][0]
+        return (g + f'<path d="M -3.5 112 C -7 108, -9 60, -9 18 L -8 -92 L 8 -92 L 9 18 C 9 60, 7 108, 3.5 112 Z" fill="#a0662e" stroke="{OUT}" stroke-width="{c.sw(2.2)}" stroke-linejoin="round"/>'
+                f'<path d="M 3 -84 L 4 20 C 4 56, 3 80, 1 98" stroke="#d89a58" stroke-width="{c.sw(2.6)}" fill="none" opacity="0.8"/>'
+                f'<path d="M -10 -122 C -18 -146, -12 -170, 2 -196 C 13 -170, 18 -146, 10 -122 Z" fill="#1f1410" stroke="{OUT}" stroke-width="{c.sw(2)}" stroke-linejoin="round"/>'
+                f'<path d="M -13 -152 C -11 -170, -5 -184, 2 -196 C 9 -183, 13 -169, 13.5 -152 C 6 -146, -6 -146, -13 -152 Z" fill="#c4282e"/>'
+                f'<rect x="-10" y="-126" width="20" height="36" rx="3" fill="#d8ae50" stroke="{OUT}" stroke-width="{c.sw(2)}"/>'
+                f'<path d="M -10 -116 L 10 -116 M -10 -101 L 10 -101" stroke="#8a6420" stroke-width="{c.sw(2.2)}"/>'
+                f'<ellipse cx="1" cy="-9" rx="18" ry="8" fill="{sk}" stroke="{OUT}" stroke-width="{c.sw(1.9)}"/>'
+                f'<ellipse cx="1" cy="6" rx="17" ry="7.5" fill="{sk}" stroke="{OUT}" stroke-width="{c.sw(1.9)}"/></g>')
     if name == "sack":
         return (g + f'<path d="M -70 -90 C -110 -40, -100 70, -40 90 C 20 104, 90 80, 96 10 C 100 -50, 60 -96, 20 -100 C -10 -104, -40 -110, -70 -90 Z" fill="#b89664" stroke="{OUT}" stroke-width="{c.sw(2.6)}"/>'
                 f'<path d="M -40 -96 l -10 -30 l 30 6 Z" fill="#b89664" stroke="{OUT}" stroke-width="{c.sw(2)}"/></g>')
@@ -1700,10 +1711,15 @@ def natural_elbow(sh, target, side, l1=300, l2=270):
             st /= 2
     return side * best[1], best[2]
 
+GLIDE = None        # film.Shot sets it while it draws the cast: see film.Glide (no arm and no head jumps from one pose to another)
+
+
 def arm_joints(S, preset, side):
     """an arm pose in the person's own units: (shoulder, elbow, hand, angle of the upper arm, bend of the forearm). Poses: a name from
     ARM_PRESETS, a pair of angles, ("ik", x, y) (the hand at x, y; the elbow up and out), ("ik", x, y, "down") (the other elbow), ("ik", x, y,
     "auto") (a natural elbow: use this one unless the pose needs something special), ("to", hand x, hand y, elbow x, elbow y)."""
+    if GLIDE is not None:
+        preset = GLIDE.swap(S, preset, side)                # a prop the scene puts into a hand follows the gliding arm
     shw = (150 if S["kind"] == "woman" else 172) * S["build"]
     sh = (side * shw * 0.92, 60)
     kind = preset[0] if isinstance(preset, tuple) and preset else None
@@ -1827,6 +1843,10 @@ def P_(pts): return " L ".join(f"{fmt(x)} {fmt(y)}" for x, y in pts)
 
 def person(S, p, t, lw=1.0):
     """returns SVG with the feet at (0,0)"""
+    if GLIDE is not None:
+        p = GLIDE.pose(S, p)
+        if p is None:                                       # only the pose is wanted (a look at a neighbouring frame)
+            return ""
     c = Ctx(lw)
     bs = S["bs"]; hs = S["hs"]
     tilt, nod = p["tilt"], p["nod"]
@@ -1853,7 +1873,7 @@ def person(S, p, t, lw=1.0):
             if pr == "tanbur":
                 prop_svg = f'<g transform="translate(-60,430) scale(1.45) translate(60,-430)">' + tanbur(c, -60, 430, 34, t) + '</g>'
             else:
-                prop_svg = prop(c, pr, hpos[0] + (side * 60 if pr == "baby" else 0), hpos[1] + (40 if pr == "lantern" else (-10 if pr == "baby" else 0)), pang, t)
+                prop_svg = prop(c, pr, hpos[0] + (side * 60 if pr == "baby" else 0), hpos[1] + (40 if pr == "lantern" else (-10 if pr == "baby" else 0)), pang, t, S)
         arms += f'<g transform="scale({bs:.3f})">' + (prop_svg + a if pr in ("lantern",) else a + prop_svg) + '</g>'
     sk = SKINS[S["skin"]]
     neck = (f'<path d="M -44 -110 L -46 30 C -20 40, 20 40, 46 30 L 44 -110 Z" fill="{sk[0]}" stroke="{OUT}" stroke-width="{c.sw(2.4)}"/>'
