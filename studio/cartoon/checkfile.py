@@ -2,6 +2,7 @@
 python3 checkfile.py part.mp4                 -> streams, length, size, loudness, black or frozen stretches, one-frame flashes, and contact sheets
                                                  build/check/<name>_0.jpg … (18 frames each, every 2.8 s): look at all of them
 python3 checkfile.py new.mp4 old.mp4          -> the same for a repaired part, and whether its soundtrack is still the old one
+python3 checkfile.py new.mp4 old.mp4 quick    -> without the contact sheets
 python3 checkfile.py part.mp4 at 24.9,65.4    -> only these moments, big, side by side (build/check/<name>_at.jpg)"""
 import json, os, re, subprocess, sys
 import numpy as np
@@ -49,9 +50,11 @@ def main():
         ts = [float(x) for x in sys.argv[3].split(",")]
         return sheet(f, ts, min(480, 1940 // len(ts) - 6), len(ts), f"{DIR}/{name}_at.jpg")
     dur = technical(f)
-    if len(sys.argv) > 2:
+    if len(sys.argv) > 2 and os.path.exists(sys.argv[2]):
         md = [subprocess.run(["ffmpeg", "-v", "error", "-i", g, "-map", "0:a", "-c", "copy", "-f", "md5", "-"], capture_output=True, text=True).stdout for g in (f, sys.argv[2])]
         print("soundtrack:", "the same as before" if md[0] == md[1] else "<<< CHANGED")
+    if "quick" in sys.argv:                                                  # no contact sheets
+        return
     ts = [0.6 + 2.8 * k for k in range(int((dur - 0.7) / 2.8) + 1)]
     for k in range(0, len(ts), 18):
         sheet(f, ts[k:k + 18], 318, 6, f"{DIR}/{name}_{k // 18}.jpg")

@@ -292,10 +292,12 @@ def clay_lamp(x, y, k, t):
          f'{x - 30} {y + 14}, {x - 34} {y + 10} Z" fill="#b4693a" stroke="{OUT}" stroke-width="3"/>')
     if k > 0.02:
         fl = (0.85 + 0.15 * math.sin(t * 13) * math.sin(t * 7.3)) * k
-        o += (f'<path d="M {x + 50} {y - 8} C {x + 40} {y - 30 * fl}, {x + 50} {y - 50 * fl}, {x + 52} {y - 66 * fl} C {x + 58} {y - 48 * fl}, '
-              f'{x + 64} {y - 28 * fl}, {x + 54} {y - 8} Z" fill="#ffb040"/>'
-              f'<path d="M {x + 51} {y - 10} C {x + 47} {y - 24 * fl}, {x + 51} {y - 34 * fl}, {x + 52} {y - 42 * fl} C {x + 55} {y - 32 * fl}, '
-              f'{x + 58} {y - 22 * fl}, {x + 54} {y - 10} Z" fill="#fff2b0"/>')
+        w = min(1.0, 0.2 + 0.95 * fl)                                  # a dying flame gets thinner as well as shorter
+        X = lambda dx: f"{x + 52 + (dx - 52) * w:.2f}"
+        o += (f'<path d="M {X(50)} {y - 8} C {X(40)} {y - 30 * fl}, {X(50)} {y - 50 * fl}, {X(52)} {y - 66 * fl - 4} C {X(58)} {y - 48 * fl}, '
+              f'{X(64)} {y - 28 * fl}, {X(54)} {y - 8} Z" fill="#ffb040"/>'
+              f'<path d="M {X(51)} {y - 10} C {X(47)} {y - 24 * fl}, {X(51)} {y - 34 * fl}, {X(52)} {y - 42 * fl - 4} C {X(55)} {y - 32 * fl}, '
+              f'{X(58)} {y - 22 * fl}, {X(54)} {y - 10} Z" fill="#fff2b0"/>')
     return o
 
 

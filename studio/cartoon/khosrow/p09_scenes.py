@@ -440,10 +440,10 @@ def s4():
              fx=[snow(260, 56, -80, (120, 260), (1.2, 3.4)), Embers(16, 57, (bxz - 60, byz - 220, bxz + 60, byz - 30), (60, 140)),
                  Glow(lambda t: cam_xy(camC, t, bxz, byz - 60), 160, (255, 170, 90), 0.4)])
 
-    # D1: the duet: Barbad close, playing (music only)
+    # D1: the duet: Barbad close, sitting on the carpet, playing (music only)
     durD1 = AU.DUET_K - AU.DUET
-    D1 = Shot(durD1, rich_night(8), lambda t: at_neck(BARBAD, lute_q(t, 58, legs="none", turn=0.3, gx=0.5, gy=0.3, smile=0.3, brow=0.7), t, 560, 760, 0.8,
-                                                      flip=True),
+    D1 = Shot(durD1, rich_night(8), lambda t: f'<ellipse cx="560" cy="1352" rx="330" ry="30" fill="#1a0608" opacity="0.4"/>' + at_neck(
+        BARBAD, lute_q(t, 58, turn=0.3, gx=0.5, gy=0.3, smile=0.3, brow=0.7), t, 560, 868, 0.84, flip=True),
               cam=cam_push(1.0, 1.05, 540, 800, durD1), light=TENT_CLOSE, grade="fire", bloom=0.6)
 
     # D2: Khosrow close, listening with his eyes closed; a tear; he opens his eyes

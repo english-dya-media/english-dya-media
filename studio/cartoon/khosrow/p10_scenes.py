@@ -358,6 +358,7 @@ def s4():
     # F: the lamp close: the flame shivers and goes out; a thread of smoke; the dark (narration: "…and the lamp went out.")
     durF = AU.MORNING - AU.LAMP
     out_t = AU.OUT_T - AU.LAMP
+    WX, WY = 540 + 3.4 * (552 - 540), 900 + 3.4 * (892 - 900)            # the wick of the lamp drawn big below: the glow, the light and the smoke start there
     kf = lambda t: max(0.0, 1.0 - ease((t - (out_t - 0.5)) / 0.5)) * (1.0 - 0.3 * max(0.0, math.sin(t * 11)) * ease(t / out_t))
 
     def midF(t):
@@ -367,7 +368,7 @@ def s4():
             for k in range(6):
                 age = a - k * 0.22
                 if age > 0:
-                    y = 760 - age * 120 - k * 10; x = 676 + 20 * math.sin(age * 2.4 + k)
+                    y = WY - 16 - age * 120 - k * 10; x = WX + 20 * math.sin(age * 2.4 + k)
                     o += f'<circle cx="{x:.1f}" cy="{y:.1f}" r="{10 + age * 14:.1f}" fill="#9a949a" opacity="{max(0.0, 0.35 - age * 0.12):.2f}"/>'
         return o
 
@@ -375,8 +376,8 @@ def s4():
         a = 0.15 + 0.6 * ease((t - out_t + 0.2) / 0.6)
         im.alpha_composite(Image.new("RGBA", (W, H), (2, 2, 6, int(255 * a))))
     F = Shot(durF, cell(14), midF, cam=cam_push(1.0, 1.04, 540, 800, durF),
-             light=dict(point=(676, 760, 900, 0.5, 1.15, (1.0, 0.6, 0.3)), rim_point=(676, 6), rim_col=(1.0, 0.66, 0.34)),
-             grade="fire", bloom=0.7, fx=[SoftLight(lambda t: (676, 770), 260, kf, col=(255, 180, 100), a=0.6), darkness])
+             light=dict(point=(WX, WY - 90, 900, 0.5, 1.15, (1.0, 0.6, 0.3)), rim_point=(WX, 6), rim_col=(1.0, 0.66, 0.34)),
+             grade="fire", bloom=0.7, fx=[SoftLight(lambda t: (WX, WY - 90), 260, kf, col=(255, 180, 100), a=0.6), darkness])
 
     # G: dawn: Shirin alone on the straw, her head bowed; his robe folded where he slept (narration)
     durG = AU.S["s5"] - AU.MORNING

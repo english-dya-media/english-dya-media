@@ -72,9 +72,9 @@ def _bricks(x0, x1, y0, y1, line, seed, op=0.22):
     return o
 
 
-def madain(pal="dawn"):
+def madain(pal="dawn", lamp=True):
     """the palace of Mada'in (Ctesiphon) from its forecourt: the great arch (Taq Kasra) in the middle of a brick facade with tiers of blind
-    arcades, a dark iwan inside with a lamp, palms at the sides, a paved way to the arch; pal dawn (the sun rising at the right), day, dusk"""
+    arcades, a dark iwan inside with a lamp (lamp=False: it has gone out), palms at the sides, a paved way to the arch; pal dawn (the sun rising at the right), day, dusk"""
     brick = BRICK[pal]
     lit, shade, line, dark = brick
     cx, foot, half, top = MADAIN_ARCH
@@ -118,7 +118,8 @@ def madain(pal="dawn"):
           f'<path d="M {cx - 60} {foot} L {cx - 60} 1060 Q {cx} 1010 {cx + 60} 1060 L {cx + 60} {foot} Z" fill="#ffb860" opacity="0.75"/>'
           f'<path d="M {cx - 60} {foot} L {cx - 60} 1060 Q {cx} 1010 {cx + 60} 1060 L {cx + 60} {foot} Z" fill="#fff0b0" opacity="0.4" filter="url(#b12)"/>'
           f'<path d="M {cx} {top + 10} L {cx} 820" stroke="#2a1a14" stroke-width="3"/>'
-          f'<circle cx="{cx}" cy="836" r="16" fill="#ffc870"/><circle cx="{cx}" cy="836" r="40" fill="#ffc870" opacity="0.3" filter="url(#b12)"/>')
+          + (f'<circle cx="{cx}" cy="836" r="16" fill="#ffc870"/><circle cx="{cx}" cy="836" r="40" fill="#ffc870" opacity="0.3" filter="url(#b12)"/>' if lamp else
+             f'<circle cx="{cx}" cy="836" r="14" fill="#3a2a26" stroke="#1c1216" stroke-width="2"/>'))
     s += f'<path d="{ring}" fill="{lit}" stroke="{line}" stroke-width="3"/>'
     for k in range(1, 9):                                    # the ring's brick courses
         f_ = k / 9

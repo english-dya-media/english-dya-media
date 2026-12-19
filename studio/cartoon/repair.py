@@ -163,7 +163,7 @@ def raw_frames(path, a, b):
     """frames a..b-1 of a finished part as yuv420p bytes"""
     if b <= a:
         return b""
-    return subprocess.run(["ffmpeg", "-v", "error", "-ss", f"{max(0, a - 0.5) / FPS:.4f}", "-i", path, "-frames:v", str(b - a), "-f", "rawvideo", "-pix_fmt", "yuv420p", "-"],
+    return subprocess.run(["ffmpeg", "-v", "error", "-ss", f"{max(0, a - 0.5) / FPS:.4f}", "-i", path, "-frames:v", str(b - a), "-fps_mode", "passthrough", "-f", "rawvideo", "-pix_fmt", "yuv420p", "-"],
                           capture_output=True, check=True).stdout
 
 

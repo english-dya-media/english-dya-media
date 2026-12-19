@@ -561,17 +561,19 @@ def s5():
 def s6():
     # A: Mada'in at dusk: the lamp in the great arch goes out (narration: Maryam fell ill and passed away)
     md = kbgc("madain_dusk", lambda: kbg.madain("dusk"))
+    md_out = kbgc("madain_dusk_nolamp", lambda: kbg.madain("dusk", lamp=False))
     durA = AU.WRITE - AU.MARYAM
     lamp = (540, 836)
     out_t = 4.2
     k = lambda t: 1 - ease((t - out_t) / 0.5)
 
     def midA(t):
-        o = birds(t, 820, 520, n=5, s=0.7)
-        o += f'<circle cx="{lamp[0]}" cy="{lamp[1]}" r="18" fill="#2a1a14" opacity="{1 - k(t):.2f}"/>'
-        return o
+        return birds(t, 820, 520, n=5, s=0.7)
+
+    def bgA(t):
+        return md if k(t) > 0.999 else md_out if k(t) < 0.001 else Image.blend(md_out, md, k(t))
     camA = cam_push(1.0, 1.1, 540, 900, durA)
-    A = Shot(durA, md, midA, cam=camA, bg_par=1.0, light=DUSKM, sun=SUN_DUSK, bloom=0.6, fade_in=0.5,
+    A = Shot(durA, bgA, midA, cam=camA, bg_par=1.0, light=DUSKM, sun=SUN_DUSK, bloom=0.6, fade_in=0.5,
              fx=[SoftLight(lambda t: cam_xy(camA, t, *lamp), 160, k, col=(255, 200, 120), a=0.6)])
 
     # B: Shirin's hand writes her letter by lamplight (narration)
