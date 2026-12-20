@@ -164,7 +164,7 @@
    "episode": 3,
    "date": null,
    "slot": null,
-   "media": "media-mahpishani-p03d/media/mahpishani_part03.mp4",
+   "media": "media-mahpishani-p03e/media/mahpishani_part03.mp4",
    "cover_ms": 8800,
    "duration": 137.6,
    "cards": {
@@ -173,7 +173,7 @@
      11.0
     ],
     "end": 132.6,
-    "wm_off": "between(t,40.5,44.8)"
+    "wm_off": "between(t,40.5,44.8)+between(t,44.78,47.78)"
    },
    "summary": [
     "تهِ چاه یه دیوِ پیر با موهای ژولیده زندگی می‌کرد؛ گاوِ زرد از بالای چاه داد زد: «باهاش مؤدب باش و برعکسِ هرچی گفت انجام بده!» 🐄",
