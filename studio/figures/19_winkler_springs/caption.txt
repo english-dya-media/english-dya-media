@@ -1,0 +1,14 @@
+Can the ground under a foundation be replaced by a row of springs?
+
+That is the Winkler model, proposed by Emil Winkler in 1867: at every point the soil pushes back with a pressure proportional to the settlement there, p = ks·w. The figure puts real ground and the model side by side under the same footing.
+
+Reading the figure:
+
+• ks is the modulus of subgrade reaction, in kN/m³: kPa of pressure per metre of settlement.
+• Each spring works alone. No shear passes to its neighbours, so in the model the ground beside the footing does not move and the surface has a step at the edge. Real ground is one continuous body: it spreads the load and settles beside the footing too.
+• For the same reason, a uniform load on a flexible raft gives a uniform settlement in the model, whereas an elastic continuum gives a dish.
+• ks is not a soil constant. It changes with the size of the footing, so a value from a small plate test does not carry over to a wide raft.
+
+The model is still used in many practical problems: it describes the ground with one number. Linking the springs with a shear layer, as Pasternak proposed in 1954, lets neighbouring springs work together.
+
+#SoilStructureInteraction #FoundationEngineering #GeotechnicalEngineering #SoilMechanics

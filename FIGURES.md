@@ -134,7 +134,8 @@ monitor during construction, act on the readings (Peck 1969: check his steps bef
 
 ### F19 · The Winkler spring model
 A footing on a bed of independent springs: p = k_s·w, with k_s in kN/m³. The springs do not talk to each other, so
-the ground beside the footing does not move: the model's known weakness.
+the ground beside the footing does not move: the model's known weakness (Winkler 1867; a shear layer between
+the springs, Pasternak 1954: verified 20 Dec 2026). Made on 20 Dec 2026.
 
 ### F20 · Size effect in plate load tests
 k_s is not a soil constant: a wider loaded area stresses the ground deeper and settles more under the same pressure.
