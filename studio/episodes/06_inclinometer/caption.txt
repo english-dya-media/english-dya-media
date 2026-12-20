@@ -1,0 +1,12 @@
+How do we see a landslide moving 20 m underground?
+
+With an inclinometer. A grooved casing is grouted into a borehole that reaches stable ground below the slide, and when the slope moves, the casing bends with it. A probe with a tilt sensor is pulled up the casing and read every 0.5 m: over an interval of length L tilted by an angle θ, the casing shifts sideways by L·sin θ. Added up from the stable bottom, these shifts give the shape of the casing, and its change since the first survey is the sideways movement of the ground.
+
+The example in the video: L = 0.5 m between the wheels of the probe, casing vertical at the first survey.
+• Three readings across the slip surface have changed: 0.4°, 1.0° and 0.4°
+• 500 mm × sin 0.4° = 3.5 mm and 500 mm × sin 1.0° = 8.7 mm
+• Added up from the stable bottom: 3.5 + 8.7 + 3.5 = 15.7 mm
+
+The kink in the profile marks the slip surface, here 20 m down, and the ground above it has moved 15.7 mm sideways. Repeat the survey and the profile shows how fast the slope is moving.
+
+#Landslides #Inclinometer #SoilMechanics #GeotechnicalEngineering

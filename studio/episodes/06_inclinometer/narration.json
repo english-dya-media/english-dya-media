@@ -1,0 +1,39 @@
+{
+ "title": "Inclinometer",
+ "voice": "af_heart",
+ "speed": 1.0,
+ "lines": {
+  "L0": "How do we see a landslide moving twenty meters underground?",
+  "L1": "A grooved casing is grouted into a borehole, down into stable ground.",
+  "L2": "When the slope moves, the casing bends with it.",
+  "L3": "An inclinometer probe measures the tilt of the casing every half meter.",
+  "L4": "A tilted half-meter interval shifts the casing sideways: by its length times the sine of the tilt.",
+  "L5": "Here, three readings changed: zero point four, one, and zero point four degrees.",
+  "L6": "That is three point five, eight point seven, and three point five millimeters.",
+  "L7": "Add them up from the stable bottom: fifteen point seven millimeters.",
+  "L8": "The kink marks the slip surface.",
+  "L9": "Repeat the survey to see how fast it moves."
+ },
+ "timeline": [
+  ["cue", "L0", {"at": 0.2}],
+  ["seg", 3.8, {"until": ["L0", "end", 0.55], "min": 2.8}], ["seg", 4.3],
+  ["cue", "L1", {"offset": 0.05}],
+  ["seg", 6.95], ["seg", 7.0, {"until": ["L1", "phrase", -1, -0.1], "min": 0.05}], ["seg", 7.6], ["seg", 7.75, {"until": ["L1", "end", 0.3], "min": 0.1}], ["seg", 8.05],
+  ["cue", "L2", {"offset": 0.05}],
+  ["seg", 10.6], ["seg", 11.5, {"until": ["L2", "end", 0.5], "min": 0.3}], ["seg", 12.05],
+  ["cue", "L3", {"offset": 0.05}],
+  ["seg", 16.75],
+  ["cue", "L4", {"offset": 0.05}],
+  ["seg", 20.55], ["seg", 20.6, {"until": ["L4", "phrase", -1, -0.1], "min": 0.05}], ["seg", 21.3], ["seg", 23.05, {"until": ["L4", "end", 0.3], "min": 0.3}], ["seg", 23.4],
+  ["cue", "L5", {"offset": 0.05}],
+  ["seg", 27.9], ["seg", 28.65, {"until": ["L5", "end", 0.3], "min": 0.2}], ["seg", 29.0],
+  ["cue", "L6", {"offset": 0.05}],
+  ["seg", 32.5], ["seg", 33.9, {"until": ["L6", "end", 0.3], "min": 0.3}], ["seg", 34.25],
+  ["cue", "L7", {"offset": 0.05}],
+  ["seg", 37.65], ["seg", 38.85, {"until": ["L7", "end", 0.4], "min": 0.3}], ["seg", 40.45],
+  ["cue", "L8", {"offset": 0.0}],
+  ["seg", 42.2], ["seg", 42.7, {"until": ["L8", "end", 0.45], "min": 0.2}], ["seg", 43.05],
+  ["cue", "L9", {"offset": 0.05}],
+  ["seg", 46.15], ["seg", 48.05, {"until": ["L9", "end", 1.6], "min": 1.0}]
+ ]
+}
