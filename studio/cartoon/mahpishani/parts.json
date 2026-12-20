@@ -104,7 +104,7 @@
    "episode": 2,
    "date": null,
    "slot": null,
-   "media": "media-mahpishani-p02d/media/mahpishani_part02.mp4",
+   "media": "media-mahpishani-p02e/media/mahpishani_part02.mp4",
    "cover_ms": 8700,
    "duration": 134.4,
    "cards": {
@@ -113,7 +113,7 @@
      11.0
     ],
     "end": 129.4,
-    "wm_off": "between(t,43.5,47.9)"
+    "wm_off": "between(t,43.5,47.9)+between(t,26.48,30.38)+between(t,60.78,68.18)"
    },
    "summary": [
     "ملاباجی حالا دیگه شیرین نبود: هر روز دختر رو با گاوِ زرد می‌فرستاد چمنزار و می‌گفت «همه‌ی این پنبه‌ها رو تا غروب بریس، وگرنه شام نداری!» 🧶",
@@ -224,7 +224,7 @@
    "episode": 4,
    "date": null,
    "slot": null,
-   "media": "media-mahpishani-p04d/media/mahpishani_part04.mp4",
+   "media": "media-mahpishani-p04e/media/mahpishani_part04.mp4",
    "cover_ms": 8100,
    "duration": 146.4,
    "cards": {
@@ -233,7 +233,7 @@
      10.4
     ],
     "end": 141.4,
-    "wm_off": "between(t,45.3,49.3)"
+    "wm_off": "between(t,45.3,49.3)+between(t,22.88,28.18)+between(t,99.98,103.28)"
    },
    "summary": [
     "ملاباجی ماهِ روی پیشونیِ دختر رو دید و دخترِ خودشو فرستاد تهِ همون چاه… ولی اون نه مؤدب بود، نه حرف گوش می‌کرد! 😤",
@@ -284,7 +284,7 @@
    "episode": 5,
    "date": null,
    "slot": null,
-   "media": "media-mahpishani-p05c/media/mahpishani_part05.mp4",
+   "media": "media-mahpishani-p05d/media/mahpishani_part05.mp4",
    "cover_ms": 5900,
    "duration": 145.4,
    "cards": {
@@ -293,7 +293,7 @@
      9.0
     ],
     "end": 140.4,
-    "wm_off": "between(t,41.3,45.3)"
+    "wm_off": "between(t,41.3,45.3)+between(t,102.98,108.78)"
    },
    "summary": [
     "ملاباجی و دخترش رفتن جشنِ پادشاه و دختر موند با یه کوه برنج و عدسِ قاطی… که یهو یه صدای آشنا از زیرِ درختِ انار اومد 🌳",

@@ -4,6 +4,7 @@
  hidden  a face is covered by somebody standing in front of it
  pop     somebody is suddenly elsewhere in the same picture (sits, the next frame stands), or appears or vanishes in the middle of a shot
  jump    an arm or a head changes its pose from one frame to the next (film.Glide softens it when the shot is rendered again)
+ name    the moving page name lies on somebody's eyes or mouth: hide it there (cards.wm_off in parts.json), then repair.py (a bystander or a cheek may stay)
 python3 layoutscan.py khosrow 4          -> one line per finding: shot, what, who, when (seconds in the shot), measures
 python3 layoutscan.py khosrow 4 sheet    -> also build/khosrow/prev/layout_p04.jpg: a still of every shot it names (except jumps), to look at them
 python3 layoutscan.py khosrow 4 glide    -> also build/khosrow/prev/glide_p04.jpg: seven frames of every jump as it looks now, gliding (needs voices.py)
@@ -96,12 +97,23 @@ def people(sh, t):
 PATCH = []
 
 
+def page_name(t, c):
+    """(left, top, right, bottom) of the moving page name at second t of the part, as encode.py draws it; None while it is hidden"""
+    between = lambda t, a, b: a <= t <= b
+    if not c or between(t, *c["title"]) or t >= c["end"] or eval(c.get("wm_off") or "0", {"between": between, "t": t}):
+        return None
+    m, q = t % 20, int(t // 20) % 4
+    x, y = 90 + 2 * m if q in (0, 3) else film.W - 185 - 130 - 2 * m, 300 if q in (0, 2) else 860
+    return None if min(m, 20 - m) < 0.2 else (x, y + 6, x + 185, y + 32)
+
+
 def main():
     mod = importlib.import_module(f"p{N:02d}_scenes"); AU = importlib.import_module(f"p{N:02d}_audio")
     PATCH.extend(m for m in list(sys.modules.values()) if getattr(m, "person", None) is chars.person and m is not chars)
     names = {id(v): k for m in (cast, mod) for k, v in vars(m).items() if isinstance(v, dict) and "kind" in v}
     who = lambda S: names.get(id(S)) or f"{S['kind']} {S['col']}"
     found, shots, t0 = {}, {}, 0.0
+    cards = series.config()["parts"].get(str(N), {}).get("cards")
     for scene, fn in mod.SCENES.items():
         for k, sh in enumerate(fn()):
             lab = f"{scene}#{k}"; shots[lab] = sh
@@ -110,11 +122,14 @@ def main():
                     t = 0.1 + i * 0.25
                     ps = people(sh, t)
                     talk = any(a - 0.1 <= t0 + t <= a + 1.6 for _, a in AU.LINES)
+                    nm = page_name(t0 + t, cards)
                     for a, (S, p, s, f, r, g, hw, hem, _) in enumerate(ps):
                         if not (-20 < f[0] < film.W + 20 and 0 < f[1] < film.H) or p.get("blink", 0) > 5:
                             continue
                         if talk and r > 26 and 1030 < f[1] + 0.45 * r and f[1] - 0.2 * r < 1200 and 150 < f[0] < 930:
                             found.setdefault((lab, "words", who(S)), []).append((t, f"face y {f[1]:.0f}, radius {r:.0f}"))
+                        if nm and r > 30 and math.hypot((min(max(f[0], nm[0]), nm[2]) - f[0]) / (0.6 * r), (min(max(f[1], nm[1]), nm[3]) - f[1]) / (0.75 * r)) < 1:
+                            found.setdefault((lab, "name", who(S)), []).append((t, f"face {f[0]:.0f},{f[1]:.0f}, radius {r:.0f}"))
                         for b, (S2, p2, s2, f2, r2, g2, hw2, hem2, _) in enumerate(ps):
                             if a != b and g is not None and g2 is not None and g > 930 and s2 > 0.12 and S["kind"] != "boy" and g2 < film.H \
                                     and s < 0.6 * s2 * min(1.0, (g - 880) / max(1.0, g2 - 880)):        # a person's size grows with the way below the horizon
