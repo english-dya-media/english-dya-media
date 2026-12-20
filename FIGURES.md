@@ -124,7 +124,7 @@ wording against the UN source before use.
 
 ### F21 · Slope stabilisation toolbox
 Four families: change the geometry (unload the head, add a berm at the toe), drain, support (walls, piles, anchors,
-nails), protect the surface (vegetation, erosion control). One small sketch each.
+nails), protect the surface (vegetation, erosion control). One small sketch each. Made on 20 Dec 2026.
 
 ### F23 · The observational method
 Design for the most probable conditions, decide in advance what to measure and what to do if a limit is passed,

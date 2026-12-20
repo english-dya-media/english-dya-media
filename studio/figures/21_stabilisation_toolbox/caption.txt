@@ -1,0 +1,14 @@
+A slope is moving, or close to it. What can an engineer actually do about it?
+
+Most remedies can be grouped into four families, and the figure sketches each one on the same slope. They all act on one ratio, the factor of safety: the forces that resist a slide divided by the forces that drive it.
+
+Reading the figure:
+
+• Reshape: take soil off the head of the slide and build a berm on its toe. Less weight drives the slide and more weight resists it.
+• Drain: surface ditches keep runoff out, while trench drains, drilled sub-horizontal drains and wells lower the water table. Pore pressure falls and the soil on the slip surface regains strength.
+• Support: retaining walls, piles, anchors and soil nails add resisting force, as long as they reach stable ground beyond the slip surface.
+• Protect the surface: plants and erosion control protect the soil from erosion by rain and running water, and roots bind the top layer. This works against erosion and shallow slides; roots do not reach a deep slip surface.
+
+Drainage is the most widely used of the four, and most repairs combine two or more. Position matters too: cutting the toe of a slope and loading its crest are classic causes of landslides.
+
+#SlopeStability #Landslides #GeotechnicalEngineering #SoilMechanics
