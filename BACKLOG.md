@@ -1,12 +1,11 @@
 # Backlog of Shorts
 
-Made so far: see `episodes.json` (01 Effective stress, 02 Consolidation, 03 Liquefaction, 04 Factor of safety of a slope, 05 Rain and slopes, 06 Inclinometer). Take the first number that is not there.
+Made so far: see `episodes.json` (01 Effective stress, 02 Consolidation, 03 Liquefaction, 04 Factor of safety of a slope, 05 Rain and slopes, 06 Inclinometer, 07 Plate load test). Take the first number that is not there.
 Each row gives the hook, the idea, an example to **recompute in code** and a picture to build it around. The figures
 in the examples were worked by hand on 17 Dec 2026; `node episode.js info` must reproduce them before use.
 
 | # | topic | hook | idea and worked example | picture |
 |---|---|---|---|---|
-| 07 | Plate load test | How stiff is the ground under a slab? | Modulus of subgrade reaction ks = pressure ÷ settlement. Example: 300 mm plate, 150 kPa, 3.0 mm → ks = 50 MN/m³. A larger foundation stresses deeper soil, so ks is not a soil constant: it depends on size. Do not mention any software. | Plate, jack and dial gauge; the load-settlement curve; small and large loaded areas with their pressure bulbs. |
 | 08 | Bearing capacity | How much load can soil take before it fails? | General shear: a wedge under the footing pushes soil sideways and up. qu = c′Nc + qNq + ½γBNγ. Strip footing B = 2 m, depth 1 m, sand φ′ = 30°, γ = 18, c′ = 0: Nq = e^(π tan φ)·tan²(45° + φ/2) = 18.40, Nγ (Vesić) = 2(Nq + 1)tan φ = 22.40 → qu = 331 + 403 = 734 kPa; with a factor of 3, 245 kPa. Say which Nγ is used. | The failure wedge and the two curved zones lifting the surface; the three terms stacking into a bar. |
 | 09 | SPT | What does N = 16 on a borehole log mean? | A 63.5 kg hammer falls 760 mm onto a split-spoon sampler driven 450 mm in three 150 mm steps; N is the blows for the last 300 mm. Example: 4, 7, 9 → N = 16. Higher N means denser or stiffer ground; corrections (N60) exist. | The hammer dropping, the spoon advancing, three counters. |
 | 10 | Active and passive pressure | Why is soil easier to hold back than to push into? | Rankine: Ka = tan²(45° − φ′/2), Kp = tan²(45° + φ′/2). φ′ = 30° → 1/3 and 3, nine times apart. 4 m wall, γ = 18, dry, c′ = 0: Pa = ½KaγH² = 48 kN/m, Pp = 432 kN/m. | A wall moving away from the soil (small wedge) and into it (large wedge), the two pressure triangles. |

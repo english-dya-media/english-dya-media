@@ -1,0 +1,43 @@
+{
+ "title": "Plate load test",
+ "voice": "af_heart",
+ "speed": 1.0,
+ "lines": {
+  "L0": "How stiff is the ground under a slab?",
+  "L1": "Engineers model the ground as a bed of springs.",
+  "L2": "Their stiffness is the modulus of subgrade reaction: pressure over settlement.",
+  "L3": "A plate load test measures it: a jack pushes a steel plate into the ground.",
+  "L4": "A dial gauge reads the settlement.",
+  "L5": "One hundred fifty kilopascals sinks the plate by three millimeters.",
+  "L6": "So the modulus is fifty kilopascals per millimeter.",
+  "L7": "But this small plate only loads the ground just below it.",
+  "L8": "A footing ten times wider loads soil ten times deeper.",
+  "L9": "On uniform elastic ground, it settles ten times more, so its modulus drops to five.",
+  "L10": "It depends on the size of the loaded area, not just the soil."
+ },
+ "timeline": [
+  ["cue", "L0", {"at": 0.2}],
+  ["seg", 3.8, {"until": ["L0", "end", 0.55], "min": 2.8}], ["seg", 4.3],
+  ["cue", "L1", {"offset": 0.05}],
+  ["seg", 6.2], ["seg", 7.7, {"until": ["L1", "end", 0.25], "min": 0.3}], ["seg", 8.05],
+  ["cue", "L2", {"offset": 0.05}],
+  ["seg", 9.6], ["seg", 11.05, {"until": ["L2", "phrase", -1, -0.15], "min": 0.3}], ["seg", 12.6], ["seg", 13.3, {"until": ["L2", "end", 0.45], "min": 0.3}], ["seg", 13.65],
+  ["cue", "L3", {"offset": 0.05}],
+  ["seg", 14.85], ["seg", 15.2, {"until": ["L3", "phrase", -1, -0.1], "min": 0.2}], ["seg", 17.2], ["seg", 18.7, {"until": ["L3", "end", 0.3], "min": 0.3}], ["seg", 19.05],
+  ["cue", "L4", {"offset": 0.05}],
+  ["seg", 20.55], ["seg", 21.0, {"until": ["L4", "end", 0.15], "min": 0.1}], ["seg", 21.95],
+  ["cue", "L5", {"offset": 0.05}],
+  ["seg", 25.8, {"until": ["L5", "end", 0.1], "min": 3.0}], ["seg", 26.45], ["seg", 27.15, {"until": ["L5", "end", 1.0], "min": 0.1}], ["seg", 27.5],
+  ["cue", "L6", {"offset": 0.05}],
+  ["seg", 28.9], ["seg", 31.05, {"until": ["L6", "end", 0.5], "min": 0.3}], ["seg", 31.4],
+  ["cue", "L7", {"offset": 0.05}],
+  ["seg", 33.35], ["seg", 35.15, {"until": ["L7", "end", 0.45], "min": 0.3}], ["seg", 35.5],
+  ["cue", "L8", {"offset": 0.05}],
+  ["seg", 37.35], ["seg", 37.4, {"until": ["L8", "phrase", -1, -0.15], "min": 0.05}], ["seg", 39.4], ["seg", 39.75, {"until": ["L8", "end", 0.5], "min": 0.1}], ["seg", 40.1],
+  ["cue", "L9", {"offset": 0.05}],
+  ["seg", 41.15], ["seg", 41.2, {"until": ["L9", "phrase", 0, -0.15], "min": 0.05}], ["seg", 42.65], ["seg", 42.7, {"until": ["L9", "phrase", -1, -0.15], "min": 0.05}], ["seg", 43.9],
+  ["seg", 45.15, {"until": ["L9", "end", 0.55], "min": 0.3}], ["seg", 45.5],
+  ["cue", "L10", {"offset": 0.05}],
+  ["seg", 46.7], ["seg", 50.5, {"until": ["L10", "end", 1.5], "min": 1.0}]
+ ]
+}

@@ -1,0 +1,13 @@
+How stiff is the ground under a slab?
+
+Engineers often model the ground as a bed of springs. The stiffness of those springs is the modulus of subgrade reaction, ks: the pressure on the ground divided by the settlement it causes. A plate load test measures it. A jack pushes a steel plate into the ground against a reaction load, and a dial gauge on an independent reference beam reads how far the plate sinks.
+
+The example in the video: a 300 mm plate, loaded in steps.
+• At 150 kPa the plate has settled 3.0 mm
+• ks = 150 kPa ÷ 3.0 mm = 50 kPa per mm, which is 50 MN/m³
+• The plate only loads the ground just below it: the added vertical stress is above 10% of the plate pressure down to about 0.6 m, twice its width
+• A footing of the same shape, ten times wider (3 m), loads soil down to about 6 m. On uniform elastic ground, under the same 150 kPa, it settles ten times more, 30 mm: ks = 5 MN/m³
+
+So ks is not a property of the soil alone. It depends on the size of the loaded area, and a plate value has to be scaled before it is used for a real foundation. Real ground is rarely uniform, so the factor is rarely exactly ten: in sand, where stiffness grows with depth, Terzaghi's rule gives about three.
+
+#PlateLoadTest #SoilMechanics #GeotechnicalEngineering #FoundationEngineering
