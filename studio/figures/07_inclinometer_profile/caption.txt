@@ -1,0 +1,14 @@
+How can a probe that only measures tilt show where a slope is sliding, and by how much?
+
+The answer is in the sum. A grooved casing runs down a borehole, through the slide into stable ground, and bends when the slide moves. The probe never measures movement: it reads the tilt of the casing, one short interval at a time. The figure follows those readings from borehole to plot.
+
+Reading the figure:
+
+• One reading: an interval of length L (the distance between the probe's upper and lower wheels, typically 0.5 m) tilted by θ from the vertical is offset sideways by d = L·sin θ.
+• The sum: added from the bottom of the casing upwards, the offsets give its shape. The bottom is taken as fixed.
+• The plot: the change in that shape since the first survey is the sideways movement of the ground. The profile kinks at the slip surface, and the width of the step is how far the ground above has moved.
+• Keep in mind: the casing must reach ground that does not move, or the movement is underestimated. Reading errors add up along with the offsets.
+
+Each new survey adds a line to the plot, and the growth of the step gives the rate of movement.
+
+#Inclinometer #Landslides #SlopeMonitoring #GeotechnicalEngineering

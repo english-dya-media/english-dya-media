@@ -18,7 +18,9 @@ piezometers: one line, but at depth). The point: no single method sees everythin
 
 ### F07 · How an inclinometer builds a profile
 A grooved casing in a borehole. Tilt θ is measured over each interval of length L; the sideways offset of that
-interval is L·sin θ; the offsets are added from the bottom up, and the kink in the summed profile marks the slip surface.
+interval is L·sin θ; the offsets are added from the bottom up, and the kink in the summed profile marks the slip surface
+(L = the spacing of the probe's wheels, 0.5 m or 2 ft; the bottom is assumed fixed; movement = change since the first
+survey; ASTM D6230, TRB E-C129, TRB SR 176: verified 21 Dec 2026). Made on 21 Dec 2026.
 
 ### F08 · Manual probe vs in-place chain
 Manual: one probe pulled through the casing by a person, a full profile, but only on the days someone visits.
