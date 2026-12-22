@@ -1,0 +1,14 @@
+How do you build on ground you can never know completely?
+
+One answer is the observational method, which Ralph Peck, building on Karl Terzaghi's practice, set out in his Rankine Lecture of 1969. In Peck's version you design for the most probable ground instead of the worst case, predict what the instruments should read, and decide beforehand what to do if they read something else. The figure follows one example and draws the section midway: a cut in a slope, dug in three stages (two done, one to come), with an inclinometer and a piezometer in place and a set of anchors designed but not installed.
+
+Reading the figure:
+
+• Before the dig, the movement is predicted twice: for the most probable ground and for the most unfavourable ground.
+• A trigger level is set, and the action behind it is designed in advance. Here it is the anchors.
+• In stage 2 the readings climb past the trigger. The anchors go in, as planned, and the last stage adds little movement.
+• The method only works if the design can still change during construction, the ground gives warning before it fails, and the instruments show what matters in time to act.
+
+Nothing is improvised on site: the response to every foreseeable deviation was chosen before the dig began.
+
+#ObservationalMethod #SlopeStability #GeotechnicalMonitoring #GeotechnicalEngineering

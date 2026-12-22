@@ -130,7 +130,10 @@ nails), protect the surface (vegetation, erosion control). One small sketch each
 
 ### F23 · The observational method
 Design for the most probable conditions, decide in advance what to measure and what to do if a limit is passed,
-monitor during construction, act on the readings (Peck 1969: check his steps before listing them).
+monitor during construction, act on the readings (Peck 1969, ninth Rankine Lecture, Géotechnique 19(2), 171–187: his
+eight ingredients, the limits of the method and the word "trigger level" verified 22 Dec 2026). Starting from the most
+probable conditions is Peck's version; later guidance usually starts from a more cautious estimate, so say "in Peck's
+version". Made on 22 Dec 2026.
 
 ## Soil–structure
 
