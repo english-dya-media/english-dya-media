@@ -32,6 +32,28 @@ as they are.
     python3 $C/music.py
     python3 lib/finish.py $C                                                     # -> build/final.mp4, build/final_sheet.jpg, VERIFY OK
 
+## Narrated lessons (clip 02 onwards)
+
+Salar's verdict on clip 01 (22 Dec 2026): good to look at, but unclear and not educational. He wants this 3D look **and**
+teaching, for all geotechnical topics. Clip 02 (standard penetration test) is the answer and the pattern to follow:
+
+* One concept, a hook question on the first frame, the mechanism, a worked example with real numbers, the takeaway:
+  the structure of the Shorts (`RUNBOOK.md`), with the same voice (`af_heart`), 30 to 38 s of speech, 40 to 58 s in all.
+* The camera is close (about 100 px per metre): the subject fills the safe height of the frame. What is too small to
+  see in the scene (a hammer, a sampler) is drawn large in a panel beside it, linked to the object by a ring and a line.
+* Every spoken line is on screen as a large caption (`lib/draw.js`, `captions`), so the clip works without sound.
+* The picture follows the voice: `narration.json` holds the lines and a `plan` (cues and holds); `lib/timing.py` turns the
+  measured line lengths into `build/timing.json`, and `scene.js` and `overlay.js` take every time from it.
+* Sound: the voice, a quiet bed that comes forward when nobody speaks, and sound for what happens (`lib/sound.py`).
+
+    C=clips/02_spt
+    python3 ../lib/voice.py site3d/$C        # from studio/: clips + recognition check; every line must print ok
+    python3 lib/timing.py $C                 # from studio/site3d: cues, holds, narration_raw.wav
+    node lib/shoot.js $C anchors && node lib/shoot.js $C frames 0 719 & node lib/shoot.js $C frames 720 1440; wait; node lib/shoot.js $C anchors
+    python3 $C/music.py && python3 lib/finish.py $C      # mixes, checks every line in the finished file by recognition, VERIFY OK
+
+Clip 02 was sent to Salar on 22 Dec 2026 for his opinion; it is not scheduled.
+
 ## Posting a clip (only on Salar's word, at the time he names)
 
     bash ../lib/publish.sh $C/build/final.mp4 3dNN       # run from studio/site3d; uploads short3dNN.mp4 to the geoworks-media branch, prints the URL

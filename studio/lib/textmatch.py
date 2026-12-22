@@ -2,7 +2,8 @@
 import re, difflib
 ONES = 'zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen'.split()
 TENS = '_ _ twenty thirty forty fifty sixty seventy eighty ninety'.split()
-SAME = {'poor': 'pore', 'pour': 'pore', 'metres': 'meters', 'metre': 'meter', 'ok': 'okay'}
+SAME = {'poor': 'pore', 'pour': 'pore', 'metres': 'meters', 'metre': 'meter', 'ok': 'okay',
+        'kg': 'kilograms', 'mm': 'millimeters', 'cm': 'centimeters', 'km': 'kilometers', 'kpa': 'kilopascals', 'mpa': 'megapascals', 'kn': 'kilonewtons'}   # units the recogniser abbreviates
 def words(n):
     n = int(n)
     if n < 20: return ONES[n]

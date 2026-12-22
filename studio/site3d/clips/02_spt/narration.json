@@ -1,0 +1,115 @@
+{
+ "title": "Standard penetration test",
+ "voice": "af_heart",
+ "speed": 1.0,
+ "lines": {
+  "L0": "What does N equals sixteen mean on a borehole log?",
+  "L1": "It comes from the standard penetration test.",
+  "L2": "A hammer of sixty-three point five kilograms falls seven hundred sixty millimeters.",
+  "L3": "Each blow drives a hollow sampler into the soil below the borehole.",
+  "L4": "We count the blows for three steps of one hundred fifty millimeters.",
+  "L5": "Four blows.",
+  "L6": "Seven blows.",
+  "L7": "Nine blows.",
+  "L8": "The first step only seats the sampler, so it is not counted.",
+  "L9": "N is the rest: seven plus nine is sixteen.",
+  "L10": "In sand, ten to thirty blows means medium dense.",
+  "L11": "More blows, denser and stronger ground."
+ },
+ "plan": [
+  [
+   "hold",
+   0.35,
+   "start"
+  ],
+  [
+   "cue",
+   "L0",
+   0.0
+  ],
+  [
+   "cue",
+   "L1",
+   0.5
+  ],
+  [
+   "cue",
+   "L2",
+   0.5
+  ],
+  [
+   "cue",
+   "L3",
+   0.5
+  ],
+  [
+   "cue",
+   "L4",
+   0.5
+  ],
+  [
+   "hold",
+   2.0,
+   "step1",
+   {
+    "snap": 0.5
+   }
+  ],
+  [
+   "cue",
+   "L5",
+   0.15
+  ],
+  [
+   "hold",
+   3.5,
+   "step2",
+   {
+    "snap": 0.5
+   }
+  ],
+  [
+   "cue",
+   "L6",
+   0.15
+  ],
+  [
+   "hold",
+   4.5,
+   "step3",
+   {
+    "snap": 0.5
+   }
+  ],
+  [
+   "cue",
+   "L7",
+   0.15
+  ],
+  [
+   "cue",
+   "L8",
+   0.55
+  ],
+  [
+   "cue",
+   "L9",
+   0.5
+  ],
+  [
+   "cue",
+   "L10",
+   0.55
+  ],
+  [
+   "cue",
+   "L11",
+   0.5
+  ],
+  [
+   "hold",
+   1.9,
+   "end"
+  ]
+ ]
+}
