@@ -1,0 +1,6 @@
+{
+  "name": "geoworks-site3d",
+  "private": true,
+  "description": "3D site clips for GeoWorks: scenes built in code with three.js, rendered frame by frame in headless Chromium",
+  "dependencies": { "three": "0.165.0" }
+}

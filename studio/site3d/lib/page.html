@@ -1,0 +1,11 @@
+<!doctype html><html><head><meta charset="utf-8"><style>html,body{margin:0;background:#000;overflow:hidden}canvas{display:block}</style>
+<script type="importmap">{"imports":{"three":"/node_modules/three/build/three.module.js","three/addons/":"/node_modules/three/examples/jsm/"}}</script></head>
+<body><script type="module">
+const q = new URLSearchParams(location.search);
+try {
+  const mod = await import('/' + q.get('clip') + '/scene.js');
+  const num = (k, d) => (q.get(k) == null ? d : +q.get(k));
+  window.SITE = await mod.build({ scale: num('scale', 1), ao: q.get('ao') !== '0', msaa: num('msaa', 0), aoScale: num('aoscale', 0.5), shadow: num('shadow', 4096), grass: num('grass', 1), cam: q.get('cam') });
+  window.ready = true;
+} catch (e) { window.failed = String(e && e.stack || e); }
+</script></body></html>

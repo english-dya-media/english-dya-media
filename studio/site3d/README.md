@@ -1,0 +1,45 @@
+# site3d: "how it is done on site" clips in 3D
+
+Vertical clips (1080x1920, 30 fps, 20 to 30 s, music only, English) that show a piece of geotechnical site work as a
+time-lapse seen from above, with the ground cut open along a section. Everything is code: the scene is three.js, rendered
+frame by frame in headless Chromium (software WebGL, about 2.3 s a frame); captions, tags and charts are drawn on top with
+the studio's canvas library; the music is synthesised. No stock footage, no stock music, nothing to pay for.
+
+Status: **pilot**. Clip 01 was made on 22 Dec 2026 and sent to Salar for his opinion. Nothing from this folder is scheduled
+or published until he says so; the daily Short and the figure posts are separate and stay as they are.
+
+    lib/stage.js      renderer, light, post-processing, plants, people, vehicles
+    lib/machines.js   drill rig, auger, grout plant and other site equipment
+    lib/page.html     the page Chromium loads
+    lib/shoot.js      stills, contact sheets, all frames, per-frame state and screen anchors
+    lib/compose.js    frames + 2D layer -> stills, sheets, the picture
+    lib/finish.py     picture + music -> build/final.mp4, verified
+    clips/NN_slug/    scene.js (the 3D scene and its story clock), overlay.js (the 2D layer), music.py, caption.txt
+
+## Making a clip
+
+    cd studio/site3d && npm install     # three 0.165.0 (later releases dropped the GTAO pass); Playwright comes with the session, the canvas from ../node_modules
+    C=clips/01_inclinometer
+    node lib/shoot.js $C sheet 1,5,9,13,17,21,25 $C/build/s.jpg --scale 0.5     # look at the scene while building it (half size, about 1 s a picture)
+    node lib/shoot.js $C anchors                                                 # state and screen anchors of every frame, without drawing
+    node lib/shoot.js $C frames 0,150,285,405,570,700,863                        # a few full-size frames to design the 2D layer on
+    node lib/compose.js $C sheet 0,150,285,405,570,700,863 $C/build/o.jpg
+    node lib/shoot.js $C frames 0 431 & node lib/shoot.js $C frames 432 863; wait   # all frames, two processes side by side: about 17 minutes
+    node lib/shoot.js $C anchors                                                 # the two processes overwrite each other's anchors: write them again
+    python3 $C/music.py
+    python3 lib/finish.py $C                                                     # -> build/final.mp4, build/final_sheet.jpg, VERIFY OK
+
+## What keeps a clip correct and clean
+
+* The scene is deterministic: `update(t)` sets everything from the clip time, there is no clock and no `Math.random`.
+* Numbers shown on screen are never typed into the 2D layer: `overlay.js` reads them from `build/meta.json` (written by the
+  scene) and from the per-frame state. If something is drawn exaggerated, the scene holds the real figure and the factor, and
+  the picture says so (clip 01: "movement drawn x15").
+* The camera does not move. Everything that stands still is then identical from frame to frame, which keeps the file small
+  and the picture clean after LinkedIn compresses it again; `compose.js` blends each frame with its neighbours (1:2:1), so
+  moving things get the ghosting of a time-lapse.
+* Same safe zones as the Shorts: nothing that matters above y = 190, below y = 1500 or right of x = 940; text 30 px or more
+  (chart ticks may go down to 25 px).
+* Same rules as the Shorts for the content: standard practice only (for clip 01: ASTM D6230 and the manufacturers' manuals),
+  nothing about Salar's unpublished research, never his software.
+* Look before sending: contact sheets while building, then `final_sheet.jpg` and a few full-size frames from the finished file.
