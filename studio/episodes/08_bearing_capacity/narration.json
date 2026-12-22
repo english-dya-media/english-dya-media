@@ -1,0 +1,39 @@
+{
+ "title": "Bearing capacity",
+ "voice": "af_heart",
+ "speed": 1.0,
+ "lines": {
+  "L0": "How much load can soil take before it fails?",
+  "L1": "Push a footing hard enough, and a wedge of soil is forced down with it.",
+  "L2": "The wedge shoves the soil aside, and the ground heaves up on both sides.",
+  "L3": "Three things hold it back: cohesion, the weight of the ground above the base, and the weight below it.",
+  "L4": "Take a strip footing two meters wide, one meter deep. The sand has a friction angle of thirty degrees.",
+  "L5": "No cohesion, so the first term is zero.",
+  "L6": "The soil above the base adds three hundred thirty-one kilopascals.",
+  "L7": "The soil below adds four hundred three.",
+  "L8": "Together, the ground fails at seven hundred thirty-four kilopascals.",
+  "L9": "Divide by a safety factor of three, and design for two hundred forty-five."
+ },
+ "timeline": [
+  ["cue", "L0", {"at": 0.2}],
+  ["seg", 3.8, {"until": ["L0", "end", 0.55], "min": 2.8}], ["seg", 4.3],
+  ["cue", "L1", {"offset": 0.05}],
+  ["seg", 5.7], ["seg", 5.78, {"until": ["L1", "phrase", -1, -0.04], "min": 0.05}], ["seg", 7.7], ["seg", 8.2, {"until": ["L1", "end", 0.3], "min": 0.2}], ["seg", 8.6],
+  ["cue", "L2", {"offset": 0.05}],
+  ["seg", 10.25], ["seg", 10.3, {"until": ["L2", "phrase", -1, -0.45], "min": 0.05}], ["seg", 13.15], ["seg", 13.85, {"until": ["L2", "end", 1.3], "min": 0.3}], ["seg", 14.2],
+  ["cue", "L3", {"offset": 0.05}],
+  ["seg", 15.85], ["seg", 15.95, {"until": ["L3", "phrase", 0, -0.02], "min": 0.05}], ["seg", 16.8], ["seg", 16.9, {"until": ["L3", "phrase", 1, -0.02], "min": 0.05}], ["seg", 18.5], ["seg", 18.6, {"until": ["L3", "phrase", 1, 1.72], "min": 0.05}], ["seg", 19.8], ["seg", 21.05, {"until": ["L3", "end", 1.0], "min": 0.4}], ["seg", 21.4],
+  ["cue", "L4", {"offset": 0.05}],
+  ["seg", 23.45], ["seg", 23.55, {"until": ["L4", "phrase", 0, -0.05], "min": 0.05}], ["seg", 24.7], ["seg", 24.8, {"until": ["L4", "phrase", -1, -0.05], "min": 0.05}], ["seg", 26.3], ["seg", 26.45, {"until": ["L4", "end", 0.45], "min": 0.1}], ["seg", 26.8],
+  ["cue", "L5", {"offset": 0.05}],
+  ["seg", 29.25], ["seg", 29.65, {"until": ["L5", "end", 0.55], "min": 0.2}], ["seg", 30.0],
+  ["cue", "L6", {"offset": 0.05}],
+  ["seg", 31.5], ["seg", 31.55, {"until": ["L6", "phrase", -1, 0.0], "min": 0.05}], ["seg", 32.8], ["seg", 33.65, {"until": ["L6", "end", 0.4], "min": 0.2}], ["seg", 34.0],
+  ["cue", "L7", {"offset": 0.05}],
+  ["seg", 36.2], ["seg", 37.05, {"until": ["L7", "end", 0.75], "min": 0.2}], ["seg", 37.4],
+  ["cue", "L8", {"offset": 0.05}],
+  ["seg", 40.7], ["seg", 41.65, {"until": ["L8", "end", 0.75], "min": 0.3}], ["seg", 42.0],
+  ["cue", "L9", {"offset": 0.05}],
+  ["seg", 43.85], ["seg", 43.9, {"until": ["L9", "phrase", -1, -0.1], "min": 0.05}], ["seg", 45.2], ["seg", 47.6, {"until": ["L9", "end", 1.6], "min": 1.0}]
+ ]
+}

@@ -4,6 +4,7 @@
  {"n": 3, "slug": "03_liquefaction", "title": "Liquefaction", "status": "published", "post_id": 473567483, "date": "2026-12-19T11:00", "seconds": 46.7},
  {"n": 4, "slug": "04_factor_of_safety", "title": "Factor of safety of a slope", "status": "published", "post_id": 473592002, "date": "2026-12-20T11:00", "seconds": 47.1},
  {"n": 5, "slug": "05_rain_and_slopes", "title": "Rain and slopes", "status": "published", "post_id": 476370744, "date": "2026-12-21T11:00", "seconds": 48.1},
- {"n": 6, "slug": "06_inclinometer", "title": "Inclinometer", "status": "scheduled", "post_id": 477622222, "date": "2026-12-22T11:00", "seconds": 47.7},
- {"n": 7, "slug": "07_plate_load_test", "title": "Plate load test", "status": "scheduled", "post_id": 479436356, "date": "2026-12-23T11:00", "seconds": 49.6}
+ {"n": 6, "slug": "06_inclinometer", "title": "Inclinometer", "status": "published", "post_id": 477622222, "date": "2026-12-22T11:00", "seconds": 47.7},
+ {"n": 7, "slug": "07_plate_load_test", "title": "Plate load test", "status": "scheduled", "post_id": 479436356, "date": "2026-12-23T11:00", "seconds": 49.6},
+ {"n": 8, "slug": "08_bearing_capacity", "title": "Bearing capacity", "status": "scheduled", "post_id": 481413765, "date": "2026-12-24T11:00", "seconds": 49.5}
 ]

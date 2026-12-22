@@ -1,0 +1,13 @@
+How much load can soil take before it fails?
+
+Push a footing hard enough and a wedge of soil is forced down with it. The wedge shoves the soil beside it sideways, and the ground heaves up on both sides of the footing: a general shear failure. Three things hold it back: cohesion along the slip surface, the weight of the soil above the level of the footing's base, and the weight of the soil below it. The bearing capacity equation adds them up, each with a factor that depends only on the friction angle: qu = c′·Nc + q·Nq + ½·γ·B·Nγ.
+
+The example in the video: a strip footing B = 2 m wide, founded D = 1 m deep in sand with φ′ = 30°, γ = 18 kN/m³ and c′ = 0. Vertical load, no groundwater, general shear failure assumed.
+• For 30°: Nq = 18.4 and Nγ = 22.4 (Vesić's Nγ; most other formulas give 15 to 20)
+• Soil above the base: q = γ·D = 18 kPa, and q·Nq = 331 kPa
+• Soil below the base: ½·γ·B·Nγ = ½ × 18 × 2 × 22.4 = 403 kPa
+• No cohesion, so the ground fails at qu = 331 + 403 = 734 kPa
+
+Divide by a factor of safety of 3 and the footing is designed for 245 kPa. The share of the soil above grows with the footing's depth, the share of the soil below with its width. Settlement is a separate check.
+
+#BearingCapacity #SoilMechanics #GeotechnicalEngineering #FoundationEngineering
