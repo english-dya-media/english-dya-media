@@ -5,8 +5,11 @@ time-lapse seen from above, with the ground cut open along a section. Everything
 frame by frame in headless Chromium (software WebGL, about 2.3 s a frame); captions, tags and charts are drawn on top with
 the studio's canvas library; the music is synthesised. No stock footage, no stock music, nothing to pay for.
 
-Status: **pilot**. Clip 01 was made on 22 Dec 2026 and sent to Salar for his opinion. Nothing from this folder is scheduled
-or published until he says so; the daily Short and the figure posts are separate and stay as they are.
+Status: **pilot, made only when Salar asks**. Clip 01 was made on 22 Dec 2026 and, on his word ("post it on LinkedIn
+around 20, with caption"), scheduled for the same day at 20:00 Europe/Rome on the GeoWorks Page (Metricool post
+`480246528`, see `clips.json`). That day already had its Short at 11:00: the second video was his choice. Nothing else
+from this folder is scheduled or published until he says so; the daily Short and the figure posts are separate and stay
+as they are.
 
     lib/stage.js      renderer, light, post-processing, plants, people, vehicles
     lib/machines.js   drill rig, auger, grout plant and other site equipment
@@ -28,6 +31,14 @@ or published until he says so; the daily Short and the figure posts are separate
     node lib/shoot.js $C anchors                                                 # the two processes overwrite each other's anchors: write them again
     python3 $C/music.py
     python3 lib/finish.py $C                                                     # -> build/final.mp4, build/final_sheet.jpg, VERIFY OK
+
+## Posting a clip (only on Salar's word, at the time he names)
+
+    bash ../lib/publish.sh $C/build/final.mp4 3dNN       # run from studio/site3d; uploads short3dNN.mp4 to the geoworks-media branch, prints the URL
+
+Then `createScheduledPost` exactly as in step 11 of `RUNBOOK.md` (brand `8620116`, LinkedIn only, `autoPublish` true,
+`media` = that URL, `text` = the clip's `caption.txt`). The result must show `PENDING` and a media URL on
+`static.metricool.com`. Record the post in `clips.json`, commit and push.
 
 ## What keeps a clip correct and clean
 

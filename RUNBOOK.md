@@ -174,6 +174,10 @@ better than a wrong figure.
 - 17 Dec 2026: post such videos every day on the GeoWorks LinkedIn Page; the caption describes the video.
 - 18 Dec 2026: also one concept figure a day with a description: concepts only, from general knowledge, related to
   his research themes, no software, posted automatically, random topic and time.
+- 22 Dec 2026: sent a sample 3D site time-lapse and asked for clips of that kind, in English. The pilot ("Installing
+  an inclinometer", `studio/site3d/`, see its README) was posted on his word the same day at 20:00, as a second video
+  on a day that already had its Short. These clips are not Shorts (not in `episodes.json`, not from `BACKLOG.md`) and
+  are made and scheduled only when he asks.
 - Branches cannot be deleted from this environment (`git push --delete` does nothing), which is why uploads go to
   one branch that is overwritten. Two leftovers from the first day, `media-geoworks` and `geoworks-media-02`, can
   be deleted by the owner on GitHub at any time.

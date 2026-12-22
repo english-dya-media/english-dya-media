@@ -1,4 +1,4 @@
-How do you find out how deep a creeping slope is moving? You install an inclinometer.
+How deep is a creeping slope moving? An inclinometer answers that. This is how one is installed and read.
 
 1. Drill a borehole through the slide and well into stable ground.
 2. Lower the grooved casing, with one pair of grooves in line with the expected movement.
@@ -8,9 +8,11 @@ How do you find out how deep a creeping slope is moving? You install an inclinom
 6. Plot the change since the baseline: the kink in the profile marks the slip surface.
 
 The example in the video:
-• Borehole 11 m deep, 5 m below the slip surface
-• Surveys every 2 weeks: 10, 20 and 30 mm of sideways movement
+• Borehole 11 m deep, ending 5 m below the slip surface
+• Repeat surveys after 2, 4 and 6 weeks: 10, 20 and 30 mm of sideways movement above the slip surface, none below
 • The kink sits 6 m down, at the base of the colluvium
 • The movement is drawn 15 times larger than it is, so that it shows
 
-#Inclinometer #Landslides #GeotechnicalEngineering #SlopeStability
+Below the kink the ground stands still; above it the whole mass moves together. The spacing of the profiles gives the rate: here 5 mm a week.
+
+#Inclinometer #Landslides #SoilMechanics #GeotechnicalEngineering
