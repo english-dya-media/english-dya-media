@@ -1,12 +1,11 @@
 # Backlog of Shorts
 
-Made so far: see `episodes.json` (01 Effective stress, 02 Consolidation, 03 Liquefaction, 04 Factor of safety of a slope, 05 Rain and slopes, 06 Inclinometer, 07 Plate load test, 08 Bearing capacity). Take the first number that is not there.
+Made so far: see `episodes.json` (01 Effective stress, 02 Consolidation, 03 Liquefaction, 04 Factor of safety of a slope, 05 Rain and slopes, 06 Inclinometer, 07 Plate load test, 08 Bearing capacity, 09 Standard penetration test). Take the first number that is not there.
 Each row gives the hook, the idea, an example to **recompute in code** and a picture to build it around. The figures
 in the examples were worked by hand on 17 Dec 2026; `node episode.js info` must reproduce them before use.
 
 | # | topic | hook | idea and worked example | picture |
 |---|---|---|---|---|
-| 09 | SPT | What does N = 16 on a borehole log mean? | A 63.5 kg hammer falls 760 mm onto a split-spoon sampler driven 450 mm in three 150 mm steps; N is the blows for the last 300 mm. Example: 4, 7, 9 → N = 16. Higher N means denser or stiffer ground; corrections (N60) exist. | The hammer dropping, the spoon advancing, three counters. |
 | 10 | Active and passive pressure | Why is soil easier to hold back than to push into? | Rankine: Ka = tan²(45° − φ′/2), Kp = tan²(45° + φ′/2). φ′ = 30° → 1/3 and 3, nine times apart. 4 m wall, γ = 18, dry, c′ = 0: Pa = ½KaγH² = 48 kN/m, Pp = 432 kN/m. | A wall moving away from the soil (small wedge) and into it (large wedge), the two pressure triangles. |
 | 11 | Darcy's law | How fast does water move through soil? | v = k·i. With i = 0.5: sand, k = 1e-4 m/s → 4.3 m/day; clay, k = 1e-9 m/s → 16 mm/year. That gap is why clay drains so slowly (Short 02). | A permeameter with coloured water threads racing through sand and crawling through clay. |
 | 12 | Quick condition | Can flowing water make sand float? | Upward seepage lowers effective stress: σ′ = z(γ′ − i·γw). It reaches zero at ic = γ′/γw; with γsat = 20 kN/m³, ic = 1.04. | A tank with rising flow, a weight that sinks when i reaches ic; the base of an excavation heaving. |

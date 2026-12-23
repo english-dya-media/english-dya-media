@@ -53,6 +53,8 @@ teaching, for all geotechnical topics. Clip 02 (standard penetration test) is th
     python3 $C/music.py && python3 lib/finish.py $C      # mixes, checks every line in the finished file by recognition, VERIFY OK
 
 Clip 02 was sent to Salar on 22 Dec 2026 for his opinion; it is not scheduled.
+The daily Short 09 (scheduled for 25 Dec 2026, see `episodes.json`) teaches the same topic with the same example
+(4, 7, 9, N = 16) as a 2D schematic: say so when he decides about clip 02.
 
 ## Posting a clip (only on Salar's word, at the time he names)
 

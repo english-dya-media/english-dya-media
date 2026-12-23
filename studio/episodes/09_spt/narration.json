@@ -1,0 +1,43 @@
+{
+ "title": "Standard penetration test",
+ "voice": "af_heart",
+ "speed": 1.0,
+ "lines": {
+  "L0": "What does N equals sixteen mean on a borehole log?",
+  "L1": "It comes from the standard penetration test.",
+  "L2": "A hollow sampler is driven into the soil below a borehole. It goes down in three steps of one hundred fifty millimeters.",
+  "L3": "Every blow is the same: a hammer of sixty-three point five kilograms, falling seven hundred sixty millimeters.",
+  "L4": "Count the blows. The first step takes four.",
+  "L5": "The second takes seven.",
+  "L6": "The third takes nine.",
+  "L7": "The first step only seats the sampler, so its blows are left out.",
+  "L8": "N is the sum of the other two: seven plus nine is sixteen.",
+  "L9": "In sand, ten to thirty means medium dense.",
+  "L10": "More blows mean denser or stiffer ground."
+ },
+ "timeline": [
+  ["cue", "L0", {"at": 0.2}],
+  ["seg", 3.8, {"until": ["L0", "end", 0.55], "min": 2.8}], ["seg", 4.3],
+  ["cue", "L1", {"offset": 0.05}],
+  ["seg", 5.9], ["seg", 7.0, {"until": ["L1", "end", 0.3], "min": 0.3}], ["seg", 7.4],
+  ["cue", "L2", {"offset": 0.05}],
+  ["seg", 8.5], ["seg", 9.95, {"until": ["L2", "phrase", -1, -0.15], "min": 0.2}], ["seg", 12.3], ["seg", 13.2, {"until": ["L2", "end", 0.35], "min": 0.3}], ["seg", 13.6],
+  ["cue", "L3", {"offset": 0.05}],
+  ["seg", 15.15], ["seg", 15.2, {"until": ["L3", "phrase", 0, -0.1], "min": 0.05}], ["seg", 16.0], ["seg", 17.5, {"until": ["L3", "phrase", -1, -0.1], "min": 0.2}],
+  ["seg", 19.2], ["seg", 20.4, {"until": ["L3", "end", 0.2], "min": 0.3}], ["seg", 21.5],
+  ["cue", "L4", {"offset": 0.05}],
+  ["seg", 23.95], ["seg", 24.3, {"until": ["L4", "end", 0.4], "min": 0.3}], ["seg", 25.85],
+  ["cue", "L5", {"offset": 0.0}],
+  ["seg", 27.25], ["seg", 27.6, {"until": ["L5", "end", 0.45], "min": 0.3}], ["seg", 29.55],
+  ["cue", "L6", {"offset": 0.0}],
+  ["seg", 31.2], ["seg", 31.9, {"until": ["L6", "end", 1.5], "min": 1.0}], ["seg", 32.3],
+  ["cue", "L7", {"offset": 0.05}],
+  ["seg", 34.2], ["seg", 34.25, {"until": ["L7", "phrase", -1, -0.1], "min": 0.05}], ["seg", 35.3], ["seg", 35.9, {"until": ["L7", "end", 0.45], "min": 0.3}], ["seg", 36.3],
+  ["cue", "L8", {"offset": 0.05}],
+  ["seg", 37.9], ["seg", 38.2, {"until": ["L8", "phrase", -1, -0.1], "min": 0.05}], ["seg", 39.3], ["seg", 40.9, {"until": ["L8", "end", 0.6], "min": 0.3}], ["seg", 41.3],
+  ["cue", "L9", {"offset": 0.05}],
+  ["seg", 43.5], ["seg", 45.4, {"until": ["L9", "end", 0.7], "min": 0.5}], ["seg", 45.8],
+  ["cue", "L10", {"offset": 0.05}],
+  ["seg", 47.4], ["seg", 47.5, {"until": ["L10", "end", 0.3], "min": 0.05}], ["seg", 48.5], ["seg", 51.3, {"until": ["L10", "end", 5.2], "min": 3.0}]
+ ]
+}

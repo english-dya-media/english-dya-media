@@ -1,0 +1,13 @@
+What does N = 16 mean on a borehole log?
+
+It is the result of the standard penetration test (SPT): a hollow split-spoon sampler is lowered on drill rods to the bottom of a borehole and driven 450 mm into the soil by a 63.5 kg hammer that falls 760 mm. Every blow is nominally the same, so the number of blows measures how hard the ground resists. The blows are counted for three steps of 150 mm. The first step only seats the sampler in soil disturbed by the drilling, so its blows are recorded but left out: N is the number of blows for the other two steps, 300 mm in all.
+
+The example in the video: a test 4.5 m down, in sand.
+• Energy of one blow in free fall: 63.5 kg × 9.81 m/s² × 0.76 m = 473 J
+• Blows for the three steps: 4, 7 and 9
+• N = 7 + 9 = 16
+• In sand, N from 10 to 30 is described as medium dense (after Terzaghi and Peck)
+
+More blows mean denser or stiffer ground. A real hammer delivers only part of the free-fall energy, so before N goes into design it is corrected to 60% of that energy (N60) and, in sand, often for the overburden pressure at the test depth as well.
+
+#SPT #SiteInvestigation #SoilMechanics #GeotechnicalEngineering
