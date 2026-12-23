@@ -4,45 +4,38 @@ Written by the daily check, read by the weekly run before it writes a week. Keep
 Goal: **+5,000 followers a month** (≈ +167 a day net). Numbers: `python3 growth/update.py`.
 
 ## Where we are
-- 21 Dec: 64,270 followers (−3 vs 20 Dec). **December so far −205** (since 30 Nov); last 7 days +11/day, but only because
-  of 16 Dec (148 follows); projection ≈ −95 for the month; +5,000 now needs ≈ +520/day.
-  (21 Dec follows/unfollows not in yet; 20 Dec +7/−9.)
-  The 16 Dec follows were a **one-day spike**: 17–19 Dec were back to 7–9 follows against 13–23 unfollows. Cause unknown
+- 22 Dec: 64,259 followers (−11 vs 21 Dec). **December so far −216** (since 30 Nov); last 7 days +9/day, but only because
+  of 16 Dec (148 follows); projection ≈ −134 for the month; +5,000 now needs ≈ +580/day.
+  (22 Dec follows/unfollows not in yet; 21 Dec +4/−10, 20 Dec +7/−9.)
+  The 16 Dec follows were a **one-day spike**: 17–21 Dec were back to 4–9 follows against 9–23 unfollows. Cause unknown
   (no logged reel of 15–17 Dec had unusual views, reach was normal); don't copy anything from that day.
-  The other days of 12–18 Dec had 9–25 follows against 17–35 unfollows.
-- Account reach 920–1,815 a day on 14–21 Dec (1,815 on 20 Dec, the day zahhak04 went out; 1,074 on 21 Dec).
+- Account reach 920–1,815 a day on 15–22 Dec (1,815 on 20 Dec, the day zahhak04 went out; 974 on 22 Dec).
 
-## Reels (IG views; averages 7–21 Dec: series 544, quote 511, daily 344, trial 74 — trial avg pulled down by zeros)
-- Best ever: **promo1204** (outside Metricool, 4 Dec 18:04 UTC) 13,707 views, 69.0% view rate, 12.8 s, 61 shares.
-  **promo1209** (9 Dec 19:50 UTC) 3,203, 57.1%, 8.9 s, 51 shares. promo1210 (10 Dec 08:45 UTC) 1,236, 39.8%, 0 shares.
-- Rostam (finished 14 Dec): **rostam38 1,391, 34.2% view rate, 12 saves, 15 shares** is the best scheduled reel of the
-  14 days; then rostam32 843, rostam34 517. Parts 29–40 averaged 532 (454 without rostam38).
-- **Babak Khorramdin** (15–18 Dec, finished), parts 1–8: 452, 598, 421, 483, 526, 558, 304, 466 (avg 476). View rates
-  25–32%, above most Rostam parts (14–29%); average views about the same as Rostam without rostam38.
-- **Zahhak & Fereydun** (from 19 Dec): parts 1–6: 448, 449, 434, **1,423** (part 4 «two cooks», 38.6% view rate, the
-  best scheduled reel of the 14 days, above rostam38's 1,411), then 275, 284 for parts 5–6 in <1 day.
-- Daily reels: day33 519 (29.8%), day37 «honey/onion» 458 (28.3%, 6 saves), day38 «guest/guard» 443 (27.5%), day34 429;
-  day39–41 347–376, day43–44 326–331, day46 «taxi/garage/cafe/menu» 348 (27.3%), day45 «story/student» 292;
-  lows: day36 «Thursday» 256, day42 brand names 279 (20.7%). day47 th «thin/thick» 308 (25.7%); day48 food words
-  «sausage/mayonnaise/spaghetti/yogurt» 292 (25.2%); day49 Yalda words «watermelon/pomegranate/poem/pistachio» 201
-  in <1 day (20.0%).
-- Quotes steady: quote35 661, quote46 (love) 640, quote34 609, quote45 (friendship) 599, quote42 585; lows quote43 390,
-  quote44 407. quote47 389, quote48 388; quote49 (Yalda, «Long nights are shorter…») 452 in <1 day.
-- Trial reels on IG: **12 of 30 on 7–21 Dec got 0–1 views**: 8 of the 15 vocab ones (a, 15:00: 35, 36, 39, 40, 41,
-  44, 46, 47) and 4 of the 15 mistakes ones (b, 19:00: 37, 39, 46, 49). The shown ones get 105–139; 49a night phrases
-  «sweet dreams/hit the sack» 137 (33.3%, 4 shares); 49b «tonight/tell me/call me» 0.
-  Best view rates: **44b «I was born / I'm married» 49.1%** (5.9 s), 42a chat abbreviations 47.7%, 45b extra «the»
-  47.2% (5 saves), 42b word order 41.0%, 38a 39.3% (8 saves).
+## Reels (IG views; averages 9–22 Dec: series 538, quote 512, daily 353, trial 79 — trial avg pulled down by zeros)
+- Best of the 14 days: **promo1209** (outside Metricool, 9 Dec 19:50 UTC) 3,243 views, 56.9%, 8.9 s, 51 shares;
+  promo1210 (10 Dec 08:45 UTC) 1,270, 40.0%, 0 shares. (promo1204, 13.7k views, is now older than 14 days.)
+- Scheduled: **zahhak04 «two cooks» 1,499 (37.8%)** and **rostam38 1,418 (33.9%, 12 saves, 15 shares)**; nothing else
+  above 734. Rostam finished 14 Dec.
+- **Babak Khorramdin** (15–18 Dec), parts 1–8: 495, 646, 514, 571, 594, 653, 341, 528 (avg 543), view rates 25–32%.
+- **Zahhak & Fereydun** (from 19 Dec): parts 1–8: 478, 485, 480, **1,499**, 378, 373, then 262, 268 for parts 7–8
+  in <1 day; zahhak08 «the banner» has a 40.9% view rate and 7.8 s watch, the best of any series part so far.
+- Daily reels: day37 «honey/onion» 470 (28.4%, 6 saves), day38 «guest/guard» 464, day40 415, day46 385; day39–41,
+  day43–44 349–382; lows: day36 «Thursday» 263, day42 brand names 288, day49 Yalda words 295, day48 food words 319.
+  day50 -ed «jumped/liked/fixed/relaxed» 267 in <1 day with a 31.9% view rate (best daily rate of the 14 days).
+- Quotes steady: quote46 (love) 734, quote45 (friendship) 667, quote49 (Yalda) 623, quote42 620; lows quote47 402,
+  quote48 424, quote44 424; quote50 («best time to start…») 307 in <1 day.
+- Trial reels on IG: **11 of 30 on 8–22 Dec got 0 views**: 7 vocab (a, 15:00: 36, 39, 40, 41, 44, 46, 47) and 4
+  mistakes (b, 19:00: 37, 39, 46, 49). The shown ones get 109–139; 50a café phrases 120, 50b false friends 124 both shown.
+  Best view rates: **44b «I was born / I'm married» 49.1%**, 42a chat abbreviations 47.7%, 45b extra «the» 46.8%,
+  42b word order 41.0%, 38a 39.3% (8 saves).
 
 ## YouTube (every video as a Short since 14 Nov 18:10 Rome)
-- Subscribers (Metricool): 188 (1 Dec) → 201 (7–11) → 204 (13) → 208 (16) → 210 (17–18) → 219 (19) → 223 (20) →
-  224 (21) → 225 (22 Dec); last 7 days ≈ +2.6/day, most of it the +13 of 19–20 Dec.
-  Channel views 510–1,141 a day on 14–19 Dec (1,141 on 19 Dec). Shorts data up to 19 Dec.
-- Best Shorts of the 14 days: **trial44a American words (pants/candy/truck/sidewalk) 554** (11 likes, IG 0);
-  day46 425 (IG 375, the one daily reel above its IG views); trial46a 416 (IG 0); trial45b 390 (IG 137); trial39a 340.
-  Averages 8–19 Dec: trial 267, daily 244, quote 135, series 52.
-- Trials are the one kind that beats IG on YouTube (267 vs 74); trials with 0 IG views got 112–554 there.
-  Daily reels mostly 180–310. Quotes are swiped (≈1 s avg). Series parts 8–147 (Zahhak 1–2: 21–23).
+- Subscribers (Metricool): 188 (1 Dec) → 201 (7–11) → 207 (15) → 210 (17–18) → 219 (19) → 223 (20) → 225 (22) →
+  230 (23 Dec); last 7 days ≈ +3.1/day. Channel views 510–1,141 a day on 15–20 Dec. Shorts data up to 21 Dec.
+- Best Shorts of the 14 days: **trial44a American words 557** (IG 0); day46 507 (IG 385, the one daily reel above IG);
+  trial47b 448 (IG 134); trial46a 437 (IG 0); trial45b 390. Averages 9–21 Dec: trial 264, daily 243, quote 132, series 46.
+- Trials are the one kind that beats IG on YouTube (264 vs 79); trials with 0 IG views got 96–557 there.
+  Daily reels mostly 200–310. Quotes are swiped (≈1 s avg). Series parts 6–147 (zahhak04: 12, IG 1,499).
 
 ## Changes made
 - 2026-11-08: trial reels started (one a day at 19:00 Tehran, alternating "mistakes" and "vocab"), shown to non-followers.
@@ -57,10 +50,10 @@ Goal: **+5,000 followers a month** (≈ +167 a day net). Numbers: `python3 growt
 ## For the next weekly run
 - Find out what promo1204, promo1209 and promo1210 were (posted outside Metricool, ~21:30, ~23:20 and ~12:15 Tehran)
   and make more in that format: promo1204/1209 had 13.7k/3.2k views, 57–69% view rate, 51–61 shares.
-- Story series: Babak averaged 476 (Rostam parts 29–40: 532); Zahhak part 4 «two cooks» reached 1,423 (38.6%) while
-  parts 1–3 and 5–6 got 275–449 — look at what part 4's hook/opening did differently; keep two parts a day without gaps.
-- Trial reels: 13 of 30 got 0–1 IG views on 5–19 Dec, mostly the 15:00 vocab slot — keep watching; their YouTube copies
-  still get ≈267. Try more basic everyday sentences (trial44b 49.1%, trial45b 47.2%) and chat/everyday-American vocab
-  (trial42a 47.7%; on YouTube trial30a 816, trial44a 483).
-- Daily reels: odd-vowel / silent-letter themes with everyday words (honey/onion, guest/guard) did best lately; no brand names (day42 265).
-- Quote reels do well on IG (506 avg) but get 1-second views on YouTube: consider IG-only quotes.
+- Story series: Babak averaged 543 (Rostam parts 29–40: 532); Zahhak part 4 «two cooks» reached 1,499 (37.8%) while
+  parts 1–3 and 5–8 got 262–485 — look at what part 4's hook/opening did differently; keep two parts a day without gaps.
+- Trial reels: 11 of 30 got 0 IG views on 8–22 Dec, mostly the 15:00 vocab slot — keep watching; their YouTube copies
+  still get ≈264. Try more basic everyday sentences (trial44b 49.1%, trial45b 46.8%) and chat/everyday-American vocab
+  (trial42a 47.7%; on YouTube trial30a 816, trial44a 557).
+- Daily reels: odd-vowel / silent-letter themes with everyday words (honey/onion, guest/guard) did best lately; no brand names (day42 288).
+- Quote reels do well on IG (512 avg) but get 1-second views on YouTube: consider IG-only quotes.
