@@ -96,7 +96,10 @@ are regional, and the wetness of the ground before the storm matters.
 ### F17 · Climate change and slopes
 Warmer air holds more water, so rain comes in heavier bursts → more shallow slides and debris flows. Thawing
 permafrost and retreating glaciers → rock-slope failures in high mountains. Long dry spells, then heavy rain →
-cracks and fast infiltration. Qualitative only; check any number or source before using it.
+cracks and fast infiltration. Not the same everywhere: it depends on the region and the type of landslide, and some
+deep-seated slides may slow down where the climate turns drier (about 7 % more water vapour per °C of warming, IPCC
+AR6 WGI 2021; IPCC SROCC; USGS; Gariano & Guzzetti 2016; Coe 2012: verified 23 Dec 2026). How much a glacier
+"supports" a rock wall is debated, so say only that the walls lose strength and stability. Made on 23 Dec 2026.
 
 ### F22 · Drainage as a stabiliser
 The same slope with a high and a lowered water table. Lower pore pressure → higher effective stress → more strength →
