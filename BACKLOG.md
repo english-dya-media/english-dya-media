@@ -1,6 +1,7 @@
 # Backlog of Shorts
 
 Made so far: see `episodes.json` (01 Effective stress, 02 Consolidation, 03 Liquefaction, 04 Factor of safety of a slope, 05 Rain and slopes, 06 Inclinometer, 07 Plate load test, 08 Bearing capacity, 09 Standard penetration test). Take the first number that is not there.
+3D cut-away lessons (26 Dec 2026 to 4 Jan 2027, `studio/site3d/cutaways.json`) already explain, without worked examples in the video, the ideas of rows 12 (piping under a dam), 22 and 23 (piles), 24 (retaining wall and water) and 26 (drains and preloading).
 Each row gives the hook, the idea, an example to **recompute in code** and a picture to build it around. The figures
 in the examples were worked by hand on 17 Dec 2026; `node episode.js info` must reproduce them before use.
 

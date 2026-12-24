@@ -178,6 +178,9 @@ better than a wrong figure.
   an inclinometer", `studio/site3d/`, see its README) was posted on his word the same day at 20:00, as a second video
   on a day that already had its Short. These clips are not Shorts (not in `episodes.json`, not from `BACKLOG.md`) and
   are made and scheduled only when he asks.
+- 24 Dec 2026: ten narrated 3D cut-away lessons, made in a chat and approved by him, are scheduled one a day at 11:00 from
+  26 Dec 2026 to 4 Jan 2027 (`studio/site3d/cutaways.json`). They count as the video of their day, so the buffer check finds
+  3 or more videos and stops until the night of 2 Jan; the first free day after them is 5 Jan 2027.
 - Branches cannot be deleted from this environment (`git push --delete` does nothing), which is why uploads go to
   one branch that is overwritten. Two leftovers from the first day, `media-geoworks` and `geoworks-media-02`, can
   be deleted by the owner on GitHub at any time.
