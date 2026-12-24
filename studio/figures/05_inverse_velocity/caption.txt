@@ -1,0 +1,14 @@
+When will an accelerating slope fail?
+
+A slope close to failure keeps speeding up, but its velocity curve only bends upwards and gives no date. The figure shows the classic way around this: plot inverse velocity against time. As failure approaches, the points fall towards zero, and the line through them can be extended to the time axis.
+
+Reading the figure:
+
+• Top: the velocity readings of an accelerating slope. Bottom: the same readings as 1/v. The fitted line, extended to zero, gives the forecast time of failure tf.
+• Why a straight line: in 1985 Teruki Fukuzono reported that, in large slope models brought to failure by artificial rain, acceleration just before failure grows as a power of velocity: dv/dt = A·v^α. With α = 2 this gives 1/v = A·(tf − t).
+• Not always straight: other values of α bend the plot. In his tests α was usually 1.5 to 2.2.
+• What it needs: a slope that keeps accelerating. Inverse velocity magnifies noise, so the velocity readings are smoothed first, and the line is refitted with every new reading, because rain or excavation can alter the trend.
+
+The method assumes an infinite velocity at failure. A real slope fails at a finite one, so collapse can come before the line reaches zero.
+
+#Landslides #SlopeMonitoring #EarlyWarning #GeotechnicalEngineering

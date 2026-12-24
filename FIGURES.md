@@ -67,8 +67,12 @@ the velocity curve underneath. No numbers.
 
 ### F05 · Inverse velocity forecast
 Plot 1 / velocity against time; when a slope accelerates towards failure the points fall towards zero, and the
-crossing of the trend with the time axis estimates the failure time (Fukuzono 1985; Voight 1988: check before
-naming). Only for an accelerating slope; noisy data and changing rain break the trend.
+crossing of the trend with the time axis estimates the failure time. Near failure dv/dt = A·v^α; with α = 2 this is
+1/v = A·(t_f − t), a straight line; the plot sags for 1 < α < 2 and bows upwards for α > 2. Only for a slope that keeps
+accelerating; the velocity readings are smoothed (1/v magnifies noise) and the line is fitted again with every reading,
+because rain or excavation can alter the trend; the slope can fail before 1/v reaches zero (Fukuzono 1985, slope models
+under artificial rain, α usually 1.5 to 2.2: say "reported in 1985", the tests are older; Voight 1988, 1989; Rose &
+Hungr 2007; Carlà et al. 2017; Intrieri et al. 2019: verified 24 Dec 2026). Made on 24 Dec 2026.
 
 ### F16 · Displacement, velocity, acceleration
 Three stacked curves for the same slope. Velocity is the slope of the displacement curve, acceleration the slope of

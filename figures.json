@@ -4,6 +4,7 @@
   {"id": "F21", "slug": "21_stabilisation_toolbox", "title": "Slope stabilisation toolbox", "post": 476760063, "date": "2026-12-20T15:54", "status": "published"},
   {"id": "F19", "slug": "19_winkler_springs", "title": "The Winkler spring model", "post": 476770802, "date": "2026-12-21T14:20", "status": "published"},
   {"id": "F07", "slug": "07_inclinometer_profile", "title": "How an inclinometer builds a profile", "post": 478097091, "date": "2026-12-22T14:53", "status": "published"},
-  {"id": "F23", "slug": "23_observational_method", "title": "The observational method", "post": 480041169, "date": "2026-12-23T19:36", "status": "scheduled"},
-  {"id": "F17", "slug": "17_climate_change_slopes", "title": "Climate change and slopes", "post": 481964752, "date": "2026-12-24T14:07", "status": "scheduled"}
+  {"id": "F23", "slug": "23_observational_method", "title": "The observational method", "post": 480041169, "date": "2026-12-23T19:36", "status": "published"},
+  {"id": "F17", "slug": "17_climate_change_slopes", "title": "Climate change and slopes", "post": 481964752, "date": "2026-12-24T14:07", "status": "scheduled"},
+  {"id": "F05", "slug": "05_inverse_velocity", "title": "Inverse velocity forecast", "post": 483868489, "date": "2026-12-25T14:07", "status": "scheduled"}
 ]
