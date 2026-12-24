@@ -49,7 +49,7 @@ Goal: **+5,000 followers a month** (≈ +167 a day net). Numbers: `python3 growt
 ## For the next weekly run
 - Find out what promo1204, promo1209 and promo1210 were (posted outside Metricool, ~21:30, ~23:20 and ~12:15 Tehran)
   and make more in that format: promo1204/1209 had 13.7k/3.2k views, 57–69% view rate, 51–61 shares.
-- Story series: Babak ≈560, Zahhak (done 23 Dec) ≈530 for parts 1–8 minus part 4; part 4 «two cooks» reached 1,540 (37.6%) while
+- Story series: Babak ≈560, Zahhak (done 23 Dec) ≈416 for its other 9 parts; part 4 «two cooks» reached 1,540 (37.6%) while
   the others got 313–512 — look at what part 4's hook/opening did differently; keep two parts a day without gaps.
 - Trial reels: 11 of 30 got 0 IG views on 9–23 Dec, mostly the 15:00 vocab slot (51a too) — keep watching; their YouTube copies
   still get ≈264. Try more basic everyday sentences (trial44b 49.1%, trial45b 46.8%) and chat/everyday-American vocab
