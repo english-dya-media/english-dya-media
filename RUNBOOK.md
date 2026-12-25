@@ -23,7 +23,8 @@ This branch has nothing to do with the Instagram page whose studio lives on `mai
 - **Caption** (owner's correction, 17 Dec 2026: it must describe the video, not the Page): the hook question;
   2–4 sentences explaining the idea; "The example in the video:" with the numbers as bullets; the takeaway;
   3–4 hashtags (#SoilMechanics #GeotechnicalEngineering + topic). Plain text, no emojis, under 1,300 characters.
-- Posted daily at **11:00 Europe/Rome** (Metricool's best hour for the Page on 17 Dec 2026), LinkedIn only.
+- Posted daily, LinkedIn only: at **11:00 Europe/Rome** (Metricool's best hour for the Page), or at **09:00** on a day
+  that also has a 3D clip (those go out at 11:00; see `studio/site3d/cutaways.json`).
   If the owner connects a YouTube channel to the brand and asks for it, add it as a second provider then.
 
 ## Accuracy rules (these posts carry the owner's professional name)
@@ -72,11 +73,13 @@ Run the Python tools and scripts from `studio/` (`python3 lib/voice.py episodes/
 from inside the episode's own folder.
 
 1. **Setup**: `bash setup.sh` (drawing library, voice and recognition models, about 0.5 GB, a few minutes).
-2. **Buffer check**: `getScheduledPosts` for brand `8620116`, from now to 10 days ahead. Count the **videos**
-   still to go: LinkedIn posts whose media is an `.mp4`. The Page also gets one concept figure a day (media `.png`,
-   see "Daily figure"): figure posts are never counted here and never block a day. **3 or more videos: stop**
-   (final reply "No action needed."). Otherwise make one episode; make a second one in the same run only if fewer
-   than 2 videos were waiting and there is time to do both well.
+2. **Buffer check**: `getScheduledPosts` for brand `8620116`, from now to 10 days ahead. Count only the **Shorts**
+   still to go: videos (media `.mp4`) whose post id is in `episodes.json`. Two other kinds of post share the Page; they
+   are never counted here and never block a day: the daily concept figure (media `.png`, see "Daily figure") and the
+   **3D clips** (media `.mp4`, post ids in `studio/site3d/cutaways.json`, one a day at 11:00 from 26 Dec 2026 to
+   3 Feb 2027). A video that is in neither file: read its text, and if it is a Short that was not recorded, record it
+   first. **3 or more Shorts: stop** (final reply "No action needed."). Otherwise make one episode; make a second one
+   in the same run only if fewer than 2 Shorts were waiting and there is time to do both well.
 3. **Topic**: the first row of `BACKLOG.md` whose number is not in `episodes.json`. If fewer than 7 topics are left,
    add 10 more standard topics to the end of the backlog (none repeated) in the same commit.
 4. **Write the episode** in `episodes/NN_slug/`: `episode.js`, `narration.json`, `caption.txt`. Keep the format
@@ -95,8 +98,9 @@ from inside the episode's own folder.
 10. **Upload**: `bash lib/publish.sh episodes/NN_slug/build/final.mp4 NN` prints the URL.
 11. **Schedule** with `createScheduledPost`: brand `8620116`, providers `[{"network":"linkedin"}]`,
     `autoPublish` true, `media` = that URL, `text` = `caption.txt`, `linkedinData` `{"previewIncluded": true,
-    "type": "post"}`, date = **11:00 Europe/Rome on the first day that has no GeoWorks video yet**, tomorrow at the
-    earliest (never today, never two videos on one day; a figure on that day does not matter). The `info` argument looks like this:
+    "type": "post"}`, date = **the first day that has no Short yet**, tomorrow at the earliest (never today, never two
+    Shorts on one day; a figure or a 3D clip on that day does not matter), at **09:00 Europe/Rome if a 3D clip is
+    scheduled on that day, at 11:00 if not**. The `info` argument looks like this (here for 11:00):
     `{"autoPublish": true, "descendants": [], "draft": false, "firstCommentText": "", "hasNotReadNotes": false,
     "media": ["<URL>"], "mediaAltText": [], "providers": [{"network": "linkedin"}], "publicationDate":
     {"dateTime": "2026-12-19T11:00:00", "timezone": "Europe/Rome"}, "shortener": false, "text": "<caption>",
@@ -163,8 +167,9 @@ better than a wrong figure.
 ## Never
 
 - Never publish immediately, never edit or delete posts that are already in Metricool, never schedule an episode
-  or a figure twice or half-finished, never put a second video on a day that already has one, nor a second figure
-  on a day that already has one (one video and one figure on the same day is the plan).
+  or a figure twice or half-finished, never put a second Short on a day that already has one, nor a second figure
+  on a day that already has one. One Short, one figure and, while they last, one 3D clip on the same day is the plan:
+  three posts a day at three different times.
 - Never touch the Instagram brand (`7830959`), `main`, or the `media-*` branches. Do not spend money.
 - Never reuse a topic, and never copy figures, text or examples from a book, paper or website.
 
@@ -179,10 +184,12 @@ better than a wrong figure.
   on a day that already had its Short. These clips are not Shorts (not in `episodes.json`, not from `BACKLOG.md`) and
   are made and scheduled only when he asks.
 - 24 Dec 2026: ten narrated 3D cut-away lessons, made in a chat and approved by him, are scheduled one a day at 11:00 from
-  26 Dec 2026 to 4 Jan 2027 (`studio/site3d/cutaways.json`). They count as the video of their day.
+  26 Dec 2026 to 4 Jan 2027 (`studio/site3d/cutaways.json`).
 - 25 Dec 2026: thirty more of the same kind (numbers 11 to 40), sent to him one by one, are scheduled on his word one a day at
-  11:00 from 5 Jan to 3 Feb 2027 (same file). So the buffer check finds 3 or more videos and stops until the night of
-  1 Feb 2027; the first free day after them is 4 Feb 2027.
+  11:00 from 5 Jan to 3 Feb 2027 (same file).
+- 25 Dec 2026, his correction when he was told that the daily Short would pause during those weeks: there were two posts a
+  day before (Short and figure), the clips come on top, three a day in all. So a clip never counts as the Short of its day;
+  on those days the Short goes out at 09:00.
 - Branches cannot be deleted from this environment (`git push --delete` does nothing), which is why uploads go to
   one branch that is overwritten. Two leftovers from the first day, `media-geoworks` and `geoworks-media-02`, can
   be deleted by the owner on GitHub at any time.

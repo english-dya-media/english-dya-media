@@ -59,8 +59,8 @@ The daily Short 09 (scheduled for 25 Dec 2026, see `episodes.json`) teaches the 
 ## Cut-away lessons (24 and 25 Dec 2026)
 
 Forty narrated 3D lessons of 36 to 48 s that Salar asked for in a chat: ten that he approved after seeing them, then thirty more
-in the same style. On his word they are scheduled one a day at 11:00 Europe/Rome, each as that day's only video: numbers 1 to 10
-from 26 Dec 2026 to 4 Jan 2027, numbers 11 to 40 from 5 Jan to 3 Feb 2027. Topics, post ids and file hashes: `cutaways.json`
+in the same style. On his word they are scheduled one a day at 11:00 Europe/Rome, on top of the day's Short (09:00 on those days)
+and figure: numbers 1 to 10 from 26 Dec 2026 to 4 Jan 2027, numbers 11 to 40 from 5 Jan to 3 Feb 2027. Topics, post ids and file hashes: `cutaways.json`
 (`backlog_rows` = rows of `BACKLOG.md` that touch the same subject). They were made with Blender in that chat, with another voice
 (`am_michael`); neither their code nor the films are in this repository.
 
