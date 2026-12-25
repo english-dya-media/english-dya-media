@@ -1,0 +1,11 @@
+Why can you build a castle with damp sand, but not with dry sand?
+
+A little water forms tiny bridges between the grains. Surface tension in these bridges pulls the grains together, and that pull is suction. Dry sand has no bridges. In flooded sand the pores are full, the bridges are gone, and the castle collapses.
+
+The same force lifts water above the water table: h = 4T/(γw · d), with T = 0.073 N/m. The examples in the video:
+• A pore of 0.1 mm: about 30 cm
+• A pore of 0.001 mm: about 30 m, in theory
+
+Suction keeps many steep slopes standing above the water table. It should not be taken for granted, because a long rain can fill the pores and take it away.
+
+#Suction #UnsaturatedSoils #SoilMechanics #GeotechnicalEngineering

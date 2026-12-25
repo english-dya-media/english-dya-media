@@ -1,0 +1,14 @@
+How much water leaks under a sheet pile wall?
+
+Draw the paths of the water (flow lines) and the lines of equal head across them. They cross at right angles, and if the cells are nearly square, you have a flow net. Then the leak is a matter of counting.
+
+The example in the video:
+• Nf = 4 flow channels and Nd = 12 equal drops in head
+• q = k · H · Nf/Nd, with k = 10⁻⁵ m/s and H = 6 m
+• q = 2 × 10⁻⁵ m³/s, or about 1.7 m³ a day for every metre of wall
+
+The net also shows where to look for trouble. Small cells mean a steep gradient, and on the downstream side the water rises most steeply right beside the wall. If that gradient gets close to 1, the sand there can boil.
+
+The lines in the video are drawn from the exact solution for a single wall in a uniform layer.
+
+#FlowNet #Seepage #SoilMechanics #GeotechnicalEngineering

@@ -1,0 +1,12 @@
+When does clay stop being a solid?
+
+Add water to dry clay and it crumbles, then it can be moulded like putty, then it flows. Two simple tests mark the borders: the plastic limit, where moulding starts, and the liquid limit, where the clay starts to flow. They are called the Atterberg limits.
+
+The example in the video:
+• Plastic limit 25 %, liquid limit 55 %
+• Plasticity index = 55 − 25 = 30
+• The ground itself holds 50 % water, which is 83 % of the way from plastic to liquid (liquidity index 0.83)
+
+A wide gap usually means a clay that swells, shrinks and settles a lot. A natural water content close to the liquid limit points to a soft, weak clay. So two cheap tests already say a lot about how the ground will behave.
+
+#AtterbergLimits #Clay #SoilMechanics #GeotechnicalEngineering

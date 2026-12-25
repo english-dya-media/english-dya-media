@@ -1,0 +1,19 @@
+{
+ "title": "Atterberg limits",
+ "voice": "af_heart",
+ "lines": {
+  "L0": "When does clay stop being a solid?",
+  "L1": "Take a lump of dry clay, | and keep adding water.",
+  "L2": "First it crumbles. | Then you can mold it, like putty. | Then it flows.",
+  "L3": "The water content where molding starts | is the plastic limit.",
+  "L4": "The one where it starts to flow | is the liquid limit.",
+  "L5": "For this clay, twenty-five percent, | and fifty-five percent.",
+  "L6": "The gap is the plasticity index: | thirty.",
+  "L7": "A wide gap usually means a clay | that swells, shrinks and settles a lot.",
+  "L8": "Now test the ground itself. | It holds fifty percent water.",
+  "L9": "That's close to the liquid limit: | a soft, weak clay.",
+  "L10": "Two simple tests, | and the clay tells you how it will behave."
+ },
+ "gaps": {},
+ "tail": 1.9
+}

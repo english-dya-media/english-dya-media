@@ -1,0 +1,18 @@
+{
+ "title": "Active and passive pressure",
+ "voice": "af_heart",
+ "lines": {
+  "L0": "Why is soil easier to hold back than to push into?",
+  "L1": "Picture a wall with sand behind it. | The sand leans on the wall.",
+  "L2": "Let the wall give way a little, | and a small wedge of sand slides down.",
+  "L3": "The push drops to its lowest value: active pressure.",
+  "L4": "Now force the wall into the sand. | A much bigger wedge has to slide up.",
+  "L5": "The resistance climbs to its highest value: passive pressure.",
+  "L6": "Take a wall four meters high, and dry sand | with a friction angle of thirty degrees.",
+  "L7": "Active: one third of the vertical stress. | That makes forty-eight kilonewtons per meter of wall.",
+  "L8": "Passive: three times the vertical stress. | Four hundred thirty-two kilonewtons.",
+  "L9": "Same sand, same wall: | nine times more.",
+  "L10": "So the soil in front of a wall is precious. | Never dig it away."
+ },
+ "gaps": {"L6": 0.7, "L10": 0.7}, "tail": 2.0
+}

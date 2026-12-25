@@ -1,0 +1,19 @@
+{
+ "title": "Flow nets",
+ "voice": "af_heart",
+ "lines": {
+  "L0": "How much water leaks under a sheet pile wall?",
+  "L1": "Water runs around the toe, | from the high side to the low side.",
+  "L2": "Draw its paths. | These are the flow lines.",
+  "L3": "Then draw lines of equal head across them. | They always cross at right angles.",
+  "L4": "Make the cells nearly square, | and you have a flow net.",
+  "L5": "Now just count. | Four channels, | and twelve equal drops.",
+  "L6": "The flow is permeability, times head, | times four over twelve.",
+  "L7": "With six meters of head, that's one point seven cubic meters a day, | for every meter of wall.",
+  "L8": "The net also shows the danger. | Small cells mean a steep gradient.",
+  "L9": "The steepest water rises | right beside the wall.",
+  "L10": "One drawing shows you | the leak, and the weak spot."
+ },
+ "gaps": {},
+ "tail": 1.9
+}

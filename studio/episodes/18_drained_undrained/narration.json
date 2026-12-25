@@ -1,0 +1,19 @@
+{
+ "title": "Drained and undrained",
+ "voice": "af_heart",
+ "lines": {
+  "L0": "Why do some clay slopes fail on day one, | and others after years?",
+  "L1": "Load clay quickly, | and the water inside has no time to leave.",
+  "L2": "So the water takes the new load. | The grains gain nothing.",
+  "L3": "The strength stays as it was: | the undrained strength.",
+  "L4": "An embankment adds load. | Its worst day is the day it's finished.",
+  "L5": "Then the water drains out, | and the clay gets stronger.",
+  "L6": "A cutting does the opposite. | It takes load away.",
+  "L7": "At first, suction holds the clay together. | Then it slowly drinks water, and softens.",
+  "L8": "So a cut that stood for years | can fail without warning.",
+  "L9": "One gets safer with time. | The other gets weaker.",
+  "L10": "Always ask: | is the worst day behind us, or still to come?"
+ },
+ "gaps": {},
+ "tail": 1.9
+}

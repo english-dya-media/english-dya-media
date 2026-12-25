@@ -1,0 +1,19 @@
+{
+ "title": "Mohr's circle",
+ "voice": "af_heart",
+ "lines": {
+  "L0": "How does soil decide when to fail?",
+  "L1": "Squeeze a sample from all sides, | then push harder from the top.",
+  "L2": "Inside, every plane feels a different mix | of pressure and shear.",
+  "L3": "Mohr's circle shows them all at once.",
+  "L4": "Push harder, | and the circle grows.",
+  "L5": "But friction sets a limit: | the circle can't cross this line.",
+  "L6": "Take one hundred kilopascals all around, | and a friction angle of thirty degrees.",
+  "L7": "At three hundred from the top, | the circle touches the line.",
+  "L8": "The sample fails, | on a plane at sixty degrees.",
+  "L9": "Double the squeeze from the sides, | and it carries twice as much.",
+  "L10": "Soil is only as strong | as the pressure that holds it together."
+ },
+ "gap": 0.56, "gaps": {},
+ "tail": 1.9
+}

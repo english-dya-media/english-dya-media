@@ -1,0 +1,12 @@
+Why is soil easier to hold back than to push into?
+
+Let a wall move away from the sand behind it and a small wedge slides down: the push falls to its lowest value, the active pressure. Force the same wall into the sand and a much bigger wedge has to slide up: the resistance climbs to its highest value, the passive pressure.
+
+The example in the video: a smooth wall 4 m high, level dry sand with φ′ = 30° and γ = 18 kN/m³ (Rankine).
+• Active: Ka = 1/3, thrust = ½ · Ka · γ · H² = 48 kN per metre of wall
+• Passive: Kp = 3, thrust = 432 kN per metre
+• Nine times apart, in the same sand
+
+The passive side also needs much more movement before it is fully there, so designers count on only part of it. The soil in front of the toe of a wall is part of the structure. Digging it away takes the support with it.
+
+#EarthPressure #RetainingWalls #SoilMechanics #GeotechnicalEngineering

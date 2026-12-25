@@ -1,0 +1,32 @@
+'use strict';
+// Short 17 - Mohr's circle: dry sand, c' = 0. Failure when the circle touches tau = sigma' tan(phi'):
+//   sigma1 = sigma3 tan2(45 + phi/2); failure plane at 45 + phi/2 to the horizontal (the plane of sigma1).
+const k = require('../../lib/kit');
+const { C, W, H, S, clamp, lerp, ramp, go, goOut, between, mat, say, tag, dim, rr, arrow } = k;
+const T = k.cues(__dirname), RAD = Math.PI / 180, PHI = 30, KP = Math.tan((45 + PHI / 2) * RAD) ** 2, S3 = 100, S1 = S3 * KP, TH = 45 + PHI / 2;
+const P = 1.14, OX = 130, OY = 1420, X = s => OX + s * P, Y = q => OY - q * P, SX = 270, SY = 965, SW = 150, SH = 300;     // plot scale px per kPa; sample: middle of the base
+const s3 = t => S3 * (1 + go(t, T.s.L9, 1.0)), s1 = t => { let v = lerp(100, 170, go(t, T.c('L1') - 0.1, 0.9)); v = lerp(v, 262, go(t, T.s.L4, 2.2)); v = lerp(v, 100, go(t, T.s.L6 - 0.1, 0.8)); v = lerp(v, S1, go(t, T.s.L7 - 0.1, 1.7)); return lerp(v, 2 * S1, go(t, T.c('L9') - 0.5, 1.6)); };
+const theta = t => (t < T.s.L4 ? lerp(12, 82, 0.5 - 0.5 * Math.cos((t - T.s.L2) * 0.95)) : 60), slip = t => go(t, T.c('L8', 0) - 0.05, 0.8) * (1 - go(t, T.s.L9 - 0.35, 0.4));
+function sample(ctx, t) {
+  const sl = slip(t) * 30, y0 = SY - SH, a = TH * RAD, cx = SX, cy = SY - SH / 2, dx = Math.cos(a), dy = -Math.sin(a), pl = u => [cx + u * dx, cy + u * dy], half = SW / 2 / Math.cos(a);
+  rr(ctx, SX - SW / 2 - 30, SY, SW + 60, 26, 4, k.STEEL, 0); const lft = [[SX - SW / 2, y0], [SX - SW / 2, SY], pl(-half), pl(half)], up = [[SX - SW / 2, y0], [SX + SW / 2, y0], pl(half), pl(-half)], low = [[SX - SW / 2, SY], [SX + SW / 2, SY], pl(half), pl(-half)];
+  mat(ctx, 'sand', low, { line: C.ink, lw: 4 }); const mv = [-sl * dx, -sl * dy]; mat(ctx, 'sand', up.map(([x, y]) => [x + mv[0], y + mv[1]]), { dx: mv[0], dy: mv[1], line: C.ink, lw: 4 }); if (sl < 0.5) { mat(ctx, 'sand', k.box(SX - SW / 2, y0, SW, SH), { line: C.ink, lw: 5 }); } rr(ctx, SX - SW / 2 - 20 + mv[0], y0 - 24 + mv[1], SW + 40, 24, 4, k.STEEL, 0);
+  const g = goOut(t, T.s.L1 - 0.6), L1 = 30 + s1(t) * 0.11, L3 = 22 + s3(t) * 0.3; if (g > 0.01) { for (const y of [SY - 230, SY - 150, SY - 70]) { arrow(ctx, SX - SW / 2 - 14 - L3, y, SX - SW / 2 - 12, y, { w: 9, head: 26, color: C.eff, alpha: g }); arrow(ctx, SX + SW / 2 + 14 + L3, y, SX + SW / 2 + 12, y, { w: 9, head: 26, color: C.eff, alpha: g }); } for (const x of [-46, 0, 46]) arrow(ctx, SX + x + mv[0], y0 - 30 - L1 + mv[1], SX + x + mv[0], y0 - 30 + mv[1], { w: 11, head: 30, color: C.eff, alpha: g }); }
+  const p = between(t, T.s.L2, T.s.L4 - 0.1); if (p > 0.01) { const q = theta(t) * RAD, c = Math.cos(q), n = Math.sin(q), r = Math.min(SW / 2 / Math.abs(c), SH / 2 / n) - 3; ctx.save(); ctx.globalAlpha = p; ctx.strokeStyle = C.ink; ctx.lineWidth = 7; ctx.beginPath(); ctx.moveTo(cx - r * c, cy + r * n); ctx.lineTo(cx + r * c, cy - r * n); ctx.stroke(); const m = (s1(t) + s3(t)) / 2, d = (s1(t) - s3(t)) / 2, sn = m + d * Math.cos(2 * q), tu = d * Math.sin(2 * q); arrow(ctx, cx - n * (20 + sn * 0.5), cy - c * (20 + sn * 0.5), cx - n * 6, cy - c * 6, { w: 9, head: 26, color: C.eff, outline: k.HALO }); if (tu > 4) arrow(ctx, cx + c * 6, cy - n * 6, cx - c * (tu * 2.2), cy + n * (tu * 2.2), { w: 9, head: 26, color: C.ink, outline: k.HALO }); ctx.restore(); }
+}
+function draw(ctx, t) {
+  k.sky(ctx); ctx.fillStyle = '#E4D9C4'; ctx.fillRect(0, 1560, W, H); ctx.fillStyle = '#8C6B3A'; ctx.fillRect(0, 1557, W, 10); const a = goOut(t, T.s.L3 - 0.2) + 0; sample(ctx, t); const x1 = s1(t), x3 = s3(t);
+  tag(ctx, 660, 690, `from the top: <o>${Math.round(x1)} kPa</o>`, goOut(t, T.s.L6 + 0.2), { size: 38 }); tag(ctx, 660, 768, `from the sides: <o>${Math.round(x3)} kPa</o>`, goOut(t, T.s.L6 + 0.2), { size: 38 });
+  say(ctx, '<o>pressure</o> and shear', 480, 700, 40, between(t, T.c('L2') - 0.1, T.s.L3)); say(ctx, 'on one plane', 480, 750, 34, between(t, T.c('L2') - 0.1, T.s.L3), { color: C.soft });
+  const p = k.plot(ctx, { x: OX, y: Y(262), w: 700 * P, h: 262 * P, xr: [0, 700], yr: [0, 262], a, xt: [100, 200, 300, 400, 500, 600], yt: [100, 200], xl: 'pressure on the plane (kPa)', yl: 'shear (kPa)', yldx: 40, size: 27 });
+  if (a > 0.01) {
+    const ci = (lo, hi, col, w, fill, al = 1) => { const c = X((lo + hi) / 2), r = Math.max(1, (hi - lo) / 2 * P); ctx.save(); ctx.globalAlpha = a * al; ctx.beginPath(); ctx.arc(c, OY, r, Math.PI, 0); if (fill) { ctx.fillStyle = fill; ctx.fill(); } ctx.strokeStyle = col; ctx.lineWidth = w; ctx.stroke(); ctx.restore(); };
+    ci(S3, S1, C.eff, 5, null, goOut(t, T.s.L9 + 0.1) * 0.7); ci(x3, x1, C.eff, 8, 'rgba(221,78,14,0.16)');
+    const f = go(t, T.s.L5 + 0.2, 1.2); p.line([[0, 0], [452, 452 * Math.tan(PHI * RAD)]], f, { col: C.ink, w: 7 }); tag(ctx, X(415), Y(48), 'limit: shear = pressure × tan <m>φ</m>′', between(t, T.c('L5') + 0.2, T.s.L6), { size: 34 }); const g = goOut(t, T.s.L6 + 1.4); if (g > 0.01) { ctx.save(); ctx.globalAlpha = g; ctx.strokeStyle = C.ink; ctx.lineWidth = 4; ctx.beginPath(); ctx.arc(OX, OY, 92, -PHI * RAD, 0); ctx.stroke(); ctx.restore(); say(ctx, '30°', OX + 102, OY - 18, 32, g); }
+    const q = theta(t) * RAD, m = (x1 + x3) / 2, d = (x1 - x3) / 2, w = between(t, T.s.L3, T.s.L4 - 0.1); p.dot(m + d * Math.cos(2 * q), d * Math.sin(2 * q), 15, C.ink, w); const touch = goOut(t, T.c('L7') + 0.2) * (1 - ramp(t, T.s.L9 - 0.2, T.s.L9)) + goOut(t, T.e.L9 - 0.4); p.dot(m + d * Math.cos(2 * TH * RAD), d * Math.sin(2 * TH * RAD), 16 + 2 * Math.sin(S.amb * 6), k.RED, touch);
+    tag(ctx, X(470), Y(108), 'touches: failure', between(t, T.c('L7') + 0.5, T.s.L8), { size: 34 }); 
+  }
+  const u = between(t, T.s.L8 + 0.6, T.s.L9 - 0.2); if (u > 0.01) { tag(ctx, 660, 852, `failure plane at <o>${TH}°</o>`, u, { size: 38 }); }
+}
+k.short({ dir: __dirname, T, chip: "MOHR'S CIRCLE", draw, info: () => ({ Kp: +KP.toFixed(3), sigma1_at_100: +S1.toFixed(1), sigma1_at_200: +(2 * S1).toFixed(1), plane_deg: TH }), heads: {
+  L0: ['How does soil decide', '<o>when to fail</o>?'], L1: ['Squeeze a sample, then', 'push <o>harder from the top</o>.'], L2: ['Every plane inside feels', 'a <o>different mix</o>.'], L3: ["<o>Mohr's circle</o> shows", 'them all at once.'], L4: ['Push harder, and', 'the <o>circle grows</o>.'], L5: ['But friction', '<o>sets a limit</o>.'], L6: ['100 kPa all around,', '<o><m>φ</m>′ = 30°</o>.'], L7: ['At <o>300 kPa</o> the circle', 'touches the line.'], L8: ['The sample fails', 'on a <o>60° plane</o>.'], L9: ['Double the squeeze:', 'it carries <o>twice as much</o>.'], L10: ['Soil is only as strong as', 'the <o>pressure that holds it</o>.'] } });

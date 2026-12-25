@@ -1,0 +1,19 @@
+{
+ "title": "Capillarity and suction",
+ "voice": "af_heart",
+ "lines": {
+  "L0": "Why can you build with damp sand, | but not with dry sand?",
+  "L1": "Dry sand slumps to a gentle slope. | Nothing ties its grains together.",
+  "L2": "Add a little water, | and tiny bridges form between the grains.",
+  "L3": "Surface tension pulls the grains together. | That pull is called suction.",
+  "L4": "Fill all the pores, and the bridges vanish. | The castle collapses.",
+  "L5": "The same force lifts water above the water table.",
+  "L6": "The narrower the pore, | the higher it climbs.",
+  "L7": "In a pore of one tenth of a millimeter, | it climbs thirty centimeters.",
+  "L8": "In a pore a hundred times finer, | it could climb thirty meters.",
+  "L9": "Suction | keeps many steep slopes standing.",
+  "L10": "Until rain fills the pores, | and takes it away."
+ },
+ "gaps": {},
+ "tail": 1.9
+}

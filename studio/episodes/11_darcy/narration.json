@@ -1,0 +1,19 @@
+{
+ "title": "Darcy's law",
+ "voice": "af_heart",
+ "lines": {
+  "L0": "How fast does water move through soil?",
+  "L1": "Picture a tube of sand | between two tanks of water.",
+  "L2": "The higher tank pushes water through. | The drop in level, over the length, is the hydraulic gradient.",
+  "L3": "Double the drop, | and the flow doubles.",
+  "L4": "That's Darcy's law: | velocity equals permeability times gradient.",
+  "L5": "Take a gradient of one half, | and one square meter of soil.",
+  "L6": "Clean sand lets through | four point three cubic meters a day.",
+  "L7": "Clay, with the same gradient: | sixteen liters a year.",
+  "L8": "That is one hundred thousand times less.",
+  "L9": "Few properties in engineering vary that much.",
+  "L10": "So sand drains in minutes. | Clay takes years."
+ },
+ "gaps": {},
+ "tail": 1.9
+}

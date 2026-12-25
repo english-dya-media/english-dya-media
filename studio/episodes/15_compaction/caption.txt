@@ -1,0 +1,15 @@
+Why do builders add water before they compact soil?
+
+A roller squeezes out air, and the denser the soil, the stronger and stiffer it gets. If the soil is too dry, the grains jam. A little water helps them slide into a denser packing. With too much water, the water itself takes up the space.
+
+The example in the video, from a compaction (Proctor) test:
+• The curve peaks at a water content of 12 %
+• Wet density 2.05 t/m³, so dry density = 2.05/1.12 = 1.83 t/m³
+• A common target on site is 95 % of the peak: 1.74 t/m³
+• A field test gives 1.71 t/m³, so the roller goes again
+
+The dashed blue line marks soil with no air left in it. No roller can get past that line.
+
+The peak belongs to one compaction effort. A heavier roller moves it to a higher density at a lower water content.
+
+#Compaction #Earthworks #SoilMechanics #GeotechnicalEngineering

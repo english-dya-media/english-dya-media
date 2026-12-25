@@ -1,0 +1,13 @@
+Can water make sand float?
+
+Sand carries load because its grains press on each other. Water rising through it pushes every grain up, and the steeper the gradient, the less the grains press. At the critical gradient they stop touching: the sand boils and loses its strength. This is the quick condition.
+
+The example in the video:
+• Critical gradient: ic = γ′/γw = (20 − 9.81)/9.81 = 1.04 for sand with γsat = 20 kN/m³
+• A pit 3 m below the water table, with walls that give the water a path of 6 m: i = 3/6 = 0.5
+• Factor of safety = 1.04/0.5 = 2.1
+• Walls 1.5 m deeper: the path grows to 9 m and the factor of safety to 3.1
+
+The gradient here is the average along the wall, which is a first estimate. The local value at the bottom of the pit, next to the wall, has to be checked as well.
+
+#Quicksand #Seepage #SoilMechanics #GeotechnicalEngineering

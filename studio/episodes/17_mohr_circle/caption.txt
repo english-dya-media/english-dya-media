@@ -1,0 +1,12 @@
+How does soil decide when to fail?
+
+Squeeze a sample from all sides, then push harder from the top. Every plane inside it feels a different mix of pressure and shear, and Mohr's circle shows all of them at once. The circle grows with the load until it touches the line that friction sets: shear = pressure × tan φ′.
+
+The example in the video: dry sand with φ′ = 30°.
+• 100 kPa from the sides: the circle touches the line when the top reaches 300 kPa
+• The sample fails on a plane at 60° to the horizontal (45° + φ′/2)
+• 200 kPa from the sides: it carries 600 kPa
+
+Sand has no strength of its own. It is as strong as the pressure that holds it together, which is why soil deep in the ground can carry far more than soil at the surface.
+
+#MohrCircle #ShearStrength #SoilMechanics #GeotechnicalEngineering

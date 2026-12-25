@@ -1,0 +1,14 @@
+How fast does water move through soil?
+
+A higher water level on one side pushes water through the ground. Darcy's law puts it in one line: v = k · i, the permeability of the soil times the hydraulic gradient (the drop in level divided by the length of the path).
+
+The example in the video: a gradient of 0.5 through one square metre of soil.
+• Clean sand, k = 10⁻⁴ m/s: 4.3 m³ a day
+• Clay, k = 10⁻⁹ m/s: about 16 litres a year
+• The difference is a factor of 100,000
+
+Here v is the flow through the whole area. The water itself moves faster, because it only has the pores to pass through.
+
+Few properties in engineering vary as much as permeability. It is why sand drains in minutes and clay keeps its water for years.
+
+#DarcysLaw #Permeability #SoilMechanics #GeotechnicalEngineering

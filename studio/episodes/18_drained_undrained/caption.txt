@@ -1,0 +1,13 @@
+Why do some clay slopes fail on day one, and others after years?
+
+Load clay quickly and the water inside has no time to leave. The water takes the new load, the grains gain nothing, and the strength stays as it was. This is the undrained strength.
+
+What the video shows:
+• An embankment adds load. It is least safe on the day it is finished. Then the water drains out, the clay gets stronger, and safety rises
+• A cutting takes load away. Suction holds the clay at first. Then it slowly draws in water and softens, and safety falls for years
+
+The curves are schematic. How long it takes depends on the permeability of the clay and on how far the water has to travel.
+
+So the first question for a clay slope is whether its worst day is behind it or still to come. Embankments on clay are checked with undrained strength, permanent cuts with drained strength.
+
+#Clay #SlopeStability #SoilMechanics #GeotechnicalEngineering

@@ -1,0 +1,19 @@
+{
+ "title": "Compaction",
+ "voice": "af_heart",
+ "lines": {
+  "L0": "Why do builders add water | before they compact soil?",
+  "L1": "A roller squeezes the air out. | The denser the soil, the stronger it gets.",
+  "L2": "Too dry, and the grains jam. | They won't slide past each other.",
+  "L3": "A little water helps them slide, | and they pack tight.",
+  "L4": "Too much water, | and the water takes up the space itself.",
+  "L5": "Test it in the lab, | and you get a curve with a peak.",
+  "L6": "Here, the peak is at twelve percent water.",
+  "L7": "Wet, the soil weighs two point zero five tonnes per cubic meter. | Take the water away: one point eight three.",
+  "L8": "On site, engineers often ask for ninety-five percent of that.",
+  "L9": "That's one point seven four. | Below it, the roller goes again.",
+  "L10": "Not dry, not wet. | Just damp enough."
+ },
+ "gaps": {},
+ "tail": 1.9
+}

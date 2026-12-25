@@ -1,0 +1,19 @@
+{
+ "title": "Quick condition",
+ "voice": "af_heart",
+ "lines": {
+  "L0": "Can water make sand float?",
+  "L1": "Sand carries a weight easily, | because its grains press on each other.",
+  "L2": "Now let water rise through it. | The flow pushes every grain up.",
+  "L3": "The steeper the gradient, | the less the grains press.",
+  "L4": "At the critical gradient, they stop touching. | The sand boils, and the weight sinks.",
+  "L5": "That limit is the buoyant weight of the sand, | over the weight of water.",
+  "L6": "For sand of twenty kilonewtons per cubic meter, | it's about one.",
+  "L7": "Now picture a pit below the water table. | Water rises into it from below.",
+  "L8": "Three meters of head | over six meters of path: a gradient of one half.",
+  "L9": "So the factor of safety is about two.",
+  "L10": "Want more? Make the path longer. | Deeper walls, smaller gradient."
+ },
+ "gaps": {},
+ "tail": 1.9
+}
