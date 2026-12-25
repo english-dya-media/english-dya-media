@@ -179,8 +179,10 @@ better than a wrong figure.
   on a day that already had its Short. These clips are not Shorts (not in `episodes.json`, not from `BACKLOG.md`) and
   are made and scheduled only when he asks.
 - 24 Dec 2026: ten narrated 3D cut-away lessons, made in a chat and approved by him, are scheduled one a day at 11:00 from
-  26 Dec 2026 to 4 Jan 2027 (`studio/site3d/cutaways.json`). They count as the video of their day, so the buffer check finds
-  3 or more videos and stops until the night of 2 Jan; the first free day after them is 5 Jan 2027.
+  26 Dec 2026 to 4 Jan 2027 (`studio/site3d/cutaways.json`). They count as the video of their day.
+- 25 Dec 2026: thirty more of the same kind (numbers 11 to 40), sent to him one by one, are scheduled on his word one a day at
+  11:00 from 5 Jan to 3 Feb 2027 (same file). So the buffer check finds 3 or more videos and stops until the night of
+  1 Feb 2027; the first free day after them is 4 Feb 2027.
 - Branches cannot be deleted from this environment (`git push --delete` does nothing), which is why uploads go to
   one branch that is overwritten. Two leftovers from the first day, `media-geoworks` and `geoworks-media-02`, can
   be deleted by the owner on GitHub at any time.

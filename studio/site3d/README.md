@@ -56,12 +56,13 @@ Clip 02 was sent to Salar on 22 Dec 2026 for his opinion; it is not scheduled.
 The daily Short 09 (scheduled for 25 Dec 2026, see `episodes.json`) teaches the same topic with the same example
 (4, 7, 9, N = 16) as a 2D schematic: say so when he decides about clip 02.
 
-## Cut-away lessons (24 Dec 2026)
+## Cut-away lessons (24 and 25 Dec 2026)
 
-Ten narrated 3D lessons of 36 to 47 s that Salar asked for in a chat and approved after seeing them. On his word they
-are scheduled one a day at 11:00 Europe/Rome from 26 Dec 2026 to 4 Jan 2027, each as that day's only video. Topics, post
-ids and file hashes: `cutaways.json` (`backlog_rows` = rows of `BACKLOG.md` that touch the same subject). They were made
-with Blender in that chat, with another voice (`am_michael`); neither their code nor the films are in this repository.
+Forty narrated 3D lessons of 36 to 48 s that Salar asked for in a chat: ten that he approved after seeing them, then thirty more
+in the same style. On his word they are scheduled one a day at 11:00 Europe/Rome, each as that day's only video: numbers 1 to 10
+from 26 Dec 2026 to 4 Jan 2027, numbers 11 to 40 from 5 Jan to 3 Feb 2027. Topics, post ids and file hashes: `cutaways.json`
+(`backlog_rows` = rows of `BACKLOG.md` that touch the same subject). They were made with Blender in that chat, with another voice
+(`am_michael`); neither their code nor the films are in this repository.
 
 ## Posting a clip (only on Salar's word, at the time he names)
 
