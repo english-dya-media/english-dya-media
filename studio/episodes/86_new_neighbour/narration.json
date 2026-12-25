@@ -1,0 +1,20 @@
+{
+ "title": "The new neighbor",
+ "voice": "af_heart",
+ "lines": {
+  "L0": "This old house stood straight for eighty years. | Then a tower went up next door.",
+  "L1": "Nobody touched the old house. | Nobody dug under it. And still, it began to lean.",
+  "L2": "The reason is out of sight. | A heavy building doesn't only press on the ground right below it.",
+  "L3": "Its load spreads out, | and part of it reaches under the neighbor.",
+  "L4": "The soft clay down there gets squeezed, | and settles.",
+  "L5": "But not evenly. | The side next to the tower goes down more than the far side.",
+  "L6": "Here, thirty millimeters on one side, | and only five on the other.",
+  "L7": "Over a ten-meter house, that's a tilt of one in four hundred. | Doors begin to stick, and cracks appear.",
+  "L8": "Two buildings that go up together settle together. | It's the late one that does the damage.",
+  "L9": "So before you build, look at the neighbors. | Photograph every crack, and put the new load on piles.",
+  "L10": "The ground doesn't know | where your property ends."
+ },
+ "gap": 0.46,
+ "gaps": {},
+ "tail": 2.0
+}

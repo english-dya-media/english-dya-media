@@ -7,7 +7,7 @@ function draw(ctx, t) {
   k.mat(ctx, 'clay', body(top, () => H)); k.mat(ctx, 'sand', body(a1, a2)); k.wet(ctx, body(x => Math.max(a1(x), HEAD + 26), a2), 0.40 * o('L1.1', 1.4) + 0.0); stroke(ctx, P(a1), 'rgba(60,40,20,0.6)', 5); stroke(ctx, P(a2), 'rgba(60,40,20,0.6)', 5);
   k.surface(ctx, P(top), { seed: 5, bare: pit > 5 ? [PX] : [] }); k.tree(ctx, 60, top(60) + 4, { k: 0.8 }); k.tree(ctx, 210, top(210) + 4, { k: 0.62 }); if (pit < 5) k.house(ctx, 900, YS, { k: 0.95 });
   const r = Math.max(on('L1-.1', 'L2.1'), 0.0); if (r > 0.01) { ctx.save(); ctx.beginPath(); ctx.rect(0, 420, 430, 330); ctx.clip(); k.rain(ctx, r, 760); ctx.restore(); } k.flow(ctx, [[60, top(60) + 30], [150, a1(150) + 60], [330, a1(330) + 66], [620, a1(620) + 66], [1000, a1(1000) + 66]], on('L1.1', 'L8.1') * 0.95, { n: 9, v: 0.16 });
-  tag(ctx, 640, a1(640) - 46, 'clay', on('L2.1', 'L5'), { size: 34 }); tag(ctx, 640, a2(640) + 60, 'clay', on('L2.1', 'L5'), { size: 34 }); tag(ctx, 830, a1(830) + 66, 'sand full of water', on('L2-.1', 'L5'), { size: 32 });
+  tag(ctx, 640, a1(640) - 46, 'clay', on('L2.1', 'L5'), { size: 34 }); tag(ctx, 640, a2(640) + 60, 'clay', on('L2.1', 'L5'), { size: 34 }); tag(ctx, 830, a1(830) + 66, 'sand full of water', on('L2-.1', 'L3-.1'), { size: 32 });
   const pr = on('L3.1', 'L5'); for (const x of [420, 560, 700, 840, 980]) k.big(ctx, x, a1(x) + 62, x, a1(x) + 8, C.water, pr, { w: 9, head: 28 });
   const hd = on('L4-.1', 'L8'); stroke(ctx, [[150, HEAD], [1000, HEAD]], C.water, 6, { a: hd, dash: [18, 12], halo: 1 }); tag(ctx, 540, HEAD - 38, 'water level in the hills', hd, { size: 32 }); k.wtMark(ctx, 330, HEAD, hd);
   // the well

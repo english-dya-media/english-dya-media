@@ -1,0 +1,15 @@
+How deep does a foundation really reach?
+
+Deeper than its concrete. The load spreads into the ground below, and the area where you can still feel it looks like a bulb.
+
+Reading the figure:
+• Both foundations have the same width B and the same pressure.
+• The lines show how much of the pressure is left: 60, 40, 20 and 10 %.
+• Under a square footing, only 10 % is left at a depth of two times B.
+• Under a long wall, the same 10 % reaches down to six times B. The load can only spread to two sides.
+
+This picture answers a very practical question: how deep do we have to drill? A soft layer inside the bulb will settle, and one below it won't notice much. So go down until less than 10 to 20 % is left.
+
+And keep in mind that B is the width of the whole thing. A raft 30 m wide feels layers that none of its small neighbors will ever reach.
+
+#Foundations #SoilMechanics #SiteInvestigation #GeotechnicalEngineering

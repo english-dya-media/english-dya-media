@@ -1,0 +1,20 @@
+{
+ "title": "Fresh water under an island",
+ "voice": "af_heart",
+ "lines": {
+  "L0": "This island lies in the middle of the salty sea. | Where does its drinking water come from?",
+  "L1": "From the rain. | It seeps into the sand, and stays there.",
+  "L2": "Fresh water is a little lighter than seawater, | so it floats on top of it.",
+  "L3": "And like an iceberg, | most of it hides below.",
+  "L4": "One meter above the sea | means about forty meters below.",
+  "L5": "Two scientists found this rule on the North Sea coast, | more than a hundred years ago.",
+  "L6": "But this lens is fragile. | Pump too much, and its top goes down.",
+  "L7": "Lower it by just ten centimeters, | and the bottom comes up by four meters.",
+  "L8": "Then the well turns salty, | and it can stay that way for years.",
+  "L9": "So islands pump gently: | many shallow wells instead of one deep one.",
+  "L10": "The water is there. | You just can't be greedy."
+ },
+ "gap": 0.46,
+ "gaps": {},
+ "tail": 2.0
+}

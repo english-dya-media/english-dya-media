@@ -1,0 +1,15 @@
+How stiff is the ground? You can ask a wave.
+
+Hit a steel plate with a hammer, and a wave runs down through the soil. Sensors in a borehole catch it on its way. The faster it travels, the stiffer the ground.
+
+The example in the video:
+• Soft clay: 10 m in 0.1 s, so 100 m/s
+• Dense sand: about 300 m/s. Rock: 1000 m/s
+• Stiffness is density times speed squared
+• Soft clay: 18 MPa. Dense sand: 180 MPa
+
+Three times faster means about ten times stiffer. And the best part: nothing gets dug up, so the soil stays exactly as it was.
+
+That's why earthquake engineers often ask for this speed first. It decides how strongly a site will shake.
+
+#Geophysics #SoilDynamics #Earthquake #GeotechnicalEngineering

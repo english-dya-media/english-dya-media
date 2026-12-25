@@ -1,0 +1,16 @@
+Can water lift a concrete dam?
+
+Not into the air. But it can take away a large part of its weight, and that is dangerous enough. Water creeps under the dam through tiny cracks in the rock, and there it pushes up.
+
+The example in the video (one meter of a dam 30 m high):
+• Weight of the concrete: 8600 kN
+• The lake pushes against it with 4500 kN
+• Water below lifts it with 3600 kN: more than 40 % of the weight is gone
+• Friction can now hold only 3800 kN. The dam would slide
+• A row of drains cuts the uplift in half, and friction holds 5100 kN again
+
+That's why large concrete dams have a small tunnel near the lake side, with drains going down into the rock. Someone checks them for as long as the dam stands.
+
+A dam has to fight the water twice: from the side, and from below.
+
+#Dams #HydraulicEngineering #GeotechnicalEngineering #CivilEngineering

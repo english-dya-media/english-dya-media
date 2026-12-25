@@ -27,4 +27,6 @@ def norm(t):
     return [SAME.get(w, w) for w in toks if w not in ('a', 'the', 'and')]
 def match(expected, heard):
     a, b = norm(expected), norm(heard)
-    return round(difflib.SequenceMatcher(None, a, b).ratio(), 3) if a or b else 1.0
+    if not a and not b: return 1.0
+    if ''.join(a) == ''.join(b): return 1.0                            # lake side = lakeside
+    return round(difflib.SequenceMatcher(None, a, b).ratio(), 3)

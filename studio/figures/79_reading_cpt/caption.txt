@@ -1,0 +1,15 @@
+How do you read the ground without taking a single sample?
+
+Push a steel cone down at a steady speed and listen to three numbers. Together they tell you what the cone is passing through.
+
+Reading the figure:
+• Orange is the resistance at the tip. High in sand, low in clay.
+• Green is the friction on the side, compared with the tip. Clay sticks to the rod, sand doesn't.
+• Blue is the water pressure. In sand it follows the dashed line, the normal groundwater. In clay it jumps up, because the water can't get out of the way.
+• So sand means high, low, normal. Clay means low, high, high.
+
+There is a reading every one or two centimeters. A thin weak layer that a borehole might miss has a hard time hiding from this test. And weak layers are where slopes and embankments fail.
+
+Its weak points: gravel stops it, and silt sits somewhere in the middle. There you still want a sample to be sure.
+
+#CPT #SiteInvestigation #GeotechnicalEngineering #SoilMechanics

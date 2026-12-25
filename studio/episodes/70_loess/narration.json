@@ -1,0 +1,20 @@
+{
+ "title": "One burst pipe",
+ "voice": "af_heart",
+ "lines": {
+  "L0": "This ground stood firm for ten thousand years. | Then a water pipe burst.",
+  "L1": "It's loess: fine dust, blown in by the wind | at the end of the ice age.",
+  "L2": "The grains landed softly, | and left big gaps between them.",
+  "L3": "Thin bridges of clay and lime | hold them together.",
+  "L4": "Dry, it's surprisingly strong. | Vertical walls, ten meters high, can stand for decades.",
+  "L5": "But the bridges don't like water. | They go soft within hours.",
+  "L6": "The grains drop into the gaps, | and the whole layer collapses.",
+  "L7": "Six meters of loess, five percent thinner: | that's thirty centimeters, almost overnight.",
+  "L8": "About a tenth of all land on Earth | is covered with it.",
+  "L9": "The test is simple: load a sample, add water, | and see how far it drops.",
+  "L10": "And the best protection is even simpler: | keep the water out."
+ },
+ "gap": 0.46,
+ "gaps": {},
+ "tail": 2.0
+}

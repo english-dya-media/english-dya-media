@@ -1,0 +1,14 @@
+How do you measure a grain that slips through every sieve?
+
+You let it sink. Big grains fall fast in water, small ones take their time. George Stokes found the rule in 1851: half the size means a quarter of the speed.
+
+The example in the video:
+• The finest usual sieve stops at 0.063 mm
+• A silt grain of 0.02 mm sinks 10 cm in about 5 minutes
+• A clay grain of 0.002 mm needs almost 8 hours
+
+So the lab stirs the soil into a tall glass of water and waits. A glass float shows how much soil is still in the water, and the clock shows how small those grains must be. Put the two together, and you have the grain size of something you can't see.
+
+Where the sieve gives up, water and time do the work.
+
+#SoilMechanics #Laboratory #GeotechnicalEngineering #Geology

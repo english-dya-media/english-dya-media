@@ -1,0 +1,20 @@
+{
+ "title": "A hammer for rock",
+ "voice": "af_heart",
+ "lines": {
+  "L0": "How strong is this rock? | This little hammer can tell you in one second.",
+  "L1": "Inside, there's a spring | and a small steel weight.",
+  "L2": "Push it against the rock. | The spring loads up, lets go, and the weight shoots forward.",
+  "L3": "Then it bounces back. | And how far it bounces is the answer.",
+  "L4": "Soft rock swallows the blow. | The weight hardly returns.",
+  "L5": "Hard rock | throws it back.",
+  "L6": "Here the scale says forty. | For this rock, that means about eighty-five megapascals.",
+  "L7": "That's almost three times | as strong as ordinary concrete.",
+  "L8": "But one hit says little. | A hidden crack, or some moss, spoils the number.",
+  "L9": "So you clean the spot, hit it twenty times, | and average the ten best.",
+  "L10": "Ernst Schmidt built it for concrete, in nineteen forty-eight. | Today, geologists carry it in their backpacks."
+ },
+ "gap": 0.46,
+ "gaps": {},
+ "tail": 2.0
+}

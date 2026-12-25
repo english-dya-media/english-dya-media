@@ -1,0 +1,15 @@
+How much will this clay settle under a new building?
+
+Squeeze a small sample step by step and measure how thin it gets. On a logarithmic scale the points fall on a straight line, and its slope is the compression index. That single number carries the lab result to the real ground.
+
+The example in the video:
+• 4 m of clay, already under 50 kPa
+• The building adds 50 more, so the load doubles: 18 cm
+• Another 50: only 11 cm
+• And the next 50: 7.5 cm
+
+The same extra load settles less every time, because the clay has already become denser. What counts is not how much you add, but how many times you multiply what was there before.
+
+So don't only ask how heavy the building is. Ask what the ground has been carrying so far.
+
+#SoilMechanics #Consolidation #Settlement #GeotechnicalEngineering

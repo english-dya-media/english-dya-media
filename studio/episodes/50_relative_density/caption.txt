@@ -1,0 +1,15 @@
+Is this sand loose or dense? You can't tell by looking at it.
+
+The grains are the same in both cases. The difference is hidden in the gaps between them. So engineers compare the ground with two extremes: the loosest state the sand can have, and the densest.
+
+The example in the video:
+• As loose as possible: void ratio 0.85
+• Shaken until nothing moves anymore: 0.50
+• In the real ground: 0.64
+• So the sand has gone 0.21 out of 0.35 of the way: 60 %, medium dense
+
+This number is called relative density. Loose sand settles when it is shaken, and under water it can even turn liquid. Dense sand is strong and hard to squeeze.
+
+Don't only ask which sand it is. Ask how tightly it is packed.
+
+#SoilMechanics #GeotechnicalEngineering #Liquefaction #CivilEngineering

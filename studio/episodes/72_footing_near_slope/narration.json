@@ -1,0 +1,20 @@
+{
+ "title": "A house near the edge",
+ "voice": "af_heart",
+ "lines": {
+  "L0": "What a view! | But how close to the edge can this house stand?",
+  "L1": "Every footing pushes a wedge of soil aside. | On flat ground, both sides hold it back.",
+  "L2": "Near a slope, one side is missing. | There's only air.",
+  "L3": "So the wedge slips out, | toward the valley.",
+  "L4": "Right at the edge, a footing can lose | more than half of its strength.",
+  "L5": "Move it back, | and step by step, the strength returns.",
+  "L6": "Three or four footing widths from the edge, | it hardly feels the slope anymore.",
+  "L7": "But that's only the footing. | The whole slope has to carry the extra weight, too.",
+  "L8": "So many building codes ask for a distance | of about one third of the slope's height.",
+  "L9": "The slope is nine meters high? | Then stay at least three meters back.",
+  "L10": "Put the chairs at the edge. | Not the house."
+ },
+ "gap": 0.46,
+ "gaps": {},
+ "tail": 2.0
+}

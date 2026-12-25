@@ -1,0 +1,20 @@
+{
+ "title": "The key under a wall",
+ "voice": "af_heart",
+ "lines": {
+  "L0": "This wall won't tip over. | But it could slide. What stops it?",
+  "L1": "The soil behind it pushes | with one hundred kilonewtons on every meter.",
+  "L2": "Its weight presses it down, | and friction holds back: one hundred ten.",
+  "L3": "Is that enough? Just barely. | The rules often ask for one and a half times the push.",
+  "L4": "You could make the wall heavier. | But that takes a lot of concrete.",
+  "L5": "Or you give it a tooth: | a key that reaches into the ground.",
+  "L6": "Now, to slide, the wall has to push away | the soil in front of the key.",
+  "L7": "That soil holds back another forty. | Together: one hundred fifty.",
+  "L8": "But only as long as nobody digs there. | One trench in front of the wall, and the help is gone.",
+  "L9": "So careful engineers | count on only part of it.",
+  "L10": "A small tooth, a big effect. | If the ground in front stays where it is."
+ },
+ "gap": 0.46,
+ "gaps": {},
+ "tail": 2.0
+}

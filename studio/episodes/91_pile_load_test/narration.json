@@ -1,0 +1,20 @@
+{
+ "title": "Can this pile carry it?",
+ "voice": "af_heart",
+ "lines": {
+  "L0": "Will this pile carry | what the drawing says?",
+  "L1": "There's only one honest way to find out: | push it.",
+  "L2": "Concrete blocks give us | something to push against.",
+  "L3": "A jack presses the pile down, step by step. | A sensor reads how much it sinks.",
+  "L4": "At first, it moves only a little. | The skin along the pile holds it.",
+  "L5": "One thousand kilonewtons: | four millimeters. Take the load off, and most of it comes back.",
+  "L6": "Then the skin gives out, | and the tip has to work.",
+  "L7": "Now every step costs more. | The curve bends down.",
+  "L8": "At three thousand kilonewtons, the pile has gone down | by a tenth of its diameter. We call that failure.",
+  "L9": "The building needs only fifteen hundred. | So there's twice as much in reserve.",
+  "L10": "One pile, two days of testing, | and a hundred others can be shorter."
+ },
+ "gap": 0.46,
+ "gaps": {},
+ "tail": 2.0
+}

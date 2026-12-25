@@ -1,0 +1,17 @@
+How many cars wear out a road as much as one heavy truck?
+
+Ten? A hundred? Not even close.
+
+Around 1960, a test road in Illinois was driven to pieces for two years. The result became one of the most famous rules in road engineering: damage grows roughly with the fourth power of the axle load.
+
+The example in the video:
+• A car axle carries about 0.5 t, this truck axle 10 t
+• That's 20 times more load
+• 20 × 20 × 20 × 20 = 160 000
+• One truck axle does as much harm as 160 000 car axles
+
+A heavy wheel bends the whole road, and every bend opens tiny cracks a little more. A car hardly bends anything.
+
+It's a rule of thumb, not a law of nature. But it explains why the truck lane breaks first, and why roads are designed for trucks.
+
+#RoadConstruction #Pavement #CivilEngineering #Infrastructure

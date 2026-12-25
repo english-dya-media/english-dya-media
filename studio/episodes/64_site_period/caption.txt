@@ -1,0 +1,15 @@
+Same street, same earthquake. Why does only one building get hit so hard?
+
+Soft soil over rock swings in its own rhythm, a bit like a bowl of jelly. Buildings have a rhythm too. When the two match, every push comes at just the right moment.
+
+The example in the video:
+• 20 m of soil, waves at 200 m/s
+• Period of the ground: 4 × 20 / 200 = 0.4 seconds
+• Buildings: roughly 0.1 s per floor
+• So a building with four floors has the same 0.4 s, and it gets the worst of it
+
+That's resonance. In 1985 it hit Mexico City: the old lake bed under the city swung slowly, and buildings of about 6 to 15 floors suffered most.
+
+On different ground, a different building would be in danger. So don't only ask how strong the earthquake is. Ask what you're standing on.
+
+#Earthquake #SoilDynamics #StructuralEngineering #GeotechnicalEngineering

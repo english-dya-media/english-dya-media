@@ -1,0 +1,20 @@
+{
+ "title": "A slope in an earthquake",
+ "voice": "af_heart",
+ "lines": {
+  "L0": "How do you test a slope against an earthquake, | without waiting for one?",
+  "L1": "In real life, the ground shakes back and forth, | many times per second.",
+  "L2": "That's hard to calculate by hand. | So engineers use a trick.",
+  "L3": "They replace all the shaking | with one steady push to the side.",
+  "L4": "How big? A part of the weight. | Here, fifteen percent.",
+  "L5": "Without the earthquake, | this slope has a factor of safety of one point five.",
+  "L6": "Now add the sideways push. | It pulls the soil downhill, and takes some of the pressure off the slip surface.",
+  "L7": "The factor drops | to one point one.",
+  "L8": "Still above one? | Then the slope will probably move only a little.",
+  "L9": "Below one doesn't mean the slope is gone. | It moves a bit with every strong jolt, and then it stops.",
+  "L10": "It's a rough method. | But it quickly shows which slopes need a closer look."
+ },
+ "gap": 0.46,
+ "gaps": {},
+ "tail": 2.0
+}

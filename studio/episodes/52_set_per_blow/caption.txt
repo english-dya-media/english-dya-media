@@ -1,0 +1,15 @@
+How do you know when a driven pile is deep enough?
+
+The hammer tells you. Every blow brings a known amount of energy. If the pile still moves a lot, the soil is weak. If it hardly moves, the soil is holding it.
+
+The example in the video:
+• 4 tonnes fall 1 meter: about 40 kJ
+• Half of it gets lost on the way, 20 kJ reach the soil
+• 2 cm per blow: about 1000 kN of resistance
+• 1 cm per blow: about 2000 kN
+
+That's why the crew counts the blows and stops when the steps get small enough. In clay there is a surprise: a pile often gets stronger in the weeks after driving, so the last blow doesn't tell the whole story.
+
+It's a simple check, not a full design. On big jobs, sensors on the pile measure every blow.
+
+#Piles #DeepFoundations #GeotechnicalEngineering #Construction

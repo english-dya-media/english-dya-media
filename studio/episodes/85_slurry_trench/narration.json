@@ -1,0 +1,20 @@
+{
+ "title": "Liquid holds the trench",
+ "voice": "af_heart",
+ "lines": {
+  "L0": "This trench is twenty meters deep. | And only a liquid keeps it open. How?",
+  "L1": "It looks like chocolate milk. | It's water with bentonite, a very fine clay.",
+  "L2": "In sand, a trench filled with plain water would collapse. | The water would simply run out into the ground.",
+  "L3": "But bentonite does something clever. | It clogs the pores, and leaves a thin skin on the sand.",
+  "L4": "Now the liquid can push | against that skin.",
+  "L5": "It's heavier than water: eleven kilonewtons per cubic meter, | not ten.",
+  "L6": "And it stands higher | than the groundwater outside.",
+  "L7": "At ten meters deep, it pushes with one hundred ten. | The water and the sand push back with less.",
+  "L8": "As long as that's true, | the wall of the trench stands.",
+  "L9": "Then concrete goes in from the bottom. | It's twice as heavy, and lifts the liquid out.",
+  "L10": "But keep an eye on the level. | If it drops, the trench can close within minutes."
+ },
+ "gap": 0.46,
+ "gaps": {},
+ "tail": 2.0
+}

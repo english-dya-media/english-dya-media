@@ -1,0 +1,20 @@
+{
+ "title": "How deep does frost go?",
+ "voice": "af_heart",
+ "lines": {
+  "L0": "Every winter, the ground freezes from the top down. | How deep does it get?",
+  "L1": "In a mild winter, a few centimeters. | In a hard one, more than a meter.",
+  "L2": "In wet silt, the ice grows, | and lifts whatever stands on it.",
+  "L3": "In spring it melts, | and the ground sinks back, but never evenly.",
+  "L4": "So a foundation has to reach deeper | than the frost.",
+  "L5": "In northern Italy, that's roughly half a meter or more. | In southern Canada, about one meter twenty.",
+  "L6": "Under a heated house, the frost stays shallow. | The floor keeps the ground warm.",
+  "L7": "And snow is a blanket. | Under half a meter of it, the soil may not freeze at all.",
+  "L8": "Clear a street, and the cold goes straight down. | That's when pipes freeze.",
+  "L9": "Water pipes follow the same rule: | below the frost, or they burst.",
+  "L10": "So plan for the winter you may get, | not for the summer you build in."
+ },
+ "gap": 0.46,
+ "gaps": {},
+ "tail": 2.0
+}

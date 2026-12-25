@@ -1,0 +1,20 @@
+{
+ "title": "Read the torque",
+ "voice": "af_heart",
+ "lines": {
+  "L0": "How do you know what a screw pile can carry, | without ever loading it?",
+  "L1": "You ask the machine | that screws it in.",
+  "L2": "The pile is a steel shaft with round plates, | like a giant wood screw.",
+  "L3": "In soft ground, it turns easily. | In firm ground, the soil fights back.",
+  "L4": "That resistance is called torque, | and the machine can read it.",
+  "L5": "The same soil that resists the turning | will later carry the load.",
+  "L6": "So the two go together. | For a slim shaft, the factor is about thirty-three per meter.",
+  "L7": "Here the gauge says six. | Times thirty-three, that's about two hundred kilonewtons.",
+  "L8": "Divide by two for safety, | and ten tons are left.",
+  "L9": "Too little torque? | Then screw it deeper, until the number is right.",
+  "L10": "That's the beauty of it: | every pile tests itself on the way down."
+ },
+ "gap": 0.46,
+ "gaps": {},
+ "tail": 2.0
+}

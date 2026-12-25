@@ -1,0 +1,20 @@
+{
+ "title": "Who carries the tower?",
+ "voice": "af_heart",
+ "lines": {
+  "L0": "This tower stands on a thick slab. | And under the slab, there are piles. So who carries it?",
+  "L1": "In the old days, the answer was simple: the piles. | The slab didn't count.",
+  "L2": "But the slab lies on the ground. | It presses on it, whether you count it or not.",
+  "L3": "So why not | let it work?",
+  "L4": "A thick slab alone could carry this tower. | But it would sink by twenty centimeters.",
+  "L5": "Piles alone would hold it. | But you'd need a hundred of them.",
+  "L6": "Together, forty long piles are enough. | They act like brakes for the settlement.",
+  "L7": "Each side does its part. | Here, the slab takes forty percent, and the piles sixty.",
+  "L8": "And the tower sinks only six centimeters, | slowly and evenly.",
+  "L9": "Frankfurt did this first with its towers, | in the nineteen eighties.",
+  "L10": "The best foundation isn't one or the other. | It's two that share."
+ },
+ "gap": 0.46,
+ "gaps": {},
+ "tail": 2.0
+}

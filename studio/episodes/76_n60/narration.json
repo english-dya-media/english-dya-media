@@ -1,0 +1,20 @@
+{
+ "title": "Same ground, two numbers",
+ "voice": "af_heart",
+ "lines": {
+  "L0": "Two crews test the same sand. | One counts thirty blows, the other seventeen. Who's right?",
+  "L1": "The test is always the same: a hammer of about sixty-four kilograms | falls seventy-six centimeters.",
+  "L2": "They count how many blows | drive a tube thirty centimeters into the ground.",
+  "L3": "But not all of the energy | reaches the tube.",
+  "L4": "An old hammer on a rope loses more than half. | Only forty-five percent arrives.",
+  "L5": "An automatic one does better: | eighty percent arrives.",
+  "L6": "Weak blows, and you need many. | Strong blows, and you need fewer.",
+  "L7": "So we convert both numbers | to the same standard: sixty percent.",
+  "L8": "Thirty times forty-five by sixty: twenty-three. | Seventeen times eighty by sixty: twenty-three.",
+  "L9": "Same sand, same answer. | It's called N sixty.",
+  "L10": "If a report only gives you N, | ask which hammer it was."
+ },
+ "gap": 0.46,
+ "gaps": {},
+ "tail": 2.0
+}

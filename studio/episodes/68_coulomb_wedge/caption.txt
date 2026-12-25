@@ -1,0 +1,15 @@
+When a wall gives way, a wedge of soil slides down behind it. But which wedge?
+
+In 1776, Coulomb had a simple idea: try them all. A flat wedge is heavy, but it rests on a gentle slope. A steep one slides easily, but there isn't much of it. Somewhere in between, the push must be the greatest.
+
+The example in the video (5 m of dry sand, friction angle 30°):
+• Wedge at 50°: 69 kN per meter
+• Wedge at 70°: 69 kN again
+• The worst one, at 60°: 75 kN
+• That's 45° plus half the friction angle
+
+If the wall can hold this wedge, it can hold all the others.
+
+The method is 250 years old, and the idea behind it is still how engineers think: look for the worst case, and be ready for it.
+
+#RetainingWalls #EarthPressure #SoilMechanics #GeotechnicalEngineering

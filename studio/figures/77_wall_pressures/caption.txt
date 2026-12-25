@@ -1,0 +1,16 @@
+How hard does the soil push on a wall?
+
+It depends less on the soil than you might think, and more on the wall. The question is whether it can move.
+
+Reading the figure (dry sand, 6 m high, friction angle 30°):
+• 1, a wall that can tilt a little: the soil stretches and starts to hold itself. The pressure drops to its lowest value, 108 kN per meter.
+• 2, a wall with props: the top is held early, so the soil arches and the pressure becomes almost even. 140 kN per meter.
+• 3, a basement wall: floors hold it at both ends, it can't move, and the soil never lets go. 162 kN per meter.
+
+That's 50 % more in the third case than in the first, with exactly the same sand.
+
+This is why a basement wall designed like a free wall may crack, and why props placed too late change the whole picture. Before you look up a number, ask how the wall will be built and what holds it.
+
+Water comes on top, and it pushes on every wall in the same way.
+
+#RetainingWalls #EarthPressure #GeotechnicalEngineering #StructuralEngineering

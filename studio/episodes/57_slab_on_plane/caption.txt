@@ -1,0 +1,15 @@
+When does a slab of rock start to slide?
+
+As long as the crack below it is dry, its weight doesn't matter. A heavier slab pulls harder, but it also presses harder, so friction grows with it. Only two angles count: the slope of the crack, and its friction.
+
+The example in the video (per meter of width):
+• The crack dips 35°, its friction angle is 40°
+• The pull: about 300 kN. Friction can hold 357: factor of safety 1.2
+• Then rain fills the crack, and one meter of water lifts the slab a little
+• Now friction can hold only 275 kN: 0.92, and the slab slides
+
+The water didn't make the crack any smoother. It only took away part of the weight that pressed on it.
+
+That's why the cheapest support for a rock slope is often a simple drain hole.
+
+#RockMechanics #SlopeStability #GeotechnicalEngineering #Landslides

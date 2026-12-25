@@ -1,0 +1,15 @@
+A water content of 500 %. Is that even possible?
+
+Yes, because geotechnical engineers don't compare the water with the whole sample. They compare it with the dry soil.
+
+The example in the video:
+• 600 g of peat go into the oven
+• 100 g of dry soil are left, so 500 g were water
+• 500 / 100 = 500 %
+• The same with wet sand: only 20 %
+
+Peat is made of old plants, and it holds water like a sponge. Put a building on it, and the water gets squeezed out. The ground can sink by meters.
+
+That's why this cheap little test is often the first warning. If the lab writes a number above 100, slow down and find out what you're standing on.
+
+#SoilMechanics #Peat #GeotechnicalEngineering #SiteInvestigation

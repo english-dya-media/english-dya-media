@@ -1,0 +1,14 @@
+Why does water shoot out of this well when nobody is pumping?
+
+Because it comes from higher ground. Rain seeps into a layer of sand up in the hills, runs down under the valley, and gets trapped between two layers of clay. The hills keep pushing from behind.
+
+The example in the video:
+• The water level in the hills lies 6 m above the valley floor
+• So at the surface, the water still has a pressure of 59 kPa
+• Drill through the clay, and it rises by itself: an artesian well
+
+Good news for a village. Bad news for a deep excavation: dig too far, and the clay that is left gets too thin and too light. Then the water lifts the bottom of the pit.
+
+Before you dig, ask what the water below is pushing against.
+
+#Groundwater #Hydrogeology #Excavation #GeotechnicalEngineering

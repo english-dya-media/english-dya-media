@@ -1,0 +1,20 @@
+{
+ "title": "Strength in five minutes",
+ "voice": "af_heart",
+ "lines": {
+  "L0": "How strong is this clay? | You can find out in five minutes.",
+  "L1": "Cut a small cylinder, | twice as tall as it is wide.",
+  "L2": "Nothing around it, no pressure from the side. | Just press it from above.",
+  "L3": "It gets shorter, and thicker. | So the same force spreads over a slightly bigger area.",
+  "L4": "Then it gives way: | along a slanted crack, or with a belly like a barrel.",
+  "L5": "The highest force was one hundred thirty newtons, | on twelve point six square centimeters.",
+  "L6": "That's one hundred three kilopascals. | And the shear strength is half of it: about fifty.",
+  "L7": "Fifty is a firm clay. | Your thumb still leaves a dent in it.",
+  "L8": "It only works with clay. | Dry sand would simply fall apart.",
+  "L9": "And the sample must be good. | A stone or an old crack, and the number means nothing.",
+  "L10": "Quick, cheap, and a little rough. | But it's a number on the very first day."
+ },
+ "gap": 0.46,
+ "gaps": {},
+ "tail": 2.0
+}

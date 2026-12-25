@@ -1,0 +1,20 @@
+{
+ "title": "Strength in your hand",
+ "voice": "af_heart",
+ "lines": {
+  "L0": "How strong is a piece of rock | that fits in your hand?",
+  "L1": "A big lab machine needs a perfect cylinder, | cut and polished.",
+  "L2": "This little press takes the rock | just as it is.",
+  "L3": "Two steel points squeeze it from both sides, | until it cracks in half.",
+  "L4": "Here, that happened at ten kilonewtons. | The points were fifty millimeters apart.",
+  "L5": "Divide the force by the distance squared: | four megapascals.",
+  "L6": "Now multiply by about twenty-two, | and you know the strength of a big sample: around ninety.",
+  "L7": "Ninety megapascals. | That's three times as strong as ordinary concrete.",
+  "L8": "But twenty-two is only an average. | For soft rock, it can be half as much.",
+  "L9": "So break at least ten pieces, | and leave out the best and the worst.",
+  "L10": "A suitcase, a few stones, | and a good first answer, right there on the mountain."
+ },
+ "gap": 0.46,
+ "gaps": {},
+ "tail": 2.0
+}

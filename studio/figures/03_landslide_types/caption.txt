@@ -1,0 +1,19 @@
+Is every landslide a slide?
+
+No. The word covers very different kinds of movement, and mixing them up leads to the wrong solution.
+
+Reading the figure:
+• 1, fall: single blocks drop, bounce and roll. Very fast.
+• 2, topple: tall columns tip forward. Slow for years, then suddenly over.
+• 3, round slide: the mass turns back as it sinks, often in clay.
+• 4, flat slide: a slab moves on a weak layer. It can be slow, or terribly fast.
+• 5, spread: firm blocks drift apart on soft clay, or on sand that has turned liquid.
+• 6, flow: soil and water run downhill like wet concrete.
+
+Each one needs its own answer. A net catches falling blocks, but it does nothing against a slide. Drains can slow a slide, but they won't stop a flow that is already on its way.
+
+And many events change on the way down. A slide takes up water, turns into a flow, and travels much farther than anyone expected.
+
+So the first question is not how big it is. It's how it moves.
+
+#Landslides #EngineeringGeology #SlopeStability #GeotechnicalEngineering

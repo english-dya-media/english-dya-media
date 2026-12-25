@@ -1,0 +1,20 @@
+{
+ "title": "Three times the stress",
+ "voice": "af_heart",
+ "lines": {
+  "L0": "Drill a small hole into loaded rock. | What happens to the stress beside it?",
+  "L1": "Take a block of rock, | pressed from above with ten megapascals.",
+  "L2": "The stress runs straight down through it, | in even lines.",
+  "L3": "Now put a hole in the middle. | The lines have to go around it.",
+  "L4": "On both sides, they squeeze together. | Right at the wall, the stress is three times as high: thirty.",
+  "L5": "And above the hole, | the rock is even pulled apart.",
+  "L6": "Ernst Kirsch worked this out, in eighteen ninety-eight. | And the size doesn't matter: a finger or a tunnel, it's always three.",
+  "L7": "But it fades quickly. | One hole width away, the rock hardly notices.",
+  "L8": "If the rock can take thirty, the hole stands. | If not, its sides break first.",
+  "L9": "And round is the kindest shape. | At a sharp corner, the stress climbs much higher.",
+  "L10": "So before you make a hole, | ask where its load will go."
+ },
+ "gap": 0.46,
+ "gaps": {},
+ "tail": 2.0
+}

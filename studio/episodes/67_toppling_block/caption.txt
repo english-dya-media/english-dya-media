@@ -1,0 +1,15 @@
+Tilt a slope further and further. Will the block on it slide, or fall over?
+
+That depends on two things: how rough the contact is, and how slim the block is. As long as the weight, drawn straight down from the middle, passes through the base, the block can't tip.
+
+The example in the video:
+• A wide block slides first, at 35°, when friction gives up
+• A slim block, 1 m wide and 2 m high, falls over at 27°
+• It never slipped at all
+• The rule: it topples when width / height is less than the tangent of the slope
+
+In rock, steep cracks can cut out tall, slim columns that lean on each other like books on a shelf. Take away the one at the bottom, and the whole row can follow.
+
+So before you cut a slope, don't only measure how the cracks dip. Measure how far apart they are.
+
+#RockMechanics #SlopeStability #EngineeringGeology #GeotechnicalEngineering

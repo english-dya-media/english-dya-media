@@ -1,0 +1,15 @@
+Same building, same sand. Why does the foundation lose almost half its strength?
+
+Because the water came up. A footing that fails has to push up a wedge of soil beside it, and that wedge resists with its weight. Under water, every grain is lifted a little, so there is less weight to push up.
+
+The example in the video:
+• Footing 2 m wide, standing on sand
+• Moist sand: 18 kN per m³. Under water, about 10 are left
+• Dry, the ground can carry 360 kPa
+• Flooded, only 205 kPa
+
+It doesn't take a flood. The loss begins as soon as the water table rises to about one footing width below the foundation.
+
+So design for the highest water the site will ever see, not for the level on the day of the borehole.
+
+#Foundations #Groundwater #SoilMechanics #GeotechnicalEngineering

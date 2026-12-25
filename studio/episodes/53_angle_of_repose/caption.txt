@@ -1,0 +1,15 @@
+Why does every pile of dry sand have the same slope?
+
+Pour more sand on top, and the pile gets bigger but never steeper. On its surface, gravity pulls every grain down and friction holds it back. At about 33 degrees the two are equal. One more grain, and a thin layer slides.
+
+The example in the video:
+• A pile 3 m high
+• Slope: 33°, the angle of repose
+• So its edge lies 4.6 m from the middle
+• Volume: 67 m³, from one height and one angle
+
+For loose, dry sand, this angle is a good first estimate of the friction angle. Round grains make flatter piles, sharp grains steeper ones. And damp sand can even stand upright, until it dries.
+
+Next time you see a pile of sand on a building site, you are looking at a free friction test.
+
+#SoilMechanics #GeotechnicalEngineering #CivilEngineering #Friction

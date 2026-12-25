@@ -1,0 +1,20 @@
+{
+ "title": "Will this sand liquefy?",
+ "voice": "af_heart",
+ "lines": {
+  "L0": "Will this sand turn liquid | in the next earthquake?",
+  "L1": "You can check it | with two numbers.",
+  "L2": "The first one: how hard does the earthquake shake the sand? | The second: how much can the sand take?",
+  "L3": "Take a layer five meters deep. | The groundwater is one meter below the surface.",
+  "L4": "A strong earthquake shakes it with a quarter of gravity. | That makes a load of zero point two seven.",
+  "L5": "Now the resistance. | Someone counted the blows on site: twelve.",
+  "L6": "On the chart from past earthquakes, | twelve blows can take only zero point one three.",
+  "L7": "Zero point one three divided by zero point two seven: | about a half. That's far below one.",
+  "L8": "So this sand will liquefy. | Pipes float up, and houses sink in.",
+  "L9": "With thirty blows, | it would have been fine.",
+  "L10": "So make the sand denser, or let the water out. | Before the earthquake does the test for you."
+ },
+ "gap": 0.46,
+ "gaps": {},
+ "tail": 2.0
+}

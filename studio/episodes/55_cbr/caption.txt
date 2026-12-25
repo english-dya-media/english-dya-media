@@ -1,0 +1,14 @@
+How strong must the ground under a road be?
+
+Road engineers have used the same simple test for almost a hundred years. Push a steel piston 5 cm wide into the soil, 2.5 mm deep, and measure the force. Then compare it with crushed rock.
+
+The example in the video:
+• Crushed rock needs 13.2 kN: that is 100 %
+• This clay needs only 0.8 kN
+• 0.8 / 13.2 = 6 %
+
+The number is called CBR, the California Bearing Ratio. Soft clay reaches 2 to 3, dense sand about 20, good crushed rock 80 or more. The lower the number, the thicker the road has to be.
+
+One thing matters a lot: test the sample soaking wet. A road is only as good as its ground on a rainy day.
+
+#RoadConstruction #Pavement #GeotechnicalEngineering #SoilMechanics

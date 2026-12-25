@@ -1,0 +1,15 @@
+How long does water need for one meter of soil?
+
+Two minutes, or three hundred years. It depends on what the soil is made of, and the difference is hard to imagine.
+
+Reading the figure:
+• The scale on top is the speed of the water. Every step to the right is ten times slower.
+• Gravel lies on the left, then sand, silt, and clay on the far right.
+• At the bottom is the time for one meter: 2 minutes in coarse sand, 3 hours in fine sand, 12 days in silt, 300 years in a tight clay.
+• The values are for a gradient of one, so the same push for all of them.
+
+What decides is not the big grains but the smallest ones. They sit in the gaps and block the way. A few percent of clay can turn a good filter sand into a seal.
+
+Between gravel and clay lie ten billion times. No other property of soil changes that much, so nobody expects a permeability with two digits after the comma. Being right within a factor of ten is a good result.
+
+#Groundwater #SoilMechanics #Hydrogeology #GeotechnicalEngineering

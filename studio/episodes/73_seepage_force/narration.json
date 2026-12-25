@@ -1,0 +1,20 @@
+{
+ "title": "The push of water",
+ "voice": "af_heart",
+ "lines": {
+  "L0": "Water flowing through sand pushes on every grain. | How hard?",
+  "L1": "Here's a box of sand. The water stands higher on the left, | so it flows to the right.",
+  "L2": "On its way, it loses eighty centimeters of height | over one meter of sand.",
+  "L3": "That's called the gradient: | zero point eight.",
+  "L4": "Multiply it by the weight of water, | and you get the push: almost eight kilonewtons on each cubic meter.",
+  "L5": "Flowing down, it presses the grains together. | The sand gets stronger.",
+  "L6": "Flowing out of a slope, | it pulls the grains along.",
+  "L7": "And flowing up, | it lifts them.",
+  "L8": "Under water, sand weighs about ten per cubic meter. | So at a gradient of one, it floats. It boils.",
+  "L9": "That's how many levees fail: not from the wave in front, | but from a spring behind.",
+  "L10": "The cure: a longer way for the water. | Same height, more distance, less push."
+ },
+ "gap": 0.46,
+ "gaps": {},
+ "tail": 2.0
+}

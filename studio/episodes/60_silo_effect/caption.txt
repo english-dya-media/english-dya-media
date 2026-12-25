@@ -1,0 +1,15 @@
+Why doesn't the bottom of a silo feel all the grain above it?
+
+Fill it with water, and the pressure grows with every meter. Grain behaves differently. It leans against the walls, and where it leans, it rubs. So the walls take over part of the weight, meter by meter.
+
+The example in the video:
+• A silo 5 m wide, with 20 m of grain
+• If it were a liquid, the floor would feel 160 kPa
+• In reality it's only 48 kPa
+• And it never gets past 50, no matter how high you fill it
+
+The German engineer Janssen described this in 1895. It is good news for the floor and bad news for the walls: they get squeezed by the load that is missing at the bottom.
+
+The same thing happens in soil, in a narrow pipe trench or in a filled mine shaft. Pour grains between two walls, and the walls will carry part of them.
+
+#SoilMechanics #GeotechnicalEngineering #CivilEngineering #Physics

@@ -1,0 +1,16 @@
+What carries a pile: its sides or its tip?
+
+Both, but not at the same time. The sides wake up first.
+
+Reading the figure:
+• Three stages of the same pile, with a light load, a working load, and at its limit.
+• Under a light load, 90 % goes into the ground through friction on the sides. The tip hardly feels anything.
+• Close to the limit, the tip has taken over 40 %.
+• The chart shows why. Friction on the sides is almost complete after a few millimeters of movement.
+• The tip has to press into the soil first, and that takes centimeters.
+
+So a pile under a normal building stands mostly on its sides, even if a strong layer waits at the bottom. The tip is the reserve.
+
+This matters in design. If you simply add the two maximum values, you assume that both arrive on the same day. They don't. A building that settles by centimeters just to wake up the pile tips isn't what the owner had in mind.
+
+#Piles #DeepFoundations #GeotechnicalEngineering #SoilMechanics

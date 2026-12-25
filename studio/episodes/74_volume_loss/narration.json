@@ -1,0 +1,20 @@
+{
+ "title": "The ground a tunnel steals",
+ "voice": "af_heart",
+ "lines": {
+  "L0": "A tunnel can steal ground from the city above. | How much?",
+  "L1": "A machine cuts a hole six meters across. | That's twenty-eight square meters of soil.",
+  "L2": "But the hole is always | a little bigger than the lining.",
+  "L3": "Before the gap is filled, | the soil squeezes in.",
+  "L4": "Say one percent gets lost. | That sounds like nothing.",
+  "L5": "For every meter of tunnel, | it's about a third of a cubic meter.",
+  "L6": "In soft clay, almost all of it | shows up at the surface.",
+  "L7": "It spreads out as a shallow bowl. | Here, about eleven millimeters deep in the middle.",
+  "L8": "Lose two percent, | and the bowl is twice as deep.",
+  "L9": "A good crew stays below one percent. | It pushes grout into the gap right behind the machine.",
+  "L10": "Buildings above don't feel the tunnel. | They feel the soil that went missing."
+ },
+ "gap": 0.46,
+ "gaps": {},
+ "tail": 2.0
+}

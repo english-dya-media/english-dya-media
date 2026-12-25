@@ -1,0 +1,15 @@
+How can a pile get stronger while it just stands in the ground?
+
+Driving a pile into clay is brutal. The soil beside it is pushed away and churned, and the water in it can't escape that fast. Its pressure jumps up and pushes the grains apart. On that day, the clay hardly holds the pile.
+
+The example in the video:
+• Day one: 600 kN
+• After a week: 1000 kN
+• After a month: 1500 kN
+• The water seeps away, and the grains move closer together than before
+
+This is called set-up. In soft clay, a pile can end up two or three times stronger than on the day it was driven. In some dense sands it goes the other way, and the pile loses a little.
+
+So a load test in clay has to wait, often two weeks or more. Don't judge a pile on its first day.
+
+#Piles #DeepFoundations #SoilMechanics #GeotechnicalEngineering

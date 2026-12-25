@@ -1,0 +1,20 @@
+{
+ "title": "Sand settles at once",
+ "voice": "af_heart",
+ "lines": {
+  "L0": "How much does a footing sink | on the day it gets its load?",
+  "L1": "On sand, almost everything happens right away. | Any water can get out at once.",
+  "L2": "Four things decide how much. | First, the pressure: one hundred fifty kilopascals.",
+  "L3": "Second, the width: | two meters.",
+  "L4": "Third, the stiffness of the sand: | thirty megapascals.",
+  "L5": "And fourth, a factor for the shape. | For a stiff, square footing, about zero point eight.",
+  "L6": "Multiply the first two, divide by the stiffness, | and you get eight millimeters.",
+  "L7": "Now make the footing twice as wide, at the same pressure. | It sinks twice as far.",
+  "L8": "Why? A wider footing | reaches deeper into the ground.",
+  "L9": "Real sand gets stiffer with depth. | So the true number is often a bit smaller.",
+  "L10": "The formula is easy. | The hard part is an honest number for the stiffness."
+ },
+ "gap": 0.46,
+ "gaps": {},
+ "tail": 2.0
+}

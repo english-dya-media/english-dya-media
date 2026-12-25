@@ -1,0 +1,14 @@
+Can you see water flow through the ground?
+
+Not directly. But you can draw it, and engineers did this by hand long before computers. The drawing is called a flow net.
+
+Reading the figure (a wall with 4 m of water on its left side):
+• Blue lines are the paths of the water. Between two of them, the same amount flows everywhere.
+• Orange lines connect points with the same water level. From one to the next, the level drops by 50 cm.
+• They cross at right angles and form small squares.
+• Where the squares are small, the water runs fast. That's at the foot of the wall, and there it starts to dig.
+• Count 4 channels and 8 steps, multiply by the height and the permeability, and you have the flow: about 1.7 m³ a day for each meter of wall.
+
+Today a program does this in seconds. But the picture is still worth learning. If the squares in your model look wrong, the numbers behind them usually are.
+
+#Groundwater #Seepage #GeotechnicalEngineering #SoilMechanics

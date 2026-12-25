@@ -1,0 +1,20 @@
+{
+ "title": "Why does an hourglass run evenly?",
+ "voice": "af_heart",
+ "lines": {
+  "L0": "Pour water out of a tank, and it slows down | as the level drops.",
+  "L1": "But the sand in an hourglass | runs just as fast at the end as at the start. Why?",
+  "L2": "Water feels the full height above it. | The higher it stands, the harder it pushes.",
+  "L3": "Sand is different. | It leans on the walls.",
+  "L4": "Just above the hole, | the grains hold each other up like little bridges.",
+  "L5": "The bridges break, | and form again, all the time.",
+  "L6": "So the hole never feels | how much sand is above it.",
+  "L7": "Only one thing matters: | the size of the hole.",
+  "L8": "Make it twice as wide, | and the sand runs almost six times faster.",
+  "L9": "Make it too small, less than about five grains wide, | and one bridge holds. Nothing moves.",
+  "L10": "That's how three minutes in a glass | stay three minutes."
+ },
+ "gap": 0.46,
+ "gaps": {},
+ "tail": 2.0
+}
