@@ -1,0 +1,20 @@
+{
+ "title": "Thin layers",
+ "voice": "af_heart",
+ "lines": {
+  "L0": "This road needs three meters of fill. | Why not dump it all at once?",
+  "L1": "A ten-ton roller packs the soil. | But how deep does it reach?",
+  "L2": "Its pressure spreads out under the drum, | and fades with depth.",
+  "L3": "At the top, the soil gets really dense: | ninety-eight percent of the best it can do.",
+  "L4": "Sixty centimeters down, only ninety. | At one meter, it hardly notices the roller.",
+  "L5": "So one thick layer looks finished from above. | But below, it's still loose.",
+  "L6": "Later, it settles. | And the road settles with it.",
+  "L7": "That's why the soil comes in layers | of about thirty centimeters.",
+  "L8": "Spread, roll, test. | Then the next one.",
+  "L9": "Ten thin layers take longer than one thick one. | But they are dense all the way down.",
+  "L10": "Once it's covered, nobody can fix it. | So you build it right, layer by layer."
+ },
+ "gap": 0.46,
+ "gaps": {},
+ "tail": 2.0
+}

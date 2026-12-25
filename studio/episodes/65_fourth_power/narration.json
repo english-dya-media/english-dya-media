@@ -1,0 +1,20 @@
+{
+ "title": "One truck, how many cars?",
+ "voice": "af_heart",
+ "lines": {
+  "L0": "How many cars wear out a road | as much as one heavy truck?",
+  "L1": "Ten? A hundred? | Not even close.",
+  "L2": "A car presses on the road with about half a ton per axle. | This truck, with ten.",
+  "L3": "That's twenty times more. | But the damage grows much faster than that.",
+  "L4": "Around nineteen sixty, a test road in Illinois | was driven to pieces, for two years.",
+  "L5": "The result: damage grows roughly | with the fourth power of the axle load.",
+  "L6": "So that's twenty, times twenty, | times twenty, times twenty.",
+  "L7": "One hundred sixty thousand. | One truck axle, against that many car axles.",
+  "L8": "Why? A heavy wheel bends the whole road, | and every bend opens tiny cracks a little more.",
+  "L9": "It's a rule of thumb. | But it explains why truck lanes break first.",
+  "L10": "Roads are designed for trucks. | Cars hardly count."
+ },
+ "gap": 0.46,
+ "gaps": {},
+ "tail": 2.0
+}

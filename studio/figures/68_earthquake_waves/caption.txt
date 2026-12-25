@@ -1,0 +1,13 @@
+Why do people often feel an earthquake twice?
+
+First a short bump, and then the real shaking. It's one earthquake, but it sends out different kinds of waves, and they don't travel at the same speed.
+
+Reading the figure:
+• 1, the P wave pushes and pulls, like a train of cars bumping together. It is the fastest, about 6 km/s, and usually weak.
+• 2, the S wave moves the ground from side to side. It comes later and does much of the damage.
+• 3, surface waves roll along the ground like waves at sea. They are the slowest, and often the biggest.
+• At the bottom is what a station records. The gap between P and S tells you how far away it happened: about 8 km for every second.
+
+Early warning systems use exactly this gap. They catch the P wave and send an alarm before the strong shaking arrives. It may only be seconds, but that's enough to stop a train or to get under a table.
+
+#Earthquake #Seismology #GeotechnicalEngineering #CivilEngineering

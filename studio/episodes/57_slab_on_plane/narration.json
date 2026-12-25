@@ -1,0 +1,20 @@
+{
+ "title": "Sliding on a plane",
+ "voice": "af_heart",
+ "lines": {
+  "L0": "When does a slab of rock | start to slide?",
+  "L1": "It lies on a smooth crack, | tilted thirty-five degrees.",
+  "L2": "Its weight splits in two. | One part pulls it down, one part presses it on.",
+  "L3": "Here, the pull is about three hundred kilonewtons | for every meter of slope.",
+  "L4": "Friction can hold three hundred fifty-seven. | So the factor of safety is one point two.",
+  "L5": "And the weight doesn't matter. | Twice the slab: twice the pull, twice the friction.",
+  "L6": "While it's dry, only two angles count: | the tilt, and the friction angle.",
+  "L7": "Then it rains. | Water fills the crack, and lifts the slab a little.",
+  "L8": "One meter of water pressure is enough. | Friction drops to two hundred seventy-five.",
+  "L9": "Now the pull wins, | and the slab slides.",
+  "L10": "So the cheapest way to hold a rock slope | is often a drain hole."
+ },
+ "gap": 0.46,
+ "gaps": {},
+ "tail": 2.0
+}

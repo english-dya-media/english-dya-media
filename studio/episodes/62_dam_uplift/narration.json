@@ -1,0 +1,20 @@
+{
+ "title": "Water lifts a dam",
+ "voice": "af_heart",
+ "lines": {
+  "L0": "This concrete dam weighs thousands of tons. | Can water lift it?",
+  "L1": "Take a slice one meter wide. | It is thirty meters high, and weighs eighty-six hundred kilonewtons.",
+  "L2": "From the side, the lake pushes against it | with forty-five hundred.",
+  "L3": "But water also creeps under the dam, | through tiny cracks in the rock.",
+  "L4": "And there, it pushes up: | hard at the lake, and less and less toward the valley.",
+  "L5": "Add it all up: thirty-six hundred kilonewtons. | More than forty percent of the weight is gone.",
+  "L6": "Less weight means less friction. | And without friction, the dam could slide.",
+  "L7": "So engineers drill a row of drains, | close to the lake side.",
+  "L8": "The water runs into them, | and the push from below drops by half.",
+  "L9": "The friction is back, | and the dam stays where it is.",
+  "L10": "A dam has to fight the water twice: | from the side, and from below."
+ },
+ "gap": 0.46,
+ "gaps": {},
+ "tail": 2.0
+}

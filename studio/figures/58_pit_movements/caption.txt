@@ -1,0 +1,15 @@
+Why does the street behind an excavation go down, even when the wall holds?
+
+Because every wall moves a little. The soil follows it, and what is missing behind the wall shows up at the surface.
+
+Reading the figure:
+• Without props, the wall leans in at the top. The ground sinks most right behind it.
+• With props, the top is held and the wall bulges further down. The deepest point of the settlement moves away from the wall.
+• The house feels the difference between its two sides more than the settlement itself.
+• As a first guess, the movement reaches about two times the depth of the pit, in soft clay often further.
+
+So a pit 10 m deep can touch a house 20 m away, even though nobody there sees more than a fence.
+
+What keeps the movement small is not only a strong wall. Props that go in early, short stages, and groundwater that stays where it was often matter more. And measuring from the first day tells you whether the plan works.
+
+#Excavation #RetainingWalls #GeotechnicalEngineering #UrbanConstruction

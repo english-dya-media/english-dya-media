@@ -1,0 +1,20 @@
+{
+ "title": "The worst wedge",
+ "voice": "af_heart",
+ "lines": {
+  "L0": "When a wall gives way, a wedge of soil slides down. | But which wedge?",
+  "L1": "In seventeen seventy-six, Coulomb had a simple idea: | try them all.",
+  "L2": "A flat wedge is big and heavy. | But it rests on a gentle slope.",
+  "L3": "At fifty degrees, it pushes on this wall | with sixty-nine kilonewtons.",
+  "L4": "A steep wedge slides easily. | But there isn't much of it.",
+  "L5": "At seventy degrees: | sixty-nine again.",
+  "L6": "Somewhere in between, | the push must be the greatest.",
+  "L7": "Here it is, at sixty degrees: | seventy-five kilonewtons.",
+  "L8": "That's forty-five degrees, | plus half the friction angle.",
+  "L9": "If the wall can hold this wedge, | it can hold all the others.",
+  "L10": "Engineers still think this way: | find the worst case, and be ready for it."
+ },
+ "gap": 0.46,
+ "gaps": {},
+ "tail": 2.0
+}

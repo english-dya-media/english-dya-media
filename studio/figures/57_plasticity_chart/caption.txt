@@ -1,0 +1,13 @@
+How do you tell a clay from a silt when both look like mud?
+
+You don't need a microscope. Two simple tests with water are enough: how much of it makes the soil flow, and how much is left when a thin thread of it begins to crumble.
+
+Reading the figure:
+• The liquid limit runs along the bottom. The plasticity index, the difference between the two limits, runs up the side.
+• Above the A-line are clays, below it silts and organic soils.
+• The vertical line at 50 % divides low from high plasticity.
+• Soil 1 is a lean clay, soil 2 a fat clay, soil 3 an elastic silt and soil 4 a silt.
+
+Arthur Casagrande introduced this chart in the 1940s, and we still use it every day. The position of a point already tells you a lot: high up on the right, expect swelling, shrinking and slow settlement. Low down on the left, expect a soil that loses its strength quickly when it gets wet.
+
+#SoilMechanics #SoilClassification #GeotechnicalEngineering #Clay

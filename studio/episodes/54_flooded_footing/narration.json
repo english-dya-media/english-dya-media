@@ -1,0 +1,20 @@
+{
+ "title": "Water under a footing",
+ "voice": "af_heart",
+ "lines": {
+  "L0": "The groundwater rises under a building. | Why does the sand lose almost half its strength?",
+  "L1": "When a footing fails, | it has to push up a wedge of soil on both sides.",
+  "L2": "The heavier that soil is, | the harder it is to push up.",
+  "L3": "Moist sand has a weight of about eighteen kilonewtons | per cubic meter.",
+  "L4": "But under water, every grain is lifted a little. | Only ten are left to resist.",
+  "L5": "Take a footing two meters wide, and thirty degrees of friction. | Dry, the sand can carry three hundred sixty kilopascals.",
+  "L6": "Flooded up to the surface, | it carries two hundred five.",
+  "L7": "The building is the same. | The sand is the same. Only the water came up.",
+  "L8": "And it starts early: | when the water is still one footing width below the base.",
+  "L9": "So engineers design | for the highest water level the site will ever see.",
+  "L10": "Dry on the day you build | doesn't mean dry forever."
+ },
+ "gap": 0.46,
+ "gaps": {},
+ "tail": 2.0
+}

@@ -224,7 +224,7 @@ function run(ep) {
   }
   (async () => {
     const args = process.argv.slice(2), story = args.includes('--story'), [cmd, a, b] = args.filter(x => x !== '--story');
-    if (ep.init) ep.init();
+    if (ep.init) ep.init(); if (ep.wait) await ep.wait;
     const cv = createCanvas(W, H), ctx = cv.getContext('2d');
     const times = s => s.split(',').map(Number).map(v => (story ? realAt(v) : v));
     if (b) fs.mkdirSync(path.dirname(path.resolve(b)), { recursive: true });

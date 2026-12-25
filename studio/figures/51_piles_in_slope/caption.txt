@@ -1,0 +1,15 @@
+Can a row of piles hold a moving slope?
+
+Yes, if two things are right: they stand close enough together, and they reach deep enough into ground that doesn't move.
+
+Reading the figure:
+• Above the slip surface, the moving soil pushes against the pile and bends it.
+• Below the slip surface, the stable ground holds the foot of the pile.
+• Seen from above, the soil between two piles leans on both of them, like a stone arch on its pillars. That is why it doesn't flow through the gap.
+• The arch only forms when the piles are close, often 2 to 4 diameters apart.
+
+So a pile in a slope works differently from a pile under a building. Its main job isn't to carry weight, it is to resist bending. That is why these piles are thick, strongly reinforced, and usually placed around the middle of the slide and not at its toe.
+
+If they end above the slip surface, they simply travel along with the slope.
+
+#SlopeStability #Landslides #GeotechnicalEngineering #Piles

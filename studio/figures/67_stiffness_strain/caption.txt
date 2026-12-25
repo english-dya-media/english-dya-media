@@ -1,0 +1,15 @@
+How stiff is soil?
+
+That question has no answer until you say how much you want to bend it. The same clay can behave like rock or like rubber.
+
+Reading the figure:
+• The horizontal axis shows how much the soil is distorted. Every step is ten times bigger than the last.
+• On the left, a passing wave hardly moves the grains. All the stiffness is there.
+• In the middle, some contacts between the grains begin to slip. Good walls, tunnels and footings live in this range.
+• On the right, the grains roll over each other. This is where most ordinary lab tests measure, and where landslides happen.
+
+Here is the trap: take the stiffness from the right side, put it into the design of an excavation, and the calculated movements come out far too large.
+
+So first estimate how much the soil will really be distorted. Then pick the stiffness that belongs to it.
+
+#SoilMechanics #GeotechnicalEngineering #Excavation #SoilStructureInteraction

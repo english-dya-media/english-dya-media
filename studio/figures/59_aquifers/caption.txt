@@ -1,0 +1,15 @@
+You drill and hit water. But which water is it?
+
+Under one hill there can be three different ones, and they behave in completely different ways.
+
+Reading the figure:
+• 1, perched water: a small pond that sits on a lens of clay. It can dry out in summer, and it fools people who stop drilling there.
+• 2, unconfined water: the normal groundwater. Its surface is the water table, and rain reaches it directly.
+• 3, confined water: trapped below a layer of clay and under pressure. The dashed line shows how high it would like to rise.
+• Well A ends in number 2. Well B goes down to number 3, and its water rises above the ground without a pump.
+
+For a building site the third one is the dangerous one. Dig too deep above it, and the clay may no longer be heavy enough to hold the pressure down.
+
+So never write only "groundwater at 3 meters". Write down which layer it came from.
+
+#Groundwater #Hydrogeology #GeotechnicalEngineering #SiteInvestigation

@@ -1,0 +1,15 @@
+Why are there so many kinds of piles?
+
+Because every site has a different problem. One has neighbors who hate noise, one has water above the ground, and one has only a cellar door to get through.
+
+Reading the figure:
+• 1, precast and driven: fast, and every blow tells you something about the ground. But loud.
+• 2, steel: easy to make longer, good for bridges and at sea.
+• 3, bored: quiet, and able to carry very big loads. The hole has to stay open until the concrete is in.
+• 4, augered: quick and almost without shaking. The quality depends on the crew.
+• 5, micropiles: small enough for a cellar, so they are often used to strengthen old buildings.
+• 6, screw piles: nothing comes out of the ground, and you can load them at once.
+
+There is one more question that sorts them all. Does the pile push the soil aside, or does it take it out? Pushing makes loose sand denser. Taking out is kinder to the house next door.
+
+#Piles #DeepFoundations #GeotechnicalEngineering #Construction

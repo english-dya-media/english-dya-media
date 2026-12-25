@@ -1,0 +1,14 @@
+What can a single curve tell you about a soil?
+
+Quite a lot. The grading curve is often the first test result on the table, and it takes only a minute to learn how to read it.
+
+Reading the figure:
+• The horizontal axis is grain size, from clay on the left to gravel on the right. The scale is logarithmic, because a gravel grain can be ten thousand times bigger than a clay grain.
+• The vertical axis shows how much of the soil is finer than that size.
+• A steep curve, like the dune sand, means all the grains are nearly alike.
+• A flat curve, like the mixed sand and gravel, means many sizes. Small grains fill the gaps between the big ones, and the soil packs well.
+• Divide the size at 60 % by the size at 10 %: here 1.5 / 0.15 = 10. That is the coefficient of uniformity.
+
+Three questions are enough to read any curve. Where does it lie? How steep is it? And how much is finer than 0.063 mm?
+
+#SoilMechanics #SoilClassification #GeotechnicalEngineering #Laboratory

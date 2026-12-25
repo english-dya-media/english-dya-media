@@ -1,0 +1,20 @@
+{
+ "title": "Pile set-up",
+ "voice": "af_heart",
+ "lines": {
+  "L0": "Why is this pile stronger today | than on the day it was driven?",
+  "L1": "Driving a pile into clay is brutal. | The soil beside it gets pushed away and churned.",
+  "L2": "The water in it can't escape that fast. | So its pressure jumps up.",
+  "L3": "And water under pressure | pushes the grains apart.",
+  "L4": "On the first day, the clay barely holds the pile: | six hundred kilonewtons.",
+  "L5": "Then, day by day, the water seeps away. | The grains move together again, closer than before.",
+  "L6": "After a week: one thousand. | After a month: fifteen hundred.",
+  "L7": "This is called set-up. | In soft clay, a pile can end up two or three times stronger.",
+  "L8": "That's why load tests wait. | In clay, often two weeks or more.",
+  "L9": "In some dense sands, it goes the other way. | The pile relaxes, and loses a little.",
+  "L10": "So don't judge a pile in clay | on its first day."
+ },
+ "gap": 0.46,
+ "gaps": {},
+ "tail": 2.0
+}

@@ -1,0 +1,20 @@
+{
+ "title": "CBR",
+ "voice": "af_heart",
+ "lines": {
+  "L0": "How strong must the ground | under a road be?",
+  "L1": "To find out, | push a steel piston into it, five centimeters wide.",
+  "L2": "Push it slowly, | two and a half millimeters deep.",
+  "L3": "And measure the force | you need.",
+  "L4": "Crushed rock needs thirteen kilonewtons. | That's the yardstick: one hundred percent.",
+  "L5": "This clay needs only zero point eight. | That's six percent.",
+  "L6": "The number is called C B R, | the California Bearing Ratio.",
+  "L7": "Soft clay has two or three. Dense sand, around twenty. | Crushed rock, eighty and more.",
+  "L8": "The lower the number, | the thicker the road has to be.",
+  "L9": "But test the soil soaking wet. | After weeks of rain, the same clay can lose most of its strength.",
+  "L10": "A road is only as good as the ground below it, | on the wettest day of the year."
+ },
+ "gap": 0.46,
+ "gaps": {},
+ "tail": 2.0
+}

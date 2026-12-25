@@ -1,0 +1,17 @@
+How many ways are there to hold back a bank of soil?
+
+Many, but most of them belong to one of these six families. And each one holds the soil with a different trick.
+
+Reading the figure (heights are a first guide, not a limit):
+• 1, a gravity wall simply weighs enough.
+• 2, gabions do the same, with baskets full of stone. Water runs right through them.
+• 3, a cantilever wall lets the soil stand on its own heel, and uses that weight.
+• 4, reinforced soil needs hardly any wall: strips in the fill do the work.
+• 5, sheet piles hold by going deep, or with an anchor.
+• 6, a pile wall or a slurry wall is stiff, deep, and propped.
+
+What decides? The height, the room behind the wall, and how much the neighbors can take. Numbers 1 to 4 are built from below, so you need space to work. Numbers 5 and 6 go in from above, before anybody starts to dig.
+
+And all six need one more thing that no sketch shows: drainage.
+
+#RetainingWalls #GeotechnicalEngineering #CivilEngineering #Excavation

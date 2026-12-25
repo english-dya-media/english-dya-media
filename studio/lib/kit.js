@@ -30,7 +30,7 @@ const between = (t, a, b, d = 0.35) => eOut(ramp(t, a, a + d)) * (1 - ramp(t, b 
 
 // ---------- an episode ----------
 // heads: { L0: ['line one', 'line two'], ... }: a headline comes in with its line and stays until the next one
-function short({ dir, chip, heads = {}, init, draw, info, size = 68, y = 338, T }) {
+function short({ dir, chip, heads = {}, init, draw, info, size = 68, y = 338, T, brand = false }) {
   const keys = Object.keys(heads), H0 = keys.map((k, i) => {
     const h = Array.isArray(heads[k]) ? { l: heads[k] } : heads[k], tIn = h.at == null ? T.s[k.split('.')[0]] - 0.12 : h.at;
     return Object.assign({}, h, { tIn: i ? tIn : -0.8 });
@@ -41,8 +41,8 @@ function short({ dir, chip, heads = {}, init, draw, info, size = 68, y = 338, T 
   if (process.argv[2] === 'lines') {
     const ts = T.order.map(L => (T.s[L] + 0.88 * (T.e[L] - T.s[L])).toFixed(2)); ts.push((T.dur - 0.4).toFixed(2)); process.argv.splice(2, 2, 'sheet', ts.join(','), process.argv[3] || 'build/lines.png');
   }
-  gw.run({ dir, cuts, init, info, draw: (ctx, t) => {
-    draw(ctx, t);
+  gw.run({ dir, cuts, init, info, wait: LOGO.decode ? LOGO.decode().catch(() => 0) : new Promise(r => setTimeout(r, 80)), draw: (ctx, t) => {
+    NOW.t = t; draw(ctx, t); if (brand) logo(ctx);
     gw.chip(ctx, t, chip);
     H0.forEach((h, i) => headline(ctx, t, h.l, h.tIn, h.tOut, { size: h.size || (i ? size : Math.max(size, 78)), y: h.y || (i ? y : 350), lh: h.lh }));
   } });
@@ -198,4 +198,21 @@ function lens(ctx, x, y, r, a, f, o = {}) {                                     
   if (a < 0.01) return; ctx.save(); ctx.globalAlpha *= a; if (o.to) { ctx.strokeStyle = C.ink; ctx.lineWidth = 5; const d = Math.hypot(o.to[0] - x, o.to[1] - y); ctx.beginPath(); ctx.moveTo(x + (o.to[0] - x) * r / d, y + (o.to[1] - y) * r / d); ctx.lineTo(...o.to); ctx.stroke(); }
   ctx.save(); ctx.beginPath(); ctx.arc(x, y, r, 0, 6.2832); ctx.fillStyle = o.bg || '#FCF9F2'; ctx.fill(); ctx.clip(); f(); ctx.restore(); ctx.strokeStyle = C.ink; ctx.lineWidth = 7; ctx.beginPath(); ctx.arc(x, y, r, 0, 6.2832); ctx.stroke(); ctx.restore();
 }
-module.exports = Object.assign({}, gw, { SURF, HALO, RED, AMBER, GREEN, STEEL, CONC, cues, go, goOut, between, integ, short, tex, poly, mat, box, wet, sky, veil, panel, surface, tag, wtMark, dim, lead, say, badge, press, big, gauge, plot, bar, pack, grain, grains, shape, rr, at, building, house, tree, person, wheel, car, truck, excavator, roller, drop, spring, block, rain, flow, table, lens });
+// ---------- short forms (Shorts 50 on) ----------
+// const { A, on, g, o } = k.fx(T): times are written 'L3' (start of line 3), 'L3.1' (its second phrase), 'e3' (end of line 3), all with an optional '+.4' or '-.2'
+const NOW = { t: 0 };
+function fx(T) {
+  const mem = {}, A = q => { if (typeof q === 'number') return q; if (mem[q] != null) return mem[q]; const m = /^(L|e)(\d+)(?:\.(\d+))?([+-][\d.]+)?$/.exec(q); if (!m) throw new Error('time ' + q); const L = 'L' + m[2]; return (mem[q] = (m[1] === 'e' ? T.e[L] : T.c(L, +(m[3] || 0))) + (+m[4] || 0)); };
+  return { A, on: (a, b = 1e6, d = 0.35) => between(NOW.t, A(a), A(b), d), g: (a, d = 0.7) => go(NOW.t, A(a), d), o: (a, d = 0.5) => goOut(NOW.t, A(a), d), lin: (a, b) => ramp(NOW.t, A(a), A(b)), past: a => NOW.t >= A(a) };
+}
+// sky and layers: strata = [[kind, y of its underside, tint], ...]; o.grass = tufts, o.bare = [[x0, x1], ...]
+function ground(ctx, yg, strata = [['soil', H]], o = {}) { if (o.sky !== false) sky(ctx); let y = yg; strata.forEach(([kind, to, tint], i) => { mat(ctx, kind, box(0, y, W, to - y + 1), { tint, seed: 3 + i }); if (i) { ctx.strokeStyle = 'rgba(60,40,20,0.45)'; ctx.lineWidth = 4; ctx.beginPath(); ctx.moveTo(0, y); ctx.lineTo(W, y); ctx.stroke(); } y = to; }); if (o.line !== false) surface(ctx, [[-10, yg], [W + 10, yg]], { seed: o.seed || 5, bare: o.bare, grass: o.grass }); }
+const al = (ctx, a, f) => { if (a < 0.01) return; ctx.save(); ctx.globalAlpha *= clamp(a); f(); ctx.restore(); };                                // draw with an opacity
+const stroke = (ctx, pts, col = C.ink, w = 6, o = {}) => { if (o.a != null && o.a < 0.01) return; ctx.save(); ctx.globalAlpha *= o.a == null ? 1 : o.a; ctx.strokeStyle = col; ctx.lineWidth = w; ctx.lineJoin = 'round'; ctx.lineCap = o.cap || 'round'; if (o.dash) ctx.setLineDash(o.dash); if (o.halo) { ctx.save(); ctx.strokeStyle = HALO; ctx.lineWidth = w + 7; poly(ctx, pts, !!o.close); ctx.stroke(); ctx.restore(); } poly(ctx, pts, !!o.close); ctx.stroke(); ctx.restore(); };
+const disc = (ctx, x, y, r, col, a = 1, lw = 0) => { if (a < 0.01) return; ctx.save(); ctx.globalAlpha *= a; ctx.fillStyle = col; ctx.beginPath(); ctx.arc(x, y, r, 0, 6.2832); ctx.fill(); if (lw) { ctx.strokeStyle = C.ink; ctx.lineWidth = lw; ctx.stroke(); } ctx.restore(); };
+const ring = (ctx, x, y, r, col, a = 1, w = 8) => { if (a < 0.01) return; ctx.save(); ctx.globalAlpha *= a; ctx.strokeStyle = col; ctx.lineWidth = w; ctx.beginPath(); ctx.arc(x, y, r + 3 * Math.sin(S.amb * 5), 0, 6.2832); ctx.stroke(); ctx.restore(); };
+const curve = (f, x0, x1, n = 40) => Array.from({ length: n + 1 }, (_, i) => { const x = lerp(x0, x1, i / n); return [x, f(x)]; });          // points of y = f(x)
+const jar = (ctx, x, y, w, h, a = 1) => al(ctx, a, () => { ctx.strokeStyle = STEEL; ctx.lineWidth = 9; ctx.lineJoin = 'round'; ctx.lineCap = 'round'; poly(ctx, [[x, y], [x, y + h - 26], [x + 26, y + h], [x + w - 26, y + h], [x + w, y + h - 26], [x + w, y]], false); ctx.stroke(); ctx.strokeStyle = 'rgba(255,255,255,0.7)'; ctx.lineWidth = 6; ctx.beginPath(); ctx.moveTo(x + 22, y + 30); ctx.lineTo(x + 22, y + h - 60); ctx.stroke(); });   // glass jar, open at the top
+const LOGO = new (require('@napi-rs/canvas').Image)(); LOGO.src = fs.readFileSync(path.join(__dirname, 'logo84.png'));
+const logo = ctx => { if (LOGO.width) ctx.drawImage(LOGO, 80, 72); };
+module.exports = Object.assign({}, gw, { NOW, fx, ground, al, stroke, disc, ring, curve, jar, logo, SURF, HALO, RED, AMBER, GREEN, STEEL, CONC, cues, go, goOut, between, integ, short, tex, poly, mat, box, wet, sky, veil, panel, surface, tag, wtMark, dim, lead, say, badge, press, big, gauge, plot, bar, pack, grain, grains, shape, rr, at, building, house, tree, person, wheel, car, truck, excavator, roller, drop, spring, block, rain, flow, table, lens });

@@ -1,0 +1,20 @@
+{
+ "title": "Relative density",
+ "voice": "af_heart",
+ "lines": {
+  "L0": "Is this sand loose, | or dense?",
+  "L1": "From above, you can't tell. | But the gaps between the grains know.",
+  "L2": "Pour the sand in as loosely as you can. | Here, the void ratio is zero point eight five.",
+  "L3": "Then shake it, | until nothing moves anymore: zero point five.",
+  "L4": "The real ground lies somewhere in between. | This one: zero point six four.",
+  "L5": "So how far did it come, | from loose toward dense?",
+  "L6": "Zero point two one, | out of zero point three five. That's sixty percent.",
+  "L7": "This number is called the relative density. | Sixty percent is medium dense.",
+  "L8": "Below thirty-five percent, sand is loose. | It settles, and in an earthquake it can turn liquid.",
+  "L9": "Above sixty-five, it's dense: | strong, and hard to squeeze.",
+  "L10": "So don't only ask what sand it is. | Ask how tightly it's packed."
+ },
+ "gap": 0.46,
+ "gaps": {},
+ "tail": 2.0
+}

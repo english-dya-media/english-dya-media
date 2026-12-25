@@ -1,0 +1,20 @@
+{
+ "title": "The silo effect",
+ "voice": "af_heart",
+ "lines": {
+  "L0": "This silo holds twenty meters of grain. | Why doesn't the bottom feel all of it?",
+  "L1": "If it were full of water, | the pressure would grow with every meter.",
+  "L2": "Grain weighs eight kilonewtons per cubic meter. | So twenty meters should mean one hundred sixty kilopascals.",
+  "L3": "But the floor feels only forty-eight. | Where is the rest?",
+  "L4": "The grain leans against the walls. | And where it leans, it rubs.",
+  "L5": "So with every meter, | the walls take over part of the weight.",
+  "L6": "After a few diameters, the pressure stops growing. | Here, it never gets past fifty.",
+  "L7": "A German engineer, Janssen, found this | in eighteen ninety-five.",
+  "L8": "That's good for the floor, | but hard on the walls. They get squeezed by the load.",
+  "L9": "The same thing happens in soil: | in a narrow trench, or in a filled mine shaft.",
+  "L10": "Pour grains between two walls, | and the walls will carry part of them."
+ },
+ "gap": 0.46,
+ "gaps": {},
+ "tail": 2.0
+}

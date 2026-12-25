@@ -1,0 +1,20 @@
+{
+ "title": "Too small to sieve",
+ "voice": "af_heart",
+ "lines": {
+  "L0": "This grain slips through every sieve. | So how do you measure it?",
+  "L1": "The finest sieves stop at about six hundredths of a millimeter. | A clay grain is thirty times smaller.",
+  "L2": "The trick is simple: stir the soil into water, | and watch it sink.",
+  "L3": "Big grains fall fast. | Small ones take their time.",
+  "L4": "George Stokes found the rule, in eighteen fifty-one: | half the size, a quarter of the speed.",
+  "L5": "A silt grain, two hundredths of a millimeter, | sinks ten centimeters in about five minutes.",
+  "L6": "A clay grain, ten times smaller, | needs almost eight hours.",
+  "L7": "So the water gets clear from the top down, | very slowly.",
+  "L8": "A glass float shows how much soil is still in the water. | The clock shows how small those grains must be.",
+  "L9": "Put the two together, | and you know the size of what you can't see.",
+  "L10": "Where the sieve gives up, | water and time do the work."
+ },
+ "gap": 0.46,
+ "gaps": {},
+ "tail": 2.0
+}

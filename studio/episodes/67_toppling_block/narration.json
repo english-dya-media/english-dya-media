@@ -1,0 +1,20 @@
+{
+ "title": "Slide or topple?",
+ "voice": "af_heart",
+ "lines": {
+  "L0": "Keep tilting this slope. | Will the block slide, or fall over?",
+  "L1": "That depends on two things: | how rough the contact is, and how slim the block is.",
+  "L2": "Its weight pulls straight down | from the middle.",
+  "L3": "As long as that line passes through the base, | the block can't tip.",
+  "L4": "This wide block slides first. | At thirty-five degrees, friction gives up.",
+  "L5": "Now a slim one: | one meter wide, two meters high.",
+  "L6": "At twenty-seven degrees, the line leaves the base. | It never slipped, and still it falls.",
+  "L7": "So here's the rule: if width divided by height | is less than the tangent of the slope, it topples.",
+  "L8": "In rock, steep cracks cut out tall, slim columns. | They lean on each other, like books on a shelf.",
+  "L9": "Take away the one at the bottom, | and the whole row can follow.",
+  "L10": "So before you cut a slope, | look at how far apart the cracks are."
+ },
+ "gap": 0.46,
+ "gaps": {},
+ "tail": 2.0
+}

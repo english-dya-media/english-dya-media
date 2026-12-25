@@ -1,0 +1,15 @@
+A slope is moving. What do you do first?
+
+Often the answer isn't a wall and isn't steel. It is getting the water out.
+
+Reading the figure (the dashed line is the water table before, the solid line after):
+• 1, a ditch above the slope keeps rain and springs from running in. It's cheap and always the first step, as long as somebody cleans it.
+• 2, a trench filled with gravel runs down the slope. It reaches a few meters deep and also stiffens the soil.
+• 3, a long bored pipe, drilled slightly uphill, reaches tens of meters in and needs no pump.
+• 4, a well is for deep slides. A pump lifts the water, or the wells drain into a tunnel below.
+
+Less water in the slope means less pressure between the grains, more friction, and a higher factor of safety. For many landslides it's the best result you can get for your money.
+
+But every drain ages. Whoever plans it should also plan who will look after it in twenty years.
+
+#SlopeStability #Landslides #Drainage #GeotechnicalEngineering

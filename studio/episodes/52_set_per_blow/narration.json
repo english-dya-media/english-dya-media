@@ -1,0 +1,20 @@
+{
+ "title": "Set per blow",
+ "voice": "af_heart",
+ "lines": {
+  "L0": "How do you know | when a pile is deep enough?",
+  "L1": "Watch the hammer. | Or rather, watch how far each blow moves the pile.",
+  "L2": "A four-tonne ram falls one meter. | That's about forty kilojoules.",
+  "L3": "Heat, noise, and bounce eat part of it. | Say, half of it reaches the soil.",
+  "L4": "Energy is resistance times distance. | So if the pile moves two centimeters,",
+  "L5": "the soil pushes back with one thousand kilonewtons. | The weight of one hundred tonnes.",
+  "L6": "Now the blows get harder. | One centimeter: two thousand kilonewtons.",
+  "L7": "So the crew counts the blows, | and stops when the steps get small enough.",
+  "L8": "But it's only an estimate. | In clay, the same pile can be much stronger a week later.",
+  "L9": "So on big jobs, sensors measure every blow, | and some piles get a real load test.",
+  "L10": "Every blow is a small test. | The last ones count the most."
+ },
+ "gap": 0.46,
+ "gaps": {},
+ "tail": 2.0
+}

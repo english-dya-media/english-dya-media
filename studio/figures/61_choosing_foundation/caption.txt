@@ -1,0 +1,15 @@
+Footings, a raft, or piles? How do you choose a foundation?
+
+The building matters, of course. But the first question goes to the ground: how deep down is the good soil?
+
+Reading the figure:
+• 1, footings: good soil lies near the surface. Every column gets its own block of concrete. The cheapest and simplest answer.
+• 2, a raft: the soil is weak or uneven, but not terrible. One slab under everything spreads the load and bridges soft spots.
+• 3, improved ground: a few meters of weak soil are made better first, with stone columns, mixing, or drains and a preload.
+• 4, piles: the good soil lies far down. The load is carried past the weak layers, by friction on the sides and by the tip.
+
+And then come the questions that decide between two good answers. How much will it settle? Where is the groundwater? What stands next door, and can it take the noise and the movement?
+
+The best foundation isn't the strongest one. It's the simplest one that works.
+
+#Foundations #GeotechnicalEngineering #CivilEngineering #SoilMechanics

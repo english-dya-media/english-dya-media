@@ -1,0 +1,14 @@
+How can the same clay have two different strengths?
+
+Because we can ask two different questions about it. How strong is it right now, with the water still trapped inside? And how strong is it later, when the water has had time to leave?
+
+Reading the figure:
+• Three samples of the same clay are squeezed at 100, 200 and 300 kPa, without letting water out.
+• In total stress, all three break at the same strength: 45 kPa. The extra pressure went into the water, not into the grains.
+• Subtract the pore pressure, and the three circles become one. That is the view of the grains: friction, here about 28°.
+
+The upper chart is for fast loading of clay, such as a new embankment or a fresh cut. The lower one is for the long term, for sand, and for old slopes.
+
+Mixing the two is one of the classic mistakes in slope stability. Before you put a number into a calculation, ask which question it answers.
+
+#SoilMechanics #EffectiveStress #GeotechnicalEngineering #ShearStrength

@@ -1,0 +1,20 @@
+{
+ "title": "Compression index",
+ "voice": "af_heart",
+ "lines": {
+  "L0": "How much will this clay settle? | Ask a small piece of it.",
+  "L1": "Squeeze it step by step, | and measure how it gets thinner.",
+  "L2": "On a normal scale, the result is a curve. | On a logarithmic scale, it becomes a straight line.",
+  "L3": "The slope of that line is the compression index. | Here, it's zero point three.",
+  "L4": "Now the real ground: | four meters of clay, carrying fifty kilopascals.",
+  "L5": "A new building adds fifty more. | The load doubles.",
+  "L6": "The clay gets eighteen centimeters thinner.",
+  "L7": "Add another fifty. | This time, it's only eleven.",
+  "L8": "And the next fifty: | seven and a half.",
+  "L9": "Every step squeezes out less, | because the clay gets denser each time.",
+  "L10": "So for soft clay, don't ask how much load you add. | Ask how many times you multiply it."
+ },
+ "gap": 0.46,
+ "gaps": {},
+ "tail": 2.0
+}

@@ -1,0 +1,20 @@
+{
+ "title": "Shear wave velocity",
+ "voice": "af_heart",
+ "lines": {
+  "L0": "How stiff is the ground? | Ask a wave.",
+  "L1": "Hit a plate with a hammer. | A shear wave runs down through the soil.",
+  "L2": "Sensors in a borehole | catch it on its way.",
+  "L3": "Ten meters in one tenth of a second. | That's one hundred meters per second: soft clay.",
+  "L4": "Dense sand carries it three times as fast. | Rock, ten times and more.",
+  "L5": "The stiffer the ground, | the faster the wave.",
+  "L6": "And there's a simple rule. | Stiffness is density times speed, squared.",
+  "L7": "Soft clay: eighteen megapascals. | Dense sand: one hundred eighty.",
+  "L8": "So three times the speed | means about ten times the stiffness.",
+  "L9": "And nobody had to dig anything up. | The soil stays exactly as it was.",
+  "L10": "That's why earthquake engineers | often ask for the wave speed first."
+ },
+ "gap": 0.46,
+ "gaps": {},
+ "tail": 2.0
+}

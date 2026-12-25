@@ -1,0 +1,15 @@
+Is the pressure under a foundation the same everywhere?
+
+In most calculations we draw it as an even block. The real picture depends on two things: how stiff the footing is, and what it stands on.
+
+Reading the figure:
+• Left, a flexible footing, like the floor of a big tank. The pressure is even, but the settlement isn't. On clay it sinks like a bowl, on sand the edges go down more.
+• Right, a rigid block. It has to settle evenly, so the pressure rearranges itself.
+• Rigid on clay: the highest pressure sits at the edges.
+• Rigid on sand: the highest pressure sits in the middle, because at the edge there is no weight beside the sand to hold it in place.
+
+Why does it matter? The shape of the pressure decides how the footing bends, and that decides how much steel it needs and where.
+
+For small footings the even block is a good simplification. For thick rafts it's worth asking how even it really is.
+
+#Foundations #SoilMechanics #StructuralEngineering #GeotechnicalEngineering

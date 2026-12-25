@@ -1,0 +1,20 @@
+{
+ "title": "Angle of repose",
+ "voice": "af_heart",
+ "lines": {
+  "L0": "Why does every pile of dry sand | have the same slope?",
+  "L1": "Pour a little, or pour a lot. | The pile gets bigger, but never steeper.",
+  "L2": "Every grain on the surface has two things to deal with. | Gravity pulls it down the slope. Friction holds it.",
+  "L3": "At about thirty-three degrees, | the two are equal.",
+  "L4": "One more grain, | and a thin layer slides, until the slope is back.",
+  "L5": "This is called the angle of repose. | For loose, dry sand, it's close to the friction angle.",
+  "L6": "So if the pile is three meters high, | its base reaches four point six meters out.",
+  "L7": "That's sixty-seven cubic meters of sand, | from one height and one angle.",
+  "L8": "Round grains make a flatter pile. | Sharp grains make a steeper one.",
+  "L9": "And a little water changes everything. | Damp sand can even stand straight up.",
+  "L10": "A pile of sand isn't lazy. | It's exactly as steep as friction allows."
+ },
+ "gap": 0.46,
+ "gaps": {},
+ "tail": 2.0
+}

@@ -1,0 +1,16 @@
+How much of the ground really arrives at the lab?
+
+We cut a sample out of the soil, drive it across the country, and then test it as if nothing had happened. For clay, that trip matters more than most people think.
+
+Reading the figure:
+• 1, in the ground the clay is squeezed from all sides.
+• 2, the tube drags its edges along while it is pushed in.
+• 3, on the road it shakes and dries out.
+• 4, in the lab the squeeze is gone, and the sample swells a little.
+• The chart shows the result: the same clay, once taken carefully and once disturbed. The disturbed one is softer and weaker.
+
+How do you protect a sample? Use a thin, sharp tube and push it in instead of hammering. Seal both ends with wax, right on site. Keep it upright, cool, and out of the sun. And test it soon.
+
+Clean sand usually falls apart on the way. That's why its strength is mostly measured in the ground, with SPT or CPT.
+
+#SoilMechanics #SiteInvestigation #GeotechnicalEngineering #Laboratory

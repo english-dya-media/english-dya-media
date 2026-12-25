@@ -1,0 +1,20 @@
+{
+ "title": "Artesian water",
+ "voice": "af_heart",
+ "lines": {
+  "L0": "Nobody is pumping. | So why does this water rise by itself?",
+  "L1": "Rain falls on the hills, | and seeps into a layer of sand.",
+  "L2": "That layer dives under the valley, | between two layers of clay.",
+  "L3": "The clay is almost tight. | So the water is trapped, and under pressure.",
+  "L4": "The pressure comes from the hills, | where the water stands much higher.",
+  "L5": "Now drill through the clay. | The water shoots up, trying to reach that height.",
+  "L6": "Here, it could rise six meters above the ground. | That's fifty-nine kilopascals at the surface.",
+  "L7": "If it flows out on its own, | it's called an artesian well. The name comes from Artois, in France.",
+  "L8": "Nice for a village. | Dangerous for a deep excavation.",
+  "L9": "Dig too deep, | and the same pressure lifts the bottom.",
+  "L10": "So before you dig, | ask what the water below is pushing against."
+ },
+ "gap": 0.46,
+ "gaps": {},
+ "tail": 2.0
+}

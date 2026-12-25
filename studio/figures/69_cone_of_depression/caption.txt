@@ -1,0 +1,13 @@
+What happens to the groundwater next door when you pump a well?
+
+It goes down there too. A pump never lowers the water only at one point, it bends the whole water table.
+
+Reading the figure:
+• The dashed line is the water table before pumping, the solid line while the pump is running.
+• The shape is a funnel: steep at the well, and flat far away. Close to the well, all the water has to squeeze through a small area, and that takes more push.
+• 1 and 2 are thin pipes that measure the level. From their readings you get the permeability of a whole site, not just of one sample.
+• The house on the right feels it as well. If there is soft clay below, it settles when the water leaves.
+
+In sand, the funnel can reach hundreds of meters. That's why it pays to look over the fence before you start pumping: whose well, and whose house, stands inside it?
+
+#Groundwater #Dewatering #Hydrogeology #GeotechnicalEngineering

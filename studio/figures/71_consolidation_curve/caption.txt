@@ -1,0 +1,16 @@
+Can a piece of clay remember the ice age?
+
+In a way, yes. Clay keeps a record of the heaviest load it has ever carried, and one test in the lab can read it.
+
+Reading the figure:
+• The sample is squeezed step by step. The curve shows how much the pores shrink.
+• 1, the first part is flat. The clay has carried this load before, so it hardly gives way.
+• The bend is the memory: 200 kPa in this example.
+• 2, beyond the bend everything is new. Each doubling of the load squeezes out a lot of water.
+• 3, take the load away, and the clay swells back only a little.
+
+The memory may come from a glacier, from soil that has eroded since then, or from a time when the groundwater was lower.
+
+For a designer this bend is worth a lot. If the ground carries 80 kPa today and remembers 200, a new building can add 120 before the big settlement begins.
+
+#SoilMechanics #Consolidation #Clay #GeotechnicalEngineering

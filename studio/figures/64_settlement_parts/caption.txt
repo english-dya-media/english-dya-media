@@ -1,0 +1,15 @@
+Why is a building still sinking years after it was finished?
+
+Because settlement comes in three parts, and each one runs on its own clock.
+
+Reading the figure:
+• 1, right away: the soil only changes its shape. Here, 10 mm.
+• 2, months to years: the load squeezes water out of the clay, and the grains move closer together. In this example, that's another 60 mm. It is called consolidation.
+• 3, decades: the water is long gone, but the grains keep creeping. Every step ten times longer adds about the same small amount.
+• Look at the time axis: each step is ten times longer than the one before.
+
+Which part matters depends on the soil. In sand, almost everything happens while you build. In clay, the second part is the big one, and it can go on for years after the opening. In peat, the third part never really stops.
+
+So don't only ask how much it will settle. Ask when.
+
+#SoilMechanics #Settlement #Foundations #GeotechnicalEngineering

@@ -1,0 +1,15 @@
+Why does a water truck drive ahead of the roller?
+
+Because soil only gets really dense with the right amount of water in it. Too little is bad, and so is too much.
+
+Reading the figure:
+• The orange curve comes from a simple lab test. The same soil is packed with the same effort, each time with a bit more water.
+• The peak is the best the soil can do: here 1.80 t/m³ at 14 % water.
+• On the left, the lumps are too dry and don't slide into the gaps.
+• On the right, water fills the gaps, and water can't be squashed.
+• The green band shows where 95 % of the best is possible. On site, that's the range to stay in.
+• The gray curve belongs to a heavier roller: denser soil, with less water.
+
+One detail is often forgotten. If the machine on site is much heavier than the test in the lab, the best water content changes too. The test and the roller have to match.
+
+#Compaction #Earthworks #RoadConstruction #GeotechnicalEngineering

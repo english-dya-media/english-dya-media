@@ -1,0 +1,15 @@
+How does a slope of solid rock fail?
+
+Rarely through the rock itself. In most cases it comes apart along cracks that were there long before the road was built.
+
+Reading the figure:
+• 1, plane failure: one set of cracks dips out of the slope, and a slab slides on it.
+• 2, wedge failure: two sets of cracks cross each other, and the block between them slides along the line where they meet.
+• 3, toppling: steep cracks cut out tall, slim columns, and these fall forward.
+• 4, circular failure: the rock is so broken, or so soft, that it behaves like soil.
+
+That's why the first tools on a rock slope are a compass and a tape. Which way do the cracks dip? How steep are they? How far apart are they?
+
+Turn the road by a few degrees, and number 1 may not be possible at all. Sometimes the cheapest way to make a slope safe is a different line on the map.
+
+#RockMechanics #SlopeStability #EngineeringGeology #GeotechnicalEngineering

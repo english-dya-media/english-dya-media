@@ -1,0 +1,20 @@
+{
+ "title": "Water content",
+ "voice": "af_heart",
+ "lines": {
+  "L0": "This soil has a water content | of five hundred percent. How?",
+  "L1": "Isn't everything above one hundred | impossible?",
+  "L2": "Not here. We compare the water with the dry soil, | not with the whole.",
+  "L3": "So take six hundred grams of wet peat, | and dry it in an oven.",
+  "L4": "One hundred grams are left. | Five hundred were water.",
+  "L5": "Five hundred divided by one hundred: | five hundred percent.",
+  "L6": "Do the same with wet sand. | One hundred twenty grams become one hundred. Twenty percent.",
+  "L7": "Peat is made of old plants, | and holds water like a sponge.",
+  "L8": "Put a load on it, and the water leaves. | The ground can sink by meters.",
+  "L9": "So one simple number | can already be a warning.",
+  "L10": "Not all ground is solid ground. | Some of it is mostly water."
+ },
+ "gap": 0.46,
+ "gaps": {},
+ "tail": 2.0
+}

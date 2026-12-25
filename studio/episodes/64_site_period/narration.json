@@ -1,0 +1,20 @@
+{
+ "title": "The rhythm of the ground",
+ "voice": "af_heart",
+ "lines": {
+  "L0": "Same street, same earthquake. | Why does only one building get hit so hard?",
+  "L1": "Soft soil over rock is like a bowl of jelly. | It swings in its own rhythm.",
+  "L2": "The rule is simple: four times the thickness, | divided by the speed of the waves.",
+  "L3": "Here: twenty meters of soil, two hundred meters per second. | That makes zero point four seconds.",
+  "L4": "Buildings have a rhythm too: | roughly a tenth of a second per floor.",
+  "L5": "Two floors, zero point two. | Four floors, zero point four. Ten floors, a full second.",
+  "L6": "When the earthquake comes, | the ground picks out its favorite beat.",
+  "L7": "And it's the same as that of the building in the middle. | So every push comes at just the right moment.",
+  "L8": "Like a child on a swing, | it goes further and further.",
+  "L9": "That is resonance. | In nineteen eighty-five, it hit Mexico City.",
+  "L10": "So don't ask only how strong the earthquake is. | Ask what you are standing on."
+ },
+ "gap": 0.46,
+ "gaps": {},
+ "tail": 2.0
+}
