@@ -94,8 +94,13 @@ falls → factor of safety drops below 1.
 
 ### F10 · Rainfall intensity–duration threshold
 Log–log plot of mean intensity against duration with the line I = α·D^(−β). Caine (1980): I = 14.82·D^(−0.39), I in
-mm/h and D in hours, from 73 events worldwide (verified 18 Dec 2026). Below the line slides are unlikely. Thresholds
-are regional, and the wetness of the ground before the storm matters.
+mm/h and D in hours, from 73 events worldwide, for shallow landslides and debris flows and for rain lasting 10 minutes
+to 10 days. Below the line slides are unlikely; above it they are possible, not certain (many false alarms). Thresholds
+do not transfer between regions, and the line cannot see how wet the ground was before the rain. Caine's line is the
+classic, not the current lower limit: the 2008 update (2,626 rainfall events) drew the global line 6 to 9 times lower,
+so say so wherever his line is shown (Caine 1980, Geografiska Annaler A 62, 23–27; Guzzetti et al. 2007, 2008; Brunetti
+et al. 2010; Vennari et al. 2014; Bogaard & Greco 2018; Guzzetti et al. 2020; USGS: verified 25 Dec 2026). Dots on such
+a chart are invented: say "illustrative, not data" on the figure and in the caption. Made on 25 Dec 2026.
 
 ### F17 · Climate change and slopes
 Warmer air holds more water, so rain comes in heavier bursts → more shallow slides and debris flows. Thawing

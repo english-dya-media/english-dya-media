@@ -1,0 +1,14 @@
+How much rain does it take to trigger a landslide?
+
+It depends on how long the rain lasts. The figure plots rain events by their duration and their mean intensity, both on log scales (the points are illustrative, not measured data). The line drawn under the events that triggered landslides is the rainfall threshold.
+
+Reading the figure:
+
+• Below the line, landslides are unlikely. Above it they are possible, not certain: some events above the line cause none.
+• The line shown is the one Nel Caine published in 1980 for shallow landslides and debris flows, from 73 events worldwide: I = 14.82·D^(−0.39), with I in mm/h and D in hours, for rain lasting 10 minutes to 10 days.
+• Longer rain needs less intensity: about 15 mm/h for one hour, but 4.3 mm/h for a whole day, which adds up to 103 mm.
+• The line is empirical. It cannot see the slope itself or how wet the ground already was, and it does not transfer well from one region to another: every region needs its own. A 2008 update with 2,626 rainfall events drew the global line well below Caine's.
+
+Many landslide warning systems work this way: measured and forecast rainfall is compared with a threshold.
+
+#Landslides #RainfallThreshold #EarlyWarning #GeotechnicalEngineering
