@@ -1,0 +1,20 @@
+{
+ "title": "Cutting the toe",
+ "voice": "af_heart",
+ "lines": {
+  "L0": "Why does digging at the foot of a slope | start a landslide?",
+  "L1": "Many slopes fail by turning, | along a curved surface.",
+  "L2": "The upper part drives the turn. | The toe holds it back.",
+  "L3": "So the toe acts like a brake.",
+  "L4": "Say the driving moment is ten, | and the resisting moment is thirteen.",
+  "L5": "Divide them: | the factor of safety is one point three.",
+  "L6": "Now cut the toe away, for a road. | The resistance drops to nine and a half.",
+  "L7": "The factor of safety is below one, | and the slope moves.",
+  "L8": "First a crack at the top. | Then everything comes down.",
+  "L9": "A river can do the same, | grain by grain.",
+  "L10": "Before you dig at the bottom, | support it."
+ },
+ "gap": 0.54,
+ "gaps": {},
+ "tail": 2.0
+}

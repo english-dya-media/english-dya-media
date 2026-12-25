@@ -16,5 +16,17 @@
  {"n": 15, "slug": "15_compaction", "title": "Compaction", "status": "scheduled", "post_id": 485325299, "date": "2026-12-31T09:00", "seconds": 44.0},
  {"n": 16, "slug": "16_atterberg", "title": "Atterberg limits", "status": "scheduled", "post_id": 485325519, "date": "2027-01-01T09:00", "seconds": 40.5},
  {"n": 17, "slug": "17_mohr_circle", "title": "Mohr's circle", "status": "scheduled", "post_id": 485325528, "date": "2027-01-02T09:00", "seconds": 40.6},
- {"n": 18, "slug": "18_drained_undrained", "title": "Drained and undrained", "status": "scheduled", "post_id": 485325539, "date": "2027-01-03T09:00", "seconds": 42.6}
+ {"n": 18, "slug": "18_drained_undrained", "title": "Drained and undrained", "status": "scheduled", "post_id": 485325539, "date": "2027-01-03T09:00", "seconds": 42.6},
+ {"n": 19, "slug": "19_overconsolidation", "title": "Overconsolidation", "status": "scheduled", "post_id": 485338173, "date": "2027-01-04T09:00", "seconds": 41.0},
+ {"n": 20, "slug": "20_stress_below_footing", "title": "Stress below a footing", "status": "scheduled", "post_id": 485338201, "date": "2027-01-05T09:00", "seconds": 40.1},
+ {"n": 21, "slug": "21_dewatering", "title": "Dewatering", "status": "scheduled", "post_id": 485338251, "date": "2027-01-06T09:00", "seconds": 46.4},
+ {"n": 22, "slug": "22_pile_capacity", "title": "Pile capacity", "status": "scheduled", "post_id": 485338279, "date": "2027-01-07T09:00", "seconds": 47.2},
+ {"n": 23, "slug": "23_negative_friction", "title": "Negative skin friction", "status": "scheduled", "post_id": 485338299, "date": "2027-01-08T09:00", "seconds": 43.7},
+ {"n": 24, "slug": "24_wall_checks", "title": "Retaining wall checks", "status": "scheduled", "post_id": 485338330, "date": "2027-01-09T09:00", "seconds": 41.3},
+ {"n": 25, "slug": "25_cutting_the_toe", "title": "Cutting the toe", "status": "scheduled", "post_id": 485338345, "date": "2027-01-10T09:00", "seconds": 40.3},
+ {"n": 26, "slug": "26_drains_preloading", "title": "Drains and preloading", "status": "scheduled", "post_id": 485338365, "date": "2027-01-11T09:00", "seconds": 41.3},
+ {"n": 27, "slug": "27_piezometer", "title": "Piezometer", "status": "scheduled", "post_id": 485338386, "date": "2027-01-12T09:00", "seconds": 45.0},
+ {"n": 28, "slug": "28_inverse_velocity", "title": "Inverse velocity", "status": "scheduled", "post_id": 485338410, "date": "2027-01-13T09:00", "seconds": 40.3},
+ {"n": 29, "slug": "29_swelling_clay", "title": "Swelling clay", "status": "scheduled", "post_id": 485338440, "date": "2027-01-14T09:00", "seconds": 40.0},
+ {"n": 30, "slug": "30_leaning_towers", "title": "Leaning towers", "status": "scheduled", "post_id": 485338462, "date": "2027-01-15T09:00", "seconds": 40.4}
 ]

@@ -1,0 +1,19 @@
+{
+ "title": "Stress below a footing",
+ "voice": "af_heart",
+ "lines": {
+  "L0": "How deep does the weight of a building reach?",
+  "L1": "Under a footing, the load spreads out, | like light from a lamp.",
+  "L2": "The deeper you go, | the wider it spreads, and the weaker it gets.",
+  "L3": "A simple rule: two meters down, | it is one meter wider on each side.",
+  "L4": "Take a square footing, two meters wide, | carrying four hundred kilonewtons.",
+  "L5": "Right below it, | one hundred kilopascals.",
+  "L6": "Two meters down, | twenty-five.",
+  "L7": "Four meters down, | eleven.",
+  "L8": "Deeper than twice its width, | the ground hardly feels it.",
+  "L9": "But a building twenty meters wide | reaches forty meters down.",
+  "L10": "That's why boreholes go | to about twice the width of the foundation."
+ },
+ "gap": 0.58, "gaps": {},
+ "tail": 1.9
+}

@@ -1,0 +1,20 @@
+{
+ "title": "Dewatering",
+ "voice": "af_heart",
+ "lines": {
+  "L0": "Why can pumping groundwater | crack the house next door?",
+  "L1": "To dig below the water table, | you pump the water down first.",
+  "L2": "The water table bends, | far beyond the edge of the pit.",
+  "L3": "But that water was helping to carry the soil. | Take it away, and the grains carry more.",
+  "L4": "That's effective stress. | It goes up, and the ground squeezes together.",
+  "L5": "Say the water table falls by three meters.",
+  "L6": "Pore pressure below drops by twenty-nine kilopascals. | The soil above gets lighter, by six.",
+  "L7": "So the grains take on | twenty-three more.",
+  "L8": "That's like adding | more than a meter of new soil on top.",
+  "L9": "In soft clay, that means settlement. | And when it's uneven, walls crack.",
+  "L10": "So engineers pump less, wall off the pit, | or put some of the water back."
+ },
+ "gap": 0.46,
+ "gaps": {},
+ "tail": 2.0
+}

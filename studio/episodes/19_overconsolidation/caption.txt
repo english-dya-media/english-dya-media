@@ -1,0 +1,12 @@
+Two identical buildings on the same kind of clay. Why does one settle six times more?
+
+Clay remembers the largest load it has ever carried, perhaps from a glacier or from soil that has since washed away. Up to that old load it is stiff, because it has been squeezed before. Beyond it, it squeezes like new. On a graph the bend between the two lines is the memory: the preconsolidation pressure.
+
+The example in the video: 4 m of clay, e₀ = 0.9, stress raised from 100 to 200 kPa.
+• Never carried more than 100 kPa (Cc = 0.30): 190 mm of settlement
+• Remembers 200 kPa (Cr = 0.05): 32 mm
+• Both from s = C · H/(1 + e₀) · log(200/100)
+
+An oedometer test on a good sample finds the bend. It is one of the most useful numbers a clay can give you before you build on it.
+
+#Consolidation #Clay #SoilMechanics #GeotechnicalEngineering

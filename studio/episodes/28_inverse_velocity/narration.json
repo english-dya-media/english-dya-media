@@ -1,0 +1,20 @@
+{
+ "title": "Inverse velocity",
+ "voice": "af_heart",
+ "lines": {
+  "L0": "Can we predict the day | a slope will fail?",
+  "L1": "Before many slopes fail, | they speed up.",
+  "L2": "But the curve only bends upward. | Where does it end?",
+  "L3": "So turn it upside down. | Plot one divided by the velocity.",
+  "L4": "Now the points fall, | close to a straight line.",
+  "L5": "When the line reaches zero, | the slope fails.",
+  "L6": "Here, the slope moves one millimeter a day. | By day ten, two. By day fifteen, four.",
+  "L7": "One over velocity goes from one, to a half, | to a quarter.",
+  "L8": "The line hits zero | on day twenty.",
+  "L9": "It's a forecast, not a promise. | One heavy rain can change everything.",
+  "L10": "But it can buy enough time | to close the road."
+ },
+ "gap": 0.54,
+ "gaps": {},
+ "tail": 2.0
+}

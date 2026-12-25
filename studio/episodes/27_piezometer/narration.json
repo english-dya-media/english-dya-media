@@ -1,0 +1,20 @@
+{
+ "title": "Piezometer",
+ "voice": "af_heart",
+ "lines": {
+  "L0": "How do we measure water pressure | inside the ground?",
+  "L1": "Put a pipe in the ground, | with a filter at its tip.",
+  "L2": "Water flows in, and rises, | until it balances the pressure outside.",
+  "L3": "So the height of the water | gives you the pressure.",
+  "L4": "Here, it stands four point two meters above the tip. | That's forty-one kilopascals.",
+  "L5": "But in clay, water moves slowly. | The pipe can lag behind by days, or weeks.",
+  "L6": "So we use a sealed sensor. | A thin membrane feels the pressure directly.",
+  "L7": "It needs almost no water to flow, | so it reacts at once.",
+  "L8": "After a storm, | the pressure climbs to sixty.",
+  "L9": "More water pressure means | the grains press less, and the slope gets weaker.",
+  "L10": "On many slopes, | the water gives the first warning."
+ },
+ "gap": 0.46,
+ "gaps": {},
+ "tail": 2.0
+}

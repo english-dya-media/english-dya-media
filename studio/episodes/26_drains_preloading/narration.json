@@ -1,0 +1,20 @@
+{
+ "title": "Drains and preloading",
+ "voice": "af_heart",
+ "lines": {
+  "L0": "How do you make clay settle | in months, not years?",
+  "L1": "Clay settles only as fast | as its water can leave.",
+  "L2": "And the time grows with the square | of the distance the water has to travel.",
+  "L3": "Trick one: | push vertical drains into the clay.",
+  "L4": "Now the water only goes sideways, | to the nearest drain.",
+  "L5": "Say the way out was four meters. | With drains, it's about one.",
+  "L6": "Four times shorter | is roughly sixteen times faster.",
+  "L7": "Almost seven years | become about five months.",
+  "L8": "Trick two: | put extra fill on top, for a while.",
+  "L9": "The clay settles early, | as if the building were heavier than it is.",
+  "L10": "Take the extra fill away, and build, | on ground that has already moved."
+ },
+ "gap": 0.46,
+ "gaps": {},
+ "tail": 2.0
+}

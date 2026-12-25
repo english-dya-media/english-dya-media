@@ -1,0 +1,20 @@
+{
+ "title": "Pile capacity",
+ "voice": "af_heart",
+ "lines": {
+  "L0": "How does a pile carry its load?",
+  "L1": "In two ways: | friction along its sides, and resistance at its tip.",
+  "L2": "Push it down, | and the sides work first.",
+  "L3": "A few millimeters are enough | to use all of the friction.",
+  "L4": "The tip needs much more movement | before it pushes back fully.",
+  "L5": "Take a pile half a meter wide, | and fifteen meters long.",
+  "L6": "The sides have twenty-four square meters. | With fifty kilopascals of friction, that's about twelve hundred kilonewtons.",
+  "L7": "The tip has only a fifth of a square meter. | At three thousand kilopascals, it adds about six hundred.",
+  "L8": "Together, | nearly one thousand eight hundred kilonewtons.",
+  "L9": "Then engineers divide by a safety factor, | often two and a half.",
+  "L10": "So the pile carries seven hundred, | and keeps the rest in reserve."
+ },
+ "gap": 0.46,
+ "gaps": {},
+ "tail": 2.0
+}

@@ -1,0 +1,20 @@
+{
+ "title": "Swelling clay",
+ "voice": "af_heart",
+ "lines": {
+  "L0": "Why do some houses crack | every dry season?",
+  "L1": "Some clays drink water, | and swell.",
+  "L2": "When they dry, | they shrink again.",
+  "L3": "Near the surface, | the clay moves up and down with the seasons.",
+  "L4": "Deeper down, the moisture hardly changes, | and nothing moves.",
+  "L5": "The moving part is called the active zone.",
+  "L6": "Say it's three meters deep, | and swells by two percent on average.",
+  "L7": "That lifts the surface | by sixty millimeters.",
+  "L8": "The edges of a house move. | The damp middle doesn't. So the walls crack.",
+  "L9": "The cure: foundations | that reach below the active zone.",
+  "L10": "And no thirsty trees, or leaking pipes, | close to the house."
+ },
+ "gap": 0.62,
+ "gaps": {},
+ "tail": 2.0
+}

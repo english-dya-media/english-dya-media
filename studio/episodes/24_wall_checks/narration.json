@@ -1,0 +1,20 @@
+{
+ "title": "Retaining wall checks",
+ "voice": "af_heart",
+ "lines": {
+  "L0": "How can a retaining wall fail?",
+  "L1": "Soil pushes the wall. | Its own weight holds it in place.",
+  "L2": "One: | it slides along its base.",
+  "L3": "Two: | it tips over its toe.",
+  "L4": "Three: | the ground under the toe gives way.",
+  "L5": "Take a concrete wall four meters high. | The soil pushes with forty-eight kilonewtons per meter.",
+  "L6": "Against sliding, the safety factor is one point six. | Against tipping, three.",
+  "L7": "The toe presses with eighty-six kilopascals. | Here, the ground can take three hundred.",
+  "L8": "So the wall is safe. | Until water fills the soil behind it.",
+  "L9": "Now the push more than doubles, | and the wall slides.",
+  "L10": "That's why every good wall | has a drain behind it."
+ },
+ "gap": 0.46,
+ "gaps": {},
+ "tail": 2.0
+}

@@ -1,0 +1,20 @@
+{
+ "title": "Negative skin friction",
+ "voice": "af_heart",
+ "lines": {
+  "L0": "How can soil pull a pile down?",
+  "L1": "A pile goes through soft clay, | and stands on firm ground.",
+  "L2": "Normally, the soil holds it up, | with friction on its sides.",
+  "L3": "Now put new fill on top. | The clay squeezes, and settles.",
+  "L4": "It moves down more than the pile. | So the friction turns around.",
+  "L5": "Instead of holding the pile, | the clay hangs on it.",
+  "L6": "Here, eight meters of clay | settle around a pile half a meter wide.",
+  "L7": "With twenty kilopascals of friction, | that's two hundred fifty kilonewtons, pulling down.",
+  "L8": "About twenty-six tonnes | that nobody planned for.",
+  "L9": "Deeper down, pile and soil move together. | Below that point, the soil helps again.",
+  "L10": "So before you raise the ground, | ask what the piles will feel."
+ },
+ "gap": 0.46,
+ "gaps": {},
+ "tail": 2.0
+}

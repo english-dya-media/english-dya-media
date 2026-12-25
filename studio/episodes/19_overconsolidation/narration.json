@@ -1,0 +1,18 @@
+{
+ "title": "Overconsolidation",
+ "voice": "af_heart",
+ "lines": {
+  "L0": "Two buildings stand on the same clay. | One settles six times more. Why?",
+  "L1": "Clay remembers | the largest load it has ever carried.",
+  "L2": "Maybe a glacier once stood on it, | or soil that has since washed away.",
+  "L3": "Up to that old load, it's stiff. | It has been squeezed before.",
+  "L4": "Beyond it, | it squeezes like new.",
+  "L5": "On a graph, it's a gentle line, then a steep one. | The bend is the memory.",
+  "L6": "Take four meters of clay, | and raise the stress from one hundred to two hundred kilopascals.",
+  "L7": "If one hundred is the most it has ever felt, | it settles one hundred ninety millimeters.",
+  "L8": "If it remembers two hundred, | only thirty-two.",
+  "L9": "So before you build, | ask what the clay remembers."
+ },
+ "gaps": {},
+ "tail": 1.9
+}

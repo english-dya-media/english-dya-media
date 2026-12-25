@@ -1,0 +1,14 @@
+How deep does the weight of a building reach?
+
+Under a footing the load spreads out like light from a lamp: the deeper you go, the wider it gets and the weaker it gets. A simple rule, the 2:1 method, lets it grow one metre on each side for every two metres of depth.
+
+The example in the video: a square footing 2 m wide that carries 400 kN.
+• Right below it: 400/2² = 100 kPa
+• 2 m down: 400/4² = 25 kPa
+• 4 m down: 400/6² = 11 kPa
+
+Below about twice its width, the ground hardly feels a footing. A building 20 m wide is another matter, because the same rule takes it 40 m down, into layers that a shallow investigation would miss.
+
+That is why boreholes usually go to about twice the width of the foundation.
+
+#Foundations #SiteInvestigation #SoilMechanics #GeotechnicalEngineering

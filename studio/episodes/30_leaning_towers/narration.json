@@ -1,0 +1,20 @@
+{
+ "title": "Leaning towers",
+ "voice": "af_heart",
+ "lines": {
+  "L0": "Why does a tower start to lean?",
+  "L1": "Put a tower on soft clay, | and it settles.",
+  "L2": "If the clay is the same everywhere, | it goes down straight.",
+  "L3": "But if one side is softer, | that side goes down more.",
+  "L4": "Take a tower ten meters wide, | and forty meters tall.",
+  "L5": "One side settles fifty millimeters, | the other one hundred fifty.",
+  "L6": "That's a tilt of one in a hundred. | The top leans out by forty centimeters.",
+  "L7": "Now the weight moves over. | The low side carries more.",
+  "L8": "So it settles more, | and leans more.",
+  "L9": "If the ground is too soft for the height, | that loop never stops.",
+  "L10": "The tower itself is fine. | It's the ground that needs help."
+ },
+ "gap": 0.54,
+ "gaps": {},
+ "tail": 2.0
+}
