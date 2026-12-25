@@ -1,0 +1,16 @@
+How fast is a fast landslide?
+
+Landslide velocities cover an enormous range, from a few millimetres a year to more than five metres a second. Cruden and Varnes (1996) put them into seven classes, and each limit is about a hundred times the one below it.
+
+Reading the figure:
+
+• Classes 7 and 6, extremely rapid and very rapid: escape is unlikely, or not everyone can escape.
+• Classes 5 and 4, rapid and moderate: people can escape, but houses are lost, or simple structures last only for a while.
+• Classes 3 and 2, slow and very slow: repairs can keep up with it, and some structures survive.
+• Class 1, extremely slow: only instruments see it.
+
+What you can do depends on the speed and hardly on the size. In the top classes only staying away helps. In the lower ones there is time to measure, to drain and to support.
+
+And a slow slide can change class within days.
+
+#Landslides #NaturalHazards #EngineeringGeology #GeotechnicalEngineering

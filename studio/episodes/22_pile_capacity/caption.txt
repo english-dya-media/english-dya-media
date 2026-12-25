@@ -1,0 +1,13 @@
+How does a pile carry its load?
+
+In two ways: friction along its sides and resistance at its tip. They do not work at the same time. A few millimetres of movement are enough for all of the friction. The tip needs several centimetres before it gives everything it has.
+
+The example in the video: a pile 0.5 m in diameter and 15 m long.
+• Sides: π × 0.5 × 15 = 23.6 m², with 50 kPa of friction: 1178 kN
+• Tip: 0.196 m², with 3000 kPa: 589 kN
+• Together: 1767 kN
+• Divided by a factor of safety of 2.5: 707 kN
+
+So in daily use such a pile stands mostly on friction, and the tip is its reserve. The two soil values come from the site investigation, and a load test on a real pile is the best check on them.
+
+#Piles #DeepFoundations #SoilMechanics #GeotechnicalEngineering

@@ -1,0 +1,16 @@
+How do you check a slope with a curved slip surface?
+
+Cut the sliding mass into vertical slices and look at the forces on each of them. The idea is about a hundred years old and still the basis of most slope stability checks.
+
+Reading the figure:
+
+• W, the weight of the slice: known.
+• N′, the grains pressing on the slip surface, and u, the water pressure, which gives no friction.
+• T, the part of the strength that is used to hold the slice.
+• E, the push from the neighbours: unknown.
+
+There are more unknown forces than equations. So every method makes an assumption about E, and each one gives a slightly different factor of safety. That is why Fellenius, Bishop, Janbu, Spencer and Morgenstern-Price all have a method of their own.
+
+Most of the time they agree well. With high water pressure at depth, the simplest ones can go wrong. Compare two methods, and search for the lowest value.
+
+#SlopeStability #LimitEquilibrium #SoilMechanics #GeotechnicalEngineering

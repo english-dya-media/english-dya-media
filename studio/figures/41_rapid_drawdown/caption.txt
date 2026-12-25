@@ -1,0 +1,15 @@
+Why do slopes around a lake slide when the water goes down?
+
+It sounds wrong, because less water should mean a safer slope. What counts is how fast the lake drops and how slowly the slope can follow.
+
+Reading the figure:
+
+• Full lake: the water presses on the slope from outside, like a hand. The pores inside are full too, but both balance.
+• A few days later the lake is down. The hand is gone, and the water inside had no time to leave. High pressure and no support: this is the dangerous moment.
+• Some time later the slope has drained and is safe again.
+
+Gravel drains along with the lake. Clay can stay full for months. The same thing happens on river banks after a flood.
+
+What helps: lower the lake slowly, drain the slope, and protect it with free-draining rock.
+
+#Dams #Reservoirs #SlopeStability #GeotechnicalEngineering

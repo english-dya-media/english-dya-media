@@ -1,0 +1,14 @@
+How do you measure the strength of sand?
+
+Put it in a metal box that is cut into two halves, press down, and push the top half sideways until the sand gives way. This is the direct shear test.
+
+The example in the video, a dry sand:
+• 50 kPa pressing down: it gives way at 35 kPa
+• 100 kPa: at 70 kPa
+• 150 kPa: at 105 kPa
+
+Plot the three points and they fall on one straight line. Its slope is the friction angle, here 35°. The harder the grains are pressed together, the more they hold. With no pressure at all, dry sand has no strength and runs through your fingers.
+
+Three small tests, and you can start to design a wall.
+
+#SoilMechanics #LaboratoryTesting #ShearStrength #GeotechnicalEngineering

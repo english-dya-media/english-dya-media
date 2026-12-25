@@ -1,0 +1,15 @@
+Why does a crack at the top of a slope matter so much?
+
+A long crack along the crest usually means that the slope has already moved. It also makes things worse in three ways.
+
+Reading the figure:
+
+• It pushes. Full of water, a crack of depth z pushes the slope outwards with ½·γw·z² per metre. A crack 2 m deep gives 20 kN per metre, one of 4 m gives 78 kN: twice as deep, four times the push.
+• It lets water in. Rain runs straight down to the slip surface, where it does the most harm.
+• It takes strength away. Where the ground is open, nothing holds it.
+
+Clay that dries out cracks as well, but those cracks form a net all over the surface.
+
+If you find one long crack along the crest, seal it, lead the surface water away, and put a marker on each side to see if it opens. If people live above or below the slope, call an engineer first.
+
+#Landslides #SlopeStability #WarningSigns #GeotechnicalEngineering

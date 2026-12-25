@@ -1,0 +1,15 @@
+Why do old landslides wake up so easily?
+
+The clay along their slip surface is much weaker than it was before the first slide.
+
+Reading the figure:
+
+• Peak strength (1): clay is made of tiny flat plates. As long as they lie criss-cross, they lock into each other, and the clay can use all its strength. A first slide starts here.
+• Residual strength (2): after a long slide the plates lie side by side along the slip surface, smooth like a pack of cards. Much less is left.
+• The drop needs movement: millimetres to reach the peak, tens of centimetres and more to reach the residual value.
+
+Skempton described this in his Rankine Lecture in 1964. Rest brings back almost none of the lost strength.
+
+So before you cut into a clay slope or load it, find out if it has moved before. An old slide has only the residual strength left to hold it.
+
+#Landslides #Clay #ShearStrength #GeotechnicalEngineering

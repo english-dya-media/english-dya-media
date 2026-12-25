@@ -1,0 +1,14 @@
+Can a parked truck push a wall over?
+
+It can bring it much closer. A load on the ground behind a wall pushes sideways too, and it pushes higher up than the soil does.
+
+The example in the video: a wall 4 m high with dry sand behind it.
+• Sand alone: 48 kN per metre, a third of the way up. Tipping moment 64 kNm per metre
+• Trucks parked behind it, 20 kPa: 27 kN per metre more, halfway up
+• Together: a tipping moment of 117 kNm per metre, almost double
+
+The pressure of the soil is a triangle, largest at the bottom. The pressure from the trucks is a rectangle, the same at every depth. A pile of soil or bricks does the same.
+
+Before you load the ground, look at what is holding it back.
+
+#RetainingWalls #EarthPressure #GeotechnicalEngineering #CivilEngineering

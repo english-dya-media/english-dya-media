@@ -1,0 +1,13 @@
+Can one sieve test tell you how fast water runs through sand?
+
+Roughly, yes. The small grains decide, because they fill the gaps that the water needs. Allen Hazen found a simple rule in the 1890s: take the size that 10 % of the sand is finer than, in millimetres, and square it.
+
+The example in the video:
+• D10 = 0.2 mm
+• 0.2² = 0.04, which is the permeability in cm/s
+• That is about 35 m a day at a gradient of 1
+• Half the grain size, and the water runs four times slower
+
+It is an estimate for clean, loose, uniform sand, and it can be wrong by a factor of two or more. But it costs one sieve test and one minute.
+
+#Permeability #SoilMechanics #Groundwater #GeotechnicalEngineering

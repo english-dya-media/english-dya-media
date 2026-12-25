@@ -1,0 +1,15 @@
+Why can a steep slope stand all summer and slide after a week of rain, although the water table never moved?
+
+Above the water table the soil is only damp. Small water bridges pull the grains together, and this suction gives the soil extra strength. Rain fills the pores and takes it away.
+
+Reading the figure:
+
+• Dry months: water bridges between the grains, and they pull.
+• Long rain: the pores are full, so there are no bridges and no pull. The water table is still where it was.
+• The formula by Fredlund and co-workers (1978) has a term for suction. With 40 kPa of suction and φb = 15°, the soil gains 11 kPa of strength, as if it had extra cohesion.
+
+Many shallow slides after long rain happen this way.
+
+Suction is strength on loan. Count on it only if you can protect it: cover the slope, lead the water away, and measure the suction with a tensiometer.
+
+#UnsaturatedSoils #Landslides #SlopeStability #GeotechnicalEngineering

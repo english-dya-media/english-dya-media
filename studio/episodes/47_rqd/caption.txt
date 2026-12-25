@@ -1,0 +1,14 @@
+How good is this rock? A ruler can tell you.
+
+A drill cuts a long, round core out of the rock, and it often comes up in pieces. Measure them, and count only the pieces of 10 cm or more. Their share of the core run is the RQD, the rock quality designation that Don Deere introduced in the 1960s.
+
+The example in the video:
+• Pieces that count: 38 + 25 + 22 + 15 = 100 cm
+• Core run: 150 cm
+• RQD = 100 / 150 = 67 %, which is fair
+
+Above 90 % is excellent, below 25 % very poor. Breaks made by the drill do not count, so fit those pieces together first. And drill in more than one direction, because a hole can miss the cracks that run along it.
+
+One ruler, one number. But always look at the core yourself.
+
+#RockMechanics #RQD #SiteInvestigation #GeotechnicalEngineering

@@ -1,0 +1,20 @@
+{
+ "title": "Pile group",
+ "voice": "af_heart",
+ "lines": {
+  "L0": "One pile settles five millimeters. | What do nine piles do?",
+  "L1": "Each one carries the same load as before. | So, five millimeters again?",
+  "L2": "No. | More like fifteen.",
+  "L3": "One pile presses | on a small piece of ground around it.",
+  "L4": "Put nine piles together, | and those pieces overlap.",
+  "L5": "The group works like one big block. | It presses much deeper.",
+  "L6": "A rough rule for piles in clay: | the settlement grows with the square root of the number of piles.",
+  "L7": "Four piles, two times more. | Nine piles, three times.",
+  "L8": "And with soft clay below the tips, | it can be far worse.",
+  "L9": "The single test pile looked perfect. | But it stood alone.",
+  "L10": "So never judge a group | by one pile."
+ },
+ "gap": 0.46,
+ "gaps": {},
+ "tail": 2.0
+}

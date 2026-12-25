@@ -14,7 +14,7 @@ confirmed on the date given, but check again whatever you add beyond them.
 ### F06 · Monitoring across scales
 One slope seen three ways: from orbit (radar satellites: wide area, surface only, days between passes), from the
 ground (radar, total station, GNSS: one slope, surface points), and in boreholes (inclinometers, extensometers,
-piezometers: one line, but at depth). The point: no single method sees everything. No performance numbers unless checked.
+piezometers: one line, but at depth). The point: no single method sees everything. No performance numbers unless checked. Made on 25 Dec 2026.
 
 ### F07 · How an inclinometer builds a profile
 A grooved casing in a borehole. Tilt θ is measured over each interval of length L; the sideways offset of that
@@ -25,23 +25,23 @@ survey; ASTM D6230, TRB E-C129, TRB SR 176: verified 21 Dec 2026). Made on 21 De
 ### F08 · Manual probe vs in-place chain
 Manual: one probe pulled through the casing by a person, a full profile, but only on the days someone visits.
 In-place: sensors left in the hole, read automatically, alarms possible, positions fixed at installation.
-Generic only: no product, no maker, nothing about any particular device.
+Generic only: no product, no maker, nothing about any particular device. Made on 25 Dec 2026.
 
 ### F13 · Inclinometers must reach stable ground
 Two boreholes on the same slide. One stops inside the moving mass and moves with it, so its profile shows nothing.
-The other is anchored below the slip surface and shows the step. The profile is relative to the bottom of the casing.
+The other is anchored below the slip surface and shows the step. The profile is relative to the bottom of the casing. Made on 25 Dec 2026.
 
 ### F14 · Piezometer types
 Open standpipe (simple, but slow to respond in clay: time lag) and sealed electric sensors such as the vibrating-wire
-type (fast, automatic). What each reads, and why response time matters on a slope. Check any name or date used.
+type (fast, automatic). What each reads, and why response time matters on a slope. Check any name or date used. Made on 25 Dec 2026.
 
 ### F25 · Accuracy, precision, resolution
 The target picture (accurate and precise, precise but biased, scattered), plus resolution as the smallest change an
-instrument can show. For watching a trend, repeatability matters more than absolute accuracy.
+instrument can show. For watching a trend, repeatability matters more than absolute accuracy. Made on 25 Dec 2026.
 
 ### F26 · MEMS tilt sensing
 A tiny proof mass on springs feels the part of gravity along its axis: a = g·sin θ, so θ = asin(a / g). Three axes
-give the tilt in any direction. The principle only: nothing about any particular sensor or device.
+give the tilt in any direction. The principle only: nothing about any particular sensor or device. Made on 25 Dec 2026.
 
 ### F27 · InSAR in one picture
 Two radar passes, phase shift Δφ = 4π·d / λ along the line of sight, one fringe = λ / 2 (Sentinel-1: λ = 5.55 cm,
@@ -56,14 +56,14 @@ surface of rupture, foot, toe. Check the names against the international nomencl
 ### F02 · Landslide velocity classes
 The seven-class ladder: extremely rapid > 5 m/s, very rapid > 3 m/min, rapid > 1.8 m/h, moderate > 13 m/month,
 slow > 1.6 m/year, very slow > 16 mm/year, extremely slow below that (Cruden & Varnes 1996; verified 18 Dec 2026).
-Each class spans a factor of 100.
+Each class spans a factor of 100. Made on 25 Dec 2026.
 
 ### F03 · Types of landslide movement
 Fall, topple, slide (rotational and translational), spread, flow: one small sketch each (Varnes 1978; Cruden & Varnes 1996).
 
 ### F04 · Three stages of creep
 Displacement against time: primary (slowing down), secondary (steady rate), tertiary (speeding up to failure), with
-the velocity curve underneath. No numbers.
+the velocity curve underneath. No numbers. Made on 25 Dec 2026.
 
 ### F05 · Inverse velocity forecast
 Plot 1 / velocity against time; when a slope accelerates towards failure the points fall towards zero, and the
@@ -76,15 +76,15 @@ Hungr 2007; Carlà et al. 2017; Intrieri et al. 2019: verified 24 Dec 2026). Mad
 
 ### F16 · Displacement, velocity, acceleration
 Three stacked curves for the same slope. Velocity is the slope of the displacement curve, acceleration the slope of
-the velocity curve. Why warnings are set on velocity and acceleration rather than on total displacement.
+the velocity curve. Why warnings are set on velocity and acceleration rather than on total displacement. Made on 25 Dec 2026.
 
 ### F18 · Shallow vs deep-seated landslides
 Shallow: a few metres of soil, short intense rain, fast, often turn into debris flows. Deep-seated: tens of metres,
-long wet periods and groundwater, slow, active for years. No fixed depth limit (definitions differ).
+long wet periods and groundwater, slow, active for years. No fixed depth limit (definitions differ). Made on 25 Dec 2026.
 
 ### F28 · Causes vs triggers
 What prepares a slope (geology, weathering, steepening, loss of vegetation) and what sets it off (intense or long
-rain, snowmelt, earthquakes, erosion at the toe, excavation or loading, rapid drawdown).
+rain, snowmelt, earthquakes, erosion at the toe, excavation or loading, rapid drawdown). Made on 25 Dec 2026.
 
 ## Water and climate
 
@@ -117,24 +117,24 @@ higher factor of safety. Kinds of drain: surface ditches, trench drains, sub-hor
 ### F24 · Suction in unsaturated slopes
 Above the water table the pore water is in tension and pulls the grains together (extra strength). Rain fills the
 pores, the suction goes, and the strength drops without any rise of the water table. Extended Mohr–Coulomb
-(Fredlund et al. 1978): τ = c′ + (σ − u_a)·tan φ′ + (u_a − u_w)·tan φ_b. Check before use.
+(Fredlund et al. 1978): τ = c′ + (σ − u_a)·tan φ′ + (u_a − u_w)·tan φ_b. Check before use. Made on 25 Dec 2026.
 
 ## Stability analysis and design
 
 ### F11 · Limit equilibrium vs strength reduction
 Limit equilibrium: a slip surface is assumed, the mass is cut into slices, FS = resisting / driving, and the search
 keeps the lowest. Strength reduction with finite elements: c′ and tan φ′ are divided by a factor until the model
-fails; that factor is FS and the failure surface appears by itself. No program names.
+fails; that factor is FS and the failure surface appears by itself. No program names. Made on 25 Dec 2026.
 
 ### F12 · Peak and residual strength
 Shear stress against displacement for a stiff clay: a peak, a drop, then the residual value after large movement,
 when the particles have lined up along the slip surface. A first-time slide and a reactivated one sit at different
-points of the curve (Skempton 1964: check before naming). No numbers.
+points of the curve (Skempton 1964: check before naming). No numbers. Made on 25 Dec 2026.
 
 ### F15 · Early-warning loop
 Monitor → transmit → compare with thresholds → warn → respond → review the thresholds. The four elements of a
 people-centred system (risk knowledge, monitoring and warning, communication, response capability): check the
-wording against the UN source before use.
+wording against the UN source before use. Made on 25 Dec 2026.
 
 ### F21 · Slope stabilisation toolbox
 Four families: change the geometry (unload the head, add a berm at the toe), drain, support (walls, piles, anchors,
@@ -157,7 +157,96 @@ the springs, Pasternak 1954: verified 20 Dec 2026). Made on 20 Dec 2026.
 ### F20 · Size effect in plate load tests
 k_s is not a soil constant: a wider loaded area stresses the ground deeper and settles more under the same pressure.
 Terzaghi (1955): clay k_s = k_1·(B_1 / B); sand k_s = k_1·((B + B_1) / (2B))², with B_1 the plate width, usually
-0.3 m (verified 18 Dec 2026). A short worked example is welcome, computed in the code and checked by hand.
+0.3 m (verified 18 Dec 2026). A short worked example is welcome, computed in the code and checked by hand. Made on 25 Dec 2026.
+
+## More topics (added on 25 Dec 2026, when everything up to 3 Feb 2027 was made in one go)
+
+### F29 · Stepped seasonal movement
+Rain or wet seasons as bars, the displacement of a slow slide as a staircase above them: it runs in the wet months and
+rests in the dry ones. A step that keeps going after the wet season is the warning. Schematic, no numbers. Made on 25 Dec 2026.
+
+### F30 · Rain and pore pressure at depth
+One storm, three depths: near the surface the pressure answers fast and sharply, deeper it answers later, lower and
+for longer. Why a slope can fail after the rain has stopped. Schematic. Made on 25 Dec 2026.
+
+### F31 · Trigger levels
+A movement record with an attention, an alarm and an evacuation level: what each level means, who acts, and why the
+levels are set on velocity and agreed before anything moves. Generic names, no numbers. Made on 25 Dec 2026.
+
+### F32 · How rocks travel down a slope
+Free fall on very steep faces, bouncing on steep ones, rolling and sliding on gentler ones (Ritchie 1963: check the angles). Made on 25 Dec 2026.
+
+### F33 · Anatomy of a debris flow
+Source, channel, fan; and in the surge itself the boulder front, the liquid body, the watery tail and the levees left behind. Made on 25 Dec 2026.
+
+### F34 · Is this landslide active?
+States of activity: active, suspended, reactivated, inactive (dormant, abandoned, stabilised, relict), on one time line
+(WP/WLI 1993; Cruden & Varnes 1996: check the wording). Made on 25 Dec 2026.
+
+### F35 · Which way does a landslide grow?
+Distribution of activity: advancing, retrogressive, widening, enlarging, confined, diminishing (same sources as F34). Made on 25 Dec 2026.
+
+### F36 · Surface vectors show the shape below
+Rotational: down at the head, up at the toe. Translational: parallel to the slope everywhere. The direction of the
+movement of surface points hints at the shape of the slip surface. Made on 25 Dec 2026.
+
+### F37 · The infinite slope
+Dry sand: F = tan φ′ / tan β. Water flowing parallel to the surface, at the surface: F = (γ′/γsat)·tan φ′ / tan β, about half.
+Compute one example in the code. Made on 25 Dec 2026.
+
+### F38 · Forces on one slice
+Weight, normal force, pore pressure, mobilised shear, forces from the neighbours. More unknowns than equations, so
+every method of slices makes an assumption about the forces between the slices. Made on 25 Dec 2026.
+
+### F39 · Perched water
+Rain stops on a thin layer that drains badly: a second, hidden water table high in the slope, far above the main one. Made on 25 Dec 2026.
+
+### F40 · Water under pressure at the toe
+A sand layer under clay, fed from uphill: at the toe the water wants to stand above the ground. It lifts the clay and takes its strength. Made on 25 Dec 2026.
+
+### F41 · Rapid drawdown
+A reservoir goes down faster than the water inside the slope: the support of the lake is gone, the pore pressure is still there. Made on 25 Dec 2026.
+
+### F42 · Tension cracks
+What a crack at the crest does: a shorter slip surface, water that pushes sideways with ½·γw·z², and a way in for rain. And what it tells: the slope has already moved. Made on 25 Dec 2026.
+
+### F43 · What roots can do
+Roots tie the top layer to the layer below and trees dry the soil; the slip surface of a deep slide passes under them. Root strength is lowest about 2 to 12 years after cutting (Sidle & Terry 1992: verified 25 Dec 2026). Made on 25 Dec 2026.
+
+### F44 · A slope in an earthquake
+The ground pushes the slope sideways with k·W; each time the push passes the resistance, the mass slides a little
+(Newmark 1965). Acceleration, velocity and displacement one under the other, computed for an illustrative signal. Made on 25 Dec 2026.
+
+### F45 · One factor or several?
+Global factor of safety against partial factors: loads raised, strengths lowered, then checked against each other
+(Eurocode 7: check the values shown). Made on 25 Dec 2026.
+
+### F46 · Same factor of safety, different risk
+Two slopes with the same mean factor of safety and a different scatter: the chance of falling below 1 is not the same. Computed with a normal distribution. Made on 25 Dec 2026.
+
+### F47 · What presses under a footing
+Contact pressure under a flexible and a rigid footing, on clay and on sand: four small sketches.
+
+### F48 · The pressure bulb
+Vertical stress under a strip and a square footing from the theory of elasticity (Boussinesq), computed in the code: how deep 10 % reaches.
+
+### F49 · Three ways the ground can fail under a footing
+General shear, local shear and punching, each with its load–settlement curve (Vesić). Made on 25 Dec 2026.
+
+### F50 · A pile pushed sideways
+The soil as springs along the pile that give way when pushed too far (p–y curves): deflection and bending moment with depth. (Hetényi 1946: verified 25 Dec 2026.) Made on 25 Dec 2026.
+
+### F51 · Piles that hold a slope
+A row of piles through the slip surface: the moving soil pushes, the stable ground holds, the soil arches between the piles.
+
+### F52 · When a landslide blocks a river
+Slide, lake, overtopping, breach, flood: five steps in one picture. Life times only if checked. Made on 25 Dec 2026.
+
+### F53 · The zero reading
+Movement is measured against the first survey: what happened before it is invisible. Start before the works start. Made on 25 Dec 2026.
+
+### F54 · Smoothing noisy readings
+A moving average over a short and a long window: the long one is calm but late. Computed on an illustrative record. Made on 25 Dec 2026.
 
 ## When the pool runs low
 

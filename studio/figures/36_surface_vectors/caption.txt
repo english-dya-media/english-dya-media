@@ -1,0 +1,13 @@
+Can the surface tell you what the slip surface looks like?
+
+Often it can. A sliding mass moves more or less parallel to the surface it slides on. So if you measure how points on the slope move, in plan and in height, each arrow copies the tilt of the slip surface below it.
+
+Reading the figure:
+
+• Rotational slide: the arrows turn. The head goes down, the middle moves along the slope, the toe is pushed out and up. The slip surface is curved.
+• Translational slide: the arrows stay parallel from top to bottom. The slip surface is a plane.
+• Height matters. With plan coordinates alone, the turn stays hidden.
+
+It is a first idea and no proof, because a real mass also bends and breaks up on its way down. The depth still has to come from boreholes. But a handful of points, measured a few times, can tell you where to drill.
+
+#Landslides #SlopeMonitoring #EngineeringGeology #GeotechnicalEngineering

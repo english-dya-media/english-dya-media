@@ -1,0 +1,14 @@
+Can a slope be too high?
+
+It depends on what it is made of. In dry sand the weight drives the slide, but the same weight also makes the friction. Build the slope twice as high and both of them double, so the safety factor stays the same. Clay is different: at first, its strength does not grow with the load.
+
+The examples in the video:
+• Sand with a friction angle of 34° in a slope of 27°: 1.3 at any height
+• Clay with a strength of 30 kPa, 5 m high: 1.8
+• The same clay at the same angle, 10 m high: 0.9
+
+Twice the height, half the safety. In sand, watch the angle. In clay, watch the height too.
+
+A small cut that stands tells you nothing about a deep one.
+
+#SlopeStability #SoilMechanics #GeotechnicalEngineering #CivilEngineering

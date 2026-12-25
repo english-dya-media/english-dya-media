@@ -1,0 +1,16 @@
+Which way does a landslide grow?
+
+Slides do not keep their size. The working party behind the world landslide inventory gave names to the ways in which they spread, and the right name tells you who is in danger next.
+
+Reading the figure (brown and dashed is the slide so far, orange is where it is going):
+
+• Advancing: it moves out over its own foot.
+• Retrogressive: it eats backwards into the crest.
+• Widening: it grows to the sides.
+• Enlarging: in two or more directions at once.
+• Confined: the back has cracked open, but the front shows no slip surface yet.
+• Diminishing: the moving part gets smaller.
+
+The house at the crest and the road at the foot do not face the same risk. A slide that works its way uphill needs help at its head. One that advances needs space, or a barrier in front of it.
+
+#Landslides #EngineeringGeology #LandslideRisk #GeotechnicalEngineering

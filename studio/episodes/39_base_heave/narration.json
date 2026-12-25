@@ -1,0 +1,20 @@
+{
+ "title": "Base heave",
+ "voice": "af_heart",
+ "lines": {
+  "L0": "Why can the bottom of a pit | come up?",
+  "L1": "Dig a pit in soft clay, | between two strong walls.",
+  "L2": "The clay outside is still there, | and it's heavy.",
+  "L3": "It presses down, | and moves in, under the walls.",
+  "L4": "So the bottom of the pit rises. | Engineers call it base heave.",
+  "L5": "Take a pit ten meters wide, | in clay with a strength of thirty kilopascals.",
+  "L6": "At four meters deep, the safety factor is two point four. | No problem.",
+  "L7": "At eight meters, | one point three.",
+  "L8": "At eleven, it's below one. | The street sinks, and the bottom comes up.",
+  "L9": "A stronger wall alone doesn't help. | The clay goes under it.",
+  "L10": "So make the wall deeper, dig in small steps, | or strengthen the clay below."
+ },
+ "gap": 0.46,
+ "gaps": {},
+ "tail": 2.0
+}

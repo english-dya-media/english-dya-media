@@ -1,0 +1,15 @@
+How steep can a sandy slope be, and what does water change?
+
+The simplest model in slope stability has an answer: a long slope with a slip surface parallel to the ground.
+
+Reading the figure:
+
+• Dry sand: F = tan φ′ / tan β. With a friction angle of 34° and a slope of 20°, that is 1.9. It stands until the slope is as steep as φ′.
+• Water flows down the slope, up to the surface: F drops to 0.9. Now it slides above about 19°.
+• The reason: water lifts the grains, so they press with γ′, about 10 kN/m³. But the full weight still pulls, with γsat, about 20 kN/m³. Half of the friction is gone, and none of the pull.
+
+There is no depth in the formula. In sand, a thicker layer pulls more and holds more, by the same share.
+
+The model fits long slopes with a thin layer of soil on rock and the shallow slides that follow heavy rain. For deep, curved slides you need another one.
+
+#SlopeStability #Landslides #SoilMechanics #GeotechnicalEngineering

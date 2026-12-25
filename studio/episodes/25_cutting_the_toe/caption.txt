@@ -1,0 +1,14 @@
+Why does digging at the foot of a slope start a landslide?
+
+Many slopes fail by turning along a curved surface. The upper part drives the movement, and the toe holds it back. So the toe acts like a brake, and digging it away releases the brake.
+
+The example in the video uses simple illustrative moments:
+• Driving 10, resisting 13: factor of safety 1.3
+• Cut the toe for a road and the resistance drops to 9.5: factor of safety 0.95
+• Below 1 the slope moves, first with a crack at the top, then as a whole
+
+A river does the same, grain by grain, and many old landslides start again where the water eats into the toe.
+
+The remedy follows from the same balance: put weight on the toe instead of taking it away, take weight off the top, and drain the slope. If the toe has to be cut, support it first and work in short sections.
+
+#Landslides #SlopeStability #EngineeringGeology #GeotechnicalEngineering

@@ -1,0 +1,12 @@
+The pit is dry. Then its bottom bursts open. Why?
+
+Below the clay there is sand with water under pressure. The clay is a lid, and only its weight holds the water down. Every metre you dig makes the lid thinner, while the pressure below stays the same.
+
+The example in the video: clay (19 kN/m³) down to 12 m, then sand. The water in the sand would rise to 2 m below the ground, which means 98 kPa under the clay.
+• Dig 5 m: 7 m of clay are left, safety factor 1.36
+• Dig 6 m: 1.16
+• Dig 7 m: 0.97. The lid lifts and cracks, and water and sand rush in
+
+Until that moment the pit looks dry and safe. That is the trap. The cure is to lower the pressure with relief wells before you dig.
+
+#Excavation #Groundwater #HydraulicUplift #GeotechnicalEngineering

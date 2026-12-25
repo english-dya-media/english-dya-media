@@ -1,0 +1,15 @@
+Lower a probe by hand, or leave the sensors in the borehole?
+
+Both measure how the casing bends, and from that where the ground moves and how much. The difference is what they see between two visits.
+
+Reading the figure:
+
+• Manual probe: one probe serves many holes and reads the full depth in even steps. But it is blind between two visits, and somebody has to go there.
+• Sensors in place: they read day and night, in any weather, and can raise an alarm. But every hole needs its own set, and their positions are chosen once.
+• The small graphs show the same movement: four separate points on the left, the moment when it happened on the right.
+
+The two are often used together. The probe finds where the slip surface is, and then sensors around that depth show when it moves.
+
+What decides in the end is how fast the slope may move and how quickly you need to know.
+
+#Inclinometer #SlopeMonitoring #Landslides #GeotechnicalEngineering

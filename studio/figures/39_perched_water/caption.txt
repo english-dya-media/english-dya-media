@@ -1,0 +1,15 @@
+Why can a slope be wet high above the water table?
+
+Rain sinks through sand until it meets a thin layer that drains badly. The water collects on top of it and forms a second, perched water table, sometimes many metres above the main one.
+
+Reading the figure:
+
+• The perched water (1) sits on the thin layer. Below it the sand is dry, and the main water table (2) lies much deeper.
+• Where the layer meets the slope, the water comes out as a line of springs.
+• Pore pressure rises just below the surface, so the slope can slide along the layer.
+
+It is easy to miss. A well that goes down to the main water table may show nothing, and the perched water may last only a few weeks.
+
+Look for springs or green plants halfway up the slope. Put piezometers above and below the layer, read them in the wet season, and place the drains where the water is.
+
+#Groundwater #SlopeStability #Landslides #GeotechnicalEngineering

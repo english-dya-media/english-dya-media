@@ -1,0 +1,20 @@
+{
+ "title": "Vertical cut in clay",
+ "voice": "af_heart",
+ "lines": {
+  "L0": "How deep can you cut clay, straight down, | with no support?",
+  "L1": "Dry sand falls right away. | Clay can stand on its own, for a while.",
+  "L2": "It holds itself together. | But every meter adds weight.",
+  "L3": "At some depth, | the weight wins.",
+  "L4": "Take clay with a strength of twenty-five kilopascals. | On paper, the cut stands up to five point six meters.",
+  "L5": "But clay cracks at the top. | And the crack takes strength away.",
+  "L6": "With the crack, | it's only three point seven.",
+  "L7": "And if rain fills the crack, | even less.",
+  "L8": "Time works against you too. | The clay draws in water, and gets softer.",
+  "L9": "A cut can fall without warning. | One cubic meter weighs almost two tonnes.",
+  "L10": "So never trust it because it stands. | Support it, before anyone goes in."
+ },
+ "gap": 0.46,
+ "gaps": {},
+ "tail": 2.0
+}

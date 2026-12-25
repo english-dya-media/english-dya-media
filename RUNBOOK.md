@@ -45,11 +45,13 @@ This branch has nothing to do with the Instagram page whose studio lives on `mai
 | path | what it is |
 |---|---|
 | `studio/lib/gw.js` | canvas, fonts, palette, helpers (`drawRich` markup, `pill`, `arrow`, `headline`, `chip`, `vis`, `makeGround`), timing and the CLI: `node episode.js still\|sheet\|scene\|frames\|info` |
+| `studio/lib/kit.js`, `studio/lib/auto.py` | the quick way, used for Shorts 10 to 49: `kit.js` = building blocks (ground, water, walls, piles, trucks, charts) for an episode drawn on the real clock, `python3 lib/auto.py episodes/NN_slug` = voice, check and timing in one step; then `lib/finish.py` as always. Read `episodes/49_differential_settlement/` as the example |
 | `studio/lib/voice.py` | narration lines → clips + recognition check (`build/clips/`) |
 | `studio/lib/timeline.py` | fits the animation to the clips (read its header: `cue`, `seg`, `until`) → `build/warp.json`, `build/narration_raw.wav` |
 | `studio/lib/finish.py` | renders, mixes, verifies → `build/final.mp4`, `build/final_sheet.jpg`, prints `VERIFY OK` |
 | `studio/lib/publish.sh` | uploads a video to the `geoworks-media` branch, or a figure to `geoworks-figures` (each overwritten every time), and prints its URL |
 | `studio/lib/fig.js` | figures: page frame, `text`, `lines`, `label`, `card`, `heading`, `scene`, `ground`, `surface`, `axes`, `keep`, and the layout check |
+| `studio/lib/figkit.js` | shorthand on top of `fig.js` (scenes, soil areas, slip surfaces, card rows, charts), used for all figures from 27 Dec 2026 on; `figures/18_shallow_and_deep/` is a good example |
 | `studio/lib/pick.py` | draws the figure topic and posting time for a date |
 | `studio/figures/NN_slug/` | `figure.js` (drawing), `caption.txt` |
 | `figures.json`, `FIGURES.md` | figures made (post id, date), and the pool of figure topics |
@@ -190,6 +192,10 @@ better than a wrong figure.
 - 25 Dec 2026, his correction when he was told that the daily Short would pause during those weeks: there were two posts a
   day before (Short and figure), the clips come on top, three a day in all. So a clip never counts as the Short of its day;
   on those days the Short goes out at 09:00.
+- 25 Dec 2026, "make the rest too, everything ready up to 3 February": in one go, in a chat, all Shorts (10 to 49, 09:00) and all
+  figures (27 Dec to 3 Feb, at the times `pick.py` had drawn) were made, checked, scheduled and recorded in `episodes.json` and
+  `figures.json`. Until those run out, the two daily jobs find nothing to do, and that is right. From 4 Feb 2027 the daily rhythm
+  goes on: one Short (11:00 again, as the 3D clips are over) and one figure.
 - Branches cannot be deleted from this environment (`git push --delete` does nothing), which is why uploads go to
   one branch that is overwritten. Two leftovers from the first day, `media-geoworks` and `geoworks-media-02`, can
   be deleted by the owner on GitHub at any time.

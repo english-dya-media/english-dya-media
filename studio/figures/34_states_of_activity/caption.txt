@@ -1,0 +1,16 @@
+Is this landslide active, asleep, or finished?
+
+An old landslide on a map can mean very different things. Engineering geologists have exact words for them.
+
+Reading the figure:
+
+• Active: it is moving. Suspended: it moved within the last year, but is quiet now.
+• Inactive: quiet for longer than that. Reactivated: it moves again.
+• Dormant: the causes are still there, so it can wake up at any time.
+• Abandoned: the cause has gone, for example because the river has moved away from the toe.
+• Stabilised: works hold it, for as long as somebody looks after them.
+• Relict: it formed long ago in another climate. But a cut can wake it.
+
+Before you build, find out which one it is and what would wake it up: water, a cut at the toe, or a load on top. Fresh cracks and leaning trees speak for movement, smooth overgrown scarps for rest. Only measuring shows it for sure.
+
+#Landslides #EngineeringGeology #LandUse #GeotechnicalEngineering

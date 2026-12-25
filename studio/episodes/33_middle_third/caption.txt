@@ -1,0 +1,15 @@
+Why must the load stay in the middle third?
+
+Soil can push back, but it cannot pull. Move the load away from the centre of a footing and the pressure shifts to one side, until the other side has nothing left and starts to lift.
+
+The example in the video: a strip footing 3 m wide that carries 300 kN per metre.
+• Load in the centre: 100 kPa everywhere
+• 0.3 m off centre: 160 kPa on one edge, 40 kPa on the other
+• 0.5 m, a sixth of the width: 200 kPa and 0
+• 0.8 m: only 2.1 m of the base still touch the ground, and the edge pressure jumps to 286 kPa
+
+A sixth of the width to the left and a sixth to the right: together that is the middle third. The rule is old, and stone walls and arches live by it.
+
+Keep the load inside it, and the whole base works.
+
+#Foundations #FoundationDesign #GeotechnicalEngineering #StructuralEngineering

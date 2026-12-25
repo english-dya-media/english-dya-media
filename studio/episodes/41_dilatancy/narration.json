@@ -1,0 +1,20 @@
+{
+ "title": "Dilatancy",
+ "voice": "af_heart",
+ "lines": {
+  "L0": "Why does wet sand turn dry | around your foot?",
+  "L1": "Walk on a wet beach, and look down. | A dry ring appears around your foot.",
+  "L2": "Did you squeeze the water out? | No. It's the opposite.",
+  "L3": "The grains are packed tight. | To move, they must climb over each other.",
+  "L4": "So the sand takes more space, | and the gaps grow.",
+  "L5": "Water from the surface runs down to fill them. | And the top looks dry.",
+  "L6": "Osborne Reynolds explained it in eighteen eighty-five. | He called it dilatancy.",
+  "L7": "The same climb makes dense sand strong. | The grains must slide, and lift the load too.",
+  "L8": "Loose sand has a friction angle of thirty-three degrees. | Dense sand can pass forty.",
+  "L9": "But keep pushing, | and that extra strength is gone.",
+  "L10": "So next time you walk on a beach, | you are doing a soil test."
+ },
+ "gap": 0.46,
+ "gaps": {},
+ "tail": 2.0
+}

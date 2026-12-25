@@ -1,0 +1,15 @@
+Two ways to compute the factor of safety of a slope. Do they give the same answer?
+
+For simple slopes, nearly. They come at the question from two sides.
+
+Reading the figure:
+
+• Limit equilibrium: you choose a slip surface, compare the strength along it with the strength needed to stand, and try many surfaces until you have the lowest value. It takes seconds.
+• Strength reduction: a mesh of small elements, and soil that is made weaker step by step until the slope no longer stands. The slip zone appears by itself, and you see the movements too. It takes minutes to hours, and it also needs the stiffness of the soil.
+• Both use the same definition: strength available divided by strength needed. Here F = 1.35.
+
+Each has a blind spot. The first misses the shape that you did not try. The second suffers from a coarse mesh and soft limits.
+
+If the two differ a lot, find out why before you trust either of them.
+
+#SlopeStability #FiniteElementMethod #LimitEquilibrium #GeotechnicalEngineering

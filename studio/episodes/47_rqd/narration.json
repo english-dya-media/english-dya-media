@@ -1,0 +1,20 @@
+{
+ "title": "RQD",
+ "voice": "af_heart",
+ "lines": {
+  "L0": "How good is this rock? | A ruler can tell you.",
+  "L1": "A drill cuts a long, round core out of the rock. | It often comes up in pieces.",
+  "L2": "Now measure them. | Only pieces of ten centimeters or more count.",
+  "L3": "Here, that's thirty-eight, | twenty-five, twenty-two, and fifteen.",
+  "L4": "Together, one hundred centimeters, | from a core run of one hundred fifty.",
+  "L5": "That's sixty-seven percent. | Engineers call it R Q D.",
+  "L6": "Above ninety is excellent. | Below twenty-five is very poor.",
+  "L7": "Sixty-seven is fair. | You can build on it, but watch the cracks.",
+  "L8": "Breaks made by the drill don't count. | Fit those pieces together first.",
+  "L9": "And drill in more than one direction. | You can miss cracks that run along the hole.",
+  "L10": "One ruler, one number. | But always look at the core yourself."
+ },
+ "gap": 0.46,
+ "gaps": {},
+ "tail": 2.0
+}

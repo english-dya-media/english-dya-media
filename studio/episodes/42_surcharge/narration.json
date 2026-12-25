@@ -1,0 +1,20 @@
+{
+ "title": "Load beside a wall",
+ "voice": "af_heart",
+ "lines": {
+  "L0": "Can a parked truck | push a wall over?",
+  "L1": "This wall is four meters high. | The sand behind it pushes with forty-eight kilonewtons per meter.",
+  "L2": "That push grows with depth. | It's a triangle.",
+  "L3": "Now park trucks behind the wall. | They press on the ground with twenty kilopascals.",
+  "L4": "In this sand, one third of that | goes sideways, into the wall.",
+  "L5": "And it's the same at every depth. | It's a rectangle.",
+  "L6": "That adds twenty-seven kilonewtons per meter. | But look where it acts.",
+  "L7": "The triangle pushes low on the wall. | The rectangle pushes in the middle.",
+  "L8": "So the tipping moment goes from sixty-four | to one hundred seventeen.",
+  "L9": "That's almost double. | A pile of soil, or bricks, does the same.",
+  "L10": "So before you load the ground, | look what is holding it back."
+ },
+ "gap": 0.46,
+ "gaps": {},
+ "tail": 2.0
+}

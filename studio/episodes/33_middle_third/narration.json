@@ -1,0 +1,20 @@
+{
+ "title": "Middle third",
+ "voice": "af_heart",
+ "lines": {
+  "L0": "Why must the load stay | in the middle third?",
+  "L1": "Take a footing three meters wide. | With the load in the center, every part gets one hundred kilopascals.",
+  "L2": "Now move the load thirty centimeters. | One edge gets one hundred sixty. The other, only forty.",
+  "L3": "At fifty centimeters, | the far edge gets nothing at all.",
+  "L4": "Fifty centimeters is the width, | divided by six.",
+  "L5": "Left and right together, | that's the middle third.",
+  "L6": "Go further, and the footing starts to lift. | Soil can push. It can't pull.",
+  "L7": "At eighty centimeters, only two thirds of the base still touch the ground.",
+  "L8": "And the edge pressure jumps | to two hundred eighty-six.",
+  "L9": "The rule is old. | Stone walls and arches live by it.",
+  "L10": "Keep the load in the middle third, | and the whole base works."
+ },
+ "gap": 0.46,
+ "gaps": {},
+ "tail": 2.0
+}

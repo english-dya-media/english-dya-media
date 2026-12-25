@@ -1,0 +1,16 @@
+How much should you smooth noisy readings?
+
+Enough to lose the false alarms, and no more. Every average looks back in time, so it also delays the real alarm.
+
+Reading the figure (an invented record, averages computed):
+
+• Raw readings: the velocity jumps up and down, and single spikes come close to the level.
+• Average of the last 4: a little noise is left, and it passes the level about 3 readings late.
+• Average of the last 16: calm, but about 8 readings late.
+• The green line marks the moment when the slope really passes the level.
+
+To choose the window, test it on the quiet months: no false alarm, small delay.
+
+There is a better way out. Read more often. Ten readings a day, averaged, are calm and fast. And always keep the raw data, because nobody can undo an average later.
+
+#SlopeMonitoring #DataAnalysis #EarlyWarning #GeotechnicalEngineering

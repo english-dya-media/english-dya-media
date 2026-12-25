@@ -1,0 +1,14 @@
+Why can an empty pool pop out of the ground?
+
+A pool is a boat made of concrete. While it is full, it is far too heavy to move. The trouble starts when somebody empties it and the groundwater outside is high.
+
+The example in the video: a pool 8 m long, 4 m wide and 1.5 m deep.
+• The concrete weighs 36 tonnes
+• The water inside weighs 48 tonnes
+• With groundwater 1 m above the base, the water outside pushes up with 37 tonnes
+
+Full, the pool stays where it is. Empty, it goes up, the pipes break and the floor cracks. Basements and buried tanks can do the same while they are still light.
+
+Check the groundwater before you pull the plug.
+
+#Groundwater #Uplift #GeotechnicalEngineering #CivilEngineering

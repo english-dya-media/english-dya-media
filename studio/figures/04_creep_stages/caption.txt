@@ -1,0 +1,14 @@
+Do slopes warn us before they fail?
+
+Many do, and you find the warning in the speed. A slope on its way to failure often passes through three stages of creep.
+
+Reading the figure:
+
+• Primary: the slope adjusts to a change, and every day it moves a little less than the day before.
+• Secondary: it creeps at a steady rate, sometimes for years or decades.
+• Tertiary: it speeds up day after day until it fails. This is the time to act.
+• The upper curve, total displacement, rises all the time and hides the stage. The lower curve, velocity, shows it.
+
+Real records are bumpier than this. A wet week can start an acceleration that calms down again, and some slopes fail with hardly any warning. One fast reading proves little, so look for a speed that keeps growing from one reading to the next.
+
+#Landslides #Creep #SlopeMonitoring #GeotechnicalEngineering

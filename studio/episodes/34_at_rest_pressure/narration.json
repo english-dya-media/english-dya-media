@@ -1,0 +1,20 @@
+{
+ "title": "At-rest pressure",
+ "voice": "af_heart",
+ "lines": {
+  "L0": "Why must a basement wall be stronger | than a garden wall?",
+  "L1": "Soil pushes both of them sideways. | But not equally hard.",
+  "L2": "A garden wall can lean out a little. | The soil relaxes, and pushes less.",
+  "L3": "A basement wall can't move. | The floors hold it in place.",
+  "L4": "So the soil can't relax. | It stays at rest, and keeps pushing.",
+  "L5": "In this sand, one third of the weight above goes sideways, | if the wall can move.",
+  "L6": "If it can't, | it's one half.",
+  "L7": "Take a wall three meters deep. | The garden wall gets twenty-seven kilonewtons per meter.",
+  "L8": "The basement wall gets forty. | Half as much again.",
+  "L9": "Design it with the smaller number, | and it may crack.",
+  "L10": "So first ask one question: | can the wall move?"
+ },
+ "gap": 0.46,
+ "gaps": {},
+ "tail": 2.0
+}

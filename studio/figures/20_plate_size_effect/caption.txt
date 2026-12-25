@@ -1,0 +1,16 @@
+Can you use the result of a small plate load test for a big footing?
+
+Only after a correction. A small plate feels a small piece of ground. A footing with the same pressure reaches deeper, presses on more soil, and settles more.
+
+Reading the figure:
+
+• ks, the modulus of subgrade reaction, is pressure divided by settlement. It falls as the loaded area gets wider.
+• Terzaghi (1955) gave two rules for this, one for clay and one for sand.
+• Example: a plate 0.3 m wide gives 60 MN/m³. For a footing 1.5 m wide that becomes 12 in clay and 22 in sand.
+• Under 100 kPa the plate sinks 1.7 mm. The footing sinks about 8 mm in clay and 5 mm in sand.
+
+So ks is not a property of the soil. It belongs to a soil and a size.
+
+A small plate also misses the soft layer that the footing will feel. Look at the boreholes as well.
+
+#PlateLoadTest #Foundations #SubgradeReaction #GeotechnicalEngineering

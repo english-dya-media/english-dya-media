@@ -1,0 +1,13 @@
+How does your phone know which way is down?
+
+A tiny chip inside it feels gravity. The same principle is used to measure the tilt of walls, bridges and slopes.
+
+Reading the figure:
+
+• A mass thinner than a hair hangs on silicon springs. When the chip is level, the mass sits in the middle. When it is tilted, gravity pulls it sideways, and the chip measures how far.
+• The signal is a = g · sin θ. The curve is steep near level, so small tilts show up well. Near 90° it is flat, and the chip hardly feels a change.
+• Small angles mean small signals: 1° gives 17 thousandths of gravity (17 mg), 0.01° only 0.17 mg. On a bar 1 m long, that is 17 mm and 0.17 mm at the far end.
+
+Heat and vibrations disturb it, so the temperature is corrected and many readings are averaged. And it cannot feel a turn about the vertical, because gravity stays the same. For that your phone has a compass.
+
+#MEMS #Sensors #Instrumentation #GeotechnicalEngineering

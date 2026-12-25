@@ -1,0 +1,14 @@
+Why can pumping groundwater crack the house next door?
+
+To dig a dry pit below the water table, the water is pumped down first. But the water table does not drop only inside the pit. It bends far beyond it, and under the neighbours the soil loses the lift of the water. Its grains have to carry more, so the ground squeezes together and settles.
+
+The example in the video: the water table falls by 3 m (γ = 18 kN/m³ above it, γsat = 20 kN/m³ below it).
+• Pore pressure below: 3 × 9.81 = 29 kPa less
+• Weight of the soil above: 3 × 2 = 6 kPa less
+• Effective stress: 23 kPa more, like adding more than a metre of soil on top
+
+The settlement is larger near the pit than far from it, and this difference is what cracks walls. Soft clay makes it worse, and slower.
+
+What helps: pump less, cut the water off with a deeper wall, or put the pumped water back into the ground near the buildings.
+
+#Dewatering #Groundwater #SoilMechanics #GeotechnicalEngineering

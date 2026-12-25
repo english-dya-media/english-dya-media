@@ -1,0 +1,13 @@
+How do we measure water pressure inside the ground?
+
+The simplest way is an open pipe with a filter at its tip. Water comes in until it balances the pressure outside, and the height of the water above the tip gives the pressure: u = γw · h.
+
+The example in the video:
+• Water 4.2 m above the tip: 9.81 × 4.2 = 41 kPa
+• After a storm: 60 kPa
+
+In clay an open pipe is slow, because it needs a lot of water to fill, and it can lag behind by days or weeks. A sealed sensor with a thin membrane needs almost no water, so it follows the pressure almost at once.
+
+Why it matters: when the water takes more of the load, the grains press less on each other, and the slope gets weaker. In many slopes the pore pressure rises before anything moves, so the piezometer can give the first warning.
+
+#Piezometer #Monitoring #SlopeStability #GeotechnicalEngineering

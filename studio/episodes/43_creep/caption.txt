@@ -1,0 +1,13 @@
+Why can a building on soft clay keep settling for a hundred years?
+
+At first, water is squeezed out of the clay and the building goes down fast. After some years that is over, and it should stop. But the grains keep sliding past each other, very slowly. Engineers call it creep.
+
+It follows a strange clock, where every step takes ten times longer. The example in the video, 5 m of soft clay:
+• From year 1 to year 10: 50 mm
+• From year 10 to year 100: another 50 mm
+
+The same settlement, in ten times the time. In peat it is much worse and can go on for generations.
+
+So on soft ground, ask how much is still to come.
+
+#Settlement #SoftClay #Creep #GeotechnicalEngineering

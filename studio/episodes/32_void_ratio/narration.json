@@ -1,0 +1,20 @@
+{
+ "title": "Void ratio",
+ "voice": "af_heart",
+ "lines": {
+  "L0": "This jar is full of sand. | Is there still room for water?",
+  "L1": "Pour it in, slowly. | Almost four hundred milliliters disappear.",
+  "L2": "The grains touch each other, | but there are gaps between them.",
+  "L3": "Here, thirty-eight percent of the jar is gaps. | That's the porosity.",
+  "L4": "Divide the gaps by the grains, | and you get the void ratio: zero point six.",
+  "L5": "Now shake the jar. | The grains move closer, and the sand goes down.",
+  "L6": "Fewer gaps, | stronger sand.",
+  "L7": "Dry, one liter of this sand weighs one point six kilograms. | Full of water, it weighs two kilograms.",
+  "L8": "The same sand, | almost a quarter heavier.",
+  "L9": "That extra weight pushes on walls, | and on everything below.",
+  "L10": "So before you trust the ground, ask: | how much of it is empty?"
+ },
+ "gap": 0.46,
+ "gaps": {},
+ "tail": 2.0
+}

@@ -1,0 +1,12 @@
+Why can the bottom of a pit come up?
+
+Dig a pit in soft clay between two strong walls. The clay outside is still there and still heavy, so it presses down, moves in under the walls and pushes the bottom up. Engineers call it base heave.
+
+The example in the video: a pit 10 m wide in clay with a strength of 30 kPa.
+• 4 m deep: safety factor 2.4
+• 8 m deep: 1.3
+• 11 m deep: just below 1. The street sinks and the bottom comes up
+
+A stronger wall alone does not help, because the clay goes under it. What helps is a wall that goes deeper, digging in small steps, or stronger clay below the pit.
+
+#Excavation #DeepExcavation #SoftClay #GeotechnicalEngineering

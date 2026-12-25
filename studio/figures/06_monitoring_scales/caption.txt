@@ -1,0 +1,15 @@
+What is the best place to watch a slope from: orbit, the ground, or a borehole?
+
+None of them alone. Each one sees something that the others miss.
+
+Reading the figure:
+
+• Radar satellites see whole valleys, and their archives let you look back in time. They miss what happens at depth and between two passes.
+• Ground surveys with prisms, satellite positioning or ground radar follow one slope often and in detail. They miss the depth as well.
+• Boreholes show the slip surface, its depth and the water pressure. They miss everything a few metres away.
+
+A sensible order follows from this. The satellite finds the slopes that move, the ground survey shows how they move, and the borehole shows where they slide.
+
+Start with the question you want to answer, and pick the view that can answer it.
+
+#SlopeMonitoring #Landslides #InSAR #GeotechnicalEngineering

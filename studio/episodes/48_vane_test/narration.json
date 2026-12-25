@@ -1,0 +1,20 @@
+{
+ "title": "Vane test",
+ "voice": "af_heart",
+ "lines": {
+  "L0": "How do you measure the strength of clay, | without digging it out?",
+  "L1": "Push a cross with four blades | into the ground.",
+  "L2": "Then turn it, slowly. | The clay holds it back.",
+  "L3": "Measure the torque, | until the clay gives way.",
+  "L4": "The blades cut out a cylinder. | Its whole surface resists.",
+  "L5": "So the strength is the torque, | divided by the size of that cylinder.",
+  "L6": "This vane is sixty-five millimeters wide. | It takes thirty newton meters.",
+  "L7": "That gives thirty kilopascals. | It's a soft clay.",
+  "L8": "Now spin it ten times, and measure again. | Only ten kilopascals are left.",
+  "L9": "Two thirds of the strength is gone, | just because the clay was stirred.",
+  "L10": "So keep trucks off soft clay, | before you build on it."
+ },
+ "gap": 0.46,
+ "gaps": {},
+ "tail": 2.0
+}

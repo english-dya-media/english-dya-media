@@ -1,0 +1,15 @@
+An open pipe or a sealed sensor: which one tells you the water pressure in the ground?
+
+In sand, both do. In clay, the pipe is late.
+
+Reading the figure:
+
+• Open standpipe: water has to flow in from the ground before its level can rise. In clay this can take days or weeks, so the pipe shows a storm late and never shows the peak.
+• Sealed electric sensor: a thin membrane feels the pressure directly, and almost no water has to move. It follows the real pressure closely.
+• The two curves show the same storm, seen by both.
+
+Each has its place. The pipe is simple and cheap, can be checked with a tape, and lasts for decades. The sensor is automatic and fast, several fit into one hole, and it can raise an alarm. But once it is grouted in, you cannot take it out and check it.
+
+Ask how fast the pressure can change, and choose the instrument that can keep up.
+
+#Piezometer #PorePressure #Instrumentation #GeotechnicalEngineering

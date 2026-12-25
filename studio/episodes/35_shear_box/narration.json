@@ -1,0 +1,20 @@
+{
+ "title": "The shear box",
+ "voice": "af_heart",
+ "lines": {
+  "L0": "How do you measure | the strength of sand?",
+  "L1": "Put it in a metal box, | that is cut into two halves.",
+  "L2": "Press down with fifty kilopascals. | Then push the top half sideways.",
+  "L3": "The sand holds. | Then it gives way, at thirty-five.",
+  "L4": "Press with one hundred. | Now it gives way at seventy.",
+  "L5": "With one hundred fifty, | it takes one hundred five.",
+  "L6": "Plot the three points. | They fall on one straight line.",
+  "L7": "Its slope is the friction angle. | Here, thirty-five degrees.",
+  "L8": "So the harder you press the grains together, | the more they hold.",
+  "L9": "With no pressure at all, dry sand has no strength. | It runs through your fingers.",
+  "L10": "Three small tests, | and you can design a wall."
+ },
+ "gap": 0.46,
+ "gaps": {},
+ "tail": 2.0
+}

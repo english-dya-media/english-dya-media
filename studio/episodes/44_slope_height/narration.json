@@ -1,0 +1,20 @@
+{
+ "title": "Slope height",
+ "voice": "af_heart",
+ "lines": {
+  "L0": "Can a slope be too high?",
+  "L1": "It depends | on what it's made of.",
+  "L2": "In dry sand, the weight drives the slide. | But the same weight makes the friction.",
+  "L3": "Build it twice as high, | and both of them double.",
+  "L4": "So the safety factor stays the same: | one point three, at any height.",
+  "L5": "Clay is different. | At first, its strength doesn't grow with the load.",
+  "L6": "Five meters high, | the safety factor is one point eight.",
+  "L7": "Ten meters high, with the same clay, and the same angle: | zero point nine.",
+  "L8": "Twice the height, | half the safety.",
+  "L9": "So in sand, watch the angle. | In clay, watch the height too.",
+  "L10": "A small cut that stands | tells you nothing about a deep one."
+ },
+ "gap": 0.46,
+ "gaps": {},
+ "tail": 2.0
+}

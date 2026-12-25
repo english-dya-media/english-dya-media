@@ -1,0 +1,15 @@
+How does a falling rock move: through the air, in jumps, or rolling?
+
+That depends mostly on the slope below it.
+
+Reading the figure:
+
+• Free fall, on very steep faces above about 70°. Only gravity acts, and the speed grows with the height of the fall.
+• Bounce, on steep slopes. Hard rock throws the block back, soft soil swallows energy, and some blocks break.
+• Roll and slide, on gentler slopes below about 45°. Round blocks roll far, flat ones slide and stop. Trees slow both down.
+
+The energy is large. A block of 1 m³ (2.6 tonnes) has about 510 kJ after a free fall of 20 m, like a car at 100 km/h.
+
+For protection both parts of the motion matter. How high the rock bounces sets the height of a net, and how hard it hits sets its strength.
+
+#Rockfall #RockMechanics #NaturalHazards #GeotechnicalEngineering

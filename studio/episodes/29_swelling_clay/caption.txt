@@ -1,0 +1,15 @@
+Why do some houses crack every dry season?
+
+Some clays drink water and swell, then shrink when they dry. Near the surface the ground goes up and down with the seasons. Deeper down the moisture hardly changes, and nothing moves. The part that moves is called the active zone.
+
+The example in the video:
+• An active zone 3 m deep that swells by 2 % on average
+• Movement at the surface: 0.02 × 3 m = 60 mm
+
+Under a house the middle stays evenly damp while the edges dry out. The edges go down, the middle does not, and the walls crack.
+
+What helps: foundations that go below the active zone, no thirsty trees close to the house, and no leaking pipes.
+
+The depth of the active zone depends on the climate and on the clay, so it has to be found on site.
+
+#ExpansiveSoils #Foundations #SoilMechanics #GeotechnicalEngineering

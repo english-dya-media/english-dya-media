@@ -1,0 +1,13 @@
+How do you measure the strength of clay without digging it out?
+
+Push a cross with four blades into the ground and turn it slowly. The clay holds it back until it gives way. The blades cut out a cylinder, and its whole surface resists, so the strength is the torque divided by the size of that cylinder.
+
+The example in the video, a vane 65 mm wide:
+• 30 N·m of torque means a strength of 30 kPa, a soft clay
+• Spun ten times and measured again: only 10 kPa
+
+Two thirds of the strength is gone, just because the clay was stirred. Some clays lose far more than that.
+
+So keep trucks off soft clay before you build on it.
+
+#SiteInvestigation #SoftClay #VaneTest #GeotechnicalEngineering

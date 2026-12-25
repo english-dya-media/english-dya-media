@@ -1,0 +1,14 @@
+One pile settles 5 mm. What do nine piles do, with the same load on each?
+
+More like 15 mm. One pile presses on a small piece of ground around it. Put nine of them together and these pieces overlap, so the group works like one big block and presses much deeper.
+
+A rough rule for piles in clay: the settlement grows with the square root of the number of piles.
+• 1 pile: 5 mm
+• 4 piles: 10 mm
+• 9 piles: 15 mm
+
+With soft clay below the tips it can be far worse, and a test on a single pile will not show it.
+
+Never judge a group by one pile.
+
+#PileFoundations #Settlement #Foundations #GeotechnicalEngineering

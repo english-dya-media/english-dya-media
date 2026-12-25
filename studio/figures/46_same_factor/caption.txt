@@ -1,0 +1,15 @@
+Two slopes have the same factor of safety, 1.3. Are they equally safe?
+
+Not if you know one of them much better than the other.
+
+Reading the figure:
+
+• Slope A: well-known ground, so the factor of safety is 1.3 ± 0.1. The chance that the real value lies below 1 is about 1 in 740.
+• Slope B: little-known ground, so it is 1.3 ± 0.3. The chance is about 1 in 6.
+• The red area is the part of slope B's curve that lies below 1, where the slope fails.
+
+The average is the same, the risk is very different. More boreholes and tests do not raise the factor of safety. They make the number more reliable, and sometimes that is worth more than a flatter slope.
+
+The values are illustrative and assume a normal distribution. In practice the scatter has to be estimated from the site, and that is the hard part.
+
+#SlopeStability #Reliability #RiskAssessment #GeotechnicalEngineering

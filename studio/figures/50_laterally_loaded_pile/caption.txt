@@ -1,0 +1,15 @@
+Push the top of a pile sideways. Which part of it does the work?
+
+Mostly the upper part. The soil beside the pile acts like a row of springs, and the deeper you go, the less of the push is left.
+
+Reading the figure:
+
+• Movement is largest at the top. Further down, almost nothing happens.
+• Bending is largest a bit below the surface, and that is where the steel is needed.
+• The springs are not linear. Near the surface the soil is weak and moves most, so it gives way first. The load then goes deeper, and the largest bending moment moves down with it. Engineers describe this with p–y curves.
+
+The shapes come from the classic solution for a long pile on elastic springs (Hetényi, 1946).
+
+You meet this problem under wind turbines, bridges and jetties, and in piles that hold a moving slope. A longer pile often changes little. Better soil near the top helps far more.
+
+#PileFoundations #SoilStructureInteraction #Foundations #GeotechnicalEngineering

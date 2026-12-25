@@ -1,0 +1,20 @@
+{
+ "title": "Hazen rule",
+ "voice": "af_heart",
+ "lines": {
+  "L0": "Can one sieve test tell you | how fast water runs through sand?",
+  "L1": "Shake the sand through a stack of sieves. | Each one stops smaller grains.",
+  "L2": "That gives a curve: | how much of the sand is finer than each size.",
+  "L3": "Now find the finest ten percent. | Here, they are smaller than zero point two millimeters.",
+  "L4": "Why the finest? | Because small grains fill the gaps, and water needs the gaps.",
+  "L5": "Allen Hazen found a simple rule, in the eighteen nineties. | Square that size.",
+  "L6": "Zero point two, squared, is zero point zero four. | That's the permeability, in centimeters per second.",
+  "L7": "In one day, | that's about thirty-five meters.",
+  "L8": "Half the grain size, | and water runs four times slower.",
+  "L9": "It's only an estimate, | for clean, loose sand.",
+  "L10": "But it costs one sieve test, | and one minute."
+ },
+ "gap": 0.46,
+ "gaps": {},
+ "tail": 2.0
+}

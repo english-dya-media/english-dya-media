@@ -1,0 +1,16 @@
+Your sensor shows three decimals. Does that make it a good one?
+
+Not by itself. Accuracy, precision and resolution are three different things, and they are easy to mix up.
+
+Reading the figure:
+
+• Accurate and precise: on the spot, every time.
+• Precise, not accurate: always the same mistake.
+• Accurate, not precise: right only on average.
+• Resolution is the smallest change a display can show. A screen with three decimals can hang on a sensor that is wrong in the first one.
+
+On a slope, the trend counts. A precise sensor with a shift gives the wrong level, but you still see the slope speed up. A scattered one may be right on average, while a single reading tells you nothing.
+
+To find out what you have, read the same point ten times: that is the precision. Then compare it with something you know: that is the accuracy. And do it on site, where the sensor has to work.
+
+#Instrumentation #SlopeMonitoring #Measurement #GeotechnicalEngineering

@@ -1,0 +1,20 @@
+{
+ "title": "Bottom burst",
+ "voice": "af_heart",
+ "lines": {
+  "L0": "The pit is dry. | Then its bottom bursts open. Why?",
+  "L1": "Below the clay there is sand, | full of water under pressure.",
+  "L2": "The clay is a lid. | Its weight holds the water down.",
+  "L3": "Every meter you dig | makes the lid thinner.",
+  "L4": "But the water below still pushes up, | with ninety-eight kilopascals.",
+  "L5": "Dig five meters, and seven meters of clay are left. | The safety factor is one point four.",
+  "L6": "At six meters, | one point two.",
+  "L7": "At seven, | it's below one.",
+  "L8": "The lid lifts, and cracks. | Water and sand rush in.",
+  "L9": "Until that moment, the pit looks dry and safe. | That's the trap.",
+  "L10": "The cure: wells that lower the pressure, | before you dig."
+ },
+ "gap": 0.46,
+ "gaps": {},
+ "tail": 2.0
+}

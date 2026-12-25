@@ -1,0 +1,14 @@
+This jar is full of sand. Is there still room for water?
+
+Quite a lot of it. The grains touch each other, but more than a third of the jar is empty space between them.
+
+The example in the video, one litre of sand:
+• Water that fits in: about 380 ml, so the porosity is 38 %
+• Void ratio, the gaps divided by the grains: 0.38 / 0.62 = 0.61
+• Dry, it weighs 1.64 kg. Full of water, 2.02 kg, almost a quarter more
+
+Shake the jar and the sand goes down: fewer gaps, stronger sand. When the gaps fill with water, the extra weight pushes on walls and on everything below.
+
+Before you trust the ground, ask how much of it is empty.
+
+#SoilMechanics #Porosity #GeotechnicalEngineering #CivilEngineering

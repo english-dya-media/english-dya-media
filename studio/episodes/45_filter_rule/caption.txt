@@ -1,0 +1,13 @@
+How can gravel stop sand, but let water through?
+
+Water that runs out of the ground takes grains with it. First a few, then a hole: many dams have failed like that. So engineers put a filter where the water comes out.
+
+The filter has two jobs, and Karl Terzaghi turned them into two limits for its finest part (D15):
+• Hold the soil: at most 4 times the coarse grains of the soil (d85)
+• Let the water go: at least 4 times the fine grains of the soil (d15)
+
+The example in the video: for a sand with d15 = 0.1 mm and d85 = 0.5 mm, the filter needs a D15 between 0.4 and 2 mm. Too fine, and the water cannot get out. Too coarse, and the sand walks through.
+
+It does not have to stop every grain. It stops the big ones, and they stop the small ones.
+
+#Dams #InternalErosion #Drainage #GeotechnicalEngineering

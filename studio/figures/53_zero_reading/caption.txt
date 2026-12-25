@@ -1,0 +1,15 @@
+Which reading of a monitoring campaign matters most?
+
+The first one. Every instrument measures the change since its first survey, so this zero reading decides what you will ever be able to see.
+
+Reading the figure:
+
+• Start before the works (1), and all the movement that the works cause is in the record.
+• Start late (2), and the record begins at zero although the slope has already moved. What happened before is lost for good.
+• The slope and the instrument are the same, but the two reports show very different numbers.
+
+A good zero is taken more than once, before anything changes, and with the same method that will be used later. The scatter of these first readings shows what is noise and what is movement.
+
+Ground is never quite still, either. If there is time, read it over a wet and a dry season before the works begin. Then you know what is normal for this slope.
+
+#SlopeMonitoring #Instrumentation #Excavation #GeotechnicalEngineering

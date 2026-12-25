@@ -1,0 +1,20 @@
+{
+ "title": "Filter rule",
+ "voice": "af_heart",
+ "lines": {
+  "L0": "How can gravel stop sand, | but let water through?",
+  "L1": "Water runs out of the ground, | and takes grains with it.",
+  "L2": "First a few grains. Then a hole. | Many dams have failed like that.",
+  "L3": "So engineers put a filter | where the water comes out.",
+  "L4": "The filter has two jobs. | First, it must hold the soil.",
+  "L5": "It doesn't have to stop every grain. | It stops the big ones, and they stop the small ones.",
+  "L6": "Second, it must let the water go. | So its gaps can't be too small.",
+  "L7": "Karl Terzaghi turned that into two limits.",
+  "L8": "For this sand, the finest part of the filter | must be between zero point four, and two millimeters.",
+  "L9": "Too fine, and water can't get out. | Too coarse, and the sand walks through.",
+  "L10": "A good filter does both: | it holds the soil, and lets the water go."
+ },
+ "gap": 0.46,
+ "gaps": {},
+ "tail": 2.0
+}

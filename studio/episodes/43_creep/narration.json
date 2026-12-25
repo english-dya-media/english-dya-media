@@ -1,0 +1,20 @@
+{
+ "title": "Creep settlement",
+ "voice": "af_heart",
+ "lines": {
+  "L0": "Why can a building on soft clay | keep settling for a hundred years?",
+  "L1": "At first, water leaves the clay. | The building goes down fast.",
+  "L2": "After some years, the extra pressure is gone. | It should stop.",
+  "L3": "But it doesn't. | The grains keep sliding, very slowly.",
+  "L4": "Engineers call it creep.",
+  "L5": "And it follows a strange clock. | Every step takes ten times longer.",
+  "L6": "Take five meters of clay. | From year one to year ten, it settles fifty millimeters.",
+  "L7": "From year ten to year one hundred, | fifty more.",
+  "L8": "The same settlement, | in ten times the time.",
+  "L9": "In peat, it's much worse. | It can go on for generations.",
+  "L10": "So on soft ground, don't ask if it stops. | Ask how much is still to come."
+ },
+ "gap": 0.46,
+ "gaps": {},
+ "tail": 2.0
+}

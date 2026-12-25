@@ -1,0 +1,14 @@
+Why does wet sand turn dry around your foot?
+
+It looks as if you squeeze the water out. The opposite happens. The grains on a beach are packed tight, and to move they have to climb over each other. So the sand takes more space, the gaps grow, and the water from the surface runs down to fill them.
+
+Osborne Reynolds explained this in 1885 and called it dilatancy.
+
+The same climb makes dense sand strong:
+• Loose sand: a friction angle of about 33°
+• Dense sand: it can pass 40° at its peak
+• Keep pushing, and the extra strength is gone, because the sand has loosened
+
+Next time you walk on a beach, you are doing a soil test.
+
+#SoilMechanics #Dilatancy #ShearStrength #GeotechnicalEngineering

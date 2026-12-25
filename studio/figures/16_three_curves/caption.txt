@@ -1,0 +1,16 @@
+Displacement, velocity or acceleration: which curve warns you first?
+
+All three describe the same movement. Velocity is the slope of the displacement curve, and acceleration is the slope of the velocity curve.
+
+Reading the figure:
+
+• Displacement is how far the slope has moved. At the red line it still looks harmless.
+• Velocity is how fast it moves. At the red line it has left its usual range.
+• Acceleration shows if it gets faster or slower. It has stayed above zero for a while, so this movement is not calming down.
+• In the wet spell the slope was fast too, but then the acceleration turned negative and it slowed down again.
+
+There is a price. Every step from one curve to the next makes the noise bigger, so smooth the readings before you subtract them.
+
+Look at all three, and trust a change that lasts.
+
+#SlopeMonitoring #Landslides #EarlyWarning #GeotechnicalEngineering

@@ -1,0 +1,15 @@
+The rain has stopped. Is the slope safe now?
+
+The top few metres perhaps. Deep down, the water pressure may still be rising.
+
+Reading the figure:
+
+• Shallow (1): the pressure follows the storm, fast and sharp.
+• Deeper (2): the peak comes later and is lower.
+• Deep (3): it comes after the storm is over, weak and spread out.
+
+Pressure moves through soil like heat through a wall, and twice as deep takes about four times as long. That is why shallow slides come during the storm, while deep ones can come days or weeks later, after a long wet season.
+
+Two things follow for monitoring. Do not stop reading when the rain stops, and put the sensors at the depth where the slope slides.
+
+#PorePressure #Landslides #SlopeMonitoring #GeotechnicalEngineering

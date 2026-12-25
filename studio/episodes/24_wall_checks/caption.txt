@@ -1,0 +1,15 @@
+How can a retaining wall fail?
+
+Three ways to check first: it slides along its base, it tips over its toe, or the ground under the toe gives way.
+
+The example in the video: a concrete gravity wall 4 m high, 0.6 m wide at the top and 2.2 m at the base, holding dry sand (φ′ = 30°, γ = 18 kN/m³).
+• Push of the sand: 48 kN per metre. Weight of the wall: 134 kN per metre
+• Sliding: 134 × tan 30° / 48 = 1.6
+• Tipping: 191 / 64 = 3.0
+• Bearing: 86 kPa at the toe, where this ground can take 300 kPa
+
+Now let water fill the sand behind the wall. The push goes from 48 to 106 kN per metre, the safety factor against sliding falls to 0.7, and the wall moves.
+
+That is why every good retaining wall has a drain behind it. In design, the stability of the whole slope is checked as well.
+
+#RetainingWalls #Drainage #SoilMechanics #GeotechnicalEngineering

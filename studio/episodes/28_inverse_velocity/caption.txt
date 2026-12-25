@@ -1,0 +1,15 @@
+Can we predict the day a slope will fail?
+
+Sometimes. Before many slopes fail, they speed up, and the curve of movement gets steeper and steeper. Plot one divided by the velocity instead, and the points often fall close to a straight line. Where this line reaches zero is the estimated time of failure (Fukuzono, 1985).
+
+The example in the video, with illustrative readings:
+• Day 0: 1 mm/day, so 1/v = 1
+• Day 10: 2 mm/day, so 1/v = 1/2
+• Day 15: 4 mm/day, so 1/v = 1/4
+• The line reaches zero on day 20
+
+It is a forecast, not a promise. The line can curve, a heavy rain can speed everything up, and some slopes slow down again. So the estimate is updated with every new reading and never used alone.
+
+Even so, it can give enough time to close a road.
+
+#Landslides #Monitoring #EarlyWarning #GeotechnicalEngineering

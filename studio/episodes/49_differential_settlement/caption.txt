@@ -1,0 +1,16 @@
+A house sinks 5 cm, and nothing cracks. How?
+
+If everything goes down together, the walls do not feel it. What hurts is the difference between one column and the next.
+
+The example in the video: two columns 6 m apart.
+• 12 mm of difference, 1/500: the safe side
+• 20 mm, 1/300: walls often start to crack
+• 40 mm, 1/150: the frame itself can be damaged
+
+The limits go back to Skempton and MacDonald (1956) and Bjerrum (1963), who looked at how real buildings had fared.
+
+One side sinks more when the ground is softer there, when it carries more load, or when somebody digs a pit next door. A stiff foundation helps, because the house then moves as one piece.
+
+Do not only ask how much it settles. Ask how evenly.
+
+#Settlement #Foundations #StructuralEngineering #GeotechnicalEngineering

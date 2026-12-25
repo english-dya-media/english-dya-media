@@ -1,0 +1,13 @@
+How can soil pull a pile down?
+
+A pile goes through soft clay into firm ground, and normally the soil around it holds it up. Put new fill on top, and the clay starts to settle. Once it moves down more than the pile, the friction turns around: the clay hangs on the pile and drags it down. This is negative skin friction.
+
+The example in the video: 8 m of clay around a pile 0.5 m in diameter, with 20 kPa of friction.
+• π × 0.5 × 8 × 20 = 251 kN, almost 26 tonnes
+• This is added to the load of the building
+
+Below the neutral plane, where pile and soil move by the same amount, the soil holds the pile up again.
+
+It often starts years after construction, when someone raises the ground or lowers the water table. So before you raise the ground beside a building on piles, ask what the piles will feel.
+
+#Piles #NegativeSkinFriction #SoilMechanics #GeotechnicalEngineering

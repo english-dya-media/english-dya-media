@@ -1,0 +1,14 @@
+How deep can you cut clay straight down, with no support?
+
+Dry sand falls at once. Clay holds itself together, so a cut can stand for a while. But every metre adds weight, and at some depth the weight wins.
+
+The example in the video: a clay with an undrained strength of 25 kPa and a unit weight of 18 kN/m³.
+• On paper: 4 × 25 / 18 = 5.6 m
+• With a crack at the top: 2.67 × 25 / 18 = 3.7 m
+• With rain in the crack, or once the clay has softened: even less
+
+These are the depths at which it falls, not safe depths. A cut can fall without warning, and one cubic metre of clay weighs almost two tonnes.
+
+Never trust a cut because it stands. Support it before anyone goes in.
+
+#Excavation #TrenchSafety #SoilMechanics #GeotechnicalEngineering

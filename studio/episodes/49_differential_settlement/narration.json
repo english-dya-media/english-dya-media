@@ -1,0 +1,20 @@
+{
+ "title": "Differential settlement",
+ "voice": "af_heart",
+ "lines": {
+  "L0": "A house sinks five centimeters, | and nothing cracks. How?",
+  "L1": "If everything goes down together, | the walls don't feel it.",
+  "L2": "What hurts | is the difference.",
+  "L3": "Take two columns, six meters apart. | One goes down twenty millimeters more than the other.",
+  "L4": "Divide the two: | one in three hundred.",
+  "L5": "That's where walls | often start to crack.",
+  "L6": "At forty millimeters, one in one hundred fifty, | the frame itself can be damaged.",
+  "L7": "To avoid cracks, stay below one in five hundred. | Here, that's twelve millimeters.",
+  "L8": "Why does one side sink more? | Softer ground, more load, or a new pit next door.",
+  "L9": "A stiff foundation helps. | It makes the house move as one piece.",
+  "L10": "So don't only ask how much it settles. | Ask how evenly."
+ },
+ "gap": 0.46,
+ "gaps": {},
+ "tail": 2.0
+}

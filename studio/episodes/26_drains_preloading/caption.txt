@@ -1,0 +1,13 @@
+How do you make clay settle in months instead of years?
+
+Clay settles only as fast as its water can leave, and the time grows with the square of the distance the water has to travel. So engineers use two tricks. Vertical drains give the water a short way out, sideways. Extra fill on top squeezes the clay harder, so that it settles before the building comes.
+
+The example in the video: 4 m of clay over rock, cv = 2 m² per year, time for 90 % of the settlement.
+• Without drains the way out is 4 m: t = 0.848 × 4² / 2 = 6.8 years
+• With drains it is about 1 m: roughly 16 times faster, or about 5 months
+
+The second number is a rough estimate with the square law. Design uses radial flow towards each drain, and includes the soil that is disturbed when the drain is pushed in.
+
+Then the extra fill is removed, and the building stands on ground that has already moved.
+
+#Consolidation #GroundImprovement #SoilMechanics #GeotechnicalEngineering

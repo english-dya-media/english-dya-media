@@ -1,0 +1,15 @@
+What happens to the ground when a footing fails?
+
+There are three ways, and the density of the soil decides which one you get.
+
+Reading the figure:
+
+• General shear (dense sand, stiff clay): a wedge pushes the soil out to both sides, and the ground beside the footing rises. The load reaches a clear peak, then comes the collapse.
+• Local shear (medium dense sand): the slip surfaces end inside the soil. There is no clear peak.
+• Punching (loose sand, soft soil): the footing cuts its way down, and the ground beside it hardly moves. It sinks steadily.
+
+The looser the soil, the more it is squeezed instead of being pushed aside.
+
+Number 1 carries a high load, but fails suddenly and often to one side. Number 3 fails slowly, by settling. In loose or soft ground, settlement is the limit long before the load is, so that is what you design for.
+
+#Foundations #BearingCapacity #SoilMechanics #GeotechnicalEngineering

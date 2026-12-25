@@ -1,0 +1,13 @@
+Why must a basement wall be stronger than a garden wall?
+
+Soil pushes both of them sideways, but not equally hard. A garden wall can lean out a little, so the soil relaxes and pushes less. A basement wall is held by the floors and cannot move, so the soil behind it stays at rest and keeps pushing.
+
+The example in the video: a wall 3 m deep in sand (friction angle 30°, unit weight 18 kN/m³).
+• The wall can move: one third of the vertical pressure goes sideways, 27 kN per metre of wall
+• The wall cannot move: one half goes sideways, 40 kN per metre of wall
+
+Half as much again, from the same sand. Design a basement wall with the smaller number, and it may crack.
+
+So the first question is whether the wall can move.
+
+#RetainingWalls #EarthPressure #GeotechnicalEngineering #CivilEngineering

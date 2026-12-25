@@ -1,0 +1,14 @@
+Your inclinometer shows no movement. Is the slope stable, or is the borehole too short?
+
+An inclinometer adds up small tilts from the bottom of the pipe to the top. It takes for granted that the bottom does not move.
+
+Reading the figure:
+
+• Pipe 1 ends inside the sliding mass. It travels with the slide, bottom included. The profile stays straight, and all looks calm.
+• Pipe 2 goes through the slip surface into stable ground. The profile has a step, which shows where the slope slides and by how much it has moved.
+
+So drill several metres into ground that surely stands still. If you are in doubt, survey the top of the pipe from outside as well. When the survey sees the top moving and the inclinometer does not, the pipe is too short.
+
+A few more metres of drilling cost less than years of readings that show nothing.
+
+#Inclinometer #SlopeMonitoring #Landslides #GeotechnicalEngineering

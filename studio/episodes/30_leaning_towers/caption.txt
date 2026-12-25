@@ -1,0 +1,14 @@
+Why does a tower start to lean?
+
+Put a tower on soft clay and it settles. If the clay is the same everywhere, it goes down straight. If one side is softer, that side goes down more, and the tower tilts.
+
+The example in the video: a tower 10 m wide and 40 m tall.
+• One side settles 50 mm, the other 150 mm
+• Tilt: 100 mm / 10 m = 1/100
+• The top leans out by 40 cm
+
+Now the weight moves over, and the low side carries more. So it settles more, and leans more. If the ground is too soft for the height of the tower, this loop never stops (engineers call it leaning instability).
+
+The tower itself is usually fine. It is the ground that needs help: piles to a firm layer, or soil taken out with care from below the high side, as was done in Pisa.
+
+#LeaningTower #Settlement #Foundations #GeotechnicalEngineering

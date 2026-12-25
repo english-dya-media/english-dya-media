@@ -1,0 +1,17 @@
+Does a slope collapse as soon as an earthquake shakes it harder than it can resist?
+
+Usually not at once. It slides a little, stops, and slides again with the next push. Nathan Newmark presented this idea in 1965.
+
+Reading the figure:
+
+• Top: the shaking of the ground. The dashed line is what the slope can resist.
+• Middle: each time the shaking passes that line, the mass starts to slide. Soon after, it stops again.
+• Bottom: it never goes back, so the steps add up to the movement that stays.
+
+The curves were computed for an invented signal.
+
+This changes the question. A factor of safety below 1 for an instant is not a collapse, so ask how far the slope moves. Millimetres are harmless, metres are not.
+
+One warning: this assumes that the soil keeps its strength. If it gets weaker while it slides, as loose wet sand can, it is far worse.
+
+#Earthquakes #SlopeStability #Landslides #GeotechnicalEngineering

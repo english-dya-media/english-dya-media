@@ -1,0 +1,15 @@
+Why can the foot of a slope lose its strength although nobody cut it or loaded it?
+
+The reason can be water that comes from far above. Rain enters a sand layer high on the hill. Down in the valley the same layer is closed by clay, so the water stands under pressure.
+
+Reading the figure:
+
+• The dashed blue line is the level the water wants to reach. Under the toe it lies above the ground, so a pipe put into the sand fills up like a fountain.
+• The water lifts the clay. Its weight no longer gives friction.
+• The toe holds the slope. When it lets go, the rest starts to move.
+
+A simple check: 5 m of clay weigh 5 × 19 = 95 kPa. Water that stands 5 m above the ground pushes with 10 × 9.81 = 98 kPa. The lid floats.
+
+What helps: relief wells, weight on the toe, and no digging there before the pressure has been measured.
+
+#Groundwater #Landslides #SlopeStability #GeotechnicalEngineering

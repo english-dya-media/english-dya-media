@@ -1,0 +1,20 @@
+{
+ "title": "Empty pool",
+ "voice": "af_heart",
+ "lines": {
+  "L0": "Why can an empty pool | pop out of the ground?",
+  "L1": "A pool is a boat, made of concrete. | When it's full, it's too heavy to move.",
+  "L2": "This one is eight meters long, four meters wide, | and one and a half meters deep.",
+  "L3": "The concrete weighs thirty-six tonnes. | The water inside, forty-eight more.",
+  "L4": "Now empty it for cleaning. | Forty-eight tonnes are gone.",
+  "L5": "But there is water outside too, | hidden in the soil.",
+  "L6": "It pushes up on the floor. | The higher it stands, the harder it pushes.",
+  "L7": "When it stands one meter above the base, | it pushes with thirty-seven tonnes.",
+  "L8": "That's more than the pool weighs. | So the pool goes up.",
+  "L9": "Pipes break, | and the floor cracks.",
+  "L10": "So check the groundwater, | before you pull the plug."
+ },
+ "gap": 0.46,
+ "gaps": {},
+ "tail": 2.0
+}
