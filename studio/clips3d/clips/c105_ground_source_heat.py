@@ -34,7 +34,7 @@ def build():
 
 
 def pose(t):
-    s_ = snow(); G.cut(None, key=round(s_, 1) > .5, topm=lambda x, y: np.full(np.shape(y), 1 if s_ > .5 else 0)); h = dr('drill', 2.4); zspan(bore_, mix(0, ZT, h), .0, h > .01); q = dr('pipe', 1.2); zb = mix(1.0, ZT + .55, q)
+    s_ = snow(); w_ = s_ > .5; G.cut(None, key=w_, topm=lambda x, y: np.full(np.shape(y), int(w_))); h = dr('drill', 2.4); zspan(bore_, mix(0, ZT, h), .0, h > .01); q = dr('pipe', 1.2); zb = mix(1.0, ZT + .55, q)
     for o, dy in ((p1, -.30), (p2, .30)): bar(o, (.10, YB + dy, zb), (.10, YB + dy, -.55 if q > .95 else min(3.4, zb + 12.5)), q > .01)
     vis(ub, q > .01); ub.location = (.10, YB, zb); g = dr('grt', 1.3); zspan(gt, ZT, mix(ZT, -.25, g), g > .01); w = dr('grt+.8', .3); vis(hd, w > .5); kr = IO('drill-.6', 'pipe+.4', .5, .4) if ON('drill-.6') and not HK() else 0.; rigpose(rig, -1.5, YB, 0., 0., .80 * kr)
     put(hp, -.9, -1.4, 0, 0., 1. if HK(.4) else POP('hp-.3', .5) if ON('hp-.3') else 0.); put(ppl[0], -2.2, 6.2, 0, -1.2, 1. if kr > .5 else 0.); put(ppl[1], -1.4, .4, 0, .6, 1. if kr > .5 or ON('back') else 0.)

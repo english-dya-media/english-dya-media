@@ -70,6 +70,7 @@ c103_rail_ballast
 c104_hillside_house
 c105_ground_source_heat
 c106_open_caisson
+c105_ground_source_heat
 c107_shallow_slide
 c108_wind_turbine
 c109_culvert_erosion
