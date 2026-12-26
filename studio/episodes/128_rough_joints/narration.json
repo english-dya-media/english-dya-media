@@ -1,0 +1,20 @@
+{
+ "title": "Rough cracks hold",
+ "voice": "af_heart",
+ "lines": {
+  "L0": "Two blocks, two cracks. | One is smooth, the other one is rough. | How far can you tilt them?",
+  "L1": "The smooth one starts to slide | at about thirty degrees.",
+  "L2": "The rough one holds on | until almost sixty.",
+  "L3": "Look closely. | The bumps fit into each other, like teeth.",
+  "L4": "To slide, the block has to climb over them first. | So the crack opens.",
+  "L5": "With a lot of weight on top, it can't climb. | It has to break the teeth off.",
+  "L6": "And once they are gone, | the rough crack is a smooth one.",
+  "L7": "That's why a slope that has moved once | moves again so easily.",
+  "L8": "And with clay in the crack, | the teeth don't even touch.",
+  "L9": "So geologists press a comb of thin needles on the rock, | and compare its shape with ten pictures.",
+  "L10": "A few millimeters of bumps | can hold up a mountain."
+ },
+ "gap": 0.46,
+ "gaps": {},
+ "tail": 2.0
+}

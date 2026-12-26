@@ -1,0 +1,20 @@
+{
+ "title": "How heavy is a cage of stones?",
+ "voice": "af_heart",
+ "lines": {
+  "L0": "Wire cages, full of stones. | Can they hold back a hillside?",
+  "L1": "There's no glue in there, and no concrete. | They do it with their weight.",
+  "L2": "Stone weighs twenty-six. | But a third of the cage is air. | So seventeen are left.",
+  "L3": "Three meters high, | one and a half meters wide on average: | that's nearly eight tons for every meter of wall.",
+  "L4": "The soil pushes with | less than three.",
+  "L5": "To slide, the wall would have to beat the friction below. | That's about five.",
+  "L6": "Five against three: | that's enough.",
+  "L7": "And the best thing is the air. | Water runs right through, | so no pressure can build up.",
+  "L8": "If the ground sinks a bit, | the wall just bends with it.",
+  "L9": "But the wire rusts. | After fifty years, | the cage has done its job.",
+  "L10": "Sometimes a good wall | is just a heavy pile of stones | that stays in shape."
+ },
+ "gap": 0.46,
+ "gaps": {},
+ "tail": 2.0
+}

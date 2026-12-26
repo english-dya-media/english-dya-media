@@ -1,0 +1,20 @@
+{
+ "title": "Sand or clay? The cone knows",
+ "voice": "af_heart",
+ "lines": {
+  "L0": "A steel cone goes down into the ground. | Nobody sees what's down there. | So how does it know what it's in?",
+  "L1": "It feels two things. | At the tip: how hard it has to push.",
+  "L2": "And on its sleeve: | how much the soil rubs.",
+  "L3": "In sand, the tip has a hard time: | twelve megapascals.",
+  "L4": "But sand hardly sticks to the sleeve: | seventy kilopascals.",
+  "L5": "In soft clay, the tip goes in easily: | one megapascal.",
+  "L6": "But clay sticks: | forty kilopascals.",
+  "L7": "Now divide the two. | Sand: less than one percent. | Clay: four percent.",
+  "L8": "So one number, every two centimeters, | tells you which layer you're in.",
+  "L9": "It isn't perfect. | Mixed soils can fool it.",
+  "L10": "So drill one hole right next to it, and compare. | After that, you can trust the cone."
+ },
+ "gap": 0.46,
+ "gaps": {},
+ "tail": 2.0
+}

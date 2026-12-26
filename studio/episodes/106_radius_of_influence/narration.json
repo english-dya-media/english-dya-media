@@ -1,0 +1,20 @@
+{
+ "title": "How far does a pump reach?",
+ "voice": "af_heart",
+ "lines": {
+  "L0": "Pumps keep this pit dry. | How far away can you still feel them?",
+  "L1": "Around the pit, the water level drops, | like in a funnel.",
+  "L2": "And at some distance, | nothing changes anymore.",
+  "L3": "There's an old rule of thumb for that distance. | It needs only two numbers.",
+  "L4": "How much you lower the water, | and how easily it runs through the ground.",
+  "L5": "Say you lower it by four meters. | In sand, the pump reaches a hundred and twenty meters.",
+  "L6": "In gravel, | it's almost four hundred.",
+  "L7": "And in silt? | Only twelve.",
+  "L8": "So in gravel, your pit | can dry up a well three streets away.",
+  "L9": "The rule is rough. | It can easily be off by half.",
+  "L10": "So put a few thin pipes in the ground, | and watch the water yourself."
+ },
+ "gap": 0.46,
+ "gaps": {},
+ "tail": 2.0
+}

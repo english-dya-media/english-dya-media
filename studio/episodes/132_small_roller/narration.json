@@ -1,0 +1,20 @@
+{
+ "title": "Keep the big roller away",
+ "voice": "af_heart",
+ "lines": {
+  "L0": "This wall is new. | The soil behind it still has to be packed. | Can the big roller do it?",
+  "L1": "Every pass pushes the soil down. | But it also pushes it sideways, | against the wall.",
+  "L2": "When the roller leaves, | you'd think the push is gone, too.",
+  "L3": "It isn't. | The soil stays squeezed, | like a drawer that's packed too full.",
+  "L4": "Layer after layer, | a bit more push stays in the ground.",
+  "L5": "So near the top, the wall feels | three times more than in the textbook.",
+  "L6": "It leans out a little, | and the first crack opens.",
+  "L7": "So the rule is simple. | The big roller stays at least two meters away.",
+  "L8": "The last strip gets a small plate, | thin layers, and some patience.",
+  "L9": "And when a wall leans, | everybody blames the soil. | Sometimes it was just the roller.",
+  "L10": "Pack it well. | But don't use the wall as a mold."
+ },
+ "gap": 0.46,
+ "gaps": {},
+ "tail": 2.0
+}

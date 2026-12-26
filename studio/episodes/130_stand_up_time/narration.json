@@ -1,0 +1,20 @@
+{
+ "title": "How long does a tunnel wait?",
+ "voice": "af_heart",
+ "lines": {
+  "L0": "This tunnel has no support yet. | How long do you have?",
+  "L1": "In very good rock, | twenty years, | even if it's fifteen meters wide.",
+  "L2": "In good rock, ten meters wide, | one year.",
+  "L3": "In fair rock, | five meters stay open for a week.",
+  "L4": "In poor rock, two and a half meters. | Ten hours.",
+  "L5": "And in very poor rock, | one meter for half an hour.",
+  "L6": "Why does it wait at all? | Close to the end of the tunnel, | the rock still leans on what's ahead.",
+  "L7": "When the tunnel moves on, that help is gone. | And the cracks open, | one after the other.",
+  "L8": "So in bad rock, you take small steps, | and the concrete goes on right away.",
+  "L9": "And a narrow tunnel | always waits longer than a wide one.",
+  "L10": "The rock gives you some time. | You just have to be faster."
+ },
+ "gap": 0.46,
+ "gaps": {},
+ "tail": 2.0
+}

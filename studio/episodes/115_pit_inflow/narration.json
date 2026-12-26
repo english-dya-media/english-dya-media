@@ -1,0 +1,20 @@
+{
+ "title": "How much water in the pit?",
+ "voice": "af_heart",
+ "lines": {
+  "L0": "You want to dig a pit below the groundwater. | How big a pump do you need?",
+  "L1": "Think of the pit | as one very big well.",
+  "L2": "Water flows in from all sides. | It gets steeper and faster, the closer it comes.",
+  "L3": "Three things decide: | how deep you go, | how easily the water runs, | and how big the pit is.",
+  "L4": "Say it's twenty by thirty meters, | and you lower the water by four.",
+  "L5": "In medium sand, | that's about thirty cubic meters an hour. | A bathtub every twenty seconds.",
+  "L6": "In gravel, | it's about seven times as much.",
+  "L7": "In clay, | one small pump is enough.",
+  "L8": "At the beginning, you need even more, | because the ground is still full.",
+  "L9": "So never bring just one pump. | If it stops at night, the pit fills up again.",
+  "L10": "Ask two questions before you dig: | how much water comes in, | and where does it go?"
+ },
+ "gap": 0.46,
+ "gaps": {},
+ "tail": 2.0
+}

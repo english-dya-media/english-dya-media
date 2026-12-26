@@ -1,0 +1,20 @@
+{
+ "title": "One value from ten tests",
+ "voice": "af_heart",
+ "lines": {
+  "L0": "Ten tests in the same clay, | ten different results. | Which number do you use?",
+  "L1": "The average is fifty. | That sounds fair.",
+  "L2": "But half of the ground | is weaker than that.",
+  "L3": "Then take the lowest one? | Forty-one.",
+  "L4": "That's safe, | but you pay for a lot of extra concrete.",
+  "L5": "So look at the size of what you build. | A long pile goes through good spots and bad spots. | It feels the average.",
+  "L6": "So you go just a little below it: | forty-seven.",
+  "L7": "A small footing sits on one single spot. | And that could be a bad one.",
+  "L8": "So there, you go down to forty. | That's even below the worst test.",
+  "L9": "Same clay, same tests, | but two different numbers.",
+  "L10": "The computer gives you the average. | How careful you have to be, | that's up to you."
+ },
+ "gap": 0.46,
+ "gaps": {},
+ "tail": 2.0
+}

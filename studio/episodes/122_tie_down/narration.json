@@ -1,0 +1,20 @@
+{
+ "title": "Holding a building down",
+ "voice": "af_heart",
+ "lines": {
+  "L0": "Most foundations have to hold a building up. | This one has to hold it down.",
+  "L1": "There's a two-story garage in the ground, | and the groundwater stands high.",
+  "L2": "Water pushes up on the floor. | Eight meters of water, | eight tons on every square meter.",
+  "L3": "The garage itself | weighs only five.",
+  "L4": "So it wants to come up, | like a boat.",
+  "L5": "What can you do? | You can make the floor thicker, | but that takes a lot of concrete.",
+  "L6": "Or you tie it down, | with long steel bars deep in the ground.",
+  "L7": "Each bar can hold | fifty tons.",
+  "L8": "Three tons are missing on every square meter, | so one bar is enough for about sixteen.",
+  "L9": "And until the bars are in, | the pumps must never stop.",
+  "L10": "A building usually wants to go down. | But not every building."
+ },
+ "gap": 0.46,
+ "gaps": {},
+ "tail": 2.0
+}

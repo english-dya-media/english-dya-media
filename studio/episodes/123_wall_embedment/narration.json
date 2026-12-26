@@ -1,0 +1,20 @@
+{
+ "title": "How deep must the wall go?",
+ "voice": "af_heart",
+ "lines": {
+  "L0": "You see four meters of this wall. | How much of it is hidden below?",
+  "L1": "The soil behind it pushes. | Nothing holds the top.",
+  "L2": "Only the soil in front of the foot | pushes back.",
+  "L3": "At first, there's too little of it. | The wall tips over.",
+  "L4": "Go deeper, | and you win twice.",
+  "L5": "There's more soil in front, | and it pushes harder, the deeper you go.",
+  "L6": "In medium sand, | it takes about five meters below | for four meters above.",
+  "L7": "And if water stands behind the wall, | it takes a lot more.",
+  "L8": "With an anchor at the top, | two meters are enough.",
+  "L9": "But don't forget: | somebody may dig a trench in front of it one day.",
+  "L10": "Half a meter less soil in front, | and the wall can start to lean."
+ },
+ "gap": 0.46,
+ "gaps": {},
+ "tail": 2.0
+}

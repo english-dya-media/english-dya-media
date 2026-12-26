@@ -1,0 +1,20 @@
+{
+ "title": "Soil in an earthquake",
+ "voice": "af_heart",
+ "lines": {
+  "L0": "This wall holds back the soil behind it. | Then an earthquake comes.",
+  "L1": "On a normal day, | a wedge of soil leans on the wall.",
+  "L2": "If it's five meters high, | that's about eight tons on every meter. Five cars.",
+  "L3": "Now the ground shakes, | and the wedge gets thrown at the wall, again and again.",
+  "L4": "The wedge gets bigger, too, | because the soil slips along a flatter line.",
+  "L5": "Shaking with a fifth of gravity | adds about forty percent.",
+  "L6": "So it's not five cars anymore. | It's seven.",
+  "L7": "And the extra push sits higher up, | so it tips the wall more easily.",
+  "L8": "Two Japanese engineers worked this out | after the big earthquake of 1923.",
+  "L9": "So the wall gets a wider foot. | Or it's allowed to slide a little.",
+  "L10": "Because a wall that moves a few centimeters | is better than a wall that falls."
+ },
+ "gap": 0.46,
+ "gaps": {},
+ "tail": 2.0
+}

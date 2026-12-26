@@ -1,0 +1,20 @@
+{
+ "title": "Why engineers like mixed sizes",
+ "voice": "af_heart",
+ "lines": {
+  "L0": "One bucket holds stones of one size. | The other holds all sizes, from big to tiny. | Which one is better?",
+  "L1": "Pour water into the first. | Forty percent of it is just air.",
+  "L2": "You can't fix that by shaking. | Stones of one size always leave big holes.",
+  "L3": "Now add small stones. | They slip into the holes between the big ones.",
+  "L4": "Then sand, | for the holes that are left.",
+  "L5": "In the end, only about fifteen percent is empty. | Same bucket, a lot more weight.",
+  "L6": "Now every stone touches many others. | So nothing can roll away.",
+  "L7": "That's why roads, dams and concrete | need a mix of sizes.",
+  "L8": "But for a drain, it's the other way around. | There, you want the holes.",
+  "L9": "One number tells you which kind you have. | It compares the bigger grains with the finest ones.",
+  "L10": "One size drains. | A good mix carries."
+ },
+ "gap": 0.46,
+ "gaps": {},
+ "tail": 2.0
+}

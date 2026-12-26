@@ -1,0 +1,20 @@
+{
+ "title": "A building that weighs nothing",
+ "voice": "af_heart",
+ "lines": {
+  "L0": "Can a building with ten floors | weigh nothing at all?",
+  "L1": "For the ground below, | it can.",
+  "L2": "Every floor | weighs about ten kilopascals. | Ten floors: one hundred.",
+  "L3": "Now dig a hole, | five and a half meters deep.",
+  "L4": "The soil you take out weighs eighteen | for every meter. | That's one hundred, too.",
+  "L5": "Put the building in, | and the ground feels the same weight as before.",
+  "L6": "So there's nothing to settle. | Almost.",
+  "L7": "Because when the hole is open, | the ground comes up a little. | Then the building presses it back down.",
+  "L8": "And below the groundwater, | the empty box wants to float for a while.",
+  "L9": "That's how people build on very soft clay, | in Mexico City, for example. | The basement pays for the tower.",
+  "L10": "You don't make the ground stronger. | You just don't let it notice."
+ },
+ "gap": 0.46,
+ "gaps": {},
+ "tail": 2.0
+}

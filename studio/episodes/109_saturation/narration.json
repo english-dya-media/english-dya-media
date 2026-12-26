@@ -1,0 +1,20 @@
+{
+ "title": "When is soil full?",
+ "voice": "af_heart",
+ "lines": {
+  "L0": "When is soil full of water? | It's not when it looks wet.",
+  "L1": "Soil has three parts: | grains, water and air.",
+  "L2": "Take one liter of this clay. | Six hundred milliliters are solid grains.",
+  "L3": "The other four hundred are holes. | That's all the room there is for water.",
+  "L4": "Now weigh it, dry it, and weigh it again. | It lost three hundred and twenty grams.",
+  "L5": "That's three hundred and twenty milliliters of water, | in four hundred milliliters of holes.",
+  "L6": "So this soil is eighty percent full. | There's still air inside.",
+  "L7": "And that air matters. | It makes the soil springy, and holds water back.",
+  "L8": "Add eighty milliliters more, | and the last bubble is gone.",
+  "L9": "From now on, every load | has to be carried by the water first.",
+  "L10": "So don't ask how wet the soil is. | Ask how much room is left."
+ },
+ "gap": 0.46,
+ "gaps": {},
+ "tail": 2.0
+}

@@ -1,0 +1,20 @@
+{
+ "title": "Does an open pile fill up?",
+ "voice": "af_heart",
+ "lines": {
+  "L0": "This steel pile is just a pipe. | What happens inside when you drive it?",
+  "L1": "At first, the soil rises in the pipe, | like a thick shake in a straw.",
+  "L2": "Hardly anything has to move aside, | so the pile goes down easily.",
+  "L3": "But the soil inside rubs against the steel. | The higher it gets, the more it rubs.",
+  "L4": "At some point it gets stuck, | and moves down together with the pipe.",
+  "L5": "We call that a plug. | Now the open pile acts like a closed one.",
+  "L6": "That makes it harder to drive, | but it carries much more.",
+  "L7": "A narrow pipe plugs early. | A wide one may never plug at all.",
+  "L8": "And under fast hammer blows, | the soil often slips and can't hold on.",
+  "L9": "So the crew measures how high the soil stands inside. | If it's lower than the ground outside, the plug is forming.",
+  "L10": "It's only a pipe full of sand. | But it can double what the pile carries."
+ },
+ "gap": 0.46,
+ "gaps": {},
+ "tail": 2.0
+}

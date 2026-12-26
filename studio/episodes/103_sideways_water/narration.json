@@ -1,0 +1,20 @@
+{
+ "title": "Water prefers sideways",
+ "voice": "af_heart",
+ "lines": {
+  "L0": "Which way does water like to go in the ground: | down, or sideways?",
+  "L1": "Look closely at this ground. | It was laid down in thin layers.",
+  "L2": "Thick bands of sand, | and between them, thin films of clay.",
+  "L3": "Water that wants to go down | has to cross every single film.",
+  "L4": "Each one is thin, | but each one holds it up.",
+  "L5": "Water that goes sideways just stays in the sand. | Nothing is in its way.",
+  "L6": "Let's take ninety-five percent sand | and five percent clay.",
+  "L7": "Sideways, the water runs | almost as fast as in pure sand.",
+  "L8": "Downward, | it's about five hundred times slower.",
+  "L9": "That's why a wet spot can show up | far away from the leak.",
+  "L10": "So don't test the ground in only one direction. | It knows the difference."
+ },
+ "gap": 0.46,
+ "gaps": {},
+ "tail": 2.0
+}

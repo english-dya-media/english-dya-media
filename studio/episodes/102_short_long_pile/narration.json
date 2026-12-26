@@ -1,0 +1,20 @@
+{
+ "title": "Turn or bend?",
+ "voice": "af_heart",
+ "lines": {
+  "L0": "Push a post sideways at the top. | What happens below the ground?",
+  "L1": "That depends on one thing: | how long it is.",
+  "L2": "A short post stays straight. | It turns around a point in the ground.",
+  "L3": "In front, it pushes the soil away. | At the bottom, it kicks back.",
+  "L4": "Push harder, | and the soil gives up first. The whole post leans over.",
+  "L5": "A long pile is different. | It's held so well at the bottom | that it can't turn.",
+  "L6": "So it bends. | Only the upper few meters move.",
+  "L7": "Below that, | the pile doesn't even feel the push.",
+  "L8": "Push harder here, and the pile gives up first. | It folds, a few meters down.",
+  "L9": "So a short post has to go deeper, | and a long pile has to be thicker.",
+  "L10": "First ask: does it turn, | or does it bend?"
+ },
+ "gap": 0.46,
+ "gaps": {},
+ "tail": 2.0
+}

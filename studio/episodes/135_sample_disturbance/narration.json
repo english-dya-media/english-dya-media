@@ -1,0 +1,20 @@
+{
+ "title": "Never quite the same",
+ "voice": "af_heart",
+ "lines": {
+  "L0": "This clay has been lying there | for ten thousand years. | Now it has to go to the lab.",
+  "L1": "A steel tube cuts into it. | The soil next to the wall gets squeezed.",
+  "L2": "Then the tube comes up. | The weight on the clay is gone. | It swells a little.",
+  "L3": "Then a truck, a bumpy road, | a warm shelf, a knife.",
+  "L4": "In the end, it looks the same. | But it isn't.",
+  "L5": "In the ground, it could carry forty kilopascals. | In the lab, maybe twenty-five.",
+  "L6": "A thick tube pushes more soil aside. | Good tubes are thin and sharp. | Only a tenth of the steel.",
+  "L7": "You can check it later. | If it shrinks a lot | under the old load, | it was damaged.",
+  "L8": "Or you leave the clay there, | and test it in the ground.",
+  "L9": "A sample is like a photo. | It shows the ground. | But it isn't the ground.",
+  "L10": "So treat it gently. | And don't believe every number."
+ },
+ "gap": 0.46,
+ "gaps": {},
+ "tail": 2.0
+}

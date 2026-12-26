@@ -1,0 +1,20 @@
+{
+ "title": "When the floor starts to dance",
+ "voice": "af_heart",
+ "lines": {
+  "L0": "A machine starts up, | and the whole floor begins to shake. | At full speed, it's quiet again.",
+  "L1": "What happened in between? | Push a child on a swing, and you know.",
+  "L2": "Push at the right moment, every time, | and a tiny push gets big.",
+  "L3": "A machine on the ground | is like a weight on a spring. | It has its own rhythm.",
+  "L4": "If the machine turns in the same rhythm, | everything adds up.",
+  "L5": "This one swings | twelve times a second. | At that speed, the shaking is five times bigger.",
+  "L6": "So keep away from that number. | Be much slower, or much faster.",
+  "L7": "How do you move it? | A stiffer ground or piles make it faster.",
+  "L8": "A heavy block of concrete | makes it slower.",
+  "L9": "As a rule, | the block weighs three to five times | as much as the machine.",
+  "L10": "So it isn't the size of the push that counts. | It's the rhythm."
+ },
+ "gap": 0.46,
+ "gaps": {},
+ "tail": 2.0
+}

@@ -1,0 +1,20 @@
+{
+ "title": "Why longer strips hold",
+ "voice": "af_heart",
+ "lines": {
+  "L0": "These strips hold up a wall made of soil. | Why do they have to be so long?",
+  "L1": "Behind the wall, | there's a wedge of soil that wants to slide out.",
+  "L2": "Whatever part of the strip lies inside that wedge | just moves along with it.",
+  "L3": "Only the part behind the wedge | can hold on.",
+  "L4": "At the bottom, the wedge is narrow, | so most of the strip works.",
+  "L5": "At the top, the wedge is wide. | More than half of the strip does nothing.",
+  "L6": "And there's less soil on top of it, | so it's easier to pull out.",
+  "L7": "So for a wall of ten meters, | the strips are at least seven meters long.",
+  "L8": "Near the top, | often only the last two meters do the work.",
+  "L9": "Make them shorter, | and the wall doesn't break. It just walks away.",
+  "L10": "What you see is the front. | What holds it is far behind."
+ },
+ "gap": 0.46,
+ "gaps": {},
+ "tail": 2.0
+}

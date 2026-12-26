@@ -1,0 +1,20 @@
+{
+ "title": "Stiff when it barely moves",
+ "voice": "af_heart",
+ "lines": {
+  "L0": "How stiff is soil? | That depends on how much you move it.",
+  "L1": "Move it by almost nothing, | and it's as stiff as it will ever be.",
+  "L2": "The grains stay where they are. | Only the contacts give a little.",
+  "L3": "Move it a bit more, | and some of the grains begin to slip.",
+  "L4": "At a tenth of a percent of strain, | half of the stiffness is gone.",
+  "L5": "At one percent, | only about a tenth is left.",
+  "L6": "Under a building, the ground moves very little. | So it's stiffer than you think.",
+  "L7": "But most lab tests | start too late, and miss that part.",
+  "L8": "Then the calculation says two centimeters, | and the building settles only one.",
+  "L9": "To see the stiff part, send a small wave through the ground, | and measure how fast it runs.",
+  "L10": "There isn't just one stiffness. | There's one for every movement."
+ },
+ "gap": 0.46,
+ "gaps": {},
+ "tail": 2.0
+}

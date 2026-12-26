@@ -1,0 +1,20 @@
+{
+ "title": "Ask the whole field",
+ "voice": "af_heart",
+ "lines": {
+  "L0": "How easily does water run through the ground | under a whole field? | A sample in the lab can't tell you.",
+  "L1": "So you ask the field itself. | You pump.",
+  "L2": "One well in the middle, | and two thin pipes, | ten and fifty meters away.",
+  "L3": "You pump ten liters every second, | day and night.",
+  "L4": "The water goes down, | a lot near the well, and less further out.",
+  "L5": "After a few days, | the levels stop changing. | Now you measure.",
+  "L6": "The near pipe is down by one meter sixty. | The far one, by eighty centimeters.",
+  "L7": "The bigger the difference between the two, | the harder it is for the water to get through.",
+  "L8": "Put it into the formula, | and you get coarse sand.",
+  "L9": "That's good news for a well, | and bad news for a pit.",
+  "L10": "A sample is as big as a cup. | This test is as big as a soccer field."
+ },
+ "gap": 0.46,
+ "gaps": {},
+ "tail": 2.0
+}

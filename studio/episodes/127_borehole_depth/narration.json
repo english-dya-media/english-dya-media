@@ -1,0 +1,20 @@
+{
+ "title": "How deep should you drill?",
+ "voice": "af_heart",
+ "lines": {
+  "L0": "You want to know what's under a building. | How deep do you have to drill?",
+  "L1": "The load spreads out on its way down. | So it gets weaker and weaker.",
+  "L2": "At some depth, | the ground hardly notices the building anymore.",
+  "L3": "For a footing two meters wide, | that's about six meters down.",
+  "L4": "But for a slab of twenty meters, | you have to go down thirty.",
+  "L5": "If you stop too early, | you miss the soft layer just below.",
+  "L6": "The first ten meters look perfect. | And the building sinks anyway.",
+  "L7": "With piles, you count from their tips. | At least five meters more.",
+  "L8": "And one hole is never enough. | The ground can change within a few steps.",
+  "L9": "So draw the load first. | Then you know how deep to go.",
+  "L10": "A borehole costs a few thousand. | A wrong foundation costs the whole house."
+ },
+ "gap": 0.46,
+ "gaps": {},
+ "tail": 2.0
+}

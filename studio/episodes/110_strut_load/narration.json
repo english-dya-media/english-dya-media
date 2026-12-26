@@ -1,0 +1,20 @@
+{
+ "title": "Why struts carry extra",
+ "voice": "af_heart",
+ "lines": {
+  "L0": "Steel struts hold the two walls of this pit apart. | How much does each one carry?",
+  "L1": "In theory, it's simple. | The soil pushes harder the deeper you go.",
+  "L2": "So the lowest strut should get the most, | and the top one almost nothing.",
+  "L3": "But when people measured it in real pits, | they saw something else.",
+  "L4": "The upper struts carried | far more than they should.",
+  "L5": "Why? | They are there first.",
+  "L6": "They hold the wall at the top, | before the rest of the pit is even dug.",
+  "L7": "The wall can't move there, | so the soil doesn't relax. | The load collects where it's stiff.",
+  "L8": "So engineers use a different picture: | the same high pressure from top to bottom.",
+  "L9": "It's not what the soil really does. | It's the safe side of everything they measured.",
+  "L10": "Because if one strut fails, | its load jumps to the next one. | And that one may fail, too."
+ },
+ "gap": 0.46,
+ "gaps": {},
+ "tail": 2.0
+}

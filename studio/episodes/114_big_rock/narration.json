@@ -1,0 +1,20 @@
+{
+ "title": "Why a big rock is weaker",
+ "voice": "af_heart",
+ "lines": {
+  "L0": "Two pieces of the same rock. | One fits in your hand, the other is as big as a car. | Which one is stronger?",
+  "L1": "For every square centimeter, | it's the small one.",
+  "L2": "Every rock has tiny cracks. | Most of them don't matter.",
+  "L3": "But the worst one decides | when the rock breaks.",
+  "L4": "In a small piece, | you're lucky. Chances are, there's no bad crack in it.",
+  "L5": "In a big block, | there's almost certainly one.",
+  "L6": "So a sample as thick as your wrist | breaks at a hundred megapascals.",
+  "L7": "A meter-wide block of the same rock | breaks at about sixty.",
+  "L8": "And a whole mountainside? | There, the big joints take over. | It may have only a tenth left.",
+  "L9": "So never build with the number from the lab. | Make it smaller first.",
+  "L10": "The lab tests the rock. | You build on the mountain."
+ },
+ "gap": 0.46,
+ "gaps": {},
+ "tail": 2.0
+}

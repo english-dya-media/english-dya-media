@@ -1,0 +1,20 @@
+{
+ "title": "Why build a hill in steps?",
+ "voice": "af_heart",
+ "lines": {
+  "L0": "The plan says: a hill of five and a half meters. | The clay below it says no.",
+  "L1": "It's as soft as butter. | It can safely carry only three.",
+  "L2": "So you build three meters. | And then you stop, and wait.",
+  "L3": "Under the weight, water leaves the clay. | The particles move closer together.",
+  "L4": "And that makes it stronger. | For every ten kilopascals of load, it gains about two.",
+  "L5": "The first three meters | weigh sixty kilopascals. | That gives thirteen more.",
+  "L6": "So the strength goes from fifteen to twenty-eight. | Almost double.",
+  "L7": "Now the same clay | carries five and a half meters.",
+  "L8": "The price is time. | Without drains, it can take years. | With drains, only months.",
+  "L9": "And you don't look at the calendar. | You measure the water pressure. | It tells you when the clay is ready.",
+  "L10": "Soft ground isn't stubborn. | It just needs time to get used to you."
+ },
+ "gap": 0.46,
+ "gaps": {},
+ "tail": 2.0
+}

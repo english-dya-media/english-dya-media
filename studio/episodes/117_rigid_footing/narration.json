@@ -1,0 +1,20 @@
+{
+ "title": "Same load, different pressure",
+ "voice": "af_heart",
+ "lines": {
+  "L0": "A stiff footing presses on the ground. | Is the pressure the same everywhere?",
+  "L1": "Most people draw it like this: | the same arrows from one side to the other.",
+  "L2": "But a stiff footing can't bend. | It goes down by the same amount everywhere.",
+  "L3": "On clay, the edges have to drag | the soil next to them along.",
+  "L4": "So that's where it gets hard. | The edges carry the most.",
+  "L5": "On sand, | it's the other way around.",
+  "L6": "At the edge, the grains just slip out to the side. | They can't carry much.",
+  "L7": "In the middle, they are trapped. | That's where the pressure is highest.",
+  "L8": "For the settlement, | the difference hardly matters.",
+  "L9": "But for the concrete it does. | High pressure at the edges bends the footing more, | so it needs more steel.",
+  "L10": "Same column, same footing, | and two very different pictures below."
+ },
+ "gap": 0.46,
+ "gaps": {},
+ "tail": 2.0
+}

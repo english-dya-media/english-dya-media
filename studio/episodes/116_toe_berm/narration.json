@@ -1,0 +1,20 @@
+{
+ "title": "Weight at the foot",
+ "voice": "af_heart",
+ "lines": {
+  "L0": "This slope is moving, slowly. | You have a few hundred truckloads of gravel. | Where do you put them?",
+  "L1": "At the top? | That would only push it down faster.",
+  "L2": "Think of a wheel. | The slope wants to turn around a point in the air.",
+  "L3": "The soil up here drives it. | The soil at the foot holds it back.",
+  "L4": "So the gravel goes to the foot. | That's where every ton helps.",
+  "L5": "Taking weight off the top | works, too.",
+  "L6": "Say the slope is just about balanced. | Its safety factor is one.",
+  "L7": "Add a bank of gravel at the foot, | and it goes up to one point three.",
+  "L8": "But watch the water. | If the gravel blocks a spring, pressure builds up behind it.",
+  "L9": "So there's always a drain below, | and the water can get out.",
+  "L10": "It's simple, it's fast, | and it's often the first thing to do | when a slope wakes up."
+ },
+ "gap": 0.46,
+ "gaps": {},
+ "tail": 2.0
+}

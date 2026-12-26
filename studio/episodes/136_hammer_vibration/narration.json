@@ -1,0 +1,20 @@
+{
+ "title": "How far does a hammer reach?",
+ "voice": "af_heart",
+ "lines": {
+  "L0": "A hammer drives a pile. | The neighbors feel every single blow. | Is their house in danger?",
+  "L1": "Every blow sends a wave through the ground. | You can measure how fast the floor moves.",
+  "L2": "Five meters away, | it's about ten millimeters per second.",
+  "L3": "Every time you double the distance, | less than half is left.",
+  "L4": "At ten meters, about four. | At forty, less than one.",
+  "L5": "People feel it | from a third of a millimeter on.",
+  "L6": "A normal house can take five, | so from ten meters on, it's usually safe.",
+  "L7": "An old church takes only three. | And some machines notice almost everything.",
+  "L8": "So people get scared | long before the house does.",
+  "L9": "What helps? | Talk to them first, take photos of old cracks, | and put a sensor on the wall.",
+  "L10": "And if it's still too much, | don't hit the pile. | Press it in, or drill."
+ },
+ "gap": 0.46,
+ "gaps": {},
+ "tail": 2.0
+}

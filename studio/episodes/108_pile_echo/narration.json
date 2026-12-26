@@ -1,0 +1,20 @@
+{
+ "title": "The echo of a pile",
+ "voice": "af_heart",
+ "lines": {
+  "L0": "This pile is twelve meters deep. | How do you know, if you can't see it?",
+  "L1": "You hit it on the head with a small hammer, | and you listen.",
+  "L2": "The blow runs down the concrete as a wave. | Four kilometers every second.",
+  "L3": "At the bottom, the concrete ends. | So the wave turns around and comes back.",
+  "L4": "A sensor on top hears the echo. | Here, it takes six milliseconds.",
+  "L5": "Six milliseconds at four kilometers a second: | that's twenty-four meters, | down and back.",
+  "L6": "So the pile is twelve meters long, | just like on the drawing.",
+  "L7": "But what if the echo comes too early? | After only three milliseconds?",
+  "L8": "Then something is wrong halfway down. | A crack, or a spot where soil got in.",
+  "L9": "It takes a minute per pile. | So you can test every single one.",
+  "L10": "And if one of them sounds wrong, | you find out before the house stands on it."
+ },
+ "gap": 0.46,
+ "gaps": {},
+ "tail": 2.0
+}

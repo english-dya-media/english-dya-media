@@ -1,0 +1,20 @@
+{
+ "title": "How good is this rock?",
+ "voice": "af_heart",
+ "lines": {
+  "L0": "How good is this rock? | You can give it points, | like in school.",
+  "L1": "There are a hundred to win, | and five questions to answer.",
+  "L2": "How strong is one piece of it? | Seven points.",
+  "L3": "How many long pieces are in the core box? | Thirteen.",
+  "L4": "How far apart are the cracks? | Ten.",
+  "L5": "And what do they look like, smooth or rough, clean or full of clay? | That counts the most. Twenty.",
+  "L6": "Is there water? | It's wet, so only seven.",
+  "L7": "That makes fifty-seven. | Fair rock.",
+  "L8": "And if the cracks run in a bad direction, | you take some points away again.",
+  "L9": "Now a table tells you | how long a tunnel stays open here, | and how many bolts it needs.",
+  "L10": "It's a school grade, not the truth. | But now everybody on site | is talking about the same rock."
+ },
+ "gap": 0.46,
+ "gaps": {},
+ "tail": 2.0
+}

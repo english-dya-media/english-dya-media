@@ -1,0 +1,20 @@
+{
+ "title": "Sand that carries itself",
+ "voice": "af_heart",
+ "lines": {
+  "L0": "There's a little door under this sand. | How heavy is the sand on top of it?",
+  "L1": "The sand is one meter deep. | On this small door, | that's thirty-four kilos.",
+  "L2": "Now let the door down. | Just one millimeter.",
+  "L3": "Suddenly, it feels only six. | Where did the rest go?",
+  "L4": "The sand above the door wants to follow it down. | But it rubs against the sand next to it.",
+  "L5": "So the grains lean on each other, | and build an arch.",
+  "L6": "Now the weight goes to the sides. | The door only holds what hangs below the arch.",
+  "L7": "That's how a tunnel survives | with a whole hill on top.",
+  "L8": "And that's why soft ground between two piles | hardly feels the road above it.",
+  "L9": "But every arch needs strong sides. | And water or shaking can take it down.",
+  "L10": "So sometimes, the best thing you can do | is let the ground move a little."
+ },
+ "gap": 0.46,
+ "gaps": {},
+ "tail": 2.0
+}

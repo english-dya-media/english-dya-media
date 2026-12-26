@@ -1,0 +1,20 @@
+{
+ "title": "One number for the water",
+ "voice": "af_heart",
+ "lines": {
+  "L0": "How much of this slope's weight | is carried by water?",
+  "L1": "One number tells you. | It goes from zero to about a half.",
+  "L2": "Take a point ten meters deep. | Two hundred kilopascals of soil press on it.",
+  "L3": "If the slope is dry, | the grains carry all of it. | The number is zero.",
+  "L4": "Now it rains for weeks. | The water in the ground rises.",
+  "L5": "At that point, | the water now carries sixty of the two hundred.",
+  "L6": "Sixty over two hundred: | zero point three.",
+  "L7": "Those sixty are missing between the grains. | And only grains can rub.",
+  "L8": "So the safety of this slope | goes from one point five | down to one.",
+  "L9": "Drains pull the number down again. | Every tenth counts.",
+  "L10": "You can't see it from outside. | Dry or wet, the slope looks just the same."
+ },
+ "gap": 0.46,
+ "gaps": {},
+ "tail": 2.0
+}

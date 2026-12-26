@@ -1,0 +1,20 @@
+{
+ "title": "When will it stop?",
+ "voice": "af_heart",
+ "lines": {
+  "L0": "This building is sinking. | Everybody asks the same question: | when will it stop?",
+  "L1": "So you measure. | Once a month, | always at the same time.",
+  "L2": "Ten, eighteen, twenty-four. | The steps get smaller.",
+  "L3": "Now a simple trick. | Draw each value against the one before.",
+  "L4": "The points line up | almost perfectly.",
+  "L5": "Draw a second line, | where the new value is the same as the old one.",
+  "L6": "Where the two lines meet, | nothing changes anymore.",
+  "L7": "That's the end: | fifty millimeters.",
+  "L8": "After six months, it has done | about three quarters of it.",
+  "L9": "So now you know: | about one more centimeter, | and you can close the cracks.",
+  "L10": "You don't have to know the soil. | The building tells you itself."
+ },
+ "gap": 0.46,
+ "gaps": {},
+ "tail": 2.0
+}
