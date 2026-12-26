@@ -5,7 +5,24 @@ from ov import *
 FR = 'pv' if len(sys.argv) > 2 and not os.environ.get('REAL') else 'fr'; name = sys.argv[1]; clip, tl = load(name); NF = tl.NF; WD = f'{ROOT}/work/{name}'; SP = sprites(clip, tl); SB = subs(tl); DI = [np.random.default_rng(s).integers(0, 3, (H_, W_, 3), dtype=np.uint8) for s in range(4)]
 
 
-SOFT = [int(q) for q in open(f'{WD}/soft.txt').read().split()] if os.path.exists(f'{WD}/soft.txt') and FR == 'fr' else []      # frames where the model jumps (from check.log)
+def soft():
+    """Frames where the model jumps (something appears, vanishes or is set back in one step): from soft.txt, or found in the drawn frames. They become short dissolves."""
+    if FR != 'fr' or len(sys.argv) > 2: return []
+    if os.path.exists(f'{WD}/soft.txt'): return [int(q) for q in open(f'{WD}/soft.txt').read().split()]
+    I = [cv2.imread(f'{WD}/fr/{f:05d}.jpg', cv2.IMREAD_REDUCED_GRAYSCALE_8) for f in range(NF)]
+    if any(q is None for q in I): return []
+    I = [cv2.resize(q, (90, 160), interpolation=cv2.INTER_AREA).astype(np.float32) for q in I]; D = np.array([0.] + [float(np.abs(a - b).mean()) for a, b in zip(I, I[1:])]); out = []
+    for k in range(13, NF - 12):                                                 # one step (or two in a row) with calm pictures on both sides; things that grow or drive have no such step
+        if D[k] < .55: continue
+        if D[k] > 2.2 * max(D[k - 1], D[k + 1], .12) or (D[k + 1] > .55 and max(D[k - 1], D[k + 2]) < .35 * min(D[k], D[k + 1])) or (D[k - 1] > .55 and max(D[k - 2], D[k + 1]) < .35 * min(D[k], D[k - 1])): out.append(k)
+    out = sorted(out); open(f'{WD}/soft_auto.txt', 'w').write(' '.join(f'{k}:{D[k]:.2f}/{D[k - 1]:.2f}/{D[k + 1]:.2f}' for k in out)); return out
+SOFT = soft()
+def shown(f, a=None, al=None, deep=0):
+    """Model picture f; after a jump at c it fades in over nine frames from what was shown just before c."""
+    if a is None: a, al = cv2.imread(f'{WD}/{FR}/{f:05d}.jpg'), cv2.imread(f'{WD}/{FR}/{f:05d}a.png', 0)
+    c = max((q for q in SOFT if q <= f < q + 9), default=None)
+    if c is None or deep > 12: return a, al
+    k = (f - c + 1) / 10; k = k * k * (3 - 2 * k); a0, al0 = shown(c - 1, deep=deep + 1); return cv2.addWeighted(a0, 1 - k, a, k, 0), cv2.addWeighted(al0, 1 - k, al, k, 0)
 def put(img, o, cx, cy, a=1., s=1.):
     if a <= .01 or s <= .02: return
     if abs(s - 1) > .004: o = cv2.resize(o, None, fx=s, fy=s, interpolation=cv2.INTER_AREA if s < 1 else cv2.INTER_LINEAR)
@@ -21,8 +38,7 @@ def frame(f, wait=True):
     while wait and not os.path.exists(fp + 'a.png'): time.sleep(1.5)
     p = Pic(clip, tl, SP, t); a = cv2.imread(fp + '.jpg'); al = cv2.imread(fp + 'a.png', 0)
     if a is None or al is None: time.sleep(1.5); a = cv2.imread(fp + '.jpg'); al = cv2.imread(fp + 'a.png', 0)
-    for c_ in SOFT:                                                             # a hard cut in the model becomes a short dissolve
-        if c_ <= f < c_ + 9: k_ = (f - c_ + 1) / 10; k_ = k_ * k_ * (3 - 2 * k_); a0, al0 = cv2.imread(f'{WD}/{FR}/{c_ - 1:05d}.jpg'), cv2.imread(f'{WD}/{FR}/{c_ - 1:05d}a.png', 0); a = cv2.addWeighted(a0, 1 - k_, a, k_, 0); al = cv2.addWeighted(al0, 1 - k_, al, k_, 0)
+    if SOFT: a, al = shown(f, a, al)
     s = 1.2 * p.z; Mx = np.array([[s, 0, 540 - 450 * s + p.sh[0]], [0, s, 960 - 800 * s + p.sh[1]]], np.float32); Mx[:, 2] += (s - 1) * .5
     img = cv2.warpAffine(a, Mx, (W_, H_), flags=cv2.INTER_CUBIC, borderMode=cv2.BORDER_REPLICATE); img = cv2.addWeighted(img, 1.45, cv2.GaussianBlur(img, (7, 7), 1.25), -.45, 0); m = cv2.warpAffine(al, Mx, (W_, H_), flags=cv2.INTER_LINEAR)
     q = cv2.resize(m, (135, 240), interpolation=cv2.INTER_AREA); sh = np.zeros_like(q); sh[11:] = q[:-11]; sh = cv2.resize(cv2.GaussianBlur(sh, (0, 0), 7.5), (W_, H_), interpolation=cv2.INTER_LINEAR); LB.shade(img, m, sh, W_ * H_)

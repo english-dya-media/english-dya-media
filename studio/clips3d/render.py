@@ -58,7 +58,7 @@ class Geo:
     def __init__(s):
         dg = bpy.context.evaluated_depsgraph_get(); s.loc, T, O, MI, s.sl, s.tl = {}, [], [], [], {}, {}; nv = nt = 0; mem = {}
         for k, o in enumerate(OBJ):
-            key = o.data.name if not o.modifiers else o.name
+            key = ('mesh', o.data.name) if not o.modifiers else ('object', o.name)
             if o.name in DYN:
                 F = []; m = []
                 for i, f in enumerate(DYN[o.name].F): [(F.append((f[0], f[j], f[j + 1])), m.append(i)) for j in range(1, len(f) - 1)]
