@@ -1,0 +1,14 @@
+You see 4 m of this sheet pile wall. How much of it is hidden below?
+
+The soil behind pushes, and nothing holds the top. Only the soil in front of the foot pushes back. Go deeper and you win twice: there is more soil in front, and it pushes harder with depth.
+
+The example in the video, in medium sand:
+• 4 m above: about 5 m below
+• Water behind the wall: a lot more
+• With an anchor at the top: 2 m are enough
+
+And don't forget the trench that somebody may dig in front of it one day. Design codes ask for an allowance for that. Half a meter less soil in front, and the wall can start to lean.
+
+Do you check the unplanned excavation in your designs?
+
+#RetainingWalls #SheetPiles #GeotechnicalEngineering #GeoWorks

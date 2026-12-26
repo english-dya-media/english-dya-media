@@ -1,0 +1,14 @@
+Pumps keep a building pit dry. How far away can you still feel them?
+
+Around the pit, the groundwater drops like a funnel. There is an old rule of thumb for its reach, from Sichardt: R = 3000 · s · √k. It needs only two numbers: how far you lower the water, and how easily it runs through the soil.
+
+The example in the video, water lowered by 4 m:
+• Sand: 120 m
+• Gravel: almost 400 m
+• Silt: only 12 m
+
+So in gravel, your pit can dry up a well three streets away. The rule is rough and can easily be off by half. Use it for a first idea, then put a few thin pipes in the ground and watch the water yourself.
+
+How well did the rule fit on your site?
+
+#Dewatering #Groundwater #GeotechnicalEngineering #GeoWorks

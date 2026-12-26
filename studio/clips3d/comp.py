@@ -5,6 +5,7 @@ from ov import *
 FR = 'pv' if len(sys.argv) > 2 and not os.environ.get('REAL') else 'fr'; name = sys.argv[1]; clip, tl = load(name); NF = tl.NF; WD = f'{ROOT}/work/{name}'; SP = sprites(clip, tl); SB = subs(tl); DI = [np.random.default_rng(s).integers(0, 3, (H_, W_, 3), dtype=np.uint8) for s in range(4)]
 
 
+SOFT = [int(q) for q in open(f'{WD}/soft.txt').read().split()] if os.path.exists(f'{WD}/soft.txt') and FR == 'fr' else []      # frames where the model jumps (from check.log)
 def put(img, o, cx, cy, a=1., s=1.):
     if a <= .01 or s <= .02: return
     if abs(s - 1) > .004: o = cv2.resize(o, None, fx=s, fy=s, interpolation=cv2.INTER_AREA if s < 1 else cv2.INTER_LINEAR)
@@ -20,6 +21,8 @@ def frame(f, wait=True):
     while wait and not os.path.exists(fp + 'a.png'): time.sleep(1.5)
     p = Pic(clip, tl, SP, t); a = cv2.imread(fp + '.jpg'); al = cv2.imread(fp + 'a.png', 0)
     if a is None or al is None: time.sleep(1.5); a = cv2.imread(fp + '.jpg'); al = cv2.imread(fp + 'a.png', 0)
+    for c_ in SOFT:                                                             # a hard cut in the model becomes a short dissolve
+        if c_ <= f < c_ + 9: k_ = (f - c_ + 1) / 10; k_ = k_ * k_ * (3 - 2 * k_); a0, al0 = cv2.imread(f'{WD}/{FR}/{c_ - 1:05d}.jpg'), cv2.imread(f'{WD}/{FR}/{c_ - 1:05d}a.png', 0); a = cv2.addWeighted(a0, 1 - k_, a, k_, 0); al = cv2.addWeighted(al0, 1 - k_, al, k_, 0)
     s = 1.2 * p.z; Mx = np.array([[s, 0, 540 - 450 * s + p.sh[0]], [0, s, 960 - 800 * s + p.sh[1]]], np.float32); Mx[:, 2] += (s - 1) * .5
     img = cv2.warpAffine(a, Mx, (W_, H_), flags=cv2.INTER_CUBIC, borderMode=cv2.BORDER_REPLICATE); img = cv2.addWeighted(img, 1.45, cv2.GaussianBlur(img, (7, 7), 1.25), -.45, 0); m = cv2.warpAffine(al, Mx, (W_, H_), flags=cv2.INTER_LINEAR)
     q = cv2.resize(m, (135, 240), interpolation=cv2.INTER_AREA); sh = np.zeros_like(q); sh[11:] = q[:-11]; sh = cv2.resize(cv2.GaussianBlur(sh, (0, 0), 7.5), (W_, H_), interpolation=cv2.INTER_LINEAR); LB.shade(img, m, sh, W_ * H_)
@@ -29,7 +32,10 @@ def frame(f, wait=True):
         y0, y1 = 90, 420; front = getattr(clip, 'TITLE_FRONT', False); keep = None if front else img[y0:y1].copy(); [put(img, SP[f'_h{i}'], 540, 236 + 26 * (1 - e_), k_) for i, k_, e_ in hd]
         if not front: mk = (m[y0:y1].astype(np.float32) / 255)[..., None]; img[y0:y1] = (keep * mk + img[y0:y1] * (1 - mk) + .5).astype(np.uint8)
     clip.overlay(p)
-    if p.buf is not None: p.sf.flush(); LB.over(img, np.ascontiguousarray(p.buf), W_, H_)
+    if p.buf is not None:
+        p.sf.flush(); b = p.buf
+        if tf and b[:tf[1]].any(): b[:tf[0]] = 0; b[tf[0]:tf[1]] = (b[tf[0]:tf[1]] * np.linspace(0, 1, tf[1] - tf[0])[:, None, None]).astype(np.uint8)      # lines and dots stop below the title, too
+        LB.over(img, np.ascontiguousarray(b), W_, H_)
     for n, x, y, a_, s_ in p.tags:
         if s_ < 0: put(img, cv2.rotate(SP[n], cv2.ROTATE_90_COUNTERCLOCKWISE), x, y, a_)
         else: w = SP[n].shape[1] / 2; put(img, SP[n], min(max(x, w + 24), W_ - 24 - w) if w < 516 else 540, y, a_, s_)

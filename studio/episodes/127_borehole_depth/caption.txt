@@ -1,0 +1,16 @@
+How deep should you drill before you build?
+
+Draw the load first. It spreads out on its way down and gets weaker. At some depth, the ground hardly notices the building anymore. That's how deep you need to know the soil.
+
+The example in the video:
+• Footing 2 m wide: about 6 m down
+• Slab 20 m wide: about 30 m down
+• Piles: at least 5 m below their tips
+
+Stop too early and you miss the soft layer just below. The first ten meters look perfect, and the building sinks anyway.
+
+And one borehole is never enough. The ground can change within a few steps.
+
+A borehole costs a few thousand. A wrong foundation costs the whole house.
+
+#SiteInvestigation #FoundationEngineering #GeotechnicalEngineering #GeoWorks

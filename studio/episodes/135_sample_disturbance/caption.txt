@@ -1,0 +1,15 @@
+This clay has been lying there for ten thousand years. What happens to it on the way to the lab?
+
+A steel tube cuts in and squeezes the edges. The weight above is gone, so the clay swells a little. Then come a bumpy road, a warm shelf and a knife. In the end it looks the same, but it isn't.
+
+The example in the video:
+• Strength in the ground: 40 kPa
+• Strength in the lab: maybe 25 kPa
+• Good tubes are thin and sharp, with an area ratio of about 10 %
+• If the sample shrinks a lot under its old load, it was damaged
+
+A sample is like a photo. It shows the ground, but it isn't the ground.
+
+How do you check your sample quality?
+
+#SoilMechanics #SiteInvestigation #LaboratoryTesting #GeoWorks

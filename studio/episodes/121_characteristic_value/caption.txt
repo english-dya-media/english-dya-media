@@ -1,0 +1,14 @@
+Ten tests in the same clay, ten different results. Which number do you use?
+
+The average sounds fair, but half of the ground is weaker than that. The lowest value is safe, but you pay for it in concrete. The answer depends on the size of what you build.
+
+The example in the video:
+• Average of ten tests: 50 kPa
+• Long pile: it feels good and bad spots along its shaft, so use a value just below the average, 47 kPa
+• Small footing: it sits on one spot, and that could be a bad one, so use 40 kPa
+
+Same clay, same tests, two characteristic values. This is the idea behind Eurocode 7: a cautious estimate of the value that affects your structure.
+
+How do you choose yours: statistics, experience, or both?
+
+#Eurocode7 #GeotechnicalEngineering #SoilMechanics #GeoWorks

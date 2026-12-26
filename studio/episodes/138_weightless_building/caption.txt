@@ -1,0 +1,16 @@
+Can a building with ten floors weigh nothing at all?
+
+For the ground below, it can. If the soil you dig out weighs as much as the building you put in, the ground feels no difference. This is called a compensated foundation.
+
+The example in the video:
+• 10 floors x 10 kPa = 100 kPa
+• Hole 5.5 m deep x 18 kN/m³ = 100 kPa
+• New load on the ground: about zero
+
+Almost, because the open hole comes up a little and then goes back down. And below the groundwater, the empty box wants to float for a while.
+
+This is how people build on very soft clay, in Mexico City for example. The basement pays for the tower.
+
+You don't make the ground stronger. You just don't let it notice.
+
+#FoundationEngineering #SoftSoil #GeotechnicalEngineering #GeoWorks

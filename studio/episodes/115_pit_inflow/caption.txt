@@ -1,0 +1,15 @@
+You want to dig below the groundwater. How big a pump do you need?
+
+A simple trick: think of the pit as one very big well, with water flowing in from all sides. Three things decide how much comes in: how deep you go, how easily water runs through the soil, and how big the pit is.
+
+The example in the video:
+• Pit of 20 x 30 m, water lowered by 4 m
+• Medium sand: about 30 m³ per hour, a bathtub every 20 seconds
+• Gravel: about 7 times as much
+• Clay: one small pump is enough
+
+At the start you need more, because the ground is still full. And one pump is never enough, because it can stop at night.
+
+How much comes in, and where does it go? Ask both before you dig.
+
+#Dewatering #Groundwater #GeotechnicalEngineering #GeoWorks

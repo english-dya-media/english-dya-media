@@ -1,0 +1,14 @@
+Two pieces of the same rock: one fits in your hand, one is as big as a car. Which one is stronger?
+
+For every square centimeter, it's the small one. Every rock has tiny cracks, and the worst one decides when it breaks. A small piece often has no bad crack at all. A big block almost certainly has one.
+
+The example in the video:
+• Core sample, about 50 mm: 100 MPa
+• Block of the same rock, 1 m wide: about 60 MPa
+• A whole mountainside: joints take over, and maybe a tenth is left
+
+That's why the lab value is only the starting point. It has to be reduced for size, and then for the joints in the rock mass.
+
+The lab tests the rock. You build on the mountain.
+
+#RockMechanics #GeotechnicalEngineering #EngineeringGeology #GeoWorks

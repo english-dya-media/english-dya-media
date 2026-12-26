@@ -35,7 +35,8 @@ def noise_(t, d, lo, hi, g, a=.4): n = int(SR * d); u = np.arange(n) / SR; x = f
 def blip(t, f=600, g=-29, pan=0.): u = np.arange(int(SR * .11)) / SR; put(fx, np.sin(2 * np.pi * (f * u + f * .9 * u * u)) * np.minimum(1, u / .003) * np.exp(-u / .028), t, db(g), pan)
 def whoosh(t, d=1., g=-35): n = int(SR * d); u = np.linspace(0, 1, n); x = filt(rng.normal(size=n), 250, 1100); x /= np.sqrt((x ** 2).mean()); put(fx, x * np.sin(np.pi * u) ** 2, t, db(g))
 def drill(t, d, g=-36): n = int(SR * d); u = np.arange(n) / SR; x = (np.sign(np.sin(2 * np.pi * 47 * u)) * .5 + rng.normal(size=n) * .5) * (.8 + .2 * np.sin(2 * np.pi * 9 * u)); x = filt(x, 60, 420); x /= np.sqrt((x ** 2).mean()); put(fx, x * np.clip(u / .15, 0, 1) * np.clip((d - u) / .25, 0, 1), t, db(g))
-KIND = dict(rumble=rumble, rain=lambda t, d: noise_(t, d, 1200, 7000, -41, .6), water=lambda t, d, g=-40: noise_(t, d, 300, 2600, g), pop=blip, whoosh=whoosh, drill=drill)
+lv = lambda g, o=-29.5: g if g <= 0 else 20 * np.log10(g) + o            # a level above 0 is meant as a share (0.3 = about -40 dB), below 0 it is dB
+KIND = dict(rumble=rumble, rain=lambda t, d, g=-41: noise_(t, d, 1200, 7000, lv(g), .6), water=lambda t, d, g=-40: noise_(t, d, 300, 2600, lv(g)), pop=blip, whoosh=whoosh, drill=lambda t, d, g=-36: drill(t, d, lv(g, -25.5)))
 for q in tl.sfx: KIND[q[0]](*q[1:])
 for _, _, s, d in tl.moves: whoosh(s, d)
 y = v[:, None] + mu + fx * (1 - .25 * env)[:, None]; sf.write(WD + '/mix_raw.wav', np.clip(y, -1, 1), SR, subtype='PCM_24'); subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-i', WD + '/mix_raw.wav', '-af', 'loudnorm=I=-15:TP=-1.5:LRA=9', '-ar', '48000', WD + '/mix.wav'], check=True); print('mix ok, peak', round(float(np.abs(y).max()), 2))

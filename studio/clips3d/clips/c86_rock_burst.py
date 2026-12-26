@@ -76,7 +76,7 @@ def overlay(p):
         for y0 in (-6.6, -4.9, -3.2, -1.6, -.4, .4, 1.6, 3.2, 4.9, 6.6): y, z = path(y0); p.line(p.S(y, z, X), RED, 5, .55 * f, None, 0); p.flow(p.S(y, z, X), 9, .22, 9, RED, f, ph=abs(y0) * .13)
     p.tg('load', (-6.6, 1.6), 'load', 'bend-.3'); f = FD('wall', 'burst-.05')
     if f > 0: a = ang(); [p.glow(p.S(sg * (RT + .10) * np.cos(a), ZT + (RT + .10) * np.sin(a), X), RED, 13, f * (.7 + .3 * math.sin(t * 6))) for sg in (-1, 1)]
-    p.tg('wall', (0, -5.3), 'wall', 'bend-.3')
+    p.tg('wall', (0, -5.3), 'wall', 'bend-1.3')
     g = 1.0 * Z('bend', 1.6) if ON('bend', 'burst+.02') else (.8 * Z('held-1.2', 1.0) if ON('held-1.2', 'end+.2') else 0.)
     if g > 0:
         a = ang()

@@ -1,0 +1,13 @@
+Nobody sees what's down there. So how does a CPT cone know if it's in sand or clay?
+
+It feels two things: how hard the tip has to push, and how much the soil rubs on the sleeve. Then you divide the two.
+
+The example in the video:
+• Sand: tip 12 MPa, sleeve 70 kPa, ratio 0.6 %
+• Soft clay: tip 1 MPa, sleeve 40 kPa, ratio 4 %
+
+One number every 2 cm tells you which layer you are in, without taking a single sample.
+
+It isn't perfect. Mixed soils can fool it, and so can thin layers. So drill one borehole right next to a CPT and compare. After that, you can trust the cone.
+
+#CPT #SiteInvestigation #GeotechnicalEngineering #GeoWorks

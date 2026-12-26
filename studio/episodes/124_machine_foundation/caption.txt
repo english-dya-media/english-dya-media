@@ -1,0 +1,16 @@
+A machine starts up and the whole floor shakes. At full speed it's quiet again. Why?
+
+Think of a child on a swing. A tiny push at the right moment gets big. A machine on the ground is a weight on a spring, and it has its own rhythm.
+
+The example in the video:
+• Natural frequency: 12 turns per second
+• At that speed: 5 times more shaking
+• Stiffer ground or piles: 12 goes up to 18
+• A heavier block: 12 goes down to 8
+• Rule of thumb: the block weighs 3 to 5 times as much as the machine
+
+So keep the working speed well away from the natural frequency, either much slower or much faster.
+
+It isn't the size of the push that counts. It's the rhythm.
+
+#SoilDynamics #MachineFoundations #GeotechnicalEngineering #GeoWorks

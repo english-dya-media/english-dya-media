@@ -71,7 +71,7 @@ def overlay(p):
         u = np.linspace(0, 1, 40); y0, y1 = -8.2, mix(-2.6, 2.6, .5 + .5 * math.sin((t - T_('rain')) * 1.3 - 1.2)); q = p.px([(mix(-3.2, -2.4, v), mix(y0, y1, v), mix(2.7, max(0., mix(SB, HT, f)), v) + 13.5 * v * (1 - v) * .9) for v in u])
         for j, (w_, al) in enumerate(((46, .30), (28, .45), (12, .8))): p.line(q, (.93, .77, .45), w_, a * al, None, 0)
         p.flow(q, 26, 1.1, 7, (.98, .88, .62), a)
-    p.tg('rain', (-1.4, 7.4), 'rain+.6', 'sink-.6', -3.); f_ = FD('sink', 'drain-.5')
+    p.tg('rain', (-1.4, 7.4), 'rain+.6', 'sink-2.6', -3.); f_ = FD('sink', 'drain-.5')
     if f_ > 0: p.line(p.S([-YD + .6, YD - .6], [HT, HT], X), NAVY, 6, f_, (16, 12), 3); [p.ar((y, -.6), (y, -2.8), 'sink', 'drain-.5', RED, 26, X) for y in (-3.4, 0, 3.4)]
     p.tg('sink', (0, -6.2), 'sink+.1', 'drain-.5'); p.tg('was', (4.2, 2.0), 'sink+.5', 'drain-.5'); f_ = d
     if f_ > .01:

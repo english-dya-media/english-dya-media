@@ -55,7 +55,7 @@ def pose(t):
 
 
 def overlay(p):
-    t = p.t; w, tr_, l, b, dep, m, s = st(); X = .1; p.tg('wall', (0, -5.6), 'wall+.2', 'lid-.5'); [p.ar((y, .9), (y, -1.4), 'wall', 'lid-.6', NAVY, 22, .3) for y in (-4.78, 4.78)]
+    t = p.t; w, tr_, l, b, dep, m, s = st(); X = .1; p.tg('wall', (0, -4.9), 'wall+.2', 'lid-.5'); [p.ar((y, .9), (y, -1.4), 'wall', 'lid-.6', NAVY, 22, .3) for y in (-4.78, 4.78)]
     p.tg('lid', (0, 3.6), 'lid', 'open-.5', -1.); p.tg('open', (0, 3.8), 'open', 'dig-.5', -3.); p.tg('dig', (0, -9.3), 'dig+.2', 'floor-.2'); p.tg('floor', (0, -9.3), 'floor', 'gw-.4')
     f = FD('floor', 'gw-.4')
     if f > 0:

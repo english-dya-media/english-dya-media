@@ -60,4 +60,4 @@ def overlay(p):
     if f > 0: v = np.linspace(math.radians(10), math.radians(-196), 60) ; k = Z('slip', 1.6); n = max(3, int(60 * k)); c = p.S(-2.6 + 5.0 * np.cos(v), -2.0 + 4.9 * np.sin(v), X)[:n]; p.curve(c, RED, 13, f, 2.6)
     p.tg('slip', (-1.8, -5.5), 'slip+.2', 'fix-.5'); f = FD('deg', 'fix-.4')
     if f > 0: a = np.linspace(math.pi / 2, math.pi / 2 + math.radians(27), 20); p.line(p.S([6.0, 6.0], [.4, 5.6], X), NAVY, 5, f, (12, 9), 3) if False else None
-    p.tg('deg', (6.4, 3.6), 'deg', 'fix-.4'); p.lab('pier', (X, YP - A_ + .87 + 1.74, -5.6), (-7.4, -6.2), 'pier+.6', 'end+.3'); p.tg('rock', (6.9, -7.42), 'pier+.9', 'end+.3')
+    p.tg('deg', (6.4, 3.6), 'deg', 'fix-.4'); p.lab('pier', (X, YP - A_ + .87 + 1.74, -5.6), (-7.4, -6.2), 'pier+.6', 'end+.3'); p.tg('rock', (6.7, -6.7), 'pier+.9', 'end+.3')

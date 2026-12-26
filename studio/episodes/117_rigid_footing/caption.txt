@@ -1,0 +1,13 @@
+Is the pressure under a footing the same everywhere?
+
+Most drawings show equal arrows from edge to edge. But a stiff footing can't bend, so it goes down by the same amount everywhere. What the soil does with that depends on the soil.
+
+The example in the video:
+• On clay: the edges drag the soil next to them along, so the pressure is highest at the edges
+• On sand: grains at the edge slip out sideways, so the pressure is highest in the middle
+
+For the settlement, the difference hardly matters. For the concrete it does. High pressure at the edges bends the footing more, and it needs more steel.
+
+Same column, same footing, two very different pictures below.
+
+#FoundationEngineering #SoilMechanics #StructuralEngineering #GeoWorks

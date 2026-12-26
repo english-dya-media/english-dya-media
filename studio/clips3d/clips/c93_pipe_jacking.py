@@ -11,7 +11,7 @@ def timeline(s):
     shots(s, (YL, YH, W, ZB), (-.1, -1.6, 20.6), (-5.0, -3.0, 10.4), (.7, -2.5, 10.6), top=[(-1, -7, 7.0)], cy=1070)
     t = hook(s, "The road stays open. | The cars don't notice a thing. | But right below them, a pipe is moving.", 'Pushing a pipe<br>under a road')
     t = beat(s, t, 'Step 1', 'Two shafts', "First, the crew digs two shafts. | One to start from, | and one to arrive in.", 'B', sh=(0, .2), sta=(1, .1), arr=(2, .1)); t = max(t, s.E['arr'] + 1.4)
-    t = beat(s, t, 'Step 2', 'A small machine goes first', "A small machine goes in first. | It cuts the soil, | and the soil comes back as mud.", 'C', mach=(0, -.2), go=(1, -.2), mud=(2, 0)); t = max(t, s.E['mud'] + 2.6)
+    t = beat(s, t, 'Step 2', 'First, a small machine', "A small machine goes in first. | It cuts the soil, | and the soil comes back as mud.", 'C', mach=(0, -.2), go=(1, -.2), mud=(2, 0)); t = max(t, s.E['mud'] + 2.6)
     t = beat(s, t, 'Step 3', 'Push, add a pipe, push', "Strong jacks push it forward. | Then they pull back, the next pipe goes in, | and they push again.", jack=(0, 0), pA=(0, .1), ret=(1, 0), pB=(2, 0)); t = max(t, s.E['pB'] + 2.0)
     t = beat(s, t, 'The trick', 'Slippery mud', "The longer the pipe, the harder it rubs on the soil. | So a slippery mud goes in all around it. | Then it slides much more easily.", 'D', rub=(0, .4), lub=(1, .1)); t = max(t, s.E['lub'] + 3.0)
     t = beat(s, t, 'The danger', 'Taking out too much', "But the machine must never take out too much soil. | If it does, the road sinks.", toom=(0, .5), dip=(1, 0)); t = max(t, s.E['dip'] + 2.4)

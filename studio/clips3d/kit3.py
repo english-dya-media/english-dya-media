@@ -149,13 +149,13 @@ def frame3(name, cols, floors, x1=-7., h=1.55, w=.34, mat='conc', over=.5, base=
 
 
 def stonepack(name, box, size=.20, mat='stone', seed=3, fill=.86, kinds=3):
-    """Box ((x0, x1), (y0, y1), (z0, z1)) packed with loose stones as one mesh (for cages, rip-rap, drains)."""
-    r = np.random.default_rng(seed); K = [rock_mesh(f'{name}k{k}', k + 60 + seed) for k in range(kinds)]; geo = [(np.array([v.co[:] for v in m.vertices]), [tuple(p.vertices) for p in m.polygons]) for m in K]; ax = [np.arange(a + size * .6, b - size * .5, size * 1.55) if b - a > 2 * size else np.array([(a + b) / 2]) for a, b in box]; V, F, n = [], [], 0
+    """Box ((x0, x1), (y0, y1), (z0, z1)) packed with loose stones as one mesh (for cages, rip-rap, drains, ballast). mat = one material or a list that is mixed stone by stone."""
+    r = np.random.default_rng(seed); K = [rock_mesh(f'{name}k{k}', k + 60 + seed) for k in range(kinds)]; geo = [(np.array([v.co[:] for v in m.vertices]), [tuple(p.vertices) for p in m.polygons]) for m in K]; ax = [np.arange(a + size * .6, b - size * .5, size * 1.55) if b - a > 2 * size else np.array([(a + b) / 2]) for a, b in box]; V, F, n, mi = [], [], 0, []; mats = mat if isinstance(mat, (list, tuple)) else [mat]; lo, hi = np.array([q[0] for q in box]) + size * .35, np.array([q[1] for q in box]) - size * .35
     for x in ax[0]:
-        for y in ax[1]:
-            for z in ax[2]:
-                v, f = geo[r.integers(kinds)]; q = Euler(tuple(r.uniform(0, 6, 3))).to_matrix(); R_ = np.array(q); s = size * r.uniform(.85, 1.2) / .5 * fill * .5; c = np.array([x, y, z]) + r.uniform(-.22, .22, 3) * size; V.append(v @ R_.T * s + c); F += [tuple(i + n for i in p) for p in f]; n += len(v)
-    return add(name, nmesh(name, np.concatenate(V), F, [C[mat] if isinstance(mat, str) else mat], None, True))
+        for j, y in enumerate(ax[1]):
+            for k, z in enumerate(ax[2]):
+                v, f = geo[r.integers(kinds)]; q = Euler(tuple(r.uniform(0, 6, 3))).to_matrix(); R_ = np.array(q); s = size * r.uniform(.80, 1.28) * fill; c = np.array([x + ((j + k) % 2) * size * .75, y + (k % 2) * size * .6, z]) + r.uniform(-.42, .42, 3) * size; c = np.minimum(np.maximum(c, np.minimum(lo, hi)), np.maximum(lo, hi)); V.append(v @ R_.T * s + c); F += [tuple(i + n for i in p) for p in f]; n += len(v); mi += [int(r.integers(len(mats)))] * len(f)
+    return add(name, nmesh(name, np.concatenate(V), F, [C[m] if isinstance(m, str) else m for m in mats], np.array(mi), True))
 def wirebox(name, sx, sy, sz, mat='galv', n=6, t=.022):
     """Wire cage; origin at the middle of its base."""
     b = B(); m = C[mat] if mat in C else M[mat]; X, Y, Z_ = (np.linspace(-s / 2, s / 2, max(2, int(round(s * n / 1.2)) + 1)) for s in (sx, sy, sz)); Z_ = Z_ + sz / 2
@@ -168,3 +168,9 @@ def again(o, name=None, parent=None): q = bpy.data.objects.new(name or o.name + 
 
 def flat_(o, zc, x=.012): o.rotation_euler.x = -math.pi / 2; o.location = (x, 0, zc); return o                      # lay a halfcyl / halftube along y
 def yspan(o, y0, y1, on=True): on = on and y1 - y0 > .02; vis(o, on); o.location.y = y0; o.scale.z = max(y1 - y0, .01)
+
+
+def halfrev(name, prof, mat, seg=36, cutmat=None):
+    """Half of a solid of revolution behind the cut face; prof = [(r, z), ...] from the bottom centre round the outside to the top centre."""
+    P = list(prof); m = len(P); a = np.linspace(math.pi / 2, 1.5 * math.pi, seg + 1); V = [(r * math.cos(q), r * math.sin(q), z) for q in a for r, z in P]; F = [(i * m + k, (i + 1) * m + k, (i + 1) * m + k + 1, i * m + k + 1) for i in range(seg) for k in range(m - 1)]; n = len(F); L_ = [k for k in range(m)]; R_ = [seg * m + k for k in range(m)]
+    F += [(R_[k], L_[k], L_[k + 1], R_[k + 1]) for k in range(m - 1)]; mi = np.array([0] * n + [1 if cutmat else 0] * (m - 1)); q = lambda c: C[c] if isinstance(c, str) else c; return add(name, nmesh(name, V, F, [q(mat)] + ([q(cutmat)] if cutmat else []), mi, np.array([True] * n + [False] * (m - 1))))

@@ -1,0 +1,15 @@
+The building is sinking, and everybody asks the same question: when will it stop?
+
+You don't need to know the soil. Measure once a month, then draw each value against the one before. The points line up almost perfectly. Where that line meets the line "new = old", nothing changes anymore. This is Asaoka's method, from 1978.
+
+The example in the video:
+• Readings: 10, 18, 24 mm, and so on
+• The two lines meet at 50 mm
+• After 6 months: 37 mm, about three quarters
+• About one more centimeter to go, then you can close the cracks
+
+Equal time steps matter. Miss a month, and the trick doesn't work.
+
+The building tells you itself.
+
+#Settlement #Consolidation #GeotechnicalEngineering #GeoWorks

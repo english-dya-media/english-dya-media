@@ -1,0 +1,19 @@
+How good is this rock? You can give it points, like in school.
+
+The Rock Mass Rating (RMR) asks five questions, and there are 100 points to win.
+
+The example in the video:
+• Strength of the rock: 7
+• Long pieces in the core box (RQD): 13
+• Spacing of the cracks: 10
+• Condition of the cracks: 20
+• Water: 7
+• Total: 57, fair rock
+
+If the cracks run in a bad direction, some points are taken away again. Then a table tells you how long a tunnel stays open without support, and how many bolts it needs.
+
+It's a school grade, not the truth. But everybody on site is talking about the same rock.
+
+RMR, Q or GSI: which one do you use?
+
+#RockMechanics #Tunnelling #EngineeringGeology #GeoWorks

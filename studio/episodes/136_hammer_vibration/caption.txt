@@ -1,0 +1,14 @@
+A hammer drives a pile, and the neighbors feel every blow. Is their house in danger?
+
+You can measure it: how fast does the floor move, in millimeters per second? Every time you double the distance, less than half is left.
+
+The example in the video:
+• 5 m away: about 10 mm/s
+• 10 m: about 4 mm/s
+• 40 m: less than 1 mm/s
+• People feel it from 0.3 mm/s on
+• A normal house takes 5 mm/s, an old church only 3
+
+So people get scared long before the house does. Talk to them first, take photos of old cracks, and put a sensor on the wall. Still too much? Press the pile in, or drill.
+
+#PileDriving #Vibration #GeotechnicalEngineering #GeoWorks

@@ -1,0 +1,15 @@
+The plan says 5.5 m of embankment. The soft clay says 3. What do you do?
+
+You build in steps. Under the first load, water leaves the clay, the particles move closer together, and the clay gets stronger. Then it can carry the next step.
+
+The example in the video:
+• First step: 3 m of fill, 60 kPa
+• Strength gain: about 0.22 kPa for every kPa of load
+• Undrained strength: from 15 to 28 kPa, almost double
+• Now the same clay carries 5.5 m
+
+The price is time: years without vertical drains, months with them. And the go-ahead for the next step comes from the pore pressure readings, not from the calendar.
+
+Soft ground isn't stubborn. It just needs time.
+
+#SoftSoil #Consolidation #GeotechnicalEngineering #GeoWorks

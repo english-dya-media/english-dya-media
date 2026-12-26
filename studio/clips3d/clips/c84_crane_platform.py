@@ -52,13 +52,13 @@ def overlay(p):
     t = p.t; ang, h, r, k, s, m = st(); X = .3; up = HS * s + HM * m; a = lean(); f = FD('same-.2', 'press-1.0') + FD('press-.6', 'sink-.5')
     if f > 0 and not HK():
         l, q = mix(1.35, .45, r), mix(1.35, 2.9, r); p.arrow(p.S(-YF, -.15, X)[0], p.S(-YF, -.15 - l, X)[0], NAVY if r < .5 else GR, 20 if r < .5 else 13, f, 2.3); p.arrow(p.S(YF, -.15, X)[0], p.S(YF, -.15 - q, X)[0], NAVY if r < .5 else RED, 20 + 14 * r, f, 2.3)
-    p.tg('same', (0, -2.6), 'same', 'much-.8'); p.tg('small', (-YF, -1.5), 'much+.4', 'press-1.0'); p.tg('much', (YF, -4.1), 'much', 'press-1.0'); p.tg('press', (YF - .2, 1.9), 'press', 'sink-.6')
+    p.tg('same', (0, -2.6), 'same', 'much-.8'); p.tg('small', (-YF, -1.5), 'much+.4', 'press-1.0'); p.tg('much', (YF, -3.68), 'much', 'press-1.0'); p.tg('press', (YF - .2, 1.9), 'press', 'sink-.6')
     g = FD('press', 'sink-.6')
     if g > 0: [p.arrow(p.S(YF + d, -.2, X)[0], p.S(YF + d * 1.2, -1.5, X)[0], RED, 13, g) for d in (-.6, .6)]
     p.tg('sink', (YF + 1.2, -2.4), 'sink+.3', 'stone-.6'); p.tg('lean', (-3.6, 7.0), 'lean+.2', 'stone-.6')
     g = FD('lean+.3', 'stone-.6') + (FD(1.4, 'rew') if HK() else 0.)
     if g > 0: y, z = tipp(a, ang); q = p.px([(XC, -YF + 3.2 + 1.2 * math.cos(v), 6.0 + 3.4 * math.sin(v)) for v in np.linspace(1.9, .55, 20)]); p.curve(q, RED, 20, g)
-    p.tg('stone', (-3.9, -2.75), 'stone+.3', 'tr-.6'); p.lab('mat', (.2, YF - .6, HS + .2), (YF + 1.6, 2.6), 'mat+.4', 'tr-.6'); g = FD('wide', 'tr-.6')
+    p.tg('stone', (-3.9, -2.15), 'stone+.3', 'tr-.6'); p.lab('mat', (.2, YF - .6, HS + .2), (YF + 1.6, 2.6), 'mat+.4', 'tr-.6'); g = FD('wide', 'tr-.6')
     if g > 0:
         for sg in (-1, 1): y0 = sg * YF; p.poly(p.S([y0 - 1.0, y0 + 1.0, y0 + 2.4, y0 - 2.4], [HS, HS, -2.0, -2.0], .06), GR, .26, None, 0, g); [p.arrow(p.S(y0 + d, HS - .1, X)[0], p.S(y0 + d * 1.9, -1.5, X)[0], GR, 11, g) for d in (-.85, 0, .85)]
     p.tg('wide', (YF, -2.75), 'wide+.2', 'tr-.6'); p.lab('tr', (.1, YF - .9, -1.2), (YF - 2.0, 1.9), 'tr', 'end-.1'); p.lab('pipe', (.2, YF + .2, -2.7), (YF + 2.0, -1.7), 'pipe', 'end-.1')

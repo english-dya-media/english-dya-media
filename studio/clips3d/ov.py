@@ -222,3 +222,23 @@ def swell(p, xy, R_, a, k=0., at=None):
             for col, ww in (((.38, .27, .18), .115), ((.72, .55, .40), .075)): c.new_path(); c.move_to(cx - w, cy - g * w); c.line_to(cx + w, cy + g * w); c.set_source_rgba(*col, a); c.set_line_width(ww * R_); c.stroke()
         for i in range(9): q = c01(k * 1.7 - .7 * r.uniform()); vx = x + (-.95 + .235 * i + r.uniform(-.05, .05)) * R_ + 3 * math.sin(p.t * 2 + i * 1.7 + j); vy = y + (j + .5) * s_ + r.uniform(-.02, .02) * R_; q > .02 and p.dot((vx, vy), .038 * R_ * q, (.16, .52, .88), a, 0)
     c.restore(); c.new_path(); c.arc(x, y, R_ + 4, 0, 6.2832); c.set_source_rgba(*NAVY, a); c.set_line_width(7); c.stroke()
+
+
+def lens(p, cx, cy, R, a, bg=(.93, .84, .66)):
+    """Round magnifier."""
+    v = np.linspace(0, 2 * math.pi, 72); q = np.stack([np.cos(v), np.sin(v)], -1); c = np.array([cx, cy], float); p.poly(c + q * (R + 13), WH, 1., NAVY, 6, a); p.poly(c + q * R, bg, 1., None, 0, a)
+def packs(R, r, seed=3, sp=2.75):
+    """Grain centres in a circle: loose (with holes) and dense (settled to the bottom), same number, matched from bottom to top."""
+    g = np.random.default_rng(seed); L = []
+    for _ in range(9000):
+        q = g.uniform(-R + r, R - r, 2)
+        if math.hypot(*q) < R - r * 1.02 and all(math.hypot(q[0] - u[0], q[1] - u[1]) > sp * r for u in L): L.append(q)
+    L = np.array(L); n = len(L); D = [(x + (j % 2) * 1.03 * r, y) for j, y in enumerate(np.arange(R - r * 1.02, -R, -1.79 * r)) for x in np.arange(-R, R, 2.06 * r)]; D = np.array([q for q in D if math.hypot(*q) < R - r])[:n]; L = L[np.argsort(-L[:, 1])]
+    out = np.zeros_like(D); k = 0
+    while k < n: e = min(n, k + 7); a_, b_ = L[k:e], D[k:e]; o = np.argsort(a_[:, 0]); s_ = np.argsort(b_[:, 0]); out[k + o] = b_[s_]; k = e                      # neighbours stay neighbours
+    return L, out
+def packs2(R, r, seed=3, vac=.20):
+    """As packs, but a nearly full heap with some empty places that close when it is shaken (the surface drops by about vac)."""
+    g = np.random.default_rng(seed); H = np.array([(x + (j % 2) * 1.03 * r, y) for j, y in enumerate(np.arange(R - r * 1.02, -R, -1.79 * r)) for x in np.arange(-R, R, 2.06 * r)]); H = H[np.hypot(H[:, 0], H[:, 1]) < R - r * .98]; keep = np.sort(g.permutation(len(H))[int(len(H) * vac):]); L = H[keep] + g.uniform(-.16, .16, (len(keep), 2)) * r; D = H[:len(keep)].copy(); out = np.zeros_like(D); k = 0; n = len(D); o_ = np.argsort(-L[:, 1]); L = L[o_]
+    while k < n: e = min(n, k + 7); out[k + np.argsort(L[k:e, 0])] = D[k:e][np.argsort(D[k:e, 0])]; k = e
+    return L, out

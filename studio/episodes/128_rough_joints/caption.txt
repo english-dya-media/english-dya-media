@@ -1,0 +1,15 @@
+Two blocks of rock on two cracks, one smooth and one rough. How far can you tilt them?
+
+The smooth one slides at about 30 degrees. The rough one holds on until almost 60. The bumps fit into each other like teeth, and to slide, the block has to climb over them first.
+
+The sequence in the video:
+• Little weight on top: the block climbs, and the crack opens
+• A lot of weight: it can't climb, so the teeth break off
+• Teeth gone: the rough crack is now a smooth one
+• Clay in the crack: the teeth don't even touch
+
+That's why a slope that moved once moves again so easily. Geologists measure the bumps with a comb of thin needles and compare the shape with ten standard profiles (JRC).
+
+A few millimeters of bumps can hold up a mountain.
+
+#RockMechanics #SlopeStability #EngineeringGeology #GeoWorks

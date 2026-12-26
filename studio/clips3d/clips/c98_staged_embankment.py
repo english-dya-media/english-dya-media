@@ -67,7 +67,7 @@ def overlay(p):
     p.tg('strong', (-2.6, -8.1), 'strong', 'sens-.5'); p.lab('sens', (.2, YS - .3, -3.2 - q * .5), (-1.6, -1.6), 'sens+.1', 's3-.8'); f = FD('sens+.2', 's3-.9')
     if f > 0:
         G_ = p.plot(560, 1010, 470, 410, f, 'tm', 'load'); e = .52 * Z('sens+.3', 2.3) + (.48 * Z('s2', 3.2) if ON('s2') else 0.); v = np.linspace(0, max(e, .01), 140); c = np.array([_pr(u) for u in v]); p.line(G_(v, c), RED, 9, f, None, 0); p.line(G_([0, 1], [.30] * 2), GR, 5, f, (14, 10), 0); p.dot(G_(v[-1], c[-1]), 13, RED, f)
-    p.tag('go', (812, 1150), FD('go', 's2+.2'), T_('go')) if ON('go') else None
+    p.tag('go', (812, 972), FD('go', 's2+.2'), T_('go')) if ON('go') else None
 
 
 def _pr(x):

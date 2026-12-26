@@ -1,0 +1,15 @@
+Wire cages full of stones. Can they hold back a hillside?
+
+There is no glue in a gabion wall and no concrete. It works simply by its weight.
+
+The example in the video, a wall 3 m high and 1.5 m wide on average:
+• Stone 26 kN/m³, a third of the cage is air: 17 kN/m³ are left
+• Weight: nearly 8 tons for every meter of wall
+• The soil pushes with less than 3 tons
+• Friction below holds about 5 tons, and that's enough
+
+The best thing is the air. Water runs right through, so no pressure builds up behind the wall. If the ground sinks a bit, the wall bends with it. But the wire rusts, so after about 50 years, the cage has done its job.
+
+Sometimes a good wall is just a heavy pile of stones that stays in shape.
+
+#RetainingWalls #Gabions #GeotechnicalEngineering #GeoWorks

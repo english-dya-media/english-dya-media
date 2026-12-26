@@ -1,0 +1,14 @@
+A slope is moving, and you have a few hundred truckloads of gravel. Where do you put them?
+
+Not at the top. Think of a wheel: the soil on the upper part drives it, the soil at the foot holds it back. Every ton at the foot helps, and every ton at the top hurts.
+
+The example in the video:
+• Slope just about balanced: safety factor 1.0
+• Gravel bank at the foot: up to 1.3
+• Taking weight off the top works too
+
+One thing to watch is water. If the gravel blocks a spring, pressure builds up behind it. So there is always a drain below.
+
+A toe berm is simple and fast, and often the first thing to do when a slope wakes up. What was the fastest slope repair you have seen?
+
+#SlopeStability #Landslides #GeotechnicalEngineering #GeoWorks

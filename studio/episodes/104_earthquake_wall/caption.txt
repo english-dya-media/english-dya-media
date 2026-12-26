@@ -1,0 +1,14 @@
+What does an earthquake do to a retaining wall?
+
+On a normal day, a wedge of soil leans on the wall. When the ground shakes, that wedge is thrown at the wall again and again. It also gets bigger, because the soil slips along a flatter plane.
+
+The example in the video:
+• Wall 5 m high: about 8 tons of push on every meter
+• Shaking with 0.2 g: about 40 % more
+• The extra push sits higher up, so it tips the wall more easily
+
+Mononobe and Okabe worked this out after the 1923 Kanto earthquake, and their method is still in use. Today, many walls are allowed to slide a few centimeters on purpose. That takes the peak out of the load.
+
+Would you accept a wall that moves in an earthquake?
+
+#GeotechnicalEngineering #EarthquakeEngineering #RetainingWalls #GeoWorks

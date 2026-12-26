@@ -1,0 +1,15 @@
+How much of a slope's weight is carried by water?
+
+One number tells you, the pore pressure ratio ru. It goes from zero to about a half.
+
+The example in the video, a point 10 m deep:
+• Weight of the soil above: 200 kPa
+• Dry slope: the grains carry all of it, ru = 0
+• After weeks of rain: water carries 60 kPa, ru = 0.3
+• Safety factor: from 1.5 down to 1.0
+
+Those 60 kPa are missing between the grains, and only grains can rub against each other. Drains pull the number down again, and every tenth counts.
+
+You can't see it from outside. Dry or wet, the slope looks just the same. That's why piezometers are worth their price.
+
+#SlopeStability #Landslides #GeotechnicalEngineering #GeoWorks

@@ -53,7 +53,7 @@ def overlay(p):
         r = np.random.default_rng(5); [p.dot(p.S(sg * (RB + .10 + .5 * u + .05 * math.sin(t * 3 + u * 9)), z_, X)[0], 9, (.74, .55, .24), f) for u, z_, sg in zip(r.uniform(0, 1, 46), r.uniform(-8.8, -5.7, 46), r.choice([-1, 1], 46))]
     p.tg('hold', (-1.62, -5.75), 'hold+.1', 'plug-1.0'); f = FD('thru', 'plug-1.0')
     if f > 0: [p.flow(p.S([sg * 2.25, sg * 1.2, sg * .2], [z_ - .1, z_, z_ + .1], .1), 9, .32, 9, BLUE, f, ph=.27 * i) for i, z_ in enumerate((-8.5, -7.9, -7.3, -6.7)) for sg in (-1, 1)]
-    p.tg('thru', (1.6, -9.35), 'thru+.1', 'plug-1.0'); p.lab('plug', (.1, .75, -3.4), (3.0, -2.8), 'plug+.7', 'pump-.8'); f = FD('dirty', 'pump-.8')
+    p.tg('thru', (1.6, -9.12), 'thru+.1', 'plug-1.0'); p.lab('plug', (.1, .75, -3.4), (3.0, -2.8), 'plug+.7', 'pump-.8'); f = FD('dirty', 'pump-.8')
     if f > 0: [p.flow(p.S([sg * 3.4, sg * 1.5, sg * .78], [.25, .12, -.55], .2), 11, .40, 9, (.55, .36, .20), f, ph=.4 * k) for k, sg in enumerate((-1, 1))]; [p.ok((sg * .72, -1.25), 'dirty+.5', 'pump-.8', False, 26) for sg in (-1, 1)]
     p.tg('dirty', (0, 2.2), 'dirty+.2', 'pump-.8'); p.lab('pump', (.1, .1, -5.9), (-3.4, -6.4), 'pump', 'fun+.6'); f = FD('pump+.2', 1e9)
     if f > 0: p.flow(p.S([0, 0], [-5.0, .8], .3), 10, .8, 8, WH, f); [p.flow(p.S([sg * 7.2, sg * 3.0, sg * .5], [-6.6 - .7 * k, -7.0 - .5 * k, -7.3 - .3 * k], X), 12, .26, 8, BLUE, f, ph=.3 * k) for k in range(2) for sg in (-1, 1)]

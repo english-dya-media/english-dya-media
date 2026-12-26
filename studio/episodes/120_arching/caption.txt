@@ -1,0 +1,15 @@
+There is a small trapdoor under one meter of sand. How much does it carry?
+
+Before it moves: the full weight. Let it down by one millimeter, and most of the load is gone.
+
+The example in the video:
+• Before: about 34 kg on the door
+• After 1 mm: about 6 kg
+
+The sand above the door wants to follow it down, but it rubs against the sand next to it. The grains lean on each other and build an arch. The weight goes to the sides.
+
+That's how a tunnel survives with a whole hill on top, and why the soft ground between piles hardly feels the embankment above. But every arch needs strong sides, and water or shaking can take it down.
+
+Sometimes the best thing you can do is let the ground move a little.
+
+#SoilMechanics #Tunnelling #GeotechnicalEngineering #GeoWorks

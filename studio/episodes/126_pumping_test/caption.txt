@@ -1,0 +1,15 @@
+How easily does water run through the ground under a whole field? A sample in the lab can't tell you.
+
+So you ask the field itself. One well in the middle, two thin observation pipes, and a pump that runs day and night until the water levels stop changing.
+
+The example in the video:
+• Pumping: 10 liters per second
+• Pipe 10 m away: water 1.60 m lower
+• Pipe 50 m away: water 0.80 m lower
+• Result: k = 0.0003 m/s, coarse sand
+
+The bigger the difference between the two pipes, the harder it is for the water to get through. Good news for a well, bad news for a pit.
+
+A sample is as big as a cup. This test is as big as a soccer field.
+
+#Hydrogeology #Groundwater #SiteInvestigation #GeoWorks

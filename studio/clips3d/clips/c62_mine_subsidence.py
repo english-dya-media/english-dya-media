@@ -62,7 +62,7 @@ def overlay(p):
     for i in (2, 3, 4):
         for s_ in (-1, 1): p.ar((PY[i] + s_ * 1.0, -6.0), (PY[i] + s_ * .42, -6.0), 'thin+.5', 'p1-.2', OR, 11)
     for i in (2, 4): p.ar((PY[i], -3.5), (PY[i], -5.2), 'load', 'sink-.2', RED, 20)
-    p.tg('load', (0, -3.6), 'load+.2', 'sink-.2'); p.dust(p.t if False else T_('p1') + .25, [(PY[3], ZF + .2)], 1.2, .8, 3, 34); p.dust(T_('p2') + .25, [(PY[2], ZF + .2), (PY[4], ZF + .2)], 1.2, .8, 4, 34); p.dust(T_('p2') + .95, [(PY[1], ZF + .2), (PY[5], ZF + .2)], 1.2, .8, 5, 34)
+    p.tg('load', (0, -3.6), 'load+.2', 'sink-.2'); p.dust(p.t if False else T_('p1') + .25, [(.1, PY[3], ZF + .2)], 1.2, .8, 3, 34); p.dust(T_('p2') + .25, [(.1, PY[2], ZF + .2), (.1, PY[4], ZF + .2)], 1.2, .8, 4, 34); p.dust(T_('p2') + .95, [(.1, PY[1], ZF + .2), (.1, PY[5], ZF + .2)], 1.2, .8, 5, 34)
     f = FD('old', 'drill-.3'); p.line(p.S([-9.6, 9.6], [0, 0], .1), NAVY, 7, f, (24, 16)); p.tg('old', (-7.6, 1.2), 'old+.2', 'mid-.1')
     for yy in (-2.6, 0, 2.6): p.ar((yy, -1.9), (yy, -3.5), 'sink+.5', 'mid-.2', RED, 17)
     p.ar((0, 4.4), (0, 2.9), 'mid+.2', 'drill-.3', GR, 18); p.tg('mid', (0, 5.0), 'mid+.2', 'drill-.3'); p.ar((3.6, -1.5), (2.6, -1.8), 'edge+.1', 'drill-.3', RED, 16); p.ar((5.6, -1.0), (6.8, -.9), 'edge+.1', 'drill-.3', RED, 16); p.tg('edge', (6.0, 3.6), 'edge+.2', 'drill-.3')

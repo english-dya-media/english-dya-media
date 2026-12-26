@@ -4,7 +4,7 @@ if SIDE == '3d': import kit3; from kit3 import *
 else: from ov import *
 FILE = '56_sprayed_concrete_tunnel'; SEED = 56; FLOOR = -.4; TITLE_FRONT = True; TOPFADE = (312, 392)
 YL, YH, W, ZB, HT, RT, HM, ZS = -11.6, 11.4, 12.4, -4.2, 4.7, 2.75, 2.05, 7.4; F0, ST = -.6, 1.25
-LABELS = dict(step=('One metre', 'red'), top=('Top half first', 'or'), spray=('Sprayed concrete', ''), arch=('Steel arches', 'navy'), bench=('Lower half', 'or'), ring=('Closed ring', 'gr'), aim=('Measured every day', 'blue'), more=('More support', 'red'), soil=('Soil', ''))
+LABELS = dict(step=('One meter', 'red'), top=('Top half first', 'or'), spray=('Sprayed concrete', ''), arch=('Steel arches', 'navy'), bench=('Lower half', 'or'), ring=('Closed ring', 'gr'), aim=('Measured every day', 'blue'), more=('More support', 'red'), soil=('Soil', ''))
 
 
 def timeline(s):
