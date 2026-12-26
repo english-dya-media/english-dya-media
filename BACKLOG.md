@@ -1,6 +1,6 @@
 # Backlog of Shorts
 
-Made so far: see `episodes.json`. **All rows 1 to 49 are made** (10 to 49 in one go on 25 Dec 2026, scheduled up to 3 Feb 2027), so the next run first adds new rows from 50 on. Take the first number that is not there.
+Made so far: see `episodes.json`. **Shorts 1 to 138 are made** (10 to 49 on 25 Dec 2026, 50 to 138 on 26 Dec 2026, scheduled up to 3 May 2027), so the next run first adds new rows from 139 on. Take the first number that is not there, and never repeat a topic of the table, of the list "Made on 26 Dec 2026" below, or of the 3D clips.
 3D cut-away lessons (26 Dec 2026 to 3 Feb 2027, forty of them, `studio/site3d/cutaways.json`) already explain, without worked examples in the video, the ideas of rows 12 (piping under a dam, sand boils behind a levee), 21 (dewatering, sinking cities), 22 and 23 (piles), 24 (retaining wall and water), 25 (cutting the toe), 26 (drains and preloading), 28 (steady or speeding up; not the inverse-velocity plot itself), 29 (swelling clay) and 30 (leaning tower).
 Each row gives the hook, the idea, an example to **recompute in code** and a picture to build it around. The figures
 in the examples were worked by hand on 17 Dec 2026; `node episode.js info` must reproduce them before use.
@@ -49,3 +49,95 @@ in the examples were worked by hand on 17 Dec 2026; `node episode.js info` must 
 | 49 | Differential settlement | A house sinks 5 cm, and nothing cracks. How? | Angular distortion over 6 m: 20 mm = 1/300 (first cracks), 40 mm = 1/150 (frame damage), 12 mm = 1/500 (safe limit) (Skempton and MacDonald 1956; Bjerrum 1963). | A frame going down evenly, then one column more than the other. |
 
 Topics left for later: arching in a silo, California bearing ratio, a rock block with water in the joint, a slope in an earthquake.
+
+## Made on 26 Dec 2026 (Shorts 50 to 138, 4 Feb to 3 May 2027)
+
+- 50 Relative density
+- 51 Artesian water
+- 52 Set per blow
+- 53 Angle of repose
+- 54 Water under a footing
+- 55 CBR
+- 56 Water content
+- 57 Sliding on a plane
+- 58 Shear wave velocity
+- 59 Compression index
+- 60 The silo effect
+- 61 Pile set-up
+- 62 Water lifts a dam
+- 63 Thin layers
+- 64 The rhythm of the ground
+- 65 One truck, how many cars?
+- 66 Too small to sieve
+- 67 Slide or topple?
+- 68 The worst wedge
+- 69 Clay with a temper
+- 70 One burst pipe
+- 71 A hammer for rock
+- 72 A house near the edge
+- 73 The push of water
+- 74 The ground a tunnel steals
+- 75 How deep does frost go?
+- 76 Same ground, two numbers
+- 77 Read the torque
+- 78 Sand settles at once
+- 79 Fresh water under an island
+- 80 Three times the stress
+- 81 The key under a wall
+- 82 Strength in five minutes
+- 83 Why lime dries wet clay
+- 84 A slope in an earthquake
+- 85 Liquid holds the trench
+- 86 The new neighbor
+- 87 Who carries the tower?
+- 88 Strength in your hand
+- 89 Will this sand liquefy?
+- 90 Why does an hourglass run evenly?
+- 91 Can this pile carry it?
+- 92 A sheet under the road
+- 93 How far can a landslide run?
+- 94 One meter of clay
+- 95 How many bolts hold this roof?
+- 96 What does 100 kPa feel like?
+- 97 Timing water through clay
+- 98 Clay that turns to milk
+- 99 A jar of sand
+- 100 One thousand meters down
+- 101 The bucket that lies
+- 102 Turn or bend?
+- 103 Water prefers sideways
+- 104 Soil in an earthquake
+- 105 Stiff when it barely moves
+- 106 How far does a pump reach?
+- 107 Why engineers like mixed sizes
+- 108 The echo of a pile
+- 109 When is soil full?
+- 110 Why struts carry extra
+- 111 Why longer strips hold
+- 112 One step, 32 times
+- 113 Does an open pile fill up?
+- 114 Why a big rock is weaker
+- 115 How much water in the pit?
+- 116 Weight at the foot
+- 117 Same load, different pressure
+- 118 Why build a hill in steps?
+- 119 How good is this rock?
+- 120 Sand that carries itself
+- 121 One value from ten tests
+- 122 Holding a building down
+- 123 How deep must the wall go?
+- 124 When the floor starts to dance
+- 125 Sand or clay? The cone knows
+- 126 Ask the whole field
+- 127 How deep should you drill?
+- 128 Rough cracks hold
+- 129 Where a dam may leak
+- 130 How long does a tunnel wait?
+- 131 One number for the water
+- 132 Keep the big roller away
+- 133 The hard crust
+- 134 When will it stop?
+- 135 Never quite the same
+- 136 How far does a hammer reach?
+- 137 How heavy is a cage of stones?
+- 138 A building that weighs nothing

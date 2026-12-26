@@ -24,7 +24,7 @@ This branch has nothing to do with the Instagram page whose studio lives on `mai
   2–4 sentences explaining the idea; "The example in the video:" with the numbers as bullets; the takeaway;
   3–4 hashtags (#SoilMechanics #GeotechnicalEngineering + topic). Plain text, no emojis, under 1,300 characters.
 - Posted daily, LinkedIn only: at **11:00 Europe/Rome** (Metricool's best hour for the Page), or at **09:00** on a day
-  that also has a 3D clip (those go out at 11:00; see `studio/site3d/cutaways.json`).
+  that also has a 3D clip (those go out at 11:00; see `studio/site3d/cutaways.json` and `clips3d.json`).
   If the owner connects a YouTube channel to the brand and asks for it, add it as a second provider then.
 
 ## Accuracy rules (these posts carry the owner's professional name)
@@ -57,6 +57,7 @@ This branch has nothing to do with the Instagram page whose studio lives on `mai
 | `figures.json`, `FIGURES.md` | figures made (post id, date), and the pool of figure topics |
 | `studio/episodes/NN_slug/` | `episode.js` (drawing), `narration.json` (lines + timeline), `caption.txt` |
 | `episodes.json` | what has been made, its Metricool post id and date |
+| `clips3d.json`, `studio/clips3d/` | the 3D clips from number 41 on: post ids and dates; code, voices and plan of how they were made (`plan/PLAN.md`) |
 | `BACKLOG.md` | the ordered list of topics still to make |
 
 Read `episodes/02_consolidation/` before writing a new episode (it is the cleanest example); `01_effective_stress/`
@@ -78,8 +79,8 @@ from inside the episode's own folder.
 2. **Buffer check**: `getScheduledPosts` for brand `8620116`, from now to 10 days ahead. Count only the **Shorts**
    still to go: videos (media `.mp4`) whose post id is in `episodes.json`. Two other kinds of post share the Page; they
    are never counted here and never block a day: the daily concept figure (media `.png`, see "Daily figure") and the
-   **3D clips** (media `.mp4`, post ids in `studio/site3d/cutaways.json`, one a day at 11:00 from 26 Dec 2026 to
-   3 Feb 2027). A video that is in neither file: read its text, and if it is a Short that was not recorded, record it
+   **3D clips** (media `.mp4`, post ids in `studio/site3d/cutaways.json` and `clips3d.json`, one a day at 11:00 from
+   26 Dec 2026 to 3 May 2027). A video that is in neither file: read its text, and if it is a Short that was not recorded, record it
    first. **3 or more Shorts: stop** (final reply "No action needed."). Otherwise make one episode; make a second one
    in the same run only if fewer than 2 Shorts were waiting and there is time to do both well.
 3. **Topic**: the first row of `BACKLOG.md` whose number is not in `episodes.json`. If fewer than 7 topics are left,
@@ -194,8 +195,11 @@ better than a wrong figure.
   on those days the Short goes out at 09:00.
 - 25 Dec 2026, "make the rest too, everything ready up to 3 February": in one go, in a chat, all Shorts (10 to 49, 09:00) and all
   figures (27 Dec to 3 Feb, at the times `pick.py` had drawn) were made, checked, scheduled and recorded in `episodes.json` and
-  `figures.json`. Until those run out, the two daily jobs find nothing to do, and that is right. From 4 Feb 2027 the daily rhythm
-  goes on: one Short (11:00 again, as the 3D clips are over) and one figure.
+  `figures.json`.
+- 25 Dec 2026 (evening), "make the three months after that, too, all posts": Shorts 50 to 138 (09:00), figures F55 to F137 and the
+  3D clips 41 to 129 (11:00, `clips3d.json`) for 4 Feb to 3 May 2027, made in one go in the same chat. Until those run out, the two
+  daily jobs find nothing to do, and that is right. From 4 May 2027 the daily rhythm goes on: one Short (11:00 again, once the 3D
+  clips are over) and one figure.
 - Branches cannot be deleted from this environment (`git push --delete` does nothing), which is why uploads go to
   one branch that is overwritten. Two leftovers from the first day, `media-geoworks` and `geoworks-media-02`, can
   be deleted by the owner on GitHub at any time.

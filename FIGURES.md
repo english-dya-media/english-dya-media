@@ -248,6 +248,259 @@ Movement is measured against the first survey: what happened before it is invisi
 ### F54 · Smoothing noisy readings
 A moving average over a short and a long window: the long one is calm but late. Computed on an illustrative record. Made on 25 Dec 2026.
 
+## Made on 26 Dec 2026 (F55 to F137, 4 Feb to 3 May 2027)
+
+All of these are made and scheduled; they stand here so that no topic is drawn twice.
+
+### F55 · Total or effective?
+Made on 26 Dec 2026.
+
+### F56 · What a borehole can miss
+Made on 26 Dec 2026.
+
+### F57 · The plasticity chart
+Made on 26 Dec 2026.
+
+### F58 · How the ground moves behind a pit
+Made on 26 Dec 2026.
+
+### F59 · Aquifers in one section
+Made on 26 Dec 2026.
+
+### F60 · Reading a grading curve
+Made on 26 Dec 2026.
+
+### F61 · Choosing a foundation
+Made on 26 Dec 2026.
+
+### F62 · Four ways to drain a slope
+Made on 26 Dec 2026.
+
+### F63 · From the ground to the lab
+Made on 26 Dec 2026.
+
+### F64 · Settlement in three parts
+Made on 26 Dec 2026.
+
+### F65 · Types of retaining wall
+Made on 26 Dec 2026.
+
+### F66 · The compaction curve
+Made on 26 Dec 2026.
+
+### F67 · How stiff at which strain?
+Made on 26 Dec 2026.
+
+### F68 · Waves of an earthquake
+Made on 26 Dec 2026.
+
+### F69 · The cone of depression
+Made on 26 Dec 2026.
+
+### F70 · Four ways rock slopes fail
+Made on 26 Dec 2026.
+
+### F71 · The consolidation curve
+Made on 26 Dec 2026.
+
+### F72 · Pile types
+Made on 26 Dec 2026.
+
+### F73 · Permeability, from gravel to clay
+Made on 26 Dec 2026.
+
+### F74 · Hazard, exposure, risk
+Made on 26 Dec 2026.
+
+### F75 · How a pile passes its load on
+Made on 26 Dec 2026.
+
+### F76 · Improving the ground
+Made on 26 Dec 2026.
+
+### F77 · Three walls, three pressures
+Made on 26 Dec 2026.
+
+### F78 · What a flow net shows
+Made on 26 Dec 2026.
+
+### F79 · Reading a CPT
+Made on 26 Dec 2026.
+
+### F80 · Six ways a levee fails
+Made on 26 Dec 2026.
+
+### F81 · Rock mass: from intact to broken
+Made on 26 Dec 2026.
+
+### F82 · How a pit can fail
+Made on 26 Dec 2026.
+
+### F83 · A filter between two soils
+Made on 26 Dec 2026.
+
+### F84 · The phase diagram of soil
+Made on 26 Dec 2026.
+
+### F85 · Tunnel and support: one curve each
+Made on 26 Dec 2026.
+
+### F86 · Site investigation step by step
+Made on 26 Dec 2026.
+
+### F87 · Three triaxial tests
+Made on 26 Dec 2026.
+
+### F88 · What scour takes away
+Made on 26 Dec 2026.
+
+### F89 · Dam types
+Made on 26 Dec 2026.
+
+### F90 · Extensometers
+Made on 26 Dec 2026.
+
+### F91 · Pressure against movement
+Made on 26 Dec 2026.
+
+### F92 · The neutral plane
+Made on 26 Dec 2026.
+
+### F93 · Choosing a tunnel machine
+Made on 26 Dec 2026.
+
+### F94 · Three things frost needs
+Made on 26 Dec 2026.
+
+### F95 · How strong is it? Six strengths
+Made on 26 Dec 2026.
+
+### F96 · What geosynthetics do
+Made on 26 Dec 2026.
+
+### F97 · Same rock, same slope, two directions
+Made on 26 Dec 2026.
+
+### F98 · False alarm, missed alarm
+Made on 26 Dec 2026.
+
+### F99 · One load, many depths
+Made on 26 Dec 2026.
+
+### F100 · Ground shaking on three sites
+Made on 26 Dec 2026.
+
+### F101 · Four ways to inject grout
+Made on 26 Dec 2026.
+
+### F102 · The e-log p curve
+Made on 26 Dec 2026.
+
+### F103 · Mesh and boundaries
+Made on 26 Dec 2026.
+
+### F104 · Sampling often enough
+Made on 26 Dec 2026.
+
+### F105 · Where the water table really is
+Made on 26 Dec 2026.
+
+### F106 · The critical state
+Made on 26 Dec 2026.
+
+### F107 · Swelling potential
+Made on 26 Dec 2026.
+
+### F108 · Rough or smooth joint
+Made on 26 Dec 2026.
+
+### F109 · One value from ten tests
+Made on 26 Dec 2026.
+
+### F110 · Building with neighbours
+Made on 26 Dec 2026.
+
+### F111 · Drained or undrained?
+Made on 26 Dec 2026.
+
+### F112 · Temperature in the readings
+Made on 26 Dec 2026.
+
+### F113 · Two LiDAR surveys, one landslide
+Made on 26 Dec 2026.
+
+### F114 · Back analysis
+Made on 26 Dec 2026.
+
+### F115 · Which parameter matters most?
+Made on 26 Dec 2026.
+
+### F116 · Vibrating wire
+Made on 26 Dec 2026.
+
+### F117 · Dewatering methods
+Made on 26 Dec 2026.
+
+### F118 · Angle of the failure plane
+Made on 26 Dec 2026.
+
+### F119 · Which model for which soil?
+Made on 26 Dec 2026.
+
+### F120 · Pile groups
+Made on 26 Dec 2026.
+
+### F121 · Reading a borehole log
+Made on 26 Dec 2026.
+
+### F122 · Three kinds of seepage control
+Made on 26 Dec 2026.
+
+### F123 · Where cracks tell the story
+Made on 26 Dec 2026.
+
+### F124 · Slope angle, height, soil
+Made on 26 Dec 2026.
+
+### F125 · SPT, CPT or both?
+Made on 26 Dec 2026.
+
+### F126 · Probability of failure
+Made on 26 Dec 2026.
+
+### F127 · Consolidation with drains
+Made on 26 Dec 2026.
+
+### F128 · Rock support menu
+Made on 26 Dec 2026.
+
+### F129 · How far from a slope?
+Made on 26 Dec 2026.
+
+### F130 · Water in four places
+Made on 26 Dec 2026.
+
+### F131 · Reading a settlement plate
+Made on 26 Dec 2026.
+
+### F132 · Soil names by grain size
+Made on 26 Dec 2026.
+
+### F133 · Loads on a buried pipe
+Made on 26 Dec 2026.
+
+### F134 · Base shear of a wall
+Made on 26 Dec 2026.
+
+### F135 · Stages of a trial pit
+Made on 26 Dec 2026.
+
+### F136 · The life of an excavation
+Made on 26 Dec 2026.
+
+### F137 · How deep are they?
+Made on 26 Dec 2026.
+
 ## When the pool runs low
 
 When fewer than 5 topics are left, add 8 new ones in the same form (next free numbers, never a repeat), in the same
