@@ -1,9 +1,9 @@
 #!/usr/bin/env bash
-# push.sh s104 s114 c52 ... : Shorts (sNN -> shortNN.mp4) and 3D clips (cNN -> short3dNN.mp4) in one commit on geoworks-media (the branch is overwritten), then wait until each URL has the right size
+# push.sh s104 s114 c52 v52 ... : Shorts (sNN -> shortNN.mp4), 3D clips (cNN -> short3dNN.mp4) and their covers (vNN -> cover3dNN.jpg) in one commit on geoworks-media (the branch is overwritten), then wait until each URL has the right size
 set -euo pipefail
 ROOT=/home/claude/english-dya-media; BR=geoworks-media; TMP="$(mktemp -d)/w"
-src() { if [ "${1:0:1}" = s ]; then ls $ROOT/studio/episodes/${1:1}_*/build/final.mp4; else ls /home/claude/v3/out/${1:1}_*.mp4; fi; }
-dst() { if [ "${1:0:1}" = s ]; then echo short${1:1}.mp4; else echo short3d${1:1}.mp4; fi; }
+src() { if [ "${1:0:1}" = v ]; then ls /home/claude/v3/covers/${1:1}.jpg; elif [ "${1:0:1}" = s ]; then ls $ROOT/studio/episodes/${1:1}_*/build/final.mp4; else ls /home/claude/v3/out/${1:1}_*.mp4; fi; }
+dst() { if [ "${1:0:1}" = v ]; then echo cover3d${1:1}.jpg; elif [ "${1:0:1}" = s ]; then echo short${1:1}.mp4; else echo short3d${1:1}.mp4; fi; }
 git -C "$ROOT" worktree prune; git -C "$ROOT" branch -q -D "$BR" 2>/dev/null || true
 git -C "$ROOT" worktree add -q --detach "$TMP" HEAD
 ( cd "$TMP" && git checkout -q --orphan "$BR" && git rm -rfq . && for n in "$@"; do cp "$(src $n)" $(dst $n); git add $(dst $n); done \

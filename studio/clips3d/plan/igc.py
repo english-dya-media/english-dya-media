@@ -13,7 +13,8 @@ for f in F:
         for k in ('text', 'media', 'publicationDate', 'autoPublish', 'draft', 'shortener', 'linkedinData'):
             if q.get(k) != p.get(k): bad.append(k)
         if (q.get('mediaAltText') or [None]) != (p.get('mediaAltText') or [None]): bad.append('alt')
-        if q.get('videoCoverMilliseconds') != (1000 if p['media'][0].endswith('.mp4') else None): bad.append('cover')  # films: cover picture at 1 s (Shorts had none before, 1 s shows more)
+        v = p['media'][0].endswith('.mp4'); own = (q.get('videoThumbnailUrl') or '').startswith('https://static.metricool.com/'); clip = v and q['publicationDate']['dateTime'][11:16] == '11:00'
+        if (own, q.get('videoCoverMilliseconds')) != ((True, None) if clip else (False, 1000 if v else None)): bad.append('cover')  # 3D clips: a cover picture of their own; Shorts: the picture at 1 s; figures: none
         v = p['media'][0].endswith('.mp4'); g = q['instagramData']
         if nets != ['instagram', 'linkedin'] or g.get('type') != ('REEL' if v else 'POST') or g.get('isAiGenerated') != v or not g.get('autoPublish'): bad.append('instagram ' + json.dumps(g))
         seen[n] = (q['id'], bad)

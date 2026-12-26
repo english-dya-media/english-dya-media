@@ -2,10 +2,11 @@
 
 **GeoWorks** is Salar Khaiiatali's brand for geotechnical engineering: his software and short lessons on soil
 mechanics. This branch (`geoworks-studio`) holds the pipeline that makes one **schematic, narrated Short** a day and
-schedules it on the **GeoWorks LinkedIn Page** through **Metricool** (brand id `8620116`, timezone Europe/Rome).
+schedules it on the **GeoWorks LinkedIn Page** and on the **GeoWorks Instagram page** (`geo_workss`), as one post for both, through
+**Metricool** (brand id `8620116`, timezone Europe/Rome).
 One scheduled job uses this file: **"GeoWorks: next Short"** (daily).
 
-This branch has nothing to do with the Instagram page whose studio lives on `main`. Never touch `main`, the
+This branch has nothing to do with the other Instagram page, `@english_dya`, whose studio lives on `main`. Never touch `main`, the
 `media-*` branches or Metricool brand `7830959` from here.
 
 ## The format (keep it)
@@ -23,7 +24,7 @@ This branch has nothing to do with the Instagram page whose studio lives on `mai
 - **Caption** (owner's correction, 17 Dec 2026: it must describe the video, not the Page): the hook question;
   2–4 sentences explaining the idea; "The example in the video:" with the numbers as bullets; the takeaway;
   3–4 hashtags (#SoilMechanics #GeotechnicalEngineering + topic). Plain text, no emojis, under 1,300 characters.
-- Posted daily, LinkedIn only: at **11:00 Europe/Rome** (Metricool's best hour for the Page), or at **09:00** on a day
+- Posted daily, on LinkedIn and Instagram in the same post (on Instagram as a Reel): at **11:00 Europe/Rome** (Metricool's best hour for the Page), or at **09:00** on a day
   that also has a 3D clip (those go out at 11:00; see `studio/site3d/cutaways.json` and `clips3d.json`).
   If the owner connects a YouTube channel to the brand and asks for it, add it as a second provider then.
 
@@ -99,17 +100,20 @@ from inside the episode's own folder.
 9. **Finish**: `python3 lib/finish.py episodes/NN_slug` must end with `VERIFY OK`. Open `build/final_sheet.jpg`
    (one frame per line, taken from the finished file).
 10. **Upload**: `bash lib/publish.sh episodes/NN_slug/build/final.mp4 NN` prints the URL.
-11. **Schedule** with `createScheduledPost`: brand `8620116`, providers `[{"network":"linkedin"}]`,
+11. **Schedule** with `createScheduledPost`: brand `8620116`, providers `[{"network":"linkedin"},{"network":"instagram"}]`,
     `autoPublish` true, `media` = that URL, `text` = `caption.txt`, `linkedinData` `{"previewIncluded": true,
     "type": "post"}`, date = **the first day that has no Short yet**, tomorrow at the earliest (never today, never two
     Shorts on one day; a figure or a 3D clip on that day does not matter), at **09:00 Europe/Rome if a 3D clip is
     scheduled on that day, at 11:00 if not**. The `info` argument looks like this (here for 11:00):
     `{"autoPublish": true, "descendants": [], "draft": false, "firstCommentText": "", "hasNotReadNotes": false,
-    "media": ["<URL>"], "mediaAltText": [], "providers": [{"network": "linkedin"}], "publicationDate":
-    {"dateTime": "2026-12-19T11:00:00", "timezone": "Europe/Rome"}, "shortener": false, "text": "<caption>",
-    "linkedinData": {"previewIncluded": true, "type": "post"}}`, with `date` = the same moment with its offset
+    "media": ["<URL>"], "mediaAltText": [], "videoCoverMilliseconds": 1000, "providers": [{"network": "linkedin"}, {"network":
+    "instagram"}], "publicationDate": {"dateTime": "2026-12-19T11:00:00", "timezone": "Europe/Rome"}, "shortener": false, "text":
+    "<caption>", "linkedinData": {"previewIncluded": true, "type": "post"}, "instagramData": {"autoPublish": true, "type": "REEL",
+    "showReelOnFeed": true, "isAiGenerated": true}}`, with `date` = the same moment with its offset
     (`2026-12-19T11:00:00+01:00`; +02:00 in summer time). The result must show status `PENDING` and a media URL on
-    `static.metricool.com`.
+    `static.metricool.com`, and both networks must be in `providers`. `isAiGenerated` stays `true` for every video: Instagram asks
+    for this label when the voice is made by a computer. If Metricool refuses the post because of Instagram (for example, the
+    connection has run out), schedule it for LinkedIn alone and say so in the final reply.
 12. **Record**: add the episode to `episodes.json` (number, slug, title, post id, date, seconds, status
     `scheduled`); set earlier entries whose date has passed to `published`. Commit the episode folder (never
     `build/`), `episodes.json` and `BACKLOG.md` to `geoworks-studio` and push.
@@ -141,7 +145,7 @@ blue = water or the measuring signal. `figures/27_insar/` and `figures/09_rain_t
 **Steps** (run from `studio/`; only `bash setup.sh figures` is needed, not the voice models):
 
 1. `getScheduledPosts` for brand `8620116`, from now to 3 days ahead, and read `figures.json`. A figure post is a
-   LinkedIn post whose media is a `.png`. Decide which days need one: **today**, if it has none and the time drawn
+   post whose media is a `.png`. Decide which days need one: **today**, if it has none and the time drawn
    for today is still at least 45 minutes away; **tomorrow**, if it has none. Normally that is one figure
    (tomorrow's). Nothing needed: final reply "No action needed."
 2. For each day needed: `python3 lib/pick.py YYYY-MM-DD` gives the topic and the time. Use exactly those.
@@ -156,8 +160,8 @@ blue = water or the measuring signal. `figures/27_insar/` and `figures/09_rain_t
    four hashtags. Plain text, 120 to 220 words, no links, no emojis, nothing about the Page, no claims about the
    owner's work.
 6. `bash lib/publish.sh figures/NN_slug/build/figure.png NN` prints the URL.
-7. `createScheduledPost` exactly as for a video (same `info` shape, brand `8620116`, LinkedIn only, `autoPublish`
-   true), with `media` = that URL, `mediaAltText` = one sentence describing the picture, `text` = the caption, and
+7. `createScheduledPost` as for a video (same `info` shape, brand `8620116`, LinkedIn and Instagram, `autoPublish` true), but
+   without `videoCoverMilliseconds` and with `"instagramData": {"autoPublish": true, "type": "POST", "isAiGenerated": false}`, with `media` = that URL, `mediaAltText` = one sentence describing the picture, `text` = the caption, and
    the date and time from step 2. The result must show `PENDING` and a media URL on `static.metricool.com`.
 8. Add the figure to `figures.json` (`id`, `slug`, `title`, `post`, `date`, `status` `scheduled`); set earlier
    entries whose time has passed to `published`. Commit the figure folder (never `build/`), `figures.json` and
@@ -173,7 +177,7 @@ better than a wrong figure.
   or a figure twice or half-finished, never put a second Short on a day that already has one, nor a second figure
   on a day that already has one. One Short, one figure and, while they last, one 3D clip on the same day is the plan:
   three posts a day at three different times.
-- Never touch the Instagram brand (`7830959`), `main`, or the `media-*` branches. Do not spend money.
+- Never touch Metricool brand `7830959` (the Instagram page `@english_dya`), `main`, or the `media-*` branches. Do not spend money.
 - Never reuse a topic, and never copy figures, text or examples from a book, paper or website.
 
 ## Owner's notes
@@ -200,6 +204,14 @@ better than a wrong figure.
   3D clips 41 to 129 (11:00, `clips3d.json`) for 4 Feb to 3 May 2027, made in one go in the same chat. Until those run out, the two
   daily jobs find nothing to do, and that is right. From 4 May 2027 the daily rhythm goes on: one Short (11:00 again, once the 3D
   clips are over) and one figure.
+- 26 Dec 2026, he connected the Instagram page `geo_workss` to the same Metricool brand: "post there in the same time". Every post
+  goes to both pages now, in one Metricool post, with the same text: videos as Reels with Instagram's AI label (computer voice),
+  figures as normal posts without it. Everything that was already scheduled got Instagram added the same day.
+- Post ids: Metricool gives a post a new id whenever it is edited (here or in its app), only the `uuid` stays. If an id in
+  `episodes.json`, `figures.json`, `clips3d.json` or `site3d/cutaways.json` can't be found, look at the date and time: `.png` = the
+  figure, `.mp4` at 11:00 on a day up to 3 May 2027 = the 3D clip, the other `.mp4` = the Short.
+- The profile grid of Instagram shows only the middle 3:4 of a Reel (y 240 to 1680 of 1920). Shorts fit (headline at y 290 to 440). 3D
+  clips have their title higher up, so they get a cover of their own: `studio/clips3d/cover.py NN` makes it, `videoThumbnailUrl` takes it.
 - Branches cannot be deleted from this environment (`git push --delete` does nothing), which is why uploads go to
   one branch that is overwritten. Two leftovers from the first day, `media-geoworks` and `geoworks-media-02`, can
   be deleted by the owner on GitHub at any time.
