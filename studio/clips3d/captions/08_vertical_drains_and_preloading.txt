@@ -1,0 +1,13 @@
+How do you turn decades of settlement into months?
+
+Soft clay settles only as fast as the water squeezed out of it can escape, and the waiting time grows with the square of the drainage path: t ∝ H². Double the path and you wait four times as long.
+
+What the video shows:
+• Thin plastic drains pushed into the clay every 1 to 2 m, so the water only travels a short way sideways before it can run up and out
+• A temporary hill of soil, heavier than the future road, that squeezes the clay ahead of time
+• Settlement plates that show when the movement has levelled off
+• The extra soil taken away and the road built on ground that has already settled
+
+Engineers call it preloading with prefabricated vertical drains (PVDs). On very soft clay the fill goes up in stages, so that the temporary hill does not cause a failure of its own.
+
+#Consolidation #GroundImprovement #VerticalDrains #GeotechnicalEngineering

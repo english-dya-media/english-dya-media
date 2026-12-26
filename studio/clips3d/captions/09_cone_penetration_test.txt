@@ -1,0 +1,14 @@
+How do you see underground without digging a hole?
+
+Push a steel cone into the ground at a steady 2 cm per second and let it measure on the way down. This is the cone penetration test with pore pressure measurement, CPTu.
+
+The three sensors in the video:
+• Tip resistance: high in sand, low in soft clay
+• Sleeve friction: how strongly the soil grips the side of the cone
+• Water pressure: in sand the water slips away, in soft clay it has no time to, and the pressure jumps
+
+Read together, the three curves show the soil layers almost continuously with depth, including thin weak layers that a borehole can miss. The curves in the video are schematic.
+
+The cone brings up no samples, so it is usually combined with a few boreholes.
+
+#CPT #SiteInvestigation #SoilMechanics #GeotechnicalEngineering

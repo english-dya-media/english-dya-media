@@ -1,0 +1,14 @@
+Why does soft ground shake harder than rock?
+
+Earthquake waves race through rock. In soft clay they slow down and grow taller, like a sea wave near the beach. Soft ground also has its own rhythm, which depends on its thickness H and on the speed of the shear waves in it, Vs:
+T ≈ 4H / Vs
+With 40 m of clay and Vs = 80 m/s, one swing takes 2 seconds.
+
+What the video shows:
+• The same earthquake under the same building, once on rock and once on soft clay
+• The worst case: a building with the same rhythm as the ground, where every push adds to the last
+• Mexico City, 1985: the earthquake struck far out on the coast, but much of the city stands on an old lake bed
+
+The shaking on that lake bed had a period of about 2 seconds, and buildings of 5 to 15 storeys suffered most. So engineers measure the wave speed in the ground before they design the building.
+
+#EarthquakeEngineering #SiteEffects #SoilDynamics #GeotechnicalEngineering

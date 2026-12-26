@@ -1,0 +1,13 @@
+Why do buildings sink in an earthquake without breaking?
+
+Because the ground under them can behave like a liquid. In loose, wet sand the grains touch and pass the load down, grain to grain. When the ground shakes, they try to pack closer, but water is in the way. For a moment the water carries everything, and the sand loses its strength. This is liquefaction.
+
+What the video shows:
+• The load passing from the grains to the water
+• Heavy buildings sinking, while light things like buried tanks and pipes float up
+• Sand and water bursting out of the ground
+• Three ways to prevent it: pack the sand tight, give the water a way out, or stand on solid ground below
+
+It takes three things together: loose sand, water in its gaps and strong shaking. The first two can be checked before anything is built.
+
+#Liquefaction #EarthquakeEngineering #SoilMechanics #GeotechnicalEngineering

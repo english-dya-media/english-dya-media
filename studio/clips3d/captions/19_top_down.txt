@@ -1,0 +1,15 @@
+Can a building grow up and down at the same time?
+
+Normally you dig to the bottom first and only then build up. Top-down construction turns that around.
+
+The sequence in the video:
+• The outer walls go in from the surface, and steel columns are set in deep piles
+• The ground floor is cast right on the soil
+• The soil below it is dug out and leaves through an opening in the floor
+• One floor down, one floor up, again and again, so the tower rises while the basement gets deeper
+
+Every new basement floor props the walls apart, so temporary struts are not needed. A concrete slab is also much stiffer than a row of steel struts, which helps to keep the neighbouring buildings from settling.
+
+The price is slower digging under a low ceiling, and columns that must carry the growing tower before the basement is finished.
+
+#TopDownConstruction #DeepExcavation #DiaphragmWall #GeotechnicalEngineering

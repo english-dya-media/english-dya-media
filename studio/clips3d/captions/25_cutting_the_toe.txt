@@ -1,0 +1,14 @@
+Why does a hillside move when you dig at the bottom?
+
+Inside a slope, the upper part pushes down and the lower part holds it back. The soil at the bottom is called the toe, and it works like a brake. Cut it away for a road or a house, and the push stays the same while the brake is gone.
+
+What the video shows:
+• The part that pushes and the part that holds
+• One cut at the toe, a crack at the top, leaning trees, and then the slide
+• The repair, which does the opposite: put weight back on the toe, take some off the top, and let the water out
+
+Engineers compare the two sides with the factor of safety: the resistance divided by the driving force. Cutting the toe lowers the resistance, loading the top raises the driving force, and both bring the slope closer to 1.
+
+Before you dig at the bottom, ask what it is holding up.
+
+#Landslides #SlopeStability #FactorOfSafety #GeotechnicalEngineering

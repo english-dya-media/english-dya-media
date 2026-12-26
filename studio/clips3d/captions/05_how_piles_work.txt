@@ -1,0 +1,12 @@
+How does a pile carry a building on soft clay?
+
+In two ways: friction along its sides, and resistance at its tip, where it stands on a stronger layer.
+
+What the video shows:
+• The load in the pile drops with depth, because friction takes a share at every metre and less and less reaches the tip
+• Friction works first: it is fully used after a few millimetres of movement, while the tip needs much more
+• The trap: if the clay settles more than the pile, for example under new fill, the friction on the upper part changes direction and pulls the pile down. This is negative skin friction, and the pile then carries the building plus the clay hanging on it. The load is largest at the neutral plane, where pile and soil settle by the same amount
+
+The charts are schematic, to show the shape of the curves. The same soil can hold a pile up or pull it down, depending on which of the two settles more.
+
+#PileFoundation #NegativeSkinFriction #FoundationEngineering #GeotechnicalEngineering

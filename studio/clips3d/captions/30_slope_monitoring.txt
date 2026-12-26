@@ -1,0 +1,13 @@
+How do you watch a mountain that moves a few millimetres a month?
+
+With several instruments, because each one answers a different question.
+
+What the video shows:
+• Where is it moving? Satellites compare radar pictures, month after month, and find the ground that moved
+• How much? On site, a robotic instrument measures mirrors on the slope, day and night
+• How deep? A tube through the slope bends exactly where the ground slides
+• What drives it? A sensor watches the water pressure, because many slopes speed up after heavy rain
+
+Then comes the most important question: is the movement steady or speeding up? A slope can creep at the same rate for years. When the curve bends upwards, it is time to close the road.
+
+#LandslideMonitoring #InSAR #SlopeStability #GeotechnicalEngineering

@@ -1,0 +1,14 @@
+How can you build a wall in the ground before anyone digs the pit?
+
+In a city, you can't just dig a deep hole, because the street next to it would fall in. So the wall comes first, and the pit comes later.
+
+The sequence in the video:
+• A big steel grab digs a slot, about one meter wide
+• The slot stays open because it's always full of a special mud, a bentonite slurry, that pushes against its sides
+• A steel cage, as long as the wall, goes down through the mud
+• Concrete runs in through a pipe, from the bottom up, and pushes the lighter mud out
+• Piece by piece, the wall grows along the street, and then the pit can go down
+
+First the wall, then the hole. That's a diaphragm wall.
+
+#DeepExcavation #FoundationEngineering #GeotechnicalEngineering #GeoWorks

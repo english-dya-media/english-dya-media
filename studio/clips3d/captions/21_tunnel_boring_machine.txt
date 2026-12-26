@@ -1,0 +1,14 @@
+How does a tunnel boring machine work?
+
+It digs in front, builds the tunnel behind, and never leaves the ground in between without support. The machine in the video is an earth pressure balance (EPB) shield.
+
+What the video shows:
+• A cutting wheel scrapes the soil off the face
+• The soil fills a chamber behind the wheel, and its pressure holds the face up
+• A screw takes the soil out exactly as fast as the wheel brings it in. Too fast and the street above sinks, too slow and it rises
+• An arm sets concrete segments, one by one, until they close a ring
+• Jacks push against that ring and move the machine one step forward, while grout fills the thin gap around the lining
+
+The crew watches two numbers above all: the pressure in the chamber and the amount of soil that comes out. If one of them drifts, the ground above will feel it.
+
+#Tunnelling #TBM #UndergroundConstruction #GeotechnicalEngineering

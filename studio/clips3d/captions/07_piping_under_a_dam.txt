@@ -1,0 +1,13 @@
+Can a dam fail from below?
+
+Yes, even when the dam itself is strong. Water seeps under it from the high side to the low side, and where it comes up it pushes on the soil grains. How hard depends on the hydraulic gradient, i = Δh / L: the drop in head divided by the length of the path. In sand, when the upward gradient at the exit gets close to 1, the grains lose contact and the sand starts to boil.
+
+What the video shows:
+• Seepage under the dam and sand boils at the exit
+• A small pipe that opens there and grows backward under the dam until it reaches the reservoir (backward erosion piping)
+• Fix one: a cutoff wall that makes the water travel farther and lowers the gradient
+• Fix two: a filter at the exit that lets the water out and keeps the soil in
+
+A dam is only as safe as the ground beneath it.
+
+#DamSafety #Seepage #Piping #GeotechnicalEngineering

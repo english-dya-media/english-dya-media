@@ -1,0 +1,14 @@
+Same rock, same height, same rain. Why did only one side of this road cut slide?
+
+The answer has nothing to do with how strong the rock is. It's about the direction of its cracks.
+
+The sequence in the video:
+• The rock is full of old cracks, and they all lean the same way.
+• On the left, they lean into the hill. Every block rests on the one below.
+• On the right, they lean toward the road. Every block sits on a slide.
+• Rain fills the crack at the back. The water pushes, and the block lets go.
+• The cure: long steel bolts tie the blocks to the firm rock, and drains keep the cracks from filling up.
+
+That's why a geologist walks along the wall with a compass before anyone starts to dig. Ten minutes of measuring can decide how steep each side may be.
+
+#RockMechanics #SlopeStability #EngineeringGeology #GeotechnicalEngineering

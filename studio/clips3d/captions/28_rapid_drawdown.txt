@@ -1,0 +1,13 @@
+Why can a slope fail when the lake beside it goes down?
+
+A full lake leans on the slope and helps to hold it up. At the same time, water fills every gap between the grains inside the slope. If the lake drops fast, the support is gone, but the water inside has no time to leave. It pushes from within, and the slope slides.
+
+What the video shows:
+• The support from the lake and the water inside the slope
+• The fast drop and the slide into the empty lake
+• The rule: lower the lake a little every day, so the slope can drain with it
+• The protection: a layer of rock on the face that lets the water out and keeps the soil in
+
+Engineers call it rapid drawdown. What counts as rapid depends on the soil. A slope of clean gravel drains almost as fast as the lake falls, while clay can stay full of water for months.
+
+#RapidDrawdown #SlopeStability #DamSafety #GeotechnicalEngineering

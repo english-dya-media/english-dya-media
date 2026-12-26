@@ -1,0 +1,14 @@
+Why would a rock slope fall forward instead of sliding down?
+
+Because its layers stand upright, like books on a shelf. Engineers call it toppling.
+
+The sequence in the video:
+• A block on a slope can do two things: a wide one slides, a tall, thin one tips over
+• It's all about the weight. If it points inside the base, the block can't tip. If it points outside, it goes over
+• When a road cuts into such a slope, the front layers lose their support and lean forward, and the next ones follow
+• At the top, cracks open, a little wider every year
+• Long steel bolts tie the layers together, so they act like one thick block
+
+One book falls over easily. A full shelf doesn't.
+
+#RockMechanics #SlopeStability #GeotechnicalEngineering #GeoWorks

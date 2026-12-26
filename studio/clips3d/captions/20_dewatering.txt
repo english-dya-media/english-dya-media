@@ -1,0 +1,14 @@
+How do you dig below the water table?
+
+You move the water first. Below the water table every gap in the sand is full of water, and a hole simply turns into a lake.
+
+What the video shows:
+• Wells around the pit, deeper than the pit itself
+• The water table bending down around every well, until the cones join and the pit stays dry
+• The side effect: next door the ground loses the water that helped to carry it, and settles
+• The answer: some of the water goes back into the ground between the pit and the houses
+• Why the pumps can't stop too soon: an unfinished building is light, and it could float
+
+A number to remember: every metre of drawdown adds up to about 10 kPa of effective stress to the soil below. Dense sand hardly notices. Soft clay can settle by centimetres.
+
+#Dewatering #Groundwater #DeepExcavation #GeotechnicalEngineering

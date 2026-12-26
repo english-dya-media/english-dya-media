@@ -1,0 +1,14 @@
+How do you build a wind turbine where the sea is too deep for a tower?
+
+You let it float. And then the ground has to keep it in place.
+
+The sequence in the video:
+• Near the coast, turbines stand on a steel tube, hammered into the seabed
+• Below about 60 m of water, that tube gets too long and too expensive
+• Further out, the turbine stands on a float with a heavy bottom, so it stays upright
+• Three long chains lie on the seabed. When the wind pushes, they lift and pull back
+• Each chain ends at an anchor. This one is a steel bucket, upside down: pump the water out, and it sinks into the clay
+
+Clay, sand, or rock: every seabed wants a different anchor. So even a floating turbine starts with a look at the soil.
+
+#OffshoreWind #MarineGeotechnics #GeotechnicalEngineering #GeoWorks

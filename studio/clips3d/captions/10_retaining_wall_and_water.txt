@@ -1,0 +1,13 @@
+Why do retaining walls fall over after heavy rain?
+
+Soil always pushes on the wall, harder with depth, and the wall resists with its own weight and with the soil sitting on its heel. Then a rainstorm soaks the ground behind it. If the water has nowhere to go, it pushes as well.
+
+How much more? A simple case: φ′ = 30°, c′ = 0, smooth wall of height H (in metres), level ground.
+• Dry soil, γ = 18 kN/m³: total push = ½ × ⅓ × 18 × H² = 3.0 H² kN/m
+• Water up to the top, γsat = 20 kN/m³: soil 1.7 H² + water 4.9 H² = 6.6 H² kN/m
+
+That is about 2.2 times the dry push. A wall that was not designed for it slides, tips, or does both.
+
+The cure in the video is cheap: gravel behind the wall, a drain pipe at the bottom and weep holes through the face, so the water leaves before it can push.
+
+#RetainingWall #EarthPressure #Drainage #GeotechnicalEngineering

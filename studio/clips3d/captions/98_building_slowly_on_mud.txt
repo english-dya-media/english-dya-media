@@ -1,0 +1,14 @@
+How do you build a road on mud that can't carry it?
+
+Very slowly. If you build the whole bank at once, the soft clay squeezes out to the side, and everything slides.
+
+The sequence in the video:
+• Build just one layer. Then stop and wait
+• Under the weight, water slowly leaves the clay. Drains show it the short way out
+• The clay sinks a little and gets stronger
+• A small sensor measures the water pressure. When it has dropped, the next layer can go on
+• Layer by layer, the bank grows, and each time, the clay is ready for it
+
+Nobody added anything to the clay. It only needed time.
+
+#SoftClay #Embankment #Consolidation #GeoWorks

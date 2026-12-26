@@ -1,0 +1,14 @@
+How do you dig a tunnel without a tunnel boring machine?
+
+In short steps. A hole in soft ground stays open only for a short time, so the crew excavates about a meter, closes it at once, and only then goes on.
+
+The sequence in the video:
+• The excavator takes out the top half, one meter at a time
+• A robot sprays concrete onto the fresh soil, and it hardens within hours
+• A steel arch goes in, and a second layer covers it
+• The lower half follows, until the lining forms a closed ring
+• Targets on the wall are measured every day, and the support is adjusted if the tunnel squeezes in
+
+This is conventional tunneling with sprayed concrete, often called SCL or NATM. It is slower than a machine, but it can follow almost any shape.
+
+#Tunneling #GeotechnicalEngineering #CivilEngineering #GeoWorks

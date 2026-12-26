@@ -1,0 +1,14 @@
+How does a pipeline cross an active fault?
+
+You can't stop the ground from moving. So you let the pipe move. The Trans-Alaska Pipeline crosses the Denali Fault this way, and in November 2002 a magnitude 7.9 earthquake put the idea to the test.
+
+The sequence in the video:
+• Two pieces of the Earth's crust are stuck, and the stress keeps growing until they jump by meters
+• A pipe that is fixed to the ground would simply tear apart
+• So the engineers put it on long steel beams, where it can slide on its shoes
+• They also laid it in a zigzag, so it has some length to spare
+• When the big one came, the pipe slid across its beams, bent a little, and held
+
+Sometimes the strongest design is the one that gives way.
+
+#EarthquakeEngineering #PipelineEngineering #GeotechnicalEngineering #GeoWorks

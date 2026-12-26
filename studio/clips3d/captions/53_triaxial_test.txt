@@ -1,0 +1,15 @@
+How do you find out how strong the ground is, ten meters down?
+
+You bring up a piece of it and break it, under the same pressure it had in the ground. That's the triaxial test.
+
+The sequence in the video:
+• A thin rubber skin keeps the water out
+• Water in the chamber presses from all sides, like the ground did
+• A piston pushes from above until the sample breaks along a slanted plane
+• The test is repeated with more pressure all around, and the soil carries more
+
+Three tests give two numbers: cohesion and friction angle. Slopes, walls and foundations are designed with them.
+
+To trust the ground, break a small piece of it first.
+
+#SoilMechanics #LaboratoryTesting #GeotechnicalEngineering #GeoWorks

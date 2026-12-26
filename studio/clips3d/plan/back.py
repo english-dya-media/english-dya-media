@@ -17,8 +17,9 @@ for f in sys.argv[1:]:
         if not 0 <= k < 89: continue
         h = t[11:16]; kind = 's' if h == '09:00' else 'c' if h == '11:00' else 'f'; key = f'{kind}{k}'; fid = plan.FIG[k].split('|')[0]; n += 1
         if kind == 'f' and h != plan.ftime(day): bad.append((t, 'time, plan', plan.ftime(day)))
-        if key in P and P[key]['id'] != p['id']: bad.append((t, 'second post in this place', P[key]['id'], p['id']))
-        if p['providers'][0]['network'] != 'linkedin' or p['providers'][0]['status'] != 'PENDING' or len(p['providers']) != 1 or p.get('draft') or not p['media'] or 'static.metricool.com' not in p['media'][0]: bad.append((t, 'state', p['providers'], p['media']))
+        if key in P and P[key]['id'] != p['id'] and (P[key]['text'] != p['text'] or P[key]['media'] != p['media'][0]): bad.append((t, 'other post in this place', P[key]['id'], p['id']))   # (an update only changes the id)
+        nets = sorted(x['network'] for x in p['providers']); ig = p.get('instagramData') or {}; vid = kind != 'f'
+        if nets != ['instagram', 'linkedin'] or any(x['status'] != 'PENDING' for x in p['providers']) or ig.get('type') != ('REEL' if vid else 'POST') or ig.get('isAiGenerated') != vid or not ig.get('autoPublish') or p.get('draft') or not p['media'] or 'static.metricool.com' not in p['media'][0]: bad.append((t, 'state', p['providers'], p['media']))
         x = p['text']; w = len(x.split()); al = (p.get('mediaAltText') or [''])[0] or ''
         if kind == 'f' and (not 120 <= w <= 240 or 'Reading the figure' not in x or not al or len(al) > 300): bad.append((t, 'figure text', w, len(al)))
         if kind != 'f' and not 60 <= w <= 200: bad.append((t, 'video text', w))
@@ -33,6 +34,7 @@ for key, q in P.items():
         fid, title = plan.FIG[k].split('|'); g = glob.glob(R + f'studio/figures/{fid[1:]}_*')
         if g: open(g[0] + '/caption.txt', 'w').write(q['text'] + '\n'); slug = os.path.basename(g[0])
         else: bad.append((fid, 'no folder')); continue
+        if fid in have: next(r for r in fig if r['id'] == fid)['post'] = q['id']
         if fid not in have: fig.append(dict(id=fid, slug=slug, title=title, post=q['id'], date=q['date'], status='scheduled')); have.add(fid)
     if key[0] == 's':                                                    # Shorts: caption.txt and episodes.json
         n = 50 + k; g = glob.glob(R + f'studio/episodes/{n}_*')
@@ -42,4 +44,4 @@ for key, q in P.items():
         n = 41 + k; f = os.path.basename((glob.glob(f'/home/claude/v3/out/{n}_*.mp4') or [f'/{n}_missing.mp4'])[0])[:-4]; open(f'/home/claude/v3/captions/{f}.txt', 'w').write(q['text'] + '\n'); cl.append(dict(n=n, slug=f, title=plan.CLIP[k].split('|')[1], post=q['id'], date=q['date'], status='scheduled'))
 fig.sort(key=lambda r: r['date']); open(R + 'figures.json', 'w').write('[\n ' + ',\n '.join(json.dumps(r, ensure_ascii=False) for r in fig) + '\n]\n')
 dump = lambda f, rows: open(R + f, 'w').write('[\n ' + ',\n '.join(json.dumps(r, ensure_ascii=False) for r in rows) + '\n]\n'); dump('episodes.json', [eps[n] for n in sorted(eps)]); cl and dump('clips3d.json', sorted(cl, key=lambda r: r['n']))
-c = {q: sorted(int(k[1:]) for k in P if k[0] == q) for q in 'scf'}; print(n, 'posts read;', {q: (len(v), [i for i in range(max(v) + 1 if v else 0) if i not in v]) for q, v in c.items()}); print('to look at:', bad)
+c = {q: sorted(int(k[1:]) for k in P if k[0] == q) for q in 'scf'}; print(n, 'posts read;', {q: (len(v), [i for i in range(max(v) + 1 if v else 0) if i not in v]) for q, v in c.items()}); print('to look at:', len(bad), bad[:12])

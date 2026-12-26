@@ -1,0 +1,15 @@
+What holds up a vertical cut in soil?
+
+Cut soil steeply and a wedge behind the face wants to slide out. Soil nailing holds it with steel bars grouted into the ground, installed from the top down while the cut is being made.
+
+The sequence in the video:
+• Dig one shallow step, typically 1 to 2 m
+• Drill a hole, slide in a steel bar and fill the hole with grout
+• Fix steel mesh, spray concrete on the face and bolt a plate on every nail
+• Dig the next step and repeat to the bottom
+
+The nails reach past the sliding wedge into stable ground and stitch the two together. Unlike prestressed anchors they are passive: they pick up load when the soil moves a little. Drains behind the face let the water out.
+
+The method needs soil that can stand unsupported for the height of one step while the nails and the facing go in.
+
+#SoilNailing #SlopeStability #Excavation #GeotechnicalEngineering

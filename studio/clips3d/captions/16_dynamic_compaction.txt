@@ -1,0 +1,16 @@
+Why would anyone drop 20 tonnes of steel on the ground, again and again?
+
+To make loose sand dense. The sand is full of gaps, and a building on top of it would settle. Every blow sends a shock through the ground, and the grains move closer together.
+
+What the video shows:
+• The hole under the weight grows by less with every blow. When it almost stops, the sand is dense
+• The crane moves on, point by point, in a grid
+• Sensors watch the buildings nearby, because the shaking can crack them
+
+How deep does it work? A common first estimate, with the weight W in tonnes and the drop H in metres:
+D ≈ ½ √(W × H)
+20 tonnes falling 20 m: about 10 m. The factor ½ depends on the soil and varies from about 0.3 to 0.8.
+
+The method suits loose sand and gravel. In soft, wet clay the water cannot leave fast enough, and the blows mostly churn it up.
+
+#DynamicCompaction #GroundImprovement #Sand #GeotechnicalEngineering

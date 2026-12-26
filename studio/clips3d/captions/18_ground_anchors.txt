@@ -1,0 +1,14 @@
+What holds a deep wall when there are no props in the pit?
+
+Steel strands that you cannot see, anchored in the ground behind the wall.
+
+The sequence in the video:
+• Drill a long, sloping hole, past the soil that wants to slide
+• Slide in the strands and grout only the far end. That end grips stable ground, and the rest stays free and stretches like a spring
+• When the grout is hard, a jack pulls the strands tight and locks them against the wall
+• Test every anchor with more load than it will carry in service
+• Dig deeper and repeat
+
+How is this different from a soil nail? A nail is passive: it picks up load when the soil moves. An anchor is prestressed, so it pushes back from the first day and keeps the wall from moving much.
+
+#GroundAnchors #RetainingWalls #DeepExcavation #GeotechnicalEngineering

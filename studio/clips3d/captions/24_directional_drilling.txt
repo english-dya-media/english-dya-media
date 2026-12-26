@@ -1,0 +1,14 @@
+How do you take a pipe across a river without a trench?
+
+You drill under it. The method is called horizontal directional drilling (HDD).
+
+The sequence in the video:
+• A rig on one bank drills a thin hole at a shallow angle
+• The drill head is slanted. Spin it and it goes straight. Stop spinning and push, and it turns
+• A transmitter behind the head tells the crew where it is, so the hole passes under the riverbed and comes up on the other side
+• A wider cutter is pulled back and the hole grows, while thick mud keeps it open and carries the soil out
+• The whole pipe is pulled through in one long piece
+
+The depth under the river matters. If the hole runs too shallow, the pressure of the mud can break through to the riverbed. So the ground is investigated along the whole line before the path is fixed.
+
+#HDD #TrenchlessTechnology #Pipelines #GeotechnicalEngineering

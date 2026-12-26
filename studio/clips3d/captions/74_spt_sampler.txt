@@ -1,0 +1,14 @@
+Why do engineers count hammer blows?
+
+Because the ground shows how dense it is by how hard it is to get in. The Standard Penetration Test is simple and rough, and it's one of the most used ground tests in the world.
+
+The sequence in the video:
+• A hole is drilled, and a thick steel tube goes down to the bottom
+• A hammer of 63.5 kg falls 76 cm, always the same
+• The first 15 cm don't count, because the drilling has disturbed the ground there
+• Then you count the blows for the next 30 cm: about five in loose sand, forty in dense sand
+• At the end, the tube comes up, and you can see what the ground is made of
+
+What's the highest blow count you've ever seen on a log?
+
+#SiteInvestigation #SPT #GeotechnicalEngineering #GeoWorks

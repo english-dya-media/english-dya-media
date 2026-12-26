@@ -1,0 +1,14 @@
+How can a balloon tell you how strong the ground is?
+
+You lower it into a borehole and blow it up. This is the pressuremeter test, and it tests the soil right where it lies.
+
+The sequence in the video:
+• Somebody drills a clean hole, and a rubber tube goes down, about as long as your arm
+• Water goes in step by step, and the tube swells and pushes against the ground
+• At first, the ground pushes back like a spring. Then it gives way, and the tube just keeps growing
+• The straight part of the curve tells you how stiff the ground is, and the end tells you how strong it is
+• Then the tube goes one meter deeper, and it starts again
+
+That's a big plus for sands and soft rocks that would fall apart on the way to the lab.
+
+#SiteInvestigation #Pressuremeter #GeotechnicalEngineering #GeoWorks
