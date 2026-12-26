@@ -1,0 +1,20 @@
+{
+ "title": "One meter of clay",
+ "voice": "af_heart",
+ "lines": {
+  "L0": "How long does dirty water need | to get through one meter of clay?",
+  "L1": "Below every modern landfill, there's a layer like this. | It has one job: slow down.",
+  "L2": "Let's do the math. | The water stands thirty centimeters deep on top.",
+  "L3": "Good clay is so tight | that water moves about ten centimeters in a year.",
+  "L4": "In a year. | A snail does that in two minutes.",
+  "L5": "So one meter takes it | ten years.",
+  "L6": "Sand would need | less than an hour.",
+  "L7": "But one dry crack through the clay, | and the ten years are gone, too.",
+  "L8": "That's why crews pack it wet, in thin layers, | and never let it dry out.",
+  "L9": "On top comes a plastic sheet. | Together, they're far better than either one alone.",
+  "L10": "Clay doesn't stop the water. | It buys time."
+ },
+ "gap": 0.46,
+ "gaps": {},
+ "tail": 2.0
+}

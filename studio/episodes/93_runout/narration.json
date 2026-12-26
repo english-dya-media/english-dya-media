@@ -1,0 +1,20 @@
+{
+ "title": "How far can a landslide run?",
+ "voice": "af_heart",
+ "lines": {
+  "L0": "A mountainside comes down. | How far will it run?",
+  "L1": "Small ones stop quickly. | Big ones seem to fly.",
+  "L2": "You can check it with a stick and a string. | Look up from the end to the top edge.",
+  "L3": "That angle is what counts. | The flatter it is, the farther it ran.",
+  "L4": "A small rock fall stops | at about thirty-three degrees.",
+  "L5": "Say, it drops one hundred meters, | and it gets one hundred and fifty meters far.",
+  "L6": "Now one hundred million cubic meters: | the angle falls to about twelve degrees.",
+  "L7": "From a thousand meters up, | it runs almost five kilometers.",
+  "L8": "In eighteen eighty-one, in the Swiss village of Elm, | people thought they were far enough away. They weren't.",
+  "L9": "Nobody fully agrees | why the big ones run so far.",
+  "L10": "But the rule is clear. | The bigger the slide, the longer the shadow."
+ },
+ "gap": 0.46,
+ "gaps": {},
+ "tail": 2.0
+}

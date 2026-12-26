@@ -1,0 +1,20 @@
+{
+ "title": "How many bolts hold this roof?",
+ "voice": "af_heart",
+ "lines": {
+  "L0": "How many bolts | does it take to hold up a tunnel roof?",
+  "L1": "The roof isn't one piece. | The lowest meter has come loose.",
+  "L2": "One square meter of it weighs | two point six tons.",
+  "L3": "Now drill a hole through it, | up into the solid rock.",
+  "L4": "Push in a steel bar, glue it, | and tighten the plate below.",
+  "L5": "A bar as thick as your thumb | can carry sixteen tons.",
+  "L6": "With one bolt every one and a half meters, | each one holds about six tons.",
+  "L7": "So it's almost three times | as strong as it has to be.",
+  "L8": "You need that, because bolts rust, | and rock isn't the same everywhere.",
+  "L9": "And if the bolt is too short? | Then it hangs in the loose part, and they come down together.",
+  "L10": "So count the bolts. | But first, find out how deep the loose part goes."
+ },
+ "gap": 0.46,
+ "gaps": {},
+ "tail": 2.0
+}

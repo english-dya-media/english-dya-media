@@ -1,0 +1,20 @@
+{
+ "title": "What does 100 kPa feel like?",
+ "voice": "af_heart",
+ "lines": {
+  "L0": "Soil reports are full of kilopascals. | But what does one hundred of them feel like?",
+  "L1": "It's ten tons | on one square meter.",
+  "L2": "Picture seven small cars, | stacked on a café table.",
+  "L3": "Or a column of water | ten meters high.",
+  "L4": "Or a building with ten floors. | Each floor adds about ten.",
+  "L5": "You, standing on two feet, | press with only about twenty.",
+  "L6": "An elephant | comes close to one hundred.",
+  "L7": "And a high heel? | Around seven thousand.",
+  "L8": "That's why heels sink into the lawn, | and elephants don't.",
+  "L9": "Very soft clay gives up at one hundred. | Dense gravel can take five times as much.",
+  "L10": "So next time you read one hundred kilopascals, | think of seven cars on a table."
+ },
+ "gap": 0.46,
+ "gaps": {},
+ "tail": 2.0
+}

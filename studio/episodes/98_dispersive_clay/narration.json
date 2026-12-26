@@ -1,0 +1,20 @@
+{
+ "title": "Clay that turns to milk",
+ "voice": "af_heart",
+ "lines": {
+  "L0": "Drop a crumb of clay into a glass of water, | and wait.",
+  "L1": "This one just sits there. | It gets soft, but it stays together.",
+  "L2": "This one turns the water into milk. | And nobody stirred it.",
+  "L3": "It's called dispersive clay. | Sodium sits between its tiny plates and lets them drift apart.",
+  "L4": "So even water that stands still | can carry it away.",
+  "L5": "Now imagine a dam built from it, | with a crack as thin as a hair.",
+  "L6": "Water finds the crack. The walls dissolve, | and a tunnel grows within hours.",
+  "L7": "Some dams were lost this way | the very first time they were filled.",
+  "L8": "The nasty part: in the usual tests, | it looks like any other clay.",
+  "L9": "The cure is cheap: a few percent of lime. | Its calcium takes the sodium's place, and the plates hold on.",
+  "L10": "A crumb, a glass, and ten minutes. | That's all it takes to find out."
+ },
+ "gap": 0.46,
+ "gaps": {},
+ "tail": 2.0
+}

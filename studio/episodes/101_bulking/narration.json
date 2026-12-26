@@ -1,0 +1,20 @@
+{
+ "title": "The bucket that lies",
+ "voice": "af_heart",
+ "lines": {
+  "L0": "Here's a bucket of dry sand. | Add a cup of water, and stir.",
+  "L1": "Now the same sand | doesn't fit into the bucket anymore.",
+  "L2": "Did the water take up the space? | No. There's far too little of it.",
+  "L3": "Look closer. | Tiny water bridges glue the grains together.",
+  "L4": "They can't slide into the gaps, | so big holes stay open.",
+  "L5": "With only five percent of water, | the sand can grow by a quarter.",
+  "L6": "Now pour in more water, | until everything is full.",
+  "L7": "The bridges are gone. | And the sand falls back to its old size.",
+  "L8": "So if you buy damp sand by the bucket, | you pay for air.",
+  "L9": "And if you mix concrete by the bucket, | about a fifth of the sand is missing.",
+  "L10": "So don't trust the bucket. | Weigh the sand."
+ },
+ "gap": 0.46,
+ "gaps": {},
+ "tail": 2.0
+}

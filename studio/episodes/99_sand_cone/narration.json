@@ -1,0 +1,20 @@
+{
+ "title": "A jar of sand",
+ "voice": "af_heart",
+ "lines": {
+  "L0": "Did the roller do its job? | A jar of sand can tell you.",
+  "L1": "Dig a small hole in the finished layer, | and keep every crumb you take out.",
+  "L2": "It weighs three point eight kilograms. | Dried in the oven, three point four are left.",
+  "L3": "But how big is the hole? | Its walls are rough. A ruler won't help.",
+  "L4": "So you let dry sand run into it | from a jar.",
+  "L5": "This sand always packs the same way: | one and a half kilograms per liter.",
+  "L6": "The jar gets lighter by two point eight five kilograms. | So the hole holds one point nine liters.",
+  "L7": "Three point four divided by one point nine: | one point seven nine kilograms per liter.",
+  "L8": "In the lab, the best possible value was one point eight eight. | So we have ninety-five percent.",
+  "L9": "Ninety-five is the usual goal. | This layer passes.",
+  "L10": "One hole, one jar, one scale. | Now the next layer can come."
+ },
+ "gap": 0.46,
+ "gaps": {},
+ "tail": 2.0
+}

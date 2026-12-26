@@ -1,0 +1,20 @@
+{
+ "title": "One thousand meters down",
+ "voice": "af_heart",
+ "lines": {
+  "L0": "What is it like | one thousand meters below your feet?",
+  "L1": "Above you, there's a column of rock, | one kilometer high.",
+  "L2": "Every cubic meter of it | weighs two point seven tons.",
+  "L3": "So with every meter, the pressure grows | by twenty-seven kilopascals.",
+  "L4": "At one thousand meters, | that makes twenty-seven megapascals.",
+  "L5": "On an area the size of your hand, | that's forty tons. A fully loaded truck.",
+  "L6": "And the rock isn't only pressed from above. | The sides push too, sometimes even harder.",
+  "L7": "Cut a tunnel into it, | and all this load has to go around the hole.",
+  "L8": "Then rock can break off the wall with a bang. | Miners call it a rock burst.",
+  "L9": "It's hot, too: | about thirty degrees warmer than up here.",
+  "L10": "The deepest mine on Earth goes down four kilometers. | Four times the depth, four times the load."
+ },
+ "gap": 0.46,
+ "gaps": {},
+ "tail": 2.0
+}

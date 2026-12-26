@@ -1,0 +1,20 @@
+{
+ "title": "Timing water through clay",
+ "voice": "af_heart",
+ "lines": {
+  "L0": "How do you measure water | that moves so slowly that you can't see it?",
+  "L1": "Clay lets so little through | that a bucket would never fill up.",
+  "L2": "So we don't catch the water. | We watch it disappear.",
+  "L3": "A thin glass tube stands on the sample. | It's filled one meter high.",
+  "L4": "The water sinks into the clay, | and the level in the tube falls.",
+  "L5": "Because the tube is so thin, | even a few drops show.",
+  "L6": "After four hours, the level is down | from one hundred to eighty centimeters.",
+  "L7": "That's only ten milliliters. | Two teaspoons.",
+  "L8": "It gets slower and slower, | because there's less water pushing from above.",
+  "L9": "The formula gives ten to the minus eight meters per second. | That's about thirty centimeters a year.",
+  "L10": "Half a day for two teaspoons. | That's how tight clay is."
+ },
+ "gap": 0.46,
+ "gaps": {},
+ "tail": 2.0
+}
