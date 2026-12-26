@@ -1,0 +1,13 @@
+This trench is 20 m deep, and only a liquid keeps it open. How?
+
+It looks like chocolate milk. It's water with bentonite, a very fine clay. Plain water would just run out into the sand. But bentonite clogs the pores and leaves a thin skin on the wall, and now the liquid can push against it.
+
+The example in the video:
+• The liquid weighs 11 kN per cubic meter, a bit more than water
+• It stands higher than the groundwater outside
+• At 10 m, it pushes with 110 kPa. Water and sand push back with less
+• Then concrete goes in from the bottom. It is twice as heavy and lifts the liquid out
+
+Keep an eye on the level, though. If it drops, the trench can close within minutes.
+
+#DiaphragmWall #Foundations #Construction #GeotechnicalEngineering

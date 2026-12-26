@@ -1,0 +1,20 @@
+Three times the load, ten times the settlement. How can that be?
+
+Because clay has a memory. As long as you stay below the largest pressure it has ever carried, it is stiff. Go past it, and the structure gives way.
+
+Reading the figure:
+
+• The green line is the part the clay already knows. It ends at 100 kPa, the preconsolidation pressure.
+• The red line is new territory. In this example it is nine times steeper.
+• The dashed line is unloading. Almost nothing comes back, and that is why settlement is for good.
+
+The example below is a clay layer of 4 m, now under 50 kPa:
+
+• 50 kPa more: still on the green line, about 3 cm
+• 150 kPa more: far down the red line, about 29 cm
+
+So the most useful number from an oedometer test is often not the compression index. It is the point where the line bends. A poor sample hides it, because disturbance rounds off the corner.
+
+Before you ask how heavy the building is, ask how heavy the past was: ice, eroded soil, or a groundwater level that was once lower.
+
+#SoilMechanics #Settlement #FoundationEngineering #GeoWorks

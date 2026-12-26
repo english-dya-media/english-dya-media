@@ -1,0 +1,15 @@
+Water will find a way under the dam. The question is: what do you do about it?
+
+Reading the figure (a dam of 10 m on 10 m of sand, 100 % is the dam without any help):
+
+• Make its way longer. A clay blanket on the ground in front of the dam forces the water to go around, and it loses its force on the way. About 40 % still gets through. Cheap, but it must not crack or dry out.
+• Close the door. A wall down to the rock stops almost everything. But a hole in this wall is worth much more than its size, because the water shoots through it.
+• Let it out, but safely. Wells and filters behind the dam accept the water and hold the sand back. The pressure at the toe falls to a small part.
+
+Notice the difference. The first two reduce the water. The third one lets even more water through, and it is still a good solution, because dams rarely fail from lost water. They fail from lost sand.
+
+That gives you a simple check on site. If a new wet spot shows up behind the dam, look at the water in it. Clear water is a leak. Muddy water is an alarm.
+
+Which of the three would you choose for an old river levee?
+
+#Dams #Levees #Seepage #GeoWorks

@@ -1,0 +1,22 @@
+The deeper, the safer? For a pipe under a road, that is only half true.
+
+Two loads press on it. The wheel of a truck fades quickly with depth. The weight of the soil grows with every shovel.
+
+Reading the figure:
+
+• 0.3 m deep: 141 kPa, almost all of it from the wheel
+• 1.5 m deep: 45 kPa, the lowest value
+• 4 m deep: 75 kPa, and now it is almost only soil
+
+Between one and two meters, both are small. That's why so many pipes lie there. In cold countries they have to go deeper, because of the frost.
+
+Then comes the pipe itself:
+
+• A stiff pipe of concrete or clay takes the load alone, and even more than its share: the soil next to it settles more and hangs on it.
+• A soft pipe of plastic gives way a little and leans on the soil beside it. It can carry a lot, but only if that soil is well packed. Without good packing, it goes flat.
+
+So for a plastic pipe, the man with the compactor is part of the structure. The most important layer is not the one on top. It is the one on the left and on the right.
+
+How do you check the packing beside a pipe?
+
+#Pipelines #SoilStructureInteraction #CivilEngineering #GeoWorks

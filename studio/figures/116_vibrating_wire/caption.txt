@@ -1,0 +1,22 @@
+There is a guitar string in this concrete. Why would anybody put one there?
+
+Because its tone tells you the strain. Press the concrete, and the wire goes slack: the tone gets lower. Pull it, and the tone goes up. A coil plucks the wire with a short magnetic pulse and listens.
+
+Reading the figure (typical numbers for a 15 cm wire):
+
+• first reading: 798 Hz, the reference
+• concrete pressed: 771 Hz
+• concrete pulled: 824 Hz
+
+The clever part is what travels through the cable. A voltage gets weaker with every meter and with every wet plug. A frequency doesn't. 798 Hz are still 798 Hz after a kilometer. That is why many of these sensors in old dams still give good readings after thirty years.
+
+The same trick is used for water pressure, anchor loads and the width of cracks.
+
+Two limits:
+
+• It is slow. One reading takes about a second, so it can't follow an earthquake. For that there are special versions.
+• Steel and concrete grow with the temperature. Without a temperature reading, the number is only half of the truth.
+
+And the most expensive mistake is free to avoid: write down the very first reading. Every later one is compared with it.
+
+#Instrumentation #Monitoring #Dams #GeoWorks

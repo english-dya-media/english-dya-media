@@ -1,0 +1,15 @@
+How do you test a slope against an earthquake without waiting for one?
+
+In real life, the ground shakes back and forth, many times per second. That's hard to calculate by hand. So engineers use a trick: they replace all the shaking with one steady push to the side.
+
+The example in the video:
+• The push: 15 % of the weight of the soil
+• Factor of safety without the earthquake: 1.5
+• With the push: 1.1. The slope will probably move only a little
+• Below 1, it isn't gone. It moves a bit with every strong jolt, and then it stops
+
+The method is rough. But it quickly shows which slopes need a closer look.
+
+Which coefficient do you use where you work?
+
+#SlopeStability #Earthquakes #SeismicDesign #GeotechnicalEngineering

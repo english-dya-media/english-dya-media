@@ -1,0 +1,23 @@
+Every afternoon the load in the strut goes up. Is the wall moving, or is it just the sun?
+
+Reading the figure:
+
+• The upper curve is the temperature of the steel, the lower one is the load. They rise and fall together. On the cloudy Thursday, both stay calm.
+• On Friday something different happens. The load jumps, and it doesn't come back at night. That is not the weather.
+
+The effect is bigger than most people expect. A steel strut of 20 m that gets 20 °C warmer wants to grow by 4.8 mm:
+
+• if it can grow, there is no extra load
+• if both ends are held completely, it is about 50 MPa of stress, and with 200 cm² of steel that makes 1000 kN
+
+In a real pit the walls give a little, so you see only a part of it. But it is there every day.
+
+Three habits that help:
+
+• give every sensor a thermometer
+• if you read by hand, read before sunrise, when everything has the same temperature
+• plot the load against the temperature: the sun draws a line, and a point that leaves the line is the ground
+
+How do you take the temperature out of your readings?
+
+#Monitoring #DeepExcavation #Instrumentation #GeoWorks

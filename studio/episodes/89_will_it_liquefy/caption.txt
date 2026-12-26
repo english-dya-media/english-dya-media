@@ -1,0 +1,16 @@
+Will this sand turn liquid in the next earthquake? You can check it with two numbers.
+
+The first one says how hard the earthquake shakes the sand. The second says how much the sand can take.
+
+The example in the video:
+• A sand layer 5 m deep, groundwater at 1 m
+• Shaking with a quarter of gravity: the load is 0.27
+• The field test gave 12 blows. That's good for only 0.13
+• 0.13 / 0.27 is about a half, far below 1. So it will liquefy
+• With 30 blows, it would have been fine
+
+The chart behind it comes from real earthquakes. People went back and checked where the sand had turned liquid and where it hadn't.
+
+What helps? Make the sand denser, or let the water out. Before the earthquake does the test for you.
+
+#Liquefaction #Earthquakes #SoilMechanics #GeotechnicalEngineering

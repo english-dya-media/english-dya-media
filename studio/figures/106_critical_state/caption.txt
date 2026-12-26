@@ -1,0 +1,21 @@
+Take the same sand twice, once packed tightly and once poured loosely. Shear both. Which one is stronger in the end?
+
+Neither. In the end they are twins.
+
+Reading the figure:
+
+• The dense sand has to grow before its grains can climb over each other. That costs extra force: seven more degrees, but only for a while.
+• The loose sand collapses into itself and gets stronger step by step.
+• After enough shearing both have the same void ratio, 0.70, and the same friction angle, 32 degrees.
+
+From there on, the sand flows without changing its volume or its strength. This is the critical state. It doesn't depend on how you packed the sand, only on the sand itself and the pressure around it.
+
+Why it matters in design:
+
+• The peak is a bonus. It is gone after a few percent of strain.
+• Where the ground has already moved, on an old slip surface or in a repaired slope, you should not count on it.
+• A loose sand below the water table wants to shrink. If the water can't leave, that is the beginning of liquefaction.
+
+Peak or critical state: which one do you use for a retaining wall?
+
+#SoilMechanics #ShearStrength #GeotechnicalEngineering #GeoWorks

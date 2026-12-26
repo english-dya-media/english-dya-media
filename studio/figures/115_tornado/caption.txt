@@ -1,0 +1,20 @@
+Five numbers go into this slope calculation. For which one would you spend your last money?
+
+A tornado chart answers that in an afternoon. Take every number from its lowest to its highest realistic value, keep the others fixed, and sort the bars by length.
+
+Reading the figure, for a slope of 25 degrees with a slip surface 5 m deep:
+
+• The water level moves the factor of safety from 0.74 to 1.38. It alone decides if the slope stands.
+• The friction angle and the cohesion come next. Each of them can push it below 1.
+• The depth of the slip and the weight of the soil hardly matter.
+
+What this means for the budget: one more piezometer tells you more than ten more density tests. And there is no need to argue about 18 or 20 kN/m³. Take 19 and go on.
+
+Two warnings:
+
+• The word "realistic" does all the work. If you give every number the same plus and minus 10 %, you test your formula, not your site.
+• Bad numbers like to come together. Heavy rain raises the water and also softens the clay. The chart shows only one change at a time.
+
+Do you put a sensitivity study in front of the client, or keep it in the appendix?
+
+#SlopeStability #RiskAssessment #GeotechnicalEngineering #GeoWorks

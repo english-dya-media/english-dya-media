@@ -1,0 +1,15 @@
+When is soil full of water? Not when it looks wet.
+
+The degree of saturation compares the water you have with the room there is for it.
+
+The example in the video, one liter of clay:
+
+• 600 ml are solid grains, so 400 ml are holes
+• after drying, 320 g are gone: that was 320 ml of water
+• 320 / 400 = 80 % full
+
+The last 20 % is air, and it matters. It makes the soil springy and slows the water down. Add 80 ml, and the last bubble is gone. From that moment, every quick load goes to the water first.
+
+So the useful question is not how wet the soil is, but how much room is left.
+
+#SoilMechanics #GeotechnicalEngineering #CivilEngineering #GeoWorks

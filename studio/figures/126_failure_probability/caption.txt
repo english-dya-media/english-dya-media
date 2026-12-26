@@ -1,0 +1,18 @@
+Slope A has a factor of safety of 1.5. Slope B has 1.3. Under which one would you park your car?
+
+Reading the figure:
+
+• Slope A: 1.5, but it comes from three tests that are thirty years old. The real value could be 2, and it could just as well be below 1. The chance to slide is about 1 in 20.
+• Slope B: only 1.3, but with forty tests and a measured water level. The curve is narrow. The chance to slide is about 1 in 700.
+
+So the slope with the higher number is about 35 times more likely to fail.
+
+A factor of safety tells you how far the middle of the curve is from 1. It says nothing about how wide the curve is. That's why the same required value, 1.5, can be generous on one site and careless on the next.
+
+The good news: ten more tests don't move the slope, but they make the curve narrower. Often that is cheaper than making the slope flatter.
+
+And the limit: a probability only counts what you thought of. The weak layer that nobody saw is not in it.
+
+Would your client accept "1 in 700" as an answer?
+
+#RiskAssessment #SlopeStability #GeotechnicalEngineering #GeoWorks

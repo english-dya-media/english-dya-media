@@ -1,0 +1,21 @@
+The slope has failed. That's bad news, and it is also the biggest shear test you will ever get.
+
+Normally you know the strength and look for the safety. After a landslide it is the other way around. You know the safety, because it was exactly 1 on that day. So you can look for the strength, on a surface of thousands of square meters.
+
+Reading the figure:
+
+• One failure gives you one equation, but there are two unknowns: friction and cohesion.
+• So the answer is a line, not a point. 20 degrees with 16 kPa, 26 with 10, 32 with 4: all of them give a factor of safety of 1.0.
+• A lab test closes the gap. It gives you the friction angle, and the line then gives you the cohesion.
+
+Three things decide if the result is worth anything:
+
+• Find the water. How high did it stand on that day? It matters more than anything else.
+• Find the surface. Dig, drill or measure it. A guessed surface gives a guessed strength.
+• Think about time. If the slope has been moving for years, you have found the residual strength, not the peak.
+
+Then you can design the repair with a strength that the hill itself has told you.
+
+What do you fix first in a back analysis, friction or cohesion?
+
+#Landslides #SlopeStability #GeotechnicalEngineering #GeoWorks

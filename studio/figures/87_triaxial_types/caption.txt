@@ -1,0 +1,15 @@
+One machine, one kind of clay, three different answers. Which one is right?
+
+All of them. They answer different questions, and the only difference between them is a small valve.
+
+Reading the figure:
+• Every test has two stages. First the sample is squeezed from all sides, then it is pushed down until it fails.
+• 1, valve closed all the time: the water can't leave, so the clay can't get any stronger. You get one single strength, for loads that come quickly. It takes about an hour.
+• 2, open while squeezing, closed while pushing: a sensor reads the pressure in the water. You get the quick strength and the long-term one from the same sample.
+• 3, open all the time: the test runs so slowly that no water pressure can build up. It can take weeks, and it gives the friction angle for the long years after construction.
+
+How to choose? Ask yourself how fast the load comes, and how fast the water can leave. A silo that is filled in two days on soft clay needs number 1. A slope that has to stand for fifty years needs 2 or 3.
+
+In practice, number 2 is the workhorse, because time in a lab is expensive.
+
+#SoilMechanics #LabTesting #GeotechnicalEngineering #Geotechnics

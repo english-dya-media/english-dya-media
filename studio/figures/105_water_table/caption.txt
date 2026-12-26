@@ -1,0 +1,17 @@
+Three wells, ten meters apart: 1.6 m, 6 m, 4 m. Which one is the groundwater level?
+
+All three readings are correct. They just answer different questions.
+
+Reading the figure:
+
+• Well 1 is too high. Rain got stuck on a small clay lens, and below it the sand is dry. Next week this water may be gone.
+• Well 2 is the one you usually need: the level where the water pressure is zero and starts to grow with depth.
+• Well 3 belongs to another layer. Its water is confined below the clay and rises in the pipe. For a cellar it doesn't matter. For a deep pit it can break the bottom.
+
+And what does an open borehole show? A mix of all three, a level that exists nowhere.
+
+So every layer gets its own standpipe, with a short filter and a seal above it. Then comes the hard part: waiting. In clay, the water in the pipe can need weeks until it stands still.
+
+If a report gives you one water level without the depth of the filter, ask for it. Without the filter depth, the number is only half of the reading.
+
+#Groundwater #Hydrogeology #SiteInvestigation #GeoWorks

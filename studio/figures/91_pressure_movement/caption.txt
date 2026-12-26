@@ -1,0 +1,16 @@
+How hard does soil push on a wall? Ask the wall, not the soil.
+
+The same sand behind the same wall can push with 75, 113 or 675 kN on every meter. What decides is how the wall moves.
+
+Reading the figure (a wall 5 m high, sand with a friction angle of 30°):
+• The wall moves away a little: the soil stretches and starts to hold itself. 5 mm at the top are enough, and only 75 kN are left.
+• The wall stands still, like a basement held by its floors: 113 kN. That's half more than for the free wall.
+• The wall is pushed into the soil: now the soil fights back, with up to 675 kN. But it needs 10 to 20 cm of movement to get there.
+
+The curve is not symmetric, and that's the important part. The soil gives in after a few millimeters, but it needs a lot of movement before it really resists.
+
+So be careful when a calculation counts on the full resistance in front of a wall. By the time you get it, the wall may already be far out of place.
+
+Do you use the full passive resistance in your designs, or only a part of it?
+
+#RetainingWalls #EarthPressure #SoilMechanics #GeotechnicalEngineering

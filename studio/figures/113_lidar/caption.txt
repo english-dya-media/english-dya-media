@@ -1,0 +1,19 @@
+Look at the first two maps. Can you see the landslide?
+
+Most people can't. Now subtract one from the other, and it colors itself in.
+
+Reading the figure (an invented slope):
+
+• red: ground that is gone, up to 5 m deep at the top
+• blue: ground that arrived, up to 4 m high at the bottom
+• the section below shows the same thing from the side
+
+From this one picture you get the outline, the depth and the volume, without a single step on a slope that may still be moving.
+
+But the method has a blind spot. A block that slides parallel to the surface hardly changes its height. The map stays white, and the block is moving anyway. For that you need points you can recognize in both surveys, or a radar image.
+
+And two surveys never fit together perfectly. Below 10 to 20 cm, better believe nothing. Test it first on a parking lot or a road that surely didn't move: whatever you see there is your noise.
+
+The subtraction takes a minute. Lining up the two surveys takes the rest of the day, and that is where the quality comes from.
+
+#LiDAR #Landslides #RemoteSensing #GeoWorks

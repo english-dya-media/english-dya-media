@@ -1,0 +1,15 @@
+Steel strips hold up a wall of soil. Why do they have to be so long?
+
+Because only the part behind the sliding wedge can hold on. Whatever lies inside the wedge just moves along with it.
+
+• At the bottom the wedge is narrow, so most of the strip works.
+• At the top the wedge is wide, and more than half of the strip does nothing.
+• Up there you also have less soil on top, so the strip is easier to pull out.
+
+For a wall of 10 meters, the strips are usually at least 7 meters long. Near the top, sometimes only the last 2 meters do the work.
+
+Make them too short, and the wall does not break. It simply walks away.
+
+What you see is the front. What holds it is far behind.
+
+#ReinforcedSoil #RetainingWalls #GeotechnicalEngineering #GeoWorks

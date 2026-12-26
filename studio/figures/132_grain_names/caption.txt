@@ -1,0 +1,27 @@
+Clay, silt, sand, gravel. Where does one name end and the next one begin?
+
+The borders are at 0.002, 0.063, 2 and 63 millimeters. The numbers are easy to forget, so here is a picture that isn't.
+
+Reading the figure: if a clay particle were a pea,
+
+• silt would be an orange
+• sand would be a car
+• gravel would be a football field
+• a boulder would be a whole village
+
+And on site, without any sieve, your hands are enough for a first name:
+
+• clay feels like soap and sticks to your boots
+• silt is like flour, and you feel it between your teeth
+• sand scratches, and you can see every grain
+• gravel you can count
+
+From sand to clay, the size shrinks by a factor of about a thousand. But water runs about a million times slower, because it goes with the square of the size.
+
+Real soil is almost always a mix, and the small ones have more to say than you would expect. Ten to fifteen percent of clay in a sand is often enough to make all of it act like clay.
+
+These are the borders of ISO 14688. The American system puts them at 0.075 and 4.75 mm, so better check which one your report uses.
+
+Which field test do you trust most: hands, teeth or a jar of water?
+
+#SoilMechanics #EngineeringGeology #SiteInvestigation #GeoWorks

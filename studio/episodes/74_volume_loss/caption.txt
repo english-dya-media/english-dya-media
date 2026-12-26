@@ -1,0 +1,15 @@
+How much ground does a tunnel steal from the city above?
+
+The hole is always a little bigger than the lining. Before the gap is filled, some soil squeezes in. Engineers call it volume loss.
+
+The example in the video:
+• A machine cuts a hole 6 m across: 28 m² of soil
+• 1 % gets lost: about a third of a cubic meter for every meter of tunnel
+• In soft clay, almost all of it shows up at the surface, as a shallow bowl
+• Depth of the bowl: about 11 mm. With 2 % lost, about 23 mm
+
+A good crew stays below 1 %. It pushes grout into the gap right behind the machine.
+
+Buildings don't feel the tunnel. They feel the soil that went missing.
+
+#Tunneling #Settlement #Underground #GeotechnicalEngineering

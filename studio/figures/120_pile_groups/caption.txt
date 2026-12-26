@@ -1,0 +1,21 @@
+The pile test was perfect: 400 kN and only 5 mm of settlement. Then the building stood on nine of these piles and sank 15 mm. Who made the mistake?
+
+Nobody. One pile and a pile group are two different foundations.
+
+Reading the figure:
+
+• The load of a single pile fades quickly in the soil around its tip.
+• In a group, these zones overlap. The loads add up, and together they reach much deeper.
+• With the same load on every pile, a rough rule says that the settlement grows with the square root of the number of piles: 5 mm for one, 10 mm for four, 15 mm for nine.
+
+What to do with this:
+
+• Keep about three diameters between the centers. Closer, and the piles fight over the same soil.
+• Look deeper. For the settlement, the group acts like one wide footing at depth. Soft clay below the tips stays invisible in a test on a single pile.
+• In loose sand there is a bonus: driven piles squeeze the sand between them, and each one can carry more than it would alone.
+
+So a pile test tells you what one pile can carry. It doesn't tell you how much the building will settle.
+
+How do you calculate the settlement of a group?
+
+#PileFoundations #FoundationEngineering #Settlement #GeoWorks

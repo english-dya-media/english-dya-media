@@ -1,0 +1,16 @@
+How much does a footing sink on the day it gets its load?
+
+On sand, that is almost the whole story. The water can get out at once, so nearly everything happens right away.
+
+The example in the video:
+• Pressure 150 kPa, width 2 m, stiffness of the sand 30 MPa, shape factor 0.8
+• 150 × 2 / 30,000 × 0.8 = 8 mm
+• Twice as wide at the same pressure: 16 mm, twice as far
+
+Why does a wider footing sink more? Because it reaches deeper into the ground. Real sand gets stiffer with depth, so the true number is often a bit smaller.
+
+The formula is easy. The hard part is an honest number for the stiffness.
+
+Where do you usually get it from: CPT, SPT or a plate load test?
+
+#Settlement #Foundations #SoilMechanics #GeotechnicalEngineering

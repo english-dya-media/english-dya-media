@@ -1,0 +1,15 @@
+One bucket with stones of a single size, one bucket with all sizes. Which one would you build a road on?
+
+Stones of one size always leave big holes, and no amount of shaking changes that. In a good mix, small stones fill the gaps between big ones, and sand fills the rest.
+
+In the video:
+
+• one size: about 40 % of the bucket is air
+• all sizes: only about 15 % is empty
+• more contacts for every stone, so nothing can roll away
+
+Roads, dams and concrete need the mix. A drain needs the opposite: there you want the holes.
+
+One number tells you which kind you have. The coefficient of uniformity, Cu = D60 / D10, is around 2 for one size and above 6 for a wide mix of sand.
+
+#SoilMechanics #RoadConstruction #CivilEngineering #GeoWorks

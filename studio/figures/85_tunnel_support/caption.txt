@@ -1,0 +1,19 @@
+When should you support a tunnel? Right away?
+
+That sounds safe, but often it isn't the best idea. The ground around a tunnel can carry a part of the load itself. You just have to let it move a little first.
+
+Reading the figure:
+• The black curve is the ground. The more the tunnel wall moves in, the less it pushes. At some point, though, the rock loosens and falls apart, and the push grows again.
+• Each colored line is a lining. It starts to work when it is installed, and it pushes back harder the more it is squeezed.
+• Where the two meet, the movement stops. That is the load the lining has to carry.
+
+Three choices:
+1. Too early: a stiff lining right at the face gets almost the full force.
+2. Just right: after some movement, a thin lining is enough.
+3. Too late: the rock has come apart, and now loose blocks hang on the lining.
+
+This simple picture is called the convergence-confinement method. It doesn't replace a proper calculation, but it explains why tunnel crews measure the walls every single day.
+
+And under a city, you might choose number 1 on purpose, because the houses above can't take the movement.
+
+#Tunneling #RockMechanics #Underground #GeotechnicalEngineering

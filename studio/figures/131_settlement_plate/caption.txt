@@ -1,0 +1,21 @@
+The simplest sensor on the site has no battery, no cable and no software. It is a steel plate with a rod on it.
+
+The plate lies on the clay before the first truck comes. The fill goes on top, the rod sticks out, and a surveyor reads its upper end.
+
+Reading the figure:
+
+• Every new layer of fill makes the curve steep. Then it slowly calms down.
+• After day 64 there is no new fill, but the plate still sinks for months. The water in the clay needs time to leave.
+• The alarm is a curve that gets steeper without new fill. Then stop, and take load away.
+
+Three mistakes every site makes once:
+
+• The rod gets a new piece, and nobody writes down its length. Suddenly the ground "rises" by one meter.
+• The fixed point stands next to the embankment. It sinks too, and the settlement looks smaller than it is.
+• A truck hits the rod. Paint it, fence it, and put in one more than you need.
+
+What you get for this small effort is the best answer to the question everybody asks: when can we build the road? Not a formula, but a curve that gets flat.
+
+How many plates survive on your sites?
+
+#Monitoring #SoftClay #Embankments #GeoWorks

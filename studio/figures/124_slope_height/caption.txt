@@ -1,0 +1,17 @@
+How high can a slope be? For sand and for clay, the answer looks completely different.
+
+Reading the figure:
+
+• Dry sand: only the angle counts. At 34 degrees a heap of 1 m holds, and so does one of 100 m. A little steeper, and both fail.
+• Soft clay: now the height counts. A vertical cut of 5 m stands, one of 6.4 m is at the limit, and one of 9 m falls. The angle is the same in all three.
+• Making the clay slope flatter helps less than you might think. From vertical down to 45 degrees, the greatest height grows from 6.4 to 9.2 m, only about 40 %.
+
+The numbers are for a clay with an undrained strength of 30 kPa, right after digging.
+
+The reason is simple. In sand, the weight that pushes the slope down also creates the friction that holds it. Double the height, and both sides double. The strength of clay doesn't grow with the load. Double the height, and only the push doubles.
+
+Real soil has a bit of both. And that is why "it stood fine in the small trench" proves nothing for the big one. A cut that stands with 3 meters may slide with 9.
+
+And time works against you: a cut in clay gets weaker in the years after.
+
+#SlopeStability #SoilMechanics #Excavation #GeoWorks

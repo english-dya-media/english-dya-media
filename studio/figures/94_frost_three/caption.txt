@@ -1,0 +1,19 @@
+Why does frost lift one road by 20 cm and leave the next one flat?
+
+It isn't because water grows by 9 % when it freezes. That alone would make only a small bump. The real reason is that ice keeps pulling up new water from below and builds layers of pure ice, one after the other.
+
+Reading the figure, frost needs three things at once:
+• 1, cold: it has to reach below the road and stay for weeks.
+• 2, water: the ice only grows as long as new water climbs up to it.
+• 3, the wrong soil: silt is the worst. It is fine enough to pull water up, and open enough to let it pass. Gravel can't pull, and clay is too tight.
+
+The good news: take away one of the three, and nothing lifts. You don't have to fight all of them.
+• Keep the cold out with a thicker road or foam plates.
+• Take the water away with ditches and drains.
+• Or swap the silt for gravel.
+
+The worst damage often comes in spring. The ice melts from the top, and the road lies on a layer of soup.
+
+Which of the three do people usually fight where you live?
+
+#Frost #RoadEngineering #SoilMechanics #GeotechnicalEngineering

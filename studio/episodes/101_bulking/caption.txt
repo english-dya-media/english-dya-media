@@ -1,0 +1,15 @@
+A full bucket of dry sand, a cup of water, a quick stir. Why doesn't the sand fit into the bucket anymore?
+
+It is not the volume of the water. Tiny water bridges hold the grains together, so they can't slide into the gaps and big holes stay open. This is called bulking.
+
+What happens step by step:
+
+• dry sand: one bucket
+• about 5 % of water: up to a quarter more volume
+• completely wet: the bridges are gone, and the sand is back at its old size
+
+Two everyday consequences: if you buy damp sand by volume, you also pay for air. And if you mix concrete by the bucket, about a fifth of the sand can be missing.
+
+The fix is simple. Weigh it.
+
+#SoilMechanics #Concrete #CivilEngineering #GeoWorks

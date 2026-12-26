@@ -1,0 +1,17 @@
+The report says: "Groundwater readings were taken once a month. No unusual levels." Was it really quiet?
+
+Reading the figure: the same 90 days, the same well, three ways to read it.
+
+• Every day: you see the storm that matters, with the water 1.2 m below the surface.
+• Once a week: you catch the tail of it, at 1.7 m.
+• Once a month: 2.5 m, and a calm red line. All quiet?
+
+The monthly record is not wrong. Every point on it is true. It just cannot show anything that happens between two readings, and nobody can see from the plot that something is missing.
+
+A simple rule: read at least five times while the thing you are looking for is happening. A storm peak that lasts two days needs a reading every ten hours or so. A blast needs a thousand readings per second.
+
+The same thing happens with tides, pumping, temperature and traffic. If you read a daily cycle at a fixed interval that does not fit, you can even see a slow wave that does not exist.
+
+A small logger costs less than one trip to the site. And it is there at night, in the rain.
+
+#Monitoring #Groundwater #GeotechnicalEngineering #GeoWorks

@@ -1,0 +1,13 @@
+Two soils, both 40 % clay. Why does only one of them crack the house?
+
+Because the amount of clay doesn't tell you enough. Kaolinite comes in thick, stiff plates, and water hardly gets between them. Smectite is so thin that one gram has more surface than a basketball court. Water slips in and pushes the sheets apart.
+
+The example in the video:
+• Activity = plasticity index divided by the percentage of clay (Skempton, 1953)
+• Kaolinite: 16 / 40 = 0.4, a calm clay
+• Smectite: 200 / 40 = 5, a wild one
+• Above 1.25, engineers call a clay active
+
+So don't only ask how much clay there is. Ask which one.
+
+#ClayMinerals #SoilMechanics #ExpansiveSoil #GeotechnicalEngineering

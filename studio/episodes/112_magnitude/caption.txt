@@ -1,0 +1,15 @@
+Magnitude 6, magnitude 7. It is only one step. How big is the difference?
+
+On the seismogram, the swing is 10 times bigger. The energy is about 32 times more.
+
+If a magnitude 5 were a ping-pong ball:
+
+• a 6 would be a grapefruit
+• a 7 would be a beach ball
+• an 8 would be as tall as a child
+
+So one single 8 releases as much energy as a thousand sixes.
+
+But the number says nothing about your street. There, the distance counts, and the ground below the house. On soft mud, a 6 nearby can be worse than a 7 far away. That is why there are two numbers: magnitude for the earthquake, and intensity for what you feel.
+
+#Earthquake #Seismology #GeotechnicalEngineering #GeoWorks

@@ -1,0 +1,16 @@
+Would you work under a slope that is allowed to fail?
+
+In open pit mines, thousands of people do it every day. It isn't careless. It's a calculation, and it depends on how big the failure is.
+
+Reading the figure:
+• 1, one bench: 10 to 30 m high. It happens all the time. The wide steps catch the rocks.
+• 2, some benches: 30 to 300 m. It can cut the haul road, and then no truck gets out for weeks.
+• 3, the whole wall: 100 m to 1 km high. Rare, but it can end the mine.
+
+Why not simply dig flatter? In a pit 500 m deep, one degree less means about 20 m more rock to remove at the top, all the way around. That costs millions.
+
+So the wall is made steep, and it is watched. A big failure almost never comes without a warning. First the wall creeps, then it moves faster and faster. Radar sees it from the other side of the pit, down to parts of a millimeter, and everyone is out before it comes down.
+
+A safe slope isn't always one that never moves. Sometimes it's one that is watched well.
+
+#Mining #SlopeStability #OpenPit #GeotechnicalEngineering

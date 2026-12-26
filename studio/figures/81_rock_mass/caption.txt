@@ -1,0 +1,19 @@
+The lab says the rock is as strong as good concrete. So why does the tunnel still need support?
+
+Because the lab tests one block, and the tunnel has to deal with a whole hill.
+
+Reading the figure:
+• 1, one block: a sample without a crack. This is what the lab measures, 100 %.
+• 2, a few cracks: big blocks, still locked together. About 25 % is left.
+• 3, many cracks: small blocks that can turn and slide. About 6 %.
+• 4, crushed: loose pieces with clay in between. About 2 %.
+
+Look at the circles in the picture. The rock is the same everywhere. What changes is only how much of it you look at. A small circle fits inside one block, a big one always contains cracks.
+
+That's why engineers walk along the rock, count the cracks and look at their surfaces, instead of relying on the lab alone. Systems like RMR, Q and GSI turn what they see into a number.
+
+The percentages are typical values for rock that isn't squeezed from the side. Deep down, the pressure holds the pieces together, and a broken rock mass does a lot better.
+
+How do you describe the rock on your projects: RMR, Q or GSI?
+
+#RockMechanics #Tunneling #GeotechnicalEngineering #EngineeringGeology

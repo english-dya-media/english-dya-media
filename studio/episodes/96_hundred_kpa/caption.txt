@@ -1,0 +1,18 @@
+Soil reports are full of kilopascals. But what does one hundred of them feel like?
+
+The example in the video, 100 kPa is about the same as:
+• 10 tons on one square meter
+• Seven small cars, stacked on a café table
+• A column of water 10 m high
+• A building with ten floors
+• An elephant
+
+You, standing on two feet, press with only about 20. And a high heel? Around 7000. That's why heels sink into the lawn, and elephants don't.
+
+Very soft clay gives up at about 100. Dense gravel can take five times as much.
+
+So next time you read "100 kPa", think of seven cars on a table.
+
+What is your favorite way to explain pressure to someone who isn't an engineer?
+
+#SoilMechanics #Foundations #EngineeringEducation #GeotechnicalEngineering

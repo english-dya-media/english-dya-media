@@ -1,0 +1,16 @@
+A dry soil still contains water. Where is it hiding?
+
+Reading the figure, water sits in four places:
+
+1. In the big gaps. This is the free water. It runs away by itself, it pushes on every wall and it floats every grain. This is the one an engineer fears.
+2. Between the grains, held by surface tension. It climbs, and it pulls the grains together. It holds the sandcastle, and plants can still drink it.
+3. As a film on every grain, held by electric charge and thinner than a soap bubble. On clay plates it decides if the clay is hard or sticky. It leaves in the oven at 105 °C.
+4. Inside the crystal. It takes about 500 °C to drive it out, and then the clay has turned into brick. There is no way back.
+
+So when a report says "water content 25 %", it means one thing only: what left the soil at 105 °C in one day, divided by the weight of the dry grains. Everything that stays doesn't count.
+
+Two soils break this rule. In organic soil and in gypsum, 105 °C removes more than water. There you use about 50 to 60 °C and more patience.
+
+Only one of the four runs away. That is why you can drain a gravel with a pump, and not a clay.
+
+#SoilMechanics #ClayMinerals #GeotechnicalEngineering #GeoWorks

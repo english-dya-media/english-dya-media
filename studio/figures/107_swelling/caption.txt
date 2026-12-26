@@ -1,0 +1,20 @@
+Can rain lift a house?
+
+In many places it does, every wet season, and in the dry season it lets it down again. The cause is swelling clay, and it often does more damage than floods or storms, just much more slowly.
+
+Reading the figure (typical values):
+
+• The plasticity index gives you a first warning. Below 15 almost nothing happens. Above 35, one meter of dry clay can rise by about 10 cm when it gets wet.
+• The second chart shows the force. A small house presses with about 40 kPa. A very active clay can push back with several hundred.
+• So a ten-storey building may hold the clay down, and a light house can't.
+
+The damage comes from the difference: the edge of the house gets wet and dry, the middle doesn't.
+
+What helps:
+
+• piles that reach below the zone that dries out, with a gap under the floor
+• water kept away from the walls: no leaking pipes, no thirsty trees close by, wide paving around the house
+
+The index is only a first look. Before you design on such a clay, measure the swelling in the lab, with the real load on the sample.
+
+#ExpansiveSoils #FoundationEngineering #SoilMechanics #GeoWorks

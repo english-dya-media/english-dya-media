@@ -1,0 +1,15 @@
+How hard does flowing water push on a grain of sand?
+
+Harder than you might think. And the direction decides everything.
+
+The example in the video:
+• The water loses 80 cm of height over 1 m of sand: the gradient is 0.8
+• Times the weight of water, that makes a push of almost 8 kN on every cubic meter
+• Flowing down, it presses the grains together. The sand gets stronger
+• Flowing up, it lifts them. Under water, sand weighs about 10 kN per cubic meter, so at a gradient of about 1 it floats and boils
+
+That's how many levees fail: not from the wave in front, but from a spring behind.
+
+The cure is a longer way for the water. Same height, more distance, less push.
+
+#Seepage #Levees #SoilMechanics #GeotechnicalEngineering

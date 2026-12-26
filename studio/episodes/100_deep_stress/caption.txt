@@ -1,0 +1,16 @@
+What does the rock carry one kilometer below your feet?
+
+The weight of everything above it. With 27 kN for every cubic meter of rock, the pressure grows by 27 kPa per meter. At 1000 meters that makes 27 MPa.
+
+To get a feeling for it:
+
+• on an area the size of your hand, that is about 40 tons, a fully loaded truck
+• the sides push too, sometimes harder than the weight from above
+• a tunnel forces all of this load to flow around the opening, and brittle rock can answer with a rock burst
+• it is also about 30 degrees warmer than at the surface
+
+The deepest mines go down about four kilometers: four times the depth, four times the load.
+
+This is Short number 100 on this page. Thank you for watching!
+
+#RockMechanics #Mining #Tunnelling #GeoWorks

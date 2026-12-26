@@ -1,0 +1,16 @@
+Drill a small hole into loaded rock. What happens to the stress beside it?
+
+The stress can't go through a hole, so it has to go around it. On both sides, it gets crowded.
+
+The example in the video:
+• A block of rock, pressed from above with 10 MPa
+• Right at the wall of the hole: 30 MPa, three times as much
+• Above the hole, the rock is even pulled apart
+• One hole width away, the rock hardly notices
+• The size doesn't matter. A finger or a tunnel, it is always three
+
+Ernst Kirsch worked this out in 1898. Round is the kindest shape. At a sharp corner, the stress climbs much higher.
+
+Before you make a hole, ask where its load will go.
+
+#RockMechanics #Tunneling #StressAnalysis #GeotechnicalEngineering

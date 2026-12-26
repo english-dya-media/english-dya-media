@@ -1,0 +1,20 @@
+A house with a view. How close to the edge would you put it?
+
+Reading the figure:
+
+• On flat ground, the soil on both sides holds a footing in place. At the edge of a slope, one side is air. In this example (sand, slope of 30 degrees) the same footing carries only about 30 %.
+• With distance it recovers. After five or six footing widths, the slope no longer matters for the footing itself.
+• The house at the foot is not safe either. That is where mud and stones arrive.
+
+Many building codes use simple distances as a start:
+
+• on top: at least a third of the slope height away from the edge, so 4 m for this 12 m slope
+• at the foot: about half of the height away
+
+If the plot is too small for that, there is another way: go down instead of back. A deeper footing has more soil between itself and the face of the slope.
+
+And one thing no distance can solve: water from the roof. Lead it past the slope in a pipe. Many slopes with a house on top didn't fail because of the house. They failed because of its gutter.
+
+Would you live in house number 1?
+
+#SlopeStability #FoundationEngineering #Landslides #GeoWorks

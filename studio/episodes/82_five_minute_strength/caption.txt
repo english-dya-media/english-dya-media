@@ -1,0 +1,14 @@
+How strong is this clay? You can find out in five minutes.
+
+Cut a small cylinder, twice as tall as it is wide, and press it from above until it gives way. Nothing around it, no pressure from the side.
+
+The example in the video:
+• Highest force: 130 N on 12.6 cm²
+• That's 103 kPa
+• The shear strength is half of it: about 50 kPa, a firm clay. Your thumb still leaves a dent in it
+
+It only works with clay. Dry sand would simply fall apart. And the sample has to be good. A stone or an old crack, and the number means nothing.
+
+Quick, cheap and a little rough. But it's a number on the very first day.
+
+#LabTesting #SoilMechanics #Clay #GeotechnicalEngineering

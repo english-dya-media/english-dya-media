@@ -1,0 +1,17 @@
+Your model runs, the colors look good, and the factor of safety is 1.62. Would you believe it?
+
+Two settings can change that number without a single warning on the screen: the size of the elements and the distance to the edge.
+
+Reading the figure (typical trends, simplified numbers):
+
+• Coarse elements are too stiff and cannot follow a narrow slip surface. The slope looks safer than it is: 1.62 instead of 1.40.
+• An edge that is too close holds the soil back. The ground behind the cut settles 11 mm in the model and 22 mm in reality.
+• Both curves flatten out. That is the sign you are looking for.
+
+The check costs one extra run each: refine the mesh once more, move the boundary out once more. If the answer stops changing, it belongs to the soil. If it still moves, it belongs to your mesh.
+
+As a starting point, many people place the side boundaries at least four to five times the height away. But a rule of thumb is not a check. The second run is.
+
+Do you show a mesh study in your reports?
+
+#FiniteElementMethod #NumericalModelling #SlopeStability #GeoWorks

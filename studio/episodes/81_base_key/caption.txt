@@ -1,0 +1,15 @@
+This wall won't tip over. But it could slide. What stops it?
+
+Usually friction under the base. When that isn't enough, you can pour a lot more concrete. Or you can give the wall a tooth that reaches into the ground.
+
+The example in the video (for one meter of wall):
+• The soil behind it pushes with 100 kN
+• Friction holds back 110 kN. That's just barely enough
+• Many rules ask for 1.5 times the push
+• A key under the base adds 40 kN: 150 kN together
+
+There's a catch. The key only works as long as the soil in front of it stays there. One trench for a pipe, and the help is gone. So careful engineers count on only part of it.
+
+A small tooth, a big effect.
+
+#RetainingWalls #Foundations #StructuralEngineering #GeotechnicalEngineering

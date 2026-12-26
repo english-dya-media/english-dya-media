@@ -1,0 +1,18 @@
+The pit is 6 meters deep, and the groundwater starts at 2. How do you keep it dry?
+
+First ask the soil, then the depth.
+
+Reading the figure:
+
+• Pump from the bottom: a sump and a pump. Simple and cheap, good for gravel and one or two meters of water. In fine sand the water brings the sand along.
+• A row of small wells: suction can lift the water by 5 or 6 meters and not more, so deeper pits need a second row further down.
+• A few deep wells: the pump sits at the bottom of the well, so the depth is no longer a limit. They need a soil that gives water easily.
+• Don't let it in: a tight wall down to a clay layer. Expensive, but it leaves the water of your neighbors alone.
+
+The last point is often the one that decides. Lower water means more weight on the grains, so the ground settles, and not only in your pit. A well can reach houses 50 or 100 meters away. Clay and peat sink the most.
+
+So measure the water level and the houses around you before the first pump starts. After that, nobody can tell you what was there before.
+
+What was the biggest surprise a pump has given you?
+
+#Dewatering #DeepExcavation #Groundwater #GeoWorks

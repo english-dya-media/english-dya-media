@@ -1,0 +1,18 @@
+Ten tests on the same clay: 38, 62, 51, 45, 70, 55, 41, 58, 47, 63 kPa. Your calculation has room for one number. Which one?
+
+The average is 53. But half of the ground is weaker than that. The lowest is 38. But then every new test can only make your design worse, and that can't be right either.
+
+The idea behind the characteristic value is a different question: how much soil takes part when it fails?
+
+Reading the figure:
+
+• A long slip surface cuts through weak and strong spots, and they help each other. A cautious estimate of the average is enough: 47 kPa.
+• The tip of a single pile stands on half a square meter. It can meet the worst clay of the whole site. Now you need a low local value: 33 kPa, even lower than all ten tests.
+
+Both values come from the same ten numbers, with the usual statistics at 95 %. The more tests you have and the less they scatter, the closer the first value gets to the average.
+
+Statistics can't replace judgment. If two of the ten samples come from another layer, no formula will tell you.
+
+How do you choose your value: by formula, or by eye?
+
+#Eurocode7 #GeotechnicalDesign #SoilMechanics #GeoWorks

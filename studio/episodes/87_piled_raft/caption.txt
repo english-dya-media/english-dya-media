@@ -1,0 +1,15 @@
+A tower stands on a thick slab, and under the slab there are piles. So who carries it?
+
+For a long time, the answer was simple: the piles. But the slab lies on the ground and presses on it, whether you count it or not. So why not let it work?
+
+The example in the video:
+• The slab alone could carry the tower, but it would sink by 20 cm
+• Piles alone would hold it, but you'd need a hundred
+• Together, 40 long piles are enough
+• The slab takes 40 %, the piles 60 %, and the tower sinks only 6 cm
+
+The piles act like brakes for the settlement. Frankfurt did this first with its towers, in the 1980s.
+
+The best foundation isn't one or the other. It's two that share.
+
+#PiledRaft #Foundations #HighRise #GeotechnicalEngineering

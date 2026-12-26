@@ -1,0 +1,26 @@
+Will this wall slide? You can check it with four numbers.
+
+Reading the figure, for every meter of a wall that is 5 m high:
+
+• the soil pushes with 75 kN
+• the weight on the base is 236 kN
+• the friction below it holds 110 kN
+• 110 / 75 = 1.5, and that is usually just enough
+
+Look where the weight comes from. Two thirds of it is not concrete. It is the soil that stands on the heel. The wall uses the soil against the soil.
+
+What changes the number?
+
+• a heel that is 50 cm longer: 1.8
+• a key below the base: about 2
+• a blocked drain, with water up to the top: 0.5
+
+The last line is the reason why old walls fail. The water pushes more than the soil did, and at the same time it lifts the wall and takes away the friction. The wall is the same as on the day it was built. Only the drain is full of roots.
+
+And the soil in front of the wall? It could help, too. But one day somebody digs a trench for a pipe there. Better not count on it.
+
+So a drain is cheaper than concrete, but only if somebody cleans it.
+
+Do you check the drains of your walls, or only the cracks?
+
+#RetainingWalls #EarthPressure #GeotechnicalEngineering #GeoWorks

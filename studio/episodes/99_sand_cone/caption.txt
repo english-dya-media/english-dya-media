@@ -1,0 +1,15 @@
+How do you measure the volume of a rough little hole in the ground?
+
+You let sand run into it. In the sand cone test, the sand always packs the same way, so the weight that leaves the jar tells you the volume of the hole.
+
+The example in the video:
+
+• soil from the hole: 3.8 kg wet, 3.4 kg after the oven
+• sand used: 2.85 kg at 1.5 kg per liter, so the hole holds 1.9 liters
+• dry density in the field: 3.4 / 1.9 = 1.79 kg per liter
+• best value in the lab: 1.88 kg per liter
+• compaction: 95 %, and the layer passes
+
+One hole, one jar, one scale. It takes longer than a nuclear gauge, but everybody on site can follow each step.
+
+#Compaction #Earthworks #CivilEngineering #GeoWorks

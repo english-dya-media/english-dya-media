@@ -1,0 +1,14 @@
+How strong is a piece of rock that fits in your hand?
+
+A big lab machine needs a perfect cylinder, cut and polished. This little press takes the rock just as it is. Two steel points squeeze it from both sides until it cracks in half.
+
+The example in the video:
+• It broke at 10 kN, with the points 50 mm apart
+• 10,000 / 50² = 4 MPa
+• Times about 22: close to 90 MPa, three times as strong as ordinary concrete
+
+But 22 is only an average. For soft rock, it can be half as much. So break at least ten pieces, and leave out the best and the worst.
+
+A suitcase, a few stones, and you have a good first answer right there on the mountain.
+
+#PointLoadTest #RockMechanics #FieldWork #GeotechnicalEngineering

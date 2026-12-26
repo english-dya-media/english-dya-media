@@ -1,0 +1,16 @@
+How stiff is soil? The honest answer is another question: how much do you want to move it?
+
+At very small strains only the contacts between the grains give a little, and soil is as stiff as it will ever be. Move it more, and grains begin to slip.
+
+Rough numbers for a sand:
+
+• at 0.1 % of strain, half of the stiffness is gone
+• at 1 %, only about a tenth is left
+
+Under most buildings the ground moves very little, so it answers with the stiff part of this curve. Ordinary lab tests start too late and miss it. Then the calculation says two centimeters, and the building settles only one.
+
+To see the stiff part, measure the speed of a small shear wave.
+
+There is not just one stiffness. There is one for every movement.
+
+#SoilMechanics #GeotechnicalEngineering #FoundationEngineering #GeoWorks

@@ -1,0 +1,15 @@
+Which way does water like to go in the ground: down, or sideways?
+
+Most soils were laid down in layers, so the answer is almost always sideways. Water on its way down has to cross every clay film. Water that goes sideways simply stays in the sand.
+
+The example in the video:
+
+• 95 % sand and 5 % thin clay films
+• sideways: almost as fast as in pure sand
+• downward: about 500 times slower
+
+That is why a wet spot can show up far away from the leak, why vertical drains work so well, and why one permeability value from one vertical sample can mislead you.
+
+In which direction do you test?
+
+#Groundwater #Hydrogeology #SoilMechanics #GeoWorks

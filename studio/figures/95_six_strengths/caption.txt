@@ -1,0 +1,19 @@
+What can stand on a piece of material as small as 10 by 10 centimeters?
+
+It could be a child, or a jumbo jet. It depends on what the piece is made of.
+
+Reading the figure:
+• Soft clay breaks at about 40 kPa. A child of 40 kg is enough.
+• Stiff clay: 200 kPa, about the weight of a motorbike.
+• Weak rock: 10 MPa, a small truck of 10 tonnes.
+• Concrete: 30 MPa, a full truck of 30 tonnes.
+• Granite: 150 MPa, a blue whale.
+• Steel: 400 MPa, a jumbo jet, fully loaded.
+
+From soft clay to steel, that's a factor of ten thousand. It explains why a building itself rarely breaks, while the ground below it sometimes does. The column stands on a wide footing for exactly this reason: the concrete could take a hundred times more than the soil.
+
+One warning. These numbers are for pressing. If you pull instead, clay, rock and concrete hold only about a tenth. Steel is the only one in the list that doesn't care.
+
+The values are typical ones. Every rock and every clay has its own number, and that's why we test.
+
+#Materials #CivilEngineering #SoilMechanics #GeotechnicalEngineering

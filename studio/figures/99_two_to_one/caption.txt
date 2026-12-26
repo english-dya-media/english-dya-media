@@ -1,0 +1,16 @@
+How much of a load is still there 2 meters below a footing? You can work it out in your head.
+
+The rule is almost a hundred years old and still used every day. The load spreads out on its way down: for every 2 m of depth, it gets 1 m wider on each side.
+
+Reading the figure:
+• A footing of 2 × 2 m carries 800 kN. Right below it, that makes 200 kPa.
+• At 2 m, the load has spread over 4 × 4 m. Four times the area, a quarter of the pressure: 50 kPa.
+• At 4 m, 22 kPa are left. At 6 m, 13 kPa.
+
+Now the surprise at the bottom of the figure. Take a building of 10 × 10 m with the same pressure. At 6 m, it still presses with 78 kPa, six times as much as the small footing.
+
+So a layer of soft clay 6 m down hardly matters for a garden house. For an apartment block, it can be the whole story. That's why wide buildings need deep boreholes.
+
+The rule is rough. In the middle, the real pressure is a bit higher, toward the edges it's lower. But for a first check, it's hard to beat.
+
+#Foundations #SoilMechanics #Settlement #GeotechnicalEngineering

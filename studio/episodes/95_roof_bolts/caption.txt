@@ -1,0 +1,15 @@
+How many bolts does it take to hold up a tunnel roof?
+
+The roof isn't one piece. Here, the lowest meter has come loose. So you drill through it, up into the solid rock, push in a steel bar, glue it and tighten the plate below.
+
+The example in the video:
+• One square meter of the loose part weighs 2.6 tons
+• A bar as thick as your thumb can carry 16 tons
+• With one bolt every 1.5 m, each one holds about 6 tons
+• That's almost three times as strong as it has to be. You need that, because bolts rust, and rock isn't the same everywhere
+
+And if the bolt is too short? Then it hangs in the loose part, and they come down together.
+
+So count the bolts. But first, find out how deep the loose part goes.
+
+#RockBolts #Tunneling #RockMechanics #GeotechnicalEngineering

@@ -1,0 +1,16 @@
+An open steel pile is just a pipe. What happens inside when you drive it?
+
+At first the soil rises in the pipe, like a thick shake in a straw. The higher it gets, the more it rubs against the steel. At some point it gets stuck and rides down with the pile. That is a plug.
+
+What it changes:
+
+• the open pile now acts like a closed one
+• it becomes harder to drive, but it carries much more
+• a narrow pipe plugs early, a wide one may never plug
+• under fast hammer blows the soil often slips, so a pile can plug under static load and not during driving
+
+How do you see it on site? Measure how high the soil stands inside. If it is lower than the ground outside, a plug is forming.
+
+Do you count on the plug in your design?
+
+#PileFoundations #OffshoreEngineering #FoundationEngineering #GeoWorks

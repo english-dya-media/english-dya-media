@@ -1,0 +1,18 @@
+The tunnel roof has come down by 14 millimeters. Is that a problem?
+
+It depends on where the movement comes from. If the rock sinks as one piece, maybe not. If a crack opens three meters above your head, yes.
+
+An extensometer can tell the difference.
+
+Reading the figure:
+• Four rods stand in one borehole. Each one is fixed at its own depth: 2, 4, 8 and 16 m. All of them end at the tunnel wall, where you can read them.
+• The chart shows how much each depth has moved toward the tunnel.
+• Between 16 m and 4 m, very little happens. Between 2 and 4 m, the curve jumps by 8 mm. This is where the rock is coming apart.
+
+What follows from it? The bolts have to reach past the opening. Bolts of 3 m would hang in loose rock. In this case, they should be clearly longer than 4 m.
+
+One thing to watch out for: the deepest rod is your zero. If it stands in rock that moves too, every number is wrong, and you won't notice it.
+
+The same tool works above caverns, in dam foundations and in unstable slopes.
+
+#Tunneling #Monitoring #RockMechanics #GeotechnicalEngineering

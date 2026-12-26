@@ -1,0 +1,18 @@
+What brings a bridge down in a flood? Often, it isn't the force of the water.
+
+It's the sand that is no longer there. The flood digs it away around the foundation, and this is called scour.
+
+Reading the figure, it comes in three parts:
+• 1, the whole river lowers its bed over many years, because less sand arrives from upstream. Here, 1 m.
+• 2, the bridge makes the river narrower. The water speeds up and digs across the full width, 1.5 m.
+• 3, at the pier, the water dives down, rolls backward and carves a hole. A first guess for its depth is twice the width of the pier. Here, 4 m.
+
+Together, that makes 6.5 m. Of 9 m of foundation, only 2.5 m are still in the sand.
+
+The nasty part comes later. When the flood goes down, loose sand fills the hole again. A week later, a diver sees a flat river bed and everything looks fine. But this sand carries almost nothing.
+
+So it helps to measure during the flood, not after it. Or to build the foundation so deep that even the worst hole doesn't matter.
+
+Have you ever looked at a bridge and wondered what is left below it?
+
+#Bridges #Scour #CivilEngineering #GeotechnicalEngineering

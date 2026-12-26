@@ -1,0 +1,19 @@
+SPT or CPT? This ground has a surprise at 7.3 meters, and only one of the two tests saw it.
+
+Reading the figure:
+
+• The SPT counts the blows of a hammer and gives you one number every 1.5 m. 21, 28, 33: a good sand, getting better with depth.
+• The CPT pushes a cone and writes down a value every 2 cm. At 7.3 m its curve falls to almost zero, for 50 cm. That is a layer of soft clay.
+
+A slope can slide on such a layer. A pile tip that ends in it has a problem.
+
+Does that make the CPT the better test? It depends on what you need.
+
+• SPT: brings up a piece of the soil, works in gravel and weak rock, and every driller has it. But it depends on the crew and the hammer.
+• CPT: misses almost nothing, repeats well, and can also measure the water pressure. But there is no sample, and gravel or stones stop it.
+
+So the usual answer is both. Many cones and a few boreholes: the cones show you where the layers are, and the boreholes show you what they are. Place one borehole right next to a cone, so you can translate one language into the other.
+
+Which one do you order first?
+
+#SiteInvestigation #CPT #GeotechnicalEngineering #GeoWorks

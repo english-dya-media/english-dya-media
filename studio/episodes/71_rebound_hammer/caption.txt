@@ -1,0 +1,14 @@
+Can a hammer tell you how strong a rock is, in one second?
+
+A special one can. Inside, a spring shoots a small steel weight against the rock, and then the weight bounces back. Soft rock swallows the blow. Hard rock throws it back. How far it bounces is the answer.
+
+The example in the video:
+• The scale says 40
+• For this rock, that means about 85 MPa
+• Almost three times as strong as ordinary concrete
+
+One hit says little, though. A hidden crack or some moss spoils the number. So you clean the spot, hit it 20 times and average the ten best.
+
+Ernst Schmidt built this hammer for concrete in 1948. Today, geologists carry it in their backpacks.
+
+#RockMechanics #FieldWork #EngineeringGeology #GeotechnicalEngineering

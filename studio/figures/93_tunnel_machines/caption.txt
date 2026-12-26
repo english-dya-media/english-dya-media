@@ -1,0 +1,14 @@
+A tunnel machine costs tens of millions. How do you pick the right one?
+
+You ask the ground. The face of the tunnel, the part right in front of the cutting wheel, wants to fall in. The machine has to hold it, and every kind of ground needs a different trick.
+
+Reading the figure:
+• 1, gripper: for hard rock. It braces itself against the walls and pushes. The hole stands on its own.
+• 2, earth pressure: for clay and silt. The dug-out soil stays in a chamber and presses against the face. A screw lets it out, bit by bit.
+• 3, slurry: for sand and gravel under water. A thick liquid holds the face and carries the soil out through pipes. On top, you need a plant that separates the two again.
+
+The chart at the bottom shows where each one feels at home. There are overlaps, and real tunnels rarely stay in one kind of ground. That's why some machines can switch between two modes on the way.
+
+The wrong choice is hard to fix. A machine 10 m wide can't simply back out and try again.
+
+#Tunneling #TBM #Underground #GeotechnicalEngineering

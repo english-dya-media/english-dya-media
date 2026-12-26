@@ -1,0 +1,15 @@
+Two crews test the same sand. One counts 30 blows, the other 17. Who is right?
+
+Both of them. The hammers are just not the same. An old one on a rope loses more than half of its energy on the way. An automatic one loses only a little.
+
+The example in the video:
+• The test: 64 kg fall 76 cm, and you count the blows for 30 cm
+• Old hammer: 45 % of the energy arrives, 30 blows
+• Automatic hammer: 80 % arrives, 17 blows
+• Convert both to the standard of 60 %: 30 × 45 / 60 = 23 and 17 × 80 / 60 = 23
+
+Same sand, same answer. It's called N60.
+
+If a report only gives you N, ask which hammer it was.
+
+#SPT #SiteInvestigation #SoilMechanics #GeotechnicalEngineering

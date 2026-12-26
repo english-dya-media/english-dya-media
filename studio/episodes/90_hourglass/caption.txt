@@ -1,0 +1,12 @@
+Pour water out of a tank, and it slows down as the level drops. The sand in an hourglass runs just as fast at the end as at the start. Why?
+
+Water feels the full height above it. Sand leans on the walls. Just above the hole, the grains hold each other up like little bridges. The bridges break and form again, all the time. So the hole never feels how much sand is above it.
+
+The example in the video:
+• Only the size of the hole matters
+• Twice as wide: the sand runs almost six times faster
+• Less than about five grains wide: one bridge holds, and nothing moves
+
+The same thing happens in silos, and in ore passes deep inside a mine. There, a bridge that won't break is a real danger.
+
+#GranularMaterials #Physics #SoilMechanics #GeotechnicalEngineering

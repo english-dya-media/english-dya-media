@@ -1,0 +1,19 @@
+Your software offers you a list of soil models. Which one is right?
+
+None of them is the soil. Each one is a sketch that shows some things and leaves out others.
+
+Reading the figure, the grey line is how a real soil answers when you push it:
+
+• Linear elastic: a spring. Fine for concrete, or for soil that hardly moves. It never breaks, and that is dangerous.
+• Mohr-Coulomb: a spring that breaks. Good for the question "does it hold?", poor for "how far does it move?"
+• Hardening Soil: gets softer with every step, and knows that soil is much stiffer when you unload it. Made for deep pits and tunnels.
+• Cam Clay: a clay with a memory. It knows the old pressure and when the clay gives way.
+• Hoek-Brown: rock full of cracks, where the strength doesn't grow in a straight line with the load.
+
+With Mohr-Coulomb, the bottom of a deep pit often comes up far too much in the model, and the wall and the ground behind it rise with it. That is not a mistake in your input. It is the limit of the sketch.
+
+Take the simplest model that can show what you are looking for. Ten numbers you had to guess are worse than two you have measured.
+
+Which model do you open first?
+
+#NumericalModelling #FiniteElementMethod #SoilMechanics #GeoWorks

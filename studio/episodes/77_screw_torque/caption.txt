@@ -1,0 +1,15 @@
+How do you know what a pile can carry without ever loading it?
+
+If it's a screw pile, you ask the machine that screws it in. In soft ground, it turns easily. In firm ground, the soil fights back, and the machine reads this resistance as torque. The same soil will later carry the load. So the two go together.
+
+The example in the video:
+• Torque at the end: 6 kNm
+• Factor for a slim shaft: about 33 per meter
+• Capacity: 6 × 33, about 200 kN
+• Divided by 2 for safety: 10 tonnes
+
+Too little torque? Screw it deeper until the number is right.
+
+Every pile tests itself on the way down.
+
+#ScrewPiles #Foundations #Construction #GeotechnicalEngineering

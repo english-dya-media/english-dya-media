@@ -1,0 +1,12 @@
+Push a pile sideways at the top. Does it turn, or does it bend?
+
+The answer decides what you have to check, and it depends mostly on the length compared with the stiffness of the pile and the soil.
+
+• Short pile: it stays straight and turns around a point in the ground. The soil gives up first, and the whole post leans over.
+• Long pile: the lower part is held so well that it can't turn. Only the upper few meters move, and a plastic hinge forms in the pile.
+
+So the cure is different, too. A short post has to go deeper. A long pile has to be thicker, and more depth won't help it at all.
+
+Which of the two do you meet more often in your projects?
+
+#PileFoundations #FoundationEngineering #GeotechnicalEngineering #GeoWorks

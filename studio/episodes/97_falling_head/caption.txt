@@ -1,0 +1,15 @@
+How do you measure water that moves so slowly that you can't see it?
+
+Clay lets so little through that a bucket would never fill up. So you don't catch the water. You watch it disappear.
+
+The example in the video:
+• A thin glass tube stands on the clay sample, filled 1 m high
+• After four hours, the level has gone down from 100 to 80 cm
+• That's only 10 milliliters, two teaspoons. The tube is so thin that even a few drops show
+• The formula gives 10⁻⁸ m/s, about 30 cm a year
+
+It gets slower and slower, because there's less water pushing from above. That's where the name comes from: falling head test.
+
+Half a day for two teaspoons. That's how tight clay is.
+
+#Permeability #LabTesting #SoilMechanics #GeotechnicalEngineering

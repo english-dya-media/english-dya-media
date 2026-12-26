@@ -1,0 +1,17 @@
+When should an alarm go off? Too early, and people stop listening. Too late, and it's no use at all.
+
+Reading the figure (a made-up example, ten years on one slope):
+• Every dot is a storm. Red means the slope slid. That happened five times.
+• Low limit, 30 mm of rain: all five slides are caught, but there are 35 false alarms. After a year, nobody listens.
+• Middle limit, 60 mm: four of five are caught, with six false alarms.
+• High limit, 100 mm: almost no false alarms, but three slides come without a warning.
+
+Notice that no line separates red and grey. There is always some overlap. So every limit lets something slip, and you can only choose which mistake you prefer.
+
+That depends on what the alarm does. Closing a road for a night doesn't cost much, so a low limit is fine. Evacuating a town is another matter. People can get hurt on the way, and next time they may stay at home.
+
+Better measurements can push the dots apart. Where to put the line remains a decision for people, and it should be made before the storm.
+
+Who sets the limits where you work?
+
+#EarlyWarning #Landslides #RiskManagement #GeotechnicalEngineering

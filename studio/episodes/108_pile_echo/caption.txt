@@ -1,0 +1,15 @@
+This pile is 12 meters long. How do you know, if nobody can see it?
+
+Hit it with a small hammer and listen. The blow travels down the concrete at about 4 km per second, turns around at the toe, and comes back to a sensor on the head.
+
+The calculation in the video:
+
+• echo after 6 milliseconds
+• 0.006 s x 4000 m/s = 24 m, down and back
+• so the pile is 12 m long, just as on the drawing
+
+If an echo already arrives after 3 milliseconds, something is wrong at about 6 meters: a crack, or a spot where soil got into the concrete.
+
+The low strain integrity test takes a minute per pile, so you can check every single one. It does not tell you the capacity, but it finds the pile you want to know about before the house stands on it.
+
+#PileFoundations #ConstructionQuality #FoundationEngineering #GeoWorks

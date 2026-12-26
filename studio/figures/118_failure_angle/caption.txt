@@ -1,0 +1,23 @@
+The shear force is largest at 45 degrees. So why does sand never break there?
+
+Because shear is only half of the story. On a plane of 45 degrees the grains are also pressed together hard, and that gives them friction. Tilt the plane a little steeper: the shear force hardly changes, but the pressure drops quickly. That is where it gives way.
+
+Reading the figure, the plane stands at 45 degrees plus half the friction angle:
+
+• 20 degrees of friction: 55 degrees
+• 30 degrees of friction: 60 degrees
+• 40 degrees of friction: 65 degrees
+
+The same rule explains the wedge behind a wall:
+
+• The soil pushes the wall: a steep, short wedge at 45 + 15 = 60 degrees.
+• The wall pushes the soil: a flat wedge at 45 - 15 = 30 degrees, three times as long.
+
+Two things you can take from this to the site:
+
+• Keep the first 0.6 heights behind a yielding wall free of foundations and heavy loads. That is the wedge.
+• If you see the crack in a triaxial sample, measure its angle. You can read the friction from it before the report is written.
+
+In a soft, saturated clay that is tested quickly, the friction plays no part, and the crack does come close to 45 degrees.
+
+#SoilMechanics #ShearStrength #RetainingWalls #GeoWorks

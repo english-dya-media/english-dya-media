@@ -1,0 +1,18 @@
+"We'll just inject some grout." Which of the four methods do you mean?
+
+They share a pump and a pipe, and not much more. One leaves every grain where it is. Another one destroys the soil completely and builds something new.
+
+Reading the figure:
+
+• Fill the pores: thin grout at low pressure replaces the water between the grains. It needs open pores, so gravel and sand.
+• Crack the soil: more pressure splits clay and silt into sheets of grout. Repeated in small steps, it can lift a building by millimeters.
+• Push it aside: mortar as stiff as clay grows into bulbs and squeezes loose sand or silt around it.
+• Cut and mix: a jet of 30 to 60 MPa cuts the soil and mixes it with cement. A column stays in the ground.
+
+The chart at the bottom is where most mistakes begin. A cement grout does not enter a silt, no matter how long you pump. The grains of the cement are simply too big for the pores.
+
+So before you choose the pressure, look at the grain size curve.
+
+Which of the four have you used, and in which soil?
+
+#Grouting #GroundImprovement #GeotechnicalEngineering #GeoWorks

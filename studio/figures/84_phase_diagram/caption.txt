@@ -1,0 +1,21 @@
+What is inside one cubic meter of soil?
+
+Grains, water and air. Sort them into three layers, and most of the numbers in a soil report suddenly make sense.
+
+Reading the figure:
+• The block weighs 1.90 tons. After drying in the oven, 1.60 tons are left. So there were 0.30 tons of water in it.
+• The grains alone fill 0.60 m³. The other 0.40 m³ are pores, partly filled with water, partly with air.
+
+From this, you get four numbers:
+• Water content, 19 %: water by mass, compared with the dry grains.
+• Void ratio, 0.66: pores compared with grains. This is the part that shrinks when a building settles.
+• Porosity, 40 %: pores in the whole block.
+• Saturation, 76 %: how full the pores are.
+
+The one that confuses most students is the water content. It can be higher than 100 %, because it is compared with the dry grains and not with the whole block. In peat, 500 % is nothing special.
+
+All you need is a scale, an oven and a known volume. Two weights, one volume, and a whole page of numbers.
+
+Which of the four did you mix up most often?
+
+#SoilMechanics #CivilEngineering #Geotechnics #EngineeringEducation

@@ -1,0 +1,17 @@
+Can soil hang on a pile and pull it down?
+
+Yes, and it happens more often than you would think. Put fresh fill on soft clay, and the clay starts to sink. The pile doesn't. So the soil hangs on it, like a wet coat.
+
+Reading the figure:
+• The building puts 900 kN on the pile.
+• Above the neutral plane, the soil sinks more than the pile and adds another 400 kN.
+• At the plane, both sink by the same amount. Here the force in the pile is the highest: 1300 kN.
+• Below it, the pile sinks more than the soil. Now the soil holds it, with 500 kN on the sides and 800 kN at the tip.
+
+There's no mystery about where the plane is. It lies where the two curves on the right cross, and everything above it is pulling the wrong way.
+
+What can you do about it? Let the fill settle before you drive the piles, coat the upper part with bitumen, or simply make the pile strong enough for the extra force.
+
+The trap: a load test on a new pile doesn't show it. On that day, all of the soil is still helping.
+
+#Piles #Foundations #SoilMechanics #GeotechnicalEngineering

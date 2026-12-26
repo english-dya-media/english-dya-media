@@ -1,0 +1,19 @@
+How much support does a tunnel need? The rock itself gives you the order, in points from 0 to 100.
+
+The points are called RMR, and they come from things you can see and test: the strength of the rock, the number of cracks, how rough they are, and the water in them.
+
+Reading the figure, from top to bottom:
+
+• 81 to 100, very good: a bolt here and there. An open roof of 15 m can hold itself for twenty years.
+• 61 to 80, good: bolts every 2.5 m and 5 cm of sprayed concrete in the roof.
+• 41 to 60, fair: a closer pattern, wire mesh and 5 to 10 cm of concrete.
+• 21 to 40, poor: bolts every 1 to 1.5 m, 10 to 15 cm of concrete and some steel. Now 2.5 m hold for only ten hours.
+• below 20, very poor: a steel arch every 75 cm and a closed floor. One meter of open roof lasts about half an hour.
+
+That last line decides how a crew works. With half an hour you don't drill and blast three meters at once.
+
+The table is made for a tunnel about 10 m wide, and it is a first guess. Then you measure how much the tunnel closes, and order again.
+
+RMR, Q or GSI: what do you use on your site?
+
+#Tunnelling #RockMechanics #EngineeringGeology #GeoWorks

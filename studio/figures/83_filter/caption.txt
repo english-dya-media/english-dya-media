@@ -1,0 +1,18 @@
+Why do you put sand between silt and gravel?
+
+Without it, the water carries the silt away through the big gaps in the gravel, grain by grain. A small hole grows into a pipe, and a dam can be lost that way.
+
+Reading the figure:
+• On the left, silt lies right next to gravel. The grains simply walk out.
+• On the right, a layer of filter sand stands in between. Its gaps are too small for the silt, but the water still gets through.
+• The chart shows how to choose this sand. You need two numbers from the silt: 15 % of it is finer than 0.02 mm, and 85 % is finer than 0.2 mm.
+
+Then there are two rules, and both go back to Karl Terzaghi, about a hundred years ago:
+1. Hold the soil: the 15 % size of the filter has to be less than 4 × 0.2 = 0.8 mm.
+2. Let the water go: the same size has to be more than 5 × 0.02 = 0.1 mm.
+
+Anything between 0.1 and 0.8 mm does both jobs. The sand in the figure, with 0.28 mm, is a good choice.
+
+It may be the cheapest layer in the whole dam, and one of the most important ones.
+
+#Dams #Seepage #SoilMechanics #GeotechnicalEngineering

@@ -1,0 +1,13 @@
+Soil pushes harder the deeper you go. So why do the upper struts in a pit often carry far more than they should?
+
+Because they are there first. They hold the wall at the top before the rest of the pit is dug. The wall can't move there, the soil can't relax, and the load collects where it is stiff.
+
+The sequence in the video:
+
+• the textbook triangle: the lowest strut gets the most
+• real measurements: the upper struts carry several times the theory
+• the answer in design: one high, even pressure from top to bottom, the apparent earth pressure of Terzaghi and Peck
+
+This picture is not what the soil really does. It is the safe side of everything that was measured. And it has a reason: if one strut fails, its load jumps to the next one.
+
+#DeepExcavation #RetainingWalls #GeotechnicalEngineering #GeoWorks

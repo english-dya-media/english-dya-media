@@ -1,0 +1,21 @@
+Same rock, same crack, same angle. Why does one slope hold at 60 degrees and the other one slide at 40?
+
+Look at the surface of the joint. To slide, a rough joint has to climb over its own teeth, and that costs extra force.
+
+Reading the figure (Barton's joint roughness, rock strength 50 MPa):
+
+• smooth: 34 degrees
+• wavy: 50 degrees
+• rough and jagged: 66 degrees
+
+These numbers are for a joint close to the surface, with about 20 m of rock on it. Now look at the bars on the right. Ten times deeper, the same three joints reach only 32, 40 and 48 degrees. The load is high enough to crush the teeth instead of climbing over them.
+
+Three practical points:
+
+• roughness helps most where the pressure is low, so in shallow slopes and small blocks
+• a joint that has already moved has lost a good part of it
+• clay or crushed rock in the joint can switch it off completely
+
+So take a photo of the surface, run a comb profile over it, and write down what fills the joint. It is ten minutes of work, and it can double your number or halve it.
+
+#RockMechanics #SlopeStability #EngineeringGeology #GeoWorks

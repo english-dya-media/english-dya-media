@@ -1,0 +1,13 @@
+Will this pile carry what the drawing says? There's only one honest way to find out: push it.
+
+Concrete blocks give you something to push against. A jack presses the pile down, step by step, and a sensor reads how much it sinks.
+
+The example in the video:
+• 1000 kN: only 4 mm, and most of it comes back when the load is gone. The skin along the pile holds it
+• Then the skin gives out, the tip has to work, and the curve bends down
+• 3000 kN: the pile has gone down by a tenth of its diameter. We call that failure
+• The building needs 1500 kN, so there's twice as much in reserve
+
+One pile and two days of testing, and maybe a hundred others can be shorter.
+
+#PileLoadTest #Foundations #Piles #GeotechnicalEngineering

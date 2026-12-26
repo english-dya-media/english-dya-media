@@ -1,0 +1,21 @@
+You build a new house. Why does the old one next door crack?
+
+Because the ground doesn't know where the property line is. The load of the new building spreads out with depth, and part of it ends up below the neighbor.
+
+Reading the figure:
+
+• The old house has settled long ago. Now one side gets new load, and the other doesn't.
+• 25 mm on the near side, 5 mm on the far side, over 12 meters: a tilt of about 1 in 600.
+• Walls usually start to crack at around 1 in 500, so this one is close.
+
+What you can do:
+
+• Never dig below the old footing in one go. Work in short pieces, and fill each one with concrete before you open the next.
+• Move the load: piles carry it down past the soft clay, and a deeper cellar takes out soil that pays for part of the weight.
+• Look first. Photos of all old cracks before anybody starts, and level points on the wall that are read every week.
+
+The last point costs the least and saves the most. Without photos, every crack in the street is yours.
+
+What was your most difficult neighbor?
+
+#FoundationEngineering #Settlement #UrbanConstruction #GeoWorks

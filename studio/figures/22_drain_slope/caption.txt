@@ -1,0 +1,23 @@
+What is the cheapest way to hold a slope? Usually not a wall. It is a pipe that lets the water out.
+
+Reading the figure, for a long slope of 20 degrees with a friction angle of 32 degrees and no cohesion:
+
+• full of water: 0.86, it slides
+• three quarters full: 1.07
+• half full: 1.29
+• a quarter full: 1.50
+• dry: 1.72
+
+No steel and no concrete in this list. The soil is the same, the angle is the same. Only the water changes, and the safety doubles.
+
+Three steps, in this order:
+
+• Keep it out: ditches at the top, and cracks filled so that rain can't get in.
+• Let it out: drilled drains, trenches or wells, deep enough to lower the water where the slope slides. Drains that end above the slip surface don't help much.
+• Keep it open: roots, clay and lime close a drain within a few years. It needs rinsing, and a piezometer to show that it still works.
+
+The third step is the one that gets forgotten. A blocked drain looks exactly like a working one, until the next wet winter.
+
+Who checks the drains on your slopes, and how often?
+
+#SlopeStability #Landslides #Drainage #GeoWorks

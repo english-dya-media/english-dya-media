@@ -1,0 +1,16 @@
+You cut a road through a hill. Same rock on both sides, same angle. One side stands for a hundred years, the other one slides. How come?
+
+Look at the cracks. They lean the same way everywhere, but for the two walls, that means opposite things.
+
+Reading the figure, a slab slides only if three things are true:
+• 1, direction: the cracks lean toward the road. On the left, they lean into the hill, and there is nothing to fear.
+• 2, flatter than the cut: 40° is less than 60°, so the cracks come out of the face. There is nothing in front of the slab.
+• 3, steeper than friction can hold: 40° is more than 30°.
+
+The number behind it is simple: tan 30° / tan 40° = 0.69. Less than 1, so it slides. And that's without water. With water in the crack, it gets worse.
+
+What can you do on the bad side? Cut it flatter, along the cracks. Or bolt it, and drain it.
+
+Measuring the direction takes ten minutes with a compass. It's probably the cheapest safety measure on the whole job.
+
+#RockMechanics #SlopeStability #RoadEngineering #EngineeringGeology

@@ -1,0 +1,23 @@
+Drained or undrained? The answer is not a property of the soil. It is a race between your construction and the water.
+
+Reading the figure, for a layer of 6 meters that can drain at the top and at the bottom:
+
+• sand: about a minute
+• silt: about a week
+• clay: two to three years
+
+Building a house takes about a year. So for sand you always win the race against the water, and the soil is drained. In clay you load it faster than the water can leave, and it is undrained.
+
+What follows for the calculation:
+
+• drained: the grains carry the load, more pressure means more friction, and you use the effective stress and the friction angle
+• undrained: the new load sits in the water, the strength stays the same, and you use cu
+
+And the part that is most often forgotten, the dangerous day:
+
+• You add load on clay, like an embankment: the first day is the worst. Later it gets stronger.
+• You take load away, like a cut: the first day looks fine. Then the clay sucks in water for years, and it gets weaker.
+
+That's why a steep cut in clay can stand for ten years and then slide on a dry day.
+
+#SoilMechanics #ShearStrength #GeotechnicalEngineering #GeoWorks
