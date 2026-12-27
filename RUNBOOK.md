@@ -81,7 +81,7 @@ from inside the episode's own folder.
    still to go: videos (media `.mp4`) whose post id is in `episodes.json`. Two other kinds of post share the Page; they
    are never counted here and never block a day: the daily concept figure (media `.png`, see "Daily figure") and the
    **3D clips** (media `.mp4`, post ids in `studio/site3d/cutaways.json` and `clips3d.json`, one a day at 11:00 from
-   26 Dec 2026 to 3 May 2027). A video that is in neither file: read its text, and if it is a Short that was not recorded, record it
+   26 Dec 2026 to 3 May 2027). Posts whose `instagramData.type` is `STORY` are quiz stories: never counted either. A video that is in neither file: read its text, and if it is a Short that was not recorded, record it
    first. **3 or more Shorts: stop** (final reply "No action needed."). Otherwise make one episode; make a second one
    in the same run only if fewer than 2 Shorts were waiting and there is time to do both well.
 3. **Topic**: the first row of `BACKLOG.md` whose number is not in `episodes.json`. If fewer than 7 topics are left,
@@ -207,6 +207,10 @@ better than a wrong figure.
 - 26 Dec 2026, he connected the Instagram page `geo_workss` to the same Metricool brand: "post there in the same time". Every post
   goes to both pages now, in one Metricool post, with the same text: videos as Reels with Instagram's AI label (computer voice),
   figures as normal posts without it. Everything that was already scheduled got Instagram added the same day.
+- 27 Dec 2026, he asked "what about stories for Instagram?". Three samples were sent to him: a quiz of about 15 seconds on the 3D clip
+  of that day (question, three answers, timer, right answer with the moving part of the clip), made by `studio/clips3d/story.py` from
+  `quiz.py`. **No story is scheduled before he says yes.** Stories can go out by themselves only without stickers (no poll, link or
+  mention), only to Instagram, without text: `"instagramData": {"autoPublish": true, "type": "STORY", "isAiGenerated": true}`.
 - Post ids: Metricool gives a post a new id whenever it is edited (here or in its app), only the `uuid` stays. If an id in
   `episodes.json`, `figures.json`, `clips3d.json` or `site3d/cutaways.json` can't be found, look at the date and time: `.png` = the
   figure, `.mp4` at 11:00 on a day up to 3 May 2027 = the 3D clip, the other `.mp4` = the Short.

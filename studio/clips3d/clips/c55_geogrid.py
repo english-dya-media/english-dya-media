@@ -4,7 +4,7 @@ if SIDE == '3d': import kit3; from kit3 import *
 else: from ov import *
 FILE = '55_geogrid_road'; SEED = 55; FLOOR = -1.; TITLE_FRONT = True
 YL, YH, W, ZB, HG = -9.4, 9.4, 12.4, -7.4, 1.05; Y1 = 1.18
-SAY = {'geogrid': 'geo-grid'}
+SAY = {'geogrid': '[geogrid](/ʤˈiOɡɹˌɪd/)'}
 LABELS = dict(soft=('Soft ground', ''), rut=('Deep ruts', 'red'), away=('Stones run away', 'red'), grid=('Geogrid', 'or'), lock=('Stones lock in', 'gr'), wide=('Load spreads', 'gr'), pull=('Pulls tight', 'or'), less=('Less gravel', 'gr'), small=('Too small: falls through', 'red'), fit=('Right size: locks', 'gr'))
 
 
