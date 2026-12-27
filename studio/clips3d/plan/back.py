@@ -4,7 +4,8 @@ sys.path.insert(0, '/home/claude/q2'); import plan
 R = '/home/claude/english-dya-media/'; PJ = '/home/claude/q2/posts.json'; P = json.load(open(PJ)) if os.path.exists(PJ) else {}
 def rows(x):
     if isinstance(x, dict):
-        if 'publicationDate' in x and 'providers' in x: yield x
+        if 'publicationDate' in x and 'providers' in x:
+            if (x.get('instagramData') or {}).get('type') != 'STORY': yield x   # stories: st.py
         else:
             for v in x.values(): yield from rows(v)
     elif isinstance(x, list):

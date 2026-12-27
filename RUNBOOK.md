@@ -59,6 +59,7 @@ This branch has nothing to do with the other Instagram page, `@english_dya`, who
 | `studio/episodes/NN_slug/` | `episode.js` (drawing), `narration.json` (lines + timeline), `caption.txt` |
 | `episodes.json` | what has been made, its Metricool post id and date |
 | `clips3d.json`, `studio/clips3d/` | the 3D clips from number 41 on: post ids and dates; code, voices and plan of how they were made (`plan/PLAN.md`) |
+| `stories.json` | the quiz stories on Instagram (two a day, 28 Dec 2026 to 3 May 2027): date, Short or clip, post id |
 | `BACKLOG.md` | the ordered list of topics still to make |
 
 Read `episodes/02_consolidation/` before writing a new episode (it is the cleanest example); `01_effective_stress/`
@@ -207,10 +208,13 @@ better than a wrong figure.
 - 26 Dec 2026, he connected the Instagram page `geo_workss` to the same Metricool brand: "post there in the same time". Every post
   goes to both pages now, in one Metricool post, with the same text: videos as Reels with Instagram's AI label (computer voice),
   figures as normal posts without it. Everything that was already scheduled got Instagram added the same day.
-- 27 Dec 2026, he asked "what about stories for Instagram?". Three samples were sent to him: a quiz of about 15 seconds on the 3D clip
-  of that day (question, three answers, timer, right answer with the moving part of the clip), made by `studio/clips3d/story.py` from
-  `quiz.py`. **No story is scheduled before he says yes.** Stories can go out by themselves only without stickers (no poll, link or
-  mention), only to Instagram, without text: `"instagramData": {"autoPublish": true, "type": "STORY", "isAiGenerated": true}`.
+- 27 Dec 2026, he asked "what about stories for Instagram?", saw three samples and said: "Ok schedule two stories per a day. And
+  prepare all of them and send to metricool". So from 28 Dec 2026 to 3 May 2027 the Instagram page has two quiz stories a day, 254 in
+  all, each about 15 seconds (question, three answers, timer, right answer with the moving picture, voice): **12:30 about the Short of
+  that day, 18:00 about the 3D clip of that day**. Made by `studio/clips3d/story.py` from `stories.txt`; list with post ids:
+  `stories.json`; check: `studio/clips3d/plan/st.py`. A story goes out by itself only without stickers (no poll, link or mention), only
+  on Instagram and without text: `"instagramData": {"autoPublish": true, "type": "STORY", "isAiGenerated": true}`. The daily jobs make no
+  stories and never touch these posts; they end on 3 May 2027 with the 3D clips.
 - Post ids: Metricool gives a post a new id whenever it is edited (here or in its app), only the `uuid` stays. If an id in
   `episodes.json`, `figures.json`, `clips3d.json` or `site3d/cutaways.json` can't be found, look at the date and time: `.png` = the
   figure, `.mp4` at 11:00 on a day up to 3 May 2027 = the 3D clip, the other `.mp4` = the Short.
