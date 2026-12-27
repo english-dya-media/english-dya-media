@@ -61,7 +61,7 @@ def overlay(p):
     if b > a + .3: [p.line(p.S([a + .02, a + .02], [Z0 + .05, Z1 - .05], .05), (.55, .57, .60) if False else ICE, 0, 0.) for _ in ()]
     if k > .02:                                                                        # frozen ground
         for zz, sg in ((FY[0] + .25, 1), (FY[2] - .25, -1)):
-            yy = np.linspace(-YE + .02, YE - .02, 50); ed = np.sqrt(np.maximum(0, (RT + .05) ** 2 - (np.abs(yy) - YT) ** 2)) * (np.abs(np.abs(yy) - YT) < RT + .05); r_ = 1.05 * k; o_ = zz + r_ * (1 + .04 * np.sin(yy * 5)); i_ = np.where(yy > (b if b > a + .05 else -99.), ZT, (Z1 if sg > 0 else Z0)) if k > .55 else zz - r_; i_ = np.maximum(i_, zz - r_ * 2.2) if sg > 0 else np.minimum(i_, zz + r_ * 2.2)
+            yy = np.linspace(-YE + .02, YE - .02, 50); ed = np.sqrt(np.maximum(0, (RT + .05) ** 2 - (np.abs(yy) - YT) ** 2)) * (np.abs(np.abs(yy) - YT) < RT + .05); r_ = 1.05 * k; o_ = zz + r_ * (1 + .04 * np.sin(yy * 5)); i_ = np.where(yy > (b if b > a + .05 else -99.), ZT, (Z1 if sg > 0 else Z0)); in_ = r_ * (1 + 1.25 * c01((k - .30) / .45)); i_ = np.maximum(i_, zz - in_) if sg > 0 else np.minimum(i_, zz + in_)
             if sg > 0: i_ = np.maximum(i_, ZT + ed); o_ = np.maximum(o_, i_)
             else: o_ = zz - r_ * (1 + .04 * np.sin(yy * 5)); i_ = np.minimum(i_, ZT - ed); o_ = np.minimum(o_, i_)
             p.poly(np.concatenate([p.S(yy, o_, X), p.S(yy[::-1], i_[::-1], X)]), ICE, .80 * min(1., k * 1.6), None, 0, 1.); p.line(p.S(yy, o_, X), (.55, .80, .95), 6, 1., None, 0)

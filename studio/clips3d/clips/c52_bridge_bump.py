@@ -41,13 +41,15 @@ def build():
 
 def pose(t):
     s = sett(); G.cut(sink=(lambda y: s * sag(y)) if s > .002 else 0.); f = lambda y: road(y) - H; g = 1 if t < T_('first+.1') or HK() else Z('new', .7); vis(rd.o, g > .02); vis(lines.o, g > .5); rd.bend(lambda y: f(y) + H); lines.bend(lambda y: f(y) + H); rd.o.scale = (1, max(g, .02), 1); rd.o.location.y = YL * (1 - max(g, .02))
-    k = slabk(); vis(sl, k > .02); th = 0 if HK() else math.atan2(H - float(road(YA - LS)), LS) * Z('slab+.5', .8); sl.location = (.05, YA, H - .10); sl.rotation_euler.x = th; sl.scale = (1, max(k, .02), 1); q = 1 if HK() else (1 - Z('first-.2', .3)) + Z('new+.7', .4) * (t > T_('first+1')); tr.run(lambda y: float(road(y)) + .11 + .16 * math.exp(-((y - YA - .4) / .5) ** 2) * (s / S0) * (1 - (0 if HK() else Z('slab+.5', .8))), min(1, q), size=1.02)
+    k = slabk(); vis(sl, k > .02); th = 0 if HK() else math.atan2(H - float(road(YA - LS)), LS) * Z('slab+.5', .8); sl.location = (.05, YA, H - .10); sl.rotation_euler.x = th; sl.scale = (1, max(k, .02), 1); q = 1 if HK() else (1 - Z('first-.2', .3)) + Z('new+.7', .4) * (t > T_('first+1')); tr.run(0., min(1, q), size=1.02); hb = 1.15; rs = lambda y: float(np.mean(road(y + np.linspace(-.42, .42, 11))))
+    for o, x, v, u0 in tr.c:                                                                # front and rear wheels follow the road one after the other: the car tips over the step
+        d = 1 if v > 0 else -1; y = o.location.y; zf, zr = rs(y + d * hb), rs(y - d * hb); o.location.z = (zf + zr) / 2 + .11; o.rotation_euler.y = -math.atan2(zf - zr, 2 * hb)
     for o in heapk: grow(o, 0)
 
 
 def overlay(p):
     t = p.t; s = sett(); p.lab('pile', (.1, YA + 1.4, -5.0), (6.2, -4.0), 'pile', 'bank'); p.tg('firm', (-6.8, -7.8), 'pile+.4', 'step-.6'); p.ok((6.4, 5.0), 'stay', 'bank', True, 36); p.tg('stay', (6.4, 6.3), 'stay+.1', 'bank'); p.tg('bank', (-7.0, 1.6), 'bank', 'step-.6'); p.tg('clay', (-7.0, -3.2), 'clay', 'step-.6')
-    f = FD('sink', 'step-.6', .2, .3); [p.arrow(*p.S([y, y], [-.9 - s, -2.4 - s * 1.6]), RED, 19, f) for y in (-9.2, -4.6, -2.4, -.4)]; p.tg('sink', (-2.6, -4.3), 'sink+.3', 'step-.6'); y = np.linspace(YL, YA, 30); p.line(p.S(y, 0 * y + H), WH, 5, FD('sink', 'slab-.2') + 0, (16, 13), 0)
+    f = FD('sink', 'step-.6', .2, .3); [p.arrow(*p.S([y, y], [-.9 - s, -2.4 - s * 1.6]), RED, 19, f) for y in (-9.2, -4.6, -2.4, -.4)]; p.tg('sink', (-2.0, 1.0), 'sink+.3', 'step-.6'); y = np.linspace(YL, YA, 30); p.line(p.S(y, 0 * y + H), WH, 5, FD('sink', 'slab-.2') + 0, (16, 13), 0)
     f = FD('step', 'comp', .2, .3); p.arrow(*p.S([YA - .3, YA - .3], [H, H - s]), RED, 14, f, 1.8) if s > .5 else None; p.ring((.1, YA, H - .35), FD('step-.1', 'comp+.3'), 74, RED, 9); p.tg('step', (-1.9, 5.0), 'step+.1', 'comp+.1'); f = FD('comp', 'slab-.1'); q = p.S([YA - 1.9, YA - .02, YA - .02, YA - .9], [H - s * 1.0 - .25, H - s - .3, .1, .1]); p.poly(q, OR, .45, OR, 6, f, (18, 12)); p.lab('comp', (.1, YA - .8, 1.4), (-3.8, .2), 'comp+.1', 'slab-.1')
     p.lab('slab_', (.1, YA - 2.4, float(road(YA - 2.4)) - .15), (-3.4, .6), 'slab+.4', 'first-.2'); p.ring((.1, YA + .02, H - .15), FD('hinge', 'ramp+.3'), 36, NAVY, 8); y = np.linspace(YA - LS - .6, YA + .6, 20); p.curve(p.S(y, road(y) + .75), GR, 18, FD('ramp', 'first-.2')); p.tg('ramp', (YA - 2.0, 5.2), 'ramp+.1', 'first-.2')
     p.ars([((y, 5.6), (y, 3.6)) for y in (-9.0, -6.0, -3.0)], 'first+.3', 'new', NAVY, 20); p.tg('first', (-5.8, 6.6), 'first+.4', 'end')

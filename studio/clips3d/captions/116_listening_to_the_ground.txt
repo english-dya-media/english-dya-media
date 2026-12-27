@@ -1,0 +1,14 @@
+How deep is the rock here? You could drill a lot of holes. Or you hit the ground once, and listen.
+
+Engineers call it seismic refraction.
+
+The sequence in the video:
+• All it takes is a sledgehammer and a row of small sensors, stuck into the grass
+• One blow, and a wave runs through the ground. In loose soil it's slow, in rock it's many times faster
+• Far away, the wave that went down to the rock gets there first, although its way was longer
+• So you draw the time for every sensor. Where the line gets a kink, the rock begins to win. That tells you how deep it is
+• Do that many times, and you get a picture of the ground. One borehole tells you if it's right
+
+You can't see it. But you can hear it.
+
+#Geophysics #SiteInvestigation #GeotechnicalEngineering #GeoWorks

@@ -19,8 +19,8 @@ OPEN QUESTION to him (asked 25 Dec 11:35 and again 21:46, no answer yet): swap t
 - A closed gap must sit at mid height of the opening (no sliver); bodies must not share the plane x = 0 with the ground (black patches): use x0=.012 or more.
 
 ## STATUS (kept up to date; truth = python3 back.py on a getScheduledPosts result, posts.json)
-- 26 Dec 05:20: **figures done (all 89), Shorts done (all 89, 50-138), 3D clips scheduled 41-55 (4 - 18 Feb)**. Read back + recorded: figures all, Shorts 50-103, 105, 107-113; still to read back: Shorts 104, 106, 114-138 and clips 41 on.
-- 3D clips written and queued up to c101 (work/queue3.txt, runner queue4.sh); being drawn: c56 on. Next to write: c102 arch_dam ... c129 moon_soil (plan.py c 102 129).
-- Upload of Shorts and clips together: q2/push.sh s104 c52 ... (branch geoworks-media is overwritten; schedule the group before the next push).
-- Clip 3D code is backed up in the repo under studio/clips3d (rsync, see below).
-- Swap of the 40 earlier Shorts (10-49) only after his clear yes.
+- 27 Dec 02:55: **everything is made and scheduled: 27 Dec 2026 to 3 May 2027, 128 days, 384 posts, every one on LinkedIn and Instagram (geo_workss)**. Read back in 13 windows of ten days, compared with the originals (igc.py), no text or film twice.
+- The older Shorts (27 Dec - 3 Feb, no. 11-49) run on both pages with their first films. The versions with the GeoWorks logo wait in geo40/logo (short11.mp4 ... short49.mp4; 19 is also corrected): swap them only after his clear yes, same text and time.
+- Corrected after the first upload (labels that covered the logo or each other, cars over the step): clips 48, 50, 52, 58, 105, 113, 122, 126.
+- Tools: tagcheck.py CLIP... finds labels over the logo, heading, subtitle or another label; cover.py NN makes the cover; nxt.sh NN waits for a clip and shows sheet + cover; up.sh NN uploads; overview.py makes GeoWorks_plan.pdf and the text file.
+- From 4 May 2027 on: the two daily jobs go on with one Short and one figure a day.

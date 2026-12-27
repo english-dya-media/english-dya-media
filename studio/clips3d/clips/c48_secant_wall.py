@@ -58,5 +58,5 @@ def overlay(p):
     if (f := FD('over', 'soft', .3, .3)) > 0:
         for i in range(6): a = np.linspace(0, 6.3, 40); y = PY[5 + i]; q = p.px(np.stack([XW + RP * np.cos(a), y + RP * np.sin(a), 0 * a + .05], -1)); p.line(q, (OR if i % 2 else NAVY), 7, f * eo(t, T_('over') + .10 * i, .3), None, 4)
         p.tag('over', p.px([(XW + 2.3, 0, 0)])[0], FD('over+.6', 'soft'), T_('over+.6'))
-    L = lambda n, i, y, a, b, dx=2.6: p.label(n, (XW, PY[i], .08), p.px([(XW + dx, y, 0)])[0], FD(a, b), T_(a)); L('soft', 6, -2.6, 'soft+.9', 'cut-.1'); L('hard', 2, -4.4, 'hard+.6', 'cut'); L('cut', 5, -1.0, 'cut', 'steel+.2'); L('steel', 3, -4.6, 'steel', 'dig-.4', 2.4)
+    L = lambda n, i, y, a, b, dx=2.6: p.label(n, (XW, PY[i], .08), p.px([(XW + dx, y, 0)])[0], FD(a, b), T_(a)); L('soft', 6, -2.6, 'soft+.9', 'hard+.4'); L('hard', 2, -4.4, 'hard+.6', 'cut'); L('cut', 5, -1.0, 'cut', 'steel+.2'); L('steel', 3, -4.6, 'steel', 'dig-.4', 2.4)
     f = FD('wat', 'end+.1', .4, .4); p.tg('wat', (0, 1.7), 'wat+.1', 'end', -6); [p.arrow(*p.px([(-7.4, y, .15), (-4.6, y, .15)]), BLUE, 16, f) for y in (-6.0, -2.0, 2.0, 6.0)]; p.tg('dry', (-2.4, -4.6), 'dry', 'end+.1', -.4)

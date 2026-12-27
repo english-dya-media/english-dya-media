@@ -46,10 +46,10 @@ def pose(t):
 
 
 def overlay(p):
-    t = p.t; d, r, s = state(); top = LP - d; p.lab('ram', (.5, 0, top + 1.2), (-3.6, 7.0), 'ram-.2', 'aside-.5', .3); X = .34
+    t = p.t; d, r, s = state(); top = LP - d; p.lab('ram', (.5, 0, top + 1.2), (-3.6, 7.0), 'ram-.2', 'aside-3.0', .3); X = .34
     f = FD('wave+.3', 'aside-.6', .05, .2) + FD('ram+.45', 'wave+.1', .05, .2)
     if f > 0 or s < .55: u = min(1, s / .55); z = mix(top, -d, u); g = (f if ON('rew', 'aside-.6') else .8) * (1 - .3 * u) * (s < .55); [p.line(p.S([-WP / 2, WP / 2], [z + .26 * j, z + .26 * j], X), OR, 13 - 3 * j, g, None, 0) for j in range(3)]
-    p.tg('wave', (-4.9, 1.0), 'wave+.2', 'aside-.6'); tip = -d - .3
+    p.tg('wave', (-4.9, 1.0), 'wave+.2', 'aside-3.0'); tip = -d - .3
     for i, (a, l) in enumerate(((-2.75, 1.1), (-2.2, 1.3), (-.95, 1.3), (-.4, 1.1))): q = np.array([math.cos(a), math.sin(a)]); p.ar((q[0] * .55, tip + .45 + q[1] * .5), (q[0] * (.55 + l), tip + .45 + q[1] * (.5 + l)), 'aside', 'easy-.6', OR, 15, .4)
     p.tg('aside', (0, tip - 2.0), 'aside+.1', 'dens'); f = FD('dens', 'easy-.6', .4, .3); r_ = np.random.default_rng(4)
     if f > 0: [p.dot(p.S(sg * (WP / 2 + .10 + abs(r_.normal()) * .55), tip + .5 + v * 3.0, .35)[0], r_.uniform(4, 8), (.86, .68, .40), f, 2) for sg in (-1, 1) for v in r_.uniform(0, 1, 60)]

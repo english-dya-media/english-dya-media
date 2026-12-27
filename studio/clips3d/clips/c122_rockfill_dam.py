@@ -55,7 +55,7 @@ def overlay(p):
     if h > .9 and not HK(.5): [p.line(p.S([-hw(z) + .1, hw(z) - .1], [z, z], .10), WH, 3, .55 * (FD('fill', 'toe-1.0')), None, 0) for z in [H / NL * i for i in range(1, NL)] if z < h - .05]
     p.tg('fill', (0, H + 2.7), 'fill+.3', 'thru'); f = FD('thru', 'face-.5')
     if f > 0: [p.flow(p.S([-6.4 + .8 * i, -3.0 + .5 * i, 2.2, 6.6 - .5 * i], [5.6 - .8 * i if False else (hw(0) - 6.4 + .8 * i) / SL * .0 + 1.0 + .9 * (i % 3), 2.4 - .5 * (i % 3), 1.0, .3 + .1 * i], X), 18, .28, 6.5, BLUE, f, ph=.2 * i) for i in range(4)]
-    p.tg('thru', (0, H + 2.7), 'thru+.1', 'face-.4'); p.lab('face', (.1, -hw(4.4) - .1, 4.4), (-7.6, 7.6), 'face+.8', 'toe-1.4'); p.lab('toe', (.1, -B0 - .75, -.5), (-8.2, -1.95), 'toe', 'lake-.4'); p.lab('seal', (.1, -B0 - .04, .1), (-5.8, 3.9), 'seal', 'lake-.4'); f = FD('push', 'leak-.3')
+    p.tg('thru', (0, H + 2.7), 'thru+.1', 'face-.4'); p.lab('face', (.1, -hw(4.4) - .1, 4.4), (-7.6, 7.6), 'face+.8', 'toe-3.3'); p.lab('toe', (.1, -B0 - .75, -.5), (-8.2, -1.95), 'toe', 'lake-.4'); p.lab('seal', (.1, -B0 - .04, .1), (-5.8, 3.9), 'seal', 'lake-.4'); f = FD('push', 'leak-.3')
     if f > 0:
         n = np.array([1., -SL]); n = n / np.linalg.norm(n)
         for i, z in enumerate((.6, 1.9, 3.2, 4.5)):

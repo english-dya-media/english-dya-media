@@ -56,7 +56,7 @@ def pose(t):
 
 def overlay(p):
     t = p.t; s, k = stage(), fail(); j = min(4, s); c = float(np.interp(j, range(5), YK)); h = float(np.interp(j, range(5), HK_)); f = FD('pipe+.3', 'wet', .3, .4); [p.stream(p.px([(x, c - .9, h + .05), (x, c - 2.0, h - .45), (x, c - 5.0, h - .75), (x, c - 8.6, h - .95)]), 5, .32, 50, 8, (.62, .54, .46), f, .3 * i) for i, x in enumerate((-1.2, -4.8, -8.4))]
-    p.lab('start', (.1, 6.9, 1.0), (8.4, 3.6), 'start', 'sand-.2'); p.lab('pipe', (-1.2, c + .5, h + .25), (4.8, 5.6), 'pipe+.2', 'sand-.2'); p.tg('tail', (-5.2, -1.4), 'tail', 'up-.2'); p.lab('sand', (.1, c - 1.6, h - .55), (4.4, 7.0), 'sand', 'up'); p.lab('fine', (.1, -6.6, h - 1.4), (-6.2, 7.4), 'fine', 'up'); p.lab('pond', (-1.5, -9.8, h - 1.2), (-9.2, 5.6 + .3 * h), 'fine+.6', 'up')
+    p.lab('start', (.1, 6.9, 1.0), (8.4, 3.6), 'start', 'sand-.2'); p.lab('pipe', (-1.2, c + .5, h + .25), (4.8, 5.6), 'pipe+.2', 'sand-.2'); p.tg('tail', (-5.2, -1.4), 'tail', 'up-.2'); p.lab('sand', (.1, c - 1.6, h - .55), (4.4, 7.0), 'sand', 'up'); p.lab('fine', (.1, -6.6, h - 1.4), (-4.6, 8.7), 'fine', 'up'); p.lab('pond', (-1.5, -9.8, h - 1.2), (-9.2, 5.6 + .3 * h), 'fine+.6', 'up')
     p.ar((7.4, 2.4), (2.4, 7.6), 'up+.4', 'wet-.2', OR, 20, .1, 1.2); p.tg('up', (6.6, 6.2), 'up+.6', 'wet-.2'); H = high(); f = FD('wet-.5', 'go+.3', .5, .5) + FD('fix+.2', 'end+.2', .4, .4); y = np.linspace(YL, 8.6, 60)
     if f > .01: z = np.minimum(wtab(y, H), body(y, 4) - .02); p.water(y, z, min(1, f), 2.6, 0, None, .11, .03, .8)
     p.tg('wet', (-2.0, 1.2), 'wet+.3', 'go+.2'); f = FD('liq', 'go+1.2', .3, .4)
