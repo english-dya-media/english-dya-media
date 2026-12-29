@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>آمار فرار از دست مسعود</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#5e0d1c">
+<link rel="icon" href="icon-192.png"><link rel="apple-touch-icon" href="icon-180.png">
+<style>
+@font-face{font-family:Lalezar;src:url(lalezar-fa.woff2) format('woff2')}
+@font-face{font-family:Vazirmatn;font-weight:100 900;src:url(vazirmatn-fa.woff2) format('woff2')}
+*{box-sizing:border-box;margin:0}
+body{min-height:100svh;display:grid;place-content:center;justify-items:center;gap:18px;padding:24px 16px;background:#7d1226;color:#fff;font:500 16px/1.7 Vazirmatn,Tahoma,sans-serif}
+h1{font:400 38px/1.1 Lalezar,Tahoma,sans-serif}
+main{width:min(400px,calc(100vw - 32px));background:#fff;color:#3a0711;border-radius:22px;padding:8px 22px;box-shadow:0 14px 34px #2a040a80}
+main div{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:16px 0}
+main div+div{border-top:2px dashed #e7c9c4}
+dt,span{font-size:18px;font-weight:800}
+small{display:block;font-size:14px;font-weight:600;color:#0a7a52;min-height:24px}
+b{font:400 58px/1 Lalezar,Tahoma,sans-serif;color:#c81e36}
+button{width:min(400px,calc(100vw - 32px));min-height:58px;border:0;border-radius:18px;background:#ff7a1a;color:#2b0a08;font:400 25px/1 Lalezar,Tahoma,sans-serif;box-shadow:inset 0 -5px 0 #d9560a}
+button:active{transform:translateY(3px)}button:disabled{opacity:.6}button:focus-visible{outline:3px solid #fff;outline-offset:3px}
+p{max-width:36ch;text-align:center;font-size:14px;color:#ffdcd3}
+</style>
+</head>
+<body>
+<h1>آمار بازی</h1>
+<main aria-live="polite">
+  <div><span>بازیکن<small id="dp"></small></span><b id="p">…</b></div>
+  <div><span>دست بازی<small id="dr"></small></span><b id="r">…</b></div>
+</main>
+<button id="go">دوباره بشمار</button>
+<p id="note">هر گوشی یک بازیکن حساب می‌شه و هر بار روشن کردن بخاری یک دست.</p>
+<script>
+const $ = i => document.getElementById(i), fa = n => n.toLocaleString('fa-IR'), KEY = 'masoud-amar';
+let old = null; try { old = JSON.parse(localStorage.getItem(KEY)); } catch (e) {}
+const more = (n, was) => old && n > was ? fa(n - was) + ' تا بیشتر از دفعه‌ی قبل' : '';
+async function load() {
+  $('go').disabled = true;
+  try {
+    const res = await fetch('https://api.github.com/repos/english-dya-media/english-dya-media/releases/tags/masoud-amar', { cache: 'no-store' }); if (!res.ok) throw res.status;
+    const n = {}; for (const a of (await res.json()).assets) n[a.name] = a.download_count;
+    const p = n['bazikon.txt'], r = n['dast.txt']; $('p').textContent = fa(p); $('r').textContent = fa(r);
+    $('dp').textContent = more(p, old && old.p); $('dr').textContent = more(r, old && old.r);
+    try { localStorage.setItem(KEY, JSON.stringify({ p, r })); } catch (e) {}
+    $('note').textContent = 'هر گوشی یک بازیکن حساب می‌شه و هر بار روشن کردن بخاری یک دست.';
+  } catch (e) { $('note').textContent = 'الان نشد آمار رو بگیرم. چند دقیقه‌ی دیگه دوباره بزن.'; }
+  $('go').disabled = false;
+}
+$('go').onclick = load; load();
+</script>
+</body>
+</html>
