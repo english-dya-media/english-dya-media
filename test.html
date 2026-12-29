@@ -1,0 +1,12 @@
+<!DOCTYPE html><meta charset="utf-8"><title>counter test</title><pre id="o">…</pre>
+<script>
+(async () => { const o = document.getElementById('o'), say = t => o.textContent += '\n' + t;
+  const src = await (await fetch('index.html', { cache: 'no-store' })).text(), code = src.match(/const Count = \{[\s\S]*?\n\};/)[0];
+  const Store = { tips: {}, save() {} }, Count = new Function('Store', code + ';return Count')(Store);
+  const get = async k => { const r = await fetch('https://abacus.jasoncameron.dev/get/english-dya-media.github.io/masoud-' + k, { cache: 'no-store' }); return r.status === 404 ? 0 : (await r.json()).value; };
+  say('hash ' + location.hash); say('before: players ' + await get('bazikon-test') + ' rounds ' + await get('dast-test'));
+  Count.round(); await new Promise(r => setTimeout(r, 1500)); Count.round(); await new Promise(r => setTimeout(r, 1500));
+  say('after two rounds on one phone: players ' + await get('bazikon-test') + ' rounds ' + await get('dast-test'));
+  say('real counters: players ' + await get('bazikon') + ' rounds ' + await get('dast')); say('done');
+})().catch(e => document.getElementById('o').textContent += '\nERR ' + e);
+</script>
