@@ -36,12 +36,12 @@ p{max-width:36ch;text-align:center;font-size:14px;color:#ffdcd3}
 const $ = i => document.getElementById(i), fa = n => n.toLocaleString('fa-IR'), KEY = 'masoud-amar';
 let old = null; try { old = JSON.parse(localStorage.getItem(KEY)); } catch (e) {}
 const more = (n, was) => old && n > was ? fa(n - was) + ' تا بیشتر از دفعه‌ی قبل' : '';
+// شمارنده‌ای که هنوز کسی نزده وجود ندارد؛ یعنی صفر
+async function count(k) { const r = await fetch('https://abacus.jasoncameron.dev/get/english-dya-media.github.io/masoud-' + k, { cache: 'no-store', credentials: 'omit' }); if (r.status === 404) return 0; if (!r.ok) throw r.status; return (await r.json()).value; }
 async function load() {
   $('go').disabled = true;
   try {
-    const res = await fetch('https://api.github.com/repos/english-dya-media/english-dya-media/releases/tags/masoud-amar', { cache: 'no-store' }); if (!res.ok) throw res.status;
-    const n = {}; for (const a of (await res.json()).assets) n[a.name] = a.download_count;
-    const p = n['bazikon.txt'], r = n['dast.txt']; $('p').textContent = fa(p); $('r').textContent = fa(r);
+    const [p, r] = await Promise.all([count('bazikon'), count('dast')]); $('p').textContent = fa(p); $('r').textContent = fa(r);
     $('dp').textContent = more(p, old && old.p); $('dr').textContent = more(r, old && old.r);
     try { localStorage.setItem(KEY, JSON.stringify({ p, r })); } catch (e) {}
     $('note').textContent = 'هر گوشی یک بازیکن حساب می‌شه و هر بار روشن کردن بخاری یک دست.';

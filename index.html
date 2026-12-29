@@ -1413,8 +1413,7 @@ const Store = {
 };
 /* ---------- شمارنده: هر گوشی یک بازیکن، هر بار روشن کردن بخاری یک دست. اسم یا مشخصاتی فرستاده نمی‌شود ---------- */
 const Count = {
-  base: 'https://github.com/english-dya-media/english-dya-media/releases/download/masoud-amar/',
-  hit(k) { try { fetch(this.base + k + '.txt', { mode: 'no-cors', cache: 'no-store', credentials: 'omit', referrerPolicy: 'no-referrer', keepalive: true }).catch(() => {}); } catch (e) {} },
+  hit(k) { if (location.hash === '#test') k += '-test'; try { fetch('https://abacus.jasoncameron.dev/hit/english-dya-media.github.io/masoud-' + k, { mode: 'no-cors', cache: 'no-store', credentials: 'omit', referrerPolicy: 'no-referrer', keepalive: true }).catch(() => {}); } catch (e) {} },
   round() { if (window.__TEST__) return; this.hit('dast'); if (!Store.tips.seen) { Store.tips.seen = 1; Store.save(); this.hit('bazikon'); } },
 };
 const NICK = [[0, 'جوجه‌ی یخ‌زده'], [8, 'سرماییِ تازه‌کار'], [18, 'شعله‌ی شمعک'], [30, 'فراریِ محله'], [45, 'دشمنِ کنتور گاز'], [65, 'کابوسِ آقا مسعود'], [90, 'سلطانِ کوچه'], [130, 'افسانه‌ی بخاری']];
