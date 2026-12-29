@@ -54,8 +54,10 @@ main{position:relative;width:min(100% - 20px,520px);margin-inline:auto;flex:1;ba
 .next::before{content:"";position:absolute;inset:0 -10px auto;height:12px;background:var(--slab);border-radius:3px}
 .dark{height:128px;border:7px solid #8a90d6;background:linear-gradient(#8a90d6,#8a90d6) 50%/5px 100% no-repeat,linear-gradient(#8a90d6,#8a90d6) 50%/100% 5px no-repeat,linear-gradient(160deg,#1b2060 30%,#0d1136 30.500%)}
 .next h2{font:400 25px/1.2 var(--disp)}
-.next p{font-size:15.500px;line-height:1.7;color:#dfe2ff}
-.follow{display:inline-block;margin-top:8px;padding:9px 18px 10px;border-radius:12px;background:#fff;color:#1d2264;font-size:15.500px;font-weight:800;text-decoration:none}
+.next p{font-size:15.500px;line-height:1.7;color:#dfe2ff;text-wrap:balance}
+.links{grid-column:1/-1;display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:18px}
+.links a{display:grid;place-items:center;min-height:54px;padding:4px 10px 6px;border-radius:14px;background:#fff;color:#1d2264;font-size:17px;font-weight:800;text-align:center;text-decoration:none}
+.links a:active{transform:translateY(2px)}
 a:focus-visible{outline:4px solid #fff;outline-offset:4px;border-radius:6px}
 @media (max-height:660px) and (max-width:600px){h1{font-size:clamp(56px,17vw,80px)}.roof{height:42px}#flats{padding-top:20px}.flat:first-child .win{width:80%;align-self:center}.flat:first-child .sill{width:calc(80% + 14px);align-self:center}.flat:first-child .go{min-height:60px}}
 @media (min-width:820px){
@@ -87,7 +89,8 @@ a:focus-visible{outline:4px solid #fff;outline-offset:4px;border-radius:6px}
   </script>
   <section class="next">
     <div class="dark" aria-hidden="true"></div>
-    <div><h2>این پنجره هنوز خاموشه</h2><p>بازی تازه که بیاد چراغش روشن می‌شه و خبرش رو تو پیج می‌دیم.</p><a class="follow" href="https://www.instagram.com/english_dya/">پیج رو فالو کن</a></div>
+    <div><h2>این پنجره هنوز خاموشه</h2><p>بازی تازه که بیاد چراغش روشن می‌شه و تو پیج و کانال خبر می‌دیم.</p></div>
+    <nav class="links" aria-label="پیج و کانال"><a href="https://www.instagram.com/english_dya/">پیج اینستاگرام</a><a href="https://t.me/EnglishDYA">کانال تلگرام</a></nav>
   </section>
 </main>
 <div class="snow near" aria-hidden="true"></div>

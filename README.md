@@ -5,6 +5,7 @@ It is in the Instagram bio (@english_dya) and on the YouTube channel, so this ad
 GitHub Pages publishes this branch (`gh-pages`, root). The rest of the repository has nothing to do with it.
 
 - `index.html` home page. It draws one lit window per line of `items.js`.
+  The Instagram page and the Telegram channel (https://t.me/EnglishDYA) are linked at the bottom.
 - `items.js` the list, newest first.
 - `masoud/` one folder per game.
 - `fonts/`, `lib/three.min.js` (r160) shared by all games.
