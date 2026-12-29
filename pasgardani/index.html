@@ -70,6 +70,10 @@ background:radial-gradient(60% 38% at 24% 30%,#ffffff14,#0000),radial-gradient(4
 #bar.hot i{background:#ff8f7d}
 #mid{display:grid;align-content:center;justify-items:center;text-align:center;gap:2px}
 #word{font:700 56px/1.08 "Cabin Sketch","Comic Sans MS",cursive;white-space:nowrap;letter-spacing:.01em}
+#word:not(.fa){display:flex;align-items:center;gap:6px;cursor:pointer}
+#spk{flex:none;width:44px;height:44px;padding:7px;background:none;color:inherit}
+#spk svg,.spk svg{display:block;width:100%;height:100%;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+#spk.on .wv{animation:wv .28s ease-in-out 4 alternate}@keyframes wv{to{opacity:.15}}
 #word.fa{font:400 clamp(44px,15.5vw,76px)/1 Lalezar,Vazirmatn,Tahoma,sans-serif;white-space:normal}
 #word small{display:block;font-size:.52em;line-height:1.1}
 #word.md{font-size:clamp(28px,8.5vw,42px)}
@@ -146,8 +150,8 @@ label.f{display:grid;grid-template-columns:auto 1fr;align-items:center;gap:10px;
 h2{font:400 25px/1.2 Lalezar,Vazirmatn,sans-serif;margin:0}
 p{margin:0}
 #miss{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));column-gap:18px}
-#miss li{display:flex;justify-content:space-between;gap:10px;border-bottom:1.5px solid var(--rule);padding:5px 0;font-weight:700}
-#miss bdi{font-size:17px}#miss span{color:var(--ok)}
+#miss li{display:flex;justify-content:space-between;align-items:center;gap:10px;border-bottom:1.5px solid var(--rule);font-weight:700}
+#miss bdi{font-size:17px}.spk{display:flex;align-items:center;gap:8px;min-height:44px;padding:0 2px;background:none;font-weight:700}.spk svg{width:22px;height:22px;color:var(--blue)}#miss span{color:var(--ok)}
 .toast{position:fixed;z-index:9;inset:auto 12px 14px;max-width:560px;margin:auto;background:var(--ink);color:#fff;border-radius:12px;padding:10px 14px;display:flex;align-items:center;justify-content:space-between;gap:12px;font-weight:700}
 .toast button{background:var(--wall);color:var(--ink);border-radius:8px;min-height:44px;padding:4px 14px;font-weight:900;flex:none}
 </style>
@@ -894,6 +898,34 @@ let NB;function hiss(d,f,g){const c=ac();if(!c)return;if(!NB){NB=c.createBuffer(
 const sfx={slap(v=1){hiss(.1,2100,1.3*v);hiss(.2,750,.8*v);tone(170,0,.16,'sine',.7*v,48)},ok(){tone(660,0,.12,'sine',.22);tone(990,.09,.22,'sine',.22)},no(){tone(200,0,.32,'sawtooth',.13,95)},tick(){tone(1250,0,.04,'square',.05)},pop(){tone(300,0,.12,'sine',.28,640)},bell(){for(let i=0;i<14;i++){tone(1980,i*.06,.07,'square',.045);tone(2640,i*.06+.03,.06,'square',.035)}}};
 const buzz=p=>{try{navigator.vibrate?.(p)}catch{}};
 
+// ---- تلفظ: هر کلمه یک فایل کوتاه در پوشه‌ی seda دارد. اگر فایل نرسید، صدای خود گوشی کلمه را می‌خواند
+const SPK='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9.5v5h3.5L12 19V5L7.5 9.5z"/><path class="wv" d="M15.5 9a4 4 0 0 1 0 6M18 6.5a8 8 0 0 1 0 11"/></svg>';
+const Voice={
+  m:new Map,n:0,bad:0,src:null,phoneOnly:!!window.claude,
+  load(e){
+    if(this.m.has(e))return this.m.get(e);
+    const c=ac();if(!c||this.phoneOnly)return Promise.reject();
+    const p=fetch('seda/'+e+'.mp3').then(r=>{if(r.ok){this.bad=0;return r.arrayBuffer()}if(++this.bad>2)this.phoneOnly=true;throw r.status}).then(b=>new Promise((y,n)=>{c.decodeAudioData(b,y,n)?.catch?.(()=>{})}));
+    p.catch(()=>this.m.delete(e));
+    this.m.set(e,p);if(this.m.size>90)this.m.delete(this.m.keys().next().value);
+    return p;
+  },
+  stop(){this.n++;try{this.src?.stop()}catch{}this.src=null;try{window.speechSynthesis?.cancel()}catch{}},
+  say(e){
+    if(mute)return;this.stop();const id=this.n,b=$('#spk');b?.classList.add('on');setTimeout(()=>b?.classList.remove('on'),1100);
+    this.load(e).then(buf=>{const c=ac();if(id!==this.n||!c)return;const s=c.createBufferSource(),v=c.createGain();s.buffer=buf;v.gain.value=1.25;s.connect(v).connect(c.destination);s.start();this.src=s},()=>{if(id===this.n)this.phone(e)});
+  },
+  phone(e){
+    try{const s=window.speechSynthesis,u=new SpeechSynthesisUtterance({live:'liv',close:'cloze',read:'reed'}[e]||e),V=s.getVoices().filter(v=>/^en[-_]US/i.test(v.lang));
+      u.lang='en-US';u.rate=.85;u.voice=V.find(v=>/natural|enhanced|premium|google/i.test(v.name))||V.find(v=>/samantha|aria|jenny/i.test(v.name))||V[0]||null;s.speak(u)}catch{}
+  },
+  unlock(){if(this.phoneOnly&&!mute)try{const u=new SpeechSynthesisUtterance(' ');u.volume=0;window.speechSynthesis.speak(u)}catch{}}, // آیفون اولین حرف زدن را فقط با لمس اجازه می‌دهد
+  ahead(g,S){ // کلمه‌ی بعدی، چه درست بگوید چه غلط، از قبل بیاید تا معطل نشود
+    if(mute||this.phoneOnly)return;const s=S.turn,a=[...g.logs],b=[...g.logs];a[s]+=S.q.right;b[s]+='3';b[1-s]+='s';
+    for(const L of[a,b]){const x=replay(g.seed,L);if(x.phase==='ask')this.load(x.q.w.e).catch(()=>{})}
+  }
+};
+
 // ---- نقاشی: دو نفر روی یک نیمکت، از پشت سر
 const SK='#f3b98d',SD='#d98f5e',shine='<path d="M-25-97Q-14-112 5-113" stroke="#fff" stroke-opacity=".24" stroke-width="5" fill="none" stroke-linecap="round"/>';
 const cap='M-39-64C-45-100-27-121 0-121C27-121 45-100 39-64C37-49 25-43 0-43C-25-43-37-49-39-64Z';
@@ -1026,7 +1058,7 @@ const ASK=12000;
 const view=s=>{app.dataset.s=s;app.classList.remove('watch','hit-me')};
 let held=0;const hold=ms=>{app.classList.add('hold');clearTimeout(held);held=setTimeout(()=>app.classList.remove('hold'),ms)}; // تا ضربهٔ اضافه روی دکمهٔ بعدی نخورد
 const can=s=>G.mode==='duo'||s===G.me,isBot=s=>G.mode==='bot'&&s!==G.me;
-function say(w,n,cls='fa'){const e=$('#word');e.className=cls;e.dir=cls?'rtl':'ltr';e.textContent=w;e.style.fontSize=cls?'':Math.max(26,Math.min(64,$('#mid').clientWidth*.92/(w.length*.57)))+'px';if(n!==undefined)$('#note').textContent=n}
+function say(w,n,cls='fa'){const e=$('#word');e.className=cls;e.dir=cls?'rtl':'ltr';e.textContent=w;e.style.fontSize=cls?'':Math.max(24,Math.min(64,($('#mid').clientWidth*.97-48)/(w.length*.57)))+'px';if(!cls){const b=document.createElement('button');b.id='spk';b.type='button';b.ariaLabel='تلفظ دوباره';b.innerHTML=SPK;e.append(b)}if(n!==undefined)$('#note').textContent=n}
 function top(t,l=''){$('#turn').textContent=t;$('#lvl').textContent=l}
 function clock(ms,seat,fn){clk={end:performance.now()+ms,ms,seat,fn,sec:9};$('#bar').style.visibility='visible';$('#bar').classList.remove('hot')}
 function noClock(){clk=null;$('#bar').style.visibility='hidden'}
@@ -1040,7 +1072,7 @@ function pub(){
 }
 let soon=0;const pubSoon=()=>{soon||=setTimeout(()=>{soon=0;pub()},140)};
 function home(){
-  G=null;mode='home';to=null;noClock();view('home');top('');say('','اول به ۲۰ برس، غلط بگی می‌خوری!');$('#word').innerHTML='<small>کلمات انگلیسی با</small> پس‌گردنی';scene(me);$('#nm').value=me.n;pub();netUI();
+  Voice.stop();G=null;mode='home';to=null;noClock();view('home');top('');say('','اول به ۲۰ برس، غلط بگی می‌خوری!');$('#word').innerHTML='<small>کلمات انگلیسی با</small> پس‌گردنی';scene(me);$('#nm').value=me.n;pub();netUI();
 }
 function search(){
   G=null;mode='wait';key=1+Math.floor(Math.random()*2e9);to=null;t0=Date.now();noClock();view('search');top('');say('کی میاد؟','','fa md');scene(me);$('#gh').classList.add('spin');$('#ghQ').textContent='';pub();netUI();lobby();
@@ -1076,7 +1108,7 @@ function setup(o){ // o: mode, gid, round, me, who:[{n,a},{n,a}]
 const token=(s,p)=>$('#t'+side(s)).style.setProperty('--p',p);
 async function intro(){
   const g=G;view('ask');app.classList.add('watch');fillOpts(['','','']);scene(g.who[g.me],g.who[1-g.me],g.round>1?'':'come');sfx.pop();
-  const f=replay(g.seed,['','']).turn;top('');say(g.round>1?'انتقام!':'بغل‌دستیت رسید!',`اول ${g.who[f].n} جواب می‌ده`,'fa md');
+  const F=replay(g.seed,['','']),f=F.turn;Voice.load(F.q.w.e).catch(()=>{});top('');say(g.round>1?'انتقام!':'بغل‌دستیت رسید!',`اول ${g.who[f].n} جواب می‌ده`,'fa md');
   Count.round();await wait(2300);if(G!==g)return;g.on=true;g.since=Date.now();pump();
 }
 function solo(m){
@@ -1122,7 +1154,7 @@ function runaway(){const g=G;if(g.done)return;g.done=true;if(g.cut)return finish
 
 function fillOpts(o){$('#opts').innerHTML=o.map((_,i)=>`<button class="opt" type="button" data-i="${i}" disabled><svg viewBox="0 0 30 30"><circle cx="15" cy="15" r="11"/><path class="pn" d="M9 12l9-4M8 16l13-6M10 20l12-6M14 22l7-4" stroke="#5b5550" stroke-width="3"/><path class="ck" d="M7 14l7 9L29 1" stroke="#1c8748" stroke-width="5"/><path class="xx" d="M4 4l22 22M26 4 4 26" stroke="#d92a20" stroke-width="5"/></svg><b></b></button>`).join('');[...$('#opts').children].forEach((b,i)=>b.querySelector('b').textContent=o[i])}
 function showQ(q){
-  G.qid=q.id;view('ask');app.classList.toggle('watch',!can(q.seat));fillOpts(q.opts);say(q.w.e,'','');
+  G.qid=q.id;G.now=q.w.e;view('ask');app.classList.toggle('watch',!can(q.seat));fillOpts(q.opts);say(q.w.e,'','');
   top(G.mode!=='duo'&&q.seat===G.me?'نوبت توئه':'نوبت '+G.who[q.seat].n,q.lv);
 }
 async function pump(){
@@ -1144,6 +1176,7 @@ function turn(S){
   const g=G,mine=can(S.turn);g.since=Date.now();clearTimeout(g.tm);const later=(f,ms)=>g.tm=setTimeout(()=>{if(G===g)f()},ms);
   if(S.phase==='ask'){
     if(g.qid!==S.q.id)showQ(S.q);
+    if(g.said!==S.q.id){g.said=S.q.id;Voice.say(S.q.w.e)}Voice.ahead(g,S);
     clock(ASK,S.turn,mine?()=>act(S.turn,'3'):null);
     for(const b of $('#opts').children)b.disabled=!mine;
     if(isBot(S.turn)){const know=[.97,.93,.86,.76,.62,.48][LV.indexOf(S.q.lv)];later(()=>act(S.turn,String(Math.random()<know?S.q.right:(S.q.right+1+Math.floor(Math.random()*2))%3)),1500+Math.random()*2800)}
@@ -1171,6 +1204,7 @@ async function slapped({by,on,n},fast){
 }
 const HITS=['تق!','چک!','بنگ!','شترق!','آخ!','گرومب!'];
 async function beat(w){ // کتک آخر بازی
+  Voice.stop();
   const g=G,l=1-w,mine=can(w);g.done=true;view('beat');noClock();top('');
   say(g.mode!=='duo'&&w===g.me?'بردی!':g.who[w].n+' برد!',mine?'تا زنگ نخورده، بزن!':'آماده‌ی کتک باش...','fa md');
   $('#hit').hidden=!mine;$('#beatT').textContent=mine?'':'زنگ که بخوره تموم می‌شه، تحمل کن!';$('#cnt').textContent=fa(0)+' ضربه';sfx.ok();
@@ -1200,7 +1234,7 @@ function finish(w,why){
   $('#eTitle').textContent=why==='ran'?'حریفت در رفت، تو بردی!':why==='cut'?'قطع شدی، حریفت برنده شد':duo?`${g.who[w].n} زودتر به ${fa(GOAL)} رسید!`:won?`زودتر به ${fa(GOAL)} رسیدی!`:`${fa(GOAL-S.p[i])} کلمه مونده بود برسی`;
   $('#eText').textContent=duo?`${g.who[l].n} ${fa(S.p[l])} کلمه جلو رفته بود.`:`تو ${fa(S.p[i])} کلمه، ${g.who[1-i].n} ${fa(S.p[1-i])} کلمه.`+(g.hits&&!why?` ${won?'':'نوش جان! '}${fa(g.hits)} ضربه ${won?'زدی':'خوردی'}.`:'');
   const M=[...new Set(duo?g.miss.flat():g.miss[i])];$('#mT').hidden=!M.length;$('#mT').textContent=duo?'کلمه‌هایی که غلط زدید':'کلمه‌هایی که غلط زدی';
-  $('#miss').replaceChildren(...M.map(x=>{const li=document.createElement('li'),a=document.createElement('bdi'),b=document.createElement('span');a.textContent=x.e;a.lang='en';b.textContent=x.f;li.append(b,a);return li}));
+  $('#miss').replaceChildren(...M.map(x=>{const li=document.createElement('li'),a=document.createElement('button'),b=document.createElement('span'),w=document.createElement('bdi');a.type='button';a.className='spk';a.dir='ltr';w.textContent=x.e;w.lang='en';a.append(w);a.insertAdjacentHTML('beforeend',SPK);a.onclick=()=>hear(x.e);b.textContent=x.f;li.append(b,a);return li}));
   endUI();hold(900);
 }
 function endUI(){
@@ -1222,7 +1256,10 @@ const markAv=()=>{for(const b of $('#avs').children)b.setAttribute('aria-checked
 $('#avs').onclick=e=>{const b=e.target.closest('button');if(!b)return;me.a=+b.dataset.a;LS.set('a',me.a);markAv();scene(me);sfx.pop();pub()};
 $('#nm').oninput=e=>{me.n=clean(e.target.value)||any(NICK);LS.set('n',clean(e.target.value));$('#nM').textContent=me.n;pubSoon()};
 $('#nm').onkeydown=e=>{if(e.key==='Enter')e.target.blur()};
-$('#go').onclick=()=>{ac();search()};$('#bot').onclick=$('#bot2').onclick=()=>{ac();solo('bot')};$('#duo').onclick=()=>{ac();solo('duo')};$('#back').onclick=home;
+const wake=()=>{ac();Voice.unlock()};
+const hear=e=>{if(mute){mute=false;LS.set('mute',mute);mu()}wake();Voice.say(e)}; // خودش خواسته بشنود، پس صدا روشن شود
+$('#go').onclick=()=>{wake();search()};$('#bot').onclick=$('#bot2').onclick=()=>{wake();solo('bot')};$('#duo').onclick=()=>{wake();solo('duo')};
+$('#word').onclick=()=>{if(G?.now&&$('#spk'))hear(G.now)};$('#back').onclick=home;
 $('#copy').onclick=async e=>{const b=e.currentTarget;try{await navigator.clipboard.writeText(location.href);b.textContent='کپی شد!'}catch{b.textContent=location.href}setTimeout(()=>b.textContent='کپی لینک بازی',2500)};
 $('#opts').onclick=e=>{const b=e.target.closest('.opt');if(b&&!b.disabled&&G?.S)act(G.S.turn,b.dataset.i)};
 const doSlap=()=>{if(app.dataset.s==='slap'&&G?.S)act(1-G.S.turn,'s')};
@@ -1232,7 +1269,7 @@ $('#again').onclick=()=>{const g=G;if(!g?.ended)return;if(g.mode!=='net')return 
 $('#next').onclick=()=>search();
 let sure=0;$('#quit').onclick=e=>{const b=e.currentTarget;if(mode==='wait'||G?.ended||sure){clearTimeout(sure);sure=0;b.classList.remove('sure');b.innerHTML=X;return home()}b.classList.add('sure');b.textContent='خروج؟';sure=setTimeout(()=>{sure=0;b.classList.remove('sure');b.innerHTML=X},2500)};
 const X=$('#quit').innerHTML,mu=()=>$('#snd').classList.toggle('mute',mute);
-$('#snd').onclick=()=>{mute=!mute;LS.set('mute',mute);mu();if(mute)ringer(false);else sfx.pop()};
+$('#snd').onclick=()=>{mute=!mute;LS.set('mute',mute);mu();if(mute){ringer(false);Voice.stop()}else sfx.pop()};
 addEventListener('keydown',e=>{if(e.target.tagName==='INPUT')return;const i='123'.indexOf(e.key);if(i>=0&&e.key.length===1)$('#opts').children[i]?.click()});
 
 mu();markAv();
