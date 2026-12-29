@@ -5,32 +5,57 @@ Everything is posted automatically by **Metricool** (brand id `7830959`, timezon
 holds the whole pipeline. The owner's goal: **+5,000 followers every month**. The page was losing followers when we
 started, so every week is built from what the numbers say (`growth/`).
 
-Two scheduled jobs use this file: the **weekly run** (Thursdays, makes and schedules the next Saturday–Friday) and the
-**daily check** (every day, monitors and logs). Each has its own section below.
+Two scheduled jobs use this file: the **weekly run** (Thursdays, makes and schedules new content when the calendar runs
+low) and the **daily check** (every day, monitors, logs and keeps the 3-a-day rule). Each has its own section below.
+
+## 3 clips a day, drawn at random (owner's rule, 29 Dec 2026)
+
+The page was putting out 4 to 7 videos a day. Salar asked for **at most 3 a day, picked at random from every clip there is,
+the ones already made and the ones still to come**. This rule comes before everything else in this file.
+
+- A clip is any video post on the page: daily reel, trial reel, quote reel, story-series part, game reel, anything made in
+  another chat. Stories are images: they are not clips and are not counted.
+- Metricool is the calendar, `mix.py` draws it (read its first lines). On 29 Dec the 245 clips that were waiting were drawn
+  over 30 Dec 2026 – 21 Mar 2027, 3 a day (2 on the last day). New clips never get a day by hand: `mix.py place` gives them
+  one (`--spread DAYS` mixes a few special clips, like reels for a new game, among the coming days).
+- Not drawn: a story series runs in order, **one part a day at 18:00 Tehran**, because its captions promise the next part
+  («فردا ساعت ۶ عصر»); clips tied to a date (New Year, Valentine, Sepandarmazgan, Nowruz, exam season …) stay on it. They
+  count in the 3.
+- A daily reel owns two stories of the day after it (recall 10:00, mcq 17:00, «از ریلز دیروز»): when the reel moves, they
+  move with it. `mix.py` does that.
+- Because days are drawn, no caption or video may promise "every night", "every day" or "tomorrow" (only the running series
+  does).
+- **Reading the calendar**: `getScheduledPosts` (brandId 7830959, timezone Europe/Rome, `extendedRange` false,
+  `_save_result_to_file` true) from today 00:00 to the last scheduled day, at most 7 days a call, then
+  `python3 mix.py show <the saved files>`.
+- **Moving a post**: `updateScheduledPost` replaces the whole post, so it needs all of its content. Send the `id`, `uuid` and
+  `info` that `mix.py` prints, character by character (the \uXXXX parts are invisible characters: keep them), then read the
+  calendar again and run `python3 mix.py verify <plan> <fresh files>`: it must print OK.
 
 ## The format (keep it)
 
-- A week runs **Saturday to Friday** (the Iranian week). Day N is published on 3 Nov 2026 + (N−1) days.
-- Every day, all times **Tehran time** (plan.py converts them):
+- A content week is 7 numbered days. Up to 29 Dec 2026 day N went out on 3 Nov 2026 + (N−1) days; since then the numbers are
+  only names and `mix.py` draws the date of each clip.
+- The time of day of each kind on the days it is drawn, all **Tehran time** (plan.py and mix.py convert them):
   - 10:00 story 1, **recall**: a word from yesterday's reel, followers reply with its meaning
   - 13:00 story 2, **quiz**: "which letter is silent?" for a new word (not used before)
   - 15:00 **trial reel a**, *vocab*: 4 basic phrases → a stronger word (very tired → exhausted), with the Persian meaning
   - 17:00 story 3, **mcq**: another word from yesterday's reel, 3 meanings to pick from
   - 19:00 **trial reel b**, *mistakes*: 3 sentences Persian speakers get wrong (I am agree → I agree) + a one-line why
-  - 18:00 and 20:00 **Rostam & Sohrab**: two parts a day (each under 3 minutes) of the animated Shahnameh series
-    (owner's request, from 14 Nov 2026). Made and scheduled by its own daily job ("Rostam & Sohrab: next part",
-    see `rostam/README.md`), not by the weekly run; keep 17:30–18:30 and 19:30–20:30 free of other posts.
-  - After Rostam & Sohrab's last part (part 40, ≈ 4 Dec 2026), the same two slots carry the **cartoon story series**,
-    one after another (owner's request, 14 Nov 2026; order in `cartoon/queue.json`): Babak Khorramdin (8 parts),
+  - 18:00 **cartoon story series**, one part a day while a series runs (two a day, 18:00 and 20:00, until 29 Dec 2026), one
+    series after another (owner's request, 14 Nov 2026; order in `cartoon/queue.json`): Babak Khorramdin (8 parts),
     Zahhak & Fereydun (10), Arash the Archer (3), Leyli & Majnun (8), Khosrow & Shirin (10), Hasan Kachal (4),
-    Mah Pishani (5), each part under 3 minutes. Made and scheduled by their own job ("Story series: next part", twice a
-    day, see `cartoon/README.md`); the same slots stay free of other posts.
+    Mah Pishani (5), each part under 3 minutes; the last part goes out on 16 Jan 2027. Made and scheduled by their own job
+    ("Story series: next part", see `cartoon/README.md`). Before them came the 40 parts of **Rostam & Sohrab**
+    (`rostam/README.md`, finished in Dec 2026).
+  - 19:00 to 22:00 **game reels**: reels for Salar's own games («فرار از دست مسعود», «کلمات انگلیسی با پس‌گردنی»), made in
+    their own chats, media branches `media-masoud-*` and `media-pasgardani`.
   - 21:00 **reel**: 4 words on one pronunciation theme (hook banner, 4 words, "which one did you say wrong?")
   - 22:00 story 4, **ask**: invite replies (a word they find hard)
   - 23:00 **quote reel**: a short English quote on a generated night/sunset landscape, then its Persian meaning, over
     calm music (`quote_render.py`, ~6–8 s). Owner's choice: **music only, no voice, no word meanings and no "follow"
     line in the video** (so people re-share it to their stories); the key words, their meanings and the follow line
-    («هر شب یه جمله‌ی انگلیسی با معنی 🤍 فالو کن», added by `write_quote`) go in the caption. Made to be sent to friends; the late-night slot is
+    («جمله‌های انگلیسی با معنی 🤍 فالو کن», added by `write_quote`) go in the caption. Made to be sent to friends; the late-night slot is
     when quote pages get shared most. Not AI-labelled (no synthetic voice).
 - **Trial reels** are Instagram "Trial Reels": shown only to non-followers at first. They are how new people find the page,
   so they must be useful enough to share or save. Rendered by `trial_render.py` (~17–20 s).
@@ -58,21 +83,23 @@ Work in `studio/`. Run each step, read its output, fix problems before moving on
 
 1. **Setup**: `bash setup.sh` (installs packages, voice model ~340 MB, fonts, emoji).
 
-2. **Which days**: the last `content/dayNN.json` is the last day made. On 14 Nov 2026 the owner asked for three months
-   at once: weeks 4–16 (days 19–109, 21 Nov 2026 – 19 Feb 2027) were made and scheduled in one batch. So first check
-   whether the coming Saturday–Friday already has its day files and its posts in Metricool (`getScheduledPosts` for
-   that week): if it does, there is nothing to do; stop (final reply: "No action needed.").
-   Make a new week only when the last made day is less than 9 days away: days N+1 … N+7, the first one a Saturday
-   (`python3 -c "from daygen import *; print(day_date(N+1))"`). If those day files exist but the posts are not in
-   Metricool (a rerun), skip to step 6 and check Metricool for existing posts before scheduling anything.
+2. **Is anything needed?** Read the whole calendar and run `python3 mix.py show <files>` (see "3 clips a day" above). If
+   `days_full_from_tomorrow` is 14 or more there is nothing to make: stop (final reply: "No action needed."). With what was
+   waiting on 29 Dec 2026 that is so until about 7 March 2027.
+   Only when it is less than 14, make **one** content week: days N+1 … N+7, where N is the last `content/dayNN.json` (109 at
+   the time of writing). Which day a clip goes out is drawn in step 10, so nothing in it may depend on its date. If a feast
+   falls in the coming weeks (Nowruz is 21 March), make its clips on purpose and give them their date by hand, inside the 3.
+   If those day files exist but their posts are not in Metricool (a rerun), skip to step 6 and check Metricool for existing
+   posts before scheduling anything.
 
 3. **Read the numbers**: `python3 growth/update.py` and `growth/learnings.md`. Let them steer the week: more themes like
    the best reels, none like the worst; if one trial format has clearly beaten the other for a week (about 2× the views),
-   use that format in both trial slots (pass `slot="15:00"` / `slot="19:00"` and suffixes "a"/"b" as usual).
+   use that format for most of the week's trial reels.
 
-4. **Write the week**: copy `weeks/week02.py` to `weeks/weekWW.py` and replace the 7 `write_day(...)` calls; then add the
-   trial reels (see `weeks/week02_trials.py` for the shape): for each day `write_trial(N, "vocab", [...4 items], (line1, line2), suffix="a")`
-   and `write_trial(N, "mistakes", [...3 items], (line1, line2), suffix="b")`.
+4. **Write the week**: 7 daily reels, 7 quote reels, 7 trial reels (21 clips: a week at 3 a day) and 28 stories. Copy
+   `weeks/week02.py` to `weeks/weekWW.py` and replace the 7 `write_day(...)` calls; then add **one trial reel a day** (see
+   `weeks/week02_trials.py` for the shape), the two formats in turn: `write_trial(N, "vocab", [...4 items], (line1, line2), suffix="a")`
+   on one day, `write_trial(N, "mistakes", [...3 items], (line1, line2), suffix="b")` on the next.
    - Daily reels: one pronunciation theme per day, 4 words each, everyday words a learner meets (≤ 12 letters).
      Themes that work: sounds Iranians replace (th, w/v), silent letters (b, k, w, l, h, g, t, p, n), stress shifts,
      -ed endings, odd vowels (women, busy), extra syllables (comfortable). Avoid long academic words (they flopped).
@@ -126,7 +153,7 @@ Work in `studio/`. Run each step, read its output, fix problems before moving on
 
 8. **Render** (run in the background, a few at a time):
    - `python3 render.py content/dayNN.json` for all 7 days (≈60 s each) → `out/dayNN_reel.mp4` (~19.6 s) + 4 stories.
-   - `python3 trial_render.py content/trialNNa.json` and `…b.json` for all 14 → `out/trialNNa.mp4` etc. (~45 s each).
+   - `python3 trial_render.py content/trialNNa.json` / `…b.json` for all 7 → `out/trialNNa.mp4` etc. (~45 s each).
    - `python3 quote_render.py content/quoteNN.json` for all 7 → `out/quoteNN.mp4` (~30 s each).
    Check each video is 1080×1920 with audio, and look at one frame of each kind.
 
@@ -146,50 +173,58 @@ Work in `studio/`. Run each step, read its output, fix problems before moving on
    ```
    Check one URL of each kind returns 200: `https://raw.githubusercontent.com/english-dya-media/english-dya-media/<branch>/media/<file>`.
 
-10. **Schedule**: `python3 plan.py https://raw.githubusercontent.com/english-dya-media/english-dya-media/<branch>/media N+1 N+7 > build/plan.json`.
-    First call Metricool `getScheduledPosts` for that date range: if posts already exist there, don't duplicate them.
-    Then call `createScheduledPost` once per item with `blogId: "7830959"`, `date: item.date`, `info: item.info`
-    (56 posts: 7 reels, 7 quote reels, 14 trial reels, 28 stories; the 28 videos carry Instagram and YouTube).
-    Finally `getScheduledPosts` again: expect all of them PENDING (both networks on video posts), media copied to
-    static.metricool.com, trial reels with type TRIAL_REEL.
+10. **Schedule**: `python3 plan.py https://raw.githubusercontent.com/english-dya-media/english-dya-media/<branch>/media N+1 N+7 > build/plan.json`
+    builds the posts; `python3 mix.py place build/plan.json <the saved calendar files> --out build/mixed.json` gives every
+    clip a random free place (never more than 3 a day) and puts the stories where they belong. Read its `notes`. If posts of
+    these days are already in the calendar, don't duplicate them.
+    Make the `move` calls first if there are any (`updateScheduledPost`: blogId, id, uuid, info), then call
+    `createScheduledPost` once per `create` item with `blogId: "7830959"`, `date: item.date`, `info: item.info` (49 posts: 7
+    reels, 7 quote reels, 7 trial reels, 28 stories; the 21 videos carry Instagram and YouTube).
+    Finally read the calendar again: `python3 mix.py verify build/mixed.json <fresh files>` must print OK; expect all of them
+    PENDING (both networks on video posts), media copied to static.metricool.com, trial reels with type TRIAL_REEL.
 
 11. **Save**: commit `content/` and `weeks/` to `main` (`git fetch origin main` and rebase first; the daily check also
     pushes to main) and push.
 
-12. **Clean up**: delete media branches whose last day is before today (their posts are published and Metricool keeps its
-    own copy): `git push origin --delete media-YYYY-MM-DD`. Never delete the branch of a week that still has posts to go.
-    Leave `media-rostam-*` branches and the cartoon series' `media-<series>-p*` branches (babak, zahhak, arash, leyli,
-    khosrow, hasan, mahpishani) alone: their own jobs clean them up.
+12. **Clean up**: delete a week's media branch only when all of its clips are published (`mix.py tag` shows what is still
+    waiting; a clip can now wait for weeks): `git push origin --delete media-YYYY-MM-DD`. Leave `media-rostam-*`,
+    `media-masoud-*`, `media-pasgardani` and the cartoon series' `media-<series>-p*` branches (babak, zahhak, arash, leyli,
+    khosrow, hasan, mahpishani) alone.
 
 13. **Final reply** (goes to Salar's phone; English): He wants no reports or analysis of Instagram or YouTube unless he asks. If nothing failed and nothing needs him, reply only "No action needed." Otherwise one or two short lines: what failed and what he has to do.
 
 ## Daily check
 
-Monitoring only: no new content. Work in `studio/` (no setup needed). "Now" is the Rome time when you run.
+No new content: monitoring, plus the 3-a-day rule. Work in `studio/` (no setup needed). "Now" is the Rome time when you run.
 
 1. **Did yesterday's posts go out?** `getScheduledPosts` from yesterday 00:00 to now (Rome, `extendedRange` false).
    Every post whose time has passed should be PUBLISHED. For a post in ERROR (or still PENDING over an hour after its
    time): schedule it again once with `createScheduledPost` — same media (its static.metricool.com URL), text and
-   instagramData type, `autoPublish` true, at least 20 minutes from now and not within 30 minutes of another post.
-   Never touch posts that are PUBLISHED or still in the future. Don't repost something already re-posted the day before.
+   instagramData type, `autoPublish` true, at least 20 minutes from now and not within 30 minutes of another post. A clip
+   goes on today only if today has fewer than 3 others, else on the first day with room (step 2 shows it).
+   Never touch posts that are PUBLISHED, nor waiting ones except as step 2 says. Don't repost something already re-posted the day before.
    Video posts carry two networks: if only one failed, re-schedule that network alone (a YouTube-only copy with the
    same `youtubeData`, or an Instagram-only copy) so the other is never posted twice. If YouTube refused because of
    its daily upload limit, put the copy on the next day at a free time (not within 30 minutes of another video).
 
-2. **Pull the numbers** with `getAnalyticsDataByMetrics` (brand 7830959):
+2. **Keep 3 clips a day.** Read the calendar from today to 14 days ahead (two calls) and run `python3 mix.py show <files>`.
+   `days_over_3` empty: go on. If a day has more than 3 (a clip added in some chat, a post scheduled again), read the rest of
+   the calendar up to its last day too, run `python3 mix.py check <all files> --out build/mix.json` and make exactly its `move`
+   calls with `updateScheduledPost`; then `verify` (see "3 clips a day" above). Anything it leaves under `note:` goes in your
+   final reply. This is the only change you may make to posts that are waiting.
+
+3. **Pull the numbers** with `getAnalyticsDataByMetrics` (brand 7830959):
    - followers, from 8 days ago to today: `IGEV01` followers, `IGEV43` gained, `IGEV44` lost, `IGEV06` reach.
      Each row is `[followers, gained, lost, reach, "YYYYMMDD"]`; the latest days are often null (not in yet).
    - reels, from 15 days ago to today: `IGRE02` published (UTC yyyyMMddHHmmss), `IGRE06` url, `IGRE11` reach,
      `IGRE23` views, `IGRE10` likes, `IGRE07` comments, `IGRE12` saves, `IGRE21` shares, `IGRE24` avg watch (s),
      `IGRE28` view rate (%, viewers past 3 s).
-   - Tag each reel by matching its url with `publicUrl` of the published posts (`getScheduledPosts` over the same 15
-     days, or the time if no match: daily reels go out at 21:00 Tehran, trial reels at 15:00/19:00): `dayNN` + kind
-     `reel` for daily reels, `trialNN…` + kind `trial` for trial reels, `quoteNN` + kind `quote` for quote reels
-     (23:00 Tehran; the media file name says which), Rostam & Sohrab parts (18:00 and 20:00 Tehran, caption starts with
-     «🎬 قسمت … از داستان رستم و سهراب») `rostamNN` + kind `series`, cartoon series parts (same slots, caption starts
-     with «🎬 قسمت … از داستان <series_fa>» of a series in `cartoon/queue.json`, e.g. بابک خرمدین) `<series>NN`
-     (`babak03`, `zahhak01` …) + kind `series`, anything else kind `promo` with a short tag
-     (e.g. `presenter`).
+   - Tag each reel by matching its url with `publicUrl` of the published posts: `getScheduledPosts` over the same 15 days,
+     saved to files, then `python3 mix.py tag <files>` prints each post's urls with its tag and kind (`dayNN` + `reel`,
+     `trialNN…` + `trial`, `quoteNN` + `quote`, `<series>NN` such as `khosrow05` + `series`; it matches titles and captions,
+     because the time of day no longer says what a clip is). `tag` null: a game reel or one-off clip, kind `promo` with a
+     short tag of your own (`masoud03`, `pasgardani01`, `presenter` …; the caption says which). Rostam & Sohrab parts
+     (caption «🎬 قسمت … از داستان رستم و سهراب»): `rostamNN` + kind `series`.
    - YouTube channel, from 8 days ago to today: `YTEV01` subscribers, `YTEV02` views, `YTEV05` gained, `YTEV06` lost
      (rows `[subscribers, views, gained, lost, "YYYYMMDD"]`). YouTube's numbers come in 2–3 days late: the newest days
      often have subscribers only.
@@ -203,21 +238,23 @@ Monitoring only: no new content. Work in `studio/` (no setup needed). "Now" is t
      `yt_shorts`) and run `python3 growth/update.py build/today.json`. Its report has the month-to-date gain against
      the 5,000 goal, then YouTube: subscribers, views a day and every Short next to the same video's Instagram views.
 
-3. **Learn**: update `growth/learnings.md` (keep it under ~50 lines, keep its sections): the best and worst reels of the
+4. **Learn**: update `growth/learnings.md` (keep it under ~50 lines, keep its sections): the best and worst reels of the
    last 14 days with theme/format and numbers, how trial reels compare with daily reels, how each kind does on YouTube
    compared with Instagram and the subscriber trend, and 1–3 concrete instructions for the next weekly run. Only claim
    what the numbers show. Add a line to "Changes made" only if something changed.
 
-4. **Save**: commit `growth/` to `main` (`git pull --rebase origin main` first) and push.
+5. **Save**: commit `growth/` to `main` (`git pull --rebase origin main` first) and push.
 
-5. **Final reply** (goes to Salar's phone; English): no numbers — he wants no reports or analysis of Instagram or YouTube unless he asks. If nothing failed and nothing needs him, reply only "No action needed." Otherwise one or two short lines: what failed and what he has to do.
+6. **Final reply** (goes to Salar's phone; English): no numbers — he wants no reports or analysis of Instagram or YouTube unless he asks. If nothing failed and nothing needs him, reply only "No action needed." Otherwise one or two short lines: what failed and what he has to do.
    A post that failed and was re-scheduled needs nothing from him. The numbers stay in `growth/` for the weekly run
    and for when he asks.
 
 ## Rules
 
-- Never publish immediately, edit or delete existing Metricool posts, or change account settings. (The one exception:
-  the daily check re-schedules a post that failed, as a new post.)
+- Never more than 3 clips a day (see "3 clips a day" above).
+- Never publish immediately, edit or delete existing Metricool posts, or change account settings. Two exceptions: the daily
+  check re-schedules a post that failed, as a new post; and `mix.py` may move clips (and their stories) that are still
+  waiting to another day, with nothing else about them changed.
 - If something fails halfway (e.g. scheduling stops at post 20), stop, don't retry blindly, and report exactly which
   posts were created so nothing is duplicated.
 - Keep the visual style and file formats; the owner approved them.

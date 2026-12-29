@@ -77,7 +77,7 @@ def write_trial(day, kind, items, cap, suffix="", slot=None, headline=None, head
 # Quote reels: one a day at 23:00 Tehran (late-night scrolling). Rendered by quote_render.py.
 QUOTE_SLOT = "23:00"
 QUOTE_TAGS = "#جملات_انگلیسی #متن_انگلیسی_با_ترجمه #جملات_انگیزشی #زبان_انگلیسی #آموزش_زبان_انگلیسی #quotes"
-QUOTE_CTA = f"هر شب یه جمله{ZW}ی انگلیسی با معنی 🤍 فالو کن"
+QUOTE_CTA = f"جمله{ZW}های انگلیسی با معنی 🤍 فالو کن"
 PALETTES = ["night", "sunset", "mist", "dusk", "mono", "rose", "forest"]
 # A different topic every day; the same topic may come back only after a week.
 QUOTE_TOPICS = ["peace of mind", "trying again", "self-belief", "patience", "hard work", "friendship", "love",

@@ -1,8 +1,9 @@
 # Cartoon story series for @english_dya
 
 Persian stories told as **2D cartoon reels in English** (English voices, English + Persian subtitles), in parts of
-under 3 minutes, posted through Metricool (brand `7830959`) **after Rostam & Sohrab ends**: two parts a day at
-**18:00 and 20:00 Tehran**, one series after another in the order of `queue.json`:
+under 3 minutes, posted through Metricool (brand `7830959`) **after Rostam & Sohrab ends**: **one part a day at 18:00
+Tehran**, one series after another in the order of `queue.json`. (Until 29 Dec 2026 it was two parts a day, 18:00 and
+20:00. Since then the page puts out at most 3 clips a day, all kinds together: see "3 clips a day" in `../RUNBOOK.md`.)
 
 | # | series (folder) | parts | source | state |
 |---|---|---|---|---|
@@ -40,7 +41,7 @@ silhouettes for Babak) and left the number of parts to us (by the length of each
   emoji, US pronunciation in Persian letters and the meaning (story words a learner can use; no names; spell the sound as the
   daily lessons do, look the word up in `../content/`: no اِ before an s at the start of a word, «سْتُون» and not «اِستون», the page
   teaches exactly that mistake), the source
-  line, when the next part comes («امشب ساعت ۸» / «فردا ساعت ۶ عصر») + follow line, 5 hashtags. A series' last part
+  line, when the next part comes («فردا ساعت ۶ عصر») + follow line, 5 hashtags. A series' last part
   announces the next series. AI label on (synthetic voices).
 - **YouTube**: every part also goes to the page's YouTube channel as a Short in the same Metricool post (providers
   instagram + youtube, `youtubeData` from `../youtube.py` kind "series", tags from `yt_tags` in parts.json), like all
@@ -122,20 +123,25 @@ The scheduled job "Story series: next part" runs this twice a day. Work in `stud
    سهراب») is in Metricool (pending or published) or `../rostam/parts.json` has a date for part 40.
 2. **Make** the next part(s) in queue order (`next_to_make`), as above: two parts if there is time, else one done well. (All 48 parts are made: `next_to_make` is null, only step 3 is left.)
 3. **Schedule** (only when Rostam & Sohrab has finished scheduling): parts go out strictly in queue order (series by
-   series, part by part); stop at the first part that isn't made. Fill the free slots up to 10 days ahead:
-   `python3 plan_parts.py slots "<YYYY-MM-DD HH:MM Tehran of the last scheduled post among Rostam's part 40 and the
-   cartoon parts>" <count>`, check in Metricool that nothing else is within 30 minutes of each slot, look at each part once more with
-   `checkfile.py` (take the file with `git fetch --depth 1 origin <branch>` + `git show FETCH_HEAD:media/…`: a post is never changed afterwards), fill `date`/`slot`
-   in `S/parts.json`, `python3 plan_parts.py S N …` and `createScheduledPost` for each (blogId "7830959", date = item
-   date, info = item info). Expect PENDING on both networks (Instagram reel + YouTube Short) with the media copied to
-   static.metricool.com. Commit. (All 48 parts were scheduled by 28 Dec 2026, the last one, Mah Pishani part 5, for
-   7 Jan 2027 at 20:00 Tehran: `next_to_schedule` is null and nothing is left to do; the job can be turned off.)
+   series, part by part); stop at the first part that isn't made. One part a day at 18:00 Tehran, up to 10 days ahead.
+   Look at each part once more with `checkfile.py` (take the file with `git fetch --depth 1 origin <branch>` +
+   `git show FETCH_HEAD:media/…`). Take the days from `python3 plan_parts.py slots "<YYYY-MM-DD HH:MM Tehran of the last
+   scheduled cartoon part>" <count>` (at least 2 days from now), fill `date`/`slot` in `S/parts.json` and write the posts:
+   `python3 plan_parts.py S N … > build/items.json`. The page allows 3 clips a day, so the part has to take a place: read the
+   whole calendar as `../RUNBOOK.md` ("3 clips a day") says and run `python3 ../mix.py place build/items.json <calendar files>
+   --series --out build/mixed.json`. Check that its days are the same as in `parts.json`, make its `move` calls
+   (`updateScheduledPost`), then its `create` calls (`createScheduledPost`, blogId "7830959", date, info), read the calendar
+   again and run `python3 ../mix.py verify build/mixed.json <fresh files>`. Expect PENDING on both networks (Instagram reel +
+   YouTube Short) with the media copied to static.metricool.com. Commit. (All 48 parts are scheduled; on 29 Dec 2026 they were
+   spread to one a day, the last one, Mah Pishani part 5, for 16 Jan 2027 at 18:00 Tehran: `next_to_schedule` is null and
+   nothing is left to do; the job can be turned off.)
 4. **Clean up**: delete `media-<series>-*` branches whose parts are all published (scheduled runs are refused: `git push
    --delete` answers 403; then leave them for the owner, Metricool keeps its own copy of the media).
 5. **Final reply** (goes to Salar's phone; English): He wants no reports or analysis of Instagram or YouTube unless he asks. If nothing failed and nothing needs him, reply only "No action needed." Otherwise one or two short lines: what failed and what he has to do. When all 48 parts are scheduled, say this job can be turned off.
 
 If you can't finish a part, schedule nothing half-done and report what's missing. Never schedule a part twice or out of
-order, never before Rostam & Sohrab's part 40, never publish immediately; never edit or delete existing Metricool posts.
+order, never before Rostam & Sohrab's part 40, never publish immediately; never edit or delete existing Metricool posts,
+except the date changes that `mix.py` prints to keep the page at 3 clips a day.
 
 ## Layout rules (learned on Babak parts 1–2)
 

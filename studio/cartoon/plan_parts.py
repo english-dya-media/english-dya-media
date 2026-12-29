@@ -1,10 +1,11 @@
-"""Captions, slots and Metricool items for the cartoon story series (two parts a day, 18:00 and 20:00 Tehran,
-series after series in the order of queue.json, starting after Rostam & Sohrab's last part).
+"""Captions, slots and Metricool items for the cartoon story series (one part a day at 18:00 Tehran, because the page puts
+out at most 3 clips a day since 29 Dec 2026, see ../RUNBOOK.md; before that two, 18:00 and 20:00), series after series in
+the order of queue.json.
 
 python3 plan_parts.py status                          -> every series: parts made / scheduled, what comes next
 python3 plan_parts.py <series> <part> [<part> …]      -> JSON list of {"date", "label", "info"} for createScheduledPost
 python3 plan_parts.py slots "<YYYY-MM-DD HH:MM>" <n>  -> the next n Tehran slots after that Tehran time (never < 2 h from now)
-A part's entry in <series>/parts.json needs: title_fa, date (Tehran day), slot ("18:00"/"20:00"), media (branch/path),
+A part's entry in <series>/parts.json needs: title_fa, date (Tehran day), slot ("18:00"), media (branch/path),
 cover_ms, summary (2 lines), words ([emoji, english, pronunciation in Persian letters, meaning]); optional episode/source.
 """
 import json, os, sys
@@ -19,7 +20,7 @@ import youtube                  # every part also goes to YouTube as a Short, in
 RAW = "https://raw.githubusercontent.com/english-dya-media/english-dya-media/"
 FA = str.maketrans("0123456789", "۰۱۲۳۴۵۶۷۸۹")
 TEH, ROME = ZoneInfo("Asia/Tehran"), ZoneInfo("Europe/Rome")
-SLOTS = ("18:00", "20:00")
+SLOTS = ("18:00",)
 
 
 def next_series(name):
@@ -35,7 +36,7 @@ def caption(name, cfg, n):
     lines += [f"{e} {en} = {pr} ({fa})" for e, en, pr, fa in p["words"]]
     src = p.get("source") or cfg.get("sources", {}).get(str(p.get("episode", ""))) or cfg["source"]
     lines += ["", src, ""]
-    when = "امشب ساعت ۸" if p.get("slot", "20:00") == "18:00" else "فردا ساعت ۶ عصر"
+    when = "فردا ساعت ۶ عصر"        # one part a day
     nxt = (cfg["titles"].get(str(n + 1)) or [None])[0]
     if nxt:
         lines.append(f"قسمت {str(n + 1).translate(FA)} «{nxt}» {when} 🌙")

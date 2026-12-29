@@ -5,6 +5,8 @@ e.g. python3 plan.py https://raw.githubusercontent.com/english-dya-media/english
 
 Each item: {"date": "<ISO with Rome offset>", "label": "...", "info": "<JSON string for createScheduledPost>"}
 Slots in the content files are Tehran time; they are converted here, so daylight-saving changes in Italy are handled.
+The dates in this list are only the content files' own: since 29 Dec 2026 `mix.py place` draws the real ones (at most 3
+clips a day, see RUNBOOK.md) before anything is scheduled.
 """
 import glob, json, os, sys
 import youtube

@@ -36,6 +36,9 @@ Goal: **+5,000 followers a month** (≈ +167 a day net). Numbers: `python3 growt
   Quotes are swiped (≈1 s avg). Series parts 3–65 (zahhak04: 12, IG 1,702; leyli01: 26, IG 954).
 
 ## Changes made
+- 2026-12-29: **at most 3 clips a day, drawn at random from all of them** (owner's rule; before: 4–7 a day). Story series one
+  part a day instead of two. The 10 «پس‌گردنی» game reels and the «مسعود» reels are in the draw. Compare reach per clip
+  before and after.
 - 2026-11-08: trial reels started (one a day at 19:00 Tehran, alternating "mistakes" and "vocab"), shown to non-followers.
 - 2026-11-12: quote reels started (23:00 Tehran, music only).
 - 2026-11-14: every video also goes to YouTube as a Short (same Metricool post); the 53 earlier videos were posted
@@ -49,7 +52,7 @@ Goal: **+5,000 followers a month** (≈ +167 a day net). Numbers: `python3 growt
 - Find out what promo1204, promo1209 and promo1210 were (posted outside Metricool, ~21:30, ~23:20 and ~12:15 Tehran)
   and make more in that format: promo1204/1209 had 13.7k/3.2k views, 57–69% view rate, 51–61 shares.
 - Story series: Babak ≈610, Zahhak ≈510 for its other 9 parts; part 4 «two cooks» reached 1,660 (36.8%) while
-  the others got 392–685; Leyli opened strong (954, 35.8%) but parts 3–7 fell to 257–523 — look at what part 4's hook/opening did differently; keep two parts a day without gaps.
+  the others got 392–685; Leyli opened strong (954, 35.8%) but parts 3–7 fell to 257–523 — look at what part 4's hook/opening did differently; keep one part a day without gaps (3-a-day rule since 29 Dec).
 - Trial reels: 11 of 30 got 0 IG views on 13–27 Dec, mostly the 15:00 vocab slot — keep watching; their YouTube copies
   still get ≈260. Try more basic everyday sentences (trial44b 49.1%, trial45b 46.8%) and everyday-American vocab
   (trial42a 47.7%, trial52a 41.5%; on YouTube trial44a 558).

@@ -11,8 +11,7 @@
  ],
  "source": "📖 منبع: قصه‌ی عامیانه‌ی ایرانی (روایت‌های شفاهی)؛ این بازگویی ماست",
  "slots_tehran": [
-  "18:00",
-  "20:00"
+  "18:00"
  ],
  "titles": {
   "1": [
@@ -37,8 +36,8 @@
    "title_fa": "حسن تنبل",
    "title_en": "Lazy Hasan",
    "episode": 1,
-   "date": "2027-01-03",
-   "slot": "20:00",
+   "date": "2027-01-08",
+   "slot": "18:00",
    "media": "media-hasan-p01c/media/hasan_part01.mp4",
    "cover_ms": 9300,
    "duration": 120.0,
@@ -97,7 +96,7 @@
    "title_fa": "دیو و تخم‌مرغ",
    "title_en": "The Div and the Egg",
    "episode": 2,
-   "date": "2027-01-04",
+   "date": "2027-01-09",
    "slot": "18:00",
    "media": "media-hasan-p02d/media/hasan_part02.mp4",
    "cover_ms": 8300,
@@ -157,8 +156,8 @@
    "title_fa": "چهل‌گیس",
    "title_en": "Chehel Gis",
    "episode": 3,
-   "date": "2027-01-04",
-   "slot": "20:00",
+   "date": "2027-01-10",
+   "slot": "18:00",
    "media": "media-hasan-p03c/media/hasan_part03.mp4",
    "cover_ms": 8300,
    "duration": 129.0,
@@ -217,7 +216,7 @@
    "title_fa": "شیشه‌ی عمر",
    "title_en": "The Glass of Life",
    "episode": 4,
-   "date": "2027-01-05",
+   "date": "2027-01-11",
    "slot": "18:00",
    "media": "media-hasan-p04d/media/hasan_part04.mp4",
    "cover_ms": 7700,
