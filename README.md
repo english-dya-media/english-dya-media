@@ -8,6 +8,7 @@ GitHub Pages publishes this branch (`gh-pages`, root). The rest of the repositor
   The Instagram page and the Telegram channel (https://t.me/EnglishDYA) are linked at the bottom.
 - `items.js` the list, newest first.
 - `masoud/` one folder per game.
+- `pasgardani/` کلمات انگلیسی با پس‌گردنی, a two-player online word duel, no server of ours: players meet through free public MQTT relays (`BROKERS` in its `index.html`), which carry only a nickname, a hair style and the answers. If the game gets busy, move it to a dedicated relay by changing that one line.
 - `fonts/`, `lib/three.min.js` (r160) shared by all games.
 - `amar.html` play counts for the owner. It also follows `items.js`.
 - `seda.html` sound test page for iPhones, can be removed.
