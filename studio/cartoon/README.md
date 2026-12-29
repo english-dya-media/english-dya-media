@@ -134,10 +134,10 @@ The scheduled job "Story series: next part" runs this twice a day. Work in `stud
    again and run `python3 ../mix.py verify build/mixed.json <fresh files>`. Expect PENDING on both networks (Instagram reel +
    YouTube Short) with the media copied to static.metricool.com. Commit. (All 48 parts are scheduled; on 29 Dec 2026 they were
    spread to one a day, the last one, Mah Pishani part 5, for 16 Jan 2027 at 18:00 Tehran: `next_to_schedule` is null and
-   nothing is left to do; the job can be turned off.)
+   nothing is left to do. Salar, 29 Dec 2026: let the stories run until they are finished.)
 4. **Clean up**: delete `media-<series>-*` branches whose parts are all published (scheduled runs are refused: `git push
    --delete` answers 403; then leave them for the owner, Metricool keeps its own copy of the media).
-5. **Final reply** (goes to Salar's phone; English): He wants no reports or analysis of Instagram or YouTube unless he asks. If nothing failed and nothing needs him, reply only "No action needed." Otherwise one or two short lines: what failed and what he has to do. When all 48 parts are scheduled, say this job can be turned off.
+5. **Final reply** (goes to Salar's phone; English): He wants no reports or analysis of Instagram or YouTube unless he asks. If nothing failed and nothing needs him, reply only "No action needed." Otherwise one or two short lines: what failed and what he has to do. Don't mention turning this job off before the last part is out (16 Jan 2027, 18:00 Tehran); once it is published on Instagram and YouTube, the job turns itself off and says so in one line.
 
 If you can't finish a part, schedule nothing half-done and report what's missing. Never schedule a part twice or out of
 order, never before Rostam & Sohrab's part 40, never publish immediately; never edit or delete existing Metricool posts,

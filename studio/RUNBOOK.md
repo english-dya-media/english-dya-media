@@ -32,6 +32,30 @@ the ones already made and the ones still to come**. This rule comes before every
   `info` that `mix.py` prints, character by character (the \uXXXX parts are invisible characters: keep them), then read the
   calendar again and run `python3 mix.py verify <plan> <fresh files>`: it must print OK.
 
+### «بذار تو لیست قرعه‌کشی»: put a clip in the draw list
+
+Salar, 29 Dec 2026: the stories run on until they are finished, and for any other clip we make he will say «بذار تو لیست
+قرعه‌کشی» ("put it in the draw list"). So a clip made with him in a chat is shown to him first; it is not uploaded or
+scheduled before he says so. (The weekly run's own lessons go into the draw without asking.) When he says it, from any chat:
+
+1. Upload the finished mp4 (1080×1920, H.264 + AAC, under 3 minutes) to its own new branch `media-<name>`, as in step 9 of
+   the weekly run, and check that its raw URL answers 200.
+2. Write `build/clips.json`, one item per clip. No date: `mix.py` fills it in. `isAiGenerated` / `isAiGeneratedContent` are
+   true when the pictures or the voices are AI. No "tomorrow", "every night" or "today" in the caption.
+   ```
+   [{"label": "<short name>", "info": {"autoPublish": true, "draft": false, "media": ["<raw URL>"],
+     "providers": [{"network": "instagram"}, {"network": "youtube"}],
+     "text": "<Persian caption, share or save line, follow line, 5 hashtags>", "videoCoverMilliseconds": 500,
+     "instagramData": {"type": "REEL", "isAiGenerated": true, "showReelOnFeed": true},
+     "youtubeData": {"title": "<hook> | <English words> #shorts", "type": "short", "privacy": "public", "tags": ["english", "…"],
+                     "category": "EDUCATION", "madeForKids": false, "isAiGeneratedContent": true}}}]
+   ```
+3. Read the calendar (above) and draw: `python3 mix.py place build/clips.json <files> --spread 30 --out build/m.json`. Each
+   clip gets a random day in the next 30 days (more than 15 clips: 2 days per clip); the clip that makes room for it goes to
+   the end of the calendar. A clip that belongs to a date is not drawn: give it its day by hand, inside the 3.
+4. Make the `move` calls, then the `create` calls, read the calendar again and run `mix.py verify`.
+5. Tell him in one line which day(s) it got.
+
 ## The format (keep it)
 
 - A content week is 7 numbered days. Up to 29 Dec 2026 day N went out on 3 Nov 2026 + (N−1) days; since then the numbers are
