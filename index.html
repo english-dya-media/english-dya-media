@@ -45,10 +45,12 @@ main{position:relative;width:min(100% - 20px,520px);margin-inline:auto;flex:1;ba
 .line{display:none;font-size:clamp(15px,4.250vw,17px)}
 .go{display:grid;place-items:center;margin-top:auto;min-height:50px;border-radius:14px;background:var(--lamp);color:var(--ink);font:400 23px/1 var(--disp);padding-bottom:4px;box-shadow:inset 0 -5px 0 var(--lamp2)}
 .flat:active .go{transform:translateY(3px);box-shadow:inset 0 -2px 0 var(--lamp2)}
-.flat:first-child{grid-column:1/-1}
-.flat:first-child .name{font-size:clamp(30px,9.200vw,40px);gap:12px}.flat:first-child .no{min-width:44px;height:44px;border-radius:8px;font-size:22px}
-.flat:first-child .name{margin-bottom:5px}.flat:first-child .line{display:block;margin-bottom:12px}
-.flat:first-child .go{min-height:66px;border-radius:18px;font-size:32px;box-shadow:inset 0 -6px 0 var(--lamp2)}
+body:not([data-many]) .flat{grid-column:1/-1}
+body:not([data-many]) .flat .name{font-size:clamp(30px,9.200vw,40px);gap:12px}body:not([data-many]) .flat .no{min-width:44px;height:44px;border-radius:8px;font-size:22px}
+body:not([data-many]) .flat .name{margin-bottom:5px}body:not([data-many]) .flat .line{display:block;margin-bottom:12px}
+body:not([data-many]) .flat .go{min-height:66px;border-radius:18px;font-size:32px;box-shadow:inset 0 -6px 0 var(--lamp2)}
+/* وقتی بیشتر از یک بازی هست، همه‌ی پنجره‌ها هم‌اندازه‌اند؛ پنجره‌ی بزرگ فقط برای وقتی است که یک بازی باشد */
+[data-many] #flats{column-gap:22px}[data-many] .name{font-size:clamp(18px,5.3vw,23px);gap:8px;margin-block:17px 6px}[data-many] .line{display:block;font-size:14.5px;line-height:1.65;margin-bottom:14px}
 /* پنجره‌ی خاموش: جای بازی بعدی */
 .next{position:relative;margin-top:34px;padding:30px 16px 0;display:grid;grid-template-columns:104px 1fr;gap:4px 18px;align-items:center}
 .next::before{content:"";position:absolute;inset:0 -10px auto;height:12px;background:var(--slab);border-radius:3px}
@@ -59,10 +61,10 @@ main{position:relative;width:min(100% - 20px,520px);margin-inline:auto;flex:1;ba
 .links a{display:grid;place-items:center;min-height:54px;padding:4px 10px 6px;border-radius:14px;background:#fff;color:#1d2264;font-size:17px;font-weight:800;text-align:center;text-decoration:none}
 .links a:active{transform:translateY(2px)}
 a:focus-visible{outline:4px solid #fff;outline-offset:4px;border-radius:6px}
-@media (max-height:660px) and (max-width:600px){h1{font-size:clamp(56px,17vw,80px)}.roof{height:42px}#flats{padding-top:20px}.flat:first-child .win{width:80%;align-self:center}.flat:first-child .sill{width:calc(80% + 14px);align-self:center}.flat:first-child .go{min-height:60px}}
+@media (max-height:660px) and (max-width:600px){h1{font-size:clamp(56px,17vw,80px)}.roof{height:42px}#flats{padding-top:20px}body:not([data-many]) .flat .win{width:80%;align-self:center}body:not([data-many]) .flat .sill{width:calc(80% + 14px);align-self:center}body:not([data-many]) .flat .go{min-height:60px}}
 @media (min-width:820px){
  main{width:min(100% - 80px,560px)}[data-many] main{width:min(100% - 80px,1080px)}
- #flats{padding:34px 34px 0}[data-many] #flats{grid-template-columns:repeat(3,1fr);gap:40px 30px}[data-many] .flat:first-child{grid-column:span 2;grid-row:span 2}
+ #flats{padding:34px 34px 0}[data-many] #flats{grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:40px 30px}[data-many] .name{font-size:28px}[data-many] .line{font-size:16px}
  .next{padding-inline:34px}
 }
 @media (prefers-reduced-motion:reduce){.snow::before{animation:none!important}}
