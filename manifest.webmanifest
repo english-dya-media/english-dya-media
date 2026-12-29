@@ -1,16 +1,15 @@
 {
- "name": "فرار از دست مسعود",
- "short_name": "فرار از مسعود",
- "description": "بخاری رو روشن کن و از دست آقا مسعود در برو!",
+ "name": "بازی‌خونه",
+ "short_name": "بازی‌خونه",
+ "description": "بازی‌های پیج english_dya",
  "lang": "fa",
  "dir": "rtl",
  "start_url": "./",
  "scope": "./",
  "id": "./",
  "display": "standalone",
- "orientation": "any",
- "background_color": "#5e0d1c",
- "theme_color": "#5e0d1c",
+ "background_color": "#0d1136",
+ "theme_color": "#0d1136",
  "categories": [
   "games"
  ],

@@ -2,49 +2,50 @@
 <html lang="fa" dir="rtl">
 <head>
 <meta charset="utf-8">
-<title>آمار فرار از دست مسعود</title>
+<title>آمار بازی‌خونه</title>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
-<meta name="theme-color" content="#5e0d1c">
+<meta name="theme-color" content="#0d1136">
 <link rel="icon" href="icon-192.png"><link rel="apple-touch-icon" href="icon-180.png">
 <style>
-@font-face{font-family:Lalezar;src:url(lalezar-fa.woff2) format('woff2')}
-@font-face{font-family:Vazirmatn;font-weight:100 900;src:url(vazirmatn-fa.woff2) format('woff2')}
+@font-face{font-family:Lalezar;font-weight:400;font-display:swap;src:url(fonts/lalezar-fa.woff2) format('woff2');unicode-range:U+0600-06FF,U+0750-077F,U+0870-088E,U+200C-200E,U+2010-2011,U+204F,U+2E41,U+FB50-FDFF,U+FE70-FEFC}@font-face{font-family:Lalezar;font-weight:400;font-display:swap;src:url(fonts/lalezar-en.woff2) format('woff2');unicode-range:U+0000-00FF}@font-face{font-family:Vazirmatn;font-weight:100 900;font-display:swap;src:url(fonts/vazirmatn-fa.woff2) format('woff2');unicode-range:U+0600-06FF,U+0750-077F,U+0870-088E,U+200C-200E,U+2010-2011,U+204F,U+2E41,U+FB50-FDFF,U+FE70-FEFC}@font-face{font-family:Vazirmatn;font-weight:100 900;font-display:swap;src:url(fonts/vazirmatn-en.woff2) format('woff2');unicode-range:U+0000-00FF}
 *{box-sizing:border-box;margin:0}
-body{min-height:100svh;display:grid;place-content:center;justify-items:center;gap:18px;padding:24px 16px;background:#7d1226;color:#fff;font:500 16px/1.7 Vazirmatn,Tahoma,sans-serif}
-h1{font:400 38px/1.1 Lalezar,Tahoma,sans-serif}
-main{width:min(400px,calc(100vw - 32px));background:#fff;color:#3a0711;border-radius:22px;padding:8px 22px;box-shadow:0 14px 34px #2a040a80}
-main div{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:16px 0}
-main div+div{border-top:2px dashed #e7c9c4}
-dt,span{font-size:18px;font-weight:800}
-small{display:block;font-size:14px;font-weight:600;color:#0a7a52;min-height:24px}
-b{font:400 58px/1 Lalezar,Tahoma,sans-serif;color:#c81e36}
-button{width:min(400px,calc(100vw - 32px));min-height:58px;border:0;border-radius:18px;background:#ff7a1a;color:#2b0a08;font:400 25px/1 Lalezar,Tahoma,sans-serif;box-shadow:inset 0 -5px 0 #d9560a}
+body{min-height:100svh;display:grid;align-content:center;justify-items:center;gap:16px;padding:28px 16px;background:linear-gradient(#0d1136,#2a3190) #2a3190;color:#fff;font:500 16px/1.7 Vazirmatn,Tahoma,sans-serif}
+h1{font:400 40px/1.1 Lalezar,Tahoma,sans-serif;color:#ffd43b}
+main{display:grid;gap:14px;width:min(420px,100%)}
+section{background:#fff;color:#1d2264;border-radius:20px;padding:12px 20px 14px}
+h2{font:400 25px/1.3 Lalezar,Tahoma,sans-serif}
+div{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:8px 0}
+div+div{border-top:2px dashed #d5d8f5}
+span{font-size:17px;font-weight:800}
+small{display:block;font-size:14px;font-weight:600;color:#0a7a52}
+b{font:400 48px/1 Lalezar,Tahoma,sans-serif;color:#1767c4}
+button{width:min(420px,100%);min-height:58px;border:0;border-radius:18px;background:#ffd43b;color:#14162e;font:400 25px/1 Lalezar,Tahoma,sans-serif;box-shadow:inset 0 -5px 0 #dba70f}
 button:active{transform:translateY(3px)}button:disabled{opacity:.6}button:focus-visible{outline:3px solid #fff;outline-offset:3px}
-p{max-width:36ch;text-align:center;font-size:14px;color:#ffdcd3}
+p{max-width:38ch;text-align:center;font-size:14px;color:#dfe2ff}
 </style>
 </head>
 <body>
-<h1>آمار بازی</h1>
-<main aria-live="polite">
-  <div><span>بازیکن<small id="dp"></small></span><b id="p">…</b></div>
-  <div><span>دست بازی<small id="dr"></small></span><b id="r">…</b></div>
-</main>
+<h1>آمار بازی‌خونه</h1>
+<main id="m" aria-live="polite"></main>
 <button id="go">دوباره بشمار</button>
-<p id="note">هر گوشی یک بازیکن حساب می‌شه و هر بار روشن کردن بخاری یک دست.</p>
+<p id="note"></p>
+<script src="items.js"></script>
 <script>
-const $ = i => document.getElementById(i), fa = n => n.toLocaleString('fa-IR'), KEY = 'masoud-amar';
-let old = null; try { old = JSON.parse(localStorage.getItem(KEY)); } catch (e) {}
-const more = (n, was) => old && n > was ? fa(n - was) + ' تا بیشتر از دفعه‌ی قبل' : '';
+const $ = i => document.getElementById(i), fa = n => n.toLocaleString('fa-IR'), KEY = 'khane-amar', NOTE = 'هر گوشی یک نفر حساب می‌شه و هر شروع بازی یک دست.';
+let old = {}; try { old = JSON.parse(localStorage.getItem(KEY)) || {}; } catch (e) {}
+// هر ردیف: [اسم، کلید شمارنده]
+const parts = [['', [['کسایی که لینک رو باز کردن', 'khane-bazdid']]], ...ITEMS.map(g => [g.title, [['بازیکن', g.dir + '-bazikon'], ['دست بازی', g.dir + '-dast']]])];
+const el = (t, x) => { const e = document.createElement(t); if (x) e.textContent = x; return e; };
+for (const [t, rows] of parts) { const s = el('section'); if (t) s.append(el('h2', t)); for (const [l, k] of rows) { const d = el('div'), a = el('span', l), m = el('small'), b = el('b', '…'); m.id = 'd-' + k; b.id = 'n-' + k; a.append(m); d.append(a, b); s.append(d); } $('m').append(s); }
 // شمارنده‌ای که هنوز کسی نزده وجود ندارد؛ یعنی صفر
-async function count(k) { const r = await fetch('https://abacus.jasoncameron.dev/get/english-dya-media.github.io/masoud-' + k, { cache: 'no-store', credentials: 'omit' }); if (r.status === 404) return 0; if (!r.ok) throw r.status; return (await r.json()).value; }
+async function count(k) { const r = await fetch('https://abacus.jasoncameron.dev/get/english-dya-media.github.io/' + k, { cache: 'no-store', credentials: 'omit' }); if (r.status === 404) return 0; if (!r.ok) throw r.status; return (await r.json()).value; }
 async function load() {
-  $('go').disabled = true;
+  $('go').disabled = true; $('note').textContent = NOTE;
   try {
-    const [p, r] = await Promise.all([count('bazikon'), count('dast')]); $('p').textContent = fa(p); $('r').textContent = fa(r);
-    $('dp').textContent = more(p, old && old.p); $('dr').textContent = more(r, old && old.r);
-    try { localStorage.setItem(KEY, JSON.stringify({ p, r })); } catch (e) {}
-    $('note').textContent = 'هر گوشی یک بازیکن حساب می‌شه و هر بار روشن کردن بخاری یک دست.';
+    const keys = parts.flatMap(p => p[1].map(r => r[1])), v = await Promise.all(keys.map(count)), now = {};
+    keys.forEach((k, i) => { now[k] = v[i]; $('n-' + k).textContent = fa(v[i]); $('d-' + k).textContent = k in old && v[i] > old[k] ? fa(v[i] - old[k]) + ' تا بیشتر از دفعه‌ی قبل' : ''; });
+    try { localStorage.setItem(KEY, JSON.stringify(now)); } catch (e) {}
   } catch (e) { $('note').textContent = 'الان نشد آمار رو بگیرم. چند دقیقه‌ی دیگه دوباره بزن.'; }
   $('go').disabled = false;
 }

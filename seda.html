@@ -7,8 +7,8 @@
 <meta name="robots" content="noindex">
 <meta name="theme-color" content="#5e0d1c">
 <style>
-@font-face{font-family:Lalezar;src:url(lalezar-fa.woff2) format('woff2')}
-@font-face{font-family:Vazirmatn;font-weight:100 900;src:url(vazirmatn-fa.woff2) format('woff2')}
+@font-face{font-family:Lalezar;src:url(fonts/lalezar-fa.woff2) format('woff2')}
+@font-face{font-family:Vazirmatn;font-weight:100 900;src:url(fonts/vazirmatn-fa.woff2) format('woff2')}
 *{box-sizing:border-box;margin:0}
 body{min-height:100svh;display:grid;align-content:center;justify-items:center;gap:16px;padding:24px 16px;background:#7d1226;color:#fff;font:600 17px/1.7 Vazirmatn,Tahoma,sans-serif}
 h1{font:400 38px/1.1 Lalezar,Tahoma,sans-serif}
@@ -38,7 +38,7 @@ function run(t) {
   try { if (S) S.type = t === 2 ? 'playback' : 'auto'; } catch (e) { note += ' type:' + e.name; }
   try {
     if (t === 3) { el = silent(); el.play().catch(e => { note += ' play:' + e.name; }); }
-    if (t === 4) { el = new Audio('voice.mp3'); el.setAttribute('playsinline', ''); el.play().catch(e => { note += ' play:' + e.name; }); const me = el; setTimeout(() => me.pause(), 1550); } else beep();
+    if (t === 4) { el = new Audio('masoud/voice.mp3'); el.setAttribute('playsinline', ''); el.play().catch(e => { note += ' play:' + e.name; }); const me = el; setTimeout(() => me.pause(), 1550); } else beep();
   } catch (e) { note += ' ' + e.name; }
   const a = ac, m = el; setTimeout(() => { rows[t] = t + ') ' + (a ? a.state + ' ' + a.currentTime.toFixed(1) + 's ' + a.sampleRate : 'audio ' + (m.currentTime > 0 ? 'playing ' + m.currentTime.toFixed(1) + 's' : 'stuck')) + (S ? ' ' + S.type : '') + note; show(); }, 1200);
 }
