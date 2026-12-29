@@ -59,8 +59,10 @@ body:not([data-many]) .flat .go{min-height:66px;border-radius:18px;font-size:32p
 .next p{font-size:15.500px;line-height:1.7;color:#dfe2ff;text-wrap:balance}
 .links{grid-column:1/-1;display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:18px}
 .links a{display:grid;place-items:center;min-height:54px;padding:4px 10px 6px;border-radius:14px;background:#fff;color:#1d2264;font-size:17px;font-weight:800;text-align:center;text-decoration:none}
-.links a:active{transform:translateY(2px)}
-a:focus-visible{outline:4px solid #fff;outline-offset:4px;border-radius:6px}
+.links a:active,.share:active{transform:translateY(2px)}
+.share{grid-column:1/-1;display:flex;align-items:center;justify-content:center;gap:10px;margin-top:8px;min-height:54px;padding:4px 16px 6px;border:2px solid #fff;border-radius:14px;background:none;color:#fff;font:800 17px/1.4 Vazirmatn,Tahoma,sans-serif;cursor:pointer}
+.share svg{width:22px;height:22px;flex:none}
+a:focus-visible,.share:focus-visible{outline:4px solid #fff;outline-offset:4px;border-radius:6px}
 @media (max-height:660px) and (max-width:600px){h1{font-size:clamp(56px,17vw,80px)}.roof{height:42px}#flats{padding-top:20px}body:not([data-many]) .flat .win{width:80%;align-self:center}body:not([data-many]) .flat .sill{width:calc(80% + 14px);align-self:center}body:not([data-many]) .flat .go{min-height:60px}}
 @media (min-width:820px){
  main{width:min(100% - 80px,560px)}[data-many] main{width:min(100% - 80px,1080px)}
@@ -91,14 +93,24 @@ a:focus-visible{outline:4px solid #fff;outline-offset:4px;border-radius:6px}
   </script>
   <section class="next">
     <div class="dark" aria-hidden="true"></div>
-    <div><h2>این پنجره هنوز خاموشه</h2><p>بازی تازه که بیاد چراغش روشن می‌شه و تو پیج و کانال خبر می‌دیم.</p></div>
+    <div><h2>به‌زودی بازی‌های بیشتر</h2><p>بازی‌های تازه برای یادگیری زبان و تفریح تو راهه. عضو پیج یا کانال شو تا زودتر خبردار بشی.</p></div>
     <nav class="links" aria-label="پیج و کانال"><a href="https://www.instagram.com/english_dya/">پیج اینستاگرام</a><a href="https://t.me/EnglishDYA">کانال تلگرام</a></nav>
+    <button id="share" class="share"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8.500 10.700 15.500 6.500M8.500 13.300l7 4.200" stroke="currentColor" stroke-width="2.200"/><g fill="currentColor"><circle cx="6" cy="12" r="3"/><circle cx="18" cy="5.200" r="3"/><circle cx="18" cy="18.800" r="3"/></g></svg><span aria-live="polite">به اشتراک بذار</span></button>
   </section>
 </main>
 <div class="snow near" aria-hidden="true"></div>
 <script>
 // شمارنده: هر گوشی یک بار. اسم یا مشخصاتی فرستاده نمی‌شود
 try { if (!localStorage.getItem('khane')) { localStorage.setItem('khane', '1'); fetch('https://abacus.jasoncameron.dev/hit/english-dya-media.github.io/khane-bazdid' + (location.hash === '#test' ? '-test' : ''), { mode: 'no-cors', cache: 'no-store', credentials: 'omit', referrerPolicy: 'no-referrer', keepalive: true }).catch(() => {}); } } catch (e) {}
+// اشتراک: پنجره‌ی خود گوشی؛ اگر مرورگر نداشت، لینک کپی می‌شود و اگر آن هم نشد، تلگرام باز می‌شود
+{
+  const b = document.getElementById('share'), t = b.querySelector('span'), label = t.textContent, d = { title: 'بازی‌خونه', text: 'بازی‌های رایگان برای تفریح و یادگیری زبان، بدون نصب', url: location.href.split(/[?#]/)[0] };
+  b.onclick = async () => {
+    if (navigator.share) { try { await navigator.share(d); return; } catch (e) { if (e.name === 'AbortError') return; } }
+    try { await navigator.clipboard.writeText(d.url); t.textContent = 'لینک کپی شد'; setTimeout(() => { t.textContent = label; }, 2500); }
+    catch (e) { location.href = 'https://t.me/share/url?url=' + encodeURIComponent(d.url) + '&text=' + encodeURIComponent(d.text); }
+  };
+}
 // فایل سنگین بازی از همین‌جا بیاید تا بازی زودتر باز شود
 addEventListener('load', () => setTimeout(() => fetch('lib/three.min.js').catch(() => {}), 700));
 </script>
