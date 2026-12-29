@@ -1256,10 +1256,20 @@ const SFX = (() => {
   else if (location.protocol !== 'file:') fetch('voice.mp3').then(r => r.ok ? r.arrayBuffer() : null).then(b => { raw = b; decode(); }).catch(() => {});
   function decode() { if (raw && ac && !vb) { const r = raw; raw = null; ac.decodeAudioData(r, b => { vb = b; }, () => {}); } }
   const hear = { x: 0, z: 0 };
+  /* آیفون وقتی روی بی‌صداست، صدای WebAudio را می‌بندد ولی صدای ویدیو را نه؛ این‌جا بازی هم مثل ویدیو پخش می‌شود. دکمه‌ی بلندگوی بازی سر جایش است */
+  let still = null; // فقط iOS قدیمی‌تر از ۱۶٫۴: یک صدای خالی که همیشه پشت صحنه پخش است
+  function ringer() {
+    try { if (navigator.audioSession) { navigator.audioSession.type = 'playback'; return; } } catch (e) {}
+    if (!(/iP(hone|ad|od)/.test(navigator.userAgent) || /Mac/.test(navigator.platform) && navigator.maxTouchPoints > 1)) return;
+    const n = 8820, v = new DataView(new ArrayBuffer(44 + n)), w = (o, t) => { for (let i = 0; i < t.length; i++) v.setUint8(o + i, t.charCodeAt(i)); }; let b = '';
+    w(0, 'RIFF'); v.setUint32(4, 36 + n, true); w(8, 'WAVEfmt '); v.setUint32(16, 16, true); v.setUint16(20, 1, true); v.setUint16(22, 1, true); v.setUint32(24, 44100, true); v.setUint32(28, 88200, true); v.setUint16(32, 2, true); v.setUint16(34, 16, true); w(36, 'data'); v.setUint32(40, n, true);
+    for (const x of new Uint8Array(v.buffer)) b += String.fromCharCode(x); still = new Audio('data:audio/wav;base64,' + btoa(b)); still.loop = true; still.setAttribute('playsinline', ''); still.setAttribute('x-webkit-airplay', 'deny'); still.play().catch(() => {});
+  }
   function init() {
     if (ac) { if (ac.state !== 'running') ac.resume().catch(() => {}); return; }
     const AC = window.AudioContext || window.webkitAudioContext; if (!AC) return;
-    try { ac = new AC(); } catch (e) { return; }
+    ringer(); try { ac = new AC(); } catch (e) { return; }
+    for (const e of ['touchend', 'click']) addEventListener(e, () => { if (ac.state !== 'running' && !document.hidden) ac.resume().catch(() => {}); }, { capture: true, passive: true }); // بعد از زنگ تلفن یا رفتن به برنامه‌ی دیگر
     const comp = ac.createDynamicsCompressor(); comp.threshold.value = -14; comp.ratio.value = 5; comp.connect(ac.destination);
     master = ac.createGain(); master.gain.value = muted ? 0 : .8; master.connect(comp);
     mus = ac.createGain(); mus.gain.value = 0; mus.connect(master); fx = ac.createGain(); fx.gain.value = 1; fx.connect(master);
@@ -1309,7 +1319,7 @@ const SFX = (() => {
   return {
     init, hear, speak, get muted() { return muted; },
     mute(v) { muted = v; if (ac) master.gain.setTargetAtTime(v ? 0 : .8, now(), .03); },
-    hold(v) { if (ac) v ? ac.suspend().catch(() => {}) : ac.resume().catch(() => {}); },
+    hold(v) { if (ac) v ? ac.suspend().catch(() => {}) : ac.resume().catch(() => {}); if (still) v ? still.pause() : still.play().catch(() => {}); },
     music(on) { if (!ac || on === playing) return; playing = on; if (on) next = max(next, now() + .1); mus.gain.cancelScheduledValues(now()); mus.gain.setTargetAtTime(on ? MUS : 0, now(), on ? .5 : .15); },
     /* جمله‌ی ضبط‌شده؛ طولش را برمی‌گرداند (۰ یعنی صدا آماده نیست). موسیقی زیر حرف آرام‌تر می‌شود */
     voice(k, x, z) {
