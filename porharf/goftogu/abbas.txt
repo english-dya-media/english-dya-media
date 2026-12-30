@@ -1,0 +1,550 @@
+# A1|نونِ داغ
+? The bread is ready! Do you want one?|نون حاضره! یکی می‌خوای؟
+- Yes, please!|بله، لطفاً!|Careful, it's hot! Hot, hot, hot!|مواظب باش، داغه! داغ، داغ، داغ!
+- I want three, please.|سه تا می‌خوام، لطفاً.|Three! One for you, two for your family.|سه تا! یکی برای خودت، دو تا برای خونواده.
+- Can I have a small piece first?|می‌شه اول یه تیکه‌ی کوچیک بدی؟|A small piece? Here. Now you want ten!|یه تیکه‌ی کوچیک؟ بیا. حالا ده تا می‌خوای!
+? Do you have a bag?|کیسه داری؟
+- No, I don't.|نه، ندارم.|Then put it on your arm, like my father.|پس بندازش رو دستت، مثلِ بابام.
+- Yes, here it is.|آره، بفرما.|A clean bag! You are my best customer.|کیسه‌ی تمیز! تو بهترین مشتریِ منی.
+- I will carry it on my head.|می‌ذارمش رو سرم.|A bread hat! I like it.|کلاهِ نونی! خوشم اومد.
+! What do you eat with your bread?|با نونت چی می‌خوری؟|Mmm. Save some for me!|اوم. یه کم هم برای من نگه دار!
+~ cheese|Cheese and hot bread. The best love story.|پنیر و نونِ داغ. بهترین قصه‌ی عاشقونه.
+
+# A1|ساعتِ سه‌ی صبح
+? What time do you go to sleep?|ساعت چند می‌خوابی؟
+- At eleven o'clock.|ساعت یازده.|At eleven, I am in my second dream.|ساعت یازده، من تو خوابِ دومم.
+- At nine o'clock.|ساعت نه.|Me too! We are like two chickens.|من هم! مثلِ دو تا مرغیم.
+- After midnight, every night.|هر شب، بعد از نصفه‌شب.|We can meet! You go to bed, and I go to work.|می‌تونیم همدیگه رو ببینیم! تو می‌ری بخوابی، من می‌رم سرِ کار.
+? Is it dark at three in the morning?|ساعت سه‌ی صبح تاریکه؟
+- Yes, very dark.|آره، خیلی تاریک.|Dark and quiet. Only me and one cat.|تاریک و ساکت. فقط منم و یه گربه.
+- I don't know. I am always asleep.|نمی‌دونم. همیشه خوابم.|Good for you. Sleep for me too.|خوش به حالت. به جای من هم بخواب.
+- Yes, but I think the stars are beautiful then.|آره، ولی فکر کنم اون موقع ستاره‌ها قشنگن.|They are! They say good morning to me.|آره! بهم می‌گن صبح بخیر.
+! What do you do before you sleep?|قبل از خواب چی‌کار می‌کنی؟|Good night! Oh, wait. It is still day.|شب بخیر! اوه، صبر کن. هنوز روزه.
+
+# A1|صفِ نونوایی
+? There are ten people in the line. Can you wait?|ده نفر تو صفن. می‌تونی صبر کنی؟
+- Yes, I can wait.|آره، می‌تونم.|Thank you! You are very kind.|ممنون! خیلی مهربونی.
+- No, I am in a hurry.|نه، عجله دارم.|Everybody is in a hurry, and nobody moves.|همه عجله دارن و هیچ‌کس تکون نمی‌خوره.
+- Yes, because the smell here is wonderful.|آره، چون این‌جا بوی فوق‌العاده‌ای می‌آد.|The smell is free. Take two breaths.|بوش مجانیه. دو تا نفس بکش.
+? Who is behind you?|پشتِ سرت کیه؟
+- A woman with a red bag.|یه خانم با کیفِ قرمز.|That is my aunt. Now I am nervous.|اون خاله‌ی منه. حالا استرس گرفتم.
+- Nobody. I am the last one.|هیچ‌کس. من آخری‌ام.|Not for long, my friend. Not for long.|زیاد طول نمی‌کشه رفیق. زیاد نه.
+- A little boy, and he is very hungry.|یه پسرکوچولو که خیلی گشنه‌ست.|Give him this. Children don't wait here.|این رو بهش بده. بچه‌ها این‌جا منتظر نمی‌مونن.
+! What do you do when you wait in a line?|وقتی تو صفی چی‌کار می‌کنی؟|I sing in lines. People let me go first.|من تو صف آواز می‌خونم. مردم می‌ذارن اول برم.
+
+# A1|دستای آردی
+? Look at my hands. What colour are they?|دستام رو ببین. چه رنگی‌ان؟
+- They are white!|سفیدن!|White like snow. It is only flour.|سفید مثلِ برف. فقط آرده.
+- They are big and strong.|بزرگ و قوی‌ان.|Thank you! I hug the dough all day.|ممنون! از صبح خمیر رو بغل می‌کنم.
+- They are white, and so is your nose.|سفیدن، دماغت هم همین‌طور.|My nose too? Why did nobody tell me?|دماغم هم؟ چرا هیچ‌کس بهم نگفت؟
+? Do you want to touch the dough?|می‌خوای به خمیر دست بزنی؟
+- Yes! It is so soft.|آره! چه نرمه.|Soft like a baby. Don't wake it up.|نرم مثلِ نی‌نی. بیدارش نکن.
+- No, my hands are not clean.|نه، دستام تمیز نیست.|Good answer! Wash them there.|جوابِ خوبی بود! اون‌جا بشورشون.
+- Yes, but I don't want to break it.|آره، ولی نمی‌خوام خرابش کنم.|You can't break dough. It always comes back.|خمیر خراب نمی‌شه. همیشه برمی‌گرده.
+! What can you make with your hands?|با دستات چی می‌تونی درست کنی؟|Good hands are better than a new phone.|دستِ هنرمند از گوشیِ نو بهتره.
+
+# A1|خیلی گرمه!
+? It is so hot here! Are you okay?|این‌جا خیلی گرمه! حالت خوبه؟
+- Yes, I like it.|آره، دوست دارم.|Really? Come back in July.|جدی؟ تیر ماه بیا.
+- No, I need some water.|نه، آب می‌خوام.|Here, cold water. Drink slowly.|بیا، آبِ خنک. یواش بخور.
+- It is hot, but it is also free sauna.|گرمه، ولی سونای مجانیه.|A sauna with bread! I should sell tickets.|سونا با نون! باید بلیت بفروشم.
+? Do you like summer or winter?|تابستون رو دوست داری یا زمستون؟
+- I like winter.|زمستون.|In winter everybody loves me.|زمستون همه عاشقِ منن.
+- I like summer, because I can swim.|تابستون، چون می‌تونم شنا کنم.|And I swim in my own shirt.|من هم تو پیرهنِ خودم شنا می‌کنم.
+- Summer days and winter bread.|روزهای تابستون و نونِ زمستون.|That is a poem! Write it on the wall.|این خودش شعره! بنویسش رو دیوار.
+! What do you do on very hot days?|روزهای خیلی گرم چی‌کار می‌کنی؟|I open the door and dream about ice.|من در رو باز می‌کنم و خوابِ یخ می‌بینم.
+
+# A1|نون برای پرنده‌ها
+? I give the old bread to the birds. Do you like birds?|نونِ مونده رو می‌دم به پرنده‌ها. پرنده دوست داری؟
+- Yes, they are cute.|آره، بامزه‌ان.|Cute, and very fat. It's my bread.|بامزه، و خیلی چاق. از نونِ منه.
+- I am afraid of big birds.|از پرنده‌های بزرگ می‌ترسم.|The big one is Hassan. He is a good boy.|اون بزرگه حسنه. پسرِ خوبیه.
+- Yes, but not when they sit on my car.|آره، ولی نه وقتی می‌شینن رو ماشینم.|Ha! They know every clean car in the city.|ها! همه‌ی ماشین‌های تمیزِ شهر رو می‌شناسن.
+? How many birds can you see?|چند تا پرنده می‌بینی؟
+- I can see six.|شیش تا می‌بینم.|Six? Yesterday it was sixty. Where are they?|شیش تا؟ دیروز شصت تا بودن. کجان؟
+- Too many to count!|اون‌قدر که نمی‌شه شمرد!|They told their friends about me.|به دوستاشون هم گفتن.
+- Seven, and one of them is stealing your hat.|هفت تا، یکی‌شون هم داره کلاهت رو می‌دزده.|Hassan! Come back here!|حسن! برگرد این‌جا!
+! What do you do with old food at home?|تو خونه با غذای مونده چی‌کار می‌کنی؟|Good. Bread is never garbage.|خوبه. نون هیچ‌وقت آشغال نیست.
+
+# A1|چند تا نون؟
+? How many people live in your house?|چند نفر تو خونه‌تون زندگی می‌کنن؟
+- Four people.|چهار نفر.|Then you need four breads and one more.|پس چهار تا نون می‌خوای و یکی هم اضافه.
+- Only me and my cat.|فقط من و گربه‌م.|Two people, then. Cats count here.|پس دو نفر. این‌جا گربه هم حسابه.
+- Six, and my uncle, who came for one night in May.|شیش نفر، و عموم که اردیبهشت برای یه شب اومد.|He is not a guest now. He is family!|اون دیگه مهمون نیست. اهلِ خونه‌ست!
+? Who eats the most bread?|کی از همه بیشتر نون می‌خوره؟
+- My father.|بابام.|Of course. Fathers and bread are friends.|معلومه. باباها با نون رفیقن.
+- I do.|من.|That is why I like you.|برای همینه که ازت خوشم می‌آد.
+- My little brother, but he says it is the dog.|داداش کوچیکم، ولی می‌گه سگه بوده.|Do you have a dog? No? Interesting.|سگ دارین؟ نه؟ جالبه.
+! What do you eat for dinner at home?|شام خونه‌تون چی می‌خورین؟|Set one more plate. I am coming.|یه بشقابِ دیگه بذار. دارم می‌آم.
+
+# A1|سوخت!
+? Oh no! This bread is black. Can you see it?|ای وای! این نون سیاه شد. می‌بینیش؟
+- Yes, it is burnt.|آره، سوخته.|I looked away for one second! One!|یه ثانیه حواسم پرت شد! یه ثانیه!
+- It is a little dark, but it is okay.|یه کم تیره‌ست، ولی خوبه.|You are too kind. It is coal.|خیلی مهربونی. زغاله.
+- I like it like that. Can I have it?|من این‌جوری دوست دارم. می‌شه بدیش به من؟|You like it? Take it, take it, for free!|دوست داری؟ ببرش، ببرش، مجانی!
+? Can you open the window, please?|می‌شه پنجره رو باز کنی؟
+- Sure!|حتماً!|Thank you. Now the whole street knows.|ممنون. حالا کلِ خیابون فهمیدن.
+- It doesn't open.|باز نمی‌شه.|Push it with your foot. Like that. Perfect!|با پات هلش بده. آها. عالی!
+- Yes, but where is the fire?|آره، ولی آتیش کجاست؟|There is no fire. Only a sad baker.|آتیشی نیست. فقط یه نونوای غمگین.
+! Do you cook? What was your biggest mistake?|آشپزی می‌کنی؟ بزرگ‌ترین خرابکاریت چی بود؟|We learn from black bread, my friend.|ما از نونِ سوخته یاد می‌گیریم رفیق.
+
+# A1|روزِ جمعه
+? Today is Friday. Do you work today?|امروز جمعه‌ست. امروز کار می‌کنی؟
+- No, I am free.|نه، بیکارم.|Free! What a beautiful word.|بیکار! چه کلمه‌ی قشنگی.
+- Yes, until two o'clock.|آره، تا ساعت دو.|Then eat well. Work is easier with bread.|پس خوب بخور. کار با نون آسون‌تره.
+- No, but I have a lot of homework.|نه، ولی یه عالمه تکلیف دارم.|Homework on Friday? That should be a crime!|تکلیف تو جمعه؟ باید جرم باشه!
+? What do you want to do today?|امروز می‌خوای چی‌کار کنی؟
+- I want to play football.|می‌خوام فوتبال بازی کنم.|I was a goalkeeper! The ball never saw me.|من دروازه‌بان بودم! توپ هیچ‌وقت من رو ندید.
+- I want to see my friends.|می‌خوام دوستام رو ببینم.|Bring them here. I'll make a long bread for all of you.|بیارشون این‌جا. یه نونِ دراز برای همه‌تون می‌پزم.
+- I want to sleep, and then sleep again.|می‌خوام بخوابم، بعد دوباره بخوابم.|You are living my dream.|تو داری تو رؤیای من زندگی می‌کنی.
+! What is your favourite day of the week?|کدوم روزِ هفته رو بیشتر دوست داری؟|Every day is the same for the oven.|برای تنور همه‌ی روزها یکیه.
+
+# A1|پسرِ عباس
+? This is my son. He is five. What can you say to him?|این پسرمه. پنج سالشه. بهش چی می‌گی؟
+- Hello! What is your name?|سلام! اسمت چیه؟|He says his name is Batman.|می‌گه اسمش بَتمَنه.
+- You look like your father.|شبیهِ باباتی.|Poor boy! No, no, he has his mother's nose.|طفلکی! نه، نه، دماغش به مامانش رفته.
+- Are you a baker too?|تو هم نونوایی؟|He eats more than he bakes.|بیشتر از اونی که می‌پزه، می‌خوره.
+? He wants to go to school. Did you like school?|می‌خواد بره مدرسه. تو مدرسه رو دوست داشتی؟
+- Yes, I had good friends.|آره، دوستای خوبی داشتم.|That is the best part of school.|بهترین بخشِ مدرسه همینه.
+- No, I liked the holidays.|نه، تعطیلاتش رو دوست داشتم.|Shh! He is listening to you.|هیس! داره گوش می‌ده.
+- I liked it, but my teacher didn't like me.|من دوستش داشتم، ولی معلمم من رو دوست نداشت.|My teacher slept in class. We were very quiet.|معلمِ من سرِ کلاس می‌خوابید. ما خیلی ساکت بودیم.
+! What did you like when you were five?|پنج‌ساله بودی چی دوست داشتی؟|He likes that too! Well, that and bread.|اون هم همین رو دوست داره! خب، این و نون.
+
+# A1|سنگک یا بربری؟
+? Long bread or round bread?|نونِ دراز یا نونِ گرد؟
+- Long bread, please.|دراز، لطفاً.|Good. Long bread for a long life.|خوبه. نونِ دراز برای عمرِ دراز.
+- What is the difference?|چه فرقی دارن؟|The long one has little stones. Don't eat the stones!|درازه سنگ‌ریزه داره. سنگ‌ها رو نخوری!
+- Both, because I can't choose.|هر دو، چون نمی‌تونم انتخاب کنم.|I made both, and I can't choose either.|من خودم جفتش رو می‌پزم و باز هم نمی‌تونم انتخاب کنم.
+? Is it for lunch or dinner?|برای ناهاره یا شام؟
+- It is for lunch.|برای ناهاره.|Run home! It is almost one o'clock.|بدو خونه! نزدیکِ ساعت یکه.
+- For dinner with my grandmother.|برای شام با مامان‌بزرگم.|Then take the best one. This one. No, this one!|پس بهترینش رو ببر. این یکی. نه، این یکی!
+- It is for now. I will eat it in the street.|برای همین الانه. تو خیابون می‌خورمش.|That is the correct way to eat it.|راهِ درستِ خوردنش همینه.
+! What is the best smell in the world for you?|به نظرت بهترین بوی دنیا چیه؟|I was sure you would say bread!|مطمئن بودم می‌گی نون!
+~ bread|Bread! I love you. Take one for free.|نون! عاشقتم. یکی مجانی ببر.
+
+# A1|بارون و نون
+? It is raining! Is your bread dry?|داره بارون می‌آد! نونت خشکه؟
+- Yes, it is under my jacket.|آره، زیرِ کاپشنمه.|Smart! Now you are warm, and it is warm.|باهوش! حالا هم تو گرمی هم اون.
+- No, it is wet!|نه، خیس شده!|Give it to me. We will make soup.|بدش به من. باهاش سوپ درست می‌کنیم.
+- I ate it all, so it is safe.|همه‌ش رو خوردم، پس جاش امنه.|The safest place in the city!|امن‌ترین جای شهر!
+? Do you want to stay here for ten minutes?|می‌خوای ده دقیقه این‌جا بمونی؟
+- Yes, thank you.|آره، ممنون.|Stand near the oven. It's better than a coat.|وایسا کنارِ تنور. از کاپشن بهتره.
+- No, I like the rain.|نه، بارون رو دوست دارم.|Then sing a little. Like in the films.|پس یه کم آواز بخون. مثلِ فیلم‌ها.
+- Can I help you while I wait?|می‌شه تا منتظرم کمکت کنم؟|Yes! Take this. No, not on your shoes!|آره! این رو بگیر. نه، رو کفشات نه!
+! What do you wear on cold and rainy days?|روزهای سرد و بارونی چی می‌پوشی؟|I wear flour. It keeps me warm.|من آرد می‌پوشم. گرمم می‌کنه.
+
+# A2|تنورِ تازه
+? I bought a new oven, but I don't understand the buttons. Can you read this?|یه تنورِ نو خریدم، ولی از دکمه‌هاش سر درنمی‌آرم. می‌تونی این رو بخونی؟
+- This one says start.|این یکی نوشته شروع.|Start! I pressed stop for two hours.|شروع! من دو ساعت توقف رو می‌زدم.
+- You have to set the time first.|اول باید زمان رو تنظیم کنی.|My old oven didn't care about time. It just burned.|تنورِ قدیمیم به زمان کاری نداشت. فقط می‌سوخت.
+- It's asking if you want to connect it to your phone.|داره می‌پرسه می‌خوای به گوشیت وصلش کنی.|An oven that calls me? No, thank you!|تنوری که بهم زنگ بزنه؟ نه، ممنون!
+? Which do you like better, old things or new things?|چیزهای قدیمی رو بیشتر دوست داری یا نو رو؟
+- New things are faster.|چیزهای نو سریع‌ترن.|Fast bread has no soul, my friend.|نونِ عجله‌ای روح نداره رفیق.
+- Old things are stronger.|چیزهای قدیمی محکم‌ترن.|My old oven was older than me. It never cried.|تنورِ قدیمیم از خودم بزرگ‌تر بود. هیچ‌وقت گریه نکرد.
+- I like old things that still work.|چیزهای قدیمی‌ای رو دوست دارم که هنوز کار می‌کنن.|Like me! I still work. On most days.|مثلِ من! هنوز کار می‌کنم. بیشترِ روزها.
+! What was the last new thing you bought?|آخرین چیزِ نویی که خریدی چی بود؟|I hope it has fewer buttons than mine.|امیدوارم دکمه‌هاش از مالِ من کمتر باشه.
+
+# A2|کی زد جلو؟
+? That man jumped the queue! What should I say to him?|اون آقا زد جلوی صف! بهش چی بگم؟
+- Tell him to go back.|بهش بگو بره عقب.|I told him. He said he was only looking.|گفتم. گفت فقط داره نگاه می‌کنه.
+- Ask him politely to wait like everyone else.|مؤدبانه ازش بخواه مثلِ بقیه صبر کنه.|Politely? In a bread queue? You're new here.|مؤدبانه؟ تو صفِ نون؟ تازه اومدی این‌جا.
+- Give him the smallest, darkest bread you have.|کوچیک‌ترین و سوخته‌ترین نونت رو بهش بده.|Ha! Revenge smells delicious.|ها! انتقام چه بوی خوبی می‌ده.
+? Have you ever jumped a queue?|تا حالا خودت زدی جلوی صف؟
+- No, never!|نه، هیچ‌وقت!|Hmm. Your ears are turning red.|هوم. گوشات داره قرمز می‌شه.
+- Once, when I was very late.|یه بار، وقتی خیلی دیرم شده بود.|And did you say sorry with your eyes?|و با چشمات گفتی ببخشید؟
+- I once stood in the wrong queue for an hour.|یه بار یه ساعت تو صفِ اشتباهی وایسادم.|Oh! And what did they give you at the end?|اوه! آخرش چی بهت دادن؟
+! What makes you angry when you are out in the city?|بیرون که هستی، چی عصبانیت می‌کنه؟|Take a deep breath. Now take some bread.|یه نفسِ عمیق بکش. حالا یه نون بردار.
+
+# A2|رژیم
+? My wife says I eat too much bread. How can a baker go on a diet?|خانمم می‌گه زیاد نون می‌خورم. یه نونوا چه‌جوری رژیم بگیره؟
+- Eat more salad.|سالاد بیشتر بخور.|Salad inside bread is also salad, right?|سالادِ لای نون هم سالاده دیگه، نه؟
+- Only smell the bread and don't eat it.|فقط بوش کن و نخورش.|I tried that. My nose got fat.|امتحانش کردم. دماغم چاق شد.
+- Go for a run after work.|بعد از کار برو بدو.|I run every day, after the people who don't pay!|هر روز می‌دوم، دنبالِ اونایی که پول نمی‌دن!
+? Have you ever tried a diet?|تا حالا رژیم گرفتی؟
+- Yes, for two days.|آره، دو روز.|Two days! That's one day longer than me.|دو روز! یه روز بیشتر از من.
+- No, I just try to eat well.|نه، فقط سعی می‌کنم خوب غذا بخورم.|That's what Doctor Mina says. It must be true.|دکتر مینا هم همین رو می‌گه. پس حتماً درسته.
+- I start one every Saturday and finish it every Sunday.|هر شنبه شروع می‌کنم و هر یکشنبه تمومش می‌کنم.|A full weekend of health! Well done.|یه آخرِ هفته‌ی کاملِ سلامتی! آفرین.
+! What healthy food do you really like?|کدوم غذای سالم رو واقعاً دوست داری؟|And with a little bread? Just a little?|با یه کم نون هم؟ فقط یه کم؟
+
+# A2|برق رفت
+? The lights went out! Are you still there?|برق رفت! هنوز اون‌جایی؟
+- Yes, I'm here.|آره، این‌جام.|Good. Then who is holding my hand?|خوبه. پس کی دستم رو گرفته؟
+- I have a light on my phone.|گوشیم چراغ داره.|Point it at the bread, not at my face!|بگیرش رو نون، نه رو صورتِ من!
+- Don't move, there's a bucket behind you.|تکون نخور، یه سطل پشتِ سرته.|A bucket? Where? Oh. Found it.|سطل؟ کجا؟ اوه. پیداش کردم.
+? What did you do the last time the power went out at home?|آخرین بار که برقِ خونه‌تون رفت چی‌کار کردی؟
+- I lit a candle.|شمع روشن کردم.|Everything looks romantic with a candle. Even my uncle.|با شمع همه‌چی رمانتیک می‌شه. حتی عموم.
+- We told each other scary stories.|برای هم داستانِ ترسناک تعریف کردیم.|My scary story is the electricity bill.|داستانِ ترسناکِ من قبضِ برقه.
+- I went to bed, and that was the best sleep of the month.|رفتم خوابیدم و بهترین خوابِ اون ماه بود.|Maybe we should turn it off every night.|شاید باید هر شب قطعش کنیم.
+! What could you not do without electricity?|بدونِ برق چی‌کار نمی‌تونی بکنی؟|My grandfather had only fire, and he sang all day.|پدربزرگم فقط آتیش داشت و کلِ روز آواز می‌خوند.
+
+# A2|مسابقه‌ی نون‌پزی
+? There is a baking competition on Saturday. Should I go?|شنبه مسابقه‌ی نون‌پزیه. برم؟
+- Yes! You will win.|آره! می‌بری.|I'm shaking already. Look at my spoon.|از الان دارم می‌لرزم. قاشقم رو ببین.
+- What is the prize?|جایزه‌ش چیه؟|A bag of flour. I already have four hundred.|یه کیسه آرد. خودم چهارصد تا دارم.
+- Go, but don't tell them you've been doing it for thirty years.|برو، ولی بهشون نگو سی ساله کارت اینه.|I'll say it's my hobby. My little hobby at three a.m.|می‌گم سرگرمیمه. سرگرمیِ کوچولوی ساعت سه‌ی صبحم.
+? What should I bake for them?|براشون چی بپزم؟
+- Something with chocolate.|یه چیزِ شکلاتی.|Chocolate sangak? The stones will love it.|سنگکِ شکلاتی؟ سنگ‌ها عاشقش می‌شن.
+- The bread your father made.|همون نونی که بابات می‌پخت.|You made me want to call my mother.|دلم خواست به مامانم زنگ بزنم.
+- A bread that looks like the judge.|یه نون که شبیهِ داور باشه.|He has a very big nose. I need more flour!|دماغش خیلی گنده‌ست. آردِ بیشتری می‌خوام!
+! Have you ever won something?|تا حالا چیزی بردی؟|Winner! I'm standing next to a winner!|برنده! من کنارِ یه برنده وایسادم!
+
+# A2|بوی همسایه
+? A new neighbour says my bakery smells too strong. Can you believe it?|یه همسایه‌ی تازه می‌گه نونواییم زیادی بو می‌ده. باورت می‌شه؟
+- No! It smells great.|نه! بوش عالیه.|Thank you. Please say it louder. He lives upstairs.|ممنون. لطفاً بلندتر بگو. طبقه‌ی بالاست.
+- Maybe he is always hungry because of it.|شاید به خاطرش همیشه گشنه‌ست.|He bought six yesterday. Yes, that's the problem.|دیروز شیش تا خرید. آره، مشکل همینه.
+- People pay money for candles that smell like this.|مردم پول می‌دن برای شمعی که این بو رو بده.|Candles that smell like bread? I'm in the wrong business!|شمع با بوی نون؟ من شغلم رو اشتباه انتخاب کردم!
+? What smell do you hate?|از چه بویی بدت می‌آد؟
+- Cigarettes.|سیگار.|Me too. Bread and smoke are not friends.|من هم. نون و دود با هم رفیق نیستن.
+- Fish, early in the morning.|ماهی، صبحِ زود.|Don't tell the captain at the beach.|به ناخدای ساحل نگو.
+- My brother's football shoes.|کفشِ فوتبالِ داداشم.|Stop! I'm working with food here.|بس کن! من دارم با غذا کار می‌کنم.
+! What smell takes you back to your childhood?|چه بویی می‌بردت به بچگی؟|The nose never forgets, does it?|دماغ هیچ‌وقت یادش نمی‌ره، نه؟
+
+# A2|تاریخ تولدِ نون
+? A customer brought back bread from last month and wants a new one. What do I do?|یه مشتری نونِ ماهِ پیش رو پس آورده و یکی نو می‌خواد. چی‌کار کنم؟
+- Say no.|بگو نه.|I said no. He said, but I'm your cousin!|گفتم نه. گفت ولی من پسرعموتم!
+- Give him half of a new one.|نصفِ یه نونِ تازه رو بهش بده.|Half! You should be a judge.|نصف! تو باید قاضی می‌شدی.
+- Ask him if the old bread was happy at his house.|ازش بپرس نونه تو خونه‌ش خوشحال بود یا نه.|It has grown green hair. It was very happy!|موی سبز درآورده. خیلی خوشحال بوده!
+? Did you ever bring something back to a shop?|تا حالا چیزی رو به مغازه پس دادی؟
+- Yes, some shoes.|آره، یه جفت کفش.|Did they still smell new? Be honest.|هنوز بوی نو می‌داد؟ راستش رو بگو.
+- No, I'm too shy.|نه، خیلی خجالتی‌ام.|I have a shirt with three arms because of that.|من به همین خاطر یه پیرهن دارم با سه تا آستین.
+- I tried, but I couldn't find the receipt.|خواستم پس بدم، ولی رسیدش رو پیدا نکردم.|The receipt! It hides together with the socks.|رسید! با لنگه‌جوراب‌ها یه جا قایم می‌شه.
+! Do you like shopping? What do you buy the most?|خرید رو دوست داری؟ بیشتر چی می‌خری؟|I hope you say bread. Say bread!|امیدوارم بگی نون. بگو نون!
+
+# A2|نامه از پاریس
+? My cousin works in Paris. He says their bread is better. What do you think?|پسرخاله‌م تو پاریس کار می‌کنه. می‌گه نونِ اونا بهتره. نظرت چیه؟
+- Your bread is the best.|نونِ تو بهترینه.|Say it to my phone. I'm recording.|تو گوشیم بگو. دارم ضبط می‌کنم.
+- They are different, and both are good.|با هم فرق دارن و جفتش خوبه.|You are afraid of me, aren't you?|از من می‌ترسی، نه؟
+- Their bread is long, but yours is longer.|نونِ اونا درازه، ولی مالِ تو درازتره.|Exactly! Size is important in bread.|دقیقاً! تو نون اندازه مهمه.
+? If you go to another country, what food do you miss?|بری یه کشورِ دیگه، دلت برای کدوم غذا تنگ می‌شه؟
+- My mother's food.|غذای مامانم.|I sent my cousin bread in a box. It arrived like a stone.|برای پسرخاله‌م با پست نون فرستادم. مثلِ سنگ رسید.
+- Rice and kebab.|چلوکباب.|Now I miss it, and I'm still here!|الان من هم دلم خواست، با این‌که این‌جام!
+- Nothing for a week, and then everything at once.|یه هفته هیچی، بعد یهو همه‌چی.|On day eight, people cry in front of the fridge.|روزِ هشتم مردم جلوی یخچال گریه می‌کنن.
+! Which country's food would you like to try?|دوست داری غذای کدوم کشور رو امتحان کنی؟|Take my bread with you. It opens every door.|نونِ من رو با خودت ببر. هر دری رو باز می‌کنه.
+
+# A2|شاگرد تنبل
+? My helper was late again. He said a dinosaur stopped his bus. Do you believe him?|شاگردم باز دیر کرد. گفت یه دایناسور جلوی اتوبوسش رو گرفته. باور می‌کنی؟
+- No, of course not.|نه، معلومه که نه.|He brought a photo! It was a chicken.|عکس هم آورد! مرغ بود.
+- At least he is creative.|لااقل خلاقه.|Too creative. He put sugar in the salt box.|زیادی خلاق. شکر ریخته تو قوطیِ نمک.
+- Ask him to draw it, and hang the picture on the wall.|بگو بکشدش و نقاشیش رو بزن به دیوار.|He drew it. It looks like my mother-in-law!|کشید. شبیهِ مادرزنمه!
+? What excuse did you use when you were late?|تو وقتی دیر می‌کردی چی بهونه می‌آوردی؟
+- The traffic was bad.|ترافیک بود.|A classic. Old, but it still works.|کلاسیکه. قدیمیه، ولی هنوز جواب می‌ده.
+- My alarm didn't ring.|زنگِ ساعتم نزد.|It rang. Your hand killed it.|زد. دستت خفه‌ش کرد.
+- I just told the truth, and nobody believed me.|من راستش رو گفتم و هیچ‌کس باور نکرد.|The truth needs better marketing.|حقیقت تبلیغاتِ بهتری لازم داره.
+! How do you wake up when you are very tired?|وقتی خیلی خسته‌ای چه‌جوری بیدار می‌شی؟|I put my feet in cold water. Then I shout.|من پاهام رو می‌ذارم تو آبِ سرد. بعد داد می‌زنم.
+
+# A2|تلویزیون اومده!
+? The television people want to film my bakery tomorrow! What should I wear?|فردا از تلویزیون می‌آن از نونواییم فیلم بگیرن! چی بپوشم؟
+- Wear a clean white shirt.|یه پیرهنِ سفیدِ تمیز بپوش.|White is good. The flour becomes invisible.|سفید خوبه. آرد معلوم نمی‌شه.
+- Wear what you wear every day.|همونی که هر روز می‌پوشی.|This? It has a map of the world on it, in jam.|این؟ روش با مربا نقشه‌ی جهانه.
+- A bow tie, and nothing on your nose this time.|پاپیون، و این بار دماغت آردی نباشه.|My nose is famous. It stays as it is.|دماغِ من معروفه. همین‌جوری می‌مونه.
+? What should I say to the camera?|جلوی دوربین چی بگم؟
+- Say hello to everyone.|به همه سلام کن.|Hello, everyone! Hello, Mum! Hello, bank!|سلام به همه! سلام مامان! سلام بانک!
+- Talk about your father and this shop.|از بابات و این مغازه بگو.|If I talk about him, I'll cry into the dough.|اگه از اون بگم، گریه‌م می‌ریزه تو خمیر.
+- Say nothing, just pull out a hot bread and smile.|هیچی نگو، فقط یه نونِ داغ دربیار و لبخند بزن.|Ooh. Like a film star. I like you.|اوو. مثلِ ستاره‌ی سینما. ازت خوشم اومد.
+! If you were on television, what would you talk about?|اگه بری تلویزیون، درباره‌ی چی حرف می‌زنی؟|I would watch that. With bread, of course.|من نگاش می‌کنم. معلومه، با نون.
+
+# A2|عروسیِ خواهرم
+? I must bake two hundred breads for my sister's wedding. Can you help me count?|باید برای عروسیِ خواهرم دویست تا نون بپزم. کمک می‌کنی بشمرم؟
+- Yes. One, two, three...|آره. یک، دو، سه...|Wait, was that one or two? Start again.|صبر کن، این اولی بود یا دومی؟ از اول.
+- Let's put them in groups of ten.|بیا ده‌تا ده‌تا دسته‌شون کنیم.|Groups of ten! School was useful for someone.|ده‌تا ده‌تا! مدرسه به دردِ یکی خورد.
+- I can count, but I'll eat one from every ten.|می‌شمرم، ولی از هر ده تا یکی رو می‌خورم.|That's twenty breads! Are you a bear?|اون که می‌شه بیست تا! خرسی؟
+? Do you like big weddings or small ones?|عروسیِ بزرگ دوست داری یا کوچیک؟
+- Small ones.|کوچیک.|My sister's small wedding has two hundred people.|عروسیِ کوچیکِ خواهرم دویست نفر مهمون داره.
+- Big ones, because the food is better.|بزرگ، چون غذاش بهتره.|A person who thinks with the stomach. My brother!|کسی که با شکمش فکر می‌کنه. داداشِ خودمی!
+- I like any wedding where nobody asks me to dance.|هر عروسی‌ای که کسی ازم نخواد برقصم.|My aunt will find you. Nobody escapes her.|خاله‌م پیدات می‌کنه. هیچ‌کس از دستش در نمی‌ره.
+! Do you like dancing? When did you last dance?|رقصیدن دوست داری؟ آخرین بار کِی رقصیدی؟|I dance with the dough at four a.m. No witnesses.|من ساعت چهارِ صبح با خمیر می‌رقصم. بدونِ شاهد.
+# A2|چیستانِ نونوا
+? Here's a riddle. I have a crust, but I'm not a pizza. I get bigger while I sleep. What am I?|یه چیستان. پوسته دارم ولی پیتزا نیستم. وقتی می‌خوابم بزرگ‌تر می‌شم. من چی‌ام؟
+- Are you bread?|نونی؟|Correct! Bread sleeps, and then it grows. Like babies.|درسته! نون می‌خوابه و بزرگ می‌شه. مثلِ بچه‌ها.
+- Are you a cat?|گربه‌ای؟|A cat with a crust? What kind of cat do you have?|گربه با پوسته؟ تو چه گربه‌ای داری؟
+- You're my uncle on holiday.|تو عموی منی وقتی می‌ره تعطیلات.|Ha! That also works. But no, it's bread.|ها! اون هم جور درمی‌آد. ولی نه، نونه.
+? Now you. What has teeth but cannot eat?|حالا تو. چی دندون داره ولی نمی‌تونه بخوره؟
+- A comb.|شونه.|Yes! My son says it's my father. He's rude.|آره! پسرم می‌گه بابامه. بی‌ادبه.
+- I don't know. Tell me.|نمی‌دونم. بگو.|A comb! Now go and test your friends.|شونه! حالا برو دوستات رو امتحان کن.
+- A saw, a zip, a comb. Which one do you want?|ارّه، زیپ، شونه. کدومش رو می‌خوای؟|Three answers! You broke my riddle.|سه تا جواب! چیستانم رو خراب کردی.
+! Do you know a joke or a riddle? Tell me.|یه جوک یا چیستان بلدی؟ برام بگو.|I'll tell it to every customer today. Sorry in advance.|امروز برای همه‌ی مشتری‌ها تعریفش می‌کنم. از الان ببخشید.
+
+# A2|برفِ اول
+? It's snowing! Do you want to make a snowman with me?|داره برف می‌آد! می‌آی با هم آدم‌برفی درست کنیم؟
+- Yes, let's go!|آره، بریم!|Leave the bread! No, wait. Take the bread out first!|نون رو ول کن! نه، صبر کن. اول نون رو دربیار!
+- It's too cold for me.|برای من خیلی سرده.|Then you are the boss. Sit here and tell me what to do.|پس تو رئیسی. بشین این‌جا و بگو چی‌کار کنم.
+- Only if his nose is bread and not a carrot.|فقط اگه دماغش نون باشه، نه هویج.|The birds will eat his nose. Poor man!|پرنده‌ها دماغش رو می‌خورن. بیچاره!
+? What should we call him?|اسمش رو چی بذاریم؟
+- Let's call him Abbas.|بذاریم عباس.|He's round and white. It's a good name.|گرد و سفیده. اسمِ خوبیه.
+- Mister Snow.|آقای برفی.|Mister Snow, the coldest customer in town.|آقای برفی، سردترین مشتریِ شهر.
+- Masoud, because he's angry about heat too.|مسعود، چون اون هم از گرما عصبانی می‌شه.|Ha! Don't let him near our oven.|ها! نذار نزدیکِ تنورِ ما بشه.
+! What do you remember about snow or cold days?|از روزهای برفی و سرد چی یادت مونده؟|Snow makes everyone ten years old again.|برف همه رو دوباره ده‌ساله می‌کنه.
+
+# A2|شیرینیِ شور
+? I made cookies, but I used salt instead of sugar. Will you try one?|شیرینی پختم، ولی به جای شکر نمک ریختم. یکی امتحان می‌کنی؟
+- No, thank you!|نه، ممنون!|Smart. I ate two, and I'm still drinking water.|باهوشی. من دو تا خوردم و هنوز دارم آب می‌خورم.
+- Okay, but just a tiny bite.|باشه، ولی فقط یه گازِ کوچولو.|Look at your face! I wish I had a camera.|قیافه‌ت رو ببین! کاش دوربین داشتم.
+- Sell them as sea cookies and charge double.|به اسمِ شیرینیِ دریایی بفروش، دو برابرِ قیمت.|You're dangerous. I'm writing a sign right now.|تو خطرناکی. همین الان دارم تابلوش رو می‌نویسم.
+? Did you ever mix up two things like that?|تا حالا دو تا چیز رو این‌جوری با هم قاطی کردی؟
+- Yes, I put salt in my tea once.|آره، یه بار تو چایم نمک ریختم.|Rahmat still talks about that. So it was you!|رحمت هنوز تعریفش می‌کنه. پس تو بودی!
+- I put my phone in the fridge.|گوشیم رو گذاشتم تو یخچال.|And the milk? Was it charging?|شیر چی؟ داشت شارژ می‌شد؟
+- I called my teacher mum in front of everyone.|جلوی همه به معلمم گفتم مامان.|We have all done that. All of us. Every single person.|همه‌مون این کار رو کردیم. همه‌مون. بدونِ استثنا.
+! What's the funniest thing you have ever eaten?|عجیب‌ترین چیزی که تا حالا خوردی چی بوده؟|My cookies are now in second place.|پس شیرینی‌های من شد مقامِ دوم.
+
+# B1|حلقه‌ی گم‌شده
+? I lost my wedding ring, and I think it's inside one of today's breads. What should I do?|حلقه‌ی ازدواجم گم شده و فکر کنم تو یکی از نون‌های امروزه. چی‌کار کنم؟
+- Tell the customers!|به مشتری‌ها بگو!|If I tell them, they'll buy every bread to find it. Wait, that's good!|اگه بگم، همه‌ی نون‌ها رو می‌خرن که پیداش کنن. صبر کن، این‌که خوبه!
+- Cut every bread in half.|همه‌ی نون‌ها رو نصف کن.|I've cut forty already. My shop looks like a battlefield.|تا حالا چهل تا بریدم. مغازه شده میدونِ جنگ.
+- First, tell your wife before somebody else does.|اول به خانمت بگو، قبل از این‌که یکی دیگه بگه.|That is the bravest and worst idea I've heard today.|این شجاعانه‌ترین و بدترین فکریه که امروز شنیدم.
+? Do you often lose things?|تو زیاد وسایلت رو گم می‌کنی؟
+- Yes, my keys, every day.|آره، کلیدم رو، هر روز.|Put them in bread. Oh no, don't. Trust me.|بذارشون لای نون. وای نه، نذار. باور کن.
+- No, I always put things in the same place.|نه، همیشه وسایل رو یه جای ثابت می‌ذارم.|Are you married? My wife has a sister. I'm joking!|متأهلی؟ خانمم یه خواهر داره. شوخی کردم!
+- I don't lose things. I just hide them from myself.|گمشون نمی‌کنم. فقط از خودم قایمشون می‌کنم.|That's exactly what I'll say tonight!|امشب دقیقاً همین رو می‌گم!
+! Tell me about something important that you lost and found again.|از یه چیزِ مهمی بگو که گم کردی و دوباره پیداش کردی.|There is hope, then! Back to cutting.|پس هنوز امیدی هست! برگردم سرِ بریدن.
+
+# B1|پسرم نونوا نمی‌شه
+? My older son wants to be a dentist, not a baker. Should I be sad?|پسرِ بزرگم می‌خواد دندون‌پزشک بشه، نه نونوا. باید ناراحت بشم؟
+- No, it's a good job.|نه، شغلِ خوبیه.|My bread breaks teeth, and he repairs them. A family business!|نونِ من دندون می‌شکنه، اون درستش می‌کنه. کسب‌وکارِ خونوادگی!
+- It's his life, so let him choose.|زندگیِ خودشه، بذار انتخاب کنه.|You're right. My father didn't ask me. He gave me a spoon.|راست می‌گی. بابام از من نپرسید. یه قاشق داد دستم.
+- Be proud that he's brave enough to tell you.|افتخار کن که جرئت داشته بهت بگه.|I hadn't thought of that. Now I want to hug him.|به این فکر نکرده بودم. حالا دلم می‌خواد بغلش کنم.
+? Did your family want you to do a particular job?|خونواده‌ت دوست داشتن شغلِ خاصی داشته باشی؟
+- They wanted me to be a doctor.|می‌خواستن دکتر بشم.|Every mother in this city wants a doctor. Who will bake?|همه‌ی مامان‌های این شهر دکتر می‌خوان. پس کی نون بپزه؟
+- No, they just wanted me to be happy.|نه، فقط می‌خواستن خوشحال باشم.|Then you won the lottery on the day you were born.|پس روزِ تولدت قرعه‌کشی رو بردی.
+- They did, but they've slowly got used to my own choice.|آره، ولی کم‌کم به انتخابِ خودم عادت کردن.|Slowly, like dough. Parents need time to rise.|کم‌کم، مثلِ خمیر. پدر و مادرها هم وقت می‌خوان تا ور بیان.
+! What job did you want when you were a child?|بچه که بودی می‌خواستی چه‌کاره بشی؟|I wanted to be a pilot. Now I throw bread. It flies a little.|من می‌خواستم خلبان بشم. حالا نون پرت می‌کنم. یه کم پرواز می‌کنه.
+
+# B1|رباتِ نونوا
+? A man tried to sell me a robot that bakes five hundred breads an hour. Would you buy it?|یه آقایی می‌خواست یه ربات بهم بفروشه که ساعتی پونصد تا نون می‌پزه. تو بودی می‌خریدی؟
+- Yes, you could sleep more.|آره، بیشتر می‌تونستی بخوابی.|Sleep until six! I would cry with happiness.|تا شیش خوابیدن! از خوشحالی گریه می‌کردم.
+- No, the bread wouldn't taste the same.|نه، نونش همون مزه رو نمی‌داد.|The robot can't taste it. How would it know?|ربات که نمی‌تونه بچشه. از کجا بفهمه؟
+- Only if it could also chat with the customers.|فقط اگه با مشتری‌ها هم گپ می‌زد.|It says have a nice day in the same voice every time. Scary!|هر بار با یه لحن می‌گه روزِ خوبی داشته باشین. ترسناکه!
+? What work would you happily give to a robot?|کدوم کار رو با خوشحالی می‌دادی به ربات؟
+- Washing the dishes.|ظرف شستن.|Everybody says that. The robots already know.|همه همین رو می‌گن. ربات‌ها خودشون می‌دونن.
+- Answering boring messages.|جواب دادن به پیام‌های خسته‌کننده.|And if the other person has a robot too? Then who's talking?|اگه طرفِ مقابل هم ربات داشته باشه چی؟ پس کی داره حرف می‌زنه؟
+- Waking up for me, so I could stay in bed.|به جای من بیدار شدن، که خودم تو تخت بمونم.|Tell me when they make that one. I'll buy two.|هر وقت اون یکی رو ساختن خبرم کن. دو تا می‌خرم.
+! Which job do you think a machine should never do?|به نظرت کدوم کار رو هیچ‌وقت نباید داد دستِ ماشین؟|I agree. Some things need warm hands.|موافقم. بعضی کارها دستِ گرم می‌خواد.
+
+# B1|گرون شدنِ آرد
+? Flour has become more expensive. Should I raise my prices?|آرد گرون شده. من هم قیمت‌ها رو ببرم بالا؟
+- Yes, you have no choice.|آره، چاره‌ای نداری.|You're right, but you should see the old ladies' faces.|راست می‌گی، ولی باید قیافه‌ی خانم‌های پیر رو ببینی.
+- Make the bread a little smaller.|نون رو یه کم کوچیک‌تر کن.|Smaller? They measure it with their arms!|کوچیک‌تر؟ با دستشون اندازه می‌گیرن!
+- Explain it honestly, and people will understand.|صادقانه توضیح بده، مردم درک می‌کنن.|I'll write a letter on the window. With no spelling mistakes, I hope.|یه نامه می‌زنم به شیشه. امیدوارم بدونِ غلط املایی.
+? How do you save money?|تو چه‌جوری پس‌انداز می‌کنی؟
+- I don't buy coffee outside.|بیرون قهوه نمی‌خرم.|Bring your own cup here. The bread smell is free.|لیوانِ خودت رو بیار این‌جا. بوی نون مجانیه.
+- I make a list before I go shopping.|قبل از خرید لیست می‌نویسم.|I make a list, and then I leave it at home.|من هم لیست می‌نویسم، بعد جاش می‌ذارم خونه.
+- I put some away before I can see it.|یه مقدارش رو قبل از این‌که ببینمش می‌ذارم کنار.|Hiding money from yourself! That's what my grandmother did, in the rice.|پول رو از خودت قایم می‌کنی! مامان‌بزرگم هم همین کار رو می‌کرد، تو برنج.
+! What is something you never save money on?|برای چی هیچ‌وقت صرفه‌جویی نمی‌کنی؟|Good. Life is short, and bread is hot.|خوبه. زندگی کوتاهه و نون داغه.
+
+# B1|بلاگرِ غذا
+? A food blogger gave my bread two stars! He said it was too hot. Can you believe that?|یه بلاگرِ غذا به نونم دو ستاره داد! گفت زیادی داغ بود. باورت می‌شه؟
+- That's ridiculous!|مسخره‌ست!|Too hot! What did he want, frozen bread?|زیادی داغ! چی می‌خواست، نونِ یخ‌زده؟
+- Don't take it personally.|به دل نگیر.|I'm not. I just read it forty times last night.|نگرفتم. فقط دیشب چهل بار خوندمش.
+- Invite him back and hand him a glove.|دوباره دعوتش کن و یه دستکش بده دستش.|A glove! With two stars on it. I love you.|دستکش! که دو تا ستاره روشه. عاشقتم.
+? Do you read reviews before you go somewhere?|قبل از این‌که جایی بری، نظرها رو می‌خونی؟
+- Yes, always.|آره، همیشه.|Then you never discover anything by accident.|پس هیچ‌وقت هیچی رو اتفاقی کشف نمی‌کنی.
+- Only the bad ones, because they're funnier.|فقط بدهاش رو، چون بامزه‌ترن.|Ha! One man said my shop smells like bread. As a complaint!|ها! یکی نوشته بود مغازه بوی نون می‌ده. به عنوانِ شکایت!
+- I trust my nose more than strangers on the internet.|به دماغم بیشتر از غریبه‌های اینترنت اعتماد دارم.|Follow your nose. It brought you here, didn't it?|دنبالِ دماغت برو. تو رو آورد این‌جا، مگه نه؟
+! If you wrote a review about this city, what would you say?|اگه بخوای درباره‌ی این شهر نظر بنویسی، چی می‌نویسی؟|Five stars from me too. Four for the noise.|من هم پنج ستاره. برای سروصداش چهار تا.
+
+# B1|شعبه‌ی دوم
+? My friends say I should open a second bakery. What do you think?|رفیقام می‌گن باید شعبه‌ی دوم بزنم. نظرت چیه؟
+- Yes, go for it!|آره، بزن بریم!|Then I would have to wake up at two! Double wake-up!|اون‌وقت باید ساعت دو بیدار شم! بیداریِ دوبل!
+- Do you have enough people to help you?|آدمِ کافی برای کمک داری؟|I have one boy, and he believes in dinosaurs on buses.|یه پسر دارم که معتقده دایناسور جلوی اتوبوس رو می‌گیره.
+- One good bakery might be better than two average ones.|یه نونواییِ خوب شاید بهتر از دو تا معمولی باشه.|My wife said the same, but louder.|خانمم هم همین رو گفت، فقط بلندتر.
+? If you opened a shop, what would you sell?|تو اگه مغازه بزنی، چی می‌فروشی؟
+- Books.|کتاب.|You'd need a cat and a sad face, like our bookseller.|یه گربه لازم داری و یه قیافه‌ی غمگین، مثلِ کتاب‌فروشمون.
+- Things that I make with my own hands.|چیزهایی که با دستِ خودم درست می‌کنم.|Those are the best shops. You can smell the person inside.|بهترین مغازه‌ها همونان. حسِ آدمِ توش رو می‌گیری.
+- Sleep. I would sell beds and let people try them.|خواب. تخت می‌فروختم و می‌ذاشتم مردم امتحانشون کنن.|I'd be there every afternoon. Reserve one for me!|هر بعدازظهر اون‌جام. یکی برام نگه دار!
+! What business do you think this city needs?|به نظرت این شهر چه مغازه‌ای کم داره؟|Interesting! Find a partner. Not me, I'm asleep by nine.|جالبه! یه شریک پیدا کن. من نه، ساعت نه خوابم.
+
+# B1|آدم معروف اومد!
+? A famous actor came in this morning, and I didn't recognise him. I asked him to wait in line! Was that bad?|امروز صبح یه بازیگرِ معروف اومد و نشناختمش. بهش گفتم وایسا تو صف! بد شد؟
+- No, everyone is equal in a queue.|نه، تو صف همه برابرن.|That's what I'll put on the wall. Everyone is equal in the bread line.|همین رو می‌زنم رو دیوار. تو صفِ نون همه برابرن.
+- Did he get angry?|عصبانی شد؟|No, he bought six and asked for my photo!|نه، شیش تا خرید و از من عکس خواست!
+- He probably enjoyed being a normal person for ten minutes.|احتمالاً خوشش اومده که ده دقیقه یه آدمِ معمولی بوده.|He did look happy. He even argued about the change.|واقعاً خوشحال به نظر می‌رسید. حتی سرِ بقیه‌ی پول چونه زد.
+? What would you say if you met your favourite star?|اگه ستاره‌ی محبوبت رو ببینی چی می‌گی؟
+- I would ask for a photo.|ازش عکس می‌خواستم.|Everybody does. He told me his face hurts from smiling.|همه همین کار رو می‌کنن. می‌گفت از بس لبخند زدم صورتم درد می‌کنه.
+- I'd say thank you for the films.|می‌گفتم ممنون بابتِ فیلم‌ها.|That is better than a hundred photos.|این از صد تا عکس بهتره.
+- I'd pretend not to know them and then scream outside.|وانمود می‌کردم نشناختمش، بعد بیرون جیغ می‌زدم.|I heard someone scream outside this morning. Was it you?|امروز صبح یکی بیرون جیغ زد. تو بودی؟
+! Who would you like to have dinner with, famous or not?|دوست داری با کی شام بخوری، معروف یا غیرمعروف؟|I'll bake for both of you. Just tell me the day.|برای جفتتون نون می‌پزم. فقط روزش رو بگو.
+
+# B1|نونِ پنهونی
+? Every night, I leave two breads at the door of a family that has no money. Should I tell them it's me?|هر شب دو تا نون می‌ذارم دمِ درِ یه خونواده که دستشون خالیه. بهشون بگم کارِ منه؟
+- No, keep it a secret.|نه، بذار راز بمونه.|Good. And please don't tell the postman. He tells everybody.|خوبه. لطفاً به پستچی هم نگو. به همه می‌گه.
+- Maybe they would like to thank you.|شاید دوست داشته باشن ازت تشکر کنن.|The bags come back empty and folded. That's enough thanks.|کیسه‌ها خالی و تاشده برمی‌گردن. همین تشکر بسه.
+- If you tell them, it might feel like a debt.|اگه بگی، شاید حس کنن بهت بدهکارن.|You understand people. Bread should never feel heavy.|تو آدم‌ها رو می‌فهمی. نون نباید سنگینی کنه.
+? Has someone ever helped you without telling you?|تا حالا کسی بی‌خبر بهت کمک کرده؟
+- I don't know. Maybe.|نمی‌دونم. شاید.|Then look around more carefully tomorrow.|پس فردا با دقتِ بیشتری دور و برت رو نگاه کن.
+- Yes, a friend paid for my ticket once.|آره، یه بار یه رفیق پولِ بلیتم رو داد.|A quiet friend is worth ten loud ones.|یه رفیقِ بی‌سروصدا می‌ارزه به ده تا پرسروصدا.
+- I found out years later that it had been my brother.|سال‌ها بعد فهمیدم کارِ داداشم بوده.|Years later! Now I have flour in my eyes.|سال‌ها بعد! الان آرد رفت تو چشمم.
+! What small kind thing did you do or see this week?|این هفته چه کارِ خوبِ کوچیکی کردی یا دیدی؟|The world is held up by small things like that.|دنیا رو همین چیزهای کوچیک سرِ پا نگه داشته.
+
+# B1|رانندگی
+? I failed my driving test for the fifth time. The teacher cried. What's wrong with me?|برای بارِ پنجم تو امتحانِ رانندگی رد شدم. معلمم گریه کرد. من چه‌مه؟
+- Nothing, just practise more.|هیچی، فقط بیشتر تمرین کن.|Reza offered to teach me. That's why the teacher cried.|رضا گفت خودم یادت می‌دم. برای همین معلمه گریه کرد.
+- What did you do wrong?|چه اشتباهی کردی؟|I stopped for every bakery to compare the bread.|جلوی هر نونوایی وایسادم که نونش رو مقایسه کنم.
+- Some people were born to walk with bread under their arm.|بعضی‌ها به دنیا اومدن که با نون زیرِ بغل راه برن.|That's the nicest way anyone has told me to give up.|این قشنگ‌ترین مدلیه که کسی بهم گفته بی‌خیال شو.
+? How did you feel the last time you took a test?|آخرین بار که امتحان دادی چه حسی داشتی؟
+- Very nervous.|خیلی مضطرب.|Your stomach becomes a washing machine, doesn't it?|شکمت می‌شه ماشینِ لباس‌شویی، نه؟
+- Fine, because I had studied.|خوب، چون درس خونده بودم.|Studied! So that's the secret. Nobody tells me anything.|درس خونده بودی! پس رازش اینه. هیچ‌کس هیچی به من نمی‌گه.
+- Calm at first, and then I turned the page.|اولش آروم، بعد ورق زدم.|The second page! It's always the second page.|صفحه‌ی دوم! همیشه همون صفحه‌ی دومه.
+! What took you a long time to learn?|یاد گرفتنِ چی برات خیلی طول کشید؟|Then I still have a chance. Test number six, here I come!|پس هنوز شانس دارم. امتحانِ شیشم، دارم می‌آم!
+
+# B1|شیرینیِ عید
+? Everybody wants sweets for the new year, and I have only two hands. How would you organise it?|همه برای عید شیرینی می‌خوان و من فقط دو تا دست دارم. تو بودی چه‌جوری جمعش می‌کردی؟
+- Ask your family to help.|از خونواده‌ت کمک بگیر.|They help. They eat every second cookie.|کمک می‌کنن. یکی در میون شیرینی‌ها رو می‌خورن.
+- Take the orders one week before.|سفارش‌ها رو از یه هفته قبل بگیر.|In this city, people order yesterday for today.|تو این شهر مردم دیروز برای امروز سفارش می‌دن.
+- Make only three kinds and make them perfectly.|فقط سه مدل درست کن، ولی بی‌نقص.|Three kinds. Bibi will ask for the fourth. I know her.|سه مدل. بی‌بی چهارمی رو می‌خواد. می‌شناسمش.
+? What do you like most about the new year holidays?|از تعطیلاتِ عید چی رو بیشتر دوست داری؟
+- Visiting my relatives.|دیدنِ فامیل.|And eating nuts until you can't stand up.|و آجیل خوردن تا جایی که نتونی بلند شی.
+- The smell of flowers and clean houses.|بوی گل و خونه‌ی تمیز.|Clean for two days. Then the cousins arrive.|دو روز تمیزه. بعد پسرخاله‌ها می‌رسن.
+- The empty streets when everybody has left the city.|خیابون‌های خلوت، وقتی همه از شهر رفتن.|And the full streets when they all come back on the same evening!|و خیابون‌های قفل، وقتی همه همون یه شب برمی‌گردن!
+! Tell me about a holiday that you will always remember.|از یه عید یا تعطیلاتی بگو که همیشه یادت می‌مونه.|Save me a place next to you at the table.|سرِ سفره یه جا کنارِ خودت برام نگه دار.
+
+# B1|ترس از پرواز
+? My cousin invited me to Paris, but I'm terrified of planes. How can I go?|پسرخاله‌م دعوتم کرده پاریس، ولی از هواپیما وحشت دارم. چه‌جوری برم؟
+- Go by train.|با قطار برو.|Four days on a train! I'd need two hundred sandwiches.|چهار روز تو قطار! دویست تا ساندویچ لازم دارم.
+- Close your eyes and listen to music.|چشمات رو ببند و موسیقی گوش کن.|I did that on a bus and ended up in another city.|تو اتوبوس همین کار رو کردم، سر از یه شهرِ دیگه درآوردم.
+- Sit near the kitchen and give the crew your advice.|نزدیکِ آشپزخونه بشین و به مهمون‌دارها نظر بده.|I'd be so busy that I'd forget to be scared!|اون‌قدر سرم گرم می‌شه که یادم می‌ره بترسم!
+? What are you afraid of?|تو از چی می‌ترسی؟
+- Spiders.|عنکبوت.|Don't look up. I'm joking! Mostly.|بالا رو نگاه نکن. شوخی کردم! تقریباً.
+- High places.|بلندی.|Then don't climb the hill with the old tower.|پس از تپه‌ای که برج داره بالا نرو.
+- Phone calls from numbers I don't know.|تماس از شماره‌ای که نمی‌شناسم.|It's always the bank or my mother with a new number.|یا بانکه یا مامانمه با شماره‌ی جدید.
+! Have you ever done something although you were scared?|تا حالا کاری رو با این‌که می‌ترسیدی انجام دادی؟|If you can do that, I can sit in a metal bird.|اگه تو تونستی، من هم می‌تونم تو یه پرنده‌ی فلزی بشینم.
+
+# B1|فوت‌وفنِ پدربزرگ
+? My grandfather's recipe says add water until it feels right. What does that mean?|تو دستورِ پدربزرگم نوشته آب بریز تا حسش درست بشه. این یعنی چی؟
+- Maybe two cups?|شاید دو لیوان؟|Two cups made soup. I ate it. It was okay.|با دو لیوان سوپ شد. خوردمش. بد نبود.
+- It means you have to practise.|یعنی باید تمرین کنی.|I've practised for thirty years, and sometimes it feels wrong.|سی ساله تمرین می‌کنم و باز بعضی وقت‌ها حسش غلطه.
+- Your hands know something that he couldn't write down.|دستات چیزی رو می‌دونن که اون نمی‌تونست بنویسه.|My hands? Hello, hands. What did he tell you?|دستام؟ سلام دستا. بهتون چی گفته؟
+? Did someone in your family leave you a skill or a secret?|کسی تو خونواده‌ت یه مهارت یا راز برات گذاشته؟
+- My grandmother taught me to cook rice.|مامان‌بزرگم برنج پختن یادم داد.|Rice! That's a serious inheritance.|برنج! این میراثِ جدی‌ایه.
+- My father taught me to repair things.|بابام تعمیر کردن یادم داد.|Good. Look at my oven door when you have a minute.|خوبه. وقت داشتی یه نگاه به درِ تنورِ من بنداز.
+- The secret is that there was never any secret.|رازش اینه که هیچ‌وقت رازی در کار نبوده.|Don't say it so loudly! The customers can hear you.|این‌قدر بلند نگو! مشتری‌ها می‌شنون.
+! What would you like to teach to someone younger than you?|دوست داری چی رو به یکی کوچیک‌تر از خودت یاد بدی؟|Teach it while your hands still remember.|تا دستات یادشونه یادش بده.
+
+# B1|ماراتنِ شهر
+? The city is planning a run, and they want me to give out bread at the finish. Would you run?|شهر می‌خواد مسابقه‌ی دو بذاره و از من خواستن تهِ خط نون پخش کنم. تو می‌دوی؟
+- Yes, I love running.|آره، عاشقِ دویدنم.|You love it? Voluntarily? With no dog behind you?|عاشقشی؟ به میلِ خودت؟ بدونِ این‌که سگ دنبالت کنه؟
+- No, but I'll cheer for the others.|نه، ولی بقیه رو تشویق می‌کنم.|We need people who shout. I'll give you a pan and a spoon.|آدمِ دادزن لازم داریم. یه تابه و قاشق بهت می‌دم.
+- I'd run if the bread was at the start as well.|اگه اولِ خط هم نون باشه می‌دوم.|Then nobody would leave the start!|اون‌وقت هیچ‌کس از خطِ شروع تکون نمی‌خوره!
+? How do you keep fit?|چه‌جوری بدنت رو رو فرم نگه می‌داری؟
+- I go to the gym.|می‌رم باشگاه.|I lift flour. Fifty kilos, and it doesn't say thank you.|من آرد بلند می‌کنم. پنجاه کیلو، تشکر هم نمی‌کنه.
+- I walk a lot.|زیاد راه می‌رم.|This city is getting bigger. Your legs will be happy.|این شهر داره بزرگ‌تر می‌شه. پاهات خوشحال می‌شن.
+- I take the stairs whenever nobody is watching me rest.|هر وقت کسی نباشه که نفس گرفتنم رو ببینه، از پله می‌رم.|I also breathe like a horse. We're a team.|من هم مثلِ اسب نفس‌نفس می‌زنم. ما یه تیمیم.
+! What sport do you like to watch or play?|دوست داری چه ورزشی ببینی یا بازی کنی؟|Baking is a sport. Look at this arm!|نونوایی هم ورزشه. این بازو رو ببین!
+
+# B1|رفیقِ پولدار
+? My old classmate has three cars now, and I still have one bicycle. Did I do something wrong?|هم‌کلاسیِ قدیمیم الان سه تا ماشین داره، من هنوز یه دوچرخه دارم. کجا رو اشتباه رفتم؟
+- No, you have a happy life.|نه، زندگیِ شادی داری.|And a bell on my bicycle! He has no bell.|و دوچرخه‌م زنگ داره! مالِ اون نداره.
+- Can he make bread?|اون بلده نون بپزه؟|He can't even make toast. His kitchen is on fire twice a month.|حتی بلد نیست نون برشته کنه. ماهی دو بار آشپزخونه‌ش آتیش می‌گیره.
+- You can only drive one car at a time, so he's wasting two.|آدم همزمان فقط یه ماشین می‌رونه، پس دو تاش هدر می‌ره.|Excellent mathematics! I feel richer already.|چه ریاضیاتی! از الان حسِ پولداری دارم.
+? When do you feel rich?|کِی احساسِ پولداری می‌کنی؟
+- On the day I get paid.|روزی که حقوق می‌گیرم.|And the day after? Poor again!|و فرداش؟ دوباره فقیر!
+- When my whole family is together.|وقتی کلِ خونواده دورِ همن.|Yes. No bank has a word for that.|آره. هیچ بانکی براش اسم نداره.
+- When I have nothing planned and the fridge is full.|وقتی هیچ برنامه‌ای ندارم و یخچال پره.|A full fridge and an empty day. That is a palace.|یخچالِ پر و روزِ خالی. این خودش قصره.
+! What would you buy if the price didn't matter?|اگه قیمتش مهم نبود، چی می‌خریدی؟|I'd buy one more hour of sleep. Every shop is sold out.|من یه ساعت خوابِ بیشتر می‌خریدم. همه‌ی مغازه‌ها تموم کردن.
+
+# B2|دور ریختنِ نون
+? Half of the bread in some houses goes into the bin. Why do we waste so much?|تو بعضی خونه‌ها نصفِ نون می‌ره تو سطل. چرا این‌قدر حیف‌ومیل می‌کنیم؟
+- Because it's cheap.|چون ارزونه.|Cheap for the pocket. Not for the hands that made it.|برای جیب ارزونه. نه برای دستایی که پختنش.
+- People buy more than they need.|مردم بیشتر از نیازشون می‌خرن.|They buy as if the king and his army are coming to dinner.|یه جوری می‌خرن انگار پادشاه و لشکرش شام می‌آن.
+- We no longer see how much work is behind a simple thing.|دیگه نمی‌بینیم پشتِ یه چیزِ ساده چقدر زحمته.|Come here at three a.m., and you'll never throw away a crumb.|یه بار ساعت سه‌ی صبح بیا این‌جا، دیگه یه خرده‌نون هم دور نمی‌ریزی.
+? What could we do about it here?|این‌جا چی‌کار می‌تونیم براش بکنیم؟
+- Freeze the extra bread.|نونِ اضافه رو فریز کنیم.|My freezer is so full that the door says no.|فریزرم اون‌قدر پره که درش می‌گه نه.
+- Sell yesterday's bread for half the price.|نونِ دیروز رو نصفِ قیمت بفروش.|I'll do it! Tomorrow you can say it was your idea.|انجامش می‌دم! فردا می‌تونی بگی فکرِ تو بوده.
+- Teach children to bake once, because you respect what you've made.|به بچه‌ها یه بار نون پختن یاد بدیم، چون آدم به چیزی که خودش ساخته احترام می‌ذاره.|The whole school in my shop? There goes my window again. Let's do it!|کلِ مدرسه تو مغازه‌ی من؟ باز شیشه‌م رفت. بریم انجامش بدیم!
+! What do you find hard to throw away?|دور انداختنِ چی برات سخته؟|You have a baker's heart.|دلت دلِ یه نونواست.
+
+# B2|سنت یا ماشین؟
+? If a machine makes bread that tastes the same as mine, does it matter who made it?|اگه یه دستگاه نونی بپزه که مزه‌ش عینِ مالِ منه، مهمه کی پختتش؟
+- Not to me.|برای من نه.|Honest and painful. Like a hot tray.|صادقانه و دردناک. مثلِ سینیِ داغ.
+- Yes, because I like knowing the person.|آره، چون دوست دارم آدمش رو بشناسم.|And the person likes knowing you.|و اون آدم هم دوست داره تو رو بشناسه.
+- The taste may be the same, but the story behind it isn't.|مزه‌ش شاید یکی باشه، ولی داستانِ پشتش نه.|People don't eat stories, but they do come back for them.|مردم داستان نمی‌خورن، ولی به خاطرش برمی‌گردن.
+? Is there something you prefer to do the slow way?|کاری هست که ترجیح بدی به روشِ کُندش انجام بدی؟
+- Making coffee.|قهوه درست کردن.|Don't tell Rahmat I heard the word coffee from you.|به رحمت نگو کلمه‌ی قهوه رو از تو شنیدم.
+- Writing by hand.|نوشتن با دست.|My handwriting looks like a chicken walked over it. But it's mine.|خطم مثلِ جای پای مرغه. ولی مالِ خودمه.
+- Walking somewhere, so I arrive with a clear head.|پیاده رفتن، که با ذهنِ باز برسم.|You arrive late, but all of you arrives.|دیر می‌رسی، ولی کاملاً می‌رسی.
+! What old skill should not disappear?|کدوم مهارتِ قدیمی نباید از بین بره؟|Then learn it. One person is enough to keep it alive.|پس یادش بگیر. یه نفر هم برای زنده موندنش کافیه.
+
+# B2|حسودی
+? A new baker across town is younger and faster than me. I'm jealous. Is that childish?|یه نونوای تازه اون سرِ شهر از من جوون‌تر و سریع‌تره. حسودیم می‌شه. بچگانه‌ست؟
+- No, everyone feels jealous sometimes.|نه، همه گاهی حسودی‌شون می‌شه.|Thank you. I threw a bread at the wall. It was very adult.|ممنون. یه نون پرت کردم به دیوار. خیلی بالغانه بود.
+- Try to learn something from him.|سعی کن یه چیزی ازش یاد بگیری.|I went there in a hat and sunglasses. His bread is good. Damn.|با کلاه و عینک آفتابی رفتم. نونش خوبه. لعنتی.
+- Jealousy often shows you what you secretly want.|حسادت بیشترِ وقت‌ها نشون می‌ده ته دلت چی می‌خوای.|I want his knees. He can jump over the counter!|زانوهاش رو می‌خوام. از رو پیشخون می‌پره!
+? How do you deal with jealousy?|با حسادت چه‌جوری کنار می‌آی؟
+- I try not to compare myself.|سعی می‌کنم خودم رو مقایسه نکنم.|Every bread has its own shape. I tell this to the bread, not to me.|هر نونی شکلِ خودش رو داره. این رو به نون‌ها می‌گم، نه به خودم.
+- I congratulate the person, and it gets easier.|به طرف تبریک می‌گم، بعد آسون‌تر می‌شه.|I sent him flowers. He sent me a hat and sunglasses.|براش گل فرستادم. برام کلاه و عینک آفتابی فرستاد.
+- I complain for one evening, and then I get back to work.|یه شب غر می‌زنم، بعد برمی‌گردم سرِ کار.|One evening only? You have wonderful self-control.|فقط یه شب؟ چه کنترلی داری رو خودت.
+! Whose skill or life do you admire?|مهارت یا زندگیِ کی رو تحسین می‌کنی؟|To admire is jealousy with good manners.|تحسین همون حسادته، با ادب و احترام.
+
+# B2|خراب‌کاریِ بزرگ
+? Once I burned three hundred breads before a big wedding. I wanted to disappear. What would you have done?|یه بار قبل از یه عروسیِ بزرگ سیصد تا نون رو سوزوندم. می‌خواستم آب شم برم تو زمین. تو بودی چی‌کار می‌کردی؟
+- I would have run away.|فرار می‌کردم.|I got as far as the corner. Then I remembered I live here.|تا سرِ کوچه رفتم. بعد یادم اومد همین‌جا زندگی می‌کنم.
+- I'd have called every other baker in town.|به همه‌ی نونواهای شهر زنگ می‌زدم.|That's what I did! Seven bakers worked until morning.|من هم همین کار رو کردم! هفت تا نونوا تا صبح کار کردن.
+- I'd have told them the truth before they noticed the smell.|قبل از این‌که بوش رو بفهمن راستش رو می‌گفتم.|The bride laughed. She said her marriage would start with a good story.|عروس خندید. گفت ازدواجم با یه داستانِ خوب شروع می‌شه.
+? What did a mistake teach you?|یه اشتباه چی یادت داده؟
+- To check everything twice.|همه‌چی رو دو بار چک کنم.|I check three times now. And I still smell smoke in my dreams.|من الان سه بار چک می‌کنم. هنوز هم تو خواب بوی دود می‌شنوم.
+- To ask for help earlier.|زودتر کمک بخوام.|That took me fifty years and three hundred breads.|من برای یاد گرفتنش پنجاه سال و سیصد تا نون خرج کردم.
+- That people forget your mistakes faster than you do.|این‌که مردم اشتباهاتت رو زودتر از خودت یادشون می‌ره.|True. Except Bibi. Bibi forgets nothing.|درسته. به جز بی‌بی. بی‌بی هیچی یادش نمی‌ره.
+! Tell me about a problem you solved with a good idea.|از یه مشکلی بگو که با یه فکرِ خوب حلش کردی.|Next time something burns, I'm calling you first.|دفعه‌ی بعد چیزی بسوزه، اول به تو زنگ می‌زنم.
+
+# B2|پول یا عشق به کار؟
+? A bank offered me an office job with double the money and no flour. I said no. Was I stupid?|یه بانک بهم کارِ اداری پیشنهاد داد، با دو برابر پول و بدونِ آرد. گفتم نه. خنگی کردم؟
+- Maybe a little.|شاید یه کم.|My wife agrees with you. She hasn't spoken to me since Monday.|خانمم هم با تو موافقه. از دوشنبه باهام حرف نزده.
+- No, because you love your job.|نه، چون عاشقِ کارتی.|I complain about it every day. Yes, that must be love.|هر روز ازش غر می‌زنم. آره، حتماً عشقه.
+- It depends on what the money would have cost you.|بستگی داره اون پول چقدر برات آب می‌خورد.|My mornings, my jokes, and this apron. Too expensive.|صبح‌هام، شوخی‌هام و این پیش‌بند. زیادی گرونه.
+? Would you take a boring job for a very good salary?|یه کارِ خسته‌کننده رو برای حقوقِ خیلی خوب قبول می‌کنی؟
+- Yes, for a few years.|آره، برای چند سال.|A few years! Careful, that's how they catch you.|چند سال! مواظب باش، همین‌جوری گیر می‌افتی.
+- No, I'd be miserable.|نه، افسرده می‌شم.|A sad face costs more than bread.|قیافه‌ی غمگین از نون گرون‌تر درمی‌آد.
+- I would, as long as my evenings still belonged to me.|آره، به شرطی که عصرهام مالِ خودم بمونه.|Evenings! I've heard of them. What are they like?|عصر! یه چیزهایی درباره‌ش شنیدم. چه‌جوریه؟
+! What would your perfect working day look like?|روزِ کاریِ ایده‌آلت چه شکلیه؟|Mine ends with someone saying mmm.|مالِ من با یکی تموم می‌شه که می‌گه اوم.
+
+# B2|اعتمادِ محل
+? If someone forgets their money, I say pay tomorrow. My accountant says I'm crazy. Who is right?|اگه یکی پولش رو جا بذاره، می‌گم فردا بده. حسابدارم می‌گه دیوونه‌ای. حق با کیه؟
+- Your accountant.|حسابدارت.|He also forgot his money yesterday. I didn't say anything.|اون هم دیروز پولش رو جا گذاشته بود. هیچی نگفتم.
+- You are, because trust brings people back.|تو، چون اعتماد مشتری رو برمی‌گردونه.|And they come back with stories, cousins, and more cousins.|و با داستان و پسرخاله و پسرخاله‌ی بیشتر برمی‌گردن.
+- You both are. He counts coins, and you count people.|هر دو. اون سکه می‌شمره، تو آدم.|May I write that on his calculator?|می‌تونم این رو رو ماشین‌حسابش بنویسم؟
+? How long does it take you to trust someone?|چقدر طول می‌کشه به یکی اعتماد کنی؟
+- A long time.|خیلی.|Like sourdough. Slow, but it lasts.|مثلِ خمیرترش. کُنده، ولی موندگاره.
+- Not long, maybe too short.|نه خیلی، شاید زیادی کم.|Me too. I once lent my bicycle to a man called Speedy.|من هم. یه بار دوچرخه‌م رو قرض دادم به یکی به اسمِ فرزی.
+- I trust quickly, but I only forgive once.|زود اعتماد می‌کنم، ولی فقط یه بار می‌بخشم.|Once! Good to know. I'll be very careful with your bread.|یه بار! خوب شد گفتی. با نونت خیلی مواظبم.
+! Who do you trust the most, and why?|به کی از همه بیشتر اعتماد داری و چرا؟|Bring that person here. Two breads, pay tomorrow.|بیارش این‌جا. دو تا نون، پولش رو فردا بده.
+
+# B2|سحرخیزی
+? People say early birds are more successful. I've been up at three for thirty years. Where is my castle?|می‌گن سحرخیزها موفق‌ترن. من سی ساله ساعت سه بیدارم. پس قصرم کو؟
+- Maybe it's on its way.|شاید تو راهه.|It must be coming by donkey.|حتماً داره با الاغ می‌آد.
+- Success isn't only about money.|موفقیت که فقط پول نیست.|You sound like a poor man's calendar. But yes.|مثلِ تقویمِ آدم‌های بی‌پول حرف می‌زنی. ولی آره.
+- It's not when you wake up, it's what you wake up for.|مهم نیست کِی بیدار می‌شی، مهم اینه برای چی بیدار می‌شی.|For the first customer's face. That's my castle, I suppose.|برای قیافه‌ی اولین مشتری. فکر کنم قصرم همونه.
+? When do you do your best work?|کِی بهتر از همیشه کار می‌کنی؟
+- Late at night.|آخرِ شب.|An owl! We are neighbours who never meet.|جغد! ما همسایه‌هایی هستیم که هیچ‌وقت همدیگه رو نمی‌بینن.
+- Early in the morning.|صبحِ زود.|One of us! Welcome to the dark side of the morning.|یکی از خودمون! به سمتِ تاریکِ صبح خوش اومدی.
+- Ten minutes before the deadline, unfortunately.|متأسفانه ده دقیقه مونده به آخرین مهلت.|Fear is a wonderful coffee.|ترس قهوه‌ی فوق‌العاده‌ایه.
+! Describe your perfect morning.|صبحِ ایده‌آلت رو توصیف کن.|I'd join you, but I'd need to go to bed yesterday.|می‌اومدم پیشت، ولی باید دیروز می‌خوابیدم.
+
+# C1|تکرار
+? I've made the same bread about a million times. Do you think repetition makes us better, or just tired?|من همین نون رو حدودِ یه میلیون بار پختم. به نظرت تکرار ما رو بهتر می‌کنه یا فقط خسته؟
+- Both.|هر دو.|A short answer after a long night. Perfect.|یه جوابِ کوتاه بعد از یه شبِ دراز. عالی.
+- Better, if you still pay attention.|بهتر، اگه هنوز حواست باشه.|The day I stop paying attention, the oven reminds me. With pain.|روزی که حواسم نباشه، تنور یادم می‌ندازه. با درد.
+- The movement repeats itself, but the person doing it is never quite the same.|حرکت تکرار می‌شه، ولی آدمی که انجامش می‌ده هیچ‌وقت دقیقاً همون نیست.|So the bread is a million years old, and I'm new every day. I like that.|پس نون یه میلیون ساله‌ست و من هر روز تازه‌م. خوشم اومد.
+? What do you do over and over without getting bored?|چه کاری رو هی تکرار می‌کنی و خسته نمی‌شی؟
+- I listen to the same songs.|همون آهنگ‌ها رو گوش می‌دم.|My son listens to one song. One. I know it better than my name.|پسرم فقط یه آهنگ گوش می‌ده. یکی. از اسمم بهتر بلدمش.
+- I watch the same film every winter.|هر زمستون همون فیلم رو می‌بینم.|You know the end, and you still hope it changes. That's love.|آخرش رو می‌دونی و باز امیدواری عوض بشه. این عشقه.
+- I keep returning to the same street, hoping to notice something new.|هی به همون خیابون برمی‌گردم، به امیدِ این‌که یه چیزِ تازه ببینم.|Then you'd make a fine baker. That's all we do.|پس نونوای خوبی می‌شدی. ما هم کارمون همینه.
+! What everyday routine would you defend against the whole world?|از کدوم عادتِ روزانه‌ت جلوی همه‌ی دنیا دفاع می‌کنی؟|I respect that. Everyone needs one small, stubborn thing.|احترام می‌ذارم. هر کسی یه چیزِ کوچیکِ لجباز لازم داره.
+
+# C1|نون و نمک
+? We say that people who have shared bread and salt can't betray each other. Is that still true?|ما می‌گیم کسایی که نون و نمکِ هم رو خوردن به هم خیانت نمی‌کنن. هنوز هم همین‌جوریه؟
+- I'd like to think so.|دوست دارم این‌جور فکر کنم.|Me too. Otherwise I've been feeding my enemies for years.|من هم. وگرنه سال‌هاست دارم دشمن‌هام رو سیر می‌کنم.
+- Not always, sadly.|متأسفانه نه همیشه.|A man once ate here for a year and then opened a bakery next door.|یه بار یکی یه سال این‌جا نون خورد، بعد بغل‌دستم نونوایی زد.
+- The saying works because it describes who we want to be, not who we are.|این جمله قشنگه چون می‌گه دوست داریم کی باشیم، نه این‌که کی هستیم.|That's the best use of a saying I've ever heard.|این بهترین تعریفی بود که از یه ضرب‌المثل شنیدم.
+? Do you know a saying in your language that is hard to translate?|تو زبونت ضرب‌المثلی بلدی که ترجمه‌ش سخت باشه؟
+- Yes, but it sounds strange in English.|آره، ولی به انگلیسی عجیب می‌شه.|Strange is good. Say it anyway, and watch their faces.|عجیب خوبه. باز هم بگو و قیافه‌هاشون رو ببین.
+- We say your place was empty.|ما می‌گیم جات خالی.|Your place was empty! English people don't know what they're missing.|جات خالی! انگلیسی‌ها نمی‌دونن چی رو از دست دادن.
+- The good ones never translate, because they carry a whole kitchen with them.|خوب‌هاش هیچ‌وقت ترجمه نمی‌شن، چون یه آشپزخونه همراهشونه.|A whole kitchen! You should bake words for a living.|یه آشپزخونه! تو باید کلمه بپزی و بفروشی.
+! What does loyalty mean to you?|وفاداری برای تو یعنی چی؟|Eat this with me, then. Now you're stuck with us.|پس بیا این رو با هم بخوریم. دیگه گیرِ ما افتادی.
+
+# C1|کارِ بی‌صدا
+? Nobody thinks about the baker until there is no bread. Does invisible work bother you?|تا وقتی نون هست هیچ‌کس یادِ نونوا نیست. کارِ دیده‌نشده اذیتت می‌کنه؟
+- Yes, people should say thank you more often.|آره، مردم باید بیشتر تشکر کنن.|Say it to the man who sweeps the street. He starts before me.|این رو به رفتگرِ خیابون بگو. از من هم زودتر شروع می‌کنه.
+- Not if I know it's useful.|نه، اگه بدونم به درد می‌خوره.|You're made of good flour, my friend.|خمیرمایه‌ت خوبه رفیق.
+- In a way, being taken for granted means that you've never let anyone down.|یه جورایی وقتی بودنت برای همه عادی شده، یعنی هیچ‌وقت کسی رو ناامید نکردی.|I'm going to need a minute. And possibly a napkin.|یه دقیقه وقت لازم دارم. و احتمالاً یه دستمال.
+? Whose invisible work makes your day possible?|کارِ دیده‌نشده‌ی کی روزِ تو رو ممکن می‌کنه؟
+- My mother's.|مامانم.|Call her now. I'll wait. I mean it.|همین الان بهش زنگ بزن. صبر می‌کنم. جدی می‌گم.
+- The bus driver's.|راننده‌ی اتوبوس.|He once waited for me while I ran with forty breads.|یه بار برام صبر کرد وقتی با چهل تا نون می‌دویدم.
+- Probably hundreds of people whose names I'll never learn.|احتمالاً صدها نفر که هیچ‌وقت اسمشون رو نمی‌فهمم.|Then here's to the hundreds. Take a bread for one of them.|پس به سلامتیِ اون صدها نفر. یه نون برای یکی‌شون ببر.
+! Who would you like to thank today?|امروز دوست داری از کی تشکر کنی؟|Don't wait for a birthday. Thank people on a Tuesday.|منتظرِ تولد نمون. سه‌شنبه‌ها هم از آدم‌ها تشکر کن.

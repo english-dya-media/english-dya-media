@@ -342,8 +342,30 @@ window.DOKAN = [
   no1: ["With that money? I can sell you the bell.", 'با این پول؟ فقط زنگش رو می‌تونم بدم.'], bye: ["No refunds! Beep beep!", 'پس نمی‌گیریم! بوق بوق!'] } },
 ];
 
-// رهگذرها: صداها. حرف‌هایشان همان OMUMI است
+// فروشنده‌ها و میزبان‌های محله‌های تازه: هر کدام درباره‌ی کار خودش لغت می‌پرسد. لغت‌ها همه در بانک پس‌گردنی هستند و صدای تلفظ دارند.
+window.MIZBAN = [
+  { id: 'ghahve', name: 'آقا فنجون', job: 'لغت‌های قهوه و صبحونه', v: 'r1', words: 'coffee milk sugar cup hot cold drink breakfast bean morning awake sleepy friend chat table bill waiter cream bread butter jam egg honey glass spoon' },
+  { id: 'saat', name: 'خانوم تیک‌تاک', job: 'لغت‌های ساعت و زمان', v: 'r2', words: 'clock watch time hour minute second early late morning noon evening midnight today tomorrow yesterday week month year calendar wait hurry always never often soon' },
+  { id: 'adviye', name: 'عمو زعفرون', job: 'لغت‌های ادویه و آشپزی', v: 'r5', words: 'salt pepper sugar rice meat chicken onion garlic saffron cinnamon mint herb taste honey oil recipe sour sweet bitter spicy hungry cook boil fry bake' },
+  { id: 'mes', name: 'اوستا چکش', job: 'لغت‌های ظرف و آشپزخونه', v: 'r3', words: 'pot pan bowl spoon fork knife plate cup kettle bottle glass kitchen metal copper gold silver iron tray oven dish wash clean heavy shine hammer' },
+  { id: 'parche', name: 'خانوم قواره', job: 'لغت‌های لباس و پارچه', v: 'r4', words: 'cloth shirt dress skirt coat jacket scarf hat button needle thread cotton wool silk leather pocket sleeve belt sew wear pattern size tight loose' },
+  { id: 'cheragh', name: 'آقا نورانی', job: 'لغت‌های نور و تاریکی', v: 'r1', words: 'lamp light candle dark bright switch shadow fire flame torch star moon night glow shine window sun sky sleep dream' },
+  { id: 'sofal', name: 'اوستا کوزه', job: 'لغت‌های هنر و شکل‌ها', v: 'r5', words: 'clay cup vase bowl art artist paint brush shape round broken fragile museum pattern hand circle square design draw blue beautiful' },
+  { id: 'khoshk', name: 'حاجی بادوم', job: 'لغت‌های آجیل و خرید', v: 'r3', words: 'nut almond walnut pistachio raisin fig seed snack salty bag weight price cheap expensive customer sell buy pay money' },
+  { id: 'atr', name: 'یاسمن', job: 'لغت‌های گل و بو', v: 'r0', words: 'perfume smell flower rose garden soap fresh bottle gift beautiful nose skin breathe air spring summer leaf mint lemon' },
+  { id: 'gelim', name: 'عمه گلیم', job: 'لغت‌های خونه و وسیله‌هاش', v: 'r2', words: 'carpet rug wool floor room wall pattern sofa chair table pillow curtain blanket bed furniture corner soft knot weave door window' },
+  { id: 'asbab', name: 'عمو فرفره', job: 'لغت‌های بازی و اسباب‌بازی', v: 'r1', words: 'toy doll ball game puzzle kite balloon bear child play fun train drum dice box gift laugh win lose' },
+  { id: 'belit', name: 'آقا بلیتی', job: 'لغت‌های فیلم و سینما', v: 'r3', words: 'ticket actor actress story scene camera hero funny scary sad screen seat dark music dance song voice fear love war' },
+  { id: 'ghayegh', name: 'ننه مرغابی', job: 'لغت‌های آب و رودخونه', v: 'r2', words: 'boat river water swim swan duck fish bridge wave float wet deep rain cloud sunset sink cross stream lake' },
+  { id: 'falak', name: 'آقا بالابالا', job: 'لغت‌های بالا و پایین و حس‌ها', v: 'r5', words: 'wheel high sky view scared brave turn slow fast ticket queue seat bottom dizzy cloud bird city far fall climb' },
+  { id: 'pashmak', name: 'خانوم نبات', job: 'لغت‌های خوراکی و خنده', v: 'r4', words: 'sweet sugar candy pink stick sticky ice cream child cry smile laugh hungry dentist mouth tooth happy' },
+  { id: 'balal', name: 'آقا ذغالی', job: 'لغت‌های مزرعه و سبزی', v: 'r3', words: 'corn salt butter fire hot burn smoke summer farm farmer yellow hungry eat vegetable potato tomato carrot cucumber' },
+  { id: 'bastani', name: 'آقا یخی', job: 'لغت‌های تابستون و ساحل', v: 'r1', words: 'ice cold melt summer cream strawberry lemon taste spoon sweet beach sun hot sunburn shade sand sea wave shell' },
+];
+
+// رهگذرها: صداها و اسم‌ها (دو نفر با هر صدا). حرف‌هایشان همان OMUMI است
 window.ROVLAR = [['r0', 'af_kore'], ['r1', 'am_puck'], ['r2', 'af_aoede'], ['r3', 'am_michael'], ['r4', 'af_nova'], ['r5', 'bm_daniel']];
+window.ROVNAM = ['نازی', 'کامبیز', 'شیرین', 'فرهاد', 'لیلا', 'بهمن', 'سیما', 'کیوان', 'مهری', 'آرش', 'پری', 'جمشید'];
 
 // جمله‌هایی که همه با صدای خودشان می‌گویند
 window.OMUMI = {

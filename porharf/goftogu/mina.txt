@@ -1,0 +1,547 @@
+# A1|بگو آآآ
+? Open your mouth and say aah.|دهنت رو باز کن و بگو آآآ.
+- Aaaah!|آآآآ!|Very nice! You could sing in a choir.|خیلی خوبه! می‌تونی تو گروهِ کُر بخونی.
+- Like this?|این‌جوری؟|A bit more. I can see your breakfast.|یه کم بیشتر. صبحونه‌ت رو می‌بینم.
+- Aah! Is my tongue okay?|آه! زبونم خوبه؟|It is long, and it talks a lot.|بلنده و زیاد حرف می‌زنه.
+? Now close it. Does it hurt when you eat?|حالا ببندش. وقتی غذا می‌خوری درد می‌گیره؟
+- No, it doesn't.|نه.|Good. Then you are here for the free sweets.|خوبه. پس به خاطرِ شکلاتِ مجانی اومدی.
+- Yes, a little.|آره، یه کم.|Soup today, and no shouting at the football.|امروز سوپ بخور، سرِ فوتبال هم داد نزن.
+- Only when I eat my sister's food.|فقط وقتی غذای خواهرم رو می‌خورم.|I can't fix that. She needs the doctor!|این رو نمی‌تونم درست کنم. اون دکتر لازم داره!
+! How do you feel today?|امروز حالت چطوره؟|Thank you for telling me. I listen better than my machine.|ممنون که گفتی. من از دستگاهم بهتر گوش می‌دم.
+
+# A1|کجات درد می‌کنه؟
+? Show me. Where does it hurt?|نشونم بده. کجات درد می‌کنه؟
+- My foot.|پام.|Which one? Ah, the one with the big shoe.|کدوم؟ آها، همونی که کفشش بزرگه.
+- My back.|کمرم.|Do you sit like a banana all day?|از صبح مثلِ موز می‌شینی؟
+- My finger. I touched my foot, my head and my leg.|انگشتم. به پام و سرم و زانوم دست زدم.|Ha! So only the finger is broken.|ها! پس فقط انگشتت طوریشه.
+? Did you fall?|افتادی؟
+- Yes, on the stairs.|آره، رو پله.|The hotel stairs? You are number nine this week.|پله‌های مسافرخونه؟ این هفته نفرِ نهمی.
+- No, I was dancing.|نه، داشتم می‌رقصیدم.|That is the best reason I heard today.|بهترین دلیلی بود که امروز شنیدم.
+- I didn't fall. The floor jumped at me.|من نیفتادم. زمین پرید روم.|Bad floor! I will talk to it.|زمینِ بد! باهاش حرف می‌زنم.
+! What parts of your body do you use the most?|از کدوم عضوِ بدنت بیشتر استفاده می‌کنی؟|Say thank you to them tonight.|امشب ازشون تشکر کن.
+
+# A1|چشم‌هات چطوره؟
+? Look at the letters on the wall. What is the first one?|حروفِ روی دیوار رو ببین. اولیش چیه؟
+- It is E.|ئی.|Yes! It is always E. Don't tell anyone.|آره! همیشه همونه. به کسی نگو.
+- Is it a table?|میزه؟|A table? Come closer. Closer. That is me.|میز؟ بیا جلوتر. جلوتر. این منم.
+- What wall?|کدوم دیوار؟|Oh dear. Give me your car keys.|ای وای. سوییچت رو بده به من.
+? Do you wear glasses?|عینک می‌زنی؟
+- Yes, for reading.|آره، برای خوندن.|Clever people wear glasses. And me.|آدم‌های باهوش عینک می‌زنن. و من.
+- No, my eyes are good.|نه، چشمام خوبه.|Good eyes! Can you see my pen anywhere?|چشمات خوبه! خودکارم رو جایی نمی‌بینی؟
+- I have glasses, but I can't find them without glasses.|دارم، ولی بدونِ عینک پیداشون نمی‌کنم.|That is the saddest circle in the world.|این غم‌انگیزترین چرخه‌ی دنیاست.
+! What is the most beautiful thing you saw today?|قشنگ‌ترین چیزی که امروز دیدی چی بود؟|Eyes like yours deserve a rest. Blink twice!|چشمای تو استراحت لازم دارن. دو بار پلک بزن!
+
+# A1|تب داری؟
+? Your face is red. Do you feel hot?|صورتت قرمزه. احساسِ گرما می‌کنی؟
+- Yes, I feel hot.|آره، گرممه.|Let me check. Don't eat the thermometer.|بذار اندازه بگیرم. دماسنج رو نخوری.
+- No, I am only shy.|نه، فقط خجالت می‌کشم.|That is not an illness. It is lovely.|این که مریضی نیست. خیلی هم قشنگه.
+- I ran up your stairs.|پله‌هاتون رو دویدم.|You ran to the doctor? You are healthier than me!|دویدی اومدی دکتر؟ تو از من سالم‌تری!
+? It says thirty-seven. Is that good or bad?|نوشته سی و هفت. خوبه یا بد؟
+- It is good.|خوبه.|Perfect! You can go back to work. Sorry.|عالیه! می‌تونی برگردی سرِ کار. متأسفم.
+- Is it bad?|بده؟|No, no. It is a beautiful number.|نه، نه. عددِ قشنگیه.
+- Good, but can you write bad for my boss?|خوبه، ولی می‌شه برای رئیسم بنویسی بده؟|Ha! I will write: likes to joke.|ها! می‌نویسم: اهلِ شوخیه.
+! What do you do when you have a fever?|وقتی تب داری چی‌کار می‌کنی؟|And tea? Rahmat says tea is a doctor too.|چای چی؟ رحمت می‌گه چای هم دکتره.
+
+# A1|چسبِ زخم
+? You cut your finger. Do you want a blue plaster or a dinosaur plaster?|انگشتت رو بریدی. چسبِ آبی می‌خوای یا چسبِ دایناسوری؟
+- The dinosaur one!|دایناسوری!|Everybody takes the dinosaur. Even the mayor.|همه دایناسور رو برمی‌دارن. حتی شهردار.
+- The blue one, please.|آبی، لطفاً.|Very serious. Are you a teacher?|چه جدی. معلمی؟
+- Two dinosaurs. One is lonely.|دو تا دایناسور. یکی تنهاست.|You will be better in one minute. I can see it.|یه دقیقه‌ای خوب می‌شی. معلومه.
+? How did it happen?|چه‌جوری شد؟
+- I was cutting an onion.|داشتم پیاز خرد می‌کردم.|Now you cry for two reasons.|حالا به دو دلیل گریه می‌کنی.
+- With paper.|با کاغذ.|Paper! It looks so nice, and it is so bad.|کاغذ! چه مظلوم به نظر می‌آد، چه بدجنسه.
+- A cat didn't like my music.|یه گربه از آهنگم خوشش نیومد.|Cats are very honest listeners.|گربه‌ها شنونده‌های خیلی روراستی‌ان.
+! Were you a careful child or a wild child?|بچه‌ی مواظبی بودی یا شیطون؟|I had a plaster on every knee.|من رو هر زانوم یه چسب داشتم.
+
+# A1|اتاقِ انتظار
+? Is it very busy in the waiting room?|اتاقِ انتظار خیلی شلوغه؟
+- Yes, ten people.|آره، ده نفر.|Ten people, and all of them know Bibi.|ده نفر، و همه‌شون بی‌بی رو می‌شناسن.
+- No, only one man.|نه، فقط یه آقا.|He is not a patient. He likes my chairs.|اون مریض نیست. از صندلی‌هام خوشش می‌آد.
+- It is busy, and everybody is coughing in rhythm.|شلوغه، همه هم دارن هماهنگ سرفه می‌کنن.|A cough orchestra! Tickets are free.|ارکسترِ سرفه! بلیتش هم مجانیه.
+? What did you do while you waited?|تا منتظر بودی چی‌کار کردی؟
+- I read an old magazine.|یه مجله‌ی قدیمی خوندم.|How old? There is a king in it.|چقدر قدیمی؟ توش پادشاه داره.
+- I looked at my phone.|گوشیم رو نگاه کردم.|Rest your eyes! Doctor's orders.|چشمات رو استراحت بده! دستورِ پزشکه.
+- I counted the fish. One is made of plastic.|ماهی‌ها رو شمردم. یکیش پلاستیکیه.|Shh! That one is my favourite. He never dies.|هیس! همون محبوبِ منه. هیچ‌وقت نمی‌میره.
+! What do you always have to wait for?|همیشه باید منتظرِ چی بمونی؟|Next, please! Oh, it is you. Hello.|نفرِ بعدی! اوه، خودتی. سلام.
+
+# A1|چند ساعت خوابیدی؟
+? How many hours did you sleep last night?|دیشب چند ساعت خوابیدی؟
+- Eight hours.|هشت ساعت.|Eight! I want to put you in a museum.|هشت! می‌خوام بذارمت تو موزه.
+- Four hours.|چهار ساعت.|Four? A cat sleeps more in one morning.|چهار؟ گربه تو یه صبح بیشتر می‌خوابه.
+- I don't know. I was watching a film.|نمی‌دونم. داشتم فیلم می‌دیدم.|Then the film slept, and you didn't.|پس فیلم خوابید و تو نه.
+? What do you dream about?|چی خواب می‌بینی؟
+- I fly.|پرواز می‌کنم.|Me too! Wave to me next time.|من هم! دفعه‌ی بعد برام دست تکون بده.
+- I never remember.|هیچ‌وقت یادم نمی‌مونه.|Your head keeps secrets from you.|مغزت ازت راز پنهون می‌کنه.
+- I dream that I am at work. It is not fair.|خواب می‌بینم سرِ کارم. بی‌انصافیه.|They should pay you for the night too!|باید پولِ شب رو هم بهت بدن!
+! Tell me about your perfect sleep.|از یه خوابِ راحتِ حسابی بگو.|I am yawning now. Excuse me!|خمیازه‌م گرفت. ببخشید!
+
+# A1|قدت چنده؟
+? Stand here, please. How tall are you?|این‌جا وایسا لطفاً. قدت چنده؟
+- I don't know.|نمی‌دونم.|Let's see. Take off that big hat!|بذار ببینیم. اون کلاهِ گنده رو دربیار!
+- I am very tall.|خیلی بلندم.|Can you change my light bulb? Please?|می‌تونی لامپم رو عوض کنی؟ لطفاً؟
+- Taller than my brother, and that is enough.|از داداشم بلندترم، همین بسه.|I will write that on your card.|همین رو می‌نویسم رو کارتت.
+? Are you standing on your toes?|رو نوکِ پات وایسادی؟
+- No!|نه!|I can see you. Put your feet down.|دارم می‌بینمت. پاهات رو بذار زمین.
+- Yes, sorry.|آره، ببخشید.|Everybody does it. Even my uncle, and he is sixty.|همه همین کار رو می‌کنن. حتی عموم که شصت سالشه.
+- It is my hair. It is tall too.|موهامه. موهام هم قدبلنده.|Hair doesn't count. But it is very nice hair.|مو حساب نیست. ولی موهای قشنگیه.
+! Describe yourself. What do you look like?|خودت رو توصیف کن. چه شکلی هستی؟|Healthy, funny, and a bit late. Is that right?|سالم، بامزه، یه کم هم دیرکرده. درسته؟
+
+# A1|دستات رو شستی؟
+? Did you wash your hands?|دستات رو شستی؟
+- Yes, I did.|آره، شستم.|With soap? Let me smell. Lemon! Very good.|با صابون؟ بذار بو کنم. لیمو! آفرین.
+- No, sorry.|نه، ببخشید.|The sink is there. Sing a song while you wash.|دستشویی اون‌جاست. موقعِ شستن یه آهنگ بخون.
+- One of them.|یکی‌شون رو.|One? And the other one is on strike?|یکی؟ اون یکی اعتصاب کرده؟
+? Which song do you sing?|چه آهنگی می‌خونی؟
+- Happy birthday.|تولدت مبارک.|Sing it twice. Then your hands are clean.|دو بار بخونش. اون‌وقت دستات تمیزه.
+- I don't sing.|من آواز نمی‌خونم.|Count to twenty, then. Slowly, like a snail.|پس تا بیست بشمر. یواش، مثلِ حلزون.
+- A long, sad one. I have very clean hands.|یه آهنگِ طولانی و غمگین. دستام خیلی تمیزه.|I can hear it. It is about soap.|می‌شنومش. درباره‌ی صابونه.
+! What do you do first when you come home?|وقتی می‌رسی خونه اول چی‌کار می‌کنی؟|Shoes, hands, food. In that order!|کفش، دست، غذا. به همین ترتیب!
+
+# A1|عطسه
+? You are sneezing a lot. Are you ill?|خیلی عطسه می‌کنی. مریضی؟
+- Yes, I have a cold.|آره، سرما خوردم.|Go home, sleep, and be nice to your nose.|برو خونه، بخواب، با دماغت هم مهربون باش.
+- No, it is the flowers.|نه، از گل‌هاست.|I like flowers, but they don't like everybody.|من گل دوست دارم، ولی اونا همه رو دوست ندارن.
+- I sneeze when I look at the sun.|وقتی به آفتاب نگاه می‌کنم عطسه‌م می‌گیره.|Some people do! You are special.|بعضی‌ها همین‌جوری‌ان! تو خاصی.
+? Do you need a tissue?|دستمال می‌خوای؟
+- Yes, please!|آره، لطفاً!|Take the box. I have one hundred boxes.|جعبه‌ش رو ببر. صد تا جعبه دارم.
+- No, I have one.|نه، خودم دارم.|In your pocket since last winter?|از زمستونِ پیش تو جیبته؟
+- No, I have a very long scarf.|نه، شال‌گردنم خیلی بلنده.|I didn't hear that. Take a tissue!|من این رو نشنیدم. دستمال بردار!
+! What do people say in your language when someone sneezes?|تو زبونِ شما وقتی یکی عطسه می‌کنه چی می‌گن؟|I will say that to my next patient.|به مریضِ بعدیم همین رو می‌گم.
+
+# A1|خرسِ مریض
+? A little girl brought me her teddy bear. He is ill. What is wrong with him?|یه دختر کوچولو خرسِ عروسکیش رو آورده. مریضه. چه‌شه؟
+- His ear is broken.|گوشش پاره شده.|You are right! I need a needle and some love.|راست می‌گی! نخ و سوزن می‌خوام و یه کم محبت.
+- He is hungry.|گشنه‌شه.|He eats only air. That is the problem.|فقط هوا می‌خوره. مشکل همینه.
+- He is tired. She hugs him all night.|خسته‌ست. کلِ شب بغلش می‌کنه.|Too much love. The best illness.|محبتِ زیادی. بهترین مریضیِ دنیا.
+? What medicine should I give him?|چه دارویی بهش بدم؟
+- Honey!|عسل!|Three spoons a day. For the bear, not for me.|روزی سه قاشق. برای خرسه، نه برای من.
+- A plaster.|یه چسبِ زخم.|Done! He looks very brave now.|تموم شد! الان خیلی شجاع به نظر می‌آد.
+- A holiday with no children.|یه تعطیلات بدونِ بچه.|His mother needs that too!|مامانِ دختره هم همین رو لازم داره!
+! What toy did you love when you were small?|کوچیک بودی عاشقِ کدوم اسباب‌بازیت بودی؟|Bring it here. I'll check its heart.|بیارش این‌جا. قلبش رو معاینه می‌کنم.
+
+# A1|ناهارِ دکتر
+? It is my lunch break. What do doctors eat, do you think?|وقتِ ناهارمه. فکر می‌کنی دکترها چی می‌خورن؟
+- Salad.|سالاد.|Salad, yes. And under the salad, chips.|سالاد، آره. و زیرِ سالاد، سیب‌زمینی.
+- An apple.|سیب.|An apple keeps me away from me!|سیب من رو از خودم دور می‌کنه!
+- Nothing. You have no time.|هیچی. وقت نداری.|How do you know? Are you a spy?|از کجا می‌دونی؟ جاسوسی؟
+? Do you want half of my sandwich?|نصفِ ساندویچم رو می‌خوای؟
+- Yes, thank you!|آره، ممنون!|Good. Eating alone is bad for the heart.|خوبه. تنهایی غذا خوردن برای قلب بده.
+- No, thanks. I ate already.|نه، ممنون. من خوردم.|Then sit and talk to me. Talk with vegetables!|پس بشین باهام حرف بزن. حرفِ سبزیجاتی!
+- Which half? The big one or the healthy one?|کدوم نصفش؟ بزرگه یا سالمه؟|I like you. Take the big one.|ازت خوشم اومد. بزرگه رو بردار.
+! What did you have for lunch today or yesterday?|امروز یا دیروز ناهار چی خوردی؟|Not bad! I will not call your mother.|بد نیست! به مامانت زنگ نمی‌زنم.
+
+# A2|دکتر اینترنت
+? My last patient read about his cough online. Now he thinks he's pregnant. What should I tell him?|مریضِ قبلیم درباره‌ی سرفه‌ش تو اینترنت خونده. الان فکر می‌کنه حامله‌ست. چی بهش بگم؟
+- Tell him it's impossible.|بگو محاله.|He said, but three websites agree!|گفت ولی سه تا سایت هم همین رو می‌گن!
+- Ask him not to read those websites.|بگو دیگه اون سایت‌ها رو نخونه.|He promised. Then he asked for a bigger bed.|قول داد. بعد یه تختِ بزرگ‌تر خواست.
+- Congratulate him, and ask about the name.|بهش تبریک بگو و بپرس اسمش رو چی می‌ذاره.|Doctor humour! You would survive here.|شوخیِ دکتری! این‌جا دووم می‌آوردی.
+? Do you search for your health problems online?|تو مشکلاتِ سلامتیت رو تو اینترنت سرچ می‌کنی؟
+- Yes, and then I can't sleep.|آره، بعدش هم خوابم نمی‌بره.|The internet is a bad doctor and a great storyteller.|اینترنت دکترِ بدیه و قصه‌گوی خیلی خوبیه.
+- No, I ask a doctor.|نه، از دکتر می‌پرسم.|My favourite sentence in the English language!|محبوب‌ترین جمله‌ی من تو کلِ زبونِ انگلیسی!
+- I ask my aunt. She's faster than the internet.|از خاله‌م می‌پرسم. از اینترنت سریع‌تره.|And her answer is always warm turnips. Am I right?|و جوابش همیشه شلغمه. درست گفتم؟
+! What question did you search for last?|آخرین چیزی که سرچ کردی چی بود؟|Last week I searched for how to fold a shirt.|من هفته‌ی پیش سرچ کردم چه‌جوری پیرهن تا کنم.
+
+# A2|سکسکه
+? A man has had the hiccups since breakfast. Hic! What's the best cure?|یه آقایی از صبحونه تا حالا سکسکه داره. هیک! بهترین درمونش چیه؟
+- He should drink some water.|باید آب بخوره.|He drank a whole jug. Now he hiccups and runs.|یه پارچ خورد. حالا هم سکسکه می‌کنه هم می‌دوه.
+- Scare him!|بترسونش!|I showed him the bill. It worked!|صورت‌حساب رو نشونش دادم. جواب داد!
+- Tell him the hiccups cost ten coins each.|بهش بگو هر سکسکه ده سکه‌ست.|Silence! It's a miracle. You are a genius.|ساکت شد! معجزه‌ست. تو نابغه‌ای.
+? What strange cures does your family believe in?|خونواده‌ت به چه درمون‌های عجیبی اعتقاد دارن؟
+- Honey for everything.|عسل برای همه‌چی.|A broken leg? Honey. A broken phone? Honey.|پا شکسته؟ عسل. گوشی شکسته؟ عسل.
+- My grandma puts onions in our socks.|مامان‌بزرگم پیاز می‌ذاره تو جورابمون.|So that is what I can smell. Hello, onions!|پس این بو از اونه. سلام پیازها!
+- My father says sleep on it, even for a broken window.|بابام می‌گه بخواب خوب می‌شه، حتی برای شیشه‌ی شکسته.|And in the morning you have a cold window and a cold.|و صبح هم شیشه شکسته‌ست، هم سرما خوردی.
+! What always makes you feel better when you're ill?|وقتی مریضی چی همیشه حالت رو بهتر می‌کنه؟|I should put that on my prescription paper.|باید این رو تو نسخه‌هام بنویسم.
+
+# A2|خطِ دکترها
+? The chemist can't read my handwriting. He gave a woman swimming goggles! Can you read this?|داروخونه نمی‌تونه خطم رو بخونه. به یه خانم عینکِ شنا داده! تو می‌تونی این رو بخونی؟
+- It says two times a day.|نوشته روزی دو بار.|Yes! Can you work here, please?|آره! می‌شه لطفاً این‌جا کار کنی؟
+- Is it a drawing of a bird?|نقاشیِ یه پرنده‌ست؟|It's my signature. But I like the bird.|امضامه. ولی از پرنده خوشم اومد.
+- It says help, I'm trapped in this clinic.|نوشته کمک، تو این مطب گیر افتادم.|How did you guess? Don't tell my patients.|از کجا فهمیدی؟ به مریضام نگو.
+? How is your handwriting?|خطِ خودت چطوره؟
+- It's nice and clear.|خوب و خواناست.|Then you can never be a doctor. I'm so sorry.|پس هیچ‌وقت نمی‌تونی دکتر بشی. خیلی متأسفم.
+- It's terrible.|افتضاحه.|Welcome to the family, Doctor!|به جمعمون خوش اومدی دکتر!
+- It was good until I got a phone.|تا قبل از گوشی خوب بود.|Now our thumbs are strong, and our pens are sad.|حالا شستمون قویه و خودکارمون غمگین.
+! When did you last write something by hand? What was it?|آخرین بار کِی با دست چیزی نوشتی؟ چی بود؟|I hope somebody could read it!|امیدوارم کسی تونسته باشه بخوندش!
+
+# A2|حالا تو دکتری
+? Let's switch! You're the doctor. Doctor, my left ear can only hear music. Is it serious?|بیا جامون رو عوض کنیم! تو دکتر. آقای دکتر، گوشِ چپم فقط آهنگ می‌شنوه. جدیه؟
+- What kind of music?|چه آهنگی؟|Sad music on Mondays, and drums at night.|شنبه‌ها غمگین، شب‌ها هم طبل.
+- Take these pills and rest.|این قرص‌ها رو بخور و استراحت کن.|Very professional! You didn't even look at me.|خیلی حرفه‌ای! حتی نگام هم نکردی.
+- Turn your head to the left, and we'll have a party.|سرت رو بچرخون چپ، یه مهمونی راه بندازیم.|Doctor! I feel better already.|آقای دکتر! از الان بهترم.
+? And I also see two of you. Is that normal?|تازه دو تا ازت می‌بینم. طبیعیه؟
+- No, sit down, please.|نه، لطفاً بشین.|You both have very kind voices.|جفتتون صداتون مهربونه.
+- Yes, my brother works here too.|آره، داداشم هم این‌جا کار می‌کنه.|Ha! I believed you for one second.|ها! یه لحظه باورم شد.
+- Good. Then you can pay both of us.|خوبه. پس پولِ جفتمون رو می‌دی.|Now you are a real doctor!|حالا شدی یه دکترِ واقعی!
+! You are a doctor for one day. What do you tell everybody to do?|یه روز دکتری. به همه می‌گی چی‌کار کنن؟|I'll hang that on my door on Monday.|شنبه همین رو می‌زنم رو درِ مطبم.
+
+# A2|آفتاب‌سوختگی
+? This man slept on the roof at noon. He looks like a tomato. What did he do wrong?|این آقا ظهر رو پشت‌بوم خوابیده. شده عینِ گوجه. چه اشتباهی کرده؟
+- He forgot the sun cream.|کرمِ ضدآفتاب یادش رفته.|He used cooking oil. He smells like dinner.|روغنِ آشپزی زده. بوی شام می‌ده.
+- He should stay in the shade at noon.|ظهر باید بره تو سایه.|Tell him! He listens to everybody except me.|خودت بهش بگو! حرفِ همه رو گوش می‌ده به جز من.
+- He has the shape of his glasses on his face.|جای عینکش رو صورتش مونده.|And of his book! I can read page fifty.|و جای کتابش! می‌تونم صفحه‌ی پنجاه رو بخونم.
+? What do you do to protect yourself in summer?|تابستون چه‌جوری مراقبِ خودت هستی؟
+- I wear a hat.|کلاه سرم می‌ذارم.|A hat, shade and water. The summer team.|کلاه، سایه و آب. تیمِ تابستون.
+- I don't go out before six.|قبل از شیشِ عصر بیرون نمی‌رم.|Like a vampire, but with ice cream.|مثلِ خون‌آشام‌ها، ولی با بستنی.
+- I walk behind my very big uncle.|پشتِ سرِ عموی گنده‌م راه می‌رم.|Free shade! Does he know?|سایه‌ی مجانی! خودش خبر داره؟
+! What do you like more, sun or shade? Why?|آفتاب رو بیشتر دوست داری یا سایه؟ چرا؟|A little of both is the best medicine.|یه کم از هر دوش بهترین داروئه.
+
+# A2|ترس از دندون‌پزشک
+? I'm a doctor, and I'm afraid of the dentist. Don't laugh! Are you?|من دکترم و از دندون‌پزشک می‌ترسم. نخند! تو چی؟
+- Yes, very much.|آره، خیلی.|Hold my hand. We'll go together.|دستم رو بگیر. با هم می‌ریم.
+- No, my dentist is very nice.|نه، دندون‌پزشکم خیلی خوبه.|Nice? Mine asks questions when my mouth is full.|خوبه؟ مالِ من وقتی دهنم پره سؤال می‌پرسه.
+- It's not the dentist, it's that little noise.|از خودش نه، از اون صدای کوچیک.|Bzz! Sorry. I'm sweating now, too.|ویززز! ببخشید. خودم هم عرق کردم.
+? How often do you brush your teeth?|روزی چند بار مسواک می‌زنی؟
+- Twice a day.|روزی دو بار.|Two minutes each time? Your eyes say one.|هر بار دو دقیقه؟ چشمات می‌گه یه دقیقه.
+- Once, before bed.|یه بار، قبل از خواب.|Good start. The morning teeth are crying.|شروعِ خوبیه. دندون‌های صبح دارن گریه می‌کنن.
+- Every night, except when I fall asleep on the sofa.|هر شب، به جز وقتی رو کاناپه خوابم می‌بره.|The sofa is the dentist's best friend.|کاناپه بهترین رفیقِ دندون‌پزشکه.
+! What are you scared of, although it's silly?|از چی می‌ترسی، با این‌که مسخره‌ست؟|Not silly at all. Well, a little. But I understand.|اصلاً هم مسخره نیست. خب، یه کم. ولی درکت می‌کنم.
+
+# A2|دستِ شکسته
+? This boy broke his arm. He says he was fighting a bear. What do you think really happened?|این پسره دستش شکسته. می‌گه داشته با خرس می‌جنگیده. فکر می‌کنی واقعاً چی شده؟
+- He fell off his bike.|از دوچرخه افتاده.|The bike was called Bear. Mystery solved.|اسمِ دوچرخه‌ش خرس بوده. معما حل شد.
+- He jumped from a tree.|از درخت پریده.|His friend said, jump! He has very bad friends.|رفیقش گفته بپر! رفیقای خیلی بدی داره.
+- Let's ask the bear, too.|از خرسه هم بپرسیم.|The bear has a black eye. I'm joking!|خرسه زیرِ چشمش کبوده. شوخی کردم!
+? Do you want to write something on his plaster cast?|می‌خوای رو گچِ دستش یه چیزی بنویسی؟
+- Get well soon!|زود خوب شو!|He's smiling. The pain is half already.|داره لبخند می‌زنه. دردش از الان نصف شد.
+- My name.|اسمم رو.|You're next to a drawing of a duck.|اسمت افتاد کنارِ نقاشیِ یه اردک.
+- Bear one, boy zero.|خرس یک، پسر صفر.|Ha! He wants a second match.|ها! می‌گه بازیِ برگشت می‌خوام.
+! Did you ever break or hurt something? What happened?|تا حالا جاییت شکسته یا آسیب دیده؟ چی شد؟|Ouch! I felt that in my own bones.|آخ! تو استخونِ خودم حسش کردم.
+
+# A2|بازیِ حافظه
+? Let's test your memory. Remember these three words: spoon, river, cat. Okay?|بیا حافظه‌ت رو امتحان کنیم. این سه تا کلمه یادت بمونه: قاشق، رودخونه، گربه. باشه؟
+- Spoon, river, cat. Okay!|قاشق، رودخونه، گربه. باشه!|Good. Now think about something else. Not a cat!|خوبه. حالا به یه چیزِ دیگه فکر کن. نه به گربه!
+- Can I write them down?|می‌شه بنویسمشون؟|Nice try! Only in your head.|زرنگی! فقط تو ذهنت.
+- A cat in a river with a spoon. Easy!|یه گربه تو رودخونه با یه قاشق. آسونه!|You made a picture! That is the secret trick.|تصویر ساختی! رازش همینه.
+? Now tell me, what was the second word?|حالا بگو، کلمه‌ی دوم چی بود؟
+- River!|رودخونه!|Yes! Your brain is wide awake.|آره! مغزت کاملاً بیداره.
+- I forgot!|یادم رفت!|Me too. Let me look at my paper.|من هم. بذار از رو کاغذم نگاه کنم.
+- What second word? Who are you?|کدوم کلمه‌ی دوم؟ شما کی هستین؟|Don't do that! My heart stopped.|این کار رو نکن! قلبم وایساد.
+! What is easy for you to remember, and what is difficult?|چی راحت یادت می‌مونه و چی سخت؟|Names are hard for me too. Hello, you!|اسم‌ها برای من هم سختن. سلام، شما!
+
+# A2|صدام درنمی‌آد
+? A singer has lost her voice, and she has a concert tonight! What can she do?|یه خواننده صداش گرفته و امشب کنسرت داره! چی‌کار می‌تونه بکنه؟
+- She should stop talking.|نباید حرف بزنه.|She agreed. She nodded for five minutes.|قبول کرد. پنج دقیقه سر تکون داد.
+- Drink warm water with honey.|آبِ گرم با عسل بخوره.|Warm drinks and rest. You sound like me!|نوشیدنیِ گرم و استراحت. مثلِ من حرف می‌زنی!
+- She can dance, and the audience can sing.|اون برقصه، تماشاچی‌ها بخونن.|That would be a concert to remember!|کنسرتِ فراموش‌نشدنی‌ای می‌شد!
+? You can't speak for one day. How do you ask for food?|یه روز نمی‌تونی حرف بزنی. چه‌جوری غذا می‌خوای؟
+- I point at my mouth.|به دهنم اشاره می‌کنم.|They'll think that you have a toothache.|فکر می‌کنن دندونت درد می‌کنه.
+- I write it down.|می‌نویسمش.|Not like a doctor, please!|فقط نه مثلِ دکترها، لطفاً!
+- I just look sad next to the fridge.|فقط با قیافه‌ی غمگین کنارِ یخچال وای‌می‌سم.|My cat does that. It works every time.|گربه‌م همین کار رو می‌کنه. همیشه هم جواب می‌ده.
+! Who talks the most in your family? What about?|تو خونواده‌تون کی از همه بیشتر حرف می‌زنه؟ درباره‌ی چی؟|One day of silence for that person, please!|برای اون یه روز سکوت تجویز می‌کنم!
+
+# A2|آمبولانسِ بی‌بنزین
+? The ambulance has run out of petrol! It's in front of the garden. What can we do?|آمبولانس بنزین تموم کرده! جلوی باغ وایساده. چی‌کار کنیم؟
+- Let's push it.|هُلش بدیم.|Reza is pushing. Abbas is pushing. The patient is pushing!|رضا داره هل می‌ده. عباس داره هل می‌ده. مریضه هم داره هل می‌ده!
+- Call a taxi.|تاکسی بگیر.|Reza's taxi has a siren now. He's too happy.|تاکسیِ رضا الان آژیر داره. زیادی خوشحاله.
+- Use Goli's donkey, and hang a red light on him.|از خرِ گلی خانم استفاده کن و یه چراغِ قرمز بهش آویزون کن.|Almas, the ambulance donkey! Children would love it.|الماس، خرِ آمبولانسی! بچه‌ها عاشقش می‌شن.
+? Do you know the emergency number in your country?|شماره‌ی اورژانسِ کشورت رو بلدی؟
+- Yes, I do.|آره، بلدم.|Good. Everyone should know it by heart.|خوبه. همه باید از بر باشن.
+- No, I have to look it up.|نه، باید نگاه کنم.|Learn it today. It takes three seconds.|همین امروز یادش بگیر. سه ثانیه طول می‌کشه.
+- Yes, and my mother's number is faster.|آره، ولی شماره‌ی مامانم زودتر جواب می‌ده.|Ha! Call both of them, please.|ها! لطفاً به جفتشون زنگ بزن.
+! Tell me about a time when people helped each other.|از وقتی بگو که مردم به هم کمک کردن.|A city needs doctors, but it needs neighbours more.|شهر دکتر لازم داره، ولی همسایه بیشتر.
+# A2|تولدِ پرستار
+? It's my nurse's birthday, and everybody forgot! What can we do in ten minutes?|تولدِ پرستارمه و همه یادشون رفته! تو ده دقیقه چی‌کار می‌تونیم بکنیم؟
+- Buy a cake from the baker.|از نونوا کیک بخر.|He only has bread. We'll put a candle in a loaf.|فقط نون داره. شمع رو می‌ذاریم رو نون.
+- Sing for her!|براش آواز بخونیم!|All the patients are coughing in the right key.|همه‌ی مریض‌ها دارن هماهنگ سرفه می‌کنن.
+- Write on her schedule: one hour of doing nothing.|تو برنامه‌ش بنویس: یه ساعت هیچ کاری نکردن.|She's crying! In a good way, I think.|داره گریه می‌کنه! فکر کنم از خوشحالی.
+? Do you like it when people make a surprise for you?|دوست داری غافلگیرت کنن؟
+- Yes, I love it.|آره، عاشقشم.|Close your eyes. No, not now. One day.|چشمات رو ببند. نه، الان نه. یه روز.
+- No, I turn red and forget how to speak.|نه، قرمز می‌شم و حرف زدن یادم می‌ره.|I have a pill for red. It's called time.|برای قرمزی یه دارو دارم. اسمش زمانه.
+- I always find out, because my sister can't lie.|همیشه می‌فهمم، چون خواهرم بلد نیست دروغ بگه.|Honest people are terrible at parties.|آدم‌های روراست تو مهمونی‌ها افتضاحن.
+! How do you celebrate birthdays in your family?|تو خونواده‌ی شما تولد رو چه‌جوری جشن می‌گیرن؟|I'll take one piece of that cake. A small one. Medium.|یه تیکه از اون کیک هم به من بدین. کوچیک. متوسط.
+
+# A2|سبدِ خریدِ سالم
+? I looked in a patient's shopping bag. Chips, cola, chips, and one tomato. What is the tomato for?|تو کیسه‌ی خریدِ یه مریض رو نگاه کردم. چیپس، نوشابه، چیپس و یه گوجه. گوجه برای چی بود؟
+- For a salad.|برای سالاد.|A salad with one tomato? That's a lonely salad.|سالاد با یه گوجه؟ چه سالادِ تنهایی.
+- He knew you would look.|می‌دونسته نگاه می‌کنی.|Ha! He bought it at my door. I saw him.|ها! دمِ درِ مطبم خریدش. دیدمش.
+- For the photo that he sends to his mother.|برای عکسی که واسه مامانش می‌فرسته.|Mothers of the world, look behind the tomato!|مامان‌های دنیا، پشتِ گوجه رو هم نگاه کنین!
+? What is always in your fridge?|تو یخچالِ تو همیشه چی هست؟
+- Eggs and milk.|تخم‌مرغ و شیر.|You can always make something with those two.|با همین دو تا همیشه می‌شه یه چیزی درست کرد.
+- Leftover food from yesterday.|غذای مونده‌ی دیروز.|Yesterday's stew is better today. That's science.|قورمه‌سبزیِ دیروز امروز خوشمزه‌تره. این علمه.
+- Four kinds of sauce and nothing to put them on.|چهار مدل سس و هیچی که روش بریزم.|You have the music, but not the band.|آهنگ داری، ولی گروه نداری.
+! What do you usually buy when you go shopping?|معمولاً وقتی می‌ری خرید چی می‌خری؟|I counted two vegetables. I'm so proud.|دو تا سبزیجات شمردم. چقدر بهت افتخار می‌کنم.
+
+# A2|گوشیِ پزشکیِ گم‌شده
+? I can't find my stethoscope! It was around my neck this morning. Have you seen it?|گوشیِ پزشکیم رو پیدا نمی‌کنم! صبح دورِ گردنم بود. ندیدیش؟
+- It's in your pocket.|تو جیبته.|That's a banana. But thank you, I was hungry.|اون موزه. ولی ممنون، گشنه‌م بود.
+- Your last patient is wearing it.|دورِ گردنِ مریضِ قبلیته.|He's listening to the fish! Sir, please!|داره به صدای ماهی‌ها گوش می‌ده! آقا، لطفاً!
+- Follow the sound of a heart.|دنبالِ صدای قلب برو.|That's a song, not a plan. But I like it.|این آهنگه، نه نقشه. ولی خوشم اومد.
+? Do you want to hear your own heart?|می‌خوای صدای قلبِ خودت رو بشنوی؟
+- Yes, please!|آره، لطفاً!|Boom, boom. It says hello.|بوم، بوم. می‌گه سلام.
+- Is it fast?|تند می‌زنه؟|A little. Are you excited, or did you drink six teas?|یه کم. هیجان داری یا شیش تا چای خوردی؟
+- It sounds like someone walking up the stairs.|مثلِ صدای کسیه که داره از پله بالا می‌ره.|And one day he'll reach the top floor. Not today!|یه روز هم می‌رسه طبقه‌ی آخر. امروز نه!
+! What makes your heart beat faster?|چی قلبت رو تندتر می‌زنه؟|Good. A heart needs a little adventure.|خوبه. قلب یه کم ماجراجویی لازم داره.
+
+# A2|پیاده‌رویِ گروهی
+? I started a walking group for my patients. We walked to the bakery and stopped there for two hours. Is that sport?|برای مریض‌هام یه گروهِ پیاده‌روی راه انداختم. تا نونوایی رفتیم و دو ساعت همون‌جا موندیم. این ورزشه؟
+- No, that's breakfast.|نه، اون صبحونه‌ست.|A very active breakfast! We stood up twice.|یه صبحونه‌ی خیلی فعال! دو بار از جامون بلند شدیم.
+- Yes, you walked back too.|آره، برگشتنی هم پیاده اومدین.|We came back in Reza's taxi.|با تاکسیِ رضا برگشتیم.
+- Choose a place with nothing to eat, like the library.|یه جایی رو انتخاب کن که خوراکی نداشته باشه، مثلاً کتاب‌خونه.|Varagh gave us biscuits. There is food everywhere!|ورّاق بهمون بیسکویت داد. همه‌جا خوراکی هست!
+? Where do you like to walk?|دوست داری کجا راه بری؟
+- In the park.|تو پارک.|Trees are good company. They never walk too fast.|درخت‌ها همراهِ خوبی‌ان. هیچ‌وقت تند راه نمی‌رن.
+- By the water.|کنارِ آب.|The river path is my favourite. Mind the ducks!|مسیرِ رودخونه محبوبِ منه. مواظبِ اردک‌ها باش!
+- In the old streets, where I can get lost a little.|تو کوچه‌های قدیمی، جایی که بتونم یه کم گم بشم.|A little lost is very healthy.|یه کم گم شدن خیلی هم سالمه.
+! Do you like walking alone or with others? Why?|پیاده‌روی رو تنها دوست داری یا با بقیه؟ چرا؟|Join us on Saturday. We're going to the ice cream shop.|شنبه بیا باهامون. می‌ریم بستنی‌فروشی.
+
+# B1|چرا دکتر شدم
+? I became a doctor because of a cat. It's a true story! Why did you choose what you do?|من به خاطرِ یه گربه دکتر شدم. راست می‌گم! تو چرا کارِ خودت رو انتخاب کردی؟
+- I like helping people.|کمک کردن به آدم‌ها رو دوست دارم.|Me too. The cat only had a stone in her foot. I felt like a hero.|من هم. گربه‌هه فقط یه سنگ تو پاش بود. حسِ قهرمانی داشتم.
+- My family chose it for me.|خونواده‌م برام انتخابش کردن.|Mine wanted an engineer. I fixed their radio, and they forgave me.|مالِ من مهندس می‌خواستن. رادیوشون رو درست کردم، بخشیدنم.
+- I didn't choose it so much as fall into it.|بیشتر از این‌که انتخابش کنم، افتادم توش.|Some of the best things are holes that we fall into.|بعضی از بهترین چیزها چاله‌هایی‌ان که می‌افتیم توشون.
+? What part of your day do you enjoy the most?|از کدوم بخشِ روزت بیشتر لذت می‌بری؟
+- The end of it!|آخرش!|Ha! At least you look forward to something.|ها! لااقل منتظرِ یه چیزی هستی.
+- When I finish something difficult.|وقتی یه کارِ سخت رو تموم می‌کنم.|That feeling should be sold in bottles.|این حس رو باید تو شیشه بفروشن.
+- The ten minutes when nobody needs me.|اون ده دقیقه‌ای که هیچ‌کس کاری باهام نداره.|I hide in the cupboard for those. Don't tell the nurse.|من برای همون می‌رم تو کمد قایم می‌شم. به پرستار نگو.
+! What small event changed the direction of your life?|کدوم اتفاقِ کوچیک مسیرِ زندگیت رو عوض کرد؟|Life is a big door on a very small hinge.|زندگی یه درِ بزرگه رو یه لولای خیلی کوچیک.
+
+# B1|مریض‌های حرف‌گوش‌نکن
+? I told a man to stop eating so much salt. He came back with a bag of pickles as a gift. What can I do with him?|به یه آقایی گفتم نمک کمتر بخور. با یه کیسه خیارشور به عنوانِ هدیه برگشت. چی‌کارش کنم؟
+- Take the pickles away!|خیارشورها رو ازش بگیر!|I did. They're delicious. This is a disaster.|گرفتم. خیلی خوشمزه‌ان. فاجعه‌ست.
+- Explain it again, more simply.|دوباره توضیح بده، ساده‌تر.|I drew him a heart. He said, how romantic.|براش یه قلب کشیدم. گفت چه رمانتیک.
+- Talk to whoever cooks in his house.|با کسی که تو خونه‌شون آشپزی می‌کنه حرف بزن.|Of course! The real boss is always in the kitchen.|معلومه! رئیسِ واقعی همیشه تو آشپزخونه‌ست.
+? Do you follow advice from experts?|تو به توصیه‌ی متخصص‌ها گوش می‌دی؟
+- Yes, always.|آره، همیشه.|I don't believe you, but I love you for saying it.|باور نمی‌کنم، ولی همین که گفتی دوستت دارم.
+- For the first three days.|سه روزِ اول.|Day four is where all good plans go to sleep.|روزِ چهارم جاییه که همه‌ی برنامه‌های خوب می‌خوابن.
+- Only when I understand the reason behind it.|فقط وقتی دلیلِ پشتش رو بفهمم.|Then I'll always tell you why. That's my job, too.|پس همیشه بهت می‌گم چرا. این هم وظیفه‌مه.
+! What advice did you ignore and later regret?|به کدوم نصیحت گوش ندادی و بعداً پشیمون شدی؟|We all have a bag of pickles somewhere.|همه‌مون یه جایی یه کیسه خیارشور داریم.
+
+# B1|چرا خوابم نمی‌بره
+? Half of this city can't sleep, and the other half snores. What do you do when your mind won't stop?|نصفِ این شهر خوابش نمی‌بره و نصفِ دیگه خرناس می‌کشه. وقتی مغزت ول نمی‌کنه چی‌کار می‌کنی؟
+- I read something boring.|یه چیزِ خسته‌کننده می‌خونم.|The instructions for a washing machine! Works like magic.|دفترچه‌ی راهنمای ماشینِ لباس‌شویی! مثلِ جادو عمل می‌کنه.
+- I look at my phone, which makes it worse.|گوشیم رو نگاه می‌کنم، که بدترش می‌کنه.|That little light tells your brain it's morning.|اون نورِ کوچیک به مغزت می‌گه صبح شده.
+- I write down everything that I'm worried about.|هر چی رو که نگرانشم می‌نویسم.|Very wise. Paper can hold it until the morning.|خیلی عاقلانه‌ست. کاغذ می‌تونه تا صبح نگهش داره.
+? Are you a morning person or a night person?|تو آدمِ صبحی یا آدمِ شب؟
+- A morning person.|آدمِ صبح.|You and the birds. And that poor baker.|تو و پرنده‌ها. و اون نونوای بیچاره.
+- A night person, definitely.|قطعاً آدمِ شب.|The world should have a later version for people like you.|دنیا باید یه نسخه‌ی دیرتر برای شماها داشته باشه.
+- I'm neither. I'm a two o'clock in the afternoon person.|هیچ‌کدوم. من آدمِ ساعت دوی بعدازظهرم.|A one-hour window! We're lucky we met now.|فقط یه ساعت در روز! چه خوب شد الان دیدمت.
+! Describe what you do in the last hour before sleep.|یه ساعتِ آخرِ قبل از خوابت رو توصیف کن.|Change one little thing tonight, and tell me how it went.|امشب یه چیزِ کوچیکش رو عوض کن و بگو چی شد.
+
+# B1|خنده درمانی
+? I prescribed one joke a day to a very serious man. He says it's not working. Do you know a good one?|برای یه آقای خیلی جدی روزی یه جوک تجویز کردم. می‌گه اثر نمی‌کنه. یه خوبش رو بلدی؟
+- Why was the clock ill? It had no time to rest.|ساعت چرا مریض شد؟ چون وقتِ استراحت نداشت.|Hmm. He blinked. That's progress!|هوم. پلک زد. پیشرفته!
+- I'm terrible at telling jokes.|تو جوک تعریف کردن افتضاحم.|Bad jokes are even better. We laugh at the silence.|جوکِ بد حتی بهتره. به سکوتِ بعدش می‌خندیم.
+- Show him a video of the mayor on a bicycle.|ویدیوی دوچرخه‌سواریِ شهردار رو نشونش بده.|He laughed! He fell off his chair! Now I need to examine him.|خندید! از صندلی افتاد! حالا باید معاینه‌ش کنم.
+? When did you last laugh so much that it hurt?|آخرین بار کِی اون‌قدر خندیدی که دلت درد گرفت؟
+- Yesterday, with a friend.|دیروز، با یه رفیق.|That friend is better than vitamins.|اون رفیق از ویتامین بهتره.
+- I can't remember, sadly.|متأسفانه یادم نمی‌آد.|That worries me more than your cough.|این بیشتر از سرفه‌ت نگرانم می‌کنه.
+- At a moment when I really wasn't allowed to.|تو لحظه‌ای که اصلاً نباید می‌خندیدم.|In a meeting? In an exam? The worst! The best!|تو جلسه؟ سرِ امتحان؟ بدترین حالت! بهترین حالت!
+! Tell me something funny that happened to you.|یه اتفاقِ خنده‌دار که برات افتاده تعریف کن.|Take that story twice a day, before meals.|این داستان رو روزی دو بار، قبل از غذا مصرف کن.
+
+# B1|روزِ اولِ کار
+? On my first day, I said good morning to a skeleton. Then I waited for an answer. How was your first day at school or work?|روزِ اولِ کارم به اسکلت گفتم صبح بخیر. بعد هم منتظرِ جواب موندم. روزِ اولِ مدرسه یا کارِ تو چطور بود؟
+- I was very nervous.|خیلی استرس داشتم.|Everybody is. Even the ones with big smiles.|همه دارن. حتی اونایی که لبخندِ گنده می‌زنن.
+- I got lost in the building.|تو ساختمون گم شدم.|I found the exit at five. I stayed until six to look normal.|من ساعت پنج درِ خروج رو پیدا کردم. تا شیش موندم که عادی به نظر بیام.
+- I pretended to understand everything and wrote down nothing.|وانمود کردم همه‌چی رو می‌فهمم و هیچی ننوشتم.|And you've been asking the same question ever since?|و از اون روز همون سؤال رو می‌پرسی؟
+? What would you tell someone who starts a new job tomorrow?|به کسی که فردا کارِ جدیدش رو شروع می‌کنه چی می‌گی؟
+- Be on time.|سرِ وقت برس.|And bring a pen. A person with a pen looks clever.|خودکار هم ببر. آدمِ خودکاربه‌دست باهوش به نظر می‌آد.
+- Ask questions. It's normal.|سؤال بپرس. طبیعیه.|The first month is free. After that, they cost a little pride.|ماهِ اول مجانیه. بعدش یه کم غرور خرج داره.
+- Find the person who makes the tea, and be nice to them.|کسی رو که چای درست می‌کنه پیدا کن و باهاش خوب باش.|That is the best career advice in the country.|این بهترین توصیه‌ی شغلیِ کلِ کشوره.
+! What was something you were bad at first and good at later?|اولش تو چه کاری بد بودی و بعداً خوب شدی؟|Remember that the next time you feel like a beginner.|دفعه‌ی بعد که حس کردی تازه‌کاری، یادِ همین بیفت.
+
+# B1|خون دیدم غش کردم
+? A big man with a moustache fainted when he saw one drop of blood. His own! What are you sensitive about?|یه آقای گنده‌ی سیبیلو با دیدنِ یه قطره خون غش کرد. خونِ خودش! تو به چی حساسی؟
+- Blood too, I'm afraid.|من هم به خون، متأسفانه.|Then look at the fish. The orange one is a good distraction.|پس به ماهی‌ها نگاه کن. نارنجیه خوب حواست رو پرت می‌کنه.
+- Loud voices.|صدای بلند.|I understand. Shouting is an elbow for the ears.|می‌فهمم. داد زدن مثلِ آرنج زدن به گوشه.
+- Sad animals in films. The dog must live!|حیوونِ غمگین تو فیلم. سگه نباید بمیره!|There's a website that tells you if the dog lives. I use it.|یه سایت هست که می‌گه سگه زنده می‌مونه یا نه. من ازش استفاده می‌کنم.
+? Somebody faints next to you. What would you do first?|یکی کنارت غش می‌کنه. اول چی‌کار می‌کنی؟
+- I'd call for help.|کمک می‌خوام.|Good. Loudly, and to one person: you, call the doctor!|خوبه. بلند، و به یه نفرِ مشخص: تو، به دکتر زنگ بزن!
+- I'd lay them down and lift their legs a little.|می‌خوابونمش و پاهاش رو یه کم می‌آرم بالا.|Exactly! Where did you learn that? I'm impressed.|دقیقاً! از کجا یاد گرفتی؟ آفرین.
+- I'd probably faint too, so please teach me.|احتمالاً من هم غش می‌کنم، پس لطفاً یادم بده.|Lay them flat, lift the legs, and stay with them. Easy.|صاف بخوابونش، پاهاش رو بده بالا، پیشش بمون. آسونه.
+! Tell me about a time when you stayed calm and helped.|از وقتی بگو که خونسرد موندی و کمک کردی.|You could work in my clinic. The pay is bad.|می‌تونستی تو مطبِ من کار کنی. حقوقش بده.
+
+# B1|گردنِ گوشی
+? Everyone who walks in here has the same neck. Look down, look down, look down. How many hours are you on your phone?|هر کی می‌آد این‌جا گردنش همون شکلیه. پایین، پایین، پایین. تو روزی چند ساعت با گوشی هستی؟
+- About three.|حدودِ سه ساعت.|In a year, that's more than a month. I'm only the messenger!|تو یه سال می‌شه بیشتر از یه ماه. من فقط خبررسونم!
+- I'm afraid to look at the number.|می‌ترسم عددش رو نگاه کنم.|Let's not look, then. Let's just look up. Hello, ceiling!|پس نگاهش نکنیم. فقط بالا رو نگاه کنیم. سلام سقف!
+- Far too many, although I'm learning English on it right now.|خیلی زیاد، هرچند الان دارم باهاش انگلیسی یاد می‌گیرم.|Fair enough! Then hold it higher while we talk.|قبوله! پس موقعِ حرف زدن بالاتر بگیرش.
+? What could you do with one hour less of screen time?|اگه یه ساعت کمتر با گوشی باشی، چی‌کار می‌تونی بکنی؟
+- See my friends more.|بیشتر دوستام رو ببینم.|Their faces are bigger in real life. You'll like it.|صورتشون تو واقعیت بزرگ‌تره. خوشت می‌آد.
+- Cook real food.|غذای درست‌وحسابی بپزم.|And burn it. But with love.|و بسوزونیش. ولی با عشق.
+- I'd stare out of the window, like people did a hundred years ago.|مثلِ مردمِ صد سال پیش از پنجره بیرون رو نگاه می‌کردم.|The original screen. No battery needed.|صفحه‌نمایشِ اصلی. باتری هم نمی‌خواد.
+! When is your phone really useful, and when is it annoying?|گوشیت کِی واقعاً به درد می‌خوره و کِی رو اعصابه؟|It's a good servant and a terrible king.|خدمتکارِ خوبیه و پادشاهِ افتضاحی.
+
+# B1|مریضی که فقط حرف می‌خواد
+? Old Mister Karimi comes every Tuesday. He isn't ill. He just talks about his roses for twenty minutes. Should I tell him not to come?|آقای کریمی هر سه‌شنبه می‌آد. مریض نیست. فقط بیست دقیقه از گل‌های رزش حرف می‌زنه. بهش بگم نیاد؟
+- No, he needs you.|نه، بهت احتیاج داره.|I think I need him, too. I know nine kinds of roses now.|فکر کنم من هم به اون احتیاج دارم. الان نُه مدل رز می‌شناسم.
+- Maybe there's a club for people who love gardens.|شاید یه باشگاه برای آدم‌های عاشقِ باغبونی باشه.|There isn't. Let's start one. He'll be the president.|نیست. بیا راه بندازیم. اون می‌شه رئیسش.
+- Give him the last appointment, so nobody has to hurry.|نوبتِ آخر رو بهش بده که هیچ‌کس عجله نداشته باشه.|How simple. Twenty years a doctor, and I never thought of it.|چه ساده. بیست ساله دکترم و به فکرم نرسیده بود.
+? Do you know an old person who lives alone?|آدمِ مسنی رو می‌شناسی که تنها زندگی کنه؟
+- Yes, my neighbour.|آره، همسایه‌م.|Knock on the door this week. Take nothing, just time.|این هفته درِ خونه‌ش رو بزن. هیچی نبر، فقط وقت.
+- My grandfather. I call him on Fridays.|بابابزرگم. جمعه‌ها بهش زنگ می‌زنم.|He probably sits next to the phone from Thursday.|احتمالاً از پنجشنبه کنارِ تلفن نشسته.
+- No, but I often wonder who'll visit me one day.|نه، ولی زیاد فکر می‌کنم یه روز کی می‌آد سراغِ من.|The people you visit now. That's how it works, I hope.|همونایی که الان می‌ری سراغشون. امیدوارم این‌جوری باشه.
+! What did an older person teach you?|یه آدمِ مسن چی بهت یاد داده؟|Old people are libraries with warm hands.|آدم‌های مسن کتاب‌خونه‌هایی‌ان با دستای گرم.
+
+# B1|سردیِ شدید، گرمیِ شدید
+? Bibi told my patient that cucumbers are cold and walnuts are hot. Now he eats only warm soup in August! Do you believe in things like that?|بی‌بی به مریضم گفته خیار سرده و گردو گرم. حالا تو مرداد فقط سوپِ داغ می‌خوره! تو به این چیزها اعتقاد داری؟
+- Yes, my mother says the same.|آره، مامانم هم همین رو می‌گه.|Mothers are a very large hospital.|مامان‌ها یه بیمارستانِ خیلی بزرگن.
+- Not really, but I don't argue about it.|نه خیلی، ولی سرش بحث هم نمی‌کنم.|Wise. Nobody has ever won against Bibi.|عاقلانه‌ست. هیچ‌کس تا حالا از بی‌بی نبرده.
+- Some of it, since old habits often hide a little experience.|بعضی‌هاش رو، چون عادت‌های قدیمی معمولاً یه کم تجربه پشتشونه.|True. I just ask people not to swap their medicine for walnuts.|درسته. فقط از مردم می‌خوام داروشون رو با گردو عوض نکنن.
+? Which superstition do you follow, even though you know better?|به کدوم خرافه عمل می‌کنی، با این‌که می‌دونی درست نیست؟
+- I don't open an umbrella inside.|تو خونه چتر باز نمی‌کنم.|Good. You could also hit the lamp.|خوبه. ممکنه بخوره به لوستر.
+- I wait a second when someone sneezes.|وقتی یکی عطسه می‌کنه یه کم صبر می‌کنم.|Reza stops the whole taxi. In the middle of the road!|رضا کلِ تاکسی رو نگه می‌داره. وسطِ خیابون!
+- I knock on wood, and I look for real wood, not plastic.|به تخته می‌زنم، و دنبالِ چوبِ واقعی می‌گردم، نه پلاستیک.|I once knocked on my own head. Close enough.|من یه بار زدم به کله‌ی خودم. تقریباً همونه.
+! What home remedy would you recommend to a friend?|کدوم درمونِ خونگی رو به یه دوست پیشنهاد می‌کنی؟|If it's tea, sleep or a hug, I agree. For the rest, call me.|اگه چای و خواب و بغله، موافقم. بقیه‌ش رو زنگ بزن به من.
+
+# B1|شبِ کشیک
+? Last night a man came to the clinic at three. He'd swallowed a coin during a magic trick! What's the silliest accident you know about?|دیشب ساعت سه یه آقایی اومد. موقعِ شعبده‌بازی سکه قورت داده بود! مسخره‌ترین حادثه‌ای که می‌دونی چیه؟
+- My cousin glued his fingers together.|پسرخاله‌م انگشتاش رو به هم چسبوند.|And then he tried to open the glue with his teeth?|بعد خواست با دندون بازشون کنه؟
+- I walked into a glass door.|من رفتم تو درِ شیشه‌ای.|Clean windows are a danger to society.|شیشه‌ی تمیز برای جامعه خطرناکه.
+- Someone I know hurt his back while putting on a sock.|یکی که می‌شناسم موقعِ جوراب پوشیدن کمرش گرفت.|After thirty-five, even a sock is a sport.|بعد از سی و پنج سالگی، جوراب هم یه ورزشه.
+? The magician wants his coin back. What do I tell him?|شعبده‌باز سکه‌ش رو می‌خواد. چی بهش بگم؟
+- Wait a day or two.|یکی دو روز صبر کن.|Exactly. And then for the great return!|دقیقاً. و بعد، بازگشتِ بزرگ!
+- Tell him to use a bigger coin next time.|بگو دفعه‌ی بعد سکه‌ی بزرگ‌تری بردار.|Or a rabbit. Nobody swallows a rabbit.|یا خرگوش. هیچ‌کس خرگوش قورت نمی‌ده.
+- Say that for his next trick, he'll make a doctor disappear.|بگو تو شعبده‌ی بعدیت دکتر رو غیب می‌کنی.|Ha! I'd pay for that ticket. Straight to the beach.|ها! بلیتش رو می‌خریدم. مستقیم تا ساحل.
+! Tell me about a funny accident, yours or a friend's.|از یه حادثه‌ی خنده‌دار بگو، مالِ خودت یا یه رفیق.|I shouldn't laugh. I'm a doctor. Ha! Sorry.|نباید بخندم. من دکترم. ها! ببخشید.
+
+# B1|خسته‌م، ولی نه از کار
+? I'm tired today. Not sleepy, just tired. Do you ever feel like that?|امروز خسته‌م. خوابم نمی‌آد، فقط خسته‌م. تو هم این‌جوری می‌شی؟
+- Yes, often.|آره، زیاد.|Then sit down here for a minute. The chair is free.|پس یه دقیقه بشین این‌جا. صندلی خالیه.
+- What helps you when you're like this?|وقتی این‌جوری می‌شی چی کمکت می‌کنه؟|Somebody asking me that. Nobody asks the doctor.|همین که یکی این رو ازم بپرسه. هیچ‌کس از دکتر نمی‌پرسه.
+- Yes, and sleep doesn't fix it, but a change does.|آره، خواب درستش نمی‌کنه، ولی یه تغییر چرا.|A change. Maybe I'll take the long way home tonight.|یه تغییر. شاید امشب از راهِ دورتر برم خونه.
+? If I took a day off, what should I do with it?|اگه یه روز مرخصی بگیرم، چی‌کار کنم؟
+- Do nothing at all.|هیچ کاری نکن.|I'd be so bad at that. I'd examine the ceiling.|تو این کار خیلی بدم. سقف رو معاینه می‌کنم.
+- Go to the beach with a friend.|با یه رفیق برو ساحل.|Toranj has been asking me for three years. I'll call her.|ترنج سه ساله داره می‌گه. بهش زنگ می‌زنم.
+- Leave your phone here, and I'll say you've gone to the moon.|گوشیت رو بذار این‌جا، من می‌گم رفته ماه.|The moon! No patients, no gravity. Thank you, my friend.|ماه! نه مریض، نه جاذبه. ممنون رفیق.
+! How do your friends know that you need help?|دوستات از کجا می‌فهمن کمک لازم داری؟|Tell one of them today. You don't have to be strong all the time.|امروز به یکی‌شون بگو. لازم نیست همیشه قوی باشی.
+
+# B1|کمک‌های اولیه، مسابقه!
+? Quiz time! A small burn on your hand. Butter, ice or cool running water?|وقتِ مسابقه! دستت یه کم سوخته. کره، یخ یا آبِ خنکِ شیر؟
+- Butter!|کره!|No! You're not a piece of toast. Cool water!|نه! تو نونِ برشته نیستی. آبِ خنک!
+- Cool water.|آبِ خنک.|Correct! Cool running water, for about twenty minutes.|درسته! آبِ خنکِ جاری، حدودِ بیست دقیقه.
+- Water, and shouting at the kettle.|آب، و داد زدن سرِ کتری.|The shouting isn't medical, but I'll allow it.|داد زدنش پزشکی نیست، ولی قبوله.
+? Next one! Your nose is bleeding. Do you lean back or forward?|بعدی! از دماغت داره خون می‌آد. سرت رو می‌بری عقب یا جلو؟
+- Back.|عقب.|No, everyone thinks so! Lean forward, and pinch your nose.|نه، همه همین فکر رو می‌کنن! خم شو جلو و دماغت رو فشار بده.
+- Forward.|جلو.|Yes! Forward, and pinch the soft part. Ten points!|آره! جلو، و قسمتِ نرمش رو فشار بده. ده امتیاز!
+- I run around in circles.|دورِ خودم می‌دوم.|I've seen that version. My floor still remembers.|این مدلش رو هم دیدم. کفِ مطبم هنوز یادشه.
+! What useful thing should everybody know how to do?|همه باید چه کارِ به‌دردبخوری رو بلد باشن؟|You're right. We should teach it in schools.|راست می‌گی. باید تو مدرسه‌ها یاد بدیم.
+
+# B1|داوطلبی
+? On Fridays I treat people in a small village for free. My car breaks down every time! Would you do something like that?|جمعه‌ها تو یه روستای کوچیک مجانی مریض می‌بینم. هر بار هم ماشینم خراب می‌شه! تو همچین کاری می‌کردی؟
+- Yes, I'd love to help.|آره، دوست دارم کمک کنم.|Can you push a car? That's the first skill.|بلدی ماشین هل بدی؟ اولین مهارتش همینه.
+- I would, but I'm not a doctor.|می‌کردم، ولی من که دکتر نیستم.|You could read to the children, or carry the boxes. Everything counts.|می‌تونی برای بچه‌ها کتاب بخونی یا جعبه بیاری. همه‌چی به درد می‌خوره.
+- I'd like to, although I'd need to learn to be useful first.|دوست دارم، هرچند اول باید یاد بگیرم به‌دردبخور باشم.|Nobody is useful on day one. You just turn up.|روزِ اول هیچ‌کس به‌دردبخور نیست. فقط باید بیای.
+? They pay me with eggs and stories. What would you like to be paid with?|دستمزدم رو با تخم‌مرغ و داستان می‌دن. تو دوست داری با چی بهت مزد بدن؟
+- With money, please.|با پول، لطفاً.|Practical! You can't pay the rent with eggs. I've tried.|چه واقع‌بین! با تخم‌مرغ نمی‌شه اجاره داد. امتحان کردم.
+- With homemade food.|با غذای خونگی.|There's a woman whose bread made me forget my name.|یه خانمی هست که نونش باعث شد اسمم یادم بره.
+- With a smile from somebody who doesn't smile easily.|با لبخندِ کسی که راحت لبخند نمی‌زنه.|Then you already understand Fridays.|پس تو جمعه‌ها رو می‌فهمی.
+! What would you like to do for others if you had more time?|اگه وقتِ بیشتری داشتی، دوست داشتی برای بقیه چی‌کار کنی؟|Start with one hour. The hour will ask for a friend.|با یه ساعت شروع کن. اون ساعت خودش رفیق پیدا می‌کنه.
+
+# B2|خبرِ بد
+? The hardest part of my job isn't blood. It's sitting down and telling someone bad news. How would you want to be told?|سخت‌ترین بخشِ کارم خون نیست. اینه که بشینم و به یکی خبرِ بد بدم. تو دوست داری چه‌جوری بهت بگن؟
+- Quickly and clearly.|سریع و واضح.|Most people say that. Slow words are cruel, in a way.|بیشترِ آدم‌ها همین رو می‌گن. حرفِ کش‌دار یه جورایی بی‌رحمانه‌ست.
+- With somebody I love in the room.|کنارِ کسی که دوستش دارم.|Yes. That's why I have a third chair.|آره. برای همین یه صندلیِ سوم دارم.
+- By someone who doesn't look at the clock afterwards.|از زبونِ کسی که بعدش به ساعت نگاه نکنه.|I took the clock off the wall years ago. For exactly that reason.|سال‌ها پیش ساعت رو از دیوار برداشتم. دقیقاً به همین دلیل.
+? And what helps in the days after bad news?|و روزهای بعد از خبرِ بد چی کمک می‌کنه؟
+- Friends who bring food.|رفیق‌هایی که غذا می‌آرن.|Nobody remembers the words. Everybody remembers the soup.|حرف‌ها یادِ کسی نمی‌مونه. سوپ رو همه یادشونه.
+- Small, normal things.|چیزهای کوچیک و معمولی.|Watering a plant. Feeding a cat. They hold you up.|آب دادن به گلدون. غذا دادن به گربه. همونا سرِ پا نگهت می‌دارن.
+- People who don't try to find a bright side straight away.|آدم‌هایی که فوری دنبالِ نیمه‌ی پُر لیوان نمی‌گردن.|You've either suffered or listened well. Maybe both.|یا خودت سختی کشیدی یا خوب گوش دادی. شاید هر دو.
+! What would you say to a friend who is having a hard time?|به رفیقی که روزهای سختی داره چی می‌گی؟|You don't need perfect words. You just need to show up.|حرفِ بی‌نقص لازم نیست. فقط باید کنارش باشی.
+
+# B2|دکترِ رباتی
+? A computer can now find some illnesses faster than I can. Will patients still need me in twenty years?|الان کامپیوتر بعضی بیماری‌ها رو از من سریع‌تر پیدا می‌کنه. بیست سالِ دیگه مریض‌ها هنوز به من احتیاج دارن؟
+- Yes, because people want a human.|آره، چون آدم‌ها یه انسان می‌خوان.|I hope so. A computer has never held a frightened hand.|امیدوارم. کامپیوتر هیچ‌وقت دستِ یه آدمِ ترسیده رو نگرفته.
+- Maybe not for simple things.|شاید برای چیزهای ساده نه.|That's fine! Let it look at the coughs. I'll keep the stories.|عیبی نداره! سرفه‌ها مالِ اون. داستان‌ها مالِ من.
+- It may give the better answer, but you'll ask the better question.|شاید اون جوابِ بهتری بده، ولی تو سؤالِ بهتری می‌پرسی.|I'll keep that sentence in my pocket for difficult days.|این جمله رو برای روزهای سخت تو جیبم نگه می‌دارم.
+? Would you trust a machine to operate on you?|حاضری یه دستگاه عملت کنه؟
+- No, never.|نه، هیچ‌وقت.|What if its hands never shake, and mine do after lunch?|اگه دستِ اون هیچ‌وقت نلرزه و مالِ من بعد از ناهار بلرزه چی؟
+- Yes, if a doctor is watching.|آره، اگه یه دکتر مراقبش باشه.|Two pairs of eyes, one made of glass. That's reasonable.|دو جفت چشم، یکیش شیشه‌ای. منطقیه.
+- If the numbers were good, my fear would have to be polite.|اگه آمارش خوب باشه، ترسم باید مؤدب باشه.|Polite fear! We should all have that kind.|ترسِ مؤدب! کاش همه همین‌جوری می‌ترسیدن.
+! What do you hope machines will do for us in the future?|امیدواری ماشین‌ها در آینده چی‌کار برامون بکنن؟|And give us back our time, please. That most of all.|و وقتمون رو بهمون پس بدن، لطفاً. از همه مهم‌تر همونه.
+
+# B2|تنهایی یه مریضیه؟
+? Some researchers say that feeling lonely is as bad for us as smoking. Should doctors prescribe friends?|بعضی محقق‌ها می‌گن احساسِ تنهایی اندازه‌ی سیگار برامون بده. دکترها باید رفیق تجویز کنن؟
+- Yes! One friend, twice a week.|آره! یه رفیق، هفته‌ای دو بار.|With food. Side effects may include dancing.|همراهِ غذا. عوارضِ احتمالی: رقصیدن.
+- You can't force a friendship.|رفاقت رو که نمی‌شه زوری کرد.|No, but you can put two chairs near each other.|نه، ولی می‌شه دو تا صندلی رو گذاشت کنارِ هم.
+- They could at least ask about it, as they ask about sleep and food.|لااقل می‌تونن درباره‌ش بپرسن، همون‌جور که از خواب و غذا می‌پرسن.|I'm adding it to my form today. Who do you talk to? Simple.|همین امروز به فرمم اضافه‌ش می‌کنم. «با کی حرف می‌زنی؟» ساده.
+? What's the difference between being alone and being lonely?|تنها بودن با احساسِ تنهایی چه فرقی داره؟
+- Alone can be nice.|تنها بودن می‌تونه خوب باشه.|With a book and a blanket, it's a holiday.|با یه کتاب و یه پتو، خودش تعطیلاته.
+- You choose one, and the other chooses you.|یکی رو تو انتخاب می‌کنی، اون یکی تو رو انتخاب می‌کنه.|That's so clear that I want to steal it for my students.|اون‌قدر واضحه که می‌خوام برای دانشجوهام بدزدمش.
+- Lonely is when you have news and can't think of who to tell.|احساسِ تنهایی یعنی یه خبر داری و نمی‌دونی به کی بگی.|Then promise me that you'll come here with your next piece of news.|پس قول بده خبرِ بعدیت رو بیای به من بگی.
+! Who was the last person that made you feel less alone?|آخرین کسی که باعث شد کمتر احساسِ تنهایی کنی کی بود؟|Tell them. They probably have no idea.|بهش بگو. احتمالاً خودش خبر نداره.
+
+# B2|نمی‌دونم
+? The bravest sentence I ever said to a patient was, I don't know. Why is that so hard to say?|شجاعانه‌ترین جمله‌ای که به یه مریض گفتم این بود: نمی‌دونم. چرا گفتنش این‌قدر سخته؟
+- Because we feel stupid.|چون احساسِ خنگی می‌کنیم.|And yet we trust the people who say it. Funny, isn't it?|ولی به کسایی که می‌گنش اعتماد می‌کنیم. بامزه‌ست، نه؟
+- Because people expect an answer from an expert.|چون مردم از متخصص انتظارِ جواب دارن.|He said, thank you, the last doctor invented something.|گفت ممنون، دکترِ قبلی یه چیزی از خودش درآورد.
+- Because it hands the uncertainty over to the other person.|چون بلاتکلیفی رو می‌سپاره دستِ طرفِ مقابل.|Then you have to add: but I'll stay and find out with you.|پس باید اضافه کنی: ولی می‌مونم و با هم می‌فهمیم.
+? What do you do when somebody asks you something you can't answer?|وقتی کسی چیزی می‌پرسه که جوابش رو نمی‌دونی چی‌کار می‌کنی؟
+- I say, let me check.|می‌گم بذار نگاه کنم.|Three honest words. Use them often.|سه تا کلمه‌ی صادقانه. زیاد ازشون استفاده کن.
+- I change the topic.|بحث رو عوض می‌کنم.|Oh, look, a bird! I know that technique.|«وای نگاه کن، پرنده!» این روش رو بلدم.
+- I say something vague, in a deep and confident voice.|با صدای بم و مطمئن یه چیزِ مبهم می‌گم.|Ha! Half of all meetings are made of that voice.|ها! نصفِ جلسه‌های دنیا از همون صدا ساخته شده.
+! What is something you used to be sure about, but not any more?|قبلاً از چی مطمئن بودی که الان دیگه نیستی؟|That isn't losing ground. That's growing.|این عقب رفتن نیست. رشد کردنه.
+
+# B2|خوشبختی با عدد
+? A man asked me how many hours of happiness a day are normal. I had no idea what to say. Can we measure happiness?|یه آقایی پرسید روزی چند ساعت خوشبختی طبیعیه. نمی‌دونستم چی بگم. خوشبختی رو می‌شه اندازه گرفت؟
+- No, it's a feeling.|نه، یه حسه.|My machine measures everything except that. I've tried it on myself.|دستگاهم همه‌چی رو اندازه می‌گیره جز همین. رو خودم امتحان کردم.
+- Maybe by how often you laugh.|شاید با تعدادِ خنده‌ها.|Then Rahmat is the healthiest man in the city.|پس رحمت سالم‌ترین مردِ شهره.
+- As soon as you start measuring it, it leaves the room.|تا شروع کنی به اندازه گرفتنش، از اتاق می‌ره بیرون.|Like a cat! You have to look the other way.|مثلِ گربه! باید اون‌ور رو نگاه کنی.
+? What do people chase that doesn't make them happier?|مردم دنبالِ چی می‌دون که خوشبخت‌ترشون نمی‌کنه؟
+- More money.|پولِ بیشتر.|Up to a point it helps. Then it only gets louder.|تا یه جایی کمک می‌کنه. بعدش فقط سروصداش بیشتر می‌شه.
+- Being perfect.|بی‌نقص بودن.|I see those patients every day. They apologise for being ill.|هر روز همچین مریض‌هایی می‌بینم. بابتِ مریض شدن عذرخواهی می‌کنن.
+- The approval of people they don't even like.|تأییدِ آدم‌هایی که حتی ازشون خوششون نمی‌آد.|Oh, that hurts. I just thought of two names.|آخ، این درد داشت. همین الان دو تا اسم یادم اومد.
+! Describe an ordinary moment that made you happy lately.|یه لحظه‌ی معمولی رو توصیف کن که تازگی خوشحالت کرده.|That's my new answer for him. Thank you.|این شد جوابِ جدیدم برای اون آقا. ممنون.
+
+# B2|اشتباهِ پزشک
+? Years ago I made a mistake with a patient. He was fine in the end, but I still think about it. How do you live with a mistake?|سال‌ها پیش درباره‌ی یه مریض اشتباه کردم. آخرش خوب شد، ولی هنوز بهش فکر می‌کنم. آدم چه‌جوری با اشتباهش زندگی می‌کنه؟
+- You say sorry, and you try again.|عذرخواهی می‌کنی و دوباره تلاش می‌کنی.|I did. He sent me a cake. I cried on it.|کردم. برام کیک فرستاد. روش گریه کردم.
+- By making sure it never happens again.|با مطمئن شدن از این‌که دیگه تکرار نشه.|I check every name twice now. Even my own.|الان هر اسمی رو دو بار چک می‌کنم. حتی اسمِ خودم رو.
+- You let it make you careful, without letting it make you afraid.|می‌ذاری محتاطت کنه، ولی نمی‌ذاری ترسوت کنه.|Careful, but not afraid. That's the whole art.|محتاط، ولی نترس. کلِ هنرش همینه.
+? Is it easier for you to forgive others or yourself?|بخشیدنِ بقیه برات آسون‌تره یا خودت؟
+- Others.|بقیه.|Almost everybody says that. Strange, isn't it?|تقریباً همه همین رو می‌گن. عجیبه، نه؟
+- Myself. I'm very charming.|خودم. خیلی دوست‌داشتنی‌ام.|Ha! Please open a school.|ها! لطفاً یه مدرسه بزن.
+- It depends on whether they, or I, have really understood it.|بستگی داره طرف، یا خودم، واقعاً فهمیده باشیم یا نه.|Yes. Sorry is only the cover. Understanding is the book.|آره. «ببخشید» فقط جلده. کتابش فهمیدنه.
+! What did you learn from something that went wrong?|از چیزی که خراب شد چی یاد گرفتی؟|You paid for that lesson. Keep it.|پولِ این درس رو دادی. نگهش دار.
+
+# B2|پیر شدن
+? A lady asked me for a pill against wrinkles. She got them from laughing for eighty years! Why are we so afraid of getting old?|یه خانمی قرصِ ضدچروک می‌خواست. چروک‌هاش مالِ هشتاد سال خندیدنه! چرا این‌قدر از پیر شدن می‌ترسیم؟
+- Because everything hurts.|چون همه‌جامون درد می‌گیره.|My knee can predict rain. It's not all bad.|زانوی من بارون رو پیش‌بینی می‌کنه. همه‌ش هم بد نیست.
+- Because we think that life belongs to the young.|چون فکر می‌کنیم زندگی مالِ جوون‌هاست.|The young think that it belongs to the rich. Everybody is wrong.|جوون‌ها فکر می‌کنن مالِ پولدارهاست. همه اشتباه می‌کنن.
+- Perhaps it isn't age we fear, but becoming invisible.|شاید از سن نمی‌ترسیم، از دیده نشدن می‌ترسیم.|She wears a red hat now. Nobody misses her.|الان یه کلاهِ قرمز سرش می‌ذاره. هیچ‌کس نیست که نبیندش.
+? How do you imagine yourself at eighty?|هشتادسالگیِ خودت رو چه‌جوری تصور می‌کنی؟
+- Sitting in the sun with a cat.|نشسته تو آفتاب با یه گربه.|Save me the chair next to you.|صندلیِ بغلیت رو برام نگه دار.
+- Still working on something.|هنوز مشغولِ یه کاری.|Good. A person with a project never really gets old.|خوبه. آدمی که یه کاری تو دستشه هیچ‌وقت واقعاً پیر نمی‌شه.
+- Telling the same stories to people who are too kind to stop me.|در حالِ تعریفِ همون داستان‌ها برای کسایی که از سرِ مهربونی جلوم رو نمی‌گیرن.|You've just described this whole city.|همین الان کلِ این شهر رو توصیف کردی.
+! What gets better with age, in your opinion?|به نظرت چی با بالا رفتنِ سن بهتر می‌شه؟|I'll tell the lady in the red hat. She'll be delighted.|به خانمِ کلاه‌قرمزی می‌گم. خیلی خوشحال می‌شه.
+
+# C1|خسته از دلسوزی
+? If I felt everything that my patients feel, I couldn't work. If I felt nothing, I shouldn't. Where would you draw the line?|اگه همه‌ی دردِ مریض‌هام رو حس کنم نمی‌تونم کار کنم. اگه هیچی حس نکنم نباید کار کنم. تو خط رو کجا می‌کشی؟
+- Somewhere in the middle.|یه جایی وسطش.|The middle moves every day. That's the tricky part.|وسطش هر روز جابه‌جا می‌شه. سختیش همینه.
+- Feel it now, and put it down when you go home.|همون‌جا حسش کن و وقتی می‌ری خونه بذارش زمین.|I leave it with my shoes. Sometimes it follows me in.|با کفشام می‌ذارمش دمِ در. گاهی دنبالم می‌آد تو.
+- Care about the person rather than carry the pain for them.|به جای این‌که درد رو به جاش بکشی، به خودِ آدم اهمیت بده.|Not carrying it for them. That sentence would have saved me years.|به جاش نکشیدن. این جمله می‌تونست سال‌ها من رو جلو بندازه.
+? How do you protect your own energy without becoming cold?|چه‌جوری بدونِ سرد شدن از انرژیِ خودت مراقبت می‌کنی؟
+- I spend time alone.|با خودم تنها می‌شم.|Like a phone on a table, face down, charging.|مثلِ گوشی‌ای که برعکس رو میزه و داره شارژ می‌شه.
+- I say no more often now.|الان بیشتر نه می‌گم.|A small word with a very big garden behind it.|یه کلمه‌ی کوچیک که پشتش یه باغِ خیلی بزرگه.
+- By remembering that I'm a chapter in people's lives, not the whole book.|با یادآوریِ این‌که من یه فصل از زندگیِ آدم‌هام، نه کلِ کتاب.|Varagh would hug you for that. So would I.|ورّاق به خاطرِ این بغلت می‌کرد. من هم.
+! Tell me about somebody who cares for others very well.|از کسی بگو که خیلی خوب هوای بقیه رو داره.|And who takes care of them, I wonder?|و کی هوای خودش رو داره؟
+
+# C1|قرصِ الکی
+? I once gave a man a vitamin and told him it was very strong. His pain disappeared. Was that a lie or a treatment?|یه بار به یه آقایی ویتامین دادم و گفتم خیلی قویه. دردش رفت. این دروغ بود یا درمان؟
+- A lie, but a kind one.|دروغ بود، ولی مهربونانه.|I told him the truth later. He asked for more of them!|بعداً راستش رو بهش گفتم. باز هم ازش خواست!
+- If it worked, it was a treatment.|اگه جواب داده، درمان بوده.|My professor would throw a book at both of us.|استادم به جفتمون کتاب پرت می‌کرد.
+- It shows that being taken seriously is a medicine in itself.|نشون می‌ده جدی گرفته شدن خودش یه جور داروئه.|Yes. I've never found it in a pharmacy, and I've looked.|آره. تو هیچ داروخونه‌ای پیداش نکردم، گشتم هم.
+? How much of being well is in the mind, do you think?|به نظرت چقدر از حالِ خوب به ذهن ربط داره؟
+- Half of it.|نصفش.|And the other half is sleep. We've solved medicine!|نصفِ دیگه‌ش هم خوابه. پزشکی رو حل کردیم!
+- Less than people say.|کمتر از اونی که می‌گن.|I agree. Nobody thinks their way out of a broken leg.|موافقم. هیچ‌کس با فکر کردن پای شکسته‌ش خوب نمی‌شه.
+- More than I can prove, and less than I'd like to believe.|بیشتر از اونی که بتونم ثابت کنم، کمتر از اونی که دلم می‌خواد.|That's the most scientific sentence I've heard all week.|این علمی‌ترین جمله‌ایه که این هفته شنیدم.
+! What gives you hope when things look bad?|وقتی اوضاع خوب نیست چی بهت امید می‌ده؟|Hope isn't a cure. But I've never seen a cure without it.|امید درمان نیست. ولی هیچ درمانی رو بدونِ اون ندیدم.
+
+# C1|زندگیِ خوب
+? At the end of their lives, my patients never talk about their work or their money. What do you think they talk about?|مریض‌هام آخرِ عمرشون هیچ‌وقت از کار و پول حرف نمی‌زنن. فکر می‌کنی از چی حرف می‌زنن؟
+- Their family.|خونواده‌شون.|Yes. Names, mostly. They just say the names.|آره. بیشتر اسم‌ها. فقط اسم‌ها رو می‌گن.
+- The things they didn't do.|کارهایی که نکردن.|Sometimes. A trip, a phone call, a dance.|گاهی. یه سفر، یه تلفن، یه رقص.
+- Very small scenes, I imagine, such as a kitchen on some ordinary morning.|لابد صحنه‌های خیلی کوچیک، مثلاً یه آشپزخونه تو یه صبحِ معمولی.|How did you know? One man described a teapot for an hour.|از کجا فهمیدی؟ یه آقایی یه ساعت از یه قوری تعریف کرد.
+? Does that change what you want to do tomorrow?|این حرف، برنامه‌ی فردات رو عوض می‌کنه؟
+- Yes, I'll call my parents.|آره، به پدر و مادرم زنگ می‌زنم.|Then this was the best appointment of my day.|پس این بهترین ویزیتِ امروزم بود.
+- For a day or two, honestly.|راستش یکی دو روزی آره.|That's normal. We need to hear it again and again.|طبیعیه. باید هی دوباره بشنویمش.
+- It makes me want to notice the ordinary mornings while I'm still in them.|باعث می‌شه بخوام صبح‌های معمولی رو تا توشون هستم ببینم.|While we're still in them. Yes. Look, what light we have today!|تا توشون هستیم. آره. ببین امروز چه نوری داریم!
+! Which ordinary scene of your life would you keep forever?|کدوم صحنه‌ی معمولیِ زندگیت رو برای همیشه نگه می‌داشتی؟|You just showed it to me. I'll look after it.|همین الان نشونم دادیش. مراقبشم.
+# B1|قرصِ معجزه
+? This advert says one pill makes you clever, tall and rich by Friday. A patient has bought ten boxes! How do I explain?|این تبلیغ می‌گه یه قرص تا جمعه باهوش و قدبلند و پولدارت می‌کنه. یه مریض ده جعبه خریده! چه‌جوری براش توضیح بدم؟
+- Tell him it isn't true.|بگو راست نیست.|He said, but the man in the photo has very white teeth!|گفت ولی آقای تو عکس دندون‌هاش خیلی سفیده!
+- Ask him who earns money from it.|بپرس کی از این پول درمی‌آره.|Good question! His face went from happy to thinking.|سؤالِ خوبیه! قیافه‌ش از خوشحال شد متفکر.
+- If it really made people rich, they wouldn't need to sell it.|اگه واقعاً پولدار می‌کرد، لازم نبود بفروشنش.|Ha! I'm writing that on the wall, next to the eye chart.|ها! می‌نویسمش رو دیوار، کنارِ تابلوی بینایی.
+? How do you know if something online is true?|تو از کجا می‌فهمی چیزی تو اینترنت راسته؟
+- I look at who wrote it.|نگاه می‌کنم کی نوشته‌تش.|If it says Doctor Miracle, close the page.|اگه نوشته دکتر معجزه، صفحه رو ببند.
+- I check it in two or three other places.|دو سه جای دیگه هم چکش می‌کنم.|Good habit! Doctors do that, too. They call it a second opinion.|عادتِ خوبیه! دکترها هم همین کار رو می‌کنن. اسمش هست نظرِ دوم.
+- If it makes me angry or excited, I wait a day before I share it.|اگه عصبانی یا هیجان‌زده‌م کنه، یه روز صبر می‌کنم بعد پخشش می‌کنم.|One day of patience. The internet would be half as big!|یه روز صبر. اینترنت نصف می‌شد!
+! Tell me about something you believed, but it wasn't true.|از چیزی بگو که باور کرده بودی ولی راست نبود.|It happens to all of us. I once bought a magic pillow.|برای همه پیش می‌آد. من یه بار بالشِ جادویی خریدم.

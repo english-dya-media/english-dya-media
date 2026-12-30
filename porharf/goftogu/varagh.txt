@@ -1,0 +1,548 @@
+# A1|چند تا کتاب؟
+? How many books are in this shop?|تو این مغازه چند تا کتاب هست؟
+- One hundred!|صد تا!|One hundred? That is only the first shelf.|صد تا؟ اون فقط طبقه‌ی اوله.
+- One thousand!|هزار تا!|Very close. I counted once. Then I fell asleep.|خیلی نزدیک بود. یه بار شمردم. بعد خوابم برد.
+- More than your hair.|بیشتر از موهات.|That is true, and it is not kind.|درسته، ولی مهربون نبود.
+? And how many books do you have at home?|تو خونه چند تا کتاب داری؟
+- I have ten books.|ده تا کتاب دارم.|Ten good friends. Very nice.|ده تا رفیقِ خوب. خیلی هم عالی.
+- I don't have any.|هیچی ندارم.|None? Hold my hand. We can fix this.|هیچی؟ دستم رو بگیر. درستش می‌کنیم.
+- I have many, but they are under my bed.|زیاد دارم، ولی زیرِ تختمن.|They are cold there. Bring them up!|اون‌جا سردشونه. بیارشون بالا!
+! What do you read every day?|هر روز چی می‌خونی؟|Even the back of a shampoo bottle is reading.|حتی پشتِ شیشه‌ی شامپو هم خوندنه.
+
+# A1|گربه‌ی کتاب‌فروشی
+? Do you see my cat? His name is Comma.|گربه‌م رو می‌بینی؟ اسمش ویرگوله.
+- Yes, he is on the chair.|آره، رو صندلیه.|Good. If he moves, tell me. He never moves.|خوبه. اگه تکون خورد بگو. هیچ‌وقت تکون نمی‌خوره.
+- No, where is he?|نه، کجاست؟|Look on the biggest dictionary. He sleeps on the letter S.|رو بزرگ‌ترین لغت‌نامه رو نگاه کن. رو حرفِ اس می‌خوابه.
+- He is looking at me like a teacher.|مثلِ معلم‌ها نگام می‌کنه.|He wants your homework.|تکلیفت رو می‌خواد.
+? Why is his name Comma, do you think?|فکر می‌کنی چرا اسمش ویرگوله؟
+- Because of his tail.|به خاطرِ دمش.|Yes! Look, it is a perfect comma.|آره! ببین، یه ویرگولِ کامله.
+- I don't know.|نمی‌دونم.|Look at his tail. Do you see it now?|دمش رو ببین. حالا دیدی؟
+- Because he makes everybody stop for a second.|چون همه رو یه لحظه نگه می‌داره.|Oh! That is better than my reason.|اوه! این از دلیلِ خودم بهتره.
+! What is a good name for a cat? Why?|چه اسمی برای گربه خوبه؟ چرا؟|Comma is listening. He likes it.|ویرگول داره گوش می‌ده. خوشش اومد.
+
+# A1|بزرگ یا کوچیک
+? A big book or a small book?|کتابِ بزرگ یا کتابِ کوچیک؟
+- A small one, please.|کوچیک، لطفاً.|Small books sit well in a pocket.|کتابِ کوچیک خوب تو جیب جا می‌شه.
+- A big one, please.|بزرگ، لطفاً.|Good. You can also sit on it.|خوبه. می‌تونی روش هم بشینی.
+- A big one, for my very short table.|بزرگ، برای میزم که خیلی کوتاهه.|I will not cry. I will not cry.|گریه نمی‌کنم. گریه نمی‌کنم.
+? Do you want pictures in it?|عکس هم داشته باشه؟
+- Yes, a lot of pictures!|آره، کلی عکس!|Me too. Words are good, but look at this elephant!|من هم. کلمه‌ها خوبن، ولی این فیل رو ببین!
+- No, only words.|نه، فقط نوشته.|Serious! Do you also drink black tea?|چه جدی! چای رو هم تلخ می‌خوری؟
+- Yes, and please, no small letters.|آره، حروفِ ریز هم نداشته باشه لطفاً.|Your eyes and my eyes are the same age.|چشم‌های من و تو هم‌سنن.
+! What was your first book about?|اولین کتابت درباره‌ی چی بود؟|I would like to read that one again.|دلم خواست دوباره اون رو بخونم.
+
+# A1|عینکم کو؟
+? Where are my glasses? I can't see!|عینکم کو؟ نمی‌بینم!
+- They are on the table.|رو میزه.|That is a sandwich. But thank you.|اون ساندویچه. ولی ممنون.
+- They are on your nose!|رو دماغته!|On my nose? Ah. Good morning, world.|رو دماغم؟ آها. صبح بخیر دنیا.
+- The cat is wearing them.|گربه زده‌تشون.|He reads better than me with them.|با اون از من بهتر می‌خونه.
+? Can you read this small word for me?|می‌تونی این کلمه‌ی ریز رو برام بخونی؟
+- It says love.|نوشته عشق.|Love? I read it as lunch. For three years.|عشق؟ من سه ساله می‌خونمش ناهار.
+- No, it is too small.|نه، خیلی ریزه.|Then it stays a secret.|پس همین‌جوری راز می‌مونه.
+- It says one hundred and ten.|نوشته صد و ده.|That is the price! Not so loud, please.|اون قیمتشه! یواش‌تر لطفاً.
+! What do you always lose at home?|تو خونه همیشه چی رو گم می‌کنی؟|Look in the fridge. I'm serious.|تو یخچال رو نگاه کن. جدی می‌گم.
+
+# A1|هیس!
+? Your phone is ringing. Is it important?|گوشیت داره زنگ می‌خوره. مهمه؟
+- It is my mum.|مامانمه.|Answer her! Mothers don't wait.|جوابش رو بده! مامان‌ها صبر نمی‌کنن.
+- No, it is not.|نه، مهم نیست.|Then turn it off, please. Comma is dreaming.|پس خاموشش کن لطفاً. ویرگول داره خواب می‌بینه.
+- That is not a phone. It is my stomach.|اون گوشی نیست. شکممه.|Sorry! Would you like a biscuit?|ببخشید! بیسکویت می‌خوای؟
+? Can you speak very quietly? Like this.|می‌تونی خیلی یواش حرف بزنی؟ این‌جوری.
+- Yes, like this?|آره، این‌جوری؟|Perfect. Now we are two mice.|عالیه. حالا دو تا موشیم.
+- I can't! I am too happy today!|نمی‌تونم! امروز خیلی خوشحالم!|Shh! But tell me why. Quietly.|هیس! ولی بگو چرا. یواش.
+- What? I can't hear you!|چی؟ نمی‌شنوم!|Then we have a problem, you and I.|پس من و تو یه مشکل داریم.
+! Where is the quietest place in your city?|ساکت‌ترین جای شهرتون کجاست؟|I will go there on my next free day.|روزِ تعطیلِ بعدیم می‌رم اون‌جا.
+
+# A1|زیرِ میز، روی قفسه
+? I am looking for a blue book. Can you see it?|دنبالِ یه کتابِ آبی می‌گردم. می‌بینیش؟
+- It is under the table.|زیرِ میزه.|Under the table! It is hiding from the dust.|زیرِ میز! داره از گرد و خاک قایم می‌شه.
+- It is on the top shelf.|رو بالاترین طبقه‌ست.|You are tall. Please bring it down.|تو قدت بلنده. لطفاً بیارش پایین.
+- It is behind you, next to your sandwich.|پشتِ سرته، کنارِ ساندویچت.|So that is why it smells of cheese.|پس برای همینه که بوی پنیر می‌ده.
+? Great! What is on the cover?|عالی! روی جلدش چیه؟
+- A ship.|یه کشتی.|Then it is my favourite! It is about a lonely captain.|پس محبوبِ منه! درباره‌ی یه ناخدای تنهاست.
+- A girl with a red hat.|یه دختر با کلاهِ قرمز.|Oh, that is the wrong one, but it is also good.|اوه، این اون یکی نیست، ولی این هم خوبه.
+- Nothing. The cat ate the picture.|هیچی. گربه عکسش رو خورده.|Comma! That was the best part.|ویرگول! بهترین قسمتش همون بود.
+! What is on your table at home? Tell me.|رو میزت تو خونه چی هست؟ بگو.|And where is the book? I didn't hear a book.|پس کتاب کو؟ من کتاب نشنیدم.
+
+# A1|کتاب تو تخت
+? Do you read in bed?|تو تخت کتاب می‌خونی؟
+- Yes, every night.|آره، هر شب.|One page, and then the book falls on your face.|یه صفحه، بعد کتاب می‌افته رو صورتت.
+- No, I sleep.|نه، می‌خوابم.|Beds are also for that, I hear.|شنیدم تخت برای اون هم هست.
+- I read my phone, but I am sorry.|گوشیم رو می‌خونم، ولی متأسفم.|You are forgiven. This time.|بخشیدمت. این بار.
+? When did you go to bed last night?|دیشب کِی رفتی بخوابی؟
+- At midnight.|نصفه‌شب.|The best time for a good story.|بهترین وقت برای یه داستانِ خوب.
+- Very early, at nine.|خیلی زود، ساعت نه.|Then you know the baker. He sleeps at nine too.|پس نونوا رو می‌شناسی. اون هم نه می‌خوابه.
+- I don't remember. I was asleep.|یادم نیست. خواب بودم.|That is a very good answer.|جوابِ خیلی خوبی بود.
+! What do you do in the evening at home?|شب‌ها تو خونه چی‌کار می‌کنی؟|I drink milk and read to Comma.|من شیر می‌خورم و برای ویرگول کتاب می‌خونم.
+
+# A1|اسمت رو هجی کن
+? I want to write your name in this book. How do you spell it?|می‌خوام اسمت رو تو این کتاب بنویسم. چه‌جوری نوشته می‌شه؟
+- It is easy. I can write it.|آسونه. خودم می‌نویسمش.|Here is my best pen. Be gentle with her.|بیا، بهترین خودکارم. باهاش مهربون باش.
+- It is long. Do you have time?|طولانیه. وقت داری؟|I have time, but the page is small.|وقت دارم، ولی صفحه کوچیکه.
+- Just draw a small star. That is me.|فقط یه ستاره‌ی کوچیک بکش. منم دیگه.|A star with a coat. Beautiful.|یه ستاره با کت. قشنگ شد.
+? Do you like your name?|اسمت رو دوست داری؟
+- Yes, my grandfather chose it.|آره، بابابزرگم انتخابش کرده.|A gift that you wear every day.|هدیه‌ای که هر روز تنته.
+- It is okay.|بد نیست.|My name means paper man. I had no choice.|اسمِ من یعنی مردِ کاغذی. چاره‌ای نداشتم.
+- I like it when my friends say it.|وقتی دوستام می‌گنش دوستش دارم.|And not when your mother shouts it?|وقتی مامانت داد می‌زنه نه؟
+! What name do you like for a boy or a girl?|چه اسمی رو برای پسر یا دختر دوست داری؟|I will use it in my story.|تو داستانم ازش استفاده می‌کنم.
+
+# A1|نردبونِ قدیمی
+? I am on the ladder. Can you hold it, please?|رو نردبونم. می‌شه نگهش داری لطفاً؟
+- Yes, I have it.|آره، گرفتمش.|Thank you. Don't look at my socks.|ممنون. به جورابام نگاه نکن.
+- Is it safe?|امنه؟|It is one hundred years old. So, no.|صد سالشه. پس نه.
+- Yes, but come down before I sneeze.|آره، ولی قبل از این‌که عطسه کنم بیا پایین.|Don't sneeze! Think of something else!|عطسه نکن! به یه چیزِ دیگه فکر کن!
+? I have the book! Can you catch it?|کتاب رو برداشتم! می‌تونی بگیریش؟
+- Yes, throw it!|آره، بندازش!|What a catch! You saved two hundred pages.|چه گرفتنی! دویست صفحه رو نجات دادی.
+- No! Bring it down slowly.|نه! یواش بیارش پایین.|You are right. Books are not birds.|راست می‌گی. کتاب که پرنده نیست.
+- Throw the cat first.|اول گربه رو بنداز.|He heard you. He will remember that.|شنید. یادش می‌مونه.
+! Are you good at climbing, running or jumping?|تو بالا رفتن، دویدن یا پریدن خوبی؟|My best sport is turning pages.|بهترین ورزشِ من ورق زدنه.
+
+# A1|خرسی که خوابش نمی‌برد
+? This story is about a bear. The bear can't sleep. What can he do?|این داستانِ یه خرسه. خرسه خوابش نمی‌بره. چی‌کار می‌تونه بکنه؟
+- He can count sheep.|می‌تونه گوسفند بشمره.|He counts them, and then he is hungry.|می‌شمره، بعد گشنه‌ش می‌شه.
+- He can drink warm milk.|می‌تونه شیرِ گرم بخوره.|Good! With honey. He is a bear.|خوبه! با عسل. خرسه دیگه.
+- He can read a boring book.|می‌تونه یه کتابِ خسته‌کننده بخونه.|I have three boring books. I will send them.|سه تا کتابِ خسته‌کننده دارم. براش می‌فرستم.
+? At the end, he finds a friend. Who is it?|آخرش یه دوست پیدا می‌کنه. کیه؟
+- A rabbit.|یه خرگوش.|Yes! A small rabbit with a big lamp.|آره! یه خرگوشِ کوچیک با یه چراغِ بزرگ.
+- The moon.|ماه.|That is better than the real story!|این از داستانِ اصلی بهتره!
+- Another bear who can't sleep.|یه خرسِ دیگه که خوابش نمی‌بره.|And they are both awake, but not alone. Lovely.|و هر دو بیدارن، ولی تنها نیستن. چه قشنگ.
+! What do you do when you can't sleep?|وقتی خوابت نمی‌بره چی‌کار می‌کنی؟|The bear and I will try it tonight.|من و خرسه امشب امتحانش می‌کنیم.
+
+# A1|گرد و خاک
+? Achoo! Sorry. Is it very dusty here?|اَچّه! ببخشید. این‌جا خیلی خاکیه؟
+- Yes, a little.|آره، یه کم.|It is old dust. Very good quality.|خاکِ قدیمیه. جنسش خیلی خوبه.
+- No, it is fine.|نه، خوبه.|You are polite, but your nose is red.|مؤدبی، ولی دماغت قرمز شده.
+- I can write my name on this shelf!|می‌تونم اسمم رو این قفسه بنویسم!|Please do. It will be our guest book.|لطفاً بنویس. می‌شه دفترِ یادبودمون.
+? Will you help me clean on Friday?|جمعه کمکم می‌کنی تمیز کنم؟
+- Yes, I will.|آره.|Wonderful! I have two brushes and one song.|عالی! دو تا گردگیر دارم و یه آهنگ.
+- Sorry, I am busy.|ببخشید، کار دارم.|Everybody is busy on cleaning day.|روزِ نظافت همه کار دارن.
+- Only if the cat cleans too.|فقط اگه گربه هم تمیز کنه.|He cleans only himself. All day.|اون فقط خودش رو تمیز می‌کنه. از صبح تا شب.
+! What work do you do at home?|تو خونه چه کارایی می‌کنی؟|Your home is lucky to have you.|خوش به حالِ خونه‌تون.
+
+# A1|صفحه‌ی چنده؟
+? I forgot my page! Was it page ten or page one hundred?|یادم رفت کجای کتاب بودم! صفحه‌ی ده بود یا صد؟
+- Page ten.|صفحه‌ی ده.|In page ten, he is a baby. No, no.|تو صفحه‌ی ده هنوز بچه‌ست. نه، نه.
+- Page one hundred.|صفحه‌ی صد.|Yes! He is old and he has a parrot. Thank you!|آره! پیره و یه طوطی داره. ممنون!
+- Start again. It is a good book.|از اول بخون. کتابِ خوبیه.|Start again! You are my doctor now.|از اول! از الان تو دکترِ منی.
+? What do you put in a book to remember the page?|چی می‌ذاری لای کتاب که صفحه‌ش یادت بمونه؟
+- A ticket.|یه بلیت.|A trip inside a trip. I like that.|سفر تو سفر. خوشم اومد.
+- A flower.|یه گل.|After one year, it is a surprise.|بعدِ یه سال می‌شه غافلگیری.
+- A leaf, a receipt, or a sock.|برگ، رسید، یا جوراب.|A sock? How big is your book?|جوراب؟ مگه کتابت چقدره؟
+! What do you often forget?|چی رو زیاد یادت می‌ره؟|Write it on your hand. I do.|بنویسش کفِ دستت. من همین کار رو می‌کنم.
+
+# A2|بیست سال دیرکرد
+? A man brought back a book today. He borrowed it twenty years ago! What should I say to him?|امروز یه آقایی یه کتاب پس آورد که بیست سال پیش قرض گرفته بود! چی بهش بگم؟
+- Ask him if he liked it.|بپرس خوشش اومده یا نه.|He said he only read the first page.|گفت فقط صفحه‌ی اولش رو خونده.
+- He should pay some money.|باید یه پولی بده.|I counted. It is enough to buy a house.|حساب کردم. باهاش می‌شه خونه خرید.
+- Thank him, because he came back.|ازش تشکر کن، چون برگشته.|Yes. Most books never come home.|آره. بیشترِ کتاب‌ها هیچ‌وقت برنمی‌گردن خونه.
+? Did you ever forget to give something back?|تا حالا یادت رفته چیزی رو پس بدی؟
+- Yes, my friend's jacket.|آره، کاپشنِ رفیقم.|You are wearing it now, aren't you?|الان تنته، نه؟
+- No, I always give things back.|نه، همیشه پس می‌دم.|Then take any book you like. Really.|پس هر کتابی می‌خوای ببر. جدی می‌گم.
+- Yes, and it's too late to talk about it now.|آره، و دیگه خیلی دیره که حرفش رو بزنم.|Twenty years is not too late. Look at him!|بیست سال هم دیر نیست. این آقا رو ببین!
+! What is the oldest thing you have at home?|قدیمی‌ترین چیزی که تو خونه داری چیه؟|Ask it questions. Old things love questions.|ازش سؤال بپرس. وسایلِ قدیمی عاشقِ سؤالن.
+
+# A2|نامه لای کتاب
+? I found a letter inside this old book. It says, meet me at the bridge. What should we do?|لای این کتابِ قدیمی یه نامه پیدا کردم. نوشته: کنارِ پل ببینمت. چی‌کار کنیم؟
+- Let's go to the bridge!|بریم کنارِ پل!|The letter is from the year my father was born.|نامه مالِ سالیه که بابام به دنیا اومده.
+- Put it back in the book.|بذارش سرِ جاش لای کتاب.|You are right. It isn't our story.|راست می‌گی. داستانِ ما نیست.
+- Maybe they met, and they were happy for fifty years.|شاید همدیگه رو دیدن و پنجاه سال خوشبخت بودن.|I like your ending. Let's keep it.|پایانت رو دوست دارم. همین رو نگه می‌داریم.
+? Do you write letters?|تو نامه می‌نویسی؟
+- No, only messages.|نه، فقط پیام.|You can't find a message in an old book.|لای کتابِ قدیمی که نمی‌شه پیام پیدا کرد.
+- Yes, to my grandmother.|آره، برای مامان‌بزرگم.|She keeps them in a box. Believe me.|نگهشون می‌داره تو یه جعبه. باور کن.
+- I write them, but I never send them.|می‌نویسم، ولی هیچ‌وقت نمی‌فرستم.|Then you have the best post box in the world. Your heart.|پس بهترین صندوقِ پستِ دنیا رو داری. دلت.
+! Who would you like to write a letter to?|دوست داری برای کی نامه بنویسی؟|I have paper. I have stamps. No excuses.|کاغذ دارم. تمبر هم دارم. بهونه نداریم.
+
+# A2|اسمش یادم نیست
+? A woman asked for a book. She doesn't know the name. She only said it's green and sad! Can you help?|یه خانمی یه کتاب می‌خواد. اسمش رو نمی‌دونه. فقط گفت سبزه و غمگین! کمک می‌کنی؟
+- Is this it? It's green.|اینه؟ سبزه.|That is a book about frogs. They look happy.|اون درباره‌ی قورباغه‌هاست. خوشحال به نظر می‌آن.
+- Ask her what happens in it.|بپرس چی توش می‌شه.|She said a man waits for a train, and it rains.|گفت یه مرد منتظرِ قطاره و بارون می‌آد.
+- Give her a mirror and a green coat.|یه آینه و یه کتِ سبز بهش بده.|That was cold. Funny, but cold.|سرد بود. بامزه، ولی سرد.
+? What was the last film or song you forgot the name of?|آخرین فیلم یا آهنگی که اسمش یادت رفت چی بود؟
+- I can't remember!|یادم نمی‌آد!|Of course you can't. Silly question.|معلومه یادت نمی‌آد. سؤالِ مسخره‌ای بود.
+- A song from an old advert.|یه آهنگ از یه تبلیغِ قدیمی.|Those never leave your head. They pay no rent.|اونا هیچ‌وقت از سرت بیرون نمی‌رن. اجاره هم نمی‌دن.
+- I hummed it to my phone, and it called my aunt.|برای گوشیم زمزمه‌ش کردم، زنگ زد به خاله‌م.|Did she know the song?|خاله‌ت آهنگ رو می‌شناخت؟
+! Describe a film without its name. I'll guess.|یه فیلم رو بدونِ اسمش تعریف کن تا حدس بزنم.|Is it the one with the boat? It's always the boat.|همونه که کشتی داره؟ همیشه همونه.
+
+# A2|موشِ کتاب‌خون
+? A mouse is eating my books! He started with the history books. How can I stop him?|یه موش داره کتاب‌هام رو می‌خوره! از کتاب‌های تاریخ شروع کرد. چه‌جوری جلوش رو بگیرم؟
+- Tell your cat!|به گربه‌ت بگو!|They're friends. They share the sofa.|با هم رفیقن. رو یه مبل می‌خوابن.
+- Give him some cheese.|بهش پنیر بده.|I did. Now he eats cheese and history.|دادم. حالا هم پنیر می‌خوره هم تاریخ.
+- Give him a cookbook, so he can make his own food.|یه کتابِ آشپزی بهش بده که خودش غذا درست کنه.|He left me a note. More salt, it said.|یه یادداشت برام گذاشته بود. نوشته بود نمکش بیشتر باشه.
+? Do you learn fast from books?|تو از رو کتاب زود یاد می‌گیری؟
+- Yes, I do.|آره.|The mouse too. He knows about three wars now.|موشه هم همین‌طور. الان سه تا جنگ رو بلده.
+- No, I learn better from videos.|نه، از ویدیو بهتر یاد می‌گیرم.|At least mice can't eat videos.|لااقل موش‌ها نمی‌تونن ویدیو بخورن.
+- I learn from mistakes, and I make many.|از اشتباهاتم یاد می‌گیرم، زیاد هم اشتباه می‌کنم.|Then you must know everything by now.|پس تا الان باید همه‌چی رو بلد باشی.
+! What did you learn this week?|این هفته چی یاد گرفتی؟|The mouse says that's very tasty.|موشه می‌گه خیلی خوشمزه‌ست.
+
+# A2|باشگاهِ کتاب‌خونی
+? We have a book club on Wednesdays. Seven people come, and nobody reads the book. Will you join us?|چهارشنبه‌ها باشگاهِ کتاب داریم. هفت نفر می‌آن و هیچ‌کس کتاب رو نمی‌خونه. می‌آی؟
+- Yes, I'd love to.|آره، خیلی دوست دارم.|You'll be the first person who reads it. No pressure.|تو اولین کسی می‌شی که کتاب رو خونده. هول نکنی.
+- What do you do there, then?|پس اون‌جا چی‌کار می‌کنین؟|We eat cake and say the ending was surprising.|کیک می‌خوریم و می‌گیم پایانش غافلگیرکننده بود.
+- Only if I can also not read it.|فقط اگه من هم بتونم نخونمش.|You will be our president.|رئیسمون می‌شی.
+? What book should we not read next?|کتابِ بعدی که قراره نخونیم چی باشه؟
+- A love story.|یه داستانِ عاشقونه.|Good. We'll talk about our own.|خوبه. از مالِ خودمون حرف می‌زنیم.
+- Something short.|یه چیزِ کوتاه.|Short is good. Then we feel less guilty.|کوتاه خوبه. کمتر عذاب وجدان می‌گیریم.
+- The biggest one, so nobody asks questions.|بزرگ‌ترینش، که کسی سؤال نپرسه.|You think like a criminal. Welcome!|مثلِ خلافکارها فکر می‌کنی. خوش اومدی!
+! What do you like to talk about with friends?|با دوستات دوست داری از چی حرف بزنی؟|Bring that to the club. And some cake.|همون رو بیار باشگاه. یه کم کیک هم بیار.
+
+# A2|کتابِ آشپزی و فاجعه
+? I tried to cook from a book. It said, wait until golden. I waited, and it became black. What did I do wrong?|از رو کتاب آشپزی کردم. نوشته بود صبر کنید تا طلایی شود. صبر کردم، سیاه شد. کجا رو اشتباه کردم؟
+- The fire was too high.|شعله زیاد بود.|There was a small fire and then a very big fire.|اول یه شعله‌ی کوچیک بود، بعد یه آتیشِ خیلی بزرگ.
+- You were reading while it cooked.|وقتی داشت می‌پخت تو کتاب می‌خوندی.|How did you know? It was a very good page.|از کجا فهمیدی؟ صفحه‌ی خیلی خوبی بود.
+- Next time, buy bread from Abbas and read in peace.|دفعه‌ی بعد از عباس نون بخر و با خیالِ راحت کتابت رو بخون.|The best recipe I have ever heard.|بهترین دستورِ آشپزی‌ای که شنیدم.
+? Do you cook with a book, a video, or your heart?|تو با کتاب آشپزی می‌کنی، با ویدیو، یا با دلت؟
+- With a video.|با ویدیو.|You stop, play, stop, play. And flour on the phone.|نگه می‌داری، پخش می‌کنی، نگه می‌داری. گوشی هم آردی.
+- With my heart.|با دلم.|Then your heart needs salt sometimes, I'm sure.|پس مطمئنم دلت گاهی نمک لازم داره.
+- I call my mother every two minutes.|هر دو دقیقه زنگ می‌زنم به مامانم.|The oldest and best cookbook in the world.|قدیمی‌ترین و بهترین کتابِ آشپزیِ دنیا.
+! How do you make your favourite food? Step by step.|غذای محبوبت رو چه‌جوری درست می‌کنی؟ قدم به قدم.|You make it sound easy. I'll buy a fire extinguisher first.|می‌گی انگار آسونه. من اول یه کپسولِ آتش‌نشانی می‌خرم.
+
+# A2|هدیه برای یکی که کتاب نمی‌خونه
+? A girl wants a book for her brother, but he hates reading. What can I give her?|یه دختری برای برادرش کتاب می‌خواد، ولی اون از خوندن متنفره. چی بهش بدم؟
+- A comic book.|کتابِ کمیک.|Yes! Pictures are the door. Words are the room.|آره! عکس‌ها درن. کلمه‌ها اتاقن.
+- What does he like to do?|از چه کاری خوشش می‌آد؟|Football and sleeping. I have a book about a sleeping goalkeeper.|فوتبال و خواب. یه کتاب دارم درباره‌ی دروازه‌بانی که خوابش می‌بره.
+- A box that looks like a book, with chocolate inside.|یه جعبه که شکلِ کتابه و توش شکلاته.|Now I want to be her brother.|الان دلم می‌خواد من برادرش باشم.
+? What present do you like to get?|تو دوست داری چی هدیه بگیری؟
+- Clothes.|لباس.|Dangerous! My aunt gave me a pink tie.|خطرناکه! خاله‌م یه کراواتِ صورتی بهم داد.
+- Something handmade.|یه چیزِ دست‌ساز.|Somebody's time in a box. The best present.|وقتِ یه آدم تو یه جعبه. بهترین هدیه.
+- An empty afternoon.|یه بعدازظهرِ خالی.|I would like two of those, please.|من از اینا دو تا می‌خوام لطفاً.
+! What was the best present you ever gave to somebody?|بهترین هدیه‌ای که به کسی دادی چی بوده؟|Giving is like reading. You keep it too.|هدیه دادن مثلِ خوندنه. برای خودت هم می‌مونه.
+
+# A2|سقفِ چکه‌کن
+? The roof is dripping on the poetry books! Which books should we save first?|سقف داره رو کتاب‌های شعر چکه می‌کنه! اول کدوم کتاب‌ها رو نجات بدیم؟
+- The oldest ones.|قدیمی‌ترها رو.|Yes! They can't swim.|آره! شنا بلد نیستن.
+- The most expensive ones.|گرون‌ترین‌ها رو.|You think like my accountant. Quick!|مثلِ حسابدارم فکر می‌کنی. زود باش!
+- The books about the sea will be fine.|کتاب‌های درباره‌ی دریا طوریشون نمی‌شه.|This is not the time for jokes. Ha. Okay, it was good.|الان وقتِ شوخی نیست. ها. باشه، خوب بود.
+? Your house is full of water. What three things do you take?|خونه‌ت پر از آب شده. کدوم سه تا چیز رو برمی‌داری؟
+- My phone, my photos and my cat.|گوشیم، عکس‌هام و گربه‌م.|In that order? The cat is looking at you.|به همین ترتیب؟ گربه داره نگات می‌کنه.
+- My family first.|اول خونواده‌م.|Good heart. They can carry the other things.|دلت خوبه. بقیه‌ی وسایل رو اونا می‌آرن.
+- A boat, a sandwich, and a good book.|یه قایق، یه ساندویچ و یه کتابِ خوب.|That isn't an accident. That's a holiday!|این حادثه نیست. تعطیلاته!
+! What thing would you be very sad to lose?|گم شدنِ چی خیلی ناراحتت می‌کنه؟|Keep it on a high shelf, my friend.|بذارش رو یه طبقه‌ی بالا رفیق.
+
+# A2|مسابقه‌ی تایپ
+? I bought an old typewriter. It makes a wonderful noise! Do you want to write something?|یه ماشین‌تحریرِ قدیمی خریدم. صداش محشره! می‌خوای یه چیزی بنویسی؟
+- Yes! How do I delete a word?|آره! کلمه رو چه‌جوری پاک کنم؟|You can't. You have to think first. Terrible, isn't it?|نمی‌شه. باید اول فکر کنی. وحشتناکه، نه؟
+- I'll write my name.|اسمم رو می‌نویسم.|Clack, clack, clack! You sound like a famous writer.|تق، تق، تق! صدات مثلِ نویسنده‌های معروفه.
+- Dear bank, I don't have it.|بانکِ عزیز، ندارم.|The shortest and most honest letter in history.|کوتاه‌ترین و صادقانه‌ترین نامه‌ی تاریخ.
+? What sound do you love?|عاشقِ چه صدایی هستی؟
+- Rain on a window.|بارون رو شیشه.|And a page turning at the same time. Ah.|و همزمان صدای ورق خوردن. آخ.
+- My baby sister laughing.|خنده‌ی خواهرکوچولوم.|No typewriter can write that.|هیچ ماشین‌تحریری نمی‌تونه اون رو بنویسه.
+- The sound of a message that says we won't have class.|صدای پیامی که می‌گه کلاس تشکیل نمی‌شه.|Students have not changed since my time!|دانشجوها از زمانِ ما عوض نشدن!
+! Tell me one line for my typewriter. Anything!|یه جمله بگو با ماشین‌تحریر بنویسم. هر چی!|Clack, clack, ding! It's on paper now. It's real.|تق، تق، دینگ! اومد رو کاغذ. دیگه واقعی شد.
+
+# A2|سفرِ کتابی
+? If you could go inside a book for one day, where would you go?|اگه می‌شد یه روز بری تو یه کتاب، کجا می‌رفتی؟
+- To a magic school.|به یه مدرسه‌ی جادویی.|Take warm socks. Castles are cold.|جورابِ گرم ببر. قلعه‌ها سردن.
+- To an island with a treasure.|به یه جزیره که گنج داره.|Bring me a coin. Or a parrot.|یه سکه برام بیار. یا یه طوطی.
+- To a cookbook, at dinner time.|تو یه کتابِ آشپزی، موقعِ شام.|You're the first intelligent traveller I've met.|تو اولین مسافرِ باهوشی هستی که دیدم.
+? What would you take with you?|چی با خودت می‌بردی؟
+- My best friend.|بهترین رفیقم رو.|Every good story needs two people.|هر داستانِ خوبی دو نفر می‌خواد.
+- My phone.|گوشیم رو.|There is no internet in a book. Isn't that lovely?|تو کتاب اینترنت نیست. قشنگ نیست؟
+- A pencil, so I could change the end.|یه مداد، که بتونم آخرش رو عوض کنم.|Dangerous! But I would do the same.|خطرناکه! ولی من هم همین کار رو می‌کردم.
+! Tell me about a place that you know only from stories.|از یه جایی بگو که فقط از تو داستان‌ها می‌شناسیش.|I can lend you the ticket. It has three hundred pages.|بلیتش رو می‌تونم قرض بدم. سیصد صفحه‌ست.
+
+# A2|معمای قفسه‌ی سه
+? Every morning, one book on shelf three is upside down. Who does it?|هر روز صبح یه کتاب تو طبقه‌ی سوم برعکسه. کارِ کیه؟
+- It's the cat.|کارِ گربه‌ست.|He has no thumbs. But he has a bad smile.|اون که انگشتِ شست نداره. ولی لبخندش مشکوکه.
+- It's a ghost!|روحه!|I left him a biscuit. In the morning, it was gone.|براش بیسکویت گذاشتم. صبح نبود.
+- It's you, when you walk in your sleep.|خودتی، وقتی تو خواب راه می‌ری.|Oh. That explains the slippers in the garden.|اوه. پس دمپایی‌های تو باغ هم به خاطرِ همینه.
+? Do you believe in ghosts?|تو به روح اعتقاد داری؟
+- No, I don't.|نه.|Good. Then you can close the shop tonight.|خوبه. پس امشب تو مغازه رو ببند.
+- Only at night.|فقط شب‌ها.|During the day, we are all very brave.|روزها همه‌مون خیلی شجاعیم.
+- No, but I always say good night to be safe.|نه، ولی محضِ احتیاط همیشه شب بخیر می‌گم.|Manners are important in every world.|ادب تو همه‌ی دنیاها مهمه.
+! Tell me a strange thing that happened to you.|یه اتفاقِ عجیب که برات افتاده تعریف کن.|Shelf three heard you. A book just moved.|طبقه‌ی سوم شنید. یه کتاب تکون خورد.
+
+# A2|نویسنده‌ی خجالتی
+? A real writer is coming here tomorrow. She's very shy. How can I help her feel comfortable?|فردا یه نویسنده‌ی واقعی می‌آد این‌جا. خیلی خجالتیه. چی‌کار کنم راحت باشه؟
+- Make her some tea.|براش چای درست کن.|Tea opens people like a key.|چای مثلِ کلید آدم‌ها رو باز می‌کنه.
+- Don't invite too many people.|آدمِ زیادی دعوت نکن.|I invited eight. My mother invited eighty.|من هشت نفر دعوت کردم. مامانم هشتاد نفر.
+- Give her the cat. Nobody is shy with a cat.|گربه رو بده بغلش. با گربه هیچ‌کس خجالت نمی‌کشه.|Comma will do it for free. He loves attention.|ویرگول مجانی انجامش می‌ده. عاشقِ توجهه.
+? What would you ask her?|تو چی ازش می‌پرسیدی؟
+- Where do your ideas come from?|ایده‌هات از کجا می‌آن؟|Every writer hates that question. Ask it anyway!|همه‌ی نویسنده‌ها از این سؤال متنفرن. باز هم بپرس!
+- Is the main character you?|شخصیتِ اصلی خودتی؟|They always say no, and their ears turn red.|همیشه می‌گن نه، گوششون هم قرمز می‌شه.
+- What did you throw away?|چی رو دور ریختی؟|Oh, that is a wonderful question. I'll sit in the front row.|اوه، چه سؤالِ محشری. ردیفِ اول می‌شینم.
+! If you wrote a book, what would it be about?|اگه کتاب بنویسی، درباره‌ی چیه؟|I'd put it in the window, next to the plant.|می‌ذاشتمش پشتِ ویترین، کنارِ گلدون.
+# A2|جامون عوض!
+? Let's change places! You are the bookseller, and I am the customer. Hello, do you have a book about cats?|بیا جامون رو عوض کنیم! تو کتاب‌فروش، من مشتری. سلام، کتابی درباره‌ی گربه دارین؟
+- Yes, it's over there.|بله، اون‌جاست.|Thank you. You are nicer than the real owner.|ممنون. از صاحبِ اصلی مهربون‌تری.
+- Yes, but you can't open it without washing your hands.|بله، ولی دستت رو نشسته نمی‌تونی بازش کنی.|Do I really sound like that?|من واقعاً این‌جوری حرف می‌زنم؟
+- No, but the cat has written a book about you.|نه، ولی گربه یه کتاب درباره‌ی شما نوشته.|Is it a kind book? Tell me the truth.|مهربون نوشته؟ راستش رو بگو.
+? Hmm, it's expensive. Can I read it here, for free, for six hours?|هوم، گرونه. می‌تونم همین‌جا شیش ساعت مجانی بخونمش؟
+- No, you can't!|نه، نمی‌شه!|Very good. You learn fast.|آفرین. زود یاد می‌گیری.
+- Yes, please sit down.|بله، بفرما بشین.|You'd be a terrible businessman and a great man.|تاجرِ افتضاحی می‌شی و آدمِ بزرگی.
+- Of course, but the chair costs ten coins an hour.|حتماً، ولی صندلی ساعتی ده سکه‌ست.|Why didn't I think of that? Thirty years!|چرا به فکرِ خودم نرسیده بود؟ سی سال!
+! Whose job would you like to do for one day?|دوست داری یه روز جای کی کار کنی؟|Try it for one day. Then you'll love your own.|یه روز امتحانش کن. بعد عاشقِ کارِ خودت می‌شی.
+
+# A2|کتاب‌خونه‌ی سیار
+? I want to put books on a donkey and go to the villages. Good idea or crazy idea?|می‌خوام کتاب‌ها رو بذارم رو خر و برم دهات‌ها. فکرِ خوبیه یا دیوونگی؟
+- A good idea!|فکرِ خوبیه!|Goli's donkey said yes. He wants half of the biscuits.|خرِ گلی خانم قبول کرد. نصفِ بیسکویت‌ها رو می‌خواد.
+- Why don't you use a car?|چرا با ماشین نمی‌ری؟|Reza drives too fast. The words fall out of the books.|رضا خیلی تند می‌ره. کلمه‌ها از کتاب می‌ریزن بیرون.
+- Crazy and good are often the same thing.|دیوونگی و فکرِ خوب خیلی وقت‌ها یکی‌ان.|I want that on my gravestone. Not soon, please.|این رو بنویسین رو سنگِ قبرم. البته نه به این زودی.
+? What books should I take for the children?|برای بچه‌ها چه کتاب‌هایی ببرم؟
+- Books about animals.|کتابِ حیوونا.|The donkey will read them on the way.|خره تو راه می‌خوندشون.
+- Books with stickers.|کتابِ برچسب‌دار.|Then the donkey will come home with stars on his ears.|پس خره با ستاره رو گوشاش برمی‌گرده.
+- Books in which children are smarter than adults.|کتاب‌هایی که توش بچه‌ها از بزرگ‌ترها باهوش‌ترن.|So, books about real life.|یعنی کتاب‌های واقع‌گرایانه.
+! What would you like to teach or show to children?|دوست داری چی رو به بچه‌ها یاد بدی یا نشون بدی؟|There is space on the donkey for one more.|رو خره برای یه نفرِ دیگه هم جا هست.
+
+# B1|کتاب یا فیلم؟
+? They made a film of my favourite book, and they gave the hero blond hair! Should I watch it?|از رو کتابِ محبوبم فیلم ساختن و موهای قهرمانش رو بور کردن! ببینمش؟
+- Yes, it might still be good.|آره، شاید باز هم خوب باشه.|I'll watch it with my eyes half closed.|با چشمِ نیمه‌بسته می‌بینمش.
+- No, keep the pictures in your head.|نه، تصویرهای تو ذهنت رو نگه دار.|Thank you. In my head, he also has my nose.|ممنون. تو ذهنِ من دماغش هم شبیهِ منه.
+- Watch it with someone who hasn't read the book, and don't say a word.|با یکی ببین که کتاب رو نخونده، و یه کلمه هم نگو.|Not a word? That would be harder than climbing a mountain.|یه کلمه هم نه؟ این از کوه‌نوردی هم سخت‌تره.
+? Has a film ever been better than the book, in your opinion?|به نظرت تا حالا فیلمی بهتر از کتابش بوده؟
+- No, never.|نه، هیچ‌وقت.|Give me your hand. We are brothers now.|دستت رو بده. از الان برادریم.
+- Yes, once or twice.|آره، یکی دو بار.|Lower your voice! They can hear you.|یواش! می‌شنون.
+- Sometimes, when the music says what the book couldn't.|بعضی وقت‌ها، وقتی موسیقی چیزی رو می‌گه که کتاب نتونسته.|Hmm. I'll allow it. Music is an unfair advantage.|هوم. قبوله. موسیقی یه امتیازِ ناعادلانه‌ست.
+! Which story would make a great film? Who should play in it?|کدوم داستان فیلمِ عالی‌ای می‌شه؟ کی باید توش بازی کنه؟|I'd buy the ticket, and complain all the way home.|بلیتش رو می‌خریدم و تا خونه غر می‌زدم.
+
+# B1|چه‌جوری کتاب‌خون بشیم؟
+? Young people tell me they want to read more, but they fall asleep after one page. What's your advice?|جوون‌ها می‌گن می‌خوان بیشتر کتاب بخونن، ولی بعدِ یه صفحه خوابشون می‌بره. پیشنهادت چیه؟
+- Read in the morning.|صبح بخونن.|In the morning they look at their phones and fall asleep too.|صبح گوشی نگاه می‌کنن و باز خوابشون می‌بره.
+- Start with something fun, not something famous.|با یه چیزِ سرگرم‌کننده شروع کنن، نه یه چیزِ معروف.|Exactly! Famous books are for people with coffee.|دقیقاً! کتاب‌های معروف مالِ آدم‌های قهوه‌خورده‌ست.
+- Read ten minutes a day, and stop in the middle of an exciting part.|روزی ده دقیقه بخونن و وسطِ یه جای هیجان‌انگیز ول کنن.|Stop in the middle? That's cruel. And it would work.|وسطش ول کنن؟ بی‌رحمانه‌ست. جواب هم می‌ده.
+? What stops you from reading?|تو رو چی از کتاب خوندن می‌ندازه؟
+- I don't have enough time.|وقتِ کافی ندارم.|You've scrolled the length of a marathon this week.|این هفته اندازه‌ی یه ماراتن صفحه‌ی گوشی رو بالا پایین کردی.
+- The words in English are too hard.|کلمه‌های انگلیسیش خیلی سختن.|Skip them! A story still walks with one shoe.|از روشون بپر! داستان با یه لنگه کفش هم راه می‌ره.
+- I keep comparing myself with people who read fifty books a year.|هی خودم رو با کسایی مقایسه می‌کنم که سالی پنجاه تا کتاب می‌خونن.|Fifty! Some people also eat fifty hot dogs. It isn't a race.|پنجاه تا! بعضی‌ها پنجاه تا هات‌داگ هم می‌خورن. مسابقه که نیست.
+! What was the last thing you read that you really enjoyed?|آخرین چیزی که خوندی و واقعاً لذت بردی چی بود؟|There you are. You're a reader. Case closed.|دیدی؟ تو کتاب‌خونی. پرونده بسته شد.
+
+# B1|دفترِ خاطراتِ جامونده
+? Somebody left a diary on this chair. I haven't opened it. I want to, very much. Stop me!|یکی دفترِ خاطراتش رو رو این صندلی جا گذاشته. بازش نکردم. ولی خیلی دلم می‌خواد. جلوم رو بگیر!
+- Don't open it!|بازش نکن!|You're right. My hands are in my pockets now.|راست می‌گی. دستام تو جیبمه.
+- Look only at the first page, for a name.|فقط صفحه‌ی اول رو ببین، شاید اسم داشته باشه.|It says, if you are reading this, shame on you, Mister Varagh.|نوشته: اگه داری این رو می‌خونی، خجالت بکش آقای ورّاق.
+- Give it to me. I'm also weak, but we can watch each other.|بدش به من. من هم ضعیفم، ولی می‌تونیم حواسمون به هم باشه.|Two weak people make one strong person. In theory.|دو تا آدمِ ضعیف می‌شن یه آدمِ قوی. رو کاغذ البته.
+? Have you ever kept a diary?|تا حالا خاطره نوشتی؟
+- Yes, but only for a week.|آره، ولی فقط یه هفته.|Every diary has one full week and two hundred empty pages.|هر دفترِ خاطراتی یه هفته‌ی پر داره و دویست صفحه‌ی خالی.
+- Yes, I write in it every night.|آره، هر شب می‌نویسم.|One day you'll meet yourself in there. Be polite.|یه روز خودت رو اون تو می‌بینی. مؤدب باش.
+- I take photos instead, although they don't show how I felt.|به جاش عکس می‌گیرم، هرچند نشون نمی‌دن چه حسی داشتم.|Write one line under each photo. That's enough.|زیرِ هر عکس یه خط بنویس. همون کافیه.
+! If you wrote about today, what would the first line be?|اگه بخوای درباره‌ی امروز بنویسی، جمله‌ی اولش چیه؟|I would turn the page. That's the best review I give.|من ورق می‌زدم. این بهترین تعریفیه که از کسی می‌کنم.
+
+# B1|دزدِ کتاب
+? I caught a student stealing a book of poems. He said he was in love and had no money. What would you do?|یه دانشجو رو موقعِ دزدیدنِ کتابِ شعر گرفتم. گفت عاشقه و پول نداره. تو بودی چی‌کار می‌کردی؟
+- I'd call his parents.|به پدر و مادرش زنگ می‌زدم.|His father stole a book from my father. For the same reason.|باباش هم از بابای من کتاب دزدیده بود. به همین دلیل.
+- I'd let him work here to pay for it.|می‌ذاشتم این‌جا کار کنه تا پولش دربیاد.|He's in the back now, dusting. And sighing. Mostly sighing.|الان اون پشته، داره گردگیری می‌کنه. و آه می‌کشه. بیشتر آه می‌کشه.
+- I'd give him the book and a note that says good luck.|کتاب رو بهش می‌دادم با یه یادداشت که نوشته موفق باشی.|I did exactly that. She said yes, by the way.|دقیقاً همین کار رو کردم. راستی، دختره گفت بله.
+? What's the most romantic thing you've seen somebody do?|عاشقونه‌ترین کاری که دیدی کسی بکنه چی بوده؟
+- My father still brings my mother flowers.|بابام هنوز برای مامانم گل می‌خره.|After how many years? Never mind, don't tell me. I'll cry.|بعد از چند سال؟ ولش کن، نگو. گریه‌م می‌گیره.
+- Someone learned to cook for his wife.|یکی برای زنش آشپزی یاد گرفت.|Burned fingers are the best love letters.|انگشت‌های سوخته بهترین نامه‌ی عاشقونه‌ان.
+- An old man was explaining a film to his wife, who couldn't see any more.|یه پیرمرد داشت یه فیلم رو برای زنش که دیگه نمی‌دید تعریف می‌کرد.|Excuse me. I need to stand in the history section for a while.|ببخشید. باید یه کم برم تو بخشِ تاریخ وایسم.
+! Do you think love stories are still possible today?|به نظرت امروز هم داستانِ عاشقونه ممکنه؟|I sell four of them a day. Someone still hopes.|روزی چهار تا می‌فروشم. یکی هنوز امید داره.
+
+# B1|کتابِ الکترونیکی
+? My nephew has a thousand books in a thing as thin as a biscuit. Am I a dinosaur?|برادرزاده‌م هزار تا کتاب داره تو یه چیزی به نازکیِ بیسکویت. من دایناسورم؟
+- Yes, but a nice one.|آره، ولی یه دایناسورِ مهربون.|Thank you. I'm a dinosaur with a nice shop.|ممنون. دایناسوری‌ام که مغازه‌ی قشنگی داره.
+- It's great for travelling.|برای سفر عالیه.|True. I once took twelve books to the beach and no trousers.|راست می‌گی. یه بار دوازده تا کتاب بردم دریا، ولی شلوار نبردم.
+- Real books are better, because you can see how far you've come.|کتابِ واقعی بهتره، چون می‌بینی چقدر جلو رفتی.|Yes! The left side grows, and the right side disappears.|آره! سمتِ راست زیاد می‌شه و سمتِ چپ تموم می‌شه.
+? What do you like about real books?|از کتابِ واقعی چی‌ش رو دوست داری؟
+- The smell.|بوش رو.|I'd make a perfume of it. Old Paper, for men.|ازش عطر می‌سازم. «کاغذِ کهنه»، مردونه.
+- I can write notes in them.|می‌تونم توش یادداشت بنویسم.|In pencil. Please say in pencil.|با مداد. لطفاً بگو با مداد.
+- I can lend them and then lose both the book and the friend.|می‌تونم قرضشون بدم، بعد هم کتاب رو از دست بدم هم رفیق رو.|Ah, you've done this before, I see.|آها، پس تجربه‌ش رو داری.
+! What new technology do you love, and what do you hate?|عاشقِ کدوم فناوریِ جدیدی و از کدوم متنفری؟|I'm still learning the coffee machine. It blinks at me.|من هنوز دارم با دستگاهِ قهوه کلنجار می‌رم. هی بهم چشمک می‌زنه.
+
+# B1|شعرِ افتضاحِ یه مشتری
+? A customer wrote a poem, and he wants my honest opinion. It's terrible. It rhymes heart with cart, four times. What do I tell him?|یه مشتری شعر گفته و نظرِ صادقانه‌م رو می‌خواد. افتضاحه. چهار بار قلب رو با گاری قافیه کرده. چی بهش بگم؟
+- Tell him it's nice.|بگو قشنگه.|I said it was unforgettable. That was true.|گفتم فراموش‌نشدنیه. راست هم گفتم.
+- Say one good thing, and then one thing to improve.|یه نکته‌ی خوب بگو، بعد یه چیزی که بهتر بشه.|The good thing is, the paper was very clean.|نکته‌ی خوبش اینه که کاغذش خیلی تمیز بود.
+- Ask him who it's for, because that's what really matters.|بپرس برای کی گفته، چون مهم همونه.|It was for his cart. He sells potatoes. Now I love the poem.|برای گاریش بود. سیب‌زمینی می‌فروشه. الان عاشقِ شعرشم.
+? How do you like people to give you feedback?|دوست داری نظرشون رو چه‌جوری بهت بگن؟
+- Directly.|رک و راست.|Okay. Your shoelace is open.|باشه. بندِ کفشت بازه.
+- Gently, please, and in private.|آروم و خصوصی، لطفاً.|A wise wish. Nobody blossoms in front of a crowd.|خواسته‌ی عاقلانه‌ایه. هیچ‌کس جلوی جمع شکوفه نمی‌ده.
+- With an example, so I know what to do differently.|با مثال، که بدونم چی رو باید عوض کنم.|You'd be a joy to teach. Do you write poems about carts?|درس دادن به تو کیف داره. تو هم برای گاری شعر می‌گی؟
+! What did somebody say about your work that you still remember?|کسی درباره‌ی کارت چی گفته که هنوز یادته؟|Words are small, but they live for a long time.|کلمه‌ها کوچیکن، ولی عمرشون درازه.
+
+# B1|آدم‌بدِ داستان
+? I have a confession. In every story, I prefer the villain. Does that make me a bad person?|یه اعتراف دارم. تو همه‌ی داستان‌ها از آدم‌بده بیشتر خوشم می‌آد. یعنی آدمِ بدی‌ام؟
+- Yes!|آره!|That was quick. You didn't even think.|چه زود! حتی فکر هم نکردی.
+- No, villains are just more interesting.|نه، آدم‌بدها فقط جالب‌ترن.|And they have better coats. Have you noticed?|کت‌هاشون هم قشنگ‌تره. دقت کردی؟
+- Maybe you like them because they say what they really think.|شاید چون حرفِ دلشون رو می‌زنن دوستشون داری.|That's it! I'm polite all day. I need a villain.|خودشه! من از صبح تا شب مؤدبم. به یه آدم‌بد احتیاج دارم.
+? If this city had a villain, who would it be?|اگه این شهر یه آدم‌بد داشت، کی بود؟
+- Mister Masoud.|آقا مسعود.|Too easy. He feeds the sparrows when he thinks nobody is looking.|زیادی آسون بود. وقتی فکر می‌کنه کسی نمی‌بینه به گنجشک‌ها غذا می‌ده.
+- That rooster at the hotel.|اون خروسِ مسافرخونه.|At five in the morning, he is pure evil.|ساعت پنجِ صبح، شرِّ مطلقه.
+- The one nobody would suspect, such as a quiet bookseller.|همونی که هیچ‌کس بهش شک نمی‌کنه، مثلاً یه کتاب‌فروشِ ساکت.|Ha ha. Ha. Who told you?|هاها. ها. کی بهت گفته؟
+! Who is your favourite bad character, and why?|شخصیتِ منفیِ محبوبت کیه و چرا؟|I'd have tea with that person. With the door open.|باهاش چای می‌خوردم. البته با درِ باز.
+
+# B1|بلند خوندن
+? My neighbour can't see well any more, so I read to her every Sunday. She always asks for crime stories! Is that strange?|چشم‌های همسایه‌م دیگه خوب نمی‌بینه، برای همین یکشنبه‌ها براش کتاب می‌خونم. همیشه داستانِ جنایی می‌خواد! عجیب نیست؟
+- No, it sounds fun.|نه، باحاله.|She guesses the killer by page ten. Every time.|هر بار تا صفحه‌ی ده قاتل رو حدس می‌زنه.
+- Maybe she misses some excitement.|شاید دلش هیجان می‌خواد.|She asked me to do different voices. I'm an excellent widow.|ازم خواست صداهام رو عوض کنم. نقشِ بیوه‌زن رو عالی درمی‌آرم.
+- How lucky you both are to have those Sundays.|چه خوش‌شانسین که این یکشنبه‌ها رو دارین.|We are. Please don't tell anyone that I'm soft.|هستیم. لطفاً به کسی نگو دلم نرمه.
+? Did anyone read to you when you were small?|کوچیک بودی کسی برات کتاب می‌خوند؟
+- My mother did.|مامانم.|And she skipped pages when she was tired. They all do.|و وقتی خسته بود چند صفحه رو می‌پروند. همه‌شون همین کار رو می‌کنن.
+- No, but my grandfather told me stories.|نه، ولی بابابزرگم برام قصه می‌گفت.|A book with a beard. The finest edition.|کتابی که ریش داره. نفیس‌ترین چاپ.
+- My sister did, and she changed the end if I was naughty.|خواهرم می‌خوند و اگه شیطونی می‌کردم آخرش رو عوض می‌کرد.|What power! Did the wolf win a lot?|چه قدرتی! گرگه زیاد می‌برد؟
+! Whose voice do you love listening to?|عاشقِ شنیدنِ صدای کی هستی؟|Record it one day. Voices are books, too.|یه روز ضبطش کن. صداها هم کتابن.
+
+# B1|رمانِ ناتموم
+? I've been writing a novel for twenty-two years. I'm on page nine. Should I give up?|بیست و دو ساله دارم یه رمان می‌نویسم. صفحه‌ی نُهم. بی‌خیالش بشم؟
+- No, keep going!|نه، ادامه بده!|At this speed, I'll finish when I'm four hundred.|با این سرعت چهارصد سالگی تمومش می‌کنم.
+- What's it about?|درباره‌ی چیه؟|A man who can't finish his novel. I do a lot of research.|یه مرد که نمی‌تونه رمانش رو تموم کنه. خیلی هم تحقیق می‌کنم.
+- Write one bad page a day, and fix it later.|روزی یه صفحه‌ی بد بنویس، بعداً درستش کن.|Bad on purpose? What freedom! I'll start tonight.|از قصد بد؟ چه آزادی‌ای! از امشب شروع می‌کنم.
+? What have you started and never finished?|چی رو شروع کردی و هیچ‌وقت تموم نکردی؟
+- Learning the guitar.|یاد گرفتنِ گیتار.|Every house has a guitar that nobody plays.|تو هر خونه‌ای یه گیتار هست که کسی نمی‌زنه.
+- A puzzle with two thousand pieces.|یه پازلِ دو هزار تیکه.|Let me guess. The sky. All blue. You cried.|بذار حدس بزنم. آسمونش. همه‌ش آبی. گریه‌ت گرفت.
+- A conversation that I should have had last year.|یه حرفی که باید پارسال می‌زدم.|Ah. That one is only a phone call long.|آخ. اون یکی فقط اندازه‌ی یه تلفن طول می‌کشه.
+! What would you like to finish this year?|دوست داری امسال چی رو تموم کنی؟|Let's make a deal. You finish yours, and I'll reach page ten.|بیا قرار بذاریم. تو مالِ خودت رو تموم کن، من هم می‌رسم به صفحه‌ی ده.
+
+# B1|دوستِ نامه‌ای
+? When I was a boy, I had a pen friend in Japan. We wrote for years and never met. Would you like a friend like that?|بچه که بودم یه دوستِ نامه‌ای تو ژاپن داشتم. سال‌ها نامه نوشتیم و هیچ‌وقت همدیگه رو ندیدیم. دوست داری همچین دوستی داشته باشی؟
+- Yes, it sounds exciting.|آره، هیجان‌انگیزه.|A letter took three weeks. You learned to miss people slowly.|یه نامه سه هفته تو راه بود. یاد می‌گرفتی یواش‌یواش دلت تنگ بشه.
+- We have that now, on the internet.|الان هم داریم، تو اینترنت.|True. But does your phone smell of cherry blossom?|درسته. ولی گوشیت بوی شکوفه‌ی گیلاس می‌ده؟
+- It's easier to be honest with somebody who is far away.|با کسی که دوره راحت‌تر می‌شه روراست بود.|He knew things about me that my own brother didn't.|اون چیزهایی ازم می‌دونست که برادرِ خودم نمی‌دونست.
+? What would you tell a new friend about your country first?|به یه دوستِ جدید اول چی از کشورت می‌گی؟
+- The food.|غذاش.|I sent him a recipe. He sent back a photo of the fire.|یه دستورِ غذا براش فرستادم. اون عکسِ آتیش‌سوزی رو فرستاد.
+- The people are very warm.|مردمش خیلی خونگرمن.|And they'll ask how much you earn in the first ten minutes.|و تو ده دقیقه‌ی اول می‌پرسن درآمدت چقدره.
+- I'd say forget the news, and come and see for yourself.|می‌گم اخبار رو ول کن و خودت بیا ببین.|That's what he did in the end. We cried like babies.|آخرش همین کار رو کرد. مثلِ بچه‌ها گریه کردیم.
+! Do you have a friend who lives far away? Tell me about them.|دوستی داری که دور زندگی کنه؟ ازش بگو.|Far friends are like stars. You don't need to touch them.|دوست‌های دور مثلِ ستاره‌ان. لازم نیست دستت بهشون برسه.
+
+# B1|کلمه‌ی محبوب
+? My favourite English word is umbrella. It opens in your mouth! What's yours?|کلمه‌ی انگلیسیِ محبوبم چتره. تو دهن باز می‌شه! مالِ تو چیه؟
+- I like butterfly.|پروانه رو دوست دارم.|Butter that flies! Who thought of that?|کره‌ای که پرواز می‌کنه! کی این به فکرش رسیده؟
+- I like cancelled.|من «کنسل شد» رو دوست دارم.|Ha! The sweetest word before a dentist's appointment.|ها! شیرین‌ترین کلمه قبل از نوبتِ دندون‌پزشکی.
+- I love the word eventually, since it sounds so patient.|عاشقِ کلمه‌ی «سرانجام»م، چون خیلی صبور به نظر می‌آد.|Eventually. It walks with a stick and still arrives.|سرانجام. با عصا راه می‌ره و باز هم می‌رسه.
+? Is there a word that you always say wrong?|کلمه‌ای هست که همیشه اشتباه بگیش؟
+- Yes, comfortable.|آره، راحت.|Say comf-table. Like a table that you hug.|بگو «کامفتِیبِل». مثلِ میزی که بغلش می‌کنی.
+- Thursday and Tuesday.|پنجشنبه و سه‌شنبه.|I once came to a wedding two days early.|من یه بار دو روز زودتر رفتم عروسی.
+- Probably, but nobody is brave enough to tell me.|احتمالاً آره، ولی کسی جرئت نداره بهم بگه.|I admire your friends. They're very polite cowards.|دوستات رو تحسین می‌کنم. ترسوهای خیلی مؤدبی‌ان.
+! Which word in your own language is the most beautiful?|قشنگ‌ترین کلمه‌ی زبونِ خودت چیه؟|I'll write it on the door. People should walk under it.|می‌نویسمش بالای در. مردم باید از زیرش رد بشن.
+
+# B1|سرمای کتاب‌فروشی
+? The heating is broken, and it's freezing in here. Masoud says we should burn some books. Which one should we burn first?|گرمایش خرابه و این‌جا یخ‌بندونه. مسعود می‌گه چند تا کتاب بسوزونیم. اول کدوم رو بسوزونیم؟
+- None of them!|هیچ‌کدوم!|You passed the test. Here, take my scarf.|امتحان رو قبول شدی. بیا، شالم رو بگیر.
+- The telephone book.|دفترِ تلفن رو.|Seven hundred pages of numbers. It would burn until spring.|هفتصد صفحه شماره. تا بهار می‌سوزه.
+- Let's burn Masoud's gas bills. There must be hundreds.|قبض‌های گازِ مسعود رو بسوزونیم. حتماً صدتایی می‌شه.|He keeps them in a safe. With a photo of his heater.|تو گاوصندوق نگهشون می‌داره. با یه عکس از بخاریش.
+? What do you do to stay warm at home?|تو خونه برای گرم موندن چی‌کار می‌کنی؟
+- I wear two pairs of socks.|دو جفت جوراب می‌پوشم.|Masoud would adopt you.|مسعود به فرزندی قبولت می‌کنه.
+- I drink something hot.|یه چیزِ داغ می‌خورم.|Hold the cup with both hands. That's half of the heat.|استکان رو دو دستی بگیر. نصفِ گرماش همونه.
+- I sit next to the person who complains the least.|کنارِ کسی می‌شینم که کمتر از همه غر می‌زنه.|Come and sit here, then. Oh. You were being funny.|پس بیا بشین این‌جا. اوه. داشتی شوخی می‌کردی.
+! What do you like and dislike about winter?|از زمستون چی رو دوست داری و چی رو نه؟|Winter was invented for readers. The rest is just weather.|زمستون رو برای کتاب‌خون‌ها اختراع کردن. بقیه‌ش فقط هواست.
+
+# B1|رازِ مشتریِ دوشنبه
+? A man comes every Monday and buys the same book. The same one! He has bought it thirty times. Why?|یه آقایی هر دوشنبه می‌آد و همون کتاب رو می‌خره. همون یکی رو! سی بار خریدتش. چرا؟
+- Maybe he gives it to people as a present.|شاید به آدم‌ها هدیه می‌ده.|Thirty friends? I'd be happy with thirty customers.|سی تا رفیق؟ من به سی تا مشتری هم راضی‌ام.
+- Maybe he wrote it.|شاید خودش نوشته‌تش.|Oh! He does look a little like the photo on the back.|اوه! یه کم شبیهِ عکسِ پشتِ جلد هم هست.
+- Perhaps it isn't the book he comes for.|شاید برای خودِ کتاب نمی‌آد.|He always asks if my sister is here. Oh. OH!|همیشه می‌پرسه خواهرم هست یا نه. اوه. اوه!
+? What do you buy again and again?|تو چی رو هی دوباره می‌خری؟
+- Black T-shirts.|تی‌شرتِ مشکی.|And each one is a different black. I understand.|و هر کدوم یه مشکیِ دیگه‌ست. می‌فهمم.
+- Notebooks that I never use.|دفترهایی که هیچ‌وقت استفاده نمی‌کنم.|They're too beautiful to write in. It's a real illness.|زیادی قشنگن که توشون بنویسی. یه بیماریِ واقعیه.
+- Hope, usually in the form of a lottery ticket.|امید، معمولاً به شکلِ بلیتِ بخت‌آزمایی.|Books are cheaper, and somebody always wins.|کتاب ارزون‌تره، آخرش هم همیشه یکی می‌بره.
+! Do you know someone mysterious? Describe them.|آدمِ مرموزی می‌شناسی؟ توصیفش کن.|Everyone is a mystery until the second cup of tea.|همه مرموزن، تا استکانِ دوم.
+
+# B1|موسیقی تو کتاب‌فروشی
+? A customer asked me to play music in here. I've always liked silence. What would suit a bookshop?|یه مشتری خواسته این‌جا آهنگ بذارم. من همیشه سکوت رو دوست داشتم. چی به کتاب‌فروشی می‌آد؟
+- Soft piano music.|پیانوی آروم.|I tried it. Everybody fell asleep, including the crime section.|امتحان کردم. همه خوابشون برد، حتی بخشِ جنایی.
+- Nothing. Silence is good.|هیچی. سکوت خوبه.|Listen. You can hear Comma breathing. That's my radio.|گوش کن. صدای نفسِ ویرگول می‌آد. رادیوی من همینه.
+- Rain sounds, so that nobody wants to leave.|صدای بارون، که کسی دلش نخواد بره بیرون.|You clever fox! They'd stay and buy umbrellas, too.|ای روباهِ زرنگ! می‌مونن، چتر هم می‌خرن.
+? Can you work or study with music on?|می‌تونی با آهنگ کار کنی یا درس بخونی؟
+- Yes, always.|آره، همیشه.|My brain can only hold one voice at a time.|مغزِ من هر بار فقط یه صدا رو جا می‌ده.
+- Only without words.|فقط اگه بی‌کلام باشه.|Same here. Otherwise I write the song into my letters.|من هم. وگرنه متنِ آهنگ رو می‌نویسم تو نامه‌هام.
+- No, I end up singing and forgetting what I was doing.|نه، آخرش می‌زنم زیرِ آواز و یادم می‌ره چی‌کار می‌کردم.|A concert instead of homework. It's a kind of education.|کنسرت به جای تکلیف. این هم یه جور تحصیله.
+! Which place in your city has a special atmosphere?|کدوم جای شهرتون حال‌وهوای خاصی داره؟|I can feel it already. You describe things well.|از الان حسش می‌کنم. خوب توصیف می‌کنی.
+
+# B2|چرا داستانِ غمگین دوست داریم؟
+? People come in happy and ask for the saddest book I have. Why do we enjoy crying over someone who never existed?|مردم خوشحال می‌آن تو و غمگین‌ترین کتابم رو می‌خوان. چرا از گریه کردن برای کسی که وجود نداشته لذت می‌بریم؟
+- Because it feels good to cry.|چون گریه حال می‌ده.|Like rain in summer. Short, warm, and then the air is clean.|مثلِ بارونِ تابستون. کوتاه، گرم، بعد هوا تمیز می‌شه.
+- It's safe, because you can close the book.|چون امنه، می‌تونی کتاب رو ببندی.|If only real life had a cover!|کاش زندگیِ واقعی هم جلد داشت!
+- Perhaps we're practising for losses that we haven't had yet.|شاید داریم برای از دست دادن‌هایی که هنوز نداشتیم تمرین می‌کنیم.|That's the wisest thing said in this shop since Tuesday.|از سه‌شنبه تا حالا این عاقلانه‌ترین حرفیه که تو این مغازه زده شده.
+? Do you prefer happy endings or honest ones?|پایانِ خوش رو ترجیح می‌دی یا پایانِ واقعی رو؟
+- Happy ones, please.|خوش، لطفاً.|Life can be honest on its own time.|زندگی بره وقتِ خودش واقعی باشه.
+- Honest ones, even if they hurt.|واقعی، حتی اگه درد داشته باشه.|Good. Sit over there, next to the Russian novels.|خوبه. برو بشین اون‌ور، کنارِ رمان‌های روسی.
+- Endings that leave a window open, so I can imagine the rest.|پایانی که یه پنجره باز بذاره، که بقیه‌ش رو خودم تصور کنم.|An open window! Just not in January, please.|پنجره‌ی باز! فقط زمستون نه، لطفاً.
+! Tell me about a story that made you feel something strongly.|از داستانی بگو که خیلی روت تأثیر گذاشت.|Stories are strange. Ink on paper, and a grown man cries.|داستان چیزِ عجیبیه. یه کم جوهر رو کاغذ، و یه مردِ گنده گریه می‌کنه.
+
+# B2|توی ترجمه گم شد
+? I read the same poem in three translations, and I met three different poets. Can a poem really be translated?|یه شعر رو با سه تا ترجمه خوندم و با سه تا شاعرِ مختلف آشنا شدم. شعر واقعاً ترجمه می‌شه؟
+- No, I don't think so.|نه، فکر نکنم.|Then my foreign friends would never know our poets. That's sad.|پس دوست‌های خارجیم هیچ‌وقت شاعرهای ما رو نمی‌شناسن. حیفه.
+- The meaning can, but not the music.|معنیش آره، ولی موسیقیش نه.|It's like describing a cake over the phone.|مثلِ تعریف کردنِ کیکه پشتِ تلفن.
+- A good translation isn't a copy, it's a second poem that loves the first.|ترجمه‌ی خوب کپی نیست، یه شعرِ دومه که عاشقِ اولیه.|Say that slowly. I want to write it inside a cover.|این رو یواش بگو. می‌خوام پشتِ جلدِ یه کتاب بنویسمش.
+? Are you the same person in English and in your own language?|تو انگلیسی و تو زبونِ خودت همون آدمی؟
+- Yes, but slower.|آره، فقط کندتر.|Slow is elegant. Look at swans.|کُند باوقاره. قوها رو ببین.
+- No, I'm quieter in English.|نه، تو انگلیسی ساکت‌ترم.|Quiet? You've been talking for ten minutes. Be proud!|ساکت؟ ده دقیقه‌ست داری حرف می‌زنی. افتخار کن!
+- In English I'm braver, because the words weigh less.|تو انگلیسی شجاع‌ترم، چون کلمه‌هاش سبک‌ترن.|Yes. It's easier to say I love you in a borrowed coat.|آره. با کتِ قرضی راحت‌تر می‌شه گفت دوستت دارم.
+! Which expression in your language would you like to give to English?|کدوم اصطلاحِ زبونت رو دوست داری هدیه بدی به انگلیسی؟|They need it. I'll post it to London tomorrow.|لازمش دارن. فردا پستش می‌کنم لندن.
+
+# B2|حوصله‌ی کوتاه
+? Yesterday a student told me that a short story was too long. What has happened to our attention?|دیروز یه دانشجو بهم گفت داستانِ کوتاه زیادی بلنده. چه بلایی سرِ تمرکزمون اومده؟
+- Sorry, what did you say?|ببخشید، چی گفتی؟|Very funny. Very, very funny. You may stay.|خیلی بامزه بود. خیلی خیلی بامزه. اجازه داری بمونی.
+- Our phones have trained us to want something new every second.|گوشی عادتمون داده هر ثانیه یه چیزِ تازه بخوایم.|Like birds. But birds at least fly somewhere.|مثلِ پرنده‌ها. ولی اونا لااقل یه جایی می‌رن.
+- We can still concentrate; we've just stopped being bored long enough to begin.|هنوز می‌تونیم تمرکز کنیم؛ فقط دیگه اون‌قدر حوصله‌مون سر نمی‌ره که شروع کنیم.|So boredom is a door. And we've put a television in front of it.|پس بی‌حوصلگی یه دره. و ما جلوش تلویزیون گذاشتیم.
+? What can you do for hours without noticing the time?|چه کاری رو می‌تونی ساعت‌ها انجام بدی و گذرِ زمان رو نفهمی؟
+- Play games.|بازی کردن.|You see? Your attention isn't broken. It's just picky.|دیدی؟ تمرکزت خراب نیست. فقط سخت‌پسنده.
+- Draw or make things.|نقاشی یا درست کردنِ چیزها.|Hands that think. I envy you.|دست‌هایی که فکر می‌کنن. بهت حسودیم می‌شه.
+- Talk with the right person until somebody turns the lights off.|حرف زدن با آدمِ درست، تا یکی چراغ‌ها رو خاموش کنه.|This shop closes at nine. I've never once closed at nine.|این مغازه ساعت نه می‌بنده. من حتی یه بار هم سرِ نه نبستم.
+! When was the last time you were completely focused on something?|آخرین بار کِی کاملاً غرقِ یه کاری شدی؟|That is happiness, by the way. People keep looking for it elsewhere.|راستی، خوشبختی همونه. مردم هی جای دیگه دنبالش می‌گردن.
+
+# B2|دروغ‌های راستگو
+? A novel is three hundred pages of lies, and yet it feels true. How do you explain that?|رمان سیصد صفحه دروغه، ولی باز حسِ راست بودن می‌ده. این رو چه‌جوری توضیح می‌دی؟
+- Because the feelings are real.|چون احساسش واقعیه.|The tears were wet, too. I checked.|اشک‌هاش هم خیس بود. چک کردم.
+- The facts are invented, but the people aren't, not really.|اتفاق‌ها ساختگی‌ان، ولی آدم‌هاش نه، نه واقعاً.|I met my own uncle in a French novel. Same moustache!|عموی خودم رو تو یه رمانِ فرانسوی دیدم. با همون سیبیل!
+- We tell the truth more easily when we can pretend it's someone else's.|وقتی بتونیم وانمود کنیم مالِ یکی دیگه‌ست، راحت‌تر راستش رو می‌گیم.|So when people say, I have a friend who... Exactly!|پس وقتی می‌گن «یه دوستی دارم که...» دقیقاً!
+? Has a made-up character ever helped you with real life?|تا حالا یه شخصیتِ خیالی تو زندگیِ واقعی کمکت کرده؟
+- Yes, one made me braver.|آره، یکی‌شون شجاع‌ترم کرد.|Paper people are very generous. They never want money.|آدم‌های کاغذی خیلی بخشنده‌ان. هیچ‌وقت پول نمی‌خوان.
+- Not that I know of.|تا جایی که می‌دونم نه.|They work in secret. Wait until you're alone in the rain.|یواشکی کار می‌کنن. صبر کن تو بارون تنها بشی.
+- I sometimes ask myself what one of them would do in my place.|گاهی از خودم می‌پرسم اون اگه جای من بود چی‌کار می‌کرد.|So do I! It's why I once wore a cape to the bank.|من هم! برای همین یه بار با شنل رفتم بانک.
+! Which character from a story would you like as a friend?|دوست داری کدوم شخصیتِ یه داستان رفیقت باشه؟|Bring them on Wednesday. They can also not read the book.|چهارشنبه بیارش. اون هم می‌تونه کتاب رو نخونه.
+
+# B2|کتاب‌های نخونده
+? I own two thousand books that I haven't read. My wife calls it a problem. I call it a future. Who's right?|دو هزار تا کتاب دارم که نخوندم. خانمم می‌گه این مشکله. من می‌گم آینده‌ست. حق با کیه؟
+- Your wife.|خانمت.|She'll be delighted. She has been waiting for a witness.|خیلی خوشحال می‌شه. منتظرِ یه شاهد بود.
+- You, because an unread book is a promise.|تو، چون کتابِ نخونده یه قوله.|Two thousand promises! I may have to live to three hundred.|دو هزار تا قول! باید تا سیصد سالگی زنده بمونم.
+- They remind you how much you don't know, which is rather useful.|یادت می‌ندازن چقدر چیز هست که نمی‌دونی، که خیلی هم به درد می‌خوره.|They look down at me every night. Very humbling.|هر شب از بالا نگام می‌کنن. آدم رو سرِ جاش می‌شونه.
+? What do you collect without meaning to?|تو چی رو ناخواسته جمع می‌کنی؟
+- Shopping bags.|کیسه‌ی خرید.|A bag full of bags. It's in every kitchen on earth.|یه کیسه پر از کیسه. تو همه‌ی آشپزخونه‌های دنیا هست.
+- Photos on my phone.|عکس تو گوشیم.|Eleven photos of the same sunset. Which one do you love?|یازده تا عکس از یه غروب. کدومش رو دوست داری؟
+- Tabs in my browser that I swear I'll read one day.|صفحه‌های بازِ اینترنت که قسم می‌خورم یه روز بخونمشون.|Welcome to my world, my friend. Yours just has no dust.|به دنیای من خوش اومدی رفیق. فقط مالِ تو خاک نمی‌گیره.
+! If you had a free year, what would you study or read about?|اگه یه سال وقتِ آزاد داشتی، درباره‌ی چی می‌خوندی؟|Shelf six, on the left. It has been waiting for you.|طبقه‌ی شیش، سمتِ چپ. منتظرت بوده.
+
+# B2|آدم و گذشته‌اش
+? A famous writer was cruel to everyone around him, but his books are wonderful. Should I still sell them?|یه نویسنده‌ی معروف با همه‌ی اطرافیانش بد بوده، ولی کتاب‌هاش محشرن. باز هم بفروشمشون؟
+- Yes, the books did nothing wrong.|آره، کتاب‌ها که گناهی ندارن.|I keep them on the shelf, but facing the wall for a week.|تو قفسه نگهشون می‌دارم، ولی یه هفته رو به دیوار.
+- I wouldn't buy them.|من نمی‌خریدمشون.|I respect that. A wallet can have a conscience.|احترام می‌ذارم. کیفِ پول هم می‌تونه وجدان داشته باشه.
+- Sell them, and tell people both halves of the story.|بفروش، ولی هر دو نیمه‌ی داستان رو به مردم بگو.|Both halves. Yes. Most of us only want one half.|هر دو نیمه. آره. بیشترمون فقط یه نیمه‌ش رو می‌خوایم.
+? Can you separate what people do from what they make?|می‌تونی کارِ آدم‌ها رو از رفتارشون جدا کنی؟
+- No, it's difficult for me.|نه، برام سخته.|For me too. I hear his voice when I turn the pages.|برای من هم. وقتی ورق می‌زنم صداش رو می‌شنوم.
+- Yes, most of the time.|آره، بیشترِ وقت‌ها.|You must be a calm sleeper.|حتماً شب‌ها راحت می‌خوابی.
+- It depends on whether the people they hurt are still around.|بستگی داره کسایی که آزارشون داده هنوز باشن یا نه.|That's a careful answer. I'll be thinking about it while I dust.|جوابِ سنجیده‌ای بود. موقعِ گردگیری بهش فکر می‌کنم.
+! Whose work do you admire, and what is that person like?|کارِ کی رو تحسین می‌کنی و خودش چه‌جور آدمیه؟|It's a gift when the work and the person are both good.|چه نعمتیه وقتی هم کارش خوب باشه هم خودش.
+
+# B2|جمله‌ی اول
+? They say you should never judge a book by its cover. I do it forty times a day. Do you judge people quickly?|می‌گن کتاب رو از رو جلدش قضاوت نکن. من روزی چهل بار این کار رو می‌کنم. تو آدم‌ها رو زود قضاوت می‌کنی؟
+- Yes, unfortunately.|متأسفانه آره.|What did you think of me? Be careful, I have a paper knife.|درباره‌ی من چی فکر کردی؟ مواظب باش، چاقوی کاغذبُر دارم.
+- I try not to, but it happens.|سعی می‌کنم نکنم، ولی پیش می‌آد.|Trying is already the second chapter.|همین سعی کردن خودش فصلِ دومه.
+- I do, but I've learned to treat it as a draft and not as the final text.|آره، ولی یاد گرفتم اون رو پیش‌نویس بدونم، نه متنِ نهایی.|A draft! People are always drafts. Even at eighty.|پیش‌نویس! آدم‌ها همیشه پیش‌نویسن. حتی تو هشتاد سالگی.
+? What do strangers usually get wrong about you?|غریبه‌ها معمولاً چی رو درباره‌ت اشتباه فکر می‌کنن؟
+- They think I'm angry.|فکر می‌کنن عصبانی‌ام.|It's the eyebrows. I have the same problem.|به خاطرِ ابروهاست. من هم همین مشکل رو دارم.
+- They think I'm shy, but I'm only listening.|فکر می‌کنن خجالتی‌ام، ولی فقط دارم گوش می‌دم.|The listeners know everything. You're the dangerous ones.|گوش‌دهنده‌ها همه‌چی رو می‌دونن. خطرناکین شماها.
+- They assume I know what I'm doing.|فکر می‌کنن می‌دونم دارم چی‌کار می‌کنم.|Ha! That's the best-kept secret of all adults.|ها! این بزرگ‌ترین رازِ همه‌ی بزرگ‌سال‌هاست.
+! If you were a book, what would be written on the back cover?|اگه کتاب بودی، پشتِ جلدت چی می‌نوشتن؟|I'd order fifty copies and read one.|پنجاه نسخه سفارش می‌دادم و یکیش رو می‌خوندم.
+
+# C1|زبون و فکر
+? Some say that we can only think what our language allows us to say. Has learning English changed how you think?|بعضی‌ها می‌گن فقط به چیزی می‌تونیم فکر کنیم که زبونمون اجازه‌ی گفتنش رو بده. یاد گرفتنِ انگلیسی طرزِ فکرت رو عوض کرده؟
+- Not very much.|نه خیلی.|Then it's been a polite guest. It took off its shoes.|پس مهمونِ مؤدبی بوده. کفشاش رو درآورده.
+- A little, because I have to be simpler.|یه کم، چون باید ساده‌تر حرف بزنم.|Simplicity is a hard teacher. The best one, too.|سادگی معلمِ سخت‌گیریه. بهترینشون هم هست.
+- It has given me a second window, but the view is still the same garden.|یه پنجره‌ی دوم بهم داده، ولی منظره‌ش هنوز همون باغه.|And from the second window, you notice the first one. Remarkable.|و از پنجره‌ی دوم تازه متوجهِ اولی می‌شی. چه جالب.
+? In which language do you dream, or argue with yourself?|به کدوم زبون خواب می‌بینی یا با خودت بحث می‌کنی؟
+- Always in my own language.|همیشه به زبونِ خودم.|The heart keeps its old address.|دل آدرسِ قدیمیش رو نگه می‌داره.
+- I once dreamed in English!|یه بار به انگلیسی خواب دیدم!|Congratulations! Did you have an accent?|تبریک! لهجه هم داشتی؟
+- I count in one, swear in another, and apologise in whichever comes first.|به یکی می‌شمرم، به یکی فحش می‌دم، و به هر کدوم زودتر بیاد عذرخواهی می‌کنم.|A complete human being in two languages. Splendid.|یه انسانِ کامل به دو زبون. عالی.
+! What can you say in one of your languages but not in the other?|چی رو تو یکی از زبون‌هات می‌تونی بگی و تو اون یکی نه؟|That gap is where poetry lives, I think.|فکر کنم شعر تو همون شکاف زندگی می‌کنه.
+
+# C1|حرف‌های نگفته
+? The best scene in my favourite novel is a dinner where nobody says what they mean. Why is the unsaid so powerful?|بهترین صحنه‌ی رمانِ محبوبم شامیه که هیچ‌کس منظورِ واقعیش رو نمی‌گه. چرا حرفِ نگفته این‌قدر قدرت داره؟
+- Because we have to guess.|چون باید حدس بزنیم.|And we always guess the worst. It's a talent.|و همیشه هم بدترین رو حدس می‌زنیم. استعداد داریم.
+- It reminds me of my own family dinners.|من رو یادِ شام‌های خونواده‌ی خودم می‌ندازه.|Pass the salt can mean forty different things.|«نمک رو بده» می‌تونه چهل تا معنی داشته باشه.
+- Silence lets each reader put their own secret on the table.|سکوت می‌ذاره هر خواننده‌ای رازِ خودش رو بذاره رو میز.|That's precisely it. The empty chair is always yours.|دقیقاً همینه. اون صندلیِ خالی همیشه مالِ توئه.
+? Do you usually say what you mean, or do you hope people will guess?|معمولاً منظورت رو می‌گی یا امیدواری بقیه حدس بزنن؟
+- I say it directly.|مستقیم می‌گم.|A rare species. Do you travel alone?|گونه‌ی نادری هستی. تنها سفر می‌کنی؟
+- I hope they'll guess, and then I'm disappointed.|امیدوارم حدس بزنن، بعد هم ناامید می‌شم.|The national hobby. We should give out medals.|سرگرمیِ ملی. باید مدال بدیم.
+- I circle around it politely until somebody rescues me.|مؤدبانه دورش می‌چرخم تا یکی نجاتم بده.|Like a plane without a runway. I've flown that route for years.|مثلِ هواپیمایی که باند نداره. من سال‌ها تو همین مسیر پرواز کردم.
+! What is something you wish you had said to someone?|چی رو کاش به کسی گفته بودی؟|Some letters can still be posted. Some we just carry.|بعضی نامه‌ها رو هنوز می‌شه پست کرد. بعضی‌ها رو فقط با خودمون می‌بریم.
+
+# C1|یه کتاب برای بعد از ما
+? Imagine that one book from this shop will be read in a thousand years. Which kind should survive, and why?|تصور کن قراره یه کتاب از این مغازه هزار سالِ دیگه خونده بشه. به نظرت چه‌جور کتابی باید بمونه و چرا؟
+- A history book.|کتابِ تاریخ.|So they'll know our wars. I'd rather they knew our breakfasts.|که جنگ‌هامون رو بشناسن. من ترجیح می‌دم صبحونه‌هامون رو بشناسن.
+- A book of jokes, so they'd know we laughed.|کتابِ جوک، که بدونن ما هم می‌خندیدیم.|And they won't understand a single one. That is also funny.|و هیچ‌کدومش رو هم نمی‌فهمن. این خودش خنده‌داره.
+- An ordinary diary, because daily life is the first thing to vanish.|یه دفترِ خاطراتِ معمولی، چون زندگیِ روزمره اولین چیزیه که محو می‌شه.|Bought eggs. Rained. Missed her. Yes. That would be enough.|«تخم‌مرغ خریدم. بارون اومد. دلم براش تنگ شد.» آره. همین بسه.
+? And what do you think they'll find ridiculous about us?|و فکر می‌کنی چی‌مون به نظرشون مسخره می‌آد؟
+- Our traffic.|ترافیکمون.|They sat in boxes, the professor will say. For hours. Voluntarily.|استادشون می‌گه: تو جعبه می‌نشستن. ساعت‌ها. به میلِ خودشون.
+- That we worked so much.|این‌که این‌قدر کار می‌کردیم.|I do hope so. I hope it sounds absurd to them.|امیدوارم. امیدوارم به نظرشون احمقانه بیاد.
+- That we had all the answers in our pockets and used them to argue.|این‌که همه‌ی جواب‌ها تو جیبمون بود و ازشون برای دعوا استفاده کردیم.|I'd laugh if it didn't hurt so much.|اگه این‌قدر درد نداشت می‌خندیدم.
+! What would you like the future to know about you?|دوست داری آیندگان چی ازت بدونن؟|I'll put a note in the walls of this shop. In pencil.|یه یادداشت می‌ذارم لای دیوارِ همین مغازه. با مداد.

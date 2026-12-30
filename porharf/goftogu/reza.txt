@@ -1,0 +1,547 @@
+# A1|اسمِ ماشینم
+? This is my car. Her name is Parvaneh. What colour is she?|این ماشینمه. اسمش پروانه‌ست. چه رنگیه؟
+- She is yellow.|زرده.|Yellow like a lemon, but sweeter.|زرد مثلِ لیمو، ولی شیرین‌تر.
+- Yellow and a little orange.|زرد و یه کم نارنجی.|The orange is old. We don't talk about it.|نارنجیش مالِ قدیمه. حرفش رو نمی‌زنیم.
+- Yellow, brown, and one blue door.|زرد، قهوه‌ای، با یه درِ آبی.|The blue door is from her sister.|درِ آبیش مالِ خواهرشه.
+? How old is she, do you think?|فکر می‌کنی چند سالشه؟
+- Ten years old.|ده سال.|Ten! You are so kind. She heard you.|ده! چه مهربونی. خودش هم شنید.
+- Thirty!|سی!|Shh! Never say that in front of her.|هیس! جلوی خودش هیچ‌وقت این رو نگو.
+- She is younger than your jacket.|از کتت جوون‌تره.|Hey! This jacket is a classic.|هی! این کت کلاسیکه.
+! What car do you like? What colour?|چه ماشینی دوست داری؟ چه رنگی؟|Nice! But does it have a name?|خوبه! ولی اسم هم داره؟
+
+# A1|کمربند
+? Put on your seat belt, please. Can you find it?|کمربندت رو ببند لطفاً. پیداش می‌کنی؟
+- Yes, here it is.|آره، ایناهاش.|Click! Now I am a happy man.|تَق! حالا من یه مردِ خوشحالم.
+- No, where is it?|نه، کجاست؟|Under the cat. Move the cat slowly.|زیرِ گربه. گربه رو یواش جابه‌جا کن.
+- This one? It is a scarf.|این؟ این که شال‌گردنه.|My mother's! She is looking for it.|مالِ مامانمه! داره دنبالش می‌گرده.
+? Do you want to sit in the front or the back?|می‌خوای جلو بشینی یا عقب؟
+- In the front.|جلو.|Good! You can hold my tea.|خوبه! می‌تونی چایم رو نگه داری.
+- In the back, please.|عقب، لطفاً.|Like a king! There is a window for each eye.|مثلِ پادشاه! برای هر چشمت یه پنجره هست.
+- In the front, so I can close my eyes with you.|جلو، که با هم چشم‌هامون رو ببندیم.|I only close one! Don't worry.|من فقط یکیش رو می‌بندم! نگران نباش.
+! Where do you like to sit in a car or a bus?|تو ماشین یا اتوبوس دوست داری کجا بشینی؟|The window is the best television.|پنجره بهترین تلویزیونه.
+
+# A1|چپ یا راست؟
+? The street ends here. Left or right?|خیابون تموم شد. چپ یا راست؟
+- Turn left.|بپیچ چپ.|Left! Hold on to your hat.|چپ! کلاهت رو بگیر.
+- Turn right.|بپیچ راست.|Right! Say hello to my aunt. That is her house.|راست! به خاله‌م سلام کن. اون خونه‌شه.
+- Go back. I forgot my shoes.|برگرد. کفشام رو جا گذاشتم.|I thought you had very quiet feet!|می‌گفتم چرا پاهات این‌قدر بی‌صداست!
+? Is this your house?|این خونه‌تونه؟
+- Yes, this is it.|آره، همینه.|A nice door! Is dinner ready?|درِ قشنگیه! شام حاضره؟
+- No, the next one.|نه، بعدی.|The next one, the next one. We are in the river now.|بعدی، بعدی. الان دیگه تو رودخونه‌ایم.
+- No, but I like it. Can we stay?|نه، ولی ازش خوشم اومد. بمونیم؟|There is a big dog. He says no.|یه سگِ گنده داره. می‌گه نه.
+! How do you go from your house to the nearest shop?|از خونه‌تون چه‌جوری می‌ری تا نزدیک‌ترین مغازه؟|I am driving there in my head. Beep, beep!|تو ذهنم دارم می‌رونم اون‌جا. بوق بوق!
+
+# A1|رادیو
+? I have three radio stations: love songs, football, and a man who talks about cows. Which one?|سه تا ایستگاهِ رادیو دارم: آهنگِ عاشقونه، فوتبال، و یه آقایی که از گاوها می‌گه. کدوم؟
+- Football, please.|فوتبال، لطفاً.|Goal! No, wait. It was a cow.|گل! نه، صبر کن. گاو بود.
+- Love songs.|آهنگِ عاشقونه.|Careful, I sing too.|مواظب باش، من هم می‌خونم.
+- The cows. I am ready for a new life.|گاوها. آماده‌ی یه زندگیِ جدیدم.|He is very good. I cried on Monday.|خیلی خوبه. من دوشنبه گریه کردم.
+? Is it too loud?|صداش زیاده؟
+- No, it's okay.|نه، خوبه.|Good, because the button is broken.|خوبه، چون دکمه‌ش خرابه.
+- Yes, a little.|آره، یه کم.|I will drive faster than the sound.|از صدا تندتر می‌رم.
+- What? I am sorry, I was dancing.|چی؟ ببخشید، داشتم می‌رقصیدم.|Dance! Dance! The car likes it.|برقص! برقص! ماشین خوشش می‌آد.
+! What do you listen to on the way to work or school?|تو راهِ کار یا مدرسه چی گوش می‌دی؟|Play it for me one day. Parvaneh is bored of my songs.|یه روز برام بذارش. پروانه از آهنگ‌های من خسته شده.
+
+# A1|چراغِ قرمز
+? What colour is the light?|چراغ چه رنگیه؟
+- It is red.|قرمزه.|Red. It is always red when I am hungry.|قرمز. هر وقت گشنه‌مه قرمزه.
+- It is green! Go!|سبزه! برو!|Going! Going! Oh, now it is red.|رفتم! رفتم! اوه، حالا شد قرمز.
+- It is pink.|صورتیه.|Pink? Then we stop and buy ice cream.|صورتی؟ پس وای‌می‌سیم بستنی می‌خریم.
+? What do you do at a red light?|پشتِ چراغِ قرمز چی‌کار می‌کنی؟
+- I look at people.|آدم‌ها رو نگاه می‌کنم.|Me too. That man is eating a whole chicken!|من هم. اون آقا داره یه مرغِ کامل می‌خوره!
+- I wait.|صبر می‌کنم.|You are a calm person. Can you drive tomorrow?|آدمِ آرومی هستی. فردا تو می‌رونی؟
+- I count the seconds and tell the light a story.|ثانیه‌ها رو می‌شمرم و برای چراغ قصه می‌گم.|It listens. Look, it is turning green!|گوش می‌ده. ببین، داره سبز می‌شه!
+! What do you see from a car window in your city?|تو شهرتون از پنجره‌ی ماشین چی می‌بینی؟|It sounds busy. I like busy.|شلوغ به نظر می‌آد. شلوغی رو دوست دارم.
+
+# A1|کارواش
+? Look at Parvaneh! Is she clean or dirty?|پروانه رو ببین! تمیزه یا کثیف؟
+- She is dirty.|کثیفه.|I know. A bird lives on the roof.|می‌دونم. یه پرنده رو سقفش زندگی می‌کنه.
+- She is very clean!|خیلی تمیزه!|Thank you! I washed one side.|ممنون! یه طرفش رو شستم.
+- I can write my name on the window.|می‌تونم اسمم رو رو شیشه بنویسم.|Somebody wrote, wash me. It was my wife.|یکی نوشته: من رو بشور. کارِ خانمم بود.
+? Can you help me wash her?|کمک می‌کنی بشورمش؟
+- Yes, where is the water?|آره، آب کجاست؟|There. No, not on me! Not on me!|اون‌جا. نه، رو من نه! رو من نه!
+- No, I am wearing white.|نه، لباسم سفیده.|Then sit there and say, good job, Reza.|پس بشین اون‌جا و بگو آفرین رضا.
+- Let's wait for the rain.|صبر کنیم بارون بیاد.|My brother! That is my plan since March.|داداشِ خودمی! از فروردین برنامه‌م همینه.
+! What do you clean every week?|هر هفته چی رو تمیز می‌کنی؟|You are good. Do you also do cars?|خوبه. ماشین هم می‌شوری؟
+
+# A1|چند نفر جا می‌شن؟
+? There are five people here, and four seats. What do we do?|پنج نفریم و چهار تا صندلی. چی‌کار کنیم؟
+- One person can walk.|یه نفر پیاده بره.|They are all looking at you.|همه دارن تو رو نگاه می‌کنن.
+- We need two taxis.|دو تا تاکسی لازمه.|I am one taxi. My cousin is the other one.|من یکی‌ام. پسرعموم اون یکی.
+- The small one can sit on the bread.|کوچیکه بشینه رو نون‌ها.|No! That is my dinner.|نه! اون شاممه.
+? Are your bags big?|کیفاتون بزرگه؟
+- No, only one small bag.|نه، فقط یه کیفِ کوچیک.|I love you. You are my favourite customer.|عاشقتم. مشتریِ محبوبمی.
+- Yes, there are six.|آره، شیش تاست.|Six! Are you moving to the moon?|شیش تا! داری اسباب می‌کشی به ماه؟
+- Not very, but this one is a piano.|نه خیلی، ولی این یکی پیانوئه.|Can it play while we drive?|می‌تونه تو راه بزنه؟
+! Who do you usually go out with?|معمولاً با کی بیرون می‌ری؟|I have space for all of you. If you breathe one by one.|برای همه‌تون جا دارم. اگه نوبتی نفس بکشین.
+
+# A1|دوره یا نزدیک؟
+? Where do you want to go? Is it far?|کجا می‌خوای بری؟ دوره؟
+- No, it is near here.|نه، همین نزدیکی‌هاست.|Near? Then we can go slowly and talk.|نزدیکه؟ پس می‌تونیم یواش بریم و حرف بزنیم.
+- Yes, it is very far.|آره، خیلی دوره.|Good! I have nuts, water and long stories.|خوبه! آجیل دارم، آب دارم و داستانِ دراز.
+- It is far, but I have a good friend with a car.|دوره، ولی یه رفیقِ خوب دارم که ماشین داره.|Who? Me? Oh, you are clever.|کی؟ من؟ ای زرنگ.
+? How long do we have?|چقدر وقت داریم؟
+- Ten minutes.|ده دقیقه.|Ten! Close your eyes and think of a bird.|ده! چشمات رو ببند و به یه پرنده فکر کن.
+- We have a lot of time.|کلی وقت داریم.|Those are the best words in the world.|این قشنگ‌ترین حرفِ دنیاست.
+- We are late since yesterday.|از دیروز دیرمون شده.|Then we don't have to hurry any more.|پس دیگه لازم نیست عجله کنیم.
+! How far is your school or work from your home?|مدرسه یا کارت چقدر با خونه‌تون فاصله داره؟|I know a faster way. Trust me. Don't trust me.|یه راهِ سریع‌تر بلدم. بهم اعتماد کن. نه، نکن.
+
+# A1|بنزین
+? The car is hungry. Can we stop for petrol?|ماشین گشنه‌شه. وایسیم بنزین بزنیم؟
+- Yes, of course.|آره، حتماً.|Thank you. She eats more than my son.|ممنون. از پسرم بیشتر می‌خوره.
+- Again? Yesterday too!|باز؟ دیروز هم که زدی!|She has a big heart and a small hole.|دلش بزرگه و باکش یه سوراخِ کوچیک داره.
+- Only if I can buy crisps.|فقط اگه من هم چیپس بخرم.|Buy two! One for the driver.|دو تا بخر! یکی برای راننده.
+? What do you want from the shop?|از مغازه‌ش چی می‌خوای؟
+- Water, please.|آب، لطفاً.|Cold or very cold?|خنک یا خیلی خنک؟
+- Coffee.|قهوه.|Rahmat must not see this cup.|رحمت نباید این لیوان رو ببینه.
+- Something sweet for the long road.|یه چیزِ شیرین برای راهِ دراز.|The road is ten minutes, but I agree!|راهش ده دقیقه‌ست، ولی موافقم!
+! What do you eat and drink on a trip?|تو سفر چی می‌خوری؟|You make me hungry. Parvaneh too.|گشنه‌م کردی. پروانه رو هم.
+
+# A1|بوق
+? Listen! Beep, beep! What does it mean?|گوش کن! بوق بوق! یعنی چی؟
+- It means hello.|یعنی سلام.|Yes! And beep beep beep means how is your mother.|آره! بوق بوق بوق یعنی مامانت چطوره.
+- It means go!|یعنی برو!|Go? Where? There is a cow!|برو؟ کجا برم؟ یه گاو این‌جاست!
+- It means your hand is on the horn.|یعنی دستت رو بوقه.|Oh! Sorry. I was looking at the cow.|اوه! ببخشید. داشتم گاوه رو نگاه می‌کردم.
+? Do people make a lot of noise in your street?|تو کوچه‌ی شما سروصدا زیاده؟
+- Yes, all day.|آره، از صبح تا شب.|It is like living inside a drum.|مثلِ زندگی کردن تو یه طبله.
+- No, it is quiet.|نه، ساکته.|Quiet! What do you do with all that quiet?|ساکت! با این همه سکوت چی‌کار می‌کنی؟
+- Only when I practise the trumpet.|فقط وقتی من ترومپت تمرین می‌کنم.|So it is you! They talk about you at the hotel.|پس تویی! تو مسافرخونه حرفت هست.
+! What sounds do you hear in the morning?|صبح‌ها چه صداهایی می‌شنوی؟|Close your eyes. You can hear your whole street.|چشمات رو ببند. کلِ کوچه‌تون رو می‌شنوی.
+
+# A1|پارک
+? Is there a place to park here?|این‌جا جای پارک هست؟
+- Yes, there!|آره، اون‌جا!|It is small. She must hold her breath.|کوچیکه. باید نفسش رو نگه داره.
+- No, it is full.|نه، پره.|Full, full, full. Even the trees are looking for a place.|پر، پر، پر. درخت‌ها هم دنبالِ جان.
+- Yes, but there is a grandmother in it.|آره، ولی یه مامان‌بزرگ توش وایساده.|She is keeping it for her son. She will not move!|برای پسرش نگه داشته. تکون نمی‌خوره!
+? Tell me when to stop. A bit more, a bit more...|بگو کِی وایسم. یه کم دیگه، یه کم دیگه...
+- Stop!|وایسا!|Perfect! Only a little kiss on the wall.|عالی! فقط یه بوسِ کوچولو به دیوار.
+- Come, come, come!|بیا، بیا، بیا!|You sound like a professional.|مثلِ حرفه‌ای‌ها می‌گی.
+- Stop now. No, now. No, yesterday!|الان وایسا. نه، الان. نه، دیروز!|What was that sound? Don't tell Parvaneh.|چی بود صدا داد؟ به پروانه نگو.
+! Is it easy to park in your street?|تو خیابونِ شما پارک کردن آسونه؟|I once parked at home and took a taxi back.|من یه بار رفتم دمِ خونه پارک کردم، با تاکسی برگشتم.
+
+# A1|مسافرِ ساکت
+? You are quiet today. Are you okay?|امروز ساکتی. خوبی؟
+- Yes, I am fine.|آره، خوبم.|Fine is a small word. But okay.|«خوبم» کلمه‌ی کوچیکیه. ولی باشه.
+- I am a bit tired.|یه کم خسته‌م.|Then I will talk, and you say, uh-huh.|پس من حرف می‌زنم، تو بگو اوهوم.
+- I am not quiet. You are fast.|من ساکت نیستم. تو تند حرف می‌زنی.|Ha! My wife says the same.|ها! خانمم هم همین رو می‌گه.
+? Do you want music or a joke?|آهنگ می‌خوای یا جوک؟
+- Music, please.|آهنگ، لطفاً.|Here is my best song. It has a goat in it.|این بهترین آهنگمه. توش بز داره.
+- A joke!|جوک!|Why is my taxi yellow? Because it is afraid of me!|چرا تاکسیِ من رنگش پریده و زرده؟ چون از من می‌ترسه!
+- Quiet, but with you in it.|سکوت، ولی تو هم باشی.|Oh. That is a nice thing to say.|اوه. چه حرفِ قشنگی زدی.
+! What makes you happy when you are tired?|وقتی خسته‌ای چی خوشحالت می‌کنه؟|We can stop there. I have ten minutes.|می‌تونیم وایسیم. ده دقیقه وقت دارم.
+
+# A2|کیکِ جامونده
+? Somebody left a wedding cake in my taxi! It has four floors. What should I do?|یکی کیکِ عروسیش رو تو تاکسیم جا گذاشته! چهار طبقه‌ست. چی‌کار کنم؟
+- Find the owner, quickly!|زود صاحبش رو پیدا کن!|I'm driving slowly. The top floor is dancing.|دارم یواش می‌رم. طبقه‌ی بالاش داره می‌رقصه.
+- Look for a name on it.|ببین اسمی روش نیست.|It says Sara and Navid. I'm shouting it from the window!|نوشته سارا و نوید. دارم از پنجره داد می‌زنم!
+- One small piece won't hurt anybody.|یه تیکه‌ی کوچیکش به کسی ضرر نمی‌زنه.|You said it, not me! I'm only holding the fork.|تو گفتی، نه من! من فقط چنگال دستمه.
+? What do people forget in taxis, do you think?|فکر می‌کنی مردم تو تاکسی چی جا می‌ذارن؟
+- Their phones.|گوشی‌شون رو.|Eleven phones this month. They ring all night!|این ماه یازده تا گوشی. کلِ شب زنگ می‌خورن!
+- Umbrellas.|چتر.|I haven't bought an umbrella since I was twenty.|از بیست‌سالگی چتر نخریدم.
+- Their problems, because you listen so well.|مشکلاتشون رو، چون خوب گوش می‌دی.|Yes. And nobody comes back to pick those up.|آره. هیچ‌کس هم برنمی‌گرده ببردشون.
+! Tell me about something you forgot in a taxi, a bus or a train.|از چیزی بگو که تو تاکسی، اتوبوس یا قطار جا گذاشتی.|I'll look under the seat. Oh, there's a shoe!|زیرِ صندلی رو نگاه می‌کنم. اِ، یه کفش!
+
+# A2|جناب سروان
+? A police officer stopped me. He asked if I knew why. I said no. What did I do?|یه افسر نگهم داشت. پرسید می‌دونی چرا؟ گفتم نه. چی‌کار کرده بودم؟
+- You drove too fast.|تند رفتی.|Parvaneh, fast? He laughed too.|پروانه و تند؟ خودش هم خندید.
+- You drove through a red light.|چراغِ قرمز رو رد کردی.|It was orange. Dark orange. Very dark.|نارنجی بود. نارنجیِ تیره. خیلی تیره.
+- He only wanted a taxi home.|فقط می‌خواست با تاکسی بره خونه.|Yes! He sat in the front and played with the lights.|آره! نشست جلو و با چراغ‌ها بازی کرد.
+? What do you say when you make a mistake?|وقتی اشتباه می‌کنی چی می‌گی؟
+- I say sorry.|می‌گم ببخشید.|Quick and clean. Good person.|سریع و تمیز. آدمِ خوبی هستی.
+- I explain why it happened.|توضیح می‌دم چرا این‌جوری شد.|My explanation has three parts and a song.|توضیحِ من سه قسمت داره و یه آهنگ.
+- I look at someone else.|یکی دیگه رو نگاه می‌کنم.|So that's why everybody looks at me!|پس برای همینه که همه من رو نگاه می‌کنن!
+! Tell me about a time you were in trouble.|از یه باری بگو که تو دردسر افتادی.|Ha! I won't tell the officer.|ها! به جناب سروان نمی‌گم.
+
+# A2|روشن نمی‌شه!
+? Parvaneh won't start! Chug, chug, chug. What's wrong with her?|پروانه روشن نمی‌شه! هِن هِن هِن. چه‌شه؟
+- Maybe the battery is dead.|شاید باتریش خوابیده.|Dead? Don't say that! She's only sleeping.|خوابیده؟ خب بیدارش می‌کنم!
+- She needs petrol.|بنزین می‌خواد.|I gave her some this morning. She's very fussy.|صبح بهش دادم. خیلی ناز داره.
+- You haven't said good morning to her.|بهش صبح بخیر نگفتی.|You're right! Good morning, my butterfly. Vroom! She started!|راست می‌گی! صبح بخیر پروانه‌ی من. قام! روشن شد!
+? What would you do if your car stopped on a dark road?|اگه ماشینت تو یه جاده‌ی تاریک خاموش بشه چی‌کار می‌کنی؟
+- I'd call a friend.|به یه رفیق زنگ می‌زنم.|I'm that friend. My phone never sleeps.|اون رفیق منم. گوشیم هیچ‌وقت نمی‌خوابه.
+- I'd stay in the car and lock the doors.|تو ماشین می‌مونم و درها رو قفل می‌کنم.|Good. Lights on, doors closed, and some music.|خوبه. چراغ روشن، درها بسته، یه کم هم آهنگ.
+- I'd look at the stars and wait for something good.|ستاره‌ها رو نگاه می‌کنم و منتظرِ یه اتفاقِ خوب می‌مونم.|You are a poet with no signal.|تو شاعری هستی که آنتن نداره.
+! Can you fix things? What did you fix last?|می‌تونی چیزی رو تعمیر کنی؟ آخرین بار چی رو درست کردی؟|Come here on Saturday. Bring a hammer and patience.|شنبه بیا این‌جا. یه چکش بیار و یه کم صبر.
+
+# A2|خانمِ مسیریاب
+? The map lady on my phone says turn left. My heart says right. Who should I believe?|خانمِ مسیریابِ گوشیم می‌گه بپیچ چپ. دلم می‌گه راست. حرفِ کی رو باور کنم؟
+- The map lady.|خانمِ مسیریاب.|She never says thank you. But okay.|هیچ‌وقت هم تشکر نمی‌کنه. ولی باشه.
+- Your heart!|دلت!|We are in a chicken farm now. Hello, chickens!|الان تو یه مرغداری هستیم. سلام مرغ‌ها!
+- Ask that old man. He knows more than both of them.|از اون پیرمرد بپرس. از هر دوشون بیشتر می‌دونه.|He said, it's easy, and pointed at the sky.|گفت آسونه، و آسمون رو نشون داد.
+? Do you get lost easily?|تو زود گم می‌شی؟
+- Yes, all the time.|آره، همیشه.|You see more of the world like that.|این‌جوری دنیا رو بیشتر می‌بینی.
+- No, I remember places well.|نه، جاها رو خوب یادم می‌مونه.|You could be a taxi driver. Not here! Somewhere else.|تو می‌تونی راننده‌ی تاکسی بشی. این‌جا نه! یه جای دیگه.
+- Only inside big shopping centres.|فقط تو پاساژهای بزرگ.|My uncle went in on Friday. We're still waiting.|عموم جمعه رفت تو. هنوز منتظریم.
+! Tell me the way to your favourite place in your city.|راهِ رسیدن به جای محبوبت تو شهرتون رو بگو.|Got it! Left at the bakery, and then we ask someone.|گرفتم! سرِ نونوایی چپ، بعد از یکی می‌پرسیم.
+
+# A2|عروس‌کشون
+? We're in a wedding parade! Everybody is beeping. I don't know the bride. What do we do?|افتادیم وسطِ عروس‌کشون! همه دارن بوق می‌زنن. من عروس رو نمی‌شناسم. چی‌کار کنیم؟
+- Beep too!|ما هم بوق بزنیم!|Beep beep beep! We're family now!|بوق بوق بوق! دیگه فامیلیم!
+- Let's get out of here.|از این‌جا بریم بیرون.|We can't! There's an uncle on every side.|نمی‌شه! از هر طرف یه عمو هست.
+- Follow them. There'll be food.|دنبالشون برو. غذا هست.|You have a brain like a computer!|مغزت مثلِ کامپیوتر کار می‌کنه!
+? What do you wear to a wedding?|عروسی چی می‌پوشی؟
+- A nice suit or a dress.|یه کت‌وشلوار یا لباسِ خوشگل.|And comfortable shoes! The night is long.|با کفشِ راحت! شب درازه.
+- The same thing every time.|هر بار همون لباس.|Me too. I'm in forty wedding photos with one shirt.|من هم. تو چهل تا عکسِ عروسی با یه پیرهنم.
+- Something with big pockets for the sweets.|یه چیزی با جیب‌های بزرگ برای شیرینی‌ها.|You're a professional guest!|تو یه مهمونِ حرفه‌ای هستی!
+! What happens at a wedding in your family?|تو عروسی‌های خونواده‌ی شما چه خبره؟|I want to be invited. I'll bring the beeping.|من هم دعوت کنین. بوقش با من.
+
+# A2|بچه تو راهه!
+? A woman is having a baby, and we're stuck in traffic! What do I say to her?|یه خانمی داره بچه‌ش به دنیا می‌آد و تو ترافیک گیر کردیم! چی بهش بگم؟
+- Breathe slowly.|آروم نفس بکش.|She is breathing. I'm the one who isn't!|اون داره نفس می‌کشه. من نفسم بند اومده!
+- Call Doctor Mina!|زنگ بزن به دکتر مینا!|She's running here with her white coat and one shoe.|داره با روپوشِ سفید و یه لنگه کفش می‌دوه این‌طرف.
+- Tell the baby that it isn't his stop yet.|به بچه بگو هنوز ایستگاهت نرسیده.|Ha! She laughed. We're moving! We're moving!|ها! خندید. راه افتادیم! راه افتادیم!
+? They made it! They want to call the baby Reza. What do you think?|به موقع رسیدیم! می‌خوان اسمِ بچه رو بذارن رضا. نظرت چیه؟
+- That's a beautiful name.|اسمِ قشنگیه.|I've got something in my eye. It's the wind.|یه چیزی رفته تو چشمم. از باده.
+- What if it's a girl?|اگه دختر باشه چی؟|Then Parvaneh! It means butterfly.|پس پروانه!
+- He'll always arrive late.|همیشه دیر می‌رسه.|But with a good story!|ولی با یه داستانِ خوب!
+! What do you know about the day you were born?|از روزی که به دنیا اومدی چی می‌دونی؟|Ask your mother again. The story has more parts.|دوباره از مامانت بپرس. داستانش قسمت‌های دیگه هم داره.
+
+# A2|من چی می‌بینم؟
+? The traffic isn't moving. Let's play! I see something round and yellow. What is it?|ترافیک تکون نمی‌خوره. بیا بازی! یه چیزِ گرد و زرد می‌بینم. چیه؟
+- The sun!|خورشید!|Correct! You get one pistachio.|درسته! یه پسته بردی.
+- A lemon?|لیمو؟|No, but there's one under your seat. Don't eat it.|نه، ولی یکی زیرِ صندلیته. نخوریش.
+- Your hat, from the back.|کلاهت، از پشت.|My hat is not round! Is it?|کلاهِ من گرد نیست! هست؟
+? Your turn is coming. First, one more. It has four legs, but it can't walk.|نوبتِ تو هم می‌شه. اول یکی دیگه. چهار تا پا داره، ولی راه نمی‌ره.
+- A table.|میز.|Yes! There's one on that truck. It's upside down.|آره! یکی رو اون کامیونه. برعکسه.
+- A chair.|صندلی.|I'll accept it. You're hungry for pistachios.|قبوله. معلومه پسته می‌خوای.
+- A sleeping cow.|یه گاوِ خوابیده.|That's better than my answer. Two pistachios!|این از جوابِ من بهتره. دو تا پسته!
+! Look around you. Describe something, and I'll guess what it is.|دور و برت رو نگاه کن. یه چیزی رو توصیف کن تا حدس بزنم.|I give up! You win the whole bag.|تسلیم! کلِ کیسه مالِ تو.
+
+# A2|پیرزن و یازده کیسه
+? This lady has eleven bags and lives on the fifth floor. There's no lift. What do I do?|این خانم یازده تا کیسه داره و طبقه‌ی پنجمه. آسانسور هم نداره. چی‌کار کنم؟
+- Help her, of course!|معلومه، کمکش کن!|Come on, then! You take six, I take five.|پس بیا! شیش تا تو، پنج تا من.
+- Call her children.|به بچه‌هاش زنگ بزن.|She said, don't worry them, my dear. Worry yourself!|گفت اونا رو نگران نکن عزیزم. خودت رو نگران کن!
+- Carry them, and accept the tea at the end.|ببرشون بالا و آخرش چای رو قبول کن.|You know the rules of the fifth floor.|تو قانونِ طبقه‌ی پنجم رو بلدی.
+? When did you last help somebody?|آخرین بار کِی به کسی کمک کردی؟
+- Yesterday. I helped my mother.|دیروز. به مامانم کمک کردم.|Mothers remember these things for years.|مامان‌ها این چیزها رو سال‌ها یادشون می‌مونه.
+- I can't remember.|یادم نیست.|Then today is a good day. Take this bag.|پس امروز روزِ خوبیه. این کیسه رو بگیر.
+- I held a door open for nine people. I couldn't stop.|در رو برای نُه نفر باز نگه داشتم. دیگه نمی‌تونستم ول کنم.|It's a trap! I was once there for an hour.|تله‌ست! من یه بار یه ساعت گیر افتادم.
+! Who helps you when you have too much to do?|وقتی کارت زیاده کی کمکت می‌کنه؟|Good people are like good tyres. You need four.|آدمِ خوب مثلِ لاستیکِ خوبه. چهار تاش رو لازم داری.
+
+# A2|همه تاکسی می‌خوان
+? It's raining, and six people want my taxi at the same time. Who should I take first?|بارونه و شیش نفر همزمان تاکسی می‌خوان. اول کی رو سوار کنم؟
+- The old man with the walking stick.|اون آقای پیر که عصا داره.|Yes. Come, father! Mind your hat.|آره. بیا پدر جان! مواظبِ کلاهت باش.
+- The person who was there first.|هر کی اول اومده.|They all said me. All six!|همه گفتن من. هر شیش تا!
+- Take three of them, and tell the others a joke.|سه تاشون رو ببر، برای بقیه جوک بگو.|They're wet, but they're laughing. It works!|خیسن، ولی دارن می‌خندن. جواب داد!
+? What do you do when it rains and you have no umbrella?|وقتی بارون می‌آد و چتر نداری چی‌کار می‌کنی؟
+- I run.|می‌دوم.|Science says you get wet anyway. But it feels faster!|علم می‌گه در هر صورت خیس می‌شی. ولی آدم حس می‌کنه بهتره!
+- I wait in a shop.|تو یه مغازه منتظر می‌مونم.|And you buy something you don't need. That's how I got this hat.|و یه چیزی می‌خری که لازم نداری. این کلاه رو همین‌جوری خریدم.
+- I walk slowly and pretend I'm in a film.|یواش راه می‌رم و وانمود می‌کنم تو فیلمم.|And I drive past and splash you. Sorry! That's in the film, too.|من هم از کنارت رد می‌شم و آب می‌پاشم روت. ببخشید! این هم جزوِ فیلمه.
+! Tell me about the worst weather you were ever in.|از بدترین هوایی که توش گیر افتادی بگو.|Sit closer to the heater. Shh, don't tell Masoud.|نزدیک‌ترِ بخاری بشین. هیس، به مسعود نگو.
+
+# A2|درسِ رانندگی
+? Today, you drive! I'm the passenger. What do you do first?|امروز تو می‌رونی! من مسافرم. اول چی‌کار می‌کنی؟
+- I put on my seat belt.|کمربندم رو می‌بندم.|Bravo! Reza junior!|آفرین! رضا کوچولو!
+- I check the mirrors.|آینه‌ها رو چک می‌کنم.|Good. That's not a mirror, that's my father's photo.|خوبه. اون آینه نیست، عکسِ بابامه.
+- I ask you to stop holding the door.|ازت می‌خوام دستگیره‌ی در رو ول کنی.|I'm not scared! This is how I sit.|من نترسیدم! همین‌جوری می‌شینم.
+? Slowly, slowly... Why are we going backwards?|یواش، یواش... چرا داریم عقب می‌ریم؟
+- Oh, sorry! Wrong gear.|اوه، ببخشید! دنده رو اشتباه زدم.|It's okay. We arrived where we started.|اشکالی نداره. رسیدیم به همون‌جا که بودیم.
+- I wanted to see that cat again.|می‌خواستم دوباره اون گربه رو ببینم.|He wanted to see you, too. He's on the roof.|اون هم می‌خواست تو رو ببینه. رفته رو سقف.
+- The future is behind us today.|امروز آینده پشتِ سرمونه.|Philosophy later! Brake, brake, brake!|فلسفه باشه برای بعد! ترمز، ترمز، ترمز!
+! Can you drive? How did you learn, or how will you learn?|رانندگی بلدی؟ چه‌جوری یاد گرفتی یا یاد می‌گیری؟|My teacher retired after me. Very quickly.|معلمِ من بعد از من بازنشسته شد. خیلی هم زود.
+
+# A2|مسافری که آدرس نداره
+? A man gave me this address: the blue door near the big tree. How do I find it?|یه آقایی این آدرس رو بهم داده: درِ آبی، نزدیکِ درختِ بزرگ. چه‌جوری پیداش کنم؟
+- Ask people in the street.|از مردمِ تو خیابون بپرس.|One said left, one said right, and one invited me to lunch.|یکی گفت چپ، یکی گفت راست، یکی هم دعوتم کرد ناهار.
+- Call him.|بهش زنگ بزن.|He says, I can see you! I can't see him!|می‌گه من دارم می‌بینمت! من نمی‌بینمش!
+- Look for the tree, and then paint a door.|درخت رو پیدا کن، بعد یه در رو رنگ بزن.|That's how problems are solved in this city!|تو این شهر مشکلات همین‌جوری حل می‌شه!
+? How do you describe your own house to a taxi driver?|خونه‌ی خودت رو چه‌جوری برای راننده تاکسی توصیف می‌کنی؟
+- I send him the location.|لوکیشن می‌فرستم.|So easy! And so boring.|چه راحت! و چه بی‌مزه.
+- I say it's next to the school.|می‌گم کنارِ مدرسه‌ست.|Then I come at two o'clock and drown in children.|بعد من ساعت دو می‌آم و تو بچه‌ها غرق می‌شم.
+- I say follow the smell of my mother's cooking.|می‌گم دنبالِ بوی غذای مامانم بیا.|I'd be there before you finish the sentence.|قبل از این‌که جمله‌ت تموم بشه رسیدم.
+! Describe your street to me. What will I see?|کوچه‌تون رو برام توصیف کن. چی می‌بینم؟|I'm there! Come down. The meter is running!|رسیدم! بیا پایین. تاکسی‌متر داره می‌ره!
+
+# A2|مسافرتِ شمال
+? On Friday I'm taking my family to the sea. Seven people, one car. What should we take?|جمعه خونواده رو می‌برم دریا. هفت نفر، یه ماشین. چی با خودمون ببریم؟
+- Food and water.|غذا و آب.|My mother has packed food for a small army.|مامانم برای یه لشکر غذا برداشته.
+- A ball and some music.|یه توپ و یه کم آهنگ.|The ball will sit on my uncle's knees.|توپ می‌شینه رو زانوی عموم.
+- A second car, if you have one.|یه ماشینِ دیگه، اگه داری.|You're funny. Nobody is laughing in the back seat.|بامزه‌ای. رو صندلیِ عقب کسی نمی‌خنده.
+? What do you do on a long drive?|تو راهِ طولانی چی‌کار می‌کنی؟
+- I sleep.|می‌خوابم.|With your head on the window. Bang, bang, bang.|سرت هم رو شیشه. تق، تق، تق.
+- I look at the mountains.|کوه‌ها رو نگاه می‌کنم.|And someone always says, look, a sheep!|و همیشه یکی می‌گه: ببین، گوسفند!
+- I choose the songs, and I don't let anyone else touch it.|آهنگ‌ها رو من انتخاب می‌کنم و نمی‌ذارم کسی دست بزنه.|The person with the music is the real driver.|راننده‌ی واقعی کسیه که آهنگ دستشه.
+! Tell me about a trip with your family.|از یه سفرِ خونوادگی بگو.|There's always a fight, a sandwich and a sunset.|همیشه یه دعوا هست، یه ساندویچ و یه غروب.
+# A2|طوطیِ مسافر
+? A man paid me with a parrot. The parrot only says turn left! What should I do with him?|یه آقایی به جای پول یه طوطی بهم داد. طوطیه فقط می‌گه بپیچ چپ! چی‌کارش کنم؟
+- Keep him in the taxi.|تو تاکسی نگهش دار.|He's my new map. We've been turning left since Monday.|شده مسیریابِ جدیدم. از دوشنبه داریم می‌پیچیم چپ.
+- Give him back to the man.|پسش بده به اون آقا.|The man ran away. Now I understand why.|اون آقا فرار کرد. تازه فهمیدم چرا.
+- Teach him to say pay the driver.|یادش بده بگه «پولِ راننده رو بده».|Yes! And in a scary voice, please.|آره! با صدای ترسناک هم بگه.
+? What should we call him?|اسمش رو چی بذاریم؟
+- Captain.|کاپیتان.|Captain says, turn left! Yes, Captain!|کاپیتان می‌گه بپیچ چپ! چشم کاپیتان!
+- Lefty.|چپول.|He's nodding. He likes it!|داره سر تکون می‌ده. خوشش اومد!
+- Reza, so that people can blame him for everything.|رضا، که همه‌چی رو بندازن گردنِ اون.|It wasn't me, officer! It was the other Reza.|من نبودم جناب سروان! کارِ اون یکی رضا بود.
+! If you had a parrot, what would you teach it to say?|اگه یه طوطی داشتی، یادش می‌دادی چی بگه؟|Turn left! Sorry, that was him.|بپیچ چپ! ببخشید، اون بود.
+
+# A2|پارتیِ تو تاکسی
+? My taxi is twenty-five years old tomorrow! I want to have a party for her. What do we need?|فردا تاکسیم بیست و پنج ساله می‌شه! می‌خوام براش جشن بگیرم. چی لازم داریم؟
+- A cake and candles.|کیک و شمع.|Candles near the petrol? Let's use torches.|شمع کنارِ بنزین؟ چراغ‌قوه بذاریم بهتره.
+- A new present for her, like seat covers.|یه هدیه‌ی نو، مثلِ روکشِ صندلی.|Leopard ones! She has always been a lady of style.|پلنگی! همیشه خانمِ باسلیقه‌ای بوده.
+- All the people who have ever sat in her.|همه‌ی کسایی که تا حالا سوارش شدن.|The whole city? We need a bigger street!|کلِ شهر؟ یه خیابونِ بزرگ‌تر لازم داریم!
+? Will you say a few words about her?|چند کلمه درباره‌ش می‌گی؟
+- She is old but strong.|پیره، ولی قویه.|Like my grandmother! Beautiful. Go on.|مثلِ مامان‌بزرگم! عالی. ادامه بده.
+- She never leaves anybody behind.|هیچ‌وقت کسی رو جا نمی‌ذاره.|Wait, I need a tissue.|صبر کن، دستمال می‌خوام.
+- She doesn't stop when you want, but she always starts again.|وقتی می‌خوای وای‌نمی‌سه، ولی همیشه دوباره راه می‌افته.|That's true about her brakes and about life!|هم درباره‌ی ترمزش راسته هم درباره‌ی زندگی!
+! What old thing do you love and never want to throw away?|عاشقِ کدوم وسیله‌ی قدیمی هستی و هیچ‌وقت دورش نمی‌ندازی؟|Bring it tomorrow. Old things should meet each other.|فردا بیارش. وسایلِ قدیمی باید همدیگه رو ببینن.
+
+# B1|ماشینِ بی‌راننده
+? They say that in the future, taxis won't need drivers. Would you get into a car with nobody in it?|می‌گن در آینده تاکسی‌ها راننده نمی‌خوان. تو سوارِ ماشینی می‌شی که هیچ‌کس توش نیست؟
+- Yes, it sounds cool.|آره، باحاله.|Cool? Who will tell you about his mother-in-law?|باحال؟ پس کی از مادرزنش برات بگه؟
+- No, I'd be too scared.|نه، خیلی می‌ترسم.|Good! Stay scared. I have three children.|خوبه! همین‌جوری بترس. من سه تا بچه دارم.
+- Only if I could argue with it about the route.|فقط اگه بشه سرِ مسیر باهاش بحث کرد.|It would say, you're right, sir. No fight, no fun!|می‌گه حق با شماست قربان. نه دعوا، نه کیف!
+? What could a robot driver never do as well as me?|یه راننده‌ی رباتی هیچ‌وقت چی رو به خوبیِ من انجام نمی‌ده؟
+- Tell jokes.|جوک گفتن.|Knock, knock. You see? The robot has no door!|تق تق. دیدی؟ ربات که در نداره!
+- Drive through the bazaar on a Thursday.|رانندگی تو بازار، پنجشنبه‌ها.|It would stop, switch itself off, and ask for its mother.|وای‌می‌سه، خودش رو خاموش می‌کنه و مامانش رو می‌خواد.
+- Understand that wait a minute can mean half an hour.|بفهمه که «یه دقیقه صبر کن» می‌تونه یعنی نیم ساعت.|Exactly! That's not in any computer.|دقیقاً! این تو هیچ کامپیوتری نیست.
+! How will people travel in fifty years, do you think?|به نظرت پنجاه سالِ دیگه مردم چه‌جوری رفت‌وآمد می‌کنن؟|I'll be there, on the side of the road, selling tea.|من اون موقع کنارِ جاده چای می‌فروشم.
+
+# B1|حرف‌هایی که شنیدم
+? Yesterday two people in the back were planning a surprise. The victim is my friend Abbas! Should I warn him?|دیروز دو نفر رو صندلیِ عقب داشتن نقشه‌ی یه غافلگیری می‌کشیدن. قربانیش رفیقم عباسه! بهش خبر بدم؟
+- No, you'd ruin the surprise.|نه، غافلگیری رو خراب می‌کنی.|I'm biting my tongue. It's swelling!|دارم زبونم رو گاز می‌گیرم. باد کرده!
+- Just tell him to wear a clean shirt on Friday.|فقط بگو جمعه یه پیرهنِ تمیز بپوشه.|He asked why. I said, for the birds. I panicked!|پرسید چرا. گفتم به خاطرِ پرنده‌ها. هول شدم!
+- Pretend you heard nothing, and be the first one with a camera.|وانمود کن هیچی نشنیدی و اولین نفری باش که دوربین می‌آره.|Yes! I want to see that face covered in flour and tears.|آره! می‌خوام اون صورتِ آردی و گریون رو ببینم.
+? Do you listen when strangers talk on the bus?|وقتی غریبه‌ها تو اتوبوس حرف می‌زنن گوش می‌دی؟
+- Yes, I can't help it.|آره، دستِ خودم نیست.|Ears don't have doors, my friend.|گوش که در نداره رفیق.
+- No, I use headphones.|نه، هدفون می‌ذارم.|You miss the best series in the country. It's live!|بهترین سریالِ کشور رو از دست می‌دی. زنده هم هست!
+- I do, and then I need to know how it ended.|آره، بعدش هم باید بدونم آخرش چی شد.|A lady once got out at, and then he told me that... I still can't sleep.|یه بار یه خانم سرِ «بعد بهم گفت که...» پیاده شد. هنوز خوابم نمی‌بره.
+! What's the most interesting thing you've ever overheard?|جالب‌ترین چیزی که تا حالا اتفاقی شنیدی چی بوده؟|No! And what happened next?|نه بابا! بعدش چی شد؟
+
+# B1|دنبالِ اون ماشین برو!
+? A man jumped in and shouted, follow that car! I've waited for this all my life. What would you do?|یه آقایی پرید تو ماشین و داد زد: دنبالِ اون ماشین برو! کلِ عمرم منتظرِ همین بودم. تو بودی چی‌کار می‌کردی؟
+- I'd follow it!|دنبالش می‌رفتم!|We did! At twenty kilometres an hour. It was a milk truck.|رفتیم! با سرعتِ بیست تا. ماشینِ شیر بود.
+- I'd ask him why.|می‌پرسیدم چرا.|He'd left his sandwich on its roof. A real hero.|ساندویچش رو گذاشته بود رو سقفش. یه قهرمانِ واقعی.
+- I'd put on my sunglasses first, and then drive.|اول عینک آفتابیم رو می‌زدم، بعد راه می‌افتادم.|Of course! You can't do it without sunglasses. It's the law.|معلومه! بدونِ عینک آفتابی نمی‌شه. قانونه.
+? What film moment would you like to have in real life?|دوست داری کدوم صحنه‌ی فیلم تو واقعیت برات پیش بیاد؟
+- Dancing in the rain.|رقصیدن زیرِ بارون.|I'd be the taxi that splashes you. Every film has one.|من همون تاکسی‌ام که آب می‌پاشه روت. همه‌ی فیلم‌ها یکی دارن.
+- Finding a secret door.|پیدا کردنِ یه درِ مخفی.|There's one behind Varagh's shelf six. I've said too much.|یکی پشتِ طبقه‌ی شیشِ ورّاق هست. زیادی حرف زدم.
+- Leaving a boring meeting and never looking back.|ترک کردنِ یه جلسه‌ی خسته‌کننده، بدونِ نگاه به پشتِ سر.|Slow motion, music, wind. And then you remember your bag.|حرکتِ آهسته، موسیقی، باد. بعد یادت می‌افته کیفت جا مونده.
+! Tell me about a day that felt like a film.|از روزی بگو که انگار تو فیلم بودی.|Who plays me? Somebody tall, please.|نقشِ من رو کی بازی می‌کنه؟ یکی قدبلند، لطفاً.
+
+# B1|کیفِ پولِ پیداشده
+? I found a bag full of money on the back seat. I drove around for five hours to find the owner. Was I a fool?|یه کیف پر از پول رو صندلیِ عقب پیدا کردم. پنج ساعت چرخیدم تا صاحبش رو پیدا کنم. خنگ بودم؟
+- No, you're a good man.|نه، آدمِ خوبی هستی.|My son asked me the same. I'm glad that he saw it.|پسرم هم همین رو پرسید. خوشحالم که دید.
+- Did you get a reward?|جایزه‌ای هم گرفتی؟|He gave me a kiss on the forehead. And a bag of oranges.|پیشونیم رو بوسید. یه کیسه پرتقال هم داد.
+- You lost five hours, and you gained a good night's sleep.|پنج ساعت از دست دادی، یه خوابِ راحت به دست آوردی.|That's right! I slept like a stone in a river.|درسته! مثلِ سنگِ تهِ رودخونه خوابیدم.
+? If you found a phone on the street, what would you do?|اگه تو خیابون یه گوشی پیدا کنی چی‌کار می‌کنی؟
+- I'd wait for it to ring.|صبر می‌کنم زنگ بخوره.|And then you say, don't cry, I have it!|بعد می‌گی: گریه نکن، دستِ منه!
+- I'd give it to the nearest shop.|می‌دم به نزدیک‌ترین مغازه.|Give it to Goli. She'll find the owner in ten minutes.|بدش به گلی خانم. ده دقیقه‌ای صاحبش رو پیدا می‌کنه.
+- I'd call the last number and accidentally start a friendship.|به آخرین شماره زنگ می‌زنم و اتفاقی یه رفاقت شروع می‌شه.|That's how I met my wife's brother!|من همین‌جوری با برادرزنم آشنا شدم!
+! Tell me about an honest person you know.|از یه آدمِ درستکار که می‌شناسی بگو.|Tell them that Reza sends his respect.|بهش بگو رضا سلام می‌رسونه و احترام می‌ذاره.
+
+# B1|دخترم پشتِ فرمون
+? My daughter got her licence. Now she drives, and I sit beside her with my foot on a brake that isn't there. How can I relax?|دخترم گواهینامه گرفته. حالا اون می‌رونه و من کنارش پام رو رو ترمزی فشار می‌دم که وجود نداره. چه‌جوری آروم باشم؟
+- Close your eyes.|چشمات رو ببند.|I tried. I could still hear the road.|بستم. صدای جاده رو هنوز می‌شنیدم.
+- Trust her. You taught her well.|بهش اعتماد کن. خوب یادش دادی.|I taught her? Oh no. That's the problem!|من یادش دادم؟ ای وای. مشکل همینه!
+- Sit in the back, eat something, and enjoy being driven.|بشین عقب، یه چیزی بخور و از مسافر بودن کیف کن.|So this is how it feels! It's rather nice back here.|پس این‌جوریه! این عقب هم بد نیست‌ها.
+? When did your parents first let you do something alone?|پدر و مادرت اولین بار کِی گذاشتن یه کاری رو تنها بکنی؟
+- I walked to school alone at eight.|هشت‌سالگی تنها رفتم مدرسه.|And your mother walked behind you, behind a tree.|و مامانت پشتِ سرت بود، پشتِ یه درخت.
+- They still don't!|هنوز هم نمی‌ذارن!|You'll be sixty, and they'll say, call when you arrive.|شصت سالت هم بشه می‌گن: رسیدی زنگ بزن.
+- When I went to buy bread and came back a grown-up.|وقتی رفتم نون بخرم و بزرگ برگشتم.|With half of the bread. We all ate the corner on the way.|با نصفِ نون. همه‌مون گوشه‌ش رو تو راه خوردیم.
+! What did you have to learn on your own?|چی رو باید خودت تنهایی یاد می‌گرفتی؟|Nobody can drive your road for you. But I can sit beside you.|هیچ‌کس نمی‌تونه جاده‌ت رو برات برونه. ولی می‌تونم کنارت بشینم.
+
+# B1|دوچرخه یا ماشین؟
+? The city wants to turn my favourite street into a bicycle street. I'm angry, but my doctor is happy. What do you think?|شهرداری می‌خواد خیابونِ محبوبم رو بکنه مسیرِ دوچرخه. من عصبانی‌ام، ولی دکترم خوشحاله. نظرت چیه؟
+- Good idea! Cleaner air.|فکرِ خوبیه! هوای تمیزتر.|That's what my nose says. My pocket says something else.|دماغم هم همین رو می‌گه. جیبم یه چیزِ دیگه می‌گه.
+- Where will the cars go, then?|پس ماشین‌ها کجا برن؟|To my mother's street. She's already shouting from the balcony.|تو کوچه‌ی مامانم. از الان داره از بالکن داد می‌زنه.
+- You could get a bicycle taxi and become a legend.|می‌تونی تاکسیِ دوچرخه‌ای بگیری و اسطوره بشی.|With this belly? Uphill? They'd find me in spring.|با این شکم؟ تو سربالایی؟ بهار پیدام می‌کنن.
+? How do you usually get around?|تو معمولاً با چی رفت‌وآمد می‌کنی؟
+- By bus or metro.|با اتوبوس یا مترو.|Standing on one leg, with somebody's elbow in your ear.|رو یه پا، با آرنجِ یکی تو گوشت.
+- On foot, whenever I can.|هر وقت بشه، پیاده.|You'll live to a hundred. Please wave at me from the pavement.|صد سال عمر می‌کنی. از پیاده‌رو برام دست تکون بده.
+- By whatever leaves first, because I'm always late.|با هر چی زودتر راه بیفته، چون همیشه دیرم شده.|Save my number under, help.|شماره‌م رو به اسمِ «کمک» ذخیره کن.
+! What would make the streets of your city better?|چی خیابون‌های شهرتون رو بهتر می‌کنه؟|Write it down. I drive the mayor on Thursdays.|بنویسش. پنجشنبه‌ها شهردار مسافرمه.
+
+# B1|مسافری که نظرش عوض می‌شه
+? First he said the station. Then the park. Then his ex-girlfriend's house! We've been driving for two hours. What should I tell him?|اول گفت ایستگاه. بعد پارک. بعد خونه‌ی دخترِ سابقِ محبوبش! دو ساعته داریم می‌چرخیم. چی بهش بگم؟
+- Ask him what he really wants.|بپرس واقعاً چی می‌خواد.|He said, I want to be twenty-five. That's not on my map.|گفت می‌خوام بیست و پنج سالم باشه. این تو نقشه‌م نیست.
+- Tell him to go home and sleep.|بگو بره خونه بخوابه.|Yes. Never visit an old love after ten at night.|آره. بعد از ده شب هیچ‌وقت نرو سراغِ عشقِ قدیمی.
+- Take him somewhere with a view, and let him talk.|ببرش یه جای خوش‌منظره و بذار حرف بزنه.|We're on the hill now. He's crying, but he looks better.|الان بالای تپه‌ایم. داره گریه می‌کنه، ولی بهتر شده.
+? Do you find it easy to decide things?|تصمیم گرفتن برات آسونه؟
+- No, even choosing a pizza is hard.|نه، حتی انتخابِ پیتزا هم سخته.|Half and half! Somebody invented it for you.|نصف‌نصف! یکی برای تو اختراعش کرده.
+- Yes, I decide quickly.|آره، زود تصمیم می‌گیرم.|And do you regret it quickly, too?|زود هم پشیمون می‌شی؟
+- Small things take me hours, and big things take me seconds.|چیزهای کوچیک ساعت‌ها، چیزهای بزرگ چند ثانیه.|I bought this car in one minute. The hat took a month.|این ماشین رو تو یه دقیقه خریدم. کلاه رو تو یه ماه.
+! Tell me about a decision that you're glad you made.|از تصمیمی بگو که خوشحالی گرفتیش.|You turned the right way without a map. Bravo.|بدونِ نقشه درست پیچیدی. آفرین.
+
+# B1|رؤیای مسابقه
+? When I was young, I wanted to be a racing driver. Now I race against the traffic light. Is it too late for old dreams?|جوون که بودم می‌خواستم راننده‌ی مسابقه بشم. الان با چراغِ راهنما مسابقه می‌دم. برای آرزوهای قدیمی دیر شده؟
+- No, it's never too late.|نه، هیچ‌وقت دیر نیست.|You're right! Hold my glasses.|راست می‌گی! عینکم رو نگه دار.
+- Maybe find a smaller version of it.|شاید یه نسخه‌ی کوچیک‌ترش رو پیدا کنی.|Go-karts! With children! They'd destroy me.|کارتینگ! با بچه‌ها! لِهم می‌کنن.
+- The dream was probably about freedom, not about winning.|احتمالاً آرزوت آزادی بوده، نه بردن.|Hmm. Then I live it every day, at forty kilometres an hour.|هوم. پس هر روز دارم زندگیش می‌کنم، با چهل تا سرعت.
+? What did you want to do that you haven't done yet?|چه کاری رو می‌خواستی بکنی و هنوز نکردی؟
+- Learn to play an instrument.|یاد گرفتنِ یه ساز.|The violin boy gives lessons for sandwiches.|پسرِ ویولن‌زن با ساندویچ درس می‌ده.
+- See the northern lights.|دیدنِ شفقِ قطبی.|Is there a road there? Then we can start tomorrow!|جاده داره؟ پس فردا راه می‌افتیم!
+- Say no to something, just to see what would happen.|یه بار نه بگم، فقط که ببینم چی می‌شه.|Practise with me. Do you want to pay double?|با من تمرین کن. می‌خوای دو برابر پول بدی؟
+! What was your dream when you were ten?|ده‌سالت که بود چه آرزویی داشتی؟|That child is still sitting in the back seat. Say hello.|اون بچه هنوز رو صندلیِ عقب نشسته. بهش سلام کن.
+
+# B1|شبِ کاری
+? The city is different after midnight. Quiet, with a few lights and a lot of secrets. Do you like the city at night?|شهر بعد از نصفه‌شب یه جورِ دیگه‌ست. ساکت، با چند تا چراغ و کلی راز. شهر رو تو شب دوست داری؟
+- Yes, it's beautiful.|آره، قشنگه.|At two in the morning, even the traffic lights whisper.|ساعت دوی صبح، چراغ‌راهنماها هم پچ‌پچ می‌کنن.
+- No, I feel a bit unsafe.|نه، یه کم احساسِ ناامنی می‌کنم.|Then call me. I wait until the door closes behind you.|پس به من زنگ بزن. تا در پشتِ سرت بسته نشه نمی‌رم.
+- I like it, because the city finally stops pretending to be busy.|دوستش دارم، چون شهر بالاخره از ادای شلوغی درآوردن دست برمی‌داره.|That's it. At night, it takes off its shoes.|خودشه. شب کفشاش رو درمی‌آره.
+? Who do you think I meet at three in the morning?|فکر می‌کنی ساعت سه‌ی صبح کی رو می‌بینم؟
+- Nurses and bakers.|پرستارها و نونواها.|Yes! The people who hold the city up while it sleeps.|آره! کسایی که وقتی شهر خوابه سرِ پا نگهش می‌دارن.
+- Party people.|اونایی که از مهمونی می‌آن.|One of them hugged a tree and called it Mum.|یکی‌شون یه درخت رو بغل کرد و بهش گفت مامان.
+- People who couldn't say what they wanted to during the day.|کسایی که تو روز نتونستن حرفشون رو بزنن.|And they say it to the back of my head. I just nod.|و به پشتِ کله‌ی من می‌گن. من هم فقط سر تکون می‌دم.
+! What was the best night out you ever had?|بهترین شبی که بیرون بودی کدوم شب بود؟|I might have driven you home. Small world!|شاید من رسونده باشمت خونه. دنیا کوچیکه!
+
+# B1|غر زدن
+? My passengers complain about everything: weather, prices, neighbours. I complain that they complain! Is complaining useful?|مسافرهام از همه‌چی غر می‌زنن: هوا، قیمت، همسایه. من هم غر می‌زنم که اونا غر می‌زنن! غر زدن فایده داره؟
+- Yes, you feel lighter.|آره، سبک می‌شی.|Like taking off a tight shoe. Ahhh.|مثلِ درآوردنِ کفشِ تنگ. آخیش.
+- No, it only makes you more tired.|نه، فقط خسته‌ترت می‌کنه.|My mother-in-law has been at it for sixty years. She's very fit.|مادرزنم شصت ساله داره این کار رو می‌کنه. خیلی هم سرحاله.
+- For five minutes it helps, and after that it becomes a hobby.|پنج دقیقه‌ش کمک می‌کنه، بعدش می‌شه سرگرمی.|I'll put up a sign: five free minutes, then you pay double.|یه تابلو می‌زنم: پنج دقیقه مجانی، بعدش دو برابر.
+? What do you complain about the most?|تو از چی بیشتر از همه غر می‌زنی؟
+- The heat.|گرما.|Say it to the sun. It never answers its phone.|به خورشید بگو. هیچ‌وقت گوشیش رو جواب نمی‌ده.
+- My brother.|داداشم.|Brothers were invented for that. He's complaining about you now.|برادر رو برای همین اختراع کردن. الان اون هم داره از تو غر می‌زنه.
+- I complain that people complain, just like you.|من هم مثلِ تو از غر زدنِ مردم غر می‌زنم.|My twin! Get in. The ride is free.|دوقلوی من! بپر بالا. کرایه‌ت مجانیه.
+! Complain about something small for one minute. Go!|یه دقیقه از یه چیزِ کوچیک غر بزن. شروع!|Ahhh. I feel better, and it wasn't even my problem.|آخیش. من هم سبک شدم، تازه مشکلِ من هم نبود.
+
+# B1|اتوبوس می‌گه بیا مسابقه
+? The bus driver says buses are better than taxis. I want to win this argument. Help me!|راننده‌ی اتوبوس می‌گه اتوبوس از تاکسی بهتره. می‌خوام تو این بحث ببرم. کمکم کن!
+- Taxis are faster.|تاکسی سریع‌تره.|He said, but we have our own lane. I hate that lane.|گفت ولی ما خطِ ویژه داریم. از اون خط متنفرم.
+- Taxis take you to your door.|تاکسی می‌بردت دمِ در.|Yes! And I carry the bags. Put that in the file.|آره! کیسه‌ها رو هم می‌آرم. اینم بذار تو پرونده.
+- Sorry, but he's right about the traffic, the air and the price.|ببخشید، ولی درباره‌ی ترافیک و هوا و قیمت راست می‌گه.|Whose side are you on? Get out! No, wait, it's raining.|تو طرفِ کی هستی؟ پیاده شو! نه، صبر کن، بارونه.
+? Do you enjoy arguments, or do you avoid them?|از بحث کردن خوشت می‌آد یا ازش فرار می‌کنی؟
+- I avoid them.|فرار می‌کنم.|Peaceful! My wife and I could rent you.|چه آدمِ صلح‌طلبی! من و خانمم باید اجاره‌ت کنیم.
+- I enjoy them if nobody shouts.|خوشم می‌آد، اگه کسی داد نزنه.|What? We're not shouting! THIS IS MY NORMAL VOICE!|چی؟ ما که داد نمی‌زنیم! صدای عادیِ منه!
+- I argue until I notice that we both mean the same thing.|اون‌قدر بحث می‌کنم تا بفهمم جفتمون یه چیز می‌گیم.|It takes us two hours and four teas to get there.|ما دو ساعت و چهار تا چای طول می‌کشه تا برسیم اون‌جا.
+! What do people around you always disagree about?|دور و بری‌هات همیشه سرِ چی اختلاف‌نظر دارن؟|I have an opinion about that! It takes forty minutes.|من هم درباره‌ش نظر دارم! چهل دقیقه طول می‌کشه.
+
+# B1|ماشینِ نو بخرم؟
+? A dealer offered me a new car. It has heated seats! But Parvaneh has been with me for twenty-five years. What should I do?|یه نمایشگاهی یه ماشینِ نو بهم پیشنهاد داده. صندلیش گرم می‌شه! ولی پروانه بیست و پنج ساله با منه. چی‌کار کنم؟
+- Buy the new one. It's safer.|نو رو بخر. امن‌تره.|You're right about safe. Shh, she's crying. No, it's the radiator.|درباره‌ی امن بودنش راست می‌گی. هیس، داره گریه می‌کنه. نه، رادیاتورشه.
+- Keep both of them.|جفتشون رو نگه دار.|One for work and one for love. Where would I park?|یکی برای کار، یکی برای عشق. کجا پارک کنم؟
+- Ask what you'd regret more in five years.|از خودت بپرس پنج سالِ دیگه از کدوم بیشتر پشیمون می‌شی.|Five years from now, she'll be thirty and wearing flowers.|پنج سالِ دیگه سی سالش می‌شه و گل به سرش زده.
+? How do you decide when to replace something?|از کجا می‌فهمی وقتشه یه چیزی رو عوض کنی؟
+- When it breaks.|وقتی خراب بشه.|She breaks every Tuesday. We're used to it.|هر سه‌شنبه خراب می‌شه. عادت کردیم.
+- When a new one comes out.|وقتی مدلِ جدیدش بیاد.|Your phone is listening, and it's very hurt.|گوشیت داره می‌شنوه، خیلی هم بهش برخورد.
+- When repairing it costs more than the memories are worth.|وقتی خرجِ تعمیرش از ارزشِ خاطره‌هاش بیشتر بشه.|Then I'll never sell. I can't afford my own memories.|پس هیچ‌وقت نمی‌فروشمش. پولم به خاطره‌های خودم نمی‌رسه.
+! Tell me about something you kept for a very long time.|از چیزی بگو که مدتِ خیلی زیادی نگهش داشتی.|You understand me. Parvaneh, say hello to a friend!|تو من رو می‌فهمی. پروانه، به یه رفیق سلام کن!
+
+# B2|شهر مالِ کیه؟
+? In my father's time, children played in this street. Now there are only cars. I'm part of that. Did we build our cities wrong?|زمانِ بابام بچه‌ها تو این خیابون بازی می‌کردن. الان فقط ماشینه. من هم جزوشم. شهرهامون رو اشتباه ساختیم؟
+- Yes, I think so.|آره، فکر کنم.|It's strange to hear it, and stranger to agree. Beep.|شنیدنش عجیبه، موافق بودن باهاش عجیب‌تر. بوق.
+- We built them for speed, not for people.|برای سرعت ساختیمشون، نه برای آدم‌ها.|And now nobody can move. What a joke!|و حالا هیچ‌کس نمی‌تونه تکون بخوره. چه جوکی!
+- They were built for a future that never quite arrived.|برای آینده‌ای ساخته شدن که هیچ‌وقت درست‌وحسابی نرسید.|It's probably looking for a parking place.|احتمالاً داره دنبالِ جای پارک می‌گرده.
+? What would you do with one street if the city gave it to you?|اگه شهرداری یه خیابون رو بهت بده، باهاش چی‌کار می‌کنی؟
+- I'd plant trees and put benches in it.|درخت می‌کارم و نیمکت می‌ذارم.|And one parking place? Just one? For an old friend?|یه جای پارک هم؟ فقط یکی؟ برای یه رفیقِ قدیمی؟
+- I'd close it for children every afternoon.|هر بعدازظهر برای بچه‌ها می‌بندمش.|I'd come out and be the goalkeeper. My knees say no, I say yes.|من هم می‌آم دروازه وای‌می‌سم. زانوم می‌گه نه، من می‌گم آره.
+- I'd ask the people who live there, and then get out of their way.|از اهالیش می‌پرسم، بعد هم از سرِ راهشون می‌رم کنار.|You'd never win an election. That's a compliment.|هیچ‌وقت تو انتخابات نمی‌بری. تعریف بود ها.
+! How has your neighbourhood changed since you were a child?|محله‌تون از بچگیت تا حالا چه تغییری کرده؟|One day somebody will miss even this traffic jam.|یه روز یکی حتی دلش برای همین ترافیک هم تنگ می‌شه.
+
+# B2|عصبانیت پشتِ فرمون
+? My cousin is the sweetest man on earth. But behind the wheel, he becomes a dragon! What happens to us in cars?|پسرعموم مهربون‌ترین مردِ دنیاست. ولی پشتِ فرمون می‌شه اژدها! تو ماشین چه بلایی سرمون می‌آد؟
+- We're always in a hurry.|همیشه عجله داریم.|To arrive two minutes earlier, and then look at our phones.|که دو دقیقه زودتر برسیم، بعد بشینیم گوشی نگاه کنیم.
+- Nobody can see our faces.|هیچ‌کس صورتمون رو نمی‌بینه.|True! I once shouted at a car, and my own teacher got out.|درسته! یه بار سرِ یه ماشین داد زدم، معلمِ خودم ازش پیاده شد.
+- A car makes everybody else look like an obstacle instead of a person.|ماشین کاری می‌کنه بقیه به جای آدم، مانع به نظر بیان.|An obstacle. Yes. With a family, and a birthday, and a bad back.|مانع. آره. با خونواده و تولد و کمردرد.
+? How do you calm down when somebody makes you furious?|وقتی کسی حسابی عصبانیت می‌کنه چه‌جوری آروم می‌شی؟
+- I take a deep breath.|یه نفسِ عمیق می‌کشم.|Not behind a bus. I made that mistake once.|پشتِ اتوبوس نه. من یه بار این اشتباه رو کردم.
+- I walk away.|می‌ذارم می‌رم.|Hard to do on a motorway. But I agree.|تو اتوبان سخته. ولی موافقم.
+- I tell myself that he may be driving to a hospital.|به خودم می‌گم شاید داره می‌ره بیمارستان.|I do the same! Some days, the whole city is going to hospital.|من هم همین کار رو می‌کنم! بعضی روزها کلِ شهر داره می‌ره بیمارستان.
+! Tell me about a time when you were angry and later laughed about it.|از وقتی بگو که عصبانی شدی و بعداً بهش خندیدی.|Anger is a taxi. You can get out at the next corner.|عصبانیت مثلِ تاکسیه. می‌تونی سرِ کوچه‌ی بعدی پیاده شی.
+
+# B2|همه متخصصن
+? In my taxi, everyone is an expert: on football, medicine, bridges, even cheese. Why is it so easy to have an opinion?|تو تاکسیِ من همه متخصصن: فوتبال، پزشکی، پل، حتی پنیر. چرا نظر دادن این‌قدر راحته؟
+- Because it's free.|چون مجانیه.|I should charge for them! One opinion, two coins.|باید پولیش کنم! هر نظر دو سکه.
+- People are afraid to say I don't know.|مردم می‌ترسن بگن نمی‌دونم.|One man said it last year. We were silent for a whole kilometre.|پارسال یه نفر گفت. یه کیلومترِ کامل ساکت بودیم.
+- The less you know about something, the simpler it looks.|هر چی کمتر از یه چیز بدونی، ساده‌تر به نظر می‌آد.|That explains my cousin and the bridge he wants to build.|پس قضیه‌ی پسرعموم و پلی که می‌خواد بسازه معلوم شد.
+? When did you last change your opinion about something?|آخرین بار کِی نظرت رو عوض کردی؟
+- Last week, about a film.|هفته‌ی پیش، درباره‌ی یه فیلم.|Small, but it counts. The hinge isn't rusty.|کوچیکه، ولی قبوله. لولاش زنگ نزده.
+- I don't change it often.|زیاد عوضش نمی‌کنم.|A strong man! Or a wall. I've hit both.|مردِ محکم! یا دیوار. به جفتش خوردم.
+- When I met someone who had lived it instead of reading about it.|وقتی کسی رو دیدم که به جای خوندن، زندگیش کرده بود.|One real person beats a hundred headlines.|یه آدمِ واقعی از صد تا تیتر جلوتره.
+! What do you know a lot about? Teach me something!|درباره‌ی چی زیاد می‌دونی؟ یه چیزی یادم بده!|Now I'm an expert, too! I'll tell my next passenger.|حالا من هم متخصصم! به مسافرِ بعدیم می‌گم.
+
+# B2|آزادی چه شکلیه؟
+? For me, freedom is a full tank, an empty road and one good song. What does it look like for you?|برای من آزادی یعنی باکِ پر، جاده‌ی خالی و یه آهنگِ خوب. برای تو چه شکلیه؟
+- No alarm clock.|بدونِ ساعتِ زنگ‌دار.|A quiet revolution! I'd join it. After ten o'clock.|یه انقلابِ بی‌سروصدا! من هم هستم. از ساعت ده به بعد.
+- Having enough money not to worry.|اون‌قدر پول داشتن که نگران نباشم.|Enough. Nobody knows that number, and everybody is chasing it.|«اون‌قدر». هیچ‌کس عددش رو نمی‌دونه و همه دنبالشن.
+- Being able to disappoint people without falling apart.|این‌که بتونم بقیه رو ناامید کنم و از هم نپاشم.|Oof. That one went straight through the seat belt.|اوف. این یکی صاف از کمربند رد شد.
+? Do you think having many choices makes us free?|به نظرت انتخابِ زیاد داشتن آزادمون می‌کنه؟
+- Yes, of course.|آره، معلومه.|Then why did my wife cry in front of forty kinds of shampoo?|پس چرا خانمم جلوی چهل مدل شامپو گریه‌ش گرفت؟
+- Not always. Sometimes it's a heavy load.|نه همیشه. گاهی بارِ سنگینیه.|Yes. The happiest passenger is the one who says, anywhere.|آره. خوشحال‌ترین مسافر اونه که می‌گه: هر جا.
+- Freedom is more about being able to live with the choice you made.|آزادی بیشتر اینه که بتونی با انتخابت زندگی کنی.|Twenty-five years, one yellow car. I'm free, then!|بیست و پنج سال، یه ماشینِ زرد. پس من آزادم!
+! When in your life did you feel most free?|کِی تو زندگیت بیشتر از همه احساسِ آزادی کردی؟|I could feel the wind just listening to you.|فقط با شنیدنش باد رو حس کردم.
+
+# B2|یه ساعت تو ترافیک
+? I've calculated it: I've spent four years of my life at red lights. What would you do with four extra years?|حساب کردم: چهار سال از عمرم رو پشتِ چراغِ قرمز بودم. تو با چهار سالِ اضافه چی‌کار می‌کردی؟
+- I'd travel.|سفر می‌رفتم.|I travelled, too. One metre at a time.|من هم سفر کردم. هر بار یه متر.
+- I'd learn three languages.|سه تا زبون یاد می‌گرفتم.|I learned to swear in five. Traffic is a university.|من به پنج تا زبون غر زدن یاد گرفتم. ترافیک دانشگاهه.
+- I'd probably waste them just as comfortably somewhere else.|احتمالاً به همون راحتی یه جای دیگه هدرشون می‌دادم.|Ha! An honest soul. At least here you had company.|ها! روحِ صادق. لااقل این‌جا تنها نبودی.
+? Is waiting always wasted time?|انتظار همیشه وقتِ تلف‌شده‌ست؟
+- Yes, I hate it.|آره، ازش متنفرم.|Look, that child is waving. Now it isn't wasted.|ببین، اون بچه داره دست تکون می‌ده. دیدی؟ دیگه تلف نشد.
+- No, I think about things.|نه، به چیزها فکر می‌کنم.|My best ideas come at this corner. Always this corner.|بهترین فکرهام سرِ همین چهارراه می‌آد. همیشه همین چهارراه.
+- It's only wasted if you spend it wishing you were somewhere else.|فقط وقتی تلف می‌شه که همه‌ش آرزو کنی جای دیگه باشی.|I'm going to need a minute. Luckily, the light is still red.|یه دقیقه وقت لازم دارم. خوشبختانه هنوز قرمزه.
+! What do you think about when you're stuck and can't move?|وقتی گیر کردی و نمی‌تونی تکون بخوری به چی فکر می‌کنی؟|Green! Oh, what a pity. It was getting interesting.|سبز شد! حیف. تازه داشت جالب می‌شد.
+
+# B2|غریبه‌ها تو ماشینم
+? Every day I let forty strangers sit behind my back. When you think about it, that's a lot of trust. Are people good, in general?|هر روز چهل تا غریبه رو می‌ذارم پشتِ سرم بشینن. فکرش رو بکنی اعتمادِ زیادیه. آدم‌ها در کل خوبن؟
+- Yes, most of them.|آره، بیشترشون.|Forty a day, for thirty years. I've met maybe six bad ones.|روزی چهل تا، سی سال. شاید شیش تا آدمِ بد دیدم.
+- They're good when they're not afraid.|وقتی نترسن خوبن.|True! A frightened man is a door that's been slammed.|درسته! آدمِ ترسیده مثلِ دریه که محکم کوبیده شده.
+- I'd say they usually live up to what you expect of them.|به نظرم معمولاً همون‌جوری می‌شن که ازشون انتظار داری.|So I expect good ones, and I lock the glove box.|پس من منتظرِ خوب‌هاشم، داشبورد رو هم قفل می‌کنم.
+? What was the kindest thing a stranger did for you?|مهربون‌ترین کاری که یه غریبه برات کرده چی بوده؟
+- Someone helped me find my way.|یکی کمکم کرد راهم رو پیدا کنم.|And you still remember the face, don't you?|هنوز هم قیافه‌ش یادته، نه؟
+- Someone gave me their seat.|یکی جاش رو به من داد.|A seat is a small kingdom. They gave you a kingdom!|صندلی یه پادشاهیِ کوچیکه. یه پادشاهی بهت داد!
+- A stranger once sat with me until I stopped crying, and then left.|یه بار یه غریبه کنارم نشست تا گریه‌م تموم شد، بعد هم رفت.|No name, no number. Those are angels on their lunch break.|نه اسمی، نه شماره‌ای. اینا فرشته‌هایی‌ان که اومدن مرخصی.
+! How do you decide whether you can trust somebody?|از کجا می‌فهمی می‌تونی به کسی اعتماد کنی؟|I look at how they close the door. Gently? Good person.|من نگاه می‌کنم در رو چه‌جوری می‌بنده. آروم؟ آدمِ خوبیه.
+
+# B2|پشیمونی
+? At twenty, someone offered me a job on a ship. I said no because of a football match! Do you believe in regret?|بیست‌سالم بود یکی کار تو کشتی بهم پیشنهاد داد. به خاطرِ یه بازیِ فوتبال گفتم نه! تو اهلِ پشیمونی هستی؟
+- No, everything happens for a reason.|نه، هر اتفاقی دلیلی داره.|We lost four-nil. What was the reason for that?|چهار هیچ باختیم. دلیلِ اون چی بود؟
+- Yes, I regret some things.|آره، از بعضی چیزها پشیمونم.|Welcome to the club. We meet every night at three a.m.|به باشگاه خوش اومدی. هر شب ساعت سه جلسه داریم.
+- I regret the things I didn't try more than the ones that failed.|از کارهایی که امتحان نکردم بیشتر پشیمونم تا اونایی که نشد.|The ship! It's always the ship.|کشتی! همیشه همون کشتیه.
+? If you had taken a different road, who would you be now?|اگه از یه راهِ دیگه رفته بودی، الان کی بودی؟
+- Richer, maybe.|شاید پولدارتر.|And you'd be in the back seat, looking at your phone.|و رو صندلیِ عقب داشتی گوشی نگاه می‌کردی.
+- I'd live in another country.|تو یه کشورِ دیگه زندگی می‌کردم.|And you'd miss this one every Friday afternoon.|و هر جمعه عصر دلت برای این‌جا تنگ می‌شد.
+- Someone else entirely, who'd probably be wondering about me.|یه آدمِ کاملاً دیگه، که احتمالاً داشت به منِ الان فکر می‌کرد.|Captain Reza, on his ship, dreaming of a yellow taxi. I love that!|کاپیتان رضا، رو کشتیش، تو رؤیای یه تاکسیِ زرد. عاشقشم!
+! Tell me about a chance that you took or didn't take.|از فرصتی بگو که ازش استفاده کردی یا نکردی.|There's always another ship. It just looks like a taxi.|همیشه یه کشتیِ دیگه هم هست. فقط شکلِ تاکسیه.
+
+# C1|سی سال گوش دادن
+? For thirty years, I've listened to people from behind. I know voices, not faces. What does a voice give away, in your opinion?|سی ساله از پشتِ سر به آدم‌ها گوش می‌دم. صداها رو می‌شناسم، نه صورت‌ها رو. به نظرت صدا چی رو لو می‌ده؟
+- How somebody feels.|حالِ آدم رو.|Yes! I'm fine has at least fourteen melodies.|آره! «خوبم» لااقل چهارده تا آهنگ داره.
+- Whether they're lying.|این‌که دروغ می‌گن یا نه.|A lie is always a little too tidy.|دروغ همیشه یه کم زیادی مرتبه.
+- The things they've decided not to tell you, mostly.|بیشتر همون چیزهایی رو که تصمیم گرفتن بهت نگن.|Exactly. They stop just before the important word, and they breathe.|دقیقاً. درست قبل از کلمه‌ی مهم وای‌می‌سن و نفس می‌کشن.
+? And what do you think I've learned from it all?|و فکر می‌کنی از این همه چی یاد گرفتم؟
+- That everybody has problems.|این‌که همه مشکل دارن.|Everybody. The rich ones just have them in a quieter car.|همه. پولدارها فقط تو یه ماشینِ بی‌صداتر دارنش.
+- That people want to be heard more than helped.|این‌که مردم بیشتر دنبالِ شنیده شدنن تا کمک.|It took me ten years to understand that. You did it in one minute.|من ده سال طول کشید تا بفهممش. تو یه دقیقه‌ای فهمیدی.
+- That there are perhaps five stories, and we take turns living them.|این‌که شاید فقط پنج تا داستان هست و نوبتی زندگی‌شون می‌کنیم.|Five! I'd counted six. The sixth is about parking.|پنج تا! من شیش تا شمرده بودم. شیشمی درباره‌ی پارکه.
+! Whose voice could you recognise anywhere, and what is it like?|صدای کی رو هر جا باشه می‌شناسی و چه‌جوریه؟|I can almost hear it from the front seat.|از صندلیِ جلو تقریباً دارم می‌شنومش.
+
+# C1|نقشه‌ی تو سرم
+? I have the whole city in my head, even the streets that no longer exist. Do you think a place disappears when nobody remembers it?|کلِ شهر تو سرمه، حتی خیابون‌هایی که دیگه نیستن. به نظرت وقتی کسی یه جا رو یادش نباشه، اون‌جا ناپدید می‌شه؟
+- Yes, in a way.|یه جورایی آره.|Then I'm driving around with a dead cinema and two gardens.|پس من دارم با یه سینمای مرده و دو تا باغ دور می‌زنم.
+- No, it leaves traces.|نه، ردش می‌مونه.|There's a bend in this road for no reason. A tree used to stand there.|این خیابون یه پیچِ بی‌دلیل داره. یه زمانی اون‌جا یه درخت بود.
+- It moves into the way people there still behave.|می‌ره تو رفتارِ آدم‌های همون‌جا.|Yes! They still say, by the cinema. There's been a bank there for years.|آره! هنوز می‌گن «دمِ سینما». سال‌هاست اون‌جا بانکه.
+? If you drew a map of your life, what would be in the centre?|اگه نقشه‌ی زندگیت رو بکشی، وسطش چیه؟
+- My family's house.|خونه‌ی خونواده‌م.|All roads go there. Especially the hungry ones.|همه‌ی راه‌ها به اون‌جا می‌رسه. مخصوصاً راه‌های گرسنه.
+- The street where I grew up.|کوچه‌ای که توش بزرگ شدم.|And it's much longer on your map than in real life.|و تو نقشه‌ی تو خیلی از واقعیت بزرگ‌تره.
+- Probably a crossroads, with me standing in it, holding everybody up.|احتمالاً یه چهارراه که خودم وسطش وایسادم و راهِ همه رو بند آوردم.|Beep, beep! No hurry. We've all stood there.|بوق بوق! عجله نکن. همه‌مون اون‌جا وایسادیم.
+! Describe a place that exists only in your memory now.|جایی رو توصیف کن که الان فقط تو خاطره‌ت هست.|I've added it to my map. Now two of us can find it.|به نقشه‌م اضافه‌ش کردم. حالا دو نفریم که بلدیم پیداش کنیم.
+
+# C1|مقصد
+? People say it's the journey that matters, not the destination. In my job, that's a dangerous thing to say. What's your honest view?|می‌گن مهم سفره، نه مقصد. تو شغلِ من این حرفِ خطرناکیه. نظرِ صادقانه‌ت چیه؟
+- The destination matters more.|مقصد مهم‌تره.|Thank you! Nobody has ever paid me to enjoy the traffic.|ممنون! هیچ‌کس تا حالا به من پول نداده که از ترافیک لذت ببره.
+- They both matter.|هر دو مهمن.|A diplomat in my taxi! Water? Nuts?|یه دیپلمات تو تاکسیِ من! آب؟ آجیل؟
+- We say it to console ourselves when we suspect we're lost.|این رو برای دلداریِ خودمون می‌گیم، وقتی شک داریم گم شدیم.|Ha! I've said it four times this week, always near the same bridge.|ها! این هفته چهار بار گفتمش، هر بار هم نزدیکِ همون پل.
+? Have you ever arrived somewhere and felt disappointed?|تا حالا به جایی رسیدی و ناامید شدی؟
+- Yes, at a famous beach.|آره، یه ساحلِ معروف.|Too many towels, not enough sea.|حوله زیاد، دریا کم.
+- Yes, when I got the job I wanted.|آره، وقتی کاری رو که می‌خواستم گرفتم.|The top of the hill, and then you see the next hill.|بالای تپه می‌رسی، بعد تپه‌ی بعدی رو می‌بینی.
+- Often, because I'd already lived there in my imagination.|زیاد، چون تو خیالم قبلاً اون‌جا زندگی کرده بودم.|And the real place can't compete. The parking is always worse.|و جای واقعی نمی‌تونه رقابت کنه. پارکینگش همیشه بدتره.
+! Where are you heading in your life these days?|این روزها تو زندگیت داری کجا می‌ری؟|I don't know the way either, but I'm happy to drive.|من هم راهش رو بلد نیستم، ولی با کمالِ میل می‌رونم.
+# B1|خواننده‌ی معروف تو تاکسی
+? A famous singer got into my taxi, and I sang for him the whole way! He gave me money to stop. Was that a compliment?|یه خواننده‌ی معروف سوارِ تاکسیم شد و کلِ راه براش خوندم! پول داد که ساکت بشم. تعریف حساب می‌شه؟
+- Yes, you're a paid singer now.|آره، الان خواننده‌ی حقوق‌بگیری.|I never thought of it like that! I need a manager.|این‌جوری بهش نگاه نکرده بودم! یه مدیربرنامه لازم دارم.
+- No, I think his ears were hurting.|نه، فکر کنم گوشش درد گرفته بود.|He did look out of the window with tears in his eyes.|راستش با چشمِ پر از اشک بیرون رو نگاه می‌کرد.
+- It means your silence is worth more than most people's songs.|یعنی سکوتت از آهنگِ خیلی‌ها باارزش‌تره.|I'll put that on my album. Volume one: silence.|می‌ذارمش رو آلبومم. شماره‌ی یک: سکوت.
+? What would you do if you met a famous person in a taxi?|اگه تو تاکسی یه آدمِ معروف ببینی چی‌کار می‌کنی؟
+- I'd ask for a photo.|عکس می‌خوام.|He'll be in it with one eye closed. They always are.|تو عکس یه چشمش بسته‌ست. همیشه همینن.
+- I'd say hello and leave them in peace.|سلام می‌کنم و راحتش می‌ذارم.|That's class! I should try it. No, I can't.|چه باکلاس! باید امتحانش کنم. نه، نمی‌تونم.
+- I'd ask them something that nobody ever asks, like their favourite soup.|یه چیزی می‌پرسم که هیچ‌کس نمی‌پرسه، مثلاً سوپِ محبوبشون.|And that's how you become friends with a king.|با پادشاه‌ها همین‌جوری رفیق می‌شن.
+! Which famous person would you like to drive around your city?|دوست داری کدوم آدمِ معروف رو تو شهرتون بچرخونی؟|I'm in! You talk, I drive, and nobody sings. Maybe.|من پایه‌ام! تو حرف بزن، من می‌رونم، هیچ‌کس هم نمی‌خونه. شاید.
+
+# B1|مدرسه‌ی تاکسی‌ران‌ها
+? I'm teaching a young man to be a taxi driver. Lesson one: how to listen without falling asleep. What should lesson two be?|دارم به یه جوون تاکسی‌رانی یاد می‌دم. درسِ اول: چه‌جوری گوش بدیم و خوابمون نبره. درسِ دوم چی باشه؟
+- How to be patient in traffic.|چه‌جوری تو ترافیک صبور باشه.|We practised. He bit the steering wheel.|تمرین کردیم. فرمون رو گاز گرفت.
+- How to help people with their bags.|چه‌جوری به مردم تو بردنِ کیسه‌ها کمک کنه.|Bend the knees, smile, and never ask what's inside.|زانوها خم، لبخند، هیچ‌وقت هم نپرس توش چیه.
+- When to give advice, and when to just turn up the radio.|کِی نصیحت کنه و کِی فقط صدای رادیو رو زیاد کنه.|That's not lesson two. That's the final exam!|این درسِ دوم نیست. امتحانِ آخره!
+? What makes somebody a good teacher?|چی یه نفر رو معلمِ خوبی می‌کنه؟
+- They explain things clearly.|واضح توضیح می‌ده.|I explain with my hands. That's why we hit the dustbin.|من با دستام توضیح می‌دم. برای همین خوردیم به سطلِ آشغال.
+- They don't get angry.|عصبانی نمی‌شه.|I'm calm! This vein on my head is just decoration.|من آرومم! این رگِ گردنم فقط تزئینیه.
+- They let you make the mistake while it's still a small one.|می‌ذاره تا اشتباه کوچیکه خودت بکنیش.|A small one. Yes. The dustbin was perfect for that.|کوچیک. آره. سطلِ آشغال برای همین خوب بود.
+! If you could teach one lesson to everybody, what would it be?|اگه می‌تونستی به همه یه درس بدی، چی بود؟|Class is over! Everybody out, and close the door gently.|کلاس تمومه! همه بیرون، در رو هم آروم ببندین.

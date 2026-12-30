@@ -3,7 +3,7 @@
 // چیزی که همه می‌بینند: اسم مستعار، ظاهر آدمک و جایش در شهر. صدای گفت‌وگو قبل از بیرون رفتن از گوشی رمز می‌شود
 // (ECDH + AES-GCM) و دو طرف مستقیم به هم وصل نمی‌شوند، پس نشانی اینترنتی (IP) کسی به آن یکی نمی‌رسد.
 const Khat = (() => {
-const VER = '3', ROOT = 'porharf/' + VER + '/', CAP = 16;
+const VER = '4', ROOT = 'porharf/' + VER + '/', CAP = 22;
 const BROKERS = [['wss://public.cloud.shiftr.io', 'public', 'public'], ['wss://broker.emqx.io:8084/mqtt'], ['wss://broker.hivemq.com:8884/mqtt']];
 const E = new TextEncoder, U = new TextDecoder, code = n => { const a = crypto.getRandomValues(new Uint8Array(n)); return [...a].map(v => 'abcdefghijklmnopqrstuvwxyz234567'[v & 31]).join('') };
 const b64 = u => btoa(String.fromCharCode(...u)), un64 = s => Uint8Array.from(atob(s), c => c.charCodeAt(0));
@@ -45,7 +45,7 @@ const clean = s => [...String(s ?? '').replace(/[^\p{L}\p{M}\p{N}\u200c ]/gu, ''
 const int = (v, a, b) => Number.isInteger(v) && v >= a && v <= b ? v : a, num = (v, m) => Number.isFinite(v) ? Math.max(-m, Math.min(m, v)) : 0;
 function norm(d) {
   if (!d || typeof d !== 'object' || !Array.isArray(d.l) || !Array.isArray(d.p)) return null;
-  return { n: clean(d.n) || 'مسافر', l: [int(d.l[0], 0, 3), int(d.l[1], 0, 10), int(d.l[2], 0, 6), int(d.l[3], 0, 9), int(d.l[4], 0, 11), int(d.l[5], 0, 4), int(d.l[6], 0, 4)], p: [num(d.p[0], 60), num(d.p[1], 60), num(d.p[2], 7), num(d.p[3], 16), num(d.p[4], 16)], s: int(d.s, 0, 2), o: d.o === 1, b: int(d.b, 0, 22), f: int(d.f, 0, 999) };
+  return { n: clean(d.n) || 'مسافر', l: [int(d.l[0], 0, 3), int(d.l[1], 0, 10), int(d.l[2], 0, 6), int(d.l[3], 0, 9), int(d.l[4], 0, 11), int(d.l[5], 0, 4), int(d.l[6], 0, 4)], p: [num(d.p[0], 150), num(d.p[1], 160), num(d.p[2], 7), num(d.p[3], 16), num(d.p[4], 16)], s: int(d.s, 0, 2), o: d.o === 1, b: int(d.b, 0, 99), f: int(d.f, 0, 999), a: int(d.a, 0, 499), e: int(d.e, 0, 999) };
 }
 
 function start(uid, cb) { // cb: change(), ask(call), open می‌گوید الان می‌شود دعوت گرفت یا نه
@@ -54,7 +54,8 @@ function start(uid, cb) { // cb: change(), ask(call), open می‌گوید ال�
   const links = BROKERS.map((u, n) => link(n, u, topics, () => [shardT(), JSON.stringify({ i: id, w: 1 })], busy, got, () => { if (links.some(l => l.up)) { joined ||= Date.now(); send() } cb.change() }));
   const put = (t, o) => { const s = JSON.stringify(o); for (const l of links) l.pub(t, s) };
   const add = t => { topics.add(t); for (const l of links) l.sub(t, 1) }, del = t => { topics.delete(t); for (const l of links) l.sub(t) };
-  function enter(n) { if (shard) { put(shardT(), { i: id, c: ++c, bye: 1 }); del(shardT()) } shard = n; P.clear(); add(shardT()); joined = links.some(l => l.up) ? Date.now() : 0; send(); cb.change() }
+  const ballT = () => shardT() + '/b'; // توپِ گل‌کوچیک
+  function enter(n) { if (shard) { put(shardT(), { i: id, c: ++c, bye: 1 }); del(shardT()); del(ballT()) } shard = n; P.clear(); add(shardT()); add(ballT()); joined = links.some(l => l.up) ? Date.now() : 0; send(); cb.change() }
   function send() { if (!my || !shard) return; sent = Date.now(); sentAt.set(++c, sent); if (sentAt.size > 40) sentAt.delete(sentAt.keys().next().value); put(shardT(), { i: id, c, d: my }) }
   function got(n, t, b) {
     if (call && t === call.topic) return call.got(n, b);
@@ -63,6 +64,7 @@ function start(uid, cb) { // cb: change(), ask(call), open می‌گوید ال�
     if (m.i === id) { const s = sentAt.get(m.c); if (s) { const r = Date.now() - s, l = links[n]; l.rt = l.rt ? l.rt * .7 + r * .3 : r } return }
     if (away.has(m.i.split('-')[0])) return;
     if (t === inbox(id)) return letter(m);
+    if (t === ballT()) return P.has(m.i) ? cb.cast?.(m.i, m) : 0;
     if (t !== shardT()) return; const o = P.get(m.i);
     if (m.w === 1) { if (o) o.t = Math.min(o.t, Date.now() - 20000); return }
     if (!Number.isInteger(m.c) || o && m.c <= o.c) return;
@@ -111,7 +113,7 @@ function start(uid, cb) { // cb: change(), ask(call), open می‌گوید ال�
   }
   add(inbox(id)); enter(1);
   return { id, links, peers: () => P, state: () => links.some(l => l.up) ? 'on' : 'wait', busy: () => !!call,
-    set(d, now) { my = d; if (now) send() }, since: () => Date.now() - sent,
+    set(d, now) { my = d; if (now) send() }, cast(m) { if (shard) put(ballT(), { i: id, ...m }) }, since: () => Date.now() - sent,
     invite(i) { const p = P.get(i); if (!p || call) return null; call = make(0, i, code(12), p.d); call.ring(); return call },
     block(i) { const u = i.split('-')[0]; away.add(u); for (const k of P.keys()) if (k.startsWith(u + '-')) P.delete(k); cb.change(); return u }, away };
 }

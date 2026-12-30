@@ -1,0 +1,547 @@
+# A1|دندونِ لق
+? Look! My tooth is moving! Do you want to see?|ببین! دندونم لق شده! می‌خوای ببینی؟
+- Wow, yes!|وای، آره!|Look, look! It goes left, it goes right!|ببین، ببین! می‌ره چپ، می‌ره راست!
+- Does it hurt?|درد می‌کنه؟|No! It is like a little swing.|نه! مثلِ یه تابِ کوچولوئه.
+- Your tooth is dancing.|دندونت داره می‌رقصه.|Ha ha! Yes! It likes your music.|هاها! آره! از آهنگِ تو خوشش اومده.
+? What do I do when it falls?|وقتی بیفته چی‌کارش کنم؟
+- Put it under your pillow.|بذارش زیرِ بالشت.|Then I get a coin! My friend got two.|بعد یه سکه می‌گیرم! دوستم دو تا گرفت.
+- Keep it in a box.|بذارش تو یه جعبه.|I have a box! It has a dead bee in it. Hello, bee.|یه جعبه دارم! توش یه زنبورِ مرده‌ست. سلام زنبور.
+- Plant it, and you will have a tooth tree.|بکارش، درختِ دندون درمی‌آد.|A tooth tree! It can bite my brother!|درختِ دندون! می‌تونه داداشم رو گاز بگیره!
+! What did you do with your baby teeth?|با دندون‌های شیریت چی‌کار کردی؟|I will do that too! Wait... no, it is still in.|من هم همین کار رو می‌کنم! صبر کن... نه، هنوز نیفتاده.
+
+# A1|بادکنک
+? I have three balloons. Which one do you want: red, blue or green?|سه تا بادکنک دارم. کدوم رو می‌خوای: قرمز، آبی یا سبز؟
+- The red one, please.|قرمز، لطفاً.|Here! Don't let go! Oh. Bye bye, red one.|بیا! ولش نکنی! اوه. خداحافظ قرمز.
+- The blue one.|آبی.|Blue is my second best. Purple is first, but I don't have it.|آبی دومیمه. اول بنفشه، ولی ندارمش.
+- You keep them. I will hold your hand.|مالِ خودت. من دستت رو می‌گیرم.|Then we can fly together!|پس با هم پرواز می‌کنیم!
+? If I have one hundred balloons, can I fly?|اگه صد تا بادکنک داشته باشم، می‌تونم پرواز کنم؟
+- Yes, I think so.|آره، فکر کنم.|I will go up and say hello to the birds.|می‌رم بالا به پرنده‌ها سلام می‌کنم.
+- No, you need more.|نه، بیشتر لازم داری.|Two hundred? I have three. I am close!|دویست تا؟ سه تا دارم. نزدیکم!
+- Yes, but take a sandwich with you.|آره، ولی یه ساندویچ با خودت ببر.|And one for Pashmak. He is heavy.|یکی هم برای پشمک. اون سنگینه.
+! What colours do you see around you now?|الان دور و برت چه رنگ‌هایی می‌بینی؟|You are good at colours! Better than Pashmak.|تو رنگ‌ها خوبی! از پشمک بهتر.
+
+# A1|بستنی
+? What is the best ice cream? Chocolate, strawberry or saffron?|بهترین بستنی کدومه؟ شکلاتی، توت‌فرنگی یا زعفرونی؟
+- Chocolate!|شکلاتی!|Yes! It goes on your nose, and nobody sees it.|آره! می‌ره رو دماغت و هیچ‌کس نمی‌بینه.
+- Saffron, with pistachios.|زعفرونی، با پسته.|My grandma likes that. You are a young grandma.|مامان‌بزرگم اون رو دوست داره. تو یه مامان‌بزرگِ جوونی.
+- All three, in one very tall cone.|هر سه تا، تو یه قیفِ خیلی بلند.|It is taller than me! Hold it! Hold it!|از من بلندتره! بگیرش! بگیرش!
+? It is falling! What do we do?|داره می‌ریزه! چی‌کار کنیم؟
+- Eat it fast!|تندتند بخورش!|My head! My head is cold!|سرم! سرم یخ کرد!
+- Get a spoon.|یه قاشق بیار.|Too late. Pashmak has it now. He is happy.|دیر شد. دستِ پشمکه. خوشحاله.
+- Say goodbye to it.|باهاش خداحافظی کن.|Bye, ice cream. You were a good friend.|خداحافظ بستنی. دوستِ خوبی بودی.
+! What do you like to eat on a hot day?|روزِ گرم دوست داری چی بخوری؟|Can we buy that? I have one coin and a button.|می‌شه بخریمش؟ یه سکه دارم و یه دکمه.
+
+# A1|نقاشیِ تو
+? I made a picture of you! Do you like it?|نقاشیت رو کشیدم! دوستش داری؟
+- It is beautiful!|خیلی قشنگه!|You have six fingers, because you are special.|شیش تا انگشت داری، چون خاصی.
+- Why is my hair green?|چرا موهام سبزه؟|I don't have a black pen. Pashmak ate it.|مدادِ مشکی ندارم. پشمک خوردش.
+- Is that me or a potato?|این منم یا سیب‌زمینی؟|You are a very pretty potato!|تو یه سیب‌زمینیِ خیلی خوشگلی!
+? Now you make one of me! What do you need?|حالا تو من رو بکش! چی لازم داری؟
+- A big paper.|یه کاغذِ بزرگ.|Here! It is my homework, but it is big.|بیا! مشقمه، ولی بزرگه.
+- A red pen for your shoes.|یه مدادِ قرمز برای کفشات.|My shoes are fast. Make them fast!|کفشام سریعن. سریع بکششون!
+- I need you to stop jumping.|لازمه که نپری.|I am not jumping. The floor is jumping.|من نمی‌پرم. زمین داره می‌پره.
+! What can you draw well?|چی رو خوب نقاشی می‌کنی؟|Teach me! I can only do cats and potatoes.|یادم بده! من فقط گربه و سیب‌زمینی بلدم.
+
+# A1|گاو چی می‌گه؟
+? Let's play! What does a cow say?|بیا بازی! گاو چی می‌گه؟
+- Moo!|ما!|Yes! Do it again. Louder!|آره! دوباره بگو. بلندتر!
+- It says hello in cow.|به زبونِ گاوی سلام می‌کنه.|Moo means hello, and moo moo means where is my dinner.|ما یعنی سلام، ما ما یعنی شامم کو.
+- It says, please don't drink my milk.|می‌گه لطفاً شیرم رو نخورین.|Oh no. Sorry, cow. It is too good.|ای وای. ببخشید گاو. خیلی خوشمزه‌ست.
+? And what does a fish say?|ماهی چی می‌گه؟
+- Nothing!|هیچی!|Wrong! It says blub. You must listen better.|غلط! می‌گه بلوپ. باید بهتر گوش بدی.
+- Blub, blub.|بلوپ بلوپ.|You speak fish! Do you want to be my friend?|تو ماهی‌زبونی! دوستم می‌شی؟
+- It says, it's very wet in here.|می‌گه این‌جا خیلی خیسه.|Ha ha ha! I will tell my teacher that one!|هاهاها! این رو به معلمم می‌گم!
+! What animal do you want to be? Why?|دوست داری چه حیوونی باشی؟ چرا؟|I want to be a cat, but with hands.|من می‌خوام گربه باشم، ولی دست هم داشته باشم.
+
+# A1|قایم‌باشک
+? Hide and seek! I count to ten. One, two, five, nine, ten! Where are you?|قایم‌باشک! تا ده می‌شمرم. یک، دو، پنج، نُه، ده! کجایی؟
+- That was too fast!|خیلی تند شمردی!|I know some numbers. Not all of them.|چند تا عدد بلدم. نه همه‌شون رو.
+- I am behind the tree.|پشتِ درختم.|You can't tell me! Now I must pretend.|نباید بگی! حالا باید وانمود کنم نمی‌دونم.
+- I am not here. I am in Paris.|من این‌جا نیستم. پاریسم.|Paris has your shoes! I can see them!|کفشات تو پاریسه! دارم می‌بینمشون!
+? Found you! Now I hide. Can you see me?|پیدات کردم! حالا من قایم می‌شم. من رو می‌بینی؟
+- No, where is Golnar?|نه، گلنار کجاست؟|I am here! Behind this small flower!|این‌جام! پشتِ این گلِ کوچیک!
+- I can see your hat.|کلاهت رو می‌بینم.|That is not my hat. That is a red bird. Tweet!|اون کلاهِ من نیست. یه پرنده‌ی قرمزه. جیک!
+- I can hear somebody laughing.|صدای خنده‌ی یکی می‌آد.|It is not me! Hee hee! It is the tree!|من نیستم! هی‌هی! درخته!
+! Where is a good place to hide in your house?|تو خونه‌تون کجا خوبه قایم بشی؟|I would find you in one second. I would call your name for food!|یه ثانیه‌ای پیدات می‌کنم. می‌گم غذا حاضره!
+
+# A1|کفشِ نو
+? Look at my new shoes! They have lights! What do you think?|کفشِ نوم رو ببین! چراغ داره! نظرت چیه؟
+- They are great!|عالین!|Watch! When I jump, they go blink, blink!|نگاه کن! وقتی می‌پرم چشمک می‌زنن!
+- Are they fast?|سریعن؟|Yes! I was slow yesterday. Today I am a car.|آره! دیروز کند بودم. امروز ماشینم.
+- Don't show them to Mister Masoud.|به آقا مسعود نشونشون نده.|Why? Oh! The lights are ON!|چرا؟ اوه! چراغ‌هاش روشنه!
+? Can you tie shoes?|بلدی بندِ کفش ببندی؟
+- Yes. Look, like this.|آره. ببین، این‌جوری.|You make a rabbit ear, and then... I forgot the rabbit.|یه گوشِ خرگوش درست می‌کنی، بعد... خرگوشه یادم رفت.
+- No, I don't like it.|نه، دوست ندارم.|Me too! We need shoes with no strings.|من هم! باید کفشِ بی‌بند داشته باشیم.
+- Yes, but then I can't open them.|آره، ولی بعدش نمی‌تونم بازشون کنم.|Then you sleep with your shoes on? Cool!|پس با کفش می‌خوابی؟ باحاله!
+! What is your favourite thing to wear?|دوست داری چی بپوشی؟|Does it have lights? No? It is still nice.|چراغ داره؟ نه؟ باز هم خوبه.
+
+# A1|چاله‌ی آب
+? Look at this water on the ground! Can we jump in it?|این آبِ رو زمین رو ببین! بپریم توش؟
+- Yes! One, two, three!|آره! یک، دو، سه!|Splash! Again! Again!|شالاپ! دوباره! دوباره!
+- No, my shoes are clean.|نه، کفشام تمیزه.|They are not clean now. Sorry!|دیگه تمیز نیست. ببخشید!
+- Only if it is not deep.|فقط اگه عمیق نباشه.|I put Pashmak in. He came out again. It is okay.|پشمک رو گذاشتم توش. اومد بیرون. طوری نیست.
+? Now I am wet. What will my mum say?|حالا خیس شدم. مامانم چی می‌گه؟
+- She will be angry.|عصبانی می‌شه.|Only with one eye. The other eye laughs.|فقط با یه چشمش. اون یکی چشمش می‌خنده.
+- Tell her it rained.|بگو بارون اومده.|It did rain! Yesterday!|اومده دیگه! دیروز!
+- She will say it is your idea.|می‌گه فکرِ تو بوده.|It WAS your idea. Remember? One, two, three!|فکرِ تو بود دیگه. یادته؟ یک، دو، سه!
+! What do you do on rainy days?|روزهای بارونی چی‌کار می‌کنی؟|You should jump more. It is good for you.|باید بیشتر بپری. برات خوبه.
+
+# A1|یه روز تو مدرسه
+? I go to school in the morning. I sit next to Arash, and he eats erasers. Who sits next to you?|من صبح‌ها می‌رم مدرسه. کنارِ آرش می‌شینم، اون پاک‌کن می‌خوره. کنارِ تو کی می‌شینه؟
+- My friend.|دوستم.|Does your friend eat erasers? No? Lucky.|دوستت پاک‌کن می‌خوره؟ نه؟ خوش به حالت.
+- Nobody. I sit alone.|هیچ‌کس. تنها می‌شینم.|I will come! I am small. I don't need much chair.|من می‌آم! من کوچیکم. جای زیادی نمی‌خوام.
+- I don't go to school now. I am big.|من دیگه مدرسه نمی‌رم. بزرگ شدم.|How big? Can you touch the sky?|چقدر بزرگ؟ دستت به آسمون می‌رسه؟
+? What do you have in your school bag?|تو کیفِ مدرسه‌ت چی داری؟
+- Books and pens.|کتاب و خودکار.|I have a book, a stone and half of a banana.|من یه کتاب دارم، یه سنگ و نصفِ یه موز.
+- My lunch.|ناهارم.|What is it? Can we change? I have the banana.|چیه؟ عوض کنیم؟ من موز دارم.
+- Too many things. It is very heavy.|خیلی چیز. خیلی سنگینه.|My stone is heavy too. His name is Rocky.|سنگِ من هم سنگینه. اسمش راکیه.
+! What do you like the most at school or work?|تو مدرسه یا سرِ کار چی رو بیشتر دوست داری؟|I like the bell. It says, go and play!|من زنگ رو دوست دارم. می‌گه برین بازی!
+
+# A1|وقتِ خواب
+? My mum says it is bedtime. But the sun is still awake! Is it fair?|مامانم می‌گه وقتِ خوابه. ولی خورشید هنوز بیداره! انصافه؟
+- No, it is not fair!|نه، انصاف نیست!|Tell her! I will stand behind you.|بهش بگو! من پشتت وای‌می‌سم.
+- Yes, you need sleep.|آره، به خواب احتیاج داری.|You are on her side! Did she give you cookies?|تو طرفِ اونی! بهت شیرینی داده؟
+- The sun goes to bed very late in summer.|تابستون خورشید خیلی دیر می‌ره بخوابه.|Then the sun is a teenager. My cousin does that.|پس خورشید نوجوونه. پسرعموم همین‌جوریه.
+? Will you tell me a very short story?|یه قصه‌ی خیلی کوتاه برام می‌گی؟
+- A cat found a hat. The end.|یه گربه یه کلاه پیدا کرد. تموم.|That cat was Pashmak! I love it. Again!|اون گربه پشمک بود! عاشقشم. دوباره!
+- Yes. Close your eyes.|آره. چشمات رو ببند.|They are closed. One is a little open.|بستمشون. یکیش یه کوچولو بازه.
+- A girl asked for a story, and then she fell asleep.|یه دختر قصه خواست، بعد خوابش برد.|I know that girl! She is not asleep!|من اون دختره رو می‌شناسم! خواب نیست!
+! What do you do when you are in bed and you can't sleep?|وقتی تو تختی و خوابت نمی‌بره چی‌کار می‌کنی؟|I talk to the ceiling. It is a good listener.|من با سقف حرف می‌زنم. شنونده‌ی خوبیه.
+
+# A1|چند تا انگشت؟
+? I can count to one hundred. Almost! How many fingers do we have, you and me?|تا صد بلدم بشمرم. تقریباً! من و تو با هم چند تا انگشت داریم؟
+- Twenty!|بیست تا!|Twenty! And with our feet?|بیست تا! با پاهامون چی؟
+- Ten and ten.|ده تا و ده تا.|You are good at numbers. Do you want my homework?|تو عددها خوبی. مشقم رو می‌خوای؟
+- Forty, because I count toes too.|چهل تا، چون انگشتِ پا رو هم می‌شمرم.|Wow. You think very big.|وای. چه بزرگ فکر می‌کنی.
+? How many legs does a spider have?|عنکبوت چند تا پا داره؟
+- Eight.|هشت تا.|Eight! It needs eight shoes. Poor mum spider!|هشت تا! هشت تا کفش می‌خواد. بیچاره مامانش!
+- Six.|شیش تا.|No, that is an ant. Don't worry. I tell nobody.|نه، اون مورچه‌ست. نگران نباش. به کسی نمی‌گم.
+- I don't know. I never stay near one.|نمی‌دونم. هیچ‌وقت نزدیکش نمی‌مونم.|I have one in my room. His name is Coco.|من یکی تو اتاقم دارم. اسمش کوکوئه.
+! Count something around you, and tell me!|یه چیزی دور و برت رو بشمر و بهم بگو!|Good job! You get a star. It is a leaf, but it is a star.|آفرین! یه ستاره می‌گیری. برگه، ولی ستاره‌ست.
+
+# A1|شیرِ خیالی
+? Shh! There is a lion in the garden. Can you see him?|هیس! یه شیر تو باغه. می‌بینیش؟
+- Yes! He is big!|آره! بزرگه!|He is not dangerous. He likes jam.|خطرناک نیست. مربا دوست داره.
+- No, I can't see him.|نه، نمی‌بینمش.|Close one eye. Now do you see him?|یه چشمت رو ببند. حالا می‌بینیش؟
+- That is not a lion. That is Pashmak on a box.|اون شیر نیست. پشمکه رو یه جعبه.|Shh! He thinks he is a lion. Be nice.|هیس! خودش فکر می‌کنه شیره. مهربون باش.
+? What do we give him to eat?|چی بهش بدیم بخوره؟
+- Some meat.|یه کم گوشت.|Meat is expensive. How about bread and jam?|گوشت گرونه. نون و مربا چطوره؟
+- Your vegetables.|سبزی‌هات رو.|Yes! Good idea! Mum, the lion ate them!|آره! فکرِ خوبیه! مامان، شیره خوردشون!
+- A small brother.|یه داداشِ کوچیک.|I have one! But I need him on Friday.|یکی دارم! ولی جمعه لازمش دارم.
+! What animals live in your garden, street or park?|تو باغ، کوچه یا پارکِ شما چه حیوونایی هست؟|And a lion? Look again. They are very quiet.|شیر چی؟ دوباره نگاه کن. خیلی ساکتن.
+
+# A2|مشقِ شب
+? My homework says: write about your hero. Can I write about you?|مشقم اینه: درباره‌ی قهرمانت بنویس. درباره‌ی تو بنویسم؟
+- Me? I'm not a hero.|من؟ من که قهرمان نیستم.|You talk to me every day. My teacher says that's nice.|تو هر روز با من حرف می‌زنی. معلمم می‌گه این خیلی خوبه.
+- Yes! What will you write?|آره! چی می‌نویسی؟|My hero is tall. My hero likes tea. That's all I have.|قهرمانم قدبلنده. قهرمانم چای دوست داره. فقط همین‌قدرش رو دارم.
+- Write about your mum. She'll cry, and then you'll get ice cream.|درباره‌ی مامانت بنویس. گریه‌ش می‌گیره، بعد بستنی می‌گیری.|You're so clever! That's why you're my hero.|چه باهوشی! برای همینه که قهرمانمی.
+? What is something that heroes do?|قهرمان‌ها چی‌کار می‌کنن؟
+- They help people.|به مردم کمک می‌کنن.|I helped a snail today. He's across the road now.|من امروز به یه حلزون کمک کردم. الان اون‌ورِ خیابونه.
+- They are not afraid.|نمی‌ترسن.|Not even in the dark? Not even a little?|حتی تو تاریکی؟ حتی یه ذره؟
+- They're afraid, but they do it anyway.|می‌ترسن، ولی باز هم انجامش می‌دن.|Oh! Then I was a hero at the dentist!|اوه! پس من تو دندون‌پزشکی قهرمان بودم!
+! Who is your hero? Tell me two things about them.|قهرمانِ تو کیه؟ دو تا چیز درباره‌ش بگو.|Can they fly? No? It's okay. Mine can't, too.|پرواز هم می‌کنه؟ نه؟ عیبی نداره. مالِ من هم نمی‌تونه.
+
+# A2|فضانورد
+? When I grow up, I'll be an astronaut and a baker. I'll make bread on the moon! Will you come?|بزرگ که شدم، هم فضانورد می‌شم هم نونوا. رو ماه نون می‌پزم! می‌آی؟
+- Yes, I'd love to!|آره، خیلی دوست دارم!|We go on Tuesday. Bring a jacket. My grandma says it's cold.|سه‌شنبه می‌ریم. کاپشن بیار. مامان‌بزرگم می‌گه سرده.
+- How will we get there?|چه‌جوری می‌ریم؟|Reza knows a shortcut.|آقا رضا میون‌بُر بلده.
+- Will the bread fly away?|نون‌ها پرواز نمی‌کنن؟|Yes! You have to catch your sandwich. It's the best part!|چرا! باید ساندویچت رو بگیری. بهترین قسمتش همینه!
+? What should we take to the moon?|چی با خودمون ببریم ماه؟
+- Water and food.|آب و غذا.|And toilet paper. Nobody ever thinks of that.|و دستمال توالت. هیچ‌کس به فکرش نیست.
+- A flag.|یه پرچم.|With Pashmak's face on it!|که عکسِ پشمک روشه!
+- A good book, because the internet is slow there.|یه کتابِ خوب، چون اینترنتِ اون‌جا کنده.|You think of everything. You can be the captain. No, I'm the captain.|فکرِ همه‌جا رو می‌کنی. تو کاپیتان باش. نه، کاپیتان منم.
+! What did you want to be when you were seven?|هفت‌ساله بودی می‌خواستی چی‌کاره بشی؟|You can still do it! I'll help you after school.|هنوز هم می‌تونی! بعد از مدرسه کمکت می‌کنم.
+
+# A2|باشگاهِ مخفی
+? I have a secret club. You need a password to come in. Can you guess it?|من یه باشگاهِ مخفی دارم. برای اومدن تو باید رمز بگی. می‌تونی حدس بزنی؟
+- Is it Pashmak?|پشمک؟|How did you know? Now I have to change it!|از کجا فهمیدی؟ حالا باید عوضش کنم!
+- Is it please?|لطفاً؟|No, but it's a good word. You can come in on one foot.|نه، ولی کلمه‌ی خوبیه. می‌تونی رو یه پا بیای تو.
+- I have a cookie.|من یه شیرینی دارم.|That's it! That's the password! Welcome!|همینه! رمزش همینه! خوش اومدی!
+? In our club, everybody has a secret name. What's yours?|تو باشگاهمون همه یه اسمِ مخفی دارن. مالِ تو چیه؟
+- Captain Banana.|کاپیتان موز.|Captain Banana! You sit next to Princess Potato. That's me.|کاپیتان موز! تو کنارِ پرنسس سیب‌زمینی می‌شینی. اون منم.
+- The Quiet Tiger.|ببرِ ساکت.|Ooh! Say it very quietly. Like that. Perfect.|اوو! خیلی یواش بگو. آها. عالی.
+- I can't tell you. It's secret.|نمی‌تونم بگم. مخفیه.|You're the best member we ever had.|تو بهترین عضوی هستی که داشتیم.
+! What should we do in our secret club?|تو باشگاهِ مخفیمون چی‌کار کنیم؟|Yes! And then cookies. We vote. I win. Cookies!|آره! بعدش هم شیرینی. رأی می‌گیریم. من بردم. شیرینی!
+
+# A2|گلدونِ شکسته
+? I broke my grandma's vase with a ball. I put it together with jam. Will she notice?|با توپ گلدونِ مامان‌بزرگم رو شکستم. با مربا چسبوندمش. می‌فهمه؟
+- Yes, I think so.|آره، فکر کنم.|There are ants on it now. Many ants.|الان روش مورچه‌ست. خیلی مورچه.
+- You should tell her the truth.|باید راستش رو بهش بگی.|But then my stomach feels strange. Is that normal?|ولی اون‌وقت دلم یه جوری می‌شه. طبیعیه؟
+- Not if you turn it around and stand in front of it for ten years.|نه، اگه برعکسش کنی و ده سال جلوش وایسی.|Ten years? I have school on Saturday!|ده سال؟ من شنبه مدرسه دارم!
+? I told her. She hugged me! Why wasn't she angry?|بهش گفتم. بغلم کرد! چرا عصبانی نشد؟
+- Because you were honest.|چون راستش رو گفتی.|So honest is better than jam. Okay!|پس راستگویی از مربا بهتره. باشه!
+- Because she loves you more than a vase.|چون تو رو بیشتر از گلدون دوست داره.|How many vases am I? Ten? A hundred?|من چند تا گلدون می‌ارزم؟ ده تا؟ صد تا؟
+- Maybe she never liked that vase.|شاید هیچ‌وقت از اون گلدون خوشش نمی‌اومده.|She said, thank you, my darling. I think you're right!|گفت مرسی عزیزم. فکر کنم راست می‌گی!
+! Tell me about something you broke when you were little.|از چیزی بگو که بچه بودی شکستی.|Oops! Did you use jam? Nobody uses jam.|اوپس! با مربا چسبوندی؟ هیچ‌کس با مربا نمی‌چسبونه.
+
+# A2|هیولای زیرِ تخت
+? There's a monster under my bed. His name is Bobo. He's scared of me! What should I do?|یه هیولا زیرِ تختمه. اسمش بوبوئه. از من می‌ترسه! چی‌کار کنم؟
+- Be nice to him.|باهاش مهربون باش.|I gave him my sock. He said thank you. In monster.|جورابم رو دادم بهش. تشکر کرد. به زبونِ هیولایی.
+- Sing him a song.|براش آواز بخون.|He sings with me! My mum says, who is singing so low?|با من می‌خونه! مامانم می‌گه کی داره با صدای کلفت می‌خونه؟
+- Tell him that there's no human on the bed.|بهش بگو هیچ آدمی رو تخت نیست.|Ha ha! That's what my mum says to me about him!|هاها! مامانم درباره‌ی اون همین رو به من می‌گه!
+? What does Bobo eat, do you think?|فکر می‌کنی بوبو چی می‌خوره؟
+- Socks!|جوراب!|YES! That's where they go! Only the left ones.|آره! پس جوراب‌ها همون‌جا می‌رن! فقط لنگه‌چپ‌ها.
+- Bad dreams.|خواب‌های بد.|Then he's a good monster. He can stay.|پس هیولای خوبیه. می‌تونه بمونه.
+- Dust, homework, and one slipper every month.|خاک، مشق، و ماهی یه لنگه دمپایی.|I'll tell Mister Masoud. No, I won't. He'll shout at Bobo.|به آقا مسعود می‌گم. نه، نمی‌گم. سرِ بوبو داد می‌زنه.
+! What were you afraid of when you were little?|کوچیک بودی از چی می‌ترسیدی؟|Did you give it a name? It helps!|براش اسم گذاشتی؟ کمک می‌کنه!
+
+# A2|چوبِ جادو
+? This is a magic stick. You get three wishes, but they must be small. What's the first one?|این یه چوبِ جادوئه. سه تا آرزو داری، ولی باید کوچیک باشن. اولیش چیه؟
+- I want a cup of tea.|یه استکان چای می‌خوام.|Abracadabra! Look, Rahmat is coming! It works!|اجی مجی! ببین، مش رحمت داره می‌آد! جواب داد!
+- I want a day off.|یه روز تعطیلی می‌خوام.|Abracadabra! It's Friday soon. I did that.|اجی مجی! به زودی جمعه‌ست. کارِ من بود.
+- I'd like my keys to come when I call them.|می‌خوام کلیدهام رو که صدا می‌زنم بیان.|Keys! Come here! They're shy. Try tomorrow.|کلیدها! بیاین این‌جا! خجالتی‌ان. فردا امتحان کن.
+? Now make a wish for somebody else!|حالا یه آرزو برای یکی دیگه بکن!
+- I wish that my mum could rest.|کاش مامانم بتونه استراحت کنه.|That's the nicest one! The stick got warm.|این قشنگ‌ترینشه! چوبه گرم شد.
+- I wish that Masoud had a big smile.|کاش مسعود یه لبخندِ گنده داشت.|I'm trying... It's hard... One side moved!|دارم سعی می‌کنم... سخته... یه طرفش تکون خورد!
+- I wish that everybody got one good surprise today.|کاش امروز همه یه غافلگیریِ خوب داشته باشن.|Done! Look in your pocket tonight. Maybe.|شد! امشب تو جیبت رو نگاه کن. شاید.
+! If you had real magic for one hour, what would you do?|اگه یه ساعت جادوی واقعی داشتی چی‌کار می‌کردی؟|I would make you seven again, so we could play.|من تو رو دوباره هفت‌ساله می‌کردم که بازی کنیم.
+# A2|معلمم رباته؟
+? I think my teacher is a robot. She never sleeps, and she sees everything! How can I find out?|فکر کنم معلمم رباته. هیچ‌وقت نمی‌خوابه و همه‌چی رو می‌بینه! چه‌جوری بفهمم؟
+- Give her some soup.|بهش سوپ بده.|She ate it all. Robots can't eat soup! Or can they?|همه‌ش رو خورد. ربات که سوپ نمی‌خوره! یا می‌خوره؟
+- Tell her a joke.|براش جوک بگو.|She laughed like this: ha, ha, ha. Very strange!|این‌جوری خندید: ها، ها، ها. خیلی عجیبه!
+- Look for a button behind her ear.|پشتِ گوشش دنبالِ دکمه بگرد.|I looked. She has an earring. That's what a robot would say!|نگاه کردم. گوشواره داشت. ربات هم باشه همین رو می‌گه!
+? If I had a robot, it would do my homework. What would your robot do?|اگه من ربات داشتم، مشقام رو می‌نوشت. رباتِ تو چی‌کار می‌کرد؟
+- Clean my room.|اتاقم رو تمیز می‌کرد.|And where would it put the dust? In its tummy?|خاک‌ها رو کجا می‌ریخت؟ تو شکمش؟
+- Make breakfast.|صبحونه درست می‌کرد.|With eggs? Tell it to be careful. Eggs are babies.|با تخم‌مرغ؟ بگو مواظب باشه. توشون جوجه‌ست.
+- It would go to work, and I'd go to the park.|اون می‌رفت سرِ کار، من می‌رفتم پارک.|Yes! And we'd play, and the robot would be tired.|آره! ما بازی می‌کردیم، رباته خسته می‌شد.
+! Tell me about a funny teacher you had.|از یه معلمِ بامزه که داشتی بگو.|Was that one a robot, too? I think there are many.|اون هم ربات بود؟ فکر کنم زیادن.
+
+# A2|دکه‌ی لیموناد
+? I'm selling lemonade! One glass is two coins, and three glasses are ten coins. Do you want some?|لیموناد می‌فروشم! یه لیوان دو سکه، سه تا لیوان ده سکه. می‌خوای؟
+- One glass, please.|یه لیوان، لطفاً.|Here you are! There's a small fly in it. She's swimming.|بفرما! یه مگسِ کوچولو توشه. داره شنا می‌کنه.
+- Three glasses should be cheaper!|سه تا که باید ارزون‌تر باشه!|Why? It's more work! My arms are small!|چرا؟ کارش بیشتره! دستای من کوچولوئه!
+- I'll take three single glasses, then.|پس سه تا لیوانِ تکی می‌خوام.|Six coins... Wait. How did you do that? Are you a wizard?|شیش سکه... صبر کن. چی‌کار کردی؟ جادوگری؟
+? Nobody is buying my lemonade. What can I do?|هیچ‌کس لیمونادم رو نمی‌خره. چی‌کار کنم؟
+- Make a big sign.|یه تابلوی گنده درست کن.|I did! It says LEMONADE. The N is backwards. It's art.|کردم! نوشته لیموناد. نونش برعکسه. هنریه.
+- Smile at people.|به مردم لبخند بزن.|Like this? My teeth are missing. They give me money and run!|این‌جوری؟ دندون ندارم. پول می‌دن و فرار می‌کنن!
+- Ask Pashmak to dance next to you.|به پشمک بگو کنارت برقصه.|He danced! Then he sat in the lemonade.|رقصید! بعد نشست تو لیموناد.
+! What would you sell if you had a small shop for one day?|اگه یه روز یه مغازه‌ی کوچیک داشتی چی می‌فروختی؟|I'd come first! Do you take buttons?|من اول می‌اومدم! دکمه هم قبول می‌کنی؟
+
+# A2|نقشه‌ی گنج
+? I found a treasure map! It says: ten steps from the big tree, then jump. Are you coming?|یه نقشه‌ی گنج پیدا کردم! نوشته: ده قدم از درختِ بزرگ، بعد بپر. می‌آی؟
+- Yes! One, two, three...|آره! یک، دو، سه...|My steps are small. We need twenty of mine!|قدم‌های من کوچیکه. بیست تا از مالِ من می‌خواد!
+- Who made this map?|این نقشه رو کی کشیده؟|I did. Yesterday. But I forgot where it is!|خودم. دیروز. ولی یادم رفته کجاست!
+- Only if we share the gold.|فقط اگه طلاها رو تقسیم کنیم.|Half for you, half for me, and half for Pashmak.|نصفش مالِ تو، نصفش مالِ من، نصفش هم مالِ پشمک.
+? Look, a box! What do you think is in it?|ببین، یه جعبه! فکر می‌کنی توش چیه؟
+- Gold!|طلا!|It's yellow! It's... old cheese. Pashmak is very happy.|زرده! این... پنیرِ کهنه‌ست. پشمک خیلی خوشحاله.
+- A letter from a pirate.|نامه‌ی یه دزدِ دریایی.|It says, buy milk. Pirates need milk, too.|نوشته شیر بخر. دزدهای دریایی هم شیر لازم دارن.
+- All the socks that we lost.|همه‌ی جوراب‌هایی که گم کردیم.|Bobo's treasure! We must give it back quietly.|گنجِ بوبو! باید یواشکی پسش بدیم.
+! If you hid a treasure box, what would you put in it?|اگه یه جعبه‌ی گنج قایم کنی، چی توش می‌ذاری؟|I won't tell anybody where it is. Because I forgot already.|به کسی نمی‌گم کجاست. چون از الان یادم رفت.
+
+# A2|چرا سبزی؟
+? My mum says that broccoli makes me strong. It looks like a small tree! Do you eat trees?|مامانم می‌گه بروکلی قویم می‌کنه. شکلِ یه درختِ کوچولوئه! تو درخت می‌خوری؟
+- Yes, I like broccoli.|آره، من بروکلی دوست دارم.|Are you a giraffe? Show me your neck!|زرافه‌ای؟ گردنت رو نشون بده!
+- Pretend you're a dinosaur.|وانمود کن دایناسوری.|Roar! I ate the whole forest! Mum, look!|غررر! کلِ جنگل رو خوردم! مامان، ببین!
+- Put some cheese on it, and close your eyes.|یه کم پنیر بذار روش و چشمات رو ببند.|Cheese on a tree. Is that why it's called a tree house?|پنیر رو درخت. برای همین بهش می‌گن خونه‌ی درختی؟
+? What food did you hate when you were small?|کوچیک بودی از چه غذایی بدت می‌اومد؟
+- Onions.|پیاز.|Me too! They're angry vegetables.|من هم! سبزیِ عصبانی‌ان.
+- Fish.|ماهی.|They look at you! With one eye! Like, hello, why?|نگات می‌کنن! با یه چشم! انگار می‌گن سلام، چرا؟
+- I liked everything, so nobody believed I was a child.|من همه‌چی دوست داشتم، برای همین کسی باور نمی‌کرد بچه‌م.|Were you a grandma when you were five?|تو پنج‌سالگی مامان‌بزرگ بودی؟
+! What food do you want to eat every day?|دوست داری هر روز چه غذایی بخوری؟|Every day? Even on Tuesdays? Me too!|هر روز؟ حتی سه‌شنبه‌ها؟ من هم!
+
+# A2|بچه‌ی جدیدِ کلاس
+? There's a new girl in my class. She doesn't speak to anybody. How can I be her friend?|یه دخترِ جدید اومده کلاسمون. با هیچ‌کس حرف نمی‌زنه. چه‌جوری باهاش دوست بشم؟
+- Say hello and tell her your name.|سلام کن و اسمت رو بگو.|I said, hello, I'm Golnar, and I have a cat! All in one breath!|گفتم سلام من گلنارم و یه گربه دارم! همه‌ش تو یه نفس!
+- Share your food with her.|خوراکیت رو باهاش تقسیم کن.|I gave her the big half. It was really hard.|نصفه‌ی بزرگه رو دادم بهش. خیلی سخت بود.
+- Sit next to her and draw. You don't have to talk.|بشین کنارش و نقاشی بکش. لازم نیست حرف بزنی.|She drew a cat, too! Now we have two cats and one friend.|اون هم گربه کشید! حالا دو تا گربه داریم و یه دوست.
+? Is it easy for you to make new friends?|دوستِ جدید پیدا کردن برات آسونه؟
+- Yes, I like people.|آره، آدم‌ها رو دوست دارم.|I like people and snails. Snails are better at listening.|من آدم‌ها و حلزون‌ها رو دوست دارم. حلزون‌ها بهتر گوش می‌دن.
+- No, I'm a bit shy.|نه، یه کم خجالتی‌ام.|But you talk to me! So you're only shy on the outside.|ولی با من که حرف می‌زنی! پس فقط بیرونت خجالتیه.
+- It takes a long time, but then they stay.|خیلی طول می‌کشه، ولی بعدش می‌مونن.|Like glue! Good glue, not the school one.|مثلِ چسب! چسبِ خوب، نه اونی که تو مدرسه‌ست.
+! How did you meet your best friend?|با بهترین دوستت چه‌جوری آشنا شدی؟|Was there a cat? There's usually a cat.|گربه هم بود؟ معمولاً یه گربه هست.
+
+# A2|نامه به ماه
+? I'm writing a letter to the moon. Dear Moon, why are you sometimes small? What else should I ask?|دارم برای ماه نامه می‌نویسم. ماهِ عزیز، چرا گاهی کوچیکی؟ دیگه چی ازش بپرسم؟
+- Ask if she's cold.|بپرس سردته یا نه.|Are you cold? You have no hat. Love, Golnar.|سردته؟ کلاه نداری. دوستت دارم، گلنار.
+- Ask what she does in the day.|بپرس روزها چی‌کار می‌کنه.|I think she sleeps. Or she goes to the other side to work.|فکر کنم می‌خوابه. یا می‌ره اون‌ور کار کنه.
+- Ask her if she can see your house from there.|بپرس از اون‌جا خونه‌تون رو می‌بینه یا نه.|I'll put a drawing on the roof, so she knows it's me.|یه نقاشی می‌ذارم رو پشت‌بوم که بدونه منم.
+? Which stamp does the moon like?|ماه چه تمبری دوست داره؟
+- One with a star.|تمبرِ ستاره‌دار.|I made one! It has glue and a bit of jam.|یکی درست کردم! چسب داره و یه کم مربا.
+- The moon doesn't need a stamp.|ماه تمبر نمی‌خواد.|Is it free? The post office is very nice to the moon!|مجانیه؟ پست چقدر با ماه مهربونه!
+- One that's very sticky, because it's a long way up.|یه تمبرِ خیلی چسبناک، چون راهش درازه.|Four hundred thousand kilometres! My dad told me. That's many bus stops.|چهارصد هزار کیلومتر! بابام گفت. خیلی ایستگاهِ اتوبوسه.
+! If you could write to anything, like a tree or the sea, what would you say?|اگه می‌تونستی به هر چیزی نامه بنویسی، مثلِ درخت یا دریا، چی می‌گفتی؟|I think it will write back. In its own way.|فکر کنم جواب می‌ده. به روشِ خودش.
+
+# A2|دکتربازی
+? I'm Doctor Golnar! Please sit on this box. Where does it hurt?|من دکتر گلنارم! لطفاً بشین رو این جعبه. کجات درد می‌کنه؟
+- My tummy hurts.|شکمم درد می‌کنه.|Did you eat a crayon? Be honest. I did, once.|مدادرنگی خوردی؟ راستش رو بگو. من یه بار خوردم.
+- My heart hurts.|قلبم درد می‌کنه.|Oh. Then you need a hug. It's the only medicine I have.|اوه. پس بغل لازم داری. تنها دارویی که دارم همینه.
+- My homework hurts.|مشقام درد می‌کنه.|Me too! There's no cure. Doctor Mina doesn't have one!|من هم! درمون نداره. دکتر مینا هم نداره!
+? Now I'll give you an injection. It's a spoon. Are you ready?|حالا بهت آمپول می‌زنم. قاشقه. آماده‌ای؟
+- Ouch!|آخ!|You're very brave! Here's a sticker. It's from a banana.|خیلی شجاعی! بیا، برچسب. از رو موز کندمش.
+- Will it hurt?|درد داره؟|Only if you look at it. So look at Pashmak!|فقط اگه نگاش کنی. پس پشمک رو نگاه کن!
+- Can I have a second opinion?|می‌شه نظرِ یه دکترِ دیگه رو هم بپرسم؟|Yes. Doctor Pashmak says meow. That means two spoons.|آره. دکتر پشمک می‌گه میو. یعنی دو تا قاشق.
+! What games did you play with your friends when you were small?|کوچیک بودی با دوستات چه بازی‌هایی می‌کردی؟|Can we play that tomorrow? I'll bring the box.|فردا همون رو بازی کنیم؟ جعبه رو من می‌آرم.
+
+# A2|تولدِ پشمک
+? It's Pashmak's birthday on Friday! He'll be four. How do we make a cat party?|جمعه تولدِ پشمکه! چهار ساله می‌شه. چه‌جوری براش تولدِ گربه‌ای بگیریم؟
+- We need a fish cake.|یه کیکِ ماهی لازم داریم.|A cake with fish, and four candles. He's afraid of candles.|کیک با ماهی و چهار تا شمع. از شمع می‌ترسه.
+- Let's invite the other cats.|گربه‌های دیگه رو هم دعوت کنیم.|Comma can come. He's old, but he has good manners.|ویرگول می‌تونه بیاد. پیره، ولی باادبه.
+- Give him an empty box. Cats don't care about the present.|یه جعبه‌ی خالی بهش بده. برای گربه‌ها کادو مهم نیست.|You're right! Last year he loved the box and hated the toy.|راست می‌گی! پارسال عاشقِ جعبه شد و از اسباب‌بازیه بدش اومد.
+? Will you wear a hat with cat ears?|کلاهِ گوش‌گربه‌ای می‌ذاری؟
+- Of course! Meow!|معلومه! میو!|You're the tallest cat in the world!|تو قدبلندترین گربه‌ی دنیایی!
+- No, I'm too old for that.|نه، برای این کارها بزرگم.|My grandpa is wearing one. He's seventy!|بابابزرگم گذاشته. هفتاد سالشه!
+- Only if Mister Masoud wears one, too.|فقط اگه آقا مسعود هم بذاره.|I asked. He said, never! And then he asked, which colour?|ازش پرسیدم. گفت عمراً! بعد پرسید چه رنگی؟
+! What was your best birthday? What happened?|بهترین تولدت کدوم بود؟ چی شد؟|I would like to go back in time and come to it.|دلم می‌خواد برگردم عقب و بیام تولدت.
+
+# B1|قانونِ بزرگ‌ترها
+? Grown-ups say, don't talk with your mouth full. But they ask me questions when I'm eating! Is that fair?|بزرگ‌ترها می‌گن با دهنِ پر حرف نزن. ولی وقتی دارم غذا می‌خورم ازم سؤال می‌پرسن! انصافه؟
+- No, it isn't.|نه، نیست.|You should tell them! You're tall. They'll listen.|باید بهشون بگی! تو قدت بلنده. گوش می‌دن.
+- Just hold up one finger, and finish your food first.|فقط یه انگشتت رو ببر بالا و اول غذات رو تموم کن.|One finger! Like a boss. I'm going to try it tonight.|یه انگشت! مثلِ رئیس‌ها. امشب امتحانش می‌کنم.
+- Grown-ups make many rules that they can't follow themselves.|بزرگ‌ترها کلی قانون می‌ذارن که خودشون نمی‌تونن رعایتش کنن.|I knew it! Dad eats biscuits in the kitchen at night. In the dark!|می‌دونستم! بابا شب‌ها تو آشپزخونه بیسکویت می‌خوره. تو تاریکی!
+? If children made the rules for one day, what would the first rule be?|اگه یه روز بچه‌ها قانون بذارن، قانونِ اول چیه؟
+- No homework!|مشق ممنوع!|That's rule one! And rule two is breakfast for dinner.|این قانونِ اول! قانونِ دوم هم اینه که شام، صبحونه بخوریم.
+- Grown-ups must go to bed at eight.|بزرگ‌ترها باید ساعت هشت بخوابن.|And we'll read them a story, but only a short one!|ما هم براشون قصه می‌خونیم، ولی فقط یه کوتاهش رو!
+- Everybody has to explain the reason when they say no.|هر کی می‌گه نه، باید دلیلش رو هم بگه.|Because I said so isn't a reason! I'm telling everyone!|«چون من می‌گم» که دلیل نیست! به همه می‌گم!
+! Which rule from your childhood was the silliest?|مسخره‌ترین قانونِ بچگیت چی بود؟|Did you break it? Tell me quietly.|زیرِ پاش گذاشتی؟ یواش بهم بگو.
+
+# B1|دوستِ نامرئی
+? I have an invisible friend. He's called Lolo, and he's sitting on your foot. Did you have one when you were little?|من یه دوستِ نامرئی دارم. اسمش لولوئه، الان هم رو پای تو نشسته. تو هم کوچیک بودی داشتی؟
+- Yes, I did.|آره، داشتم.|Where is yours now? Maybe they're friends!|مالِ تو الان کجاست؟ شاید با هم دوستن!
+- No, but I talked to my toys.|نه، ولی با اسباب‌بازی‌هام حرف می‌زدم.|Did they answer? Mine only answer when I leave the room.|جواب می‌دادن؟ مالِ من فقط وقتی می‌رم بیرون جواب می‌دن.
+- I'd forgotten about mine until you asked.|تا نپرسیده بودی یادم رفته بود.|Oh no! Say sorry! They've been waiting for years!|ای وای! ازش معذرت بخواه! سال‌هاست منتظره!
+? Lolo wants to know why grown-ups talk to themselves in the car. Are those invisible friends, too?|لولو می‌خواد بدونه چرا بزرگ‌ترها تو ماشین با خودشون حرف می‌زنن. اونا هم دوستِ نامرئی دارن؟
+- They're on the phone.|دارن با تلفن حرف می‌زنن.|Lolo says that's what they want us to think.|لولو می‌گه می‌خوان ما این‌جوری فکر کنیم.
+- They're singing.|دارن آواز می‌خونن.|My dad sings, and he hits the wheel. Like a drum!|بابام می‌خونه و می‌زنه رو فرمون. مثلِ طبل!
+- They're having the conversation that they should've had at work.|دارن حرفی رو می‌زنن که باید سرِ کار می‌زدن.|Lolo doesn't understand. I don't, too. But you look sad. Here's a flower.|لولو نفهمید. من هم نفهمیدم. ولی ناراحت شدی. بیا این گل رو بگیر.
+! What did you believe in when you were little that you don't believe in now?|کوچیک بودی به چی باور داشتی که الان نداری؟|I still believe in it. I'll keep it for you.|من هنوز باور دارم. برات نگهش می‌دارم.
+
+# B1|قهر با بهترین دوست
+? My best friend Tara and I had a fight. She said that Pashmak is fat! Now we don't talk. What should I do?|من و بهترین دوستم تارا دعوامون شد. گفت پشمک چاقه! حالا با هم حرف نمی‌زنیم. چی‌کار کنم؟
+- Wait until she says sorry.|صبر کن تا معذرت بخواد.|I'm waiting. I've waited since lunch. It's very long!|دارم صبر می‌کنم. از ناهار تا حالا. خیلی طولانیه!
+- Tell her that you were hurt.|بهش بگو ناراحت شدی.|I told her. She cried, and then I cried, and then we ate crisps.|گفتم. اون گریه کرد، بعد من گریه کردم، بعد چیپس خوردیم.
+- Maybe say, he's fluffy, not fat, and laugh about it together.|شاید بگی: پشمالوئه، چاق نیست، و با هم بهش بخندین.|He IS a bit fat. But only I can say it, because I love him.|خب یه کم چاقه. ولی فقط من حق دارم بگم، چون دوستش دارم.
+? Why do we fight with the people we love the most?|چرا با کسایی که از همه بیشتر دوستشون داریم دعوا می‌کنیم؟
+- Because we see them all the time.|چون همیشه می‌بینیمشون.|That's why I fight with my brother! He's always there!|برای همین با داداشم دعوا می‌کنم! همیشه هست!
+- Because we know that they'll come back.|چون می‌دونیم برمی‌گردن.|Like Pashmak! He gets angry, and then it's dinner time.|مثلِ پشمک! قهر می‌کنه، بعد وقتِ شام می‌شه.
+- Because what they say matters more than what strangers say.|چون حرفِ اونا برامون از حرفِ غریبه‌ها مهم‌تره.|If a stranger says Pashmak is fat, I just say, thank you.|اگه یه غریبه بگه پشمک چاقه، فقط می‌گم ممنون.
+! Tell me about a fight with a friend. How did it end?|از یه دعوا با دوستت بگو. آخرش چی شد؟|With crisps? It should always end with crisps.|با چیپس تموم شد؟ همیشه باید با چیپس تموم بشه.
+
+# B1|پول از کجا می‌آد؟
+? Why can't the bank just give everybody more money? I asked my dad, and he drank a glass of water. Do you know?|چرا بانک نمی‌تونه به همه پولِ بیشتری بده؟ از بابام پرسیدم، یه لیوان آب خورد. تو می‌دونی؟
+- Because there isn't enough.|چون به اندازه‌ی کافی نیست.|They can print it! I have a printer. It's out of pink.|می‌تونن چاپ کنن! من پرینتر دارم. صورتیش تموم شده.
+- Then everything would become more expensive.|اون‌وقت همه‌چی گرون‌تر می‌شه.|Why? Is the ice cream jealous?|چرا؟ بستنی حسودیش می‌شه؟
+- Imagine if everyone had a thousand cookies. Would one still be special?|فکر کن همه هزار تا شیرینی داشته باشن. اون‌وقت یه دونه‌ش هنوز خاصه؟|Yes! No... Hmm. My tummy says yes, and my head says no.|آره! نه... هوم. شکمم می‌گه آره، کله‌م می‌گه نه.
+? If you had a million coins, what would you do with them?|اگه یه میلیون سکه داشتی باهاش چی‌کار می‌کردی؟
+- I'd buy a house.|یه خونه می‌خریدم.|With a slide from the bedroom to the kitchen?|با یه سرسره از اتاق‌خواب تا آشپزخونه؟
+- I'd give half of it away.|نصفش رو می‌بخشیدم.|To me? I'm standing right here.|به من؟ من همین‌جا وایسادم.
+- I'd hide it and forget where, like you and your treasure.|قایمش می‌کردم و جاش یادم می‌رفت، مثلِ تو و گنجت.|I'd find it! Then we'd forget it together!|من پیداش می‌کردم! بعد با هم یادمون می‌رفت!
+! What's something nice that doesn't cost any money?|یه چیزِ خوب بگو که پول نمی‌خواد.|That's true! And hugs. And jumping. And stones.|راست می‌گی! بغل هم همین‌طور. پریدن هم. سنگ هم.
+
+# B1|هواپیما چه‌جوری نمی‌افته؟
+? Planes are heavier than Pashmak, and they don't fall! How? Explain it to me like I'm seven and a half.|هواپیما از پشمک سنگین‌تره و نمی‌افته! چه‌جوری؟ برام توضیح بده انگار هفت سال و نیممه.
+- The wings hold it up.|بال‌هاش نگهش می‌دارن.|But it doesn't flap them! It's a lazy bird.|ولی تکونشون نمی‌ده! پرنده‌ی تنبلیه.
+- It goes so fast that the air carries it.|اون‌قدر تند می‌ره که هوا بلندش می‌کنه.|I ran very fast. The air didn't carry me. It carried my hat.|من خیلی تند دویدم. هوا من رو بلند نکرد. کلاهم رو بلند کرد.
+- Put your hand out of a car window and tilt it. You'll feel the secret.|دستت رو از پنجره‌ی ماشین ببر بیرون و کجش کن. رازش رو حس می‌کنی.|I did that in Reza's taxi! My hand was a plane! It wanted to go up!|تو تاکسیِ آقا رضا این کار رو کردم! دستم هواپیما بود! می‌خواست بره بالا!
+? Have you been on a plane? What was it like?|تا حالا سوارِ هواپیما شدی؟ چه‌جوری بود؟
+- Yes, it was exciting.|آره، هیجان‌انگیز بود.|Did you say hello to the clouds? Were they soft?|به ابرها سلام کردی؟ نرم بودن؟
+- No, not yet.|نه، هنوز نه.|Me too! We can go together. I'll take the window. Sorry.|من هم! می‌تونیم با هم بریم. کنارِ پنجره مالِ من. ببخشید.
+- Yes, and I held the seat as if I were flying it.|آره، و جوری صندلی رو گرفته بودم انگار خودم دارم می‌رونم.|My grandma does that in the lift!|مامان‌بزرگم تو آسانسور همین کار رو می‌کنه!
+! What do you find difficult to understand about the world?|چی رو تو دنیا سخت می‌فهمی؟|Ask your dad. Bring him a glass of water first.|از بابات بپرس. اول یه لیوان آب براش ببر.
+
+# B1|نقشم درخته
+? We have a school play. I wanted to be the queen, but I'm a tree. A tree! How can I be the best tree?|تو مدرسه نمایش داریم. می‌خواستم ملکه باشم، ولی درختم. درخت! چه‌جوری بهترین درخت باشم؟
+- Stand very still.|اصلاً تکون نخور.|I can't! My nose always itches when I'm a tree.|نمی‌تونم! وقتی درختم همیشه دماغم می‌خاره.
+- Trees move a little in the wind.|درخت‌ها تو باد یه کم تکون می‌خورن.|Whoosh! Whoosh! I hit the king. It was a storm.|هوووش! هوووش! خوردم به پادشاه. طوفان بود.
+- Give your tree a story that only you know.|برای درختت یه داستان بساز که فقط خودت بدونی.|My tree saw a wedding once. Now it's a happy tree! Look at my face!|درختم یه بار یه عروسی دیده. حالا یه درختِ خوشحاله! قیافه‌م رو ببین!
+? Were you ever in a play? What were you?|تا حالا تو نمایش بازی کردی؟ نقشت چی بود؟
+- I was a sheep.|گوسفند بودم.|Did you say baa? How many times? Do it now!|بع‌بع کردی؟ چند بار؟ الان بکن!
+- No, I was too shy.|نه، خیلی خجالتی بودم.|You could be a stone. Stones are very shy. And important!|می‌تونستی سنگ باشی. سنگ‌ها خیلی خجالتی‌ان. و مهم!
+- I had one line, and I still remember it.|یه جمله داشتم که هنوز یادمه.|Say it! Say it! I'm clapping already!|بگو! بگو! از الان دارم دست می‌زنم!
+! If you were in a play now, what would you like to be?|اگه الان تو نمایش باشی، دوست داری نقشت چی باشه؟|And I'll be the tree next to you. The happy one.|من هم درختِ کنارت می‌شم. همون خوشحاله.
+
+# B1|داداشِ تازه
+? My mum is having another baby. I'm happy, but also a little bit not. Is that okay?|مامانم قراره یه بچه‌ی دیگه بیاره. خوشحالم، ولی یه کوچولو هم نیستم. اشکالی نداره؟
+- Yes, it's normal.|نه، طبیعیه.|Really? I thought that only I had two feelings at the same time.|واقعاً؟ فکر می‌کردم فقط من همزمان دو تا حس دارم.
+- You'll be a great big sister.|خواهربزرگِ فوق‌العاده‌ای می‌شی.|I'll teach the baby everything! First, where the cookies are.|همه‌چی رو یادش می‌دم! اول از همه جای شیرینی‌ها.
+- A heart doesn't divide. It gets bigger.|دل تقسیم نمی‌شه. بزرگ‌تر می‌شه.|Like a balloon? What if it goes pop?|مثلِ بادکنک؟ اگه بترکه چی؟
+? What can I do with a baby? They can't play football.|با بچه چی‌کار می‌تونم بکنم؟ فوتبال که بلد نیستن.
+- You can sing to it.|می‌تونی براش آواز بخونی.|I know one song. It's about a frog. The baby will learn a lot.|یه آهنگ بلدم. درباره‌ی قورباغه‌ست. خیلی چیزها یاد می‌گیره.
+- Make funny faces.|براش شکلک دربیار.|Like this? You laughed! So it works on old babies, too.|این‌جوری؟ خندیدی! پس رو بچه‌های پیر هم جواب می‌ده.
+- Tell it all your secrets, because it can't tell anyone.|همه‌ی رازهات رو بهش بگو، چون نمی‌تونه به کسی بگه.|That's the best thing about babies! I have nine secrets ready.|این بهترین چیزِ بچه‌هاست! نُه تا راز آماده دارم.
+! Do you have brothers or sisters? What's good and bad about it?|خواهر یا برادر داری؟ خوبی و بدیش چیه؟|Okay. I'll keep this one, too. But the big bed is mine.|باشه. این یکی رو هم نگه می‌دارم. ولی تختِ بزرگه مالِ منه.
+
+# B1|سرسره‌ی بزرگ
+? They built a giant slide in the new park. Everybody goes down, but I climbed up and climbed back. Twice. How do I get brave?|تو پارکِ جدید یه سرسره‌ی غول‌پیکر ساختن. همه سُر می‌خورن، ولی من رفتم بالا و برگشتم پایین. دو بار. چه‌جوری شجاع بشم؟
+- Go with a friend.|با یه دوست برو.|Will you come? You can hold my hand. For you, not for me.|تو می‌آی؟ می‌تونی دستم رو بگیری. به خاطرِ خودت، نه من.
+- Close your eyes and go!|چشمات رو ببند و برو!|I closed them. It's even higher with closed eyes!|بستم. با چشمِ بسته بلندتر هم هست!
+- You climbed it twice. The brave part is already done.|دو بار ازش رفتی بالا. قسمتِ شجاعانه‌ش رو انجام دادی.|Oh! So I only need the easy part! Whee!|اوه! پس فقط قسمتِ آسونش مونده! یوهوووو!
+? What's something that you were scared to do, but you did it?|چه کاری بود که می‌ترسیدی ولی انجامش دادی؟
+- I spoke in front of my class.|جلوی کلاس حرف زدم.|All those eyes! Sixty eyes! How did you do it?|اون همه چشم! شصت تا چشم! چه‌جوری تونستی؟
+- I jumped into cold water.|پریدم تو آبِ سرد.|Did you scream? I would scream in three languages.|جیغ زدی؟ من بودم به سه تا زبون جیغ می‌زدم.
+- I told somebody how I really felt.|به یکی حسِ واقعیم رو گفتم.|Is that scary? I do it every day. I love you, bye! See? Easy.|این ترسناکه؟ من هر روز می‌گم. دوستت دارم، خداحافظ! دیدی؟ آسونه.
+! What brave thing would you like to do this year?|امسال دوست داری چه کارِ شجاعانه‌ای بکنی؟|I'll clap at the bottom. And I'll bring a plaster.|من پایین برات دست می‌زنم. یه چسبِ زخم هم می‌آرم.
+
+# B1|اگه شهردار بودم
+? If I were the mayor, I'd put a swing at every bus stop. What would you do first?|اگه شهردار بودم، تو هر ایستگاهِ اتوبوس یه تاب می‌ذاشتم. تو اول چی‌کار می‌کردی؟
+- I'd make more parks.|پارکِ بیشتری می‌ساختم.|With trees that you can climb! Not those thin ones.|با درخت‌هایی که بشه ازشون بالا رفت! نه اون لاغرها.
+- I'd make the buses free.|اتوبوس‌ها رو مجانی می‌کردم.|Then I'd live on the bus! I'd be the bus girl.|پس من تو اتوبوس زندگی می‌کردم! می‌شدم دخترِ اتوبوسی.
+- I'd ask children to choose, and then do what they said.|از بچه‌ها می‌پرسیدم و هر چی گفتن انجام می‌دادم.|Everything would be made of ice cream by Thursday!|تا پنجشنبه همه‌چی از بستنی بود!
+? What should we do about Mister Masoud?|با آقا مسعود چی‌کار کنیم؟
+- Give him a park bench with his name on it.|یه نیمکت با اسمِ خودش بهش بدیم.|And birds! He likes birds. It's a secret. Oops.|و پرنده! پرنده دوست داره. رازه. اوپس.
+- Make him the minister of lamps.|بکنیمش وزیرِ چراغ‌ها.|Then every night, the city would be dark and he'd be happy.|اون‌وقت هر شب شهر تاریک بود و اون خوشحال.
+- Invite him to dinner, because I think he eats alone.|شام دعوتش کنیم، چون فکر کنم تنها غذا می‌خوره.|I'll ask my mum. He can sit next to me. I'll hide my shoes.|به مامانم می‌گم. می‌تونه کنارِ من بشینه. کفشام رو قایم می‌کنم.
+! What does your city need to make children happy?|شهرتون برای خوشحال کردنِ بچه‌ها چی لازم داره؟|You have my vote! I can vote in ten and a half years.|رأیم مالِ توئه! ده سال و نیمِ دیگه می‌تونم رأی بدم.
+
+# B1|تعطیلاتِ اختراعی
+? We need a new holiday! I invented one. It's called Backwards Day. You say goodbye when you come in. What else?|یه تعطیلیِ جدید لازم داریم! یکی اختراع کردم. اسمش روزِ برعکسه. وقتی می‌آی تو می‌گی خداحافظ. دیگه چی؟
+- You eat dessert first.|اول دسر می‌خوری.|Yes! And soup for dessert. Ugh. Okay, no soup.|آره! دسر هم می‌شه سوپ. اَه. باشه، سوپ نه.
+- Children drive, and parents sit in the back.|بچه‌ها می‌رونن، مامان‌باباها عقب می‌شینن.|Are we there yet? Are we there yet? They'd say it all day!|رسیدیم؟ رسیدیم؟ کلِ روز همین رو می‌گفتن!
+- Everybody thanks the people they usually forget.|همه از کسایی تشکر می‌کنن که معمولاً یادشون می‌ره.|That's not backwards. That's how it should be. Is it? Oh, you're clever.|این که برعکس نیست. باید همین‌جوری باشه. نه؟ وای، چه زرنگی.
+? Now you invent a holiday! What's it called?|حالا تو یه تعطیلی اختراع کن! اسمش چیه؟
+- Pyjama Day.|روزِ پیژامه.|Everybody in pyjamas! Even the police!|همه با پیژامه! حتی پلیس‌ها!
+- No Phone Day.|روزِ بی‌گوشی.|My mum would look at me the whole day. I want that one.|مامانم کلِ روز به من نگاه می‌کرد. من همین رو می‌خوام.
+- The Day of Second Chances.|روزِ فرصتِ دوباره.|I'd do my maths test again. And I wouldn't write banana.|امتحانِ ریاضیم رو دوباره می‌دادم. این بار نمی‌نوشتم موز.
+! What special day do you like most in the year, and what do you do?|کدوم روزِ خاصِ سال رو بیشتر دوست داری و چی‌کار می‌کنی؟|Goodbye! Ha ha! That means hello. It's Backwards Day!|خداحافظ! هاها! یعنی سلام. روزِ برعکسه!
+
+# B1|دروغِ مشقی
+? I told my teacher that Pashmak ate my homework. She said, bring me the cat. What do I do now?|به معلمم گفتم پشمک مشقم رو خورده. گفت گربه رو بیار ببینم. حالا چی‌کار کنم؟
+- Tell her the truth.|راستش رو بهش بگو.|The truth is that I made a plane out of it. It flew into the river.|راستش باهاش موشک ساختم. پرواز کرد تو رودخونه.
+- Take the cat to school!|گربه رو ببر مدرسه!|He sat on her desk and ate HER homework. Now she believes me!|نشست رو میزش و برگه‌های اون رو خورد. حالا باورم می‌کنه!
+- One lie needs three more to stand on its feet.|یه دروغ برای این‌که سرِ پا بمونه سه تا دروغِ دیگه می‌خواد.|I'm on lie number four. I'm so tired.|من الان رو دروغِ چهارمم. خیلی خسته شدم.
+? Did you ever lie to your teacher or your parents?|تا حالا به معلمت یا پدر و مادرت دروغ گفتی؟
+- Yes, a little.|آره، یه کوچولو.|How little? Like an ant, or like a dog?|چقدر کوچولو؟ مثلِ مورچه یا مثلِ سگ؟
+- No, they always knew.|نه، همیشه می‌فهمیدن.|Mums have eyes in the back of their hair!|مامان‌ها پشتِ موهاشون هم چشم دارن!
+- Yes, and I confessed when I couldn't sleep.|آره، و وقتی خوابم نبرد اعتراف کردم.|At night, lies are very loud. Bobo can hear them, too.|شب‌ها صدای دروغ خیلی بلنده. بوبو هم می‌شنوه.
+! What was your best excuse when you didn't do something?|وقتی کاری رو نکرده بودی بهترین بهونه‌ت چی بود؟|Ooh, that's a good one! I mean, bad. Very bad. Can I use it?|اوو، چه خوب بود! یعنی بد بود. خیلی بد. می‌تونم ازش استفاده کنم؟
+
+# B1|چرا آدم‌ها پیر می‌شن؟
+? My grandma says that she was seven, too. I looked at her for a long time. Is the seven still inside?|مامان‌بزرگم می‌گه من هم یه زمانی هفت‌ساله بودم. خیلی نگاش کردم. هفته هنوز اون توئه؟
+- Yes, I think it is.|آره، فکر کنم.|I saw it! When she ate the ice cream! It came out!|دیدمش! وقتی بستنی می‌خورد! اومد بیرون!
+- We keep all our ages, like the rings in a tree.|همه‌ی سن‌هامون رو نگه می‌داریم، مثلِ حلقه‌های درخت.|I have seven rings! And a half one. It's very thin.|من هفت تا حلقه دارم! و یه نصفه. خیلی نازکه.
+- It's there, but it only comes out when it feels safe.|هست، ولی فقط وقتی احساسِ امنیت کنه می‌آد بیرون.|Come out, little one! I won't tell the others!|بیا بیرون کوچولو! به بقیه نمی‌گم!
+? How old do you feel inside?|تو از تو حس می‌کنی چند سالته؟
+- The same as outside.|همون‌قدر که از بیرون.|You're a very tidy person. All your numbers match.|آدمِ خیلی مرتبی هستی. همه‌ی عددهات با هم جوره.
+- About fifteen.|حدودِ پونزده.|That's old! Can you stay up until ten?|چه بزرگ! می‌تونی تا ساعت ده بیدار بمونی؟
+- It depends. Seven with you, and ninety on Mondays.|بستگی داره. با تو هفت، شنبه‌ها نود.|Then see me on Mondays, too! I'll fix it.|پس شنبه‌ها هم بیا پیشم! درستش می‌کنم.
+! What do you want to be like when you are very old?|دوست داری وقتی خیلی پیر شدی چه‌جوری باشی؟|I'll be there. I'll bring you ice cream, and we'll wait for your seven.|من هم هستم. برات بستنی می‌آرم و منتظرِ هفتِ تو می‌مونیم.
+
+# B1|خوابِ عجیب
+? Last night I dreamed that everybody walked on the ceiling, and Rahmat's tea fell up! What did you dream about?|دیشب خواب دیدم همه رو سقف راه می‌رن و چایِ مش رحمت می‌ریزه بالا! تو چی خواب دیدی؟
+- I dreamed that I was late.|خواب دیدم دیرم شده.|For what? If you wake up, you're not late any more!|برای چی؟ بیدار که بشی دیگه دیرت نیست!
+- I can't remember my dreams.|خواب‌هام یادم نمی‌مونه.|Maybe Bobo takes them. I'll ask him.|شاید بوبو برمی‌دارتشون. ازش می‌پرسم.
+- My teeth were falling out, and I was looking for my shoes.|دندون‌هام داشت می‌ریخت و دنبالِ کفشام می‌گشتم.|My teeth fall out when I'm awake! You get a coin!|دندون‌های من تو بیداری می‌ریزه! سکه می‌گیری!
+? If you could choose tonight's dream, what would it be?|اگه می‌تونستی خوابِ امشبت رو انتخاب کنی، چی بود؟
+- I'd fly over the city.|بالای شهر پرواز می‌کردم.|Wave to me! I'll be on the ceiling.|برام دست تکون بده! من رو سقفم.
+- I'd see somebody that I miss.|کسی رو می‌دیدم که دلم براش تنگ شده.|I see my old dog in my dreams. He runs very fast now.|من سگِ قبلیم رو تو خواب می‌بینم. الان خیلی تند می‌دوه.
+- I'd just sleep without any dreams at all.|فقط بدونِ هیچ خوابی می‌خوابیدم.|Not even a small one? About soup?|حتی یه کوچولوش هم نه؟ درباره‌ی سوپ؟
+! Tell me the strangest dream that you remember.|عجیب‌ترین خوابی رو که یادته تعریف کن.|I was in that dream! I was the one with the big hat!|من هم تو اون خواب بودم! همونی بودم که کلاهِ گنده داشت!
+
+# B1|قصه‌ی نصفه
+? Let's make a story! I start. Once upon a time, a cat found a door in a watermelon. What was behind it?|بیا قصه بسازیم! من شروع می‌کنم. یکی بود یکی نبود، یه گربه تو یه هندونه یه در پیدا کرد. پشتش چی بود؟
+- Another cat!|یه گربه‌ی دیگه!|And that cat said, close the door, it's raining seeds!|اون گربه گفت: در رو ببند، داره تخمه می‌باره!
+- A tiny red city.|یه شهرِ کوچولوی قرمز.|With tiny red people! They had a tiny red Masoud!|با آدم‌های کوچولوی قرمز! یه مسعودِ کوچولوی قرمز هم داشتن!
+- His own house, but everything in it was a bit different.|خونه‌ی خودش، ولی همه‌چیش یه کم فرق داشت.|Oooh! The bed was on the ceiling, and the dog said, good evening.|اووو! تخت رو سقف بود و سگه گفت شب بخیر.
+? Then the cat wanted to go home, but the watermelon was gone! Somebody had eaten it. Who?|بعد گربه خواست برگرده خونه، ولی هندونه نبود! یکی خورده بودش. کی؟
+- Goli's son!|پسرِ گلی خانم!|Yes! He burped, and the door came out!|آره! آروغ زد و در اومد بیرون!
+- A very hungry giant.|یه غولِ خیلی گرسنه.|He was sorry. He cried a lake, and the cat went home by boat.|خیلی شرمنده شد. یه دریاچه گریه کرد و گربه با قایق رفت خونه.
+- The cat himself, on the other side.|خودِ گربه، از اون‌ورِ در.|WHAT? My head! My head is doing a somersault!|چی؟ کله‌م! کله‌م داره پشتک می‌زنه!
+! Now you finish the story! How does it end?|حالا تو تمومش کن! آخرش چی می‌شه؟|The end! I'll tell it to the baby. And to Bobo.|تموم! برای نی‌نی تعریفش می‌کنم. برای بوبو هم.
+
+# B1|کیکِ آشتی
+? I want to bake a cake for Mister Masoud, so that he'll smile. My brother says it's impossible. What kind of cake should it be?|می‌خوام برای آقا مسعود کیک بپزم که لبخند بزنه. داداشم می‌گه محاله. چه‌جور کیکی باشه؟
+- A cold one, without an oven.|یه کیکِ سرد، بدونِ فر.|Yes! No fire! He'll cry with happiness!|آره! بدونِ شعله! از خوشحالی گریه می‌کنه!
+- A cake in the shape of a slipper.|کیکِ شکلِ دمپایی.|A chocolate slipper! What if he throws it?|دمپاییِ شکلاتی! اگه پرتش کنه چی؟
+- It doesn't matter, as long as you sit down and eat it with him.|فرقی نمی‌کنه، به شرطی که بشینی و باهاش بخوری.|He said, who sent you? I said, me. He looked at the wall for a long time.|گفت کی فرستادتت؟ گفتم خودم. خیلی دیوار رو نگاه کرد.
+? He smiled! For one second! I saw a tooth! What should we try next?|لبخند زد! یه ثانیه! یه دندون دیدم! دیگه چی‌کار کنیم؟
+- Let's sing for him.|براش آواز بخونیم.|He'll say, quiet! But he'll say it softly.|می‌گه ساکت! ولی یواش می‌گه.
+- Let's teach him a game.|یه بازی یادش بدیم.|He plays hide and seek with the gas man already.|همین الان هم با مأمورِ گاز قایم‌باشک بازی می‌کنه.
+- Let's not tell anybody, so that he'll do it again.|به هیچ‌کس نگیم، که باز هم لبخند بزنه.|Shh! It's in our club now. The secret of the tooth.|هیس! رفت تو باشگاهمون. رازِ دندون.
+! How do you cheer up somebody who is always grumpy?|چه‌جوری کسی رو که همیشه بداخلاقه خوشحال می‌کنی؟|You're good at people. I'm good at cats. We're a team!|تو آدم‌ها رو بلدی. من گربه‌ها رو. ما یه تیمیم!
+# B2|«شاید» یعنی نه؟
+? When grown-ups say maybe, it always means no. Why don't they just say no?|وقتی بزرگ‌ترها می‌گن شاید، همیشه یعنی نه. چرا خب نمی‌گن نه؟
+- They don't want to make you sad.|نمی‌خوان ناراحتت کنن.|But now I'm sad later! That's the same sad, only older.|ولی حالا بعداً ناراحت می‌شم! همون ناراحتیه، فقط پیرتر.
+- Because no starts a long discussion.|چون «نه» یه بحثِ طولانی راه می‌ندازه.|Yes! I have eleven whys ready. Every time!|آره! من هر بار یازده تا «چرا» آماده دارم!
+- Sometimes they honestly don't know, and it's embarrassing to admit it.|گاهی واقعاً نمی‌دونن و خجالت می‌کشن بگن.|Grown-ups don't know things? Who else knows this?|بزرگ‌ترها هم چیزی رو نمی‌دونن؟ دیگه کی این رو می‌دونه؟
+? What do you say when you mean no?|تو وقتی منظورت نه‌ست چی می‌گی؟
+- I say no.|می‌گم نه.|Wow. Just like that? Teach my mum, please.|وای. همین‌جوری؟ لطفاً به مامانم یاد بده.
+- I say I'll think about it.|می‌گم بهش فکر می‌کنم.|That's maybe with a hat on!|این همون «شاید»ه، فقط کلاه سرشه!
+- I say yes, and then I hope that it gets cancelled.|می‌گم آره، بعد امیدوارم کنسل بشه.|Poor you! Your mouth and your tummy need to talk.|طفلک تو! دهنت و دلت باید با هم حرف بزنن.
+! Tell me about a time you should have said no.|از وقتی بگو که باید می‌گفتی نه.|Next time, call me. I'll say no for you. I'm very good at it.|دفعه‌ی بعد به من زنگ بزن. به جات می‌گم نه. تو این کار خیلی خوبم.
+
+# B2|چی انصافه؟
+? I have two cookies, and Arash has none. My teacher says, share. But he never shares his erasers! What's fair?|من دو تا شیرینی دارم و آرش هیچی. معلمم می‌گه تقسیم کن. ولی اون که پاک‌کن‌هاش رو تقسیم نمی‌کنه! انصاف چیه؟
+- Give him one. It's nice.|یکی بده بهش. کارِ خوبیه.|He looked at it as if it was a star. Okay. It was worth it.|یه جوری نگاش کرد انگار ستاره‌ست. باشه. می‌ارزید.
+- Fair means that everyone gets the same.|انصاف یعنی به همه یه اندازه برسه.|The same shoes, too? Mine wouldn't fit my dad!|کفش هم یه اندازه؟ کفشِ من که به بابام نمی‌خوره!
+- Fair isn't always equal. It's giving people what they need.|انصاف همیشه مساوی نیست. یعنی به هر کی چیزی رو بدی که لازم داره.|So Arash needs a cookie, and I need an eraser. We're both hungry!|پس آرش شیرینی لازم داره، من پاک‌کن. جفتمون گشنه‌ایم!
+? Is it fair that some children have big houses, and some don't have any?|انصافه که بعضی بچه‌ها خونه‌ی بزرگ دارن و بعضی‌ها اصلاً ندارن؟
+- No, it isn't.|نه، نیست.|Then why does everybody know it, and nobody fixes it?|پس چرا همه می‌دونن و هیچ‌کس درستش نمی‌کنه؟
+- It's a very old problem.|مشکلِ خیلی قدیمی‌ایه.|Older than Bibi? She fixes old things with a needle.|از بی‌بی هم قدیمی‌تر؟ اون چیزهای قدیمی رو با سوزن درست می‌کنه.
+- It isn't, and we stop noticing it when we get used to it.|نیست، و وقتی بهش عادت کنیم دیگه نمی‌بینیمش.|I don't want to get used to it. How do I not get used to it?|من نمی‌خوام عادت کنم. چه‌جوری عادت نکنم؟
+! What was the most unfair thing that happened to you as a child?|بچه بودی ناعادلانه‌ترین چیزی که برات پیش اومد چی بود؟|That's really not fair! I'm angry with you. I mean, together with you!|واقعاً انصاف نبود! من هم باهات عصبانی‌ام. یعنی همراهت، نه از دستت!
+
+# B2|کِی آدم بزرگ می‌شه؟
+? When do you become a grown-up? My cousin is eighteen, and he still can't cook an egg.|آدم کِی بزرگ می‌شه؟ پسرعموم هجده سالشه و هنوز بلد نیست تخم‌مرغ بپزه.
+- When you have a job.|وقتی کار داری.|Pashmak has a job. He watches the door. Is he a grown-up?|پشمک کار داره. مواظبِ دره. اون بزرگ شده؟
+- When you pay your own bills.|وقتی قبض‌هات رو خودت می‌دی.|Then Mister Masoud is the biggest grown-up in the world!|پس آقا مسعود بزرگ‌ترین بزرگِ دنیاست!
+- When nobody tells you to put on a coat, and you do it anyway.|وقتی هیچ‌کس نمی‌گه کاپشن بپوش و خودت می‌پوشی.|My dad's not a grown-up, then. My mum tells him every day!|پس بابام هنوز بزرگ نشده. مامانم هر روز بهش می‌گه!
+? Do grown-ups know what they're doing?|بزرگ‌ترها می‌دونن دارن چی‌کار می‌کنن؟
+- Yes, usually.|آره، معمولاً.|You said usually. I heard it!|گفتی معمولاً. شنیدم ها!
+- Not really. We try our best.|راستش نه. سعی‌مون رو می‌کنیم.|That's what I say about my maths! It's the same!|من هم درباره‌ی ریاضیم همین رو می‌گم! عینِ همه!
+- Most of us are guessing, but we've learned to look calm.|بیشترمون حدس می‌زنیم، فقط یاد گرفتیم آروم به نظر بیایم.|Show me your calm face! Ha ha! I can see the guessing!|قیافه‌ی آرومت رو نشون بده! هاها! معلومه داری حدس می‌زنی!
+! What did you think would be great about growing up? Is it?|فکر می‌کردی چیِ بزرگ شدن عالیه؟ حالا هست؟|I'll wait a bit, then. There's no hurry, is there?|پس من یه کم صبر می‌کنم. عجله‌ای که نیست، هست؟
+
+# B2|چرا دیگه بازی نمی‌کنین؟
+? Grown-ups go to the park and sit down. They SIT! There's a slide right there! When did you stop playing?|بزرگ‌ترها می‌آن پارک و می‌شینن. می‌شینن! سرسره همون‌جاست! تو کِی دیگه بازی نکردی؟
+- I still play, on my phone.|هنوز بازی می‌کنم، با گوشیم.|Only your thumbs are playing. The rest of you is asleep!|فقط شستت داره بازی می‌کنه. بقیه‌ت خوابه!
+- When people started to look at me.|وقتی مردم شروع کردن به نگاه کردن.|They look because they want to play, too!|نگاه می‌کنن چون خودشون هم دلشون می‌خواد!
+- Nobody notices the last time. One day, you just don't go out again.|هیچ‌کس متوجهِ بارِ آخرش نمی‌شه. یه روز دیگه نمی‌ری بیرون، همین.|That's so sad! Come on! Get up! Today isn't the last time!|چه غم‌انگیز! پاشو! بلند شو! امروز بارِ آخر نیست!
+? What's a game for grown-ups that isn't boring?|چه بازی‌ای برای بزرگ‌ترها هست که خسته‌کننده نباشه؟
+- Football.|فوتبال.|They shout a lot, and then their knees hurt.|کلی داد می‌زنن، بعد هم زانوشون درد می‌گیره.
+- Cooking can be a game.|آشپزی می‌تونه بازی باشه.|If you throw the dough! Abbas lets me throw it. Shh.|اگه خمیر رو پرت کنی! شاطر عباس می‌ذاره پرتش کنم. هیس.
+- This one. Talking to somebody without knowing where it'll go.|همین. حرف زدن با یکی، بدونِ این‌که بدونی به کجا می‌رسه.|We're playing right now? I'm winning!|الان داریم بازی می‌کنیم؟ من دارم می‌برم!
+! What would you play if nobody was watching?|اگه هیچ‌کس نگاه نمی‌کرد چه بازی‌ای می‌کردی؟|Nobody's watching! I closed my eyes! Go!|هیچ‌کس نگاه نمی‌کنه! چشمام رو بستم! برو!
+
+# B2|گم‌شده‌ها کجا می‌رن؟
+? Where do lost things go? Keys, pens, my red glove. I think there's a country for them. What do you think?|چیزهای گم‌شده کجا می‌رن؟ کلید، خودکار، دستکشِ قرمزم. فکر کنم یه کشور دارن. نظرت چیه؟
+- They're behind the sofa.|پشتِ کاناپه‌ان.|That's the airport! From there they fly away.|اون‌جا فرودگاهه! از همون‌جا می‌پرن می‌رن.
+- Somebody else finds them.|یکی دیگه پیداشون می‌کنه.|Then a girl somewhere has one red glove. We're glove sisters!|پس یه دختری یه جایی یه لنگه دستکشِ قرمز داره. ما خواهرِ دستکشی‌ایم!
+- I like your country. I think all my good ideas live there, too.|کشورت رو دوست دارم. فکر کنم همه‌ی ایده‌های خوبم هم اون‌جان.|They're having tea with my glove! They're saying, she'll come, she'll come.|دارن با دستکشم چای می‌خورن! می‌گن: می‌آد، می‌آد.
+? What lost thing would you go and visit there?|می‌رفتی اون‌جا سراغِ کدوم چیزِ گم‌شده؟
+- My old phone, with all the photos.|گوشیِ قدیمیم، با همه‌ی عکس‌هاش.|The photos are playing in the garden. They're fine.|عکس‌ها دارن تو باغ بازی می‌کنن. حالشون خوبه.
+- A friend that I don't see any more.|دوستی که دیگه نمی‌بینمش.|Friends don't go there! They're only in another street.|دوست‌ها که اون‌جا نمی‌رن! فقط تو یه کوچه‌ی دیگه‌ان.
+- The person I was before I started to worry so much.|آدمی که قبل از این همه نگرانی بودم.|I know what they look like! They laughed when you talked about the soup.|می‌دونم چه شکلیه! وقتی از سوپ حرف زدی خندید.
+! What did you lose that you still think about?|چی رو گم کردی که هنوز بهش فکر می‌کنی؟|I'll look for it, too. Four eyes are better. Six, with Pashmak!|من هم می‌گردم. چهار تا چشم بهتره. با پشمک می‌شه شیش تا!
+
+# B2|چرا یواشکی گریه می‌کنن؟
+? My aunt was crying in the kitchen. When I came in, she said, it's the onions. There were no onions. Why do grown-ups hide it?|خاله‌م تو آشپزخونه گریه می‌کرد. وقتی رفتم تو گفت از پیازه. پیازی نبود. چرا بزرگ‌ترها قایمش می‌کنن؟
+- They don't want you to worry.|نمی‌خوان تو نگران بشی.|But I saw it! Now I worry, and I also have to look for onions.|ولی دیدم! حالا هم نگرانم، هم باید دنبالِ پیاز بگردم.
+- They think that crying is weak.|فکر می‌کنن گریه نشونه‌ی ضعفه.|I cry all the time, and I can lift my brother!|من همیشه گریه می‌کنم، داداشم رو هم می‌تونم بلند کنم!
+- Because once somebody asks what's wrong, they'd have to answer.|چون تا یکی بپرسه چی شده، باید جواب بدن.|I didn't ask. I just sat on her feet. She said that it helped.|من نپرسیدم. فقط نشستم رو پاهاش. گفت کمک کرد.
+? What should I do when somebody is sad, and I don't know why?|وقتی یکی ناراحته و نمی‌دونم چرا، چی‌کار کنم؟
+- Stay with them.|پیشش بمون.|I'm good at staying! I'm like glue with hair.|من تو موندن خوبم! مثلِ چسبم، فقط مو دارم.
+- Ask, do you want to talk, or do you want a biscuit?|بپرس می‌خوای حرف بزنی یا بیسکویت می‌خوای؟|Biscuit! They always say biscuit, and then they talk.|بیسکویت! همیشه می‌گن بیسکویت، بعد حرف می‌زنن.
+- Don't try to repair it. Let them be sad next to you.|سعی نکن درستش کنی. بذار کنارت ناراحت باشن.|Next to me. Okay. I can be a good next to.|کنارم. باشه. من می‌تونم یه «کنارِ» خوب باشم.
+! What makes you feel better when you're sad?|وقتی ناراحتی چی حالت رو بهتر می‌کنه؟|I'm going to tell my aunt. And I'll bring her some real onions.|به خاله‌م می‌گم. چند تا پیازِ واقعی هم براش می‌برم.
+
+# C1|زمان چیه؟
+? In maths class, one hour is very long. At the playground, it's one second. Is it the same hour?|سرِ کلاسِ ریاضی یه ساعت خیلی طولانیه. تو پارک یه ثانیه‌ست. همون یه ساعته؟
+- Yes, the clock is the same.|آره، ساعتش یکیه.|Then the clock is lying! In one of the two places!|پس ساعته داره دروغ می‌گه! تو یکی از این دو جا!
+- No, it feels different when you're happy.|نه، وقتی خوشحالی حسش فرق می‌کنه.|So sad people have more time? That's not a nice present.|پس آدم‌های غمگین وقتِ بیشتری دارن؟ چه هدیه‌ی بدی.
+- Clocks measure time, but they've no idea what it's like to live in it.|ساعت زمان رو اندازه می‌گیره، ولی اصلاً نمی‌دونه زندگی کردن توش چه‌جوریه.|I'm going to tell the clock that. It'll be so surprised.|این رو به ساعته می‌گم. خیلی تعجب می‌کنه.
+? If you could keep one minute in a jar, which one would you take?|اگه می‌تونستی یه دقیقه رو بکنی تو شیشه، کدوم رو برمی‌داشتی؟
+- A minute with my family.|یه دقیقه با خونواده‌م.|All laughing at the same time? That's a loud jar! Good.|وقتی همه با هم می‌خندین؟ چه شیشه‌ی پرسروصدایی! خوبه.
+- The minute before a holiday begins.|دقیقه‌ی قبل از شروعِ تعطیلات.|With the shoes on, and the bag on the floor! My favourite, too!|کفش پات و کیف رو زمین! محبوبِ من هم هست!
+- One that I didn't notice while it was happening.|یکی که وقتی داشت اتفاق می‌افتاد متوجهش نشدم.|What if it's this one? Quick! Get the jar!|اگه همین یکی باشه چی؟ زود باش! شیشه رو بیار!
+! When did time go very fast for you, and when did it stand still?|کِی زمان برات خیلی تند گذشت و کِی وایساد؟|I think time has legs. And sometimes it sits down.|فکر کنم زمان پا داره. گاهی هم می‌شینه.
+
+# C1|به هفت‌ساله‌ی خودت چی می‌گی؟
+? If you could sit next to yourself when you were seven, what would you say?|اگه می‌تونستی کنارِ هفت‌سالگیِ خودت بشینی، چی بهش می‌گفتی؟
+- I'd say, everything will be okay.|می‌گفتم همه‌چی درست می‌شه.|And they would ask, will there be a dog? They always ask that.|اون هم می‌پرسید: سگ هم داریم؟ همیشه همین رو می‌پرسن.
+- I'd say, enjoy it, because it goes by fast.|می‌گفتم کیفش رو ببر، چون زود می‌گذره.|Everybody tells me that! But I AM enjoying it. Look! A stick!|همه همین رو بهم می‌گن! ولی دارم کیف می‌کنم دیگه. ببین! یه چوب!
+- I wouldn't say much. I'd ask what they wanted, and try to remember it.|زیاد حرف نمی‌زدم. می‌پرسیدم چی می‌خواد و سعی می‌کردم یادم بمونه.|They want you to come outside. I'm sure. I'm an expert on seven.|می‌خواد بیای بیرون. مطمئنم. من متخصصِ هفت‌سالگی‌ام.
+? And what do you think that child would say about you now?|و فکر می‌کنی اون بچه الان درباره‌ت چی می‌گه؟
+- They'd say I'm very tall!|می‌گه چقدر قدت بلنده!|And that you have your own keys! That's so cool!|و این‌که خودت کلید داری! چه باحال!
+- They'd be a little disappointed, I think.|فکر کنم یه کم ناامید بشه.|No! You speak English with a girl in a secret club! They'd scream!|نه! تو با یه دختر از یه باشگاهِ مخفی انگلیسی حرف می‌زنی! جیغ می‌زنه!
+- They'd ask why I look so tired, and I wouldn't have a good answer.|می‌پرسه چرا این‌قدر خسته به نظر می‌آم، و جوابِ خوبی نداشتم.|You could say, I was looking for you. That's a good answer.|می‌تونی بگی: داشتم دنبالِ تو می‌گشتم. جوابِ خوبیه.
+! What did you love doing at seven? Tell me everything!|هفت‌سالگی عاشقِ چه کاری بودی؟ همه‌ش رو بگو!|Do it tomorrow. For ten minutes. Promise? Pinky promise?|فردا انجامش بده. ده دقیقه. قول؟ قولِ انگشتی؟
+
+# C1|چیزهایی که اسم ندارن
+? There's a feeling when the party is finished and the balloons are on the floor. What's it called?|یه حسی هست، وقتی مهمونی تموم شده و بادکنک‌ها رو زمینن. اسمش چیه؟
+- Sadness.|غم.|A bit. But there's still cake in it.|یه کم. ولی هنوز توش کیک هست.
+- Maybe being happy and sad at once.|شاید همزمان خوشحال و ناراحت بودن.|Hapsad! I'm going to write that in my notebook.|خوش‌غم! می‌نویسمش تو دفترم.
+- Some feelings don't have names, and perhaps that's why they last.|بعضی حس‌ها اسم ندارن، شاید برای همینه که می‌مونن.|Like a cat with no collar! It belongs to nobody, and it always comes back.|مثلِ گربه‌ی بی‌قلاده! مالِ هیچ‌کس نیست و همیشه برمی‌گرده.
+? Do you know another feeling that needs a name?|یه حسِ دیگه هم بلدی که اسم لازم داشته باشه؟
+- When your foot falls asleep.|وقتی پات خواب می‌ره.|Fizzyfoot! Easy. Next!|گازپا! آسون بود. بعدی!
+- When you remember something funny and you're alone.|وقتی یه چیزِ خنده‌دار یادت می‌آد و تنهایی.|And people on the bus look at you! Secret laughing!|مردمِ تو اتوبوس هم نگات می‌کنن! خنده‌ی یواشکی!
+- When you miss somebody who's still sitting next to you.|وقتی دلت برای کسی تنگه که هنوز کنارت نشسته.|Oh. I have that with my grandma. I just hold her sleeve.|اوه. من به مامان‌بزرگم همین حس رو دارم. فقط آستینش رو می‌گیرم.
+! Invent a new word, and tell me what it means!|یه کلمه‌ی جدید اختراع کن و بگو معنیش چیه!|I'm using it at school tomorrow! My teacher will look it up for hours.|فردا تو مدرسه می‌گمش! معلمم ساعت‌ها دنبالش می‌گرده.

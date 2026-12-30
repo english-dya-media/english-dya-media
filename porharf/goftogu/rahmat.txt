@@ -1,0 +1,554 @@
+# A1|قندِ کنار چای
+? Do you want sugar with your tea?|چایی‌ت رو با قند می‌خوری؟
+- Yes, one, please.|بله، یه دونه لطفاً.|One? Take two. The second one is lonely.|یه دونه؟ دو تا بردار. دومی تنهاست.
+- No, thank you. I like it plain.|نه، ممنون. ساده دوست دارم.|Plain! You are a strong person.|ساده! تو آدمِ محکمی هستی.
+- Only if it is a very small piece.|فقط اگه یه تیکه‌ی خیلی کوچیک باشه.|I will break it with my own hands.|با دست‌های خودم می‌شکنمش.
+? Is the tea hot enough?|چای به اندازه‌ی کافی داغه؟
+- Yes, it is very hot!|آره، خیلی داغه!|Good. Cold tea is a sad story.|خوبه. چایِ سرد داستانِ غمگینیه.
+- It is fine, thank you.|خوبه، ممنون.|Fine is good. Fine is very good.|«خوبه» خوبه. خیلی هم خوبه.
+- I will wait two minutes and then drink it.|دو دقیقه صبر می‌کنم، بعد می‌خورم.|Two minutes! The hardest wait in the world.|دو دقیقه! سخت‌ترین انتظارِ دنیا.
+! What do you drink in the morning?|صبح‌ها چی می‌خوری؟|That is a good start to the day.|شروعِ خوبیه برای روز.
+~ tea|Tea! I knew you were my kind of person.|چای! می‌دونستم از خودمونی.
+~ coffee|Coffee? Shh. The samovar can hear you.|قهوه؟ هیس. سماور صدات رو می‌شنوه.
+
+# A1|هوای امروز
+? How is the weather outside?|هوای بیرون چه‌طوره؟
+- It is sunny.|آفتابیه.|Then open the door and let the sun in!|پس در رو باز کن آفتاب بیاد تو!
+- It is a little cold today.|امروز یه کم سرده.|Cold weather is good for my business.|هوای سرد برای کسب‌وکارِ من خوبه.
+- It is windy, and my hat ran away.|باد می‌آد و کلاهم فرار کرد.|If I see your hat, I will give it tea.|اگه کلاهت رو ببینم، بهش چای می‌دم.
+? Which season do you like?|کدوم فصل رو دوست داری؟
+- I like spring.|بهار رو دوست دارم.|Spring! Flowers, and people who smile.|بهار! گل و آدم‌های خندون.
+- I love winter, because of the snow.|عاشقِ زمستونم، به خاطرِ برف.|And I love it because of the hot tea.|من هم به خاطرِ چای داغش.
+- I like every season, but not the hot days.|همه‌ی فصل‌ها رو دوست دارم، ولی نه روزهای داغ رو.|On hot days, even the samovar is tired.|روزهای داغ حتی سماور هم خسته‌ست.
+! What do you do when it rains?|وقتی بارون می‌آد چی‌کار می‌کنی؟|Rain and tea. Two good friends.|بارون و چای. دو تا رفیقِ خوب.
+
+# A1|کدوم صندلی؟
+? Where do you want to sit?|کجا می‌خوای بشینی؟
+- Near the window, please.|نزدیکِ پنجره، لطفاً.|You can see the whole square from there.|از اون‌جا کلِ میدون رو می‌بینی.
+- Next to the samovar.|کنارِ سماور.|Warm place! Do not fall asleep.|جای گرمیه! خوابت نبره.
+- Anywhere, but not on the broken chair.|هر جا، ولی نه روی اون صندلیِ شکسته.|It is not broken. It is only old, like me.|شکسته نیست. فقط پیره، مثل من.
+? Are you alone, or with a friend?|تنهایی یا با یه رفیق؟
+- I am alone today.|امروز تنهام.|No, you are not. I am here.|نه، نیستی. من این‌جام.
+- My friend is coming soon.|رفیقم الان می‌آد.|Good. I will bring two glasses.|خوبه. دو تا استکان می‌آرم.
+- We are five, and we are all very hungry.|پنج نفریم و همه‌مون خیلی گشنه‌ایم.|Five! Move the tables, people!|پنج نفر! میزها رو جابه‌جا کنین!
+! Who is your best friend?|بهترین رفیقت کیه؟|A good friend is better than ten teapots.|یه رفیقِ خوب از ده تا قوری بهتره.
+
+# A1|خواهر و برادر
+? Do you have any brothers or sisters?|خواهر یا برادر داری؟
+- Yes, I have one sister.|آره، یه خواهر دارم.|Bring her here. Sisters drink for free.|بیارش این‌جا. خواهرها مهمونِ منن.
+- No, I am an only child.|نه، من تک‌فرزندم.|All the cake was yours, then!|پس همه‌ی کیک‌ها مالِ خودت بوده!
+- I have three brothers, and they are all noisy.|سه تا برادر دارم و همه‌شون پرسروصدان.|I have six. Now you know why I am bald.|من شیش تا دارم. حالا فهمیدی چرا کچلم.
+? Who cooks in your house?|کی تو خونه‌تون غذا می‌پزه؟
+- My mother cooks.|مامانم می‌پزه.|Kiss her hands. That is hard work.|دستش رو ببوس. کارِ سختیه.
+- We all cook together.|همه با هم می‌پزیم.|Then who washes the dishes? Nobody, right?|پس کی ظرف می‌شوره؟ هیچ‌کس، نه؟
+- I cook, but nobody wants to eat it.|من می‌پزم، ولی هیچ‌کس نمی‌خواد بخوره.|Put it in the garden. Maybe a tree will grow.|بذارش تو باغچه. شاید درخت شد.
+! Tell me one thing about your family.|یه چیز از خونواده‌ت برام بگو.|Family is a big samovar. Always hot, always loud.|خونواده مثل یه سماورِ بزرگه. همیشه داغ، همیشه پرسروصدا.
+~ mother mum mom|Say hello to your mother from me!|سلامِ من رو به مامانت برسون!
+
+# A1|قناریِ مش رحمت
+? This is my canary. Do you like birds?|این قناریِ منه. پرنده دوست داری؟
+- Yes, he is beautiful.|آره، خیلی قشنگه.|Careful. He is already too proud.|مواظب باش. همین‌جوری‌ش هم خیلی مغروره.
+- I like cats more.|من گربه بیشتر دوست دارم.|Shh! Do not say that word here.|هیس! این کلمه رو این‌جا نگو.
+- I like birds when they are free.|پرنده رو وقتی آزاد باشه دوست دارم.|His door is open. He stays for the sugar.|درِ قفسش بازه. به خاطرِ قند می‌مونه.
+? Can you guess his name?|می‌تونی اسمش رو حدس بزنی؟
+- Is it Goldie?|طلاییه؟|Close! His name is Mister Yellow.|نزدیک بود! اسمش آقای زرده.
+- I have no idea.|هیچ نظری ندارم.|It is Mister Yellow. I was very tired that day.|آقای زرده. اون روز خیلی خسته بودم.
+- It must be something sweet, like Sugar.|باید یه چیزِ شیرین باشه، مثل قند.|Sugar is his brother's name!|قند اسمِ برادرشه!
+! What animal do you want to have?|دوست داری چه حیوونی داشته باشی؟|Good choice. But who will clean its house?|انتخابِ خوبیه. ولی کی خونه‌ش رو تمیز می‌کنه؟
+~ dog|A dog! It will drink from the pool every day.|سگ! هر روز از حوض آب می‌خوره.
+~ cat|A cat! Mister Yellow wants to leave the city now.|گربه! آقای زرد الان می‌خواد از شهر بره.
+
+# A1|ساعتِ خراب
+? What time is it? My clock is wrong.|ساعت چنده؟ ساعتِ من اشتباهه.
+- It is four o'clock.|ساعت چهاره.|Four! My clock says it is midnight.|چهار! ساعتِ من می‌گه نصفه‌شبه.
+- It is half past five.|پنج و نیمه.|Then I am one hour late for my nap.|پس یه ساعت برای چُرتم دیر کردم.
+- I don't know, but it feels like tea time.|نمی‌دونم، ولی انگار وقتِ چاییه.|In this shop, it is always tea time.|تو این مغازه همیشه وقتِ چاییه.
+? When do you go home?|کِی می‌ری خونه؟
+- I go home at six.|ساعت شیش می‌رم خونه.|Good, we have time for one more glass.|خوبه، برای یه استکانِ دیگه وقت داریم.
+- When my mum calls me.|وقتی مامانم زنگ بزنه.|Then drink fast. Mothers don't wait.|پس تند بخور. مامان‌ها صبر نمی‌کنن.
+- After I finish this tea and one more.|بعد از این چای و یکی دیگه.|I like how you count.|از شمردنت خوشم می‌آد.
+! What do you do in the evening?|عصرها چی‌کار می‌کنی؟|A quiet evening is a gift.|عصرِ آروم یه هدیه‌ست.
+
+# A1|امروز چه‌طوری؟
+? How are you today, my friend?|امروز چه‌طوری رفیق؟
+- I am fine, thanks.|خوبم، ممنون.|Your mouth says fine. Your eyes say tea.|دهنت می‌گه خوبم. چشمات می‌گه چای.
+- I am a little tired.|یه کم خسته‌م.|Sit. Tired people don't stand in my shop.|بشین. آدمِ خسته تو مغازه‌ی من سرِ پا نمی‌مونه.
+- I am great! It is my birthday.|عالی‌ام! امروز تولدمه.|Birthday! Everybody, sing with me! No? Okay.|تولد! همه با من بخونین! نه؟ باشه.
+? Did you sleep well?|خوب خوابیدی؟
+- Yes, like a baby.|آره، مثلِ یه نی‌نی.|Babies wake up every hour, you know.|نی‌نی‌ها هر ساعت بیدار می‌شن‌ها.
+- No, it was too hot.|نه، خیلی گرم بود.|Sleep on the roof. The stars are free.|رو پشت‌بوم بخواب. ستاره‌ها مجانی‌ان.
+- I slept late because I was watching a film.|دیر خوابیدم چون داشتم فیلم می‌دیدم.|Was it good? Tell me the end, not the start.|خوب بود؟ آخرش رو بگو، نه اولش رو.
+! What makes you happy?|چی خوشحالت می‌کنه؟|Keep that thing close to you.|اون چیز رو نزدیکِ خودت نگه دار.
+
+# A1|چی‌کاره‌ای؟
+? What is your job?|شغلت چیه؟
+- I am a student.|دانش‌آموزم.|Study hard, but not on my tables.|خوب درس بخون، ولی نه روی میزهای من.
+- I work in an office.|تو یه اداره کار می‌کنم.|So you drink tea for money! Clever.|پس برای پول چای می‌خوری! زرنگ.
+- I am looking for a job right now.|الان دارم دنبالِ کار می‌گردم.|Can you carry ten glasses in one hand?|می‌تونی ده تا استکان رو تو یه دست بیاری؟
+? Do you like your work?|کارت رو دوست داری؟
+- Yes, I love it.|آره، عاشقشم.|Lucky you! Then it is not work.|خوش به حالت! پس دیگه کار نیست.
+- Some days, yes. Some days, no.|بعضی روزا آره، بعضی روزا نه.|Like marriage. My wife says so.|مثلِ ازدواج. خانمم می‌گه.
+- I like it, but I wake up very early.|دوستش دارم، ولی خیلی زود بیدار می‌شم.|The baker wakes up at three. Be happy.|نونوا سه‌ی صبح بیدار می‌شه. خوشحال باش.
+! What did you want to be when you were a child?|بچه بودی می‌خواستی چی‌کاره بشی؟|And I wanted to be a pilot. Look at me now!|من هم می‌خواستم خلبان بشم. حالا من رو ببین!
+
+# A1|صبحونه
+? Have you had breakfast?|صبحونه خوردی؟
+- No, not yet.|نه، هنوز نه.|What? Sit down. This is an emergency.|چی؟ بشین. وضعیتِ اضطراریه.
+- Yes, I had bread and cheese.|آره، نون و پنیر خوردم.|And tea! You forgot to say tea.|و چای! یادت رفت بگی چای.
+- I only had an apple on the way here.|فقط تو راه یه سیب خوردم.|An apple is a snack for a horse.|سیب عصرونه‌ی یه اسبه.
+? Do you like eggs?|تخم‌مرغ دوست داری؟
+- Yes, two eggs, please.|آره، دو تا لطفاً.|Two eggs! The chicken says you're welcome.|دو تا! مرغه می‌گه نوش جان.
+- No, I don't like them.|نه، دوست ندارم.|More eggs for me, then.|پس سهمِ من بیشتر می‌شه.
+- Yes, with tomatoes and a lot of bread.|آره، با گوجه و یه عالمه نون.|Now you are speaking my language!|حالا داری به زبونِ من حرف می‌زنی!
+! What is a perfect breakfast for you?|یه صبحونه‌ی بی‌نقص برای تو چیه؟|I am writing it on the menu right now.|همین الان دارم می‌نویسمش تو منو.
+
+# A1|اسمِ تو
+? What is your name, my friend?|اسمت چیه رفیق؟
+- My name is Ali.|اسمم علیه.|Ali! I have four Alis here. You are Ali number five.|علی! این‌جا چهار تا علی دارم. تو علیِ پنجمی.
+- You can call me Sam.|می‌تونی سَم صدام کنی.|Short name. Easy to shout across the room.|اسمِ کوتاه. راحت می‌شه از اون سرِ مغازه داد زد.
+- It is a long name, so just call me boss.|اسمم طولانیه، همون رئیس صدام کن.|Boss! Then who am I? The waiter?|رئیس! پس من کی‌ام؟ گارسون؟
+? Do you like your name?|اسمت رو دوست داری؟
+- Yes, I do.|آره.|Good. You will hear it a lot.|خوبه. قراره زیاد بشنوی‌ش.
+- It is okay.|بد نیست.|My mother called me five names. She was never sure.|مامانم پنج تا اسم روم گذاشت. هیچ‌وقت مطمئن نبود.
+- Yes, my grandfather had the same name.|آره، پدربزرگم هم همین اسم رو داشت.|A name with a story! The best kind.|اسمی که داستان داره! بهترین نوعش.
+! What name do you like for a baby?|چه اسمی رو برای بچه دوست داری؟|Beautiful. I will tell my daughter.|قشنگه. به دخترم می‌گم.
+
+# A1|رادیوی قدیمی
+? Is the radio too loud?|صدای رادیو زیاده؟
+- Yes, a little.|آره، یه کم.|Sorry! My left ear is on holiday.|ببخشید! گوشِ چپم تعطیلاته.
+- No, I like this song.|نه، این آهنگ رو دوست دارم.|This song is older than my chairs.|این آهنگ از صندلی‌هام هم قدیمی‌تره.
+- What? I can't hear you!|چی؟ صدات رو نمی‌شنوم!|Okay, okay. I understand.|باشه، باشه. فهمیدم.
+? What music do you like?|چه موسیقی‌ای دوست داری؟
+- I like happy songs.|آهنگ‌های شاد دوست دارم.|Then clap with me. One, two, one, two!|پس با من دست بزن. یک، دو، یک، دو!
+- I like old music, like this.|موسیقیِ قدیمی دوست دارم، مثلِ این.|You have an old heart. I like that.|دلت قدیمیه. خوشم می‌آد.
+- I listen to everything, even bad singers.|همه‌چی گوش می‌دم، حتی خواننده‌های بد.|Then I can sing for you!|پس می‌تونم برات بخونم!
+! Can you sing or play music?|می‌تونی بخونی یا ساز بزنی؟|One day we will make a band here.|یه روز این‌جا یه گروه راه می‌ندازیم.
+
+# A1|استکانِ محبوب
+? Which glass do you want, the red one or the blue one?|کدوم استکان رو می‌خوای، قرمز یا آبی؟
+- The blue one, please.|آبی، لطفاً.|Blue like the pool. Good eyes!|آبی مثلِ حوض. چه چشمی!
+- The red one is pretty.|قرمزه خوشگله.|That one is from my wedding. Don't drop it!|اون مالِ عروسیمه. نندازی‌ش!
+- The big one, because I am very thirsty.|بزرگه، چون خیلی تشنمه.|That is not a glass. That is a flower pot.|اون استکان نیست. گلدونه.
+? Oh no, it is broken! Are you okay?|ای وای، شکست! تو خوبی؟
+- Yes, I am okay. Sorry!|آره خوبم. ببخشید!|No problem. A broken glass takes the bad luck away.|عیبی نداره. قضا بلا بود.
+- I will pay for it.|پولش رو می‌دم.|With what? Smile, and we are even.|با چی؟ یه لبخند بزن، بی‌حساب می‌شیم.
+- It was already broken when I took it.|وقتی برداشتمش شکسته بود.|Ha! My grandson says that every day.|ها! نوه‌م هر روز همین رو می‌گه.
+! What is your favourite colour, and why?|رنگِ مورد علاقه‌ت چیه و چرا؟|I will paint the door that colour.|در رو همون رنگ می‌کنم.
+
+# A2|چترِ جامونده
+? Somebody left this umbrella here. Is it yours?|یکی این چتر رو این‌جا جا گذاشته. مالِ توئه؟
+- No, it isn't mine.|نه، مالِ من نیست.|An honest person! I have eleven umbrellas now.|چه آدمِ راستگویی! حالا یازده تا چتر دارم.
+- I think I saw a tall man with it.|فکر کنم دستِ یه آقای قدبلند دیدمش.|Tall man, small umbrella. I remember him!|آقای بلند، چترِ کوچیک. یادم اومد!
+- Mine is black, and this one has little ducks on it.|مالِ من مشکیه، این روش اردک کوچولو داره.|Are you sure? The ducks look like you.|مطمئنی؟ اردک‌ها شبیه توان.
+? What should I do with it?|باهاش چی‌کار کنم؟
+- Keep it here. He will come back.|نگهش دار. برمی‌گرده.|People always come back when it rains.|آدم‌ها همیشه وقتی بارون می‌آد برمی‌گردن.
+- Put a sign on the door.|یه کاغذ بچسبون رو در.|A sign! Can you write it? My letters dance.|کاغذ! تو می‌نویسی؟ خطِ من می‌رقصه.
+- Give it to someone who has to walk home in the rain.|بده به کسی که باید زیرِ بارون پیاده بره خونه.|That is the nicest answer I heard today.|قشنگ‌ترین جوابی بود که امروز شنیدم.
+! Have you ever lost something important?|تا حالا چیزِ مهمی گم کردی؟|I hope somebody kind found it.|امیدوارم یه آدمِ مهربون پیداش کرده باشه.
+~ phone key keys wallet|I found one of those in the teapot last week.|هفته‌ی پیش یکی از همون‌ها رو تو قوری پیدا کردم.
+
+# A2|بازیِ دیشب
+? Did you watch the football match last night?|بازیِ دیشب رو دیدی؟
+- Yes, it was amazing!|آره، محشر بود!|I shouted so loud that the canary fainted.|اون‌قدر داد زدم که قناری غش کرد.
+- No, I fell asleep in the first half.|نه، نیمه‌ی اول خوابم برد.|You missed two goals and one big fight.|دو تا گل و یه دعوای حسابی رو از دست دادی.
+- I only watched the last ten minutes, and that was enough.|فقط ده دقیقه‌ی آخر رو دیدم، همون هم کافی بود.|Clever. All the drama and none of the pain.|زرنگ. همه‌ی هیجانش، بدون دردش.
+? Which team do you support?|طرفدارِ کدوم تیمی؟
+- I don't have a team.|تیمِ خاصی ندارم.|No team? You must sleep so well.|بی‌تیم؟ چه خوابِ راحتی داری.
+- The one that is winning.|همونی که داره می‌بره.|Ha! That is the smartest team in the world.|ها! باهوش‌ترین تیمِ دنیاست.
+- I'd better not say it in front of these customers.|بهتره جلوی این مشتری‌ها نگم.|Very wise. We only have six chairs left.|خیلی عاقلانه‌ست. فقط شیش تا صندلی برامون مونده.
+! Tell me about a sport you like.|از ورزشی که دوست داری برام بگو.|My only sport is running after customers.|تنها ورزشِ من دویدن دنبالِ مشتریه.
+
+# A2|می‌نویسی به حساب؟
+? You forgot your money? Again?|پولت رو جا گذاشتی؟ باز هم؟
+- I'm so sorry. I'll pay tomorrow.|خیلی ببخشید. فردا می‌دم.|Tomorrow! I have a whole book full of tomorrows.|فردا! یه دفترِ پر از فردا دارم.
+- Can I wash the glasses instead?|می‌شه به جاش استکان‌ها رو بشورم؟|There are two hundred. The sponge is over there.|دویست تاست. اسکاچ اون‌جاست.
+- I didn't forget it. My wallet is just very shy today.|جا نذاشتم. کیفِ پولم امروز خجالتیه.|Shy! Tell it that I don't bite.|خجالتی! بهش بگو من گاز نمی‌گیرم.
+? Shall I write your name in the book?|اسمت رو بنویسم تو دفتر؟
+- Yes, please.|بله، لطفاً.|Your name is already here. Three times.|اسمت از قبل هست. سه بار.
+- No, wait. I found some coins!|نه، صبر کن. چند تا سکه پیدا کردم!|A miracle! Ring the bell!|معجزه شد! زنگ رو بزنین!
+- Write it, but please don't show it to my mother.|بنویس، ولی لطفاً به مامانم نشون نده.|Your mother is on the next page.|مامانت صفحه‌ی بعدیه.
+! Is it easy for you to save money?|پول جمع کردن برات راحته؟|Money is like steam. You see it, and then it's gone.|پول مثلِ بخاره. می‌بینی‌ش، بعد دیگه نیست.
+
+# A2|سماور خراب شد
+? The samovar is broken! What should I do?|سماور خراب شده! چی‌کار کنم؟
+- Call somebody to fix it.|زنگ بزن یکی بیاد درستش کنه.|I called. He said Saturday. It's always Saturday.|زنگ زدم. گفت شنبه. همیشه شنبه‌ست.
+- Use the kettle for today.|امروز از کتری استفاده کن.|The kettle! Don't say it so loud. The samovar is listening.|کتری! بلند نگو. سماور می‌شنوه.
+- Turn it off, count to ten, and turn it on again.|خاموشش کن، تا ده بشمار، دوباره روشنش کن.|It works! Are you an engineer or a magician?|درست شد! مهندسی یا شعبده‌باز؟
+? Can you hold this for a minute?|یه دقیقه این رو نگه می‌داری؟
+- Sure. Is it hot?|حتماً. داغه؟|Only a little. Are you crying?|فقط یه کم. داری گریه می‌کنی؟
+- Of course. Where should I put it?|البته. کجا بذارمش؟|Anywhere, but not on the cat!|هر جا، فقط نه رو گربه!
+- I can hold it if you give me a towel first.|می‌تونم، اگه اول یه حوله بهم بدی.|Good thinking. You will live a long life.|فکرِ خوبی بود. عمرت طولانی می‌شه.
+! What was the last thing you fixed?|آخرین چیزی که درست کردی چی بود؟|Come on Saturday. I have a list for you.|شنبه بیا. یه لیست برات دارم.
+
+# A2|خوابِ دیشب
+? I had a strange dream last night. Do you want to hear it?|دیشب یه خوابِ عجیب دیدم. می‌خوای بشنوی؟
+- Yes, tell me!|آره، بگو!|I was a teapot, and everyone was very thirsty.|قوری بودم و همه خیلی تشنه بودن.
+- Is it a long dream?|خوابِ طولانیه؟|No, no. Only four hours.|نه، نه. فقط چهار ساعته.
+- Only if I'm in it.|فقط اگه من هم توش باشم.|You were in it! You were the sugar.|بودی! تو قند بودی.
+? Do you remember your dreams?|خواب‌هات یادت می‌مونه؟
+- No, never.|نه، هیچ‌وقت.|Maybe they are embarrassed.|شاید خجالت می‌کشن.
+- Sometimes, when I wake up early.|گاهی، وقتی زود بیدار می‌شم.|Write them down. We can sell the good ones.|بنویسشون. خوب‌هاش رو می‌فروشیم.
+- I once dreamed that I was late, and I really was late.|یه بار خواب دیدم دیر کردم و واقعاً دیر کرده بودم.|That was not a dream. That was your alarm clock.|اون خواب نبود. ساعتت بود.
+! What was the funniest dream you ever had?|خنده‌دارترین خوابی که دیدی چی بود؟|Ha! And I thought my dreams were strange.|ها! و من فکر می‌کردم خواب‌های من عجیبه.
+~ fly flying|Flying! I fly too, but always over the kitchen.|پرواز! من هم پرواز می‌کنم، ولی همیشه بالای آشپزخونه.
+
+# A2|سفر با اتوبوس
+? I'm going to visit my brother by bus. Is it a good idea?|دارم با اتوبوس می‌رم دیدنِ برادرم. فکرِ خوبیه؟
+- Yes, it's cheap.|آره، ارزونه.|Cheap, and you get a free back pain.|ارزونه و یه کمردرد هم مجانی می‌دن.
+- The train is more comfortable.|قطار راحت‌تره.|But on the bus, somebody always shares his sandwich.|ولی تو اتوبوس همیشه یکی ساندویچش رو تعارف می‌کنه.
+- Take a window seat, or you'll sleep on a stranger's shoulder.|جای کنارِ پنجره بگیر، وگرنه رو شونه‌ی یه غریبه خوابت می‌بره.|That happened last time. We are friends now.|دفعه‌ی قبل همین شد. الان رفیقیم.
+? What should I take for the road?|برای راه چی ببرم؟
+- Take some fruit.|یه کم میوه ببر.|Miss Goli will give me ten kilos.|گلی خانم ده کیلو بارم می‌کنه.
+- Don't forget your charger.|شارژرت یادت نره.|Charger? My phone has buttons, my friend.|شارژر؟ گوشیِ من دکمه‌ایه رفیق.
+- A good book, a small pillow, and a lot of patience.|یه کتابِ خوب، یه بالشِ کوچیک و کلی صبر.|I have the pillow. I'm still looking for the patience.|بالش رو دارم. هنوز دنبالِ صبرم.
+! Tell me about a trip you remember.|از سفری که یادته برام بگو.|I felt like I was sitting next to you.|انگار کنارت نشسته بودم.
+
+# A2|گوشی سرِ میز
+? Look at them. Everybody is looking at a phone. Is that normal?|نگاشون کن. همه سرشون تو گوشیه. این عادیه؟
+- Yes, it is normal now.|آره، دیگه عادیه.|Then I am the last strange man in the city.|پس من آخرین آدمِ عجیبِ این شهرم.
+- Maybe they are talking to their friends.|شاید دارن با رفیقاشون حرف می‌زنن.|Their friends are sitting in front of them!|رفیقاشون که روبه‌روشون نشستن!
+- You should make a rule: phones down, tea up.|باید یه قانون بذاری: گوشی پایین، چای بالا.|I love it! I'll write it on the wall.|عالیه! می‌نویسمش رو دیوار.
+? How many hours a day do you use your phone?|روزی چند ساعت با گوشی کار می‌کنی؟
+- About two hours.|حدودِ دو ساعت.|Two? You are almost a monk.|دو ساعت؟ تقریباً زاهدی.
+- I'm afraid to check.|می‌ترسم نگاه کنم.|Ha! Then don't. Drink your tea.|ها! پس نگاه نکن. چایی‌ت رو بخور.
+- Too many, but I'm trying to use it less at night.|خیلی، ولی دارم سعی می‌کنم شب‌ها کمتر دستم باشه.|Leave it with me. I'll put it next to the canary.|بسپارش به من. می‌ذارمش پیشِ قناری.
+! What do you do when your phone battery dies?|وقتی شارژِ گوشیت تموم می‌شه چی‌کار می‌کنی؟|And life goes on! Who would believe it?|و زندگی ادامه داره! کی باورش می‌شه؟
+
+# A2|همسایه‌ی تازه
+? A new family moved into our street. Have you met them?|یه خونواده‌ی تازه اومدن تو کوچه‌مون. دیدی‌شون؟
+- Not yet. Are they nice?|هنوز نه. خوبن؟|They have a drum. We'll know tonight.|یه طبل دارن. امشب معلوم می‌شه.
+- Yes, their little boy waved at me.|آره، پسر کوچولوشون برام دست تکون داد.|He waved at me too. With a water gun.|برای من هم دست تکون داد. با تفنگِ آب‌پاش.
+- I took them some cookies to say welcome.|براشون چند تا شیرینی بردم که خوش‌آمد بگم.|And you didn't bring me any? I'm hurt.|و برای من نیاوردی؟ دلم شکست.
+? What makes a good neighbour?|همسایه‌ی خوب چه‌جوریه؟
+- He is quiet.|ساکته.|Then Mister Masoud will never win the prize.|پس آقا مسعود هیچ‌وقت جایزه رو نمی‌بره.
+- Somebody who helps you.|کسی که کمکت کنه.|And who has a ladder. Very important!|و نردبون داشته باشه. خیلی مهمه!
+- Someone who feeds your cat and doesn't ask questions.|کسی که به گربه‌ت غذا بده و سؤال نپرسه.|You are describing Bibi. But she asks questions.|داری بی‌بی رو می‌گی. ولی اون سؤال می‌پرسه.
+! What are your neighbours like?|همسایه‌هات چه‌جوری‌ان؟|Neighbours are free television.|همسایه‌ها تلویزیونِ مجانی‌ان.
+
+# A2|لیستِ خرید
+? My wife gave me a shopping list, but I can't read it. Can you help?|خانمم لیستِ خرید داده، ولی نمی‌تونم بخونمش. کمک می‌کنی؟
+- Sure. It says onions.|حتماً. نوشته پیاز.|Onions? I bought flowers! Maybe that's better.|پیاز؟ من گل خریدم! شاید این بهتر باشه.
+- I think this word is potatoes.|فکر کنم این کلمه سیب‌زمینیه.|Or parrots. We have to be careful.|یا طوطی. باید مواظب باشیم.
+- It says two lemons, some rice, and do not talk to Reza.|نوشته دو تا لیمو، یه کم برنج، و با رضا گپ نزن.|She knows me too well.|زیادی من رو می‌شناسه.
+? Where should I go first?|اول کجا برم؟
+- Go to the fruit shop.|برو میوه‌فروشی.|Miss Goli talks for one hour. It's dangerous.|گلی خانم یه ساعت حرف می‌زنه. خطرناکه.
+- Buy the bread last, so it stays warm.|نون رو آخر بخر که داغ بمونه.|You are a professional!|تو حرفه‌ای هستی!
+- Call your wife and ask her before you make a mistake.|قبل از این‌که اشتباه کنی، زنگ بزن از خانمت بپرس.|Call her? I am brave, but not that brave.|زنگ بزنم؟ من شجاعم، ولی نه دیگه این‌قدر.
+! What do you always forget to buy?|همیشه یادت می‌ره چی بخری؟|I forgot to go home once.|من یه بار یادم رفت برم خونه.
+
+# A2|عکسِ قدیمی
+? Look at this old photo. Can you find me?|این عکسِ قدیمی رو ببین. من رو پیدا می‌کنی؟
+- Is this you, on the left?|این تویی، سمتِ چپ؟|No, that is the horse. But thank you.|نه، اون اسبه. ولی ممنون.
+- You are the one with the big moustache!|تو همونی که سیبیلِ گنده داره!|Yes! That moustache had its own chair.|آره! اون سیبیل برای خودش صندلی داشت.
+- You look exactly the same, only with more hair.|عینِ الانتی، فقط با موی بیشتر.|You're a terrible liar, and I love you.|دروغگوی افتضاحی هستی و من دوستت دارم.
+? How old do you think I was?|فکر می‌کنی چند سالم بود؟
+- Twenty?|بیست؟|Nineteen! I was in love and very thin.|نوزده! عاشق بودم و خیلی لاغر.
+- Maybe thirty.|شاید سی.|Thirty! The sun was in my eyes, okay?|سی! آفتاب تو چشمم بود، خب؟
+- Old enough to know better, by the look on your face.|از قیافه‌ت معلومه اون‌قدر بزرگ بودی که نباید اون کار رو می‌کردی.|Ha! I had just broken a window.|ها! تازه یه شیشه شکسته بودم.
+! Tell me about an old photo of yours.|از یکی از عکس‌های قدیمیِ خودت بگو.|Photos are small windows. Keep them clean.|عکس‌ها پنجره‌های کوچیکن. تمیز نگه‌شون دار.
+
+# A2|پیامِ برادرم
+? My brother sent me a message with only this: a yellow face crying. Is he sad?|برادرم یه پیام داده که فقط اینه: یه صورتِ زردِ گریون. ناراحته؟
+- No, he is laughing!|نه، داره می‌خنده!|Laughing? I sent him flowers!|می‌خنده؟ من براش گل فرستادم!
+- Let me see. Yes, he thinks it's funny.|بذار ببینم. آره، به نظرش خنده‌داره.|I told him that I fell off a donkey.|بهش گفتم از خر افتادم.
+- It means he is laughing so hard that he is crying.|یعنی اون‌قدر می‌خنده که اشکش دراومده.|In my time, we just wrote ha ha.|زمانِ ما فقط می‌نوشتیم هاها.
+? What should I send back?|جوابش چی بفرستم؟
+- Send a heart.|یه قلب بفرست.|A heart? He'll think that I am dying.|قلب؟ فکر می‌کنه دارم می‌میرم.
+- Just call him.|زنگ بزن بهش.|Good idea. I want to hear him laugh.|فکرِ خوبیه. می‌خوام خنده‌ش رو بشنوم.
+- Send him a photo of the donkey laughing at you.|عکسِ خره رو براش بفرست که داره بهت می‌خنده.|You are evil. How do I take a photo?|تو بدجنسی. چه‌جوری عکس بگیرم؟
+! Who do you send the most messages to?|بیشتر از همه به کی پیام می‌دی؟|Call that person tonight. A voice is warmer.|امشب به همون زنگ بزن. صدا گرم‌تره.
+
+# A2|پیاده‌روی یا تاکسی؟
+? I have to go to the bank. Should I walk or take a taxi?|باید برم بانک. پیاده برم یا تاکسی بگیرم؟
+- Walk. It's a nice day.|پیاده برو. روزِ قشنگیه.|My knees disagree with you.|زانوهام باهات مخالفن.
+- Take Reza's taxi.|با تاکسیِ رضا برو.|Then I'll arrive next week, with a headache.|پس هفته‌ی دیگه می‌رسم، با سردرد.
+- Walk there and take a taxi back, so you get the best of both.|پیاده برو و با تاکسی برگرد، هم این هم اون.|You should be a minister!|تو باید وزیر می‌شدی!
+? Can you watch the shop while I'm gone?|تا من نیستم حواست به مغازه هست؟
+- Yes, no problem.|آره، مشکلی نیست.|If somebody asks, I am always coming back in five minutes.|اگه کسی پرسید، من همیشه پنج دقیقه دیگه برمی‌گردم.
+- What if a customer comes?|اگه مشتری بیاد چی؟|Smile and pour. That's all I do.|لبخند بزن و بریز. کارِ من هم همینه.
+- I can, but I might drink everything.|می‌تونم، ولی شاید همه‌چی رو بخورم.|Then I'll count the biscuits before I go.|پس قبل از رفتن بیسکویت‌ها رو می‌شمرم.
+! Do you walk a lot? Where do you like to walk?|زیاد پیاده می‌ری؟ کجا دوست داری راه بری؟|A good walk is a talk with yourself.|پیاده‌رویِ خوب یعنی گپ زدن با خودت.
+# A2|بارونِ ناگهانی
+? You're wet! Did you run here in the rain?|خیسی! تو بارون دویدی تا این‌جا؟
+- Yes, I forgot my coat.|آره، کتم رو جا گذاشتم.|Sit by the samovar. You'll be dry in ten minutes.|بشین کنارِ سماور. ده دقیقه‌ای خشک می‌شی.
+- I like walking in the rain.|راه رفتن تو بارون رو دوست دارم.|My mother said the same, and then she sneezed for a week.|مامانم هم همین رو می‌گفت، بعد یه هفته عطسه کرد.
+- I didn't run. The rain ran after me.|من ندویدم. بارون دنبالم دوید.|And it won! Look at your shoes.|و برد! کفشات رو ببین.
+? Do you want a towel or soup?|حوله می‌خوای یا سوپ؟
+- A towel, please.|حوله، لطفاً.|Here. It says Hotel Toranj, but don't ask.|بیا. روش نوشته هتل ترنج، ولی نپرس.
+- Soup sounds wonderful.|سوپ عالیه.|It is my wife's soup. You'll forget your own name.|سوپِ خانممه. اسمِ خودت هم یادت می‌ره.
+- Both, and then I'll never leave this chair.|هر دو، و بعد دیگه از این صندلی بلند نمی‌شم.|People have said that before. One of them is still here.|قبلاً هم گفتن. یکی‌شون هنوز این‌جاست.
+! What do you like to do at home on a rainy day?|روزِ بارونی تو خونه دوست داری چی‌کار کنی؟|I can hear the rain on the window already.|همین الان صدای بارون رو شیشه رو می‌شنوم.
+
+# B1|بازنشستگی
+? My daughter says I should retire. What do you think?|دخترم می‌گه باید بازنشسته بشم. نظرت چیه؟
+- You should rest more.|باید بیشتر استراحت کنی.|Rest from what? I only drink tea and talk!|استراحت از چی؟ من فقط چای می‌خورم و حرف می‌زنم!
+- If you still enjoy it, why should you stop?|اگه هنوز لذت می‌بری، چرا بس کنی؟|That's what I told her! Please repeat it when she comes.|من هم همین رو بهش گفتم! وقتی اومد لطفاً تکرارش کن.
+- You could work half days and spend the rest with your grandchildren.|می‌تونی نصفه‌روز کار کنی و بقیه‌ش رو با نوه‌هات باشی.|Half days! Then who will argue with Reza in the afternoon?|نصفه‌روز! پس بعدازظهرها کی با رضا بحث کنه؟
+? If you stopped working tomorrow, what would you do first?|اگه از فردا کار نکنی، اول چی‌کار می‌کنی؟
+- I would sleep for a week.|یه هفته می‌خوابیدم.|And on day eight? That is the real question.|و روزِ هشتم؟ سؤالِ اصلی همینه.
+- I'd travel to places I've only seen in photos.|می‌رفتم جاهایی که فقط عکسشون رو دیدم.|Send me a postcard. I still read paper.|برام کارت‌پستال بفرست. من هنوز کاغذ می‌خونم.
+- I would finally learn to do something completely useless.|بالاخره یه کارِ کاملاً بی‌فایده یاد می‌گرفتم.|Beautiful! I can teach you to balance a spoon on your nose.|محشره! می‌تونم یادت بدم قاشق رو دماغت نگه داری.
+! What would you like to be doing when you are seventy?|دوست داری هفتادسالگی مشغولِ چی باشی؟|I will be here. Come and tell me if it came true.|من همین‌جام. بیا بگو ببینم شد یا نه.
+
+# B1|جنگِ تعارف
+? A guest said no to tea three times, so I didn't bring any. Now he is angry. Why?|یه مهمون سه بار گفت نه، من هم چای نیاوردم. حالا ناراحته. چرا؟
+- Because he wanted tea.|چون چای می‌خواست.|Then why did he say no? Three times!|پس چرا گفت نه؟ سه بار!
+- He was only being polite. You should have asked again.|فقط داشت تعارف می‌کرد. باید دوباره می‌پرسیدی.|Four times! So the magic number is four.|چهار بار! پس عددِ جادویی چهاره.
+- When people say no here, they often mean ask me once more.|این‌جا وقتی کسی می‌گه نه، بیشترِ وقت‌ها یعنی یه بارِ دیگه بپرس.|I'm sixty-eight years old, and I still can't read the signs.|شصت و هشت سالمه و هنوز نشونه‌ها رو نمی‌فهمم.
+? How would you explain this habit to a foreigner?|این عادت رو چه‌جوری برای یه خارجی توضیح می‌دی؟
+- It is a kind of game.|یه جور بازیه.|A game where everybody wins and the tea gets cold.|بازی‌ای که همه می‌برن و چای یخ می‌کنه.
+- I'd say it's our way of showing respect.|می‌گم راهِ ما برای نشون دادنِ احترامه.|That's a lovely way to put it. May I use it?|چه قشنگ گفتی. می‌تونم ازش استفاده کنم؟
+- I wouldn't explain it. I'd invite him to dinner and let him suffer.|توضیح نمی‌دادم. شام دعوتش می‌کردم که خودش بکشه.|Ha! After two hours at the door, he will understand.|ها! بعد از دو ساعت دمِ در، خودش می‌فهمه.
+! What custom from your culture do you find funny?|کدوم رسمِ فرهنگت به نظرت خنده‌داره؟|Every culture is a little crazy. That's the charm.|هر فرهنگی یه کم دیوونه‌ست. قشنگیش هم همینه.
+
+# B1|شایعه
+? People are saying that I'm selling the tea house. Who told you?|مردم می‌گن دارم چای‌خونه رو می‌فروشم. تو از کی شنیدی؟
+- Nobody told me.|کسی به من نگفت.|Good. Then you are the only one in the city.|خوبه. پس تو تنها کسی هستی تو شهر.
+- I heard it from the baker this morning.|امروز صبح از نونوا شنیدم.|Abbas! I only told him that I was tired!|عباس! من فقط بهش گفتم خسته‌م!
+- I heard you sold it to a famous singer and moved to an island.|من شنیدم فروختیش به یه خواننده‌ی معروف و رفتی یه جزیره.|An island! This story is getting better than my life.|جزیره! این داستان داره از زندگیم هم بهتر می‌شه.
+? What should I do about it?|باهاش چی‌کار کنم؟
+- Tell everyone the truth.|راستش رو به همه بگو.|The truth is boring. Nobody will repeat it.|راستش خسته‌کننده‌ست. هیچ‌کس تکرارش نمی‌کنه.
+- Just ignore it. They'll find something new by Friday.|بی‌خیالش شو. تا جمعه یه چیزِ تازه پیدا می‌کنن.|You're right. Somebody will buy a goat, and I'll be free.|راست می‌گی. یکی یه بز می‌خره و من راحت می‌شم.
+- Start a better rumour, such as free cake on Thursdays.|یه شایعه‌ی بهتر راه بنداز، مثلاً پنجشنبه‌ها کیکِ مجانی.|Then I would really have to sell the shop!|اون‌وقت واقعاً باید مغازه رو بفروشم!
+! Have you ever heard something untrue about yourself?|تا حالا چیزِ نادرستی درباره‌ی خودت شنیدی؟|People talk. The kettle talks too, and I don't worry.|مردم حرف می‌زنن. کتری هم حرف می‌زنه، من هم نگران نمی‌شم.
+
+# B1|کافه‌ی روبه‌رو
+? A modern coffee shop is opening across the street. Should I worry?|یه کافه‌ی مدرن داره روبه‌رو باز می‌شه. نگران باشم؟
+- No, people love your tea.|نه، مردم عاشقِ چایِ توان.|People also love chairs that don't wobble.|مردم عاشقِ صندلی‌هایی هم هستن که لق نمی‌زنن.
+- You could offer something new, like cold tea with mint.|می‌تونی یه چیزِ تازه بیاری، مثلِ چایِ سرد با نعنا.|Cold tea? My father would come back just to shout at me.|چایِ سرد؟ بابام زنده می‌شه فقط برای این‌که سرم داد بزنه.
+- They sell coffee, but you sell stories, and nobody can copy those.|اونا قهوه می‌فروشن، ولی تو داستان می‌فروشی و هیچ‌کس نمی‌تونه اونا رو کپی کنه.|Now I have something in my eye. It's the steam.|یه چیزی رفت تو چشمم. از بخاره.
+? Would you go there if it was cheaper?|اگه ارزون‌تر باشه می‌ری اون‌جا؟
+- Never!|هیچ‌وقت!|Good. Your next glass is on the house.|خوبه. استکانِ بعدیت مهمونِ منی.
+- Maybe once, just to see it.|شاید یه بار، فقط که ببینم.|Fine. Go as a spy, and count their customers.|باشه. به عنوانِ جاسوس برو و مشتری‌هاشون رو بشمر.
+- I'd go there to work and come here to live.|اون‌جا می‌رفتم برای کار، این‌جا می‌اومدم برای زندگی.|I'm putting that sentence on my window.|این جمله رو می‌نویسم رو شیشه‌م.
+! Where do you like to meet your friends, and why there?|دوستات رو کجا می‌بینی و چرا اون‌جا؟|A place is only good because of the people in it.|هر جایی فقط به خاطرِ آدم‌هاش خوبه.
+
+# B1|پول قرض دادن
+? A friend wants to borrow money from me. What would you do?|یه رفیق ازم پولِ قرضی خواسته. تو بودی چی‌کار می‌کردی؟
+- I would help him.|کمکش می‌کردم.|You have a good heart and an empty pocket, like me.|دلت بزرگه و جیبت خالی، مثل من.
+- I'd ask him when he can pay it back.|می‌پرسیدم کِی می‌تونه پسش بده.|He said soon. Soon is not in my calendar.|گفت زود. «زود» تو تقویمِ من نیست.
+- I only lend money that I can afford to lose.|من فقط پولی رو قرض می‌دم که اگه برنگشت هم طوری نشه.|That is what my father used to say, word for word.|بابام هم دقیقاً همین رو می‌گفت، کلمه به کلمه.
+? What if he never gives it back?|اگه هیچ‌وقت پسش نده چی؟
+- Then he isn't a real friend.|پس رفیقِ واقعی نیست.|Or he is a real friend with real problems.|یا رفیقِ واقعیه با مشکلاتِ واقعی.
+- You'll lose the money, but you'll learn something.|پول از دستت می‌ره، ولی یه چیزی یاد می‌گیری.|At my age, learning is getting very expensive.|تو سنِ من، یاد گرفتن خیلی گرون درمی‌آد.
+- Let him wash the glasses until the debt is paid.|بذار استکان بشوره تا قرضش صاف بشه.|He broke four last time. I'd lose even more!|دفعه‌ی قبل چهار تا شکست. بیشتر ضرر می‌کنم!
+! What is more difficult for you, asking for help or saying no?|برات کدوم سخت‌تره، کمک خواستن یا نه گفتن؟|I'm bad at both. Especially when someone smiles.|من تو هر دوش بدم. مخصوصاً وقتی یکی لبخند بزنه.
+
+# B1|مشتریِ شاکی
+? A man said my tea tastes like hot water. Should I be offended?|یه آقایی گفت چایت مزه‌ی آبِ داغ می‌ده. باید بهم بربخوره؟
+- No, he was just rude.|نه، فقط بی‌ادب بود.|He was from the coffee shop, I'm sure.|از کافه اومده بود، مطمئنم.
+- Maybe the tea wasn't ready yet.|شاید چای هنوز دم نکشیده بود.|It needs twelve minutes. He gave it three.|دوازده دقیقه می‌خواد. اون سه دقیقه بهش فرصت داد.
+- I'd apologise and bring him another one, just to be the bigger person.|عذرخواهی می‌کردم و یکی دیگه می‌آوردم، که بزرگواری کرده باشم.|I'm already the bigger person. Look at my belly!|من همین‌جوری هم بزرگوارم. شکمم رو ببین!
+? What do you usually do when the food in a restaurant is bad?|وقتی غذای یه رستوران بده معمولاً چی‌کار می‌کنی؟
+- I say nothing and never go back.|هیچی نمی‌گم و دیگه نمی‌رم.|The quiet ones! You are the most dangerous customers.|بی‌صداها! شما خطرناک‌ترین مشتری‌هایین.
+- I tell the waiter politely.|مؤدبانه به گارسون می‌گم.|Politely! You are a rare bird.|مؤدبانه! پرنده‌ی کمیابی هستی.
+- I complain at home, for three days, to everyone I know.|تو خونه غر می‌زنم، سه روز، به هر کی که می‌شناسم.|Ha! That's how this city works.|ها! این شهر همین‌جوری می‌چرخه.
+! Tell me about the best service you ever had somewhere.|از بهترین برخوردی که یه جا باهات شد برام بگو.|A kind word costs nothing, and we still save it.|حرفِ خوب خرجی نداره، باز هم صرفه‌جویی می‌کنیم.
+
+# B1|شاگردِ تازه
+? I need someone to help me here. Would you hire a very polite boy who breaks everything?|یکی رو می‌خوام این‌جا کمکم کنه. تو بودی یه پسرِ خیلی باادب رو استخدام می‌کردی که همه‌چی رو می‌شکنه؟
+- Yes, he can learn.|آره، یاد می‌گیره.|He is learning. We now use metal cups.|داره یاد می‌گیره. الان از لیوانِ فلزی استفاده می‌کنیم.
+- Give him a job without glasses.|کاری بهش بده که استکان توش نباشه.|I gave him the broom. He broke the window.|جارو دادم دستش. شیشه رو شکست.
+- I'd choose him over someone skilful with a bad attitude.|من اون رو به یه آدمِ ماهرِ بداخلاق ترجیح می‌دم.|You're right. You can't teach kindness.|راست می‌گی. مهربونی رو نمی‌شه یاد داد.
+? What was your first job like?|اولین کارت چه‌جوری بود؟
+- I haven't had a job yet.|هنوز کار نکردم.|Then you still have all your energy. Enjoy it!|پس هنوز همه‌ی انرژیت رو داری. کیفش رو ببر!
+- It was hard, but I made good friends.|سخت بود، ولی رفیقای خوبی پیدا کردم.|The salary goes away. The friends stay.|حقوق می‌ره. رفیق می‌مونه.
+- Terrible. My boss used to count the paper clips.|افتضاح. رئیسم گیره‌ی کاغذها رو می‌شمرد.|I count the sugar cubes. Please don't tell anyone.|من قندها رو می‌شمرم. لطفاً به کسی نگو.
+! What is the most useful thing someone taught you?|به‌دردبخورترین چیزی که کسی بهت یاد داده چیه؟|Teachers don't always stand in front of a board.|معلم‌ها همیشه جلوی تخته وای‌نمی‌سن.
+
+# B1|رفیقِ بیست سال پیش
+? An old friend is coming today. We haven't met for twenty years. What should I say first?|امروز یه رفیقِ قدیمی می‌آد. بیست ساله همدیگه رو ندیدیم. اول چی بگم؟
+- Say hello and hug him.|بگو سلام و بغلش کن.|Simple! Why was I making it so difficult?|چه ساده! چرا این‌قدر سختش کرده بودم؟
+- Ask him about his family.|از خونواده‌ش بپرس.|He had one son. Now he probably has a football team.|یه پسر داشت. الان احتمالاً یه تیمِ فوتبال داره.
+- Pretend that nothing has changed and ask why he is late.|وانمود کن هیچی عوض نشده و بپرس چرا دیر کرده.|Twenty years late! I love it. I'll look at my watch, too.|بیست سال دیر! عاشقشم. به ساعتم هم نگاه می‌کنم.
+? What if we have nothing to talk about?|اگه حرفی برای گفتن نداشته باشیم چی؟
+- Then drink tea together.|پس با هم چای بخورین.|Tea has saved many conversations.|چای خیلی از گفت‌وگوها رو نجات داده.
+- Look at old photos together.|با هم عکس‌های قدیمی رو ببینین.|I have one where he is stuck in a fence.|یکی دارم که لای نرده گیر کرده.
+- Real friends can be quiet together and still have a good time.|رفیق‌های واقعی می‌تونن کنارِ هم ساکت باشن و باز هم خوش بگذره.|You talk like an old man. That's a compliment.|مثلِ پیرمردها حرف می‌زنی. تعریف بود ها.
+! Is there someone you would like to see again after many years?|کسی هست که بخوای بعد از سال‌ها دوباره ببینی‌ش؟|Maybe that person is thinking about you, too.|شاید اون هم داره به تو فکر می‌کنه.
+
+# B1|عادتِ بد
+? I eat sugar all day, and I can't stop. Do you have any bad habits?|من از صبح تا شب قند می‌خورم و نمی‌تونم ترکش کنم. تو عادتِ بد داری؟
+- Yes, I bite my nails.|آره، ناخنم رو می‌جوم.|At least your nails are always with you. Sugar runs out.|لااقل ناخنت همیشه همراهته. قند تموم می‌شه.
+- I go to bed too late.|خیلی دیر می‌خوابم.|Late with a book, or late with that phone?|دیر با کتاب، یا دیر با اون گوشی؟
+- I always say I'm on my way when I haven't left the house.|همیشه می‌گم تو راهم، در حالی که هنوز از خونه درنیومدم.|So that was you! Everybody in this city does that.|پس تو بودی! تو این شهر همه همین کار رو می‌کنن.
+? How can I break the habit?|چه‌جوری این عادت رو ترک کنم؟
+- Hide the sugar.|قند رو قایم کن.|I hid it so well that I found two more boxes.|اون‌قدر خوب قایمش کردم که دو تا جعبه‌ی دیگه هم پیدا کردم.
+- Eat dates instead of sugar.|به جای قند خرما بخور.|Now I eat dates and sugar. I'm worse!|الان هم خرما می‌خورم هم قند. بدتر شدم!
+- Start small, for example no sugar before noon.|از کم شروع کن، مثلاً تا قبلِ ظهر قند نخور.|Before noon! That's four long hours. I'll try.|تا ظهر! چهار ساعتِ طولانیه. سعی‌م رو می‌کنم.
+! What good habit are you proud of?|به کدوم عادتِ خوبت افتخار می‌کنی؟|Teach it to me. I have a lot of free time after sugar.|به من هم یاد بده. بعد از قند کلی وقتِ آزاد دارم.
+
+# B1|سه تا آرزو
+? If a genie came out of my teapot, what would you ask for?|اگه یه غول از قوریِ من بیرون بیاد، چی ازش می‌خوای؟
+- A lot of money.|یه عالمه پول.|He says he doesn't have change.|می‌گه پولِ خرد نداره.
+- I'd ask for good health for my family.|سلامتیِ خونواده‌م رو می‌خواستم.|That's the only wish my grandmother allowed.|مادربزرگم فقط همین یه آرزو رو قبول داشت.
+- I would let him sit down first, because he has been in there for ages.|اول می‌ذاشتم بشینه، چون یه عمره اون توئه.|Kindness to a genie! He'll give you ten wishes.|مهربونی با غول! ده تا آرزو بهت می‌ده.
+? And what would you change about this city?|و چی رو تو این شهر عوض می‌کردی؟
+- I'd plant more trees.|درختِ بیشتر می‌کاشتم.|Good. The birds will vote for you.|خوبه. پرنده‌ها بهت رأی می‌دن.
+- I'd close the streets to cars on Fridays.|جمعه‌ها خیابون‌ها رو به روی ماشین‌ها می‌بستم.|Reza just fell off his chair.|رضا همین الان از صندلی افتاد.
+- I would move the sea closer, so we could smell it from here.|دریا رو نزدیک‌تر می‌آوردم که بوش تا این‌جا بیاد.|The genie is asking for his calculator.|غوله داره ماشین‌حساب می‌خواد.
+! What small wish do you have for this week?|برای این هفته چه آرزوی کوچیکی داری؟|Small wishes come true faster. I've tested it.|آرزوهای کوچیک زودتر برآورده می‌شن. امتحانش کردم.
+
+# B1|دزدِ قندون
+? Somebody keeps stealing my sugar bowls. Who do you think it is?|یکی هی قندون‌هام رو می‌دزده. فکر می‌کنی کیه؟
+- Maybe it's the cat.|شاید گربه‌ست.|The cat only steals fish. And hearts.|گربه فقط ماهی می‌دزده. و دل.
+- Someone who comes here every day.|یکی که هر روز می‌آد این‌جا.|You come here every day. Hmm. Interesting.|تو هر روز می‌آی این‌جا. هوم. جالبه.
+- Check Bibi's house. She has forty sugar bowls and an innocent smile.|خونه‌ی بی‌بی رو نگاه کن. چهل تا قندون داره و یه لبخندِ معصوم.|Bibi! Who would suspect a woman with cookies?|بی‌بی! کی به زنی که شیرینی تعارف می‌کنه شک می‌کنه؟
+? How can we catch the thief?|چه‌جوری دزد رو بگیریم؟
+- Put a bell on the bowl.|یه زنگوله بذار رو قندون.|Now I hear bells all day. Everyone wants sugar!|حالا از صبح تا شب صدای زنگوله می‌آد. همه قند می‌خوان!
+- Leave one bowl on the table and hide behind the door.|یه قندون بذار رو میز و پشتِ در قایم شو.|I did that. I fell asleep, and it was gone.|همین کار رو کردم. خوابم برد و قندون رفت.
+- Fill it with salt, and wait for somebody to make a face.|توش نمک بریز و صبر کن ببین کی صورتش رو جمع می‌کنه.|Brilliant! Detective, your tea is free for life.|نابغه! کارآگاه، چایت تا آخرِ عمر مجانیه.
+! Do you like mystery stories? Tell me about one.|داستانِ معمایی دوست داری؟ یکی رو برام بگو.|I knew it was the gardener. It's always the gardener.|می‌دونستم کارِ باغبونه. همیشه کارِ باغبونه.
+
+# B1|عروسی تو چای‌خونه
+? A young couple want to have their wedding here. Is that crazy?|یه زوجِ جوون می‌خوان عروسی‌شون رو این‌جا بگیرن. دیوونگیه؟
+- No, it's romantic!|نه، رمانتیکه!|Romantic! There is a hole in the ceiling.|رمانتیک! سقف سوراخه.
+- How many guests do they have?|چند تا مهمون دارن؟|They said a small wedding. Three hundred people.|گفتن یه عروسیِ کوچیک. سیصد نفر.
+- If they met here, then it's the perfect place.|اگه این‌جا با هم آشنا شدن، پس بهترین جاست.|They did meet here! He spilled tea on her book.|آره، همین‌جا آشنا شدن! پسره چای ریخت رو کتابِ دختره.
+? What should I give them as a present?|چی بهشون کادو بدم؟
+- Give them a tea set.|یه دست سرویسِ چای بهشون بده.|Of course! And a lesson on how to use it.|معلومه! و یه جلسه آموزشِ استفاده ازش.
+- Something they can use every day.|یه چیزی که هر روز به کارشون بیاد.|Patience. But I don't know how to wrap it.|صبر. ولی نمی‌دونم چه‌جوری کادوش کنم.
+- Give them that table, the one with the stain on it.|همون میز رو بهشون بده، اونی که لکه روشه.|The tea stain! Oh, now I'm going to cry again.|لکه‌ی چای! ای وای، باز گریه‌م گرفت.
+! Tell me about a wedding or a party you enjoyed.|از یه عروسی یا جشنی که بهت خوش گذشت بگو.|I can almost hear the music from here.|تقریباً صدای موسیقیش رو می‌شنوم.
+
+# B1|صدای همسایه
+? Mister Masoud complains that we laugh too loudly. Is he right?|آقا مسعود شاکیه که ما بلند می‌خندیم. حق داره؟
+- Maybe, a little.|شاید، یه کم.|Okay. From now on, we laugh quietly. Like this. Hee hee.|باشه. از این به بعد یواش می‌خندیم. این‌جوری. هی‌هی.
+- No, he shouts louder than all of us.|نه، اون از همه‌ی ما بلندتر داد می‌زنه.|He shouts to tell us to be quiet!|داد می‌زنه که به ما بگه ساکت باشین!
+- Invite him over, and then he'll be laughing with you.|دعوتش کن بیاد، اون‌وقت خودش هم باهاتون می‌خنده.|I did. He said our heater is on too high.|دعوتش کردم. گفت بخاری‌تون زیاده.
+? What noise makes you crazy?|چه صدایی دیوونه‌ت می‌کنه؟
+- A dripping tap.|چکه‌ی شیر.|Drip, drip. Now I can hear it, too. Thanks a lot.|چیک، چیک. حالا من هم می‌شنومش. خیلی ممنون.
+- People who eat with their mouths open.|آدم‌هایی که با دهنِ باز غذا می‌خورن.|Don't look at table four, then.|پس به میزِ چهار نگاه نکن.
+- The neighbour's drill, always on my only free morning.|دریلِ همسایه، همیشه هم تو تنها صبحِ تعطیلم.|I think it's the same man in every city.|فکر کنم تو هر شهری همون یه نفره.
+! What sound makes you feel calm?|چه صدایی آرومت می‌کنه؟|For me, it's water before it boils.|برای من صدای آبه، قبل از این‌که جوش بیاد.
+
+# B1|یاد گرفتنِ زبان
+? I'm learning English too, at sixty-eight. Am I too old?|من هم دارم تو شصت و هشت سالگی انگلیسی یاد می‌گیرم. پیر نیستم؟
+- No! It's never too late.|نه! هیچ‌وقت دیر نیست.|Tell that to my memory. It retired before me.|این رو به حافظه‌م بگو. قبل از من بازنشسته شده.
+- What is the hardest part for you?|برات سخت‌ترین بخشش چیه؟|The word squirrel. I refuse to say it again.|کلمه‌ی سنجاب. دیگه حاضر نیستم بگمش.
+- You learn faster when you're not afraid of making mistakes.|وقتی از اشتباه کردن نترسی، تندتر یاد می‌گیری.|Then I must be a genius. I make a hundred a day.|پس من نابغه‌م. روزی صد تا اشتباه می‌کنم.
+? What helped you the most?|چی بیشتر از همه بهت کمک کرد؟
+- Listening to songs.|گوش دادن به آهنگ.|Songs! Now I can only talk about broken hearts.|آهنگ! حالا فقط بلدم درباره‌ی دلِ شکسته حرف بزنم.
+- Watching films with subtitles.|فیلم دیدن با زیرنویس.|I read slowly. The film finishes, and I'm still at hello.|من کُند می‌خونم. فیلم تموم می‌شه، من هنوز رو سلامم.
+- Talking to people, even when I didn't know half the words.|حرف زدن با آدم‌ها، حتی وقتی نصفِ کلمه‌ها رو بلد نبودم.|Like us, right now! Look how well we're doing.|مثلِ همین الانِ ما! ببین چه خوب پیش می‌ریم.
+! Why do you want to speak English well?|چرا می‌خوای انگلیسی رو خوب حرف بزنی؟|Good reason. Write it on your mirror.|دلیلِ خوبیه. بنویسش رو آینه‌ت.
+
+# B2|تنها تو شلوغی
+? There are more people in this city than ever, yet everyone looks lonely. Why is that?|این شهر از همیشه شلوغ‌تره، ولی همه تنها به نظر می‌رسن. چرا؟
+- Because nobody has time.|چون هیچ‌کس وقت نداره.|Time is like sugar. You find some when a guest arrives.|وقت مثلِ قنده. مهمون که بیاد، یه جوری پیدا می‌شه.
+- We talk to screens more than we talk to each other.|بیشتر با صفحه‌ها حرف می‌زنیم تا با همدیگه.|I once saw a couple texting each other at the same table.|یه بار یه زوج دیدم که سرِ یه میز به هم پیام می‌دادن.
+- Being surrounded by people isn't the same as being known by them.|دور و برت آدم باشه، با این‌که بشناسنت یکی نیست.|That's why I learn every customer's name.|برای همینه که اسمِ همه‌ی مشتری‌ها رو یاد می‌گیرم.
+? What would make you talk to a stranger?|چی باعث می‌شه با یه غریبه حرف بزنی؟
+- If they smiled at me.|اگه بهم لبخند بزنه.|A smile is an open door. Simple as that.|لبخند یعنی درِ باز. به همین سادگی.
+- If we were stuck somewhere together.|اگه با هم یه جا گیر بیفتیم.|I should break the lock on this door, then!|پس باید قفلِ این در رو خراب کنم!
+- Honestly, it would have to be raining, and they'd need an umbrella.|راستش باید بارون بیاد و اون چتر لازم داشته باشه.|That's the beginning of a very good film.|این شروعِ یه فیلمِ خیلی خوبه.
+! When was the last time a stranger was kind to you?|آخرین بار کِی یه غریبه باهات مهربون بود؟|Pass it on. That's how a city stays alive.|تو هم به یکی دیگه برسونش. شهر این‌جوری زنده می‌مونه.
+
+# B2|عجله برای چی؟
+? Everybody drinks tea standing up these days. What's the hurry?|این روزها همه سرِ پا چای می‌خورن. عجله برای چیه؟
+- They are late for work.|سرِ کارشون دیر شده.|They were late yesterday, too. The world didn't end.|دیروز هم دیر کرده بودن. دنیا که تموم نشد.
+- People feel guilty when they rest.|آدم‌ها وقتی استراحت می‌کنن عذاب وجدان می‌گیرن.|Guilty of what? Sitting is not a crime.|عذابِ چی؟ نشستن که جرم نیست.
+- We've been taught that being busy means being important.|بهمون یاد دادن که سرت شلوغ باشه یعنی آدمِ مهمی هستی.|Then the ant is the king, and my cat is a fool. I don't think so.|پس مورچه پادشاهه و گربه‌م احمق. فکر نکنم.
+? If you had one extra hour a day, how would you spend it?|اگه روزی یه ساعت بیشتر داشتی، چه‌جوری می‌گذروندیش؟
+- I would sleep.|می‌خوابیدم.|Honest! Most people say sport, and then they sleep.|صادقی! بیشترِ مردم می‌گن ورزش، بعد می‌خوابن.
+- I'd spend it with my parents.|با پدر و مادرم می‌گذروندم.|You don't need an extra hour for that. Start with this one.|برای این ساعتِ اضافه لازم نیست. با همین یکی شروع کن.
+- I'd protect it from my phone and do absolutely nothing.|از دستِ گوشیم نجاتش می‌دادم و مطلقاً هیچ کاری نمی‌کردم.|Doing nothing is an art. I give lessons on Mondays.|هیچ کاری نکردن هنره. دوشنبه‌ها کلاس دارم.
+! What part of your day do you wish were slower?|دوست داری کدوم بخشِ روزت آروم‌تر بگذره؟|Then drink your tea in very small sips.|پس چایت رو جرعه‌جرعه بخور.
+
+# B2|نصیحت‌های پیرمردها
+? I give advice to young people all day, and nobody listens. What am I doing wrong?|از صبح تا شب جوون‌ها رو نصیحت می‌کنم و هیچ‌کس گوش نمی‌ده. کجای کارم اشتباهه؟
+- Maybe they didn't ask for it.|شاید ازت نخواستن.|Oh. That is a very short and painful answer.|اوه. چه جوابِ کوتاه و دردناکی.
+- Try telling them a story instead of a rule.|به جای قانون، براشون داستان بگو.|Stories! I have thousands. Some of them are even true.|داستان! هزار تا دارم. بعضی‌هاش حتی راسته.
+- People rarely follow advice, but they do remember who listened to them.|آدم‌ها کم به نصیحت عمل می‌کنن، ولی یادشون می‌مونه کی به حرفشون گوش داد.|You just gave me advice, and I'm going to follow it.|الان خودت نصیحتم کردی، و من بهش عمل می‌کنم.
+? What is the worst advice you've ever been given?|بدترین نصیحتی که شنیدی چی بوده؟
+- Be yourself.|خودت باش.|And who else could I be? The chair is taken.|مگه می‌تونم کسِ دیگه‌ای باشم؟ اون صندلی پره.
+- Don't worry, it will fix itself.|نگران نباش، خودش درست می‌شه.|Someone said that about my roof. Bring a bucket.|همین رو درباره‌ی سقفم گفتن. یه سطل بیار.
+- That I should choose a job for the money and find happiness later.|این‌که شغل رو برای پولش انتخاب کنم و خوشبختی رو بعداً پیدا کنم.|Later is a shop that is always closed.|«بعداً» مغازه‌ایه که همیشه تعطیله.
+! What advice would you give to yourself five years ago?|اگه می‌تونستی پنج سال پیشِ خودت رو نصیحت کنی، چی می‌گفتی؟|And do you think you would have listened?|و فکر می‌کنی گوش می‌دادی؟
+
+# B2|محله‌ای که عوض شد
+? This street used to be full of gardens. Is change always a good thing?|این خیابون یه زمانی پر از باغ بود. تغییر همیشه چیزِ خوبیه؟
+- No, not always.|نه، نه همیشه.|I agree. But the new toilets are wonderful.|موافقم. ولی دستشویی‌های جدید محشرن.
+- It depends on what we lose.|بستگی داره چی رو از دست بدیم.|We lost the frogs. I miss their terrible singing.|قورباغه‌ها رو از دست دادیم. دلم برای آوازِ افتضاحشون تنگ شده.
+- Cities have to grow, but they shouldn't forget who they were.|شهرها باید رشد کنن، ولی نباید یادشون بره کی بودن.|Exactly. You can paint the door and keep the house.|دقیقاً. می‌شه در رو رنگ کرد و خونه رو نگه داشت.
+? If you could save one building in this city, which would it be?|اگه می‌تونستی یه ساختمونِ این شهر رو نجات بدی، کدوم رو انتخاب می‌کردی؟
+- This tea house, of course!|معلومه، همین چای‌خونه رو!|You clever thing. Have a date.|ای زرنگ. یه خرما بخور.
+- The old bookshop.|کتاب‌فروشیِ قدیمی رو.|Good. And the owner? He is an old building, too.|خوبه. صاحبش چی؟ اون هم یه بنای قدیمیه.
+- The bakery, because half of my memories smell of bread.|نونوایی رو، چون نصفِ خاطره‌هام بوی نون می‌ده.|Abbas must never hear this. He'll raise the prices.|عباس نباید این رو بشنوه. قیمت‌ها رو می‌بره بالا.
+! What has changed the most in the place where you grew up?|جایی که بزرگ شدی، چی‌ش بیشتر از همه عوض شده؟|Streets change. The feeling of home doesn't.|خیابون‌ها عوض می‌شن. حسِ خونه نه.
+
+# B2|دروغِ کوچیک
+? My wife asked if her soup was good. I said yes, but it was awful. Did I do the right thing?|خانمم پرسید سوپش خوبه یا نه. گفتم آره، ولی افتضاح بود. کارِ درستی کردم؟
+- Yes, you were kind.|آره، مهربونی کردی.|And now we have the same soup every day.|و حالا هر روز همون سوپ رو داریم.
+- You could have said it needed a little salt.|می‌تونستی بگی یه کم نمک کم داره.|It needed a new cook, my friend.|یه آشپزِ تازه لازم داشت رفیق.
+- A small lie can protect someone, but it can also grow teeth.|یه دروغِ کوچیک می‌تونه از کسی محافظت کنه، ولی دندون هم درمی‌آره.|Teeth! That's exactly what I needed for that soup.|دندون! برای اون سوپ دقیقاً همین لازم بود.
+? Would you want your friends to always tell you the truth?|دوست داری رفیقات همیشه راستش رو بهت بگن؟
+- Yes, always.|آره، همیشه.|Okay then. That hat doesn't suit you.|باشه پس. اون کلاه بهت نمی‌آد.
+- Yes, but gently.|آره، ولی با ملایمت.|Truth with sugar. I can serve that.|حقیقت با قند. از اینا داریم.
+- Only when I can still do something about it.|فقط وقتی که هنوز بتونم کاری براش بکنم.|So before the haircut, not after. Understood!|پس قبل از کوتاهیِ مو، نه بعدش. فهمیدم!
+! Tell me about a time when the truth was hard to say.|از وقتی بگو که گفتنِ راستش سخت بود.|It takes courage. Your glass is on me.|جرئت می‌خواد. این استکان مهمونِ من.
+
+# B2|حافظه
+? I remember every customer from thirty years ago, but not where I put my glasses. Isn't memory strange?|همه‌ی مشتری‌های سی سال پیش یادمه، ولی یادم نیست عینکم رو کجا گذاشتم. حافظه عجیب نیست؟
+- They are on your head!|رو سرته!|My head! I've been looking at the sky all morning.|رو سرم! از صبح داشتم آسمون رو نگاه می‌کردم.
+- We remember what made us feel something.|چیزهایی یادمون می‌مونه که یه حسی بهمون داده باشن.|And glasses never made me feel anything. That explains it.|و عینک هیچ‌وقت حسی بهم نداده. پس دلیلش اینه.
+- Maybe your brain keeps the people and throws away the objects.|شاید مغزت آدم‌ها رو نگه می‌داره و وسایل رو دور می‌ریزه.|A good brain, then. It has its priorities straight.|پس مغزِ خوبیه. اولویت‌هاش درسته.
+? What is your earliest memory?|قدیمی‌ترین خاطره‌ت چیه؟
+- My grandmother's house.|خونه‌ی مامان‌بزرگم.|It always starts in a grandmother's house.|همیشه از خونه‌ی مامان‌بزرگ شروع می‌شه.
+- Falling off a bicycle.|افتادن از دوچرخه.|Pain has an excellent memory.|درد حافظه‌ی خیلی خوبی داره.
+- A yellow kitchen and somebody singing, but I can't see the face.|یه آشپزخونه‌ی زرد و یکی که آواز می‌خوند، ولی صورتش یادم نیست.|Hold on to the song. That's the important part.|آهنگش رو نگه دار. مهم همونه.
+! What would you never want to forget?|چی رو هیچ‌وقت نمی‌خوای فراموش کنی؟|Tell it to someone. Then two people will keep it.|برای یکی تعریفش کن. اون‌وقت دو نفر نگه‌ش می‌دارن.
+
+# B2|شانس یا تلاش؟
+? My nephew won a car in a lottery, and I've worked for fifty years. Is life about luck?|برادرزاده‌م تو قرعه‌کشی ماشین برد، من پنجاه ساله کار می‌کنم. زندگی شانسیه؟
+- Partly, yes.|تا حدی، آره.|Then my luck is stuck in traffic.|پس شانسِ من تو ترافیک گیر کرده.
+- Hard work matters more in the long run.|در درازمدت سخت‌کوشی مهم‌تره.|I've been in the long run for fifty years. I'm out of breath!|پنجاه ساله تو درازمدتم. نفسم بند اومده!
+- Luck opens a door, but you still have to walk through it.|شانس در رو باز می‌کنه، ولی خودت باید ازش رد شی.|He walked through it and hit a tree. In the new car.|رد شد و خورد به درخت. با ماشینِ نو.
+? Do you do anything for good luck?|برای خوش‌شانسی کاری می‌کنی؟
+- No, I don't believe in it.|نه، بهش اعتقاد ندارم.|Me neither. But don't put your shoes on the table, please.|من هم. ولی لطفاً کفشت رو نذار رو میز.
+- I wear the same socks for exams.|برای امتحان‌ها همون جورابِ همیشگی رو می‌پوشم.|I hope you wash them between exams!|امیدوارم بینِ امتحان‌ها بشوری‌شون!
+- I prepare as much as I can and pretend it was luck.|تا جایی که می‌تونم آماده می‌شم و وانمود می‌کنم شانس بوده.|You are the first honest lucky person I've met.|تو اولین آدمِ خوش‌شانسِ راستگویی هستی که دیدم.
+! Tell me about a lucky day in your life.|از یه روزِ خوش‌شانسیِ زندگیت بگو.|May your bad days be as short as this glass.|روزهای بدت به کوتاهیِ همین استکان باشه.
+
+# C1|چیزی که می‌مونه
+? When I'm gone, the samovar will still be here. What would you like to leave behind?|من که برم، سماور هنوز این‌جاست. تو دوست داری چی از خودت به جا بذاری؟
+- A happy family.|یه خونواده‌ی خوشحال.|Then you've already started building it.|پس ساختنش رو از همین الان شروع کردی.
+- Something useful, like a book or a garden.|یه چیزِ به‌دردبخور، مثلِ کتاب یا باغ.|A garden is a book that writes itself.|باغ کتابیه که خودش خودش رو می‌نویسه.
+- I'd be content if a few people smiled whenever my name came up.|همین که چند نفر با شنیدنِ اسمم لبخند بزنن برام کافیه.|Then we want the same thing, you and I.|پس من و تو یه چیز می‌خوایم.
+? Does it matter to you whether strangers remember you?|برات مهمه غریبه‌ها یادت کنن؟
+- Not really.|نه خیلی.|Good. Strangers have terrible memories anyway.|خوبه. غریبه‌ها حافظه‌شون افتضاحه.
+- A little, if I'm honest.|راستش یه کم.|I'll carve your name under the table. It's tradition.|اسمت رو زیرِ میز حک می‌کنم. رسمه.
+- I'd rather be forgotten for something good than remembered for something loud.|ترجیح می‌دم با یه کارِ خوب فراموش بشم تا با یه سروصدا یادم کنن.|Let me sit down for a moment. That was beautiful.|بذار یه لحظه بشینم. خیلی قشنگ بود.
+! Who left something in you that you still carry?|کی یه چیزی تو وجودت به جا گذاشته که هنوز با خودت داری؟|So that person is still sitting here with us.|پس اون آدم هنوز این‌جا پیشمون نشسته.
+
+# C1|سکوتِ دو تا رفیق
+? Two old men sit in that corner every day and never say a word. Do you find that sad?|دو تا پیرمرد هر روز اون گوشه می‌شینن و یه کلمه هم حرف نمی‌زنن. به نظرت غم‌انگیزه؟
+- Yes, a little.|آره، یه کم.|I thought so, too, until one of them was ill for a week.|من هم همین فکر رو می‌کردم، تا این‌که یکی‌شون یه هفته مریض شد.
+- No, maybe they've already said everything.|نه، شاید همه‌ی حرف‌هاشون رو زدن.|Forty years of talking. They have earned the quiet.|چهل سال حرف زدن. این سکوت حقشونه.
+- Silence is only awkward when you're with the wrong person.|سکوت فقط وقتی معذبت می‌کنه که کنارِ آدمِ اشتباهی باشی.|That sentence deserves its own table.|این جمله یه میزِ جدا لازم داره.
+? How do you know when a conversation has gone too far?|از کجا می‌فهمی یه گفت‌وگو زیادی کش پیدا کرده؟
+- When people look at the clock.|وقتی مردم ساعت رو نگاه می‌کنن.|That's why my clock is broken. I did it on purpose.|برای همین ساعتِ من خرابه. از قصد خرابش کردم.
+- When I start repeating myself.|وقتی شروع می‌کنم به تکرارِ حرف‌هام.|Did I tell you about my moustache? I did? Oh.|از سیبیلم برات گفتم؟ گفتم؟ اوه.
+- When everyone is waiting for their turn instead of listening.|وقتی همه به جای گوش دادن، منتظرِ نوبتِ خودشونن.|You have just described my entire family.|همین الان کلِ خونواده‌ی من رو توصیف کردی.
+! With whom can you be silent for an hour and feel at home?|کنارِ کی می‌تونی یه ساعت ساکت باشی و احساسِ راحتی کنی؟|Then you are richer than you think.|پس از اونی که فکر می‌کنی پولدارتری.
+
+# C1|دلتنگِ روزهای قدیم
+? Everyone tells me life was better in the old days. Between you and me, was it?|همه می‌گن زندگی قدیم‌ها بهتر بود. بینِ خودمون بمونه، واقعاً بود؟
+- I don't think so.|فکر نکنم.|Neither do I. We had one light bulb for the whole street.|من هم. برای کلِ کوچه یه لامپ داشتیم.
+- Some things were better, like friendships.|بعضی چیزها بهتر بود، مثلِ رفاقت‌ها.|True. You couldn't press a button to leave a friend.|درسته. نمی‌شد با یه دکمه رفیقت رو ول کنی.
+- We don't miss the past so much as we miss who we were in it.|بیشتر از گذشته، دلمون برای خودمون تو اون روزها تنگ می‌شه.|That's it. I miss my knees, not the year.|خودشه. دلم برای زانوهام تنگ شده، نه برای اون سال.
+? Which small thing from today will people miss one day?|کدوم چیزِ کوچیکِ امروز رو یه روزی دلشون براش تنگ می‌شه؟
+- Paper books.|کتابِ کاغذی.|The bookseller would hug you for that.|کتاب‌فروش برای این جواب بغلت می‌کرد.
+- Talking face to face.|رودررو حرف زدن.|Then let's do a lot of it, while it's still cheap.|پس تا ارزونه زیاد انجامش بدیم.
+- Being bored, because boredom is where all the good ideas used to come from.|حوصله‌سررفتن، چون همه‌ی فکرهای خوب از همون‌جا می‌اومد.|My best recipe came from a boring Tuesday. You're right.|بهترین دستورِ چایم مالِ یه سه‌شنبه‌ی خسته‌کننده‌ست. راست می‌گی.
+! What time of your life would you visit for just one day?|دوست داری فقط یه روز برگردی به کدوم دوره‌ی زندگیت؟|One day, and then come back. The tea will be waiting.|فقط یه روز، بعد برگرد. چای منتظرته.
+# A2|تعطیلاتِ سه روزه
+? The shop will be closed for three days. Where should I go?|مغازه سه روز تعطیله. کجا برم؟
+- Go to the sea.|برو دریا.|I'll put my feet in the water and fall asleep.|پاهام رو می‌ذارم تو آب و خوابم می‌بره.
+- Stay at home and rest.|بمون خونه و استراحت کن.|At home, my wife gives me jobs. It's not a rest.|تو خونه خانمم کار می‌ده دستم. استراحت نیست.
+- Go somewhere quiet, without a phone or a samovar.|برو یه جای ساکت، بدونِ تلفن و سماور.|Without a samovar? Do you want me to disappear?|بدونِ سماور؟ می‌خوای من محو بشم؟
+? Who will feed the canary?|کی به قناری غذا بده؟
+- I can do it.|من می‌تونم.|He eats at eight, and he likes to be asked nicely.|ساعت هشت می‌خوره و دوست داره محترمانه ازش بخوای.
+- Take him with you.|با خودت ببرش.|He gets sick in cars. Trust me.|ماشین حالش رو بد می‌کنه. باور کن.
+- Ask Golnar, she's very good with animals.|از گلنار بخواه، با حیوون‌ها خیلی خوبه.|Her cat is also very good with animals. That's the problem.|گربه‌ش هم با حیوون‌ها خیلی خوبه. مشکل همینه.
+! What do you do on your days off?|روزهای تعطیل چی‌کار می‌کنی؟|Next holiday, I'm coming with you.|تعطیلاتِ بعدی باهات می‌آم.

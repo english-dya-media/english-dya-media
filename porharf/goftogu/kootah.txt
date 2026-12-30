@@ -1,0 +1,320 @@
+# rahmat
+again|Back already? The kettle missed you.|زود برگشتی! کتری دلش برات تنگ شده بود.
+again|There you are! I kept your chair warm.|اومدی! صندلیت رو گرم نگه داشتم.
+again|Ah, my favourite listener! Sit, sit.|به‌به، شنونده‌ی محبوبم! بشین، بشین.
+again|I was just telling the samovar about you.|همین الان داشتم برای سماور ازت می‌گفتم.
+again|Good timing! Fresh tea, and a fresh story.|چه به موقع! چای تازه‌دم و یه حرفِ تازه.
+again|You again? Wonderful. The canary is bored of me.|باز تو؟ عالیه. قناری از دستِ من خسته شده.
+bye|Go slowly. The world isn't running away.|یواش برو. دنیا که فرار نمی‌کنه.
+bye|Don't forget your umbrella! Oh, that one's mine.|چترت یادت نره! اوه، اون مالِ منه.
+bye|Come back before the tea gets cold.|تا چای یخ نکرده برگرد.
+bye|Say hello to your mother from me!|به مامانت سلام برسون!
+# abbas
+again|Look who smelled the bread!|ببین کی بوی نون به دماغش خورده!
+again|You came back! Was the bread that good?|برگشتی! نونش این‌قدر خوب بود؟
+again|Hello, hello! Careful, I'm covered in flour.|سلام، سلام! مواظب باش، سر تا پام آردیه.
+again|My friend! Talk to me while the dough sleeps.|رفیق! تا خمیر خوابه باهام حرف بزن.
+again|You're here! Now the queue is worth it.|اومدی! حالا دیگه صف می‌ارزه.
+again|I was hoping it was you and not my cousin.|خدا خدا می‌کردم تو باشی، نه پسرعموم.
+bye|Take one for the road. It's hot!|یکی هم برای تو راهت ببر. داغه!
+bye|See you at three in the morning! I'm joking.|ساعت سه‌ی صبح می‌بینمت! شوخی کردم.
+bye|Don't eat it all before you get home!|تا خونه همه‌ش رو نخوری!
+bye|Go on, go on. My oven is getting jealous.|برو، برو. تنورم داره حسودیش می‌شه.
+# golab
+again|You're back! Did the watermelon behave?|برگشتی! هندونه‌هه پسرِ خوبی بود؟
+again|Come, come! I saved the good ones for you.|بیا، بیا! خوب‌هاش رو برات کنار گذاشتم.
+again|There's that sweet face! What's new?|قیافه‌ی شیرینت رو! چه خبر؟
+again|Almas saw you first. He's smiling, look!|الماس زودتر دیدت. ببین، داره می‌خنده!
+again|Good, you're here. I have so much to tell you.|خوب شد اومدی. کلی حرف برات دارم.
+again|Hello, my dear! Try this plum while we talk.|سلام عزیزم! تا حرف می‌زنیم این آلو رو بخور.
+bye|Come back hungry!|دفعه‌ی بعد گشنه بیا!
+bye|Hug your family. And eat more fruit!|خونواده‌ت رو بغل کن. میوه هم بیشتر بخور!
+bye|Watch out for the banana skin!|مواظبِ پوستِ موز باش!
+bye|Bye, my dear! Almas, say goodbye.|خداحافظ عزیزم! الماس، خداحافظی کن.
+# varagh
+again|You've returned. The books noticed.|برگشتی. کتاب‌ها متوجه شدن.
+again|Ah. I was hoping for a new chapter with you.|آها. منتظر بودم یه فصلِ تازه با هم باز کنیم.
+again|Welcome back. Mind the cat. He's a footnote.|خوش برگشتی. مواظبِ گربه باش. پانویسه.
+again|Good. Somebody who reads and also speaks.|خوبه. یکی که هم می‌خونه هم حرف می‌زنه.
+again|You're just in time. I was talking to a shelf.|درست به موقع اومدی. داشتم با قفسه حرف می‌زدم.
+again|Come in, come in. Wipe your feet and your worries.|بیا تو، بیا تو. کفشات و نگرانی‌هات رو پاک کن.
+bye|Until the next page, then.|پس تا صفحه‌ی بعد.
+bye|Read something tonight. Even a label.|امشب یه چیزی بخون. حتی یه برچسب.
+bye|Goodbye. I've put a bookmark in our talk.|خداحافظ. لای حرفمون چوب‌الف گذاشتم.
+bye|To be continued, as they say.|به قولِ معروف، ادامه دارد.
+# toranj
+again|Oh, hello again! Is the shower still singing?|اوه، باز هم سلام! دوش هنوز آواز می‌خونه؟
+again|Our favourite guest! Your key, your smile, everything's here.|مهمونِ محبوبمون! کلیدت، لبخندت، همه‌چی این‌جاست.
+again|Good to see you! It's been a very strange day.|چه خوب که دیدمت! امروز روزِ خیلی عجیبی بود.
+again|You're back! Quick, talk to me before the phone rings.|برگشتی! زود باش، تا تلفن زنگ نزده باهام حرف بزن.
+again|Welcome home. Well, almost home.|به خونه خوش اومدی. خب، تقریباً خونه.
+again|Ah, a normal person! Please, sit down.|آخیش، یه آدمِ عادی! بفرما بشین.
+bye|Have a lovely day, and mind the third step!|روزِ خوبی داشته باشی، مواظبِ پله‌ی سوم باش!
+bye|Don't be a stranger!|بی‌خبرمون نذار!
+bye|Your room is always ready. The towels, less so.|اتاقت همیشه آماده‌ست. حوله‌ها نه همیشه.
+bye|Goodbye! Please leave us five stars.|خداحافظ! لطفاً پنج ستاره بهمون بده.
+# mina
+again|Hello again! You look better already.|باز هم سلام! از الان بهتر به نظر می‌آی.
+again|You're back! Nothing serious, I hope.|برگشتی! امیدوارم چیزِ مهمی نباشه.
+again|Come in! I have five minutes and half a sandwich.|بیا تو! پنج دقیقه وقت دارم و نصفِ یه ساندویچ.
+again|Ah, my healthiest patient! How are you?|به‌به، سالم‌ترین مریضم! چطوری؟
+again|Good, it's you. I needed a friendly face.|خوب شد تویی. یه قیافه‌ی مهربون لازم داشتم.
+again|Sit down. No needles today, I promise.|بشین. امروز آمپول نداریم، قول می‌دم.
+bye|Take care of yourself. That's an order.|مراقبِ خودت باش. دستوره.
+bye|Go outside for ten minutes. Doctor's advice.|ده دقیقه برو بیرون. توصیه‌ی پزشکه.
+bye|See you soon. But healthy, please!|زود می‌بینمت. ولی سالم، لطفاً!
+bye|Bye! And call your mother.|خداحافظ! به مامانت هم زنگ بزن.
+# reza
+again|My friend! Parvaneh was asking about you.|رفیق! پروانه سراغت رو می‌گرفت.
+again|Look who's here! Get in, I have a story.|ببین کی اومده! بپر بالا، یه داستان دارم.
+again|You again! Good, the radio is broken.|باز تو! خوبه، رادیو خرابه.
+again|Perfect timing. The traffic isn't going anywhere.|چه به موقع. ترافیک که تکون نمی‌خوره.
+again|Hello, boss! Front seat or back seat today?|سلام رئیس! امروز جلو یا عقب؟
+again|I knew you'd come. I kept some pistachios.|می‌دونستم می‌آی. یه کم پسته نگه داشتم.
+bye|Safe trip! Even if you're walking.|سفر بی‌خطر! حتی اگه پیاده می‌ری.
+bye|Call me when it rains!|بارون اومد بهم زنگ بزن!
+bye|Beep beep! That means see you later.|بوق بوق! یعنی بعداً می‌بینمت.
+bye|Mind the door. Gently! Oh, well done.|مواظبِ در باش. یواش! اوه، آفرین.
+# masoud
+again|Did you close the door behind you?|در رو پشتِ سرت بستی؟
+again|Oh, it's you. I thought that it was the gas man.|اوه، تویی. فکر کردم مأمورِ گازه.
+again|Quick, come in! The heat is escaping!|زود بیا تو! گرما داره در می‌ره!
+again|Hmph. Back again. Fine, I'm glad. Don't tell anyone.|هوم. باز اومدی. باشه، خوشحال شدم. به کسی نگو.
+again|Stand there. No, there. You're blocking my sun.|اون‌جا وایسا. نه، اون‌جا. جلوی آفتابم رو گرفتی.
+again|You! I was in the middle of a very important thought.|تو! وسطِ یه فکرِ خیلی مهم بودم.
+bye|Go, go. And walk quietly on the stairs!|برو، برو. رو پله‌ها هم یواش راه برو!
+bye|Take your light with you. I mean, turn it off.|چراغت رو هم ببر. یعنی خاموشش کن.
+bye|Goodbye. You may come again. Before nine.|خداحافظ. می‌تونی باز هم بیای. قبل از نُه.
+bye|Out, out! And thank you. What? I said out!|بیرون، بیرون! ممنون هم هستم. چی؟ گفتم بیرون!
+# gol
+again|You came back! I counted to a hundred. Almost.|برگشتی! تا صد شمردم. تقریباً.
+again|Yay! It's you! Look what I found!|آخ جون! تویی! ببین چی پیدا کردم!
+again|Hi! Guess what! No, guess!|سلام! حدس بزن چی شده! نه، حدس بزن!
+again|Shh, Pashmak is hiding. Pretend you can't see him.|هیس، پشمک قایم شده. وانمود کن نمی‌بینیش.
+again|Hello, best friend number four!|سلام، بهترین دوستِ شماره‌ی چهار!
+again|I was waiting for you for a hundred hours!|صد ساعته منتظرتم!
+bye|Bye bye! Come back in one minute!|بای بای! یه دقیقه‌ی دیگه برگرد!
+bye|Bye! Don't step on the ants!|خداحافظ! پات رو رو مورچه‌ها نذاری!
+bye|See you tomorrow! And tomorrow! And tomorrow!|فردا می‌بینمت! و فردا! و فردا!
+bye|Bye! I'm going to jump now.|خداحافظ! الان می‌رم بپرم.
+# bibi
+again|There's my child! Come in, it's warm here.|بچه‌ی خودمی! بیا تو، این‌جا گرمه.
+again|You look thinner than yesterday. Sit down.|از دیروز لاغرتر شدی. بشین.
+again|Oh, good! Hold this wool for me while we talk.|چه خوب! تا حرف می‌زنیم این کاموا رو برام نگه دار.
+again|I knew it was you. I know your footsteps.|می‌دونستم تویی. صدای پات رو می‌شناسم.
+again|Hello, my heart! Did you wear a jacket?|سلام جانِ دلم! ژاکت پوشیدی؟
+again|Just in time! The cookies are still soft.|درست به موقع! شیرینی‌ها هنوز نرمه.
+bye|Wait, take some food! Just a little pot.|صبر کن، یه کم غذا ببر! فقط یه قابلمه‌ی کوچیک.
+bye|Go safely, my dear. I'll watch from the window.|به سلامت عزیزم. از پنجره نگات می‌کنم.
+bye|Call me when you get home!|رسیدی خونه زنگ بزن!
+bye|Come back soon. And bring your appetite.|زود برگرد. اشتهات رو هم بیار.
+# *
+word|Ready for some words? I'll start easy.|آماده‌ی لغت هستی؟ از آسون شروع می‌کنم.
+word|Five words. Let's see what you've got!|پنج تا لغت. ببینم چی تو چنته داری!
+ask|Tell me this one in English.|این یکی رو به انگلیسی بگو.
+ask|Do you remember this word?|این کلمه یادت هست؟
+ask|Now this. Take your time.|حالا این. عجله نکن.
+yes|Exactly!|دقیقاً!
+yes|You knew it!|بلد بودی!
+yes|Lovely. Very clear.|عالی. خیلی واضح گفتی.
+yes|Right again!|باز هم درست!
+yes|That was quick!|چه سریع!
+no|That's another word. Listen to this one.|اون یه کلمه‌ی دیگه‌ست. این رو گوش کن.
+no|Never mind. It goes like this.|عیبی نداره. این‌جوری گفته می‌شه.
+near|So close! Say it slowly.|خیلی نزدیک بود! یواش بگو.
+near|Nearly there. Once again?|دیگه چیزی نمونده. یه بارِ دیگه؟
+huh|I didn't catch that. One more time?|نگرفتم چی گفتی. یه بارِ دیگه؟
+huh|Pardon? A little louder, please.|جانم؟ یه کم بلندتر، لطفاً.
+huh|Say that again for me, slowly.|دوباره برام بگو، یواش.
+done|That was fun. You're getting better!|خوش گذشت. داری بهتر می‌شی!
+done|Good work! Your brain deserves a snack.|دمت گرم! مغزت یه خوراکی طلبکاره.
+# rov
+hey|Hi there! What's this word in English?|سلام! این کلمه به انگلیسی چی می‌شه؟
+hey|Sorry to stop you! Just one quick word.|ببخشید نگهت داشتم! فقط یه کلمه.
+hey|You look clever! Can I ask you something?|باهوش به نظر می‌آی! یه چیزی بپرسم؟
+hey|Oh, perfect! I need a word, and I'm stuck.|چه خوب! دنبالِ یه کلمه‌م و گیر کردم.
+hey|Hello! My homework is killing me. Help?|سلام! مشقم کشتم. کمک می‌کنی؟
+thx|You saved my day! Bye!|نجاتم دادی! خداحافظ!
+thx|Thanks a lot! Have a good walk.|خیلی ممنون! خوش بگذره.
+thx|Great, now I can sleep tonight.|عالیه، حالا امشب خوابم می‌بره.
+thx|Cheers! I owe you a tea.|دمت گرم! یه چای بهت بدهکارم.
+yes|Yes! That's the one!|آره! خودشه!
+yes|Of course! I knew that.|معلومه! خودم هم می‌دونستم.
+yes|Brilliant, thank you!|محشری، ممنون!
+yes|Ah, that's it!|آها، همینه!
+no|Hmm, I think it's this one. Listen.|هوم، فکر کنم اینه. گوش کن.
+no|Not that one. My teacher says this.|اون نه. معلمم این رو می‌گه.
+ask|It's this one. Do you know it?|اینه. بلدیش؟
+ask|What do they call this in English?|به انگلیسی به این چی می‌گن؟
+near|Almost! Again?|نزدیک بود! دوباره؟
+huh|Sorry, a car went by. Again, please?|ببخشید، یه ماشین رد شد. دوباره، لطفاً؟
+word|Welcome! Let's see how many of these you know.|خوش اومدی! ببینیم چند تا از این‌ها رو بلدی.
+word|Come closer! I have good words today.|بیا جلوتر! امروز لغت‌های خوبی دارم.
+word|No money needed. Just say it in English.|پول لازم نیست. فقط به انگلیسی بگو.
+word|Ready? Five words, one minute.|آماده‌ای؟ پنج تا لغت، یه دقیقه.
+word|Ah, a customer! Let me test you first.|به‌به، مشتری! اول بذار امتحانت کنم.
+word|Look around you. How do you say these in English?|دور و برت رو نگاه کن. این‌ها به انگلیسی چی می‌شن؟
+done|You know my shop better than I do!|مغازه‌م رو از خودم بهتر می‌شناسی!
+done|Well done! Tell your friends about this place.|آفرین! این‌جا رو به دوستات هم بگو.
+done|Good work! I have more words for you.|کارت خوب بود! لغتِ بیشتر هم برات دارم.
+done|Not bad at all! Shall we do more?|اصلاً بد نبود! باز هم بریم؟
+bye|See you soon! Bring a friend.|زود می‌بینمت! یه دوست هم بیار.
+bye|Bye for now! Don't forget the words.|فعلاً خداحافظ! لغت‌ها یادت نره.
+bye|Come again! I'm always here.|باز هم بیا! من همیشه این‌جام.
+# loghat
+hi|Look at these words! Still warm.|این لغت‌ها رو ببین! هنوز گرمن.
+hi|Sweet words, salty words, take your pick!|لغتِ شیرین، لغتِ شور، هر کدوم رو می‌خوای!
+hi|You're back! I hid some good ones for you.|برگشتی! چند تا خوبش رو برات قایم کردم.
+hi|No tasting without buying! Fine, taste one.|تا نخری چشیدن نداریم! باشه، یکی بچش.
+yes|Excellent taste!|چه خوش‌سلیقه!
+yes|That one was hiding, and you found it.|این یکی قایم شده بود، پیداش کردی.
+yes|Into the bag it goes!|رفت تو پاکت!
+yes|You didn't even look at the label!|حتی برچسبش رو هم نگاه نکردی!
+no|Not that jar. That's last year's.|اون شیشه نه. مالِ پارساله.
+no|Bitter! Spit it out, try the next one.|تلخه! تفش کن، بعدی رو امتحان کن.
+no|Ah, those two look the same, don't they?|آخ، این دو تا خیلی شبیهِ همن، نه؟
+good|You've emptied my best shelf!|بهترین قفسه‌م رو خالی کردی!
+good|Half the city can't do that!|نصفِ شهر بلد نیستن این کار رو!
+bad|Chew slowly. They'll go down next time.|یواش بجو. دفعه‌ی بعد پایین می‌رن.
+bad|Take these home and look at them again.|اینا رو ببر خونه و دوباره نگاشون کن.
+# gerammar
+hi|Mind the nails! What are we fixing today?|مواظبِ میخ‌ها باش! امروز چی رو درست کنیم؟
+hi|Come in! I have a verb on the table.|بیا تو! یه فعل رو میزِ کارمه.
+hi|Loose sentences? I have the right screw.|جمله‌ت شُل شده؟ پیچش رو دارم.
+hi|Hand me that hammer, and let's begin.|اون چکش رو بده من، شروع کنیم.
+yes|Click! Did you hear that?|تَق! شنیدی؟
+yes|That will hold for a hundred years.|این صد سال دووم می‌آره.
+yes|You have a builder's eye.|چشمت چشمِ بنّاست.
+yes|Straight as an arrow!|صاف مثلِ تیر!
+no|The roof just fell down.|سقف اومد پایین.
+no|Wrong tool for the job.|ابزارش این نبود.
+no|It wobbles. Try the other piece.|لق می‌زنه. اون یکی قطعه رو امتحان کن.
+good|I'm giving you my second-best hammer!|دومین چکشِ خوبم رو می‌دم بهت!
+good|Clean work. Not one nail bent.|کارِ تمیزی بود. یه میخ هم کج نشد.
+bad|We measure twice, and we cut again tomorrow.|دو بار اندازه می‌گیریم، فردا دوباره می‌بُریم.
+bad|A few loose bolts, that's all.|فقط چند تا پیچِ شُل، همین.
+# fel
+hi|Laces tied? Then let's run!|بندِ کفشت رو بستی؟ پس بدو بریم!
+hi|Come, came, come! You did come!|بیا، اومد، اومده! تو هم که اومدی!
+hi|New pairs today. Irregular, all of them!|امروز جفتِ نو آوردم. همه‌شون هم بی‌قاعده!
+hi|Quick, quick! This verb won't wait.|زود، زود! این فعل صبر نمی‌کنه.
+yes|Look at you go!|چه تند می‌ری!
+yes|Heel and toe, perfect!|پاشنه و پنجه، عالی!
+yes|You could dance in those.|باهاشون می‌تونی برقصی.
+yes|Past the finish line!|از خطِ پایان رد شدی!
+no|Oops, you tripped.|اوپس، پات گیر کرد.
+no|That one squeaks.|این یکی جیرجیر می‌کنه.
+no|Left shoe, right foot!|کفشِ چپ، پای راست!
+good|Gold medal! And you didn't even sweat.|مدالِ طلا! عرق هم نکردی.
+good|I need to sit down. You wore me out!|باید بشینم. خسته‌م کردی!
+bad|Rest your feet. Verbs can be cruel.|پاهات رو استراحت بده. فعل‌ها بی‌رحمن.
+bad|Even champions fall over sometimes.|قهرمان‌ها هم گاهی زمین می‌خورن.
+# emla
+hi|Sit up straight! Spelling makes us tall.|صاف بشین! املا قدمون رو بلند می‌کنه.
+hi|I smell a missing letter. Do you?|بوی یه حرفِ جاافتاده می‌آد. حس می‌کنی؟
+hi|No chewing gum, and no lazy letters!|آدامس ممنوع، حرفِ تنبل هم ممنوع!
+hi|Open your eyes wide. Let's read closely.|چشمات رو خوب باز کن. دقیق بخونیم.
+yes|Neat as a pin!|تمیزِ تمیز!
+yes|Every letter in its chair.|هر حرفی سرِ صندلیِ خودش.
+yes|I'll show that one to the head teacher.|این یکی رو به خانم مدیر نشون می‌دم.
+yes|No red ink today!|امروز خودکارِ قرمز لازم نیست!
+no|A letter ran away. Did you see it?|یه حرف فرار کرد. دیدیش؟
+no|My glasses just fell off.|عینکم افتاد.
+no|So close that it hurts.|اون‌قدر نزدیک بود که درد داشت.
+good|I'm putting your name on the board!|اسمت رو می‌نویسم رو تخته!
+good|Class dismissed. You may teach tomorrow.|کلاس تعطیل. فردا تو درس بده.
+bad|English spelling is naughty. It isn't your fault.|املای انگلیسی شیطونه. تقصیرِ تو نیست.
+bad|Look, cover, write, check. We'll get there.|ببین، بپوشون، بنویس، چک کن. درست می‌شه.
+# jomle
+hi|Sit on this one, it's my softest sentence.|رو این یکی بشین، نرم‌ترین جمله‌مه.
+hi|Threads everywhere! Help me put them in order.|همه‌جا پر از نخه! کمک کن مرتبشون کنیم.
+hi|Slow hands, my friend. We're not making socks.|دستت آروم رفیق. جوراب که نمی‌بافیم.
+hi|Today's wool came from a very wise sheep.|پشمِ امروز مالِ یه گوسفندِ خیلی داناست.
+yes|Not a single thread loose!|حتی یه نخش هم شُل نیست!
+yes|My grandmother would frame it.|مامان‌بزرگم بود قابش می‌کرد.
+yes|Walk on it! It holds!|روش راه برو! محکمه!
+yes|That's real silk.|این ابریشمِ خالصه.
+no|You've tied two threads together.|دو تا نخ رو به هم گره زدی.
+no|Unpick it, and try again.|بازش کن و دوباره امتحان کن.
+no|The flower is where the bird should be.|گل افتاده جای پرنده.
+good|I'd sell my house and keep this one.|خونه‌م رو می‌فروشم و این رو نگه می‌دارم.
+good|Master weaver! Have some tea.|استادِ بافنده! یه چای بخور.
+bad|Every carpet has one wrong knot. Yours has more.|هر فرشی یه گره‌ی اشتباه داره. مالِ تو یه کم بیشتر.
+bad|We'll wash it, and nobody will know.|می‌شوریمش، کسی نمی‌فهمه.
+# estelah
+hi|Speak of the devil! Come in, come in.|چه حلال‌زاده! بیا تو، بیا تو.
+hi|Long time no see! My sayings got dusty.|پارسال دوست امسال آشنا! ضرب‌المثل‌هام خاک گرفته بود.
+hi|Pull up a chair, and lend me your ears.|یه صندلی بیار و گوش بده به من.
+hi|Better late than never, my friend!|دیر رسیدن بهتر از هرگز نرسیدنه، رفیق!
+yes|You took the words right out of my mouth!|حرف رو از دهنم قاپیدی!
+yes|Now you're talking!|حالا شد یه حرفی!
+yes|Smart cookie!|ای ناقلا!
+yes|Bingo!|زدی به هدف!
+no|You've put the cart before the horse.|سرنا رو از سرِ گشادش زدی.
+no|A swing and a miss!|تیرت خورد به سنگ!
+no|Hold your horses. Think again.|یواش‌تر. دوباره فکر کن.
+good|You passed with flying colours!|سربلند بیرون اومدی!
+good|The student has become the master.|شاگرد از استاد جلو زد.
+bad|Every cloud has a silver lining.|پایانِ شبِ سیه سپید است.
+bad|Practice makes perfect. Off you go.|کارِ نیکو کردن از پر کردن است. برو به سلامت.
+# harf
+hi|Tiny words, tiny prices!|کلمه‌های ریز، قیمت‌های ریز!
+hi|Don't sneeze! Everything here is very small.|عطسه نکن! این‌جا همه‌چی خیلی ریزه.
+hi|Under, over, behind. Where did I put my glasses?|زیر، رو، پشت. عینکم رو کجا گذاشتم؟
+hi|Pick a little word, and see where it sits.|یه کلمه‌ی کوچولو بردار، ببین کجا می‌شینه.
+yes|Snug as a bug!|جاش گرم و نرمه!
+yes|It fits like a button in its hole.|مثلِ دکمه تو جادکمه.
+yes|Tiny, but mighty!|ریزه‌میزه، ولی قوی!
+yes|You've got careful fingers.|انگشتات خیلی دقیقه.
+no|That one belongs in the other drawer.|اون مالِ یه کشوی دیگه‌ست.
+no|It rolled under the table.|قِل خورد رفت زیرِ میز.
+no|Hmm, the shirt won't close like that.|هوم، این‌جوری پیرهن بسته نمی‌شه.
+good|My whole box, and not one mistake!|کلِ جعبه‌م، بدونِ یه اشتباه!
+good|You see the small things. That's rare.|چیزهای ریز رو می‌بینی. کمیابه.
+bad|Don't cry over a lost button, dear.|برای یه دکمه‌ی گم‌شده گریه نکن عزیزم.
+bad|We'll sew them on tighter next time.|دفعه‌ی بعد محکم‌تر می‌دوزیمشون.
+# talaffoz
+hi|Welcome to the studio! Clear your throat.|به استودیو خوش اومدی! گلوت رو صاف کن.
+hi|Mic one, mic two, and here comes the star!|میکروفونِ یک، میکروفونِ دو، ستاره هم رسید!
+hi|Shake your shoulders. Loosen that tongue!|شونه‌هات رو تکون بده. زبونت رو شُل کن!
+hi|Tonight, live, the one and only, you!|امشب، زنده، یکی یه دونه، تو!
+yes|Oh, I got chills!|وای، مو به تنم سیخ شد!
+yes|Put that on the album!|بذاریمش تو آلبوم!
+yes|The crowd goes wild!|جمعیت دیوونه شد!
+yes|Smooth, very smooth.|نرم، خیلی نرم.
+no|Your tongue got lazy there.|زبونت یه لحظه تنبلی کرد.
+no|Cut! Let's do another take.|کات! یه برداشتِ دیگه.
+no|The dog next door liked it. I didn't.|سگِ همسایه خوشش اومد. من نه.
+good|Encore! Encore!|دوباره! دوباره!
+good|I'm calling the radio right now!|همین الان زنگ می‌زنم رادیو!
+bad|Every singer has a bad night.|هر خواننده‌ای یه شبِ بد داره.
+bad|Warm up in the shower, and come back.|زیرِ دوش تمرین کن و برگرد.
+# kolah
+hi|Heads up! New hats are here.|سرها بالا! کلاهِ نو رسیده.
+hi|Your hair looks cold. Let me help.|موهات سردشه. بذار کمک کنم.
+hi|Try one on. The mirror never lies. Much.|یکی رو امتحان کن. آینه دروغ نمی‌گه. زیاد نمی‌گه.
+yes|You look ten coins richer!|ده سکه پولدارتر به نظر می‌آی!
+yes|Now that's a head!|حالا شد سر!
+no|That hat needs a heavier pocket.|اون کلاه یه جیبِ سنگین‌تر می‌خواد.
+bye|Mind the wind!|مواظبِ باد باش!
+bye|Wear it on Sundays. And all the other days.|جمعه‌ها سرت بذار. بقیه‌ی روزها هم.
+# pej
+hi2|Hey, you! Post of the day, person of the day.|هی، تو! پستِ روز، آدمِ روز.
+hi2|There's my favourite follower!|فالوئرِ محبوبِ خودم!
+hi2|Look at the camera! Kidding. How are you?|به دوربین نگاه کن! شوخی کردم. چطوری؟
+bye|Don't forget to smile. It's free content!|لبخند یادت نره. محتوای مجانیه!
+bye|Peace out! Come back tomorrow.|فعلاً! فردا هم بیا.
+# jooje
+hi|Shh, the little ones just fell asleep.|هیس، کوچولوها تازه خوابیدن.
+hi|That one is looking at you. It's love.|اون یکی داره نگات می‌کنه. عشقه.
+hi|Mind your feet! They're everywhere.|مواظبِ زیرِ پات باش! همه‌جا هستن.
+yes|He has already chosen a name for you.|از الان یه اسم برات انتخاب کرده.
+no|Come back with coins. He'll wait. He's patient.|با سکه برگرد. منتظر می‌مونه. صبوره.
+bye|Bring him back for his birthday!|برای تولدش بیارش این‌جا!
+# charkh
+hi|Four wheels, two wheels, or a carpet?|چهارچرخ، دوچرخ، یا فرش؟
+hi|Listen to that engine! Purring like a cat.|صدای موتور رو! مثلِ گربه خُرخُر می‌کنه.
+hi|Who needs legs when you have me?|تا من هستم، پا می‌خوای چی‌کار؟
+yes|She's all yours. Don't tell her that I cried.|مالِ خودت. بهش نگو گریه کردم.
+no|For that, I can let you push it.|با این پول، می‌ذارم هُلش بدی.
+bye|If it stops, sing to it!|اگه وایساد، براش آواز بخون!

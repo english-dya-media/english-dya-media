@@ -1,0 +1,548 @@
+# A1|سیبِ قرمز، سیبِ سبز
+? Red apples or green apples?|سیبِ قرمز یا سیبِ سبز؟
+- Red, please.|قرمز، لطفاً.|Red like my scarf! Good eyes.|قرمز مثلِ روسریم! چشمات خوب می‌بینه.
+- Green, because I like sour things.|سبز، چون ترشی دوست دارم.|Brave! My face hurts when I eat those.|شجاعی! من اونا رو می‌خورم صورتم درد می‌گیره.
+- One red and one green, so they are not lonely.|یکی قرمز یکی سبز، که تنها نباشن.|Aww! Now they are married.|آخی! حالا دیگه زن و شوهرن.
+? How many do you want?|چند تا می‌خوای؟
+- Four, please.|چهار تا، لطفاً.|One, two, three, four, and one for luck!|یک، دو، سه، چهار، یکی هم برای شانس!
+- Just one.|فقط یکی.|One? It will cry all the way home.|یکی؟ تا خونه گریه می‌کنه.
+- As many as I can carry in my hat.|هر چقدر که تو کلاهم جا بشه.|You need a bigger hat, my dear.|یه کلاهِ بزرگ‌تر لازم داری عزیزم.
+! What is your favourite colour, and what things have that colour?|رنگِ محبوبت چیه و چه چیزهایی اون رنگی‌ان؟|I will look for a fruit in that colour!|می‌گردم یه میوه‌ی اون رنگی پیدا کنم!
+
+# A1|لیموی ترش
+? Try this lemon! Is it sour?|این لیمو رو بچش! ترشه؟
+- Yes, very sour!|آره، خیلی ترشه!|Ha ha! One eye is closed!|هاها! یه چشمت بسته شده!
+- No, it is okay.|نه، خوبه.|Okay? Are you made of sugar?|خوبه؟ از شکر ساختنت؟
+- I can't feel my face.|صورتم رو حس نمی‌کنم.|That means it is fresh!|یعنی تازه‌ست!
+? What do you do with lemons?|با لیمو چی‌کار می‌کنی؟
+- I put them in my tea.|می‌ندازم تو چاییم.|Very good for the winter.|برای زمستون خیلی خوبه.
+- I make lemonade.|لیموناد درست می‌کنم.|Bring me a glass. It is hot here!|یه لیوان هم برای من بیار. این‌جا گرمه!
+- I give them to people who talk too much.|می‌دمشون به آدم‌های پرحرف.|Hey! Give me back my lemon.|هی! لیموم رو پس بده.
+! What food do you not like?|از چه غذایی خوشت نمی‌آد؟|Really? More for me, then!|جدی؟ پس سهمِ من بیشتر می‌شه!
+
+# A1|خرِ گلی خانم
+? This is my donkey, Almas. Do you want to say hello?|این خرمه، الماس. می‌خوای بهش سلام کنی؟
+- Hello, Almas!|سلام الماس!|He moved his ear! That means hello.|گوشش رو تکون داد! یعنی سلام.
+- Is he friendly?|مهربونه؟|Yes, but don't touch his hat.|آره، ولی به کلاهش دست نزن.
+- He has better hair than me.|موهاش از موهای من قشنگ‌تره.|He knows. He looks in every window.|خودش می‌دونه. تو هر شیشه‌ای خودش رو نگاه می‌کنه.
+? What does he eat, do you think?|فکر می‌کنی چی می‌خوره؟
+- He eats carrots.|هویج می‌خوره.|Carrots, apples, and one shopping list.|هویج، سیب، و یه لیستِ خرید.
+- He eats grass.|علف می‌خوره.|Only on Mondays. He is a gentleman.|فقط دوشنبه‌ها. آقاست برای خودش.
+- He eats everything you can't sell.|هر چی رو که نتونی بفروشی می‌خوره.|Shh! That is our secret, his and mine.|هیس! این رازِ من و اونه.
+! Do you have an animal, or do you want one?|حیوون داری یا دوست داری داشته باشی؟|Almas says it can come and visit.|الماس می‌گه می‌تونه بیاد مهمونی.
+
+# A1|توت‌فرنگی
+? Look, strawberries! Do you want to try one?|ببین، توت‌فرنگی! می‌خوای یکی بچشی؟
+- Yes, please!|بله، لطفاً!|Only one. Okay, two. Okay, take the box!|فقط یکی. باشه، دو تا. باشه، جعبه رو ببر!
+- No, thank you. I am full.|نه، ممنون. سیرم.|There is always a small room for strawberries.|برای توت‌فرنگی همیشه یه جای کوچولو هست.
+- I already ate three when you were not looking.|وقتی حواست نبود سه تا خوردم.|I know. You have red on your nose.|می‌دونم. دماغت قرمزه.
+? How much is one kilo in your city?|تو شهرِ شما کیلویی چنده؟
+- It is cheap.|ارزونه.|Cheap! I am moving to your city.|ارزون! دارم می‌آم شهرِ شما.
+- It is very expensive.|خیلی گرونه.|Then eat slowly and with closed eyes.|پس یواش بخور، با چشمِ بسته.
+- I never look at the price of strawberries.|من هیچ‌وقت به قیمتِ توت‌فرنگی نگاه نمی‌کنم.|A person with a big heart!|آدمِ دل‌گنده!
+! What do you like to eat in spring?|بهار دوست داری چی بخوری؟|Spring tastes good, doesn't it?|بهار خوشمزه‌ست، نه؟
+
+# A1|زنبور
+? Don't move! There is a bee on your head.|تکون نخور! یه زنبور رو سرته.
+- Help me!|کمک!|Stay calm. She likes you.|آروم باش. ازت خوشش اومده.
+- Where? Where?|کجا؟ کجا؟|On your hair. Now on your nose!|رو موهات. حالا رو دماغت!
+- It is okay. She thinks I am a flower.|اشکالی نداره. فکر می‌کنه گلم.|Look at you, so sweet!|نگاش کن، چه شیرین!
+? She is gone! Are you okay?|رفت! خوبی؟
+- Yes, I am fine.|آره، خوبم.|You were very brave. Have a grape.|خیلی شجاع بودی. یه انگور بخور.
+- No, I need to sit down.|نه، باید بشینم.|Sit on this box. Not that one, it's eggs!|بشین رو این جعبه. نه اون یکی، تخم‌مرغه!
+- I am okay, but my hat ran away.|خوبم، ولی کلاهم فرار کرد.|Almas has it. He looks good in it.|دستِ الماسه. بهش می‌آد.
+! What small animals are you afraid of?|از کدوم حیوونای کوچیک می‌ترسی؟|They are afraid of you too, you know.|اونا هم از تو می‌ترسن، می‌دونی.
+
+# A1|بچه‌های گلی خانم
+? I have four children. Do you have brothers or sisters?|من چهار تا بچه دارم. تو خواهر یا برادر داری؟
+- Yes, I have one sister.|آره، یه خواهر دارم.|One sister is enough noise for a house.|یه خواهر برای سروصدای یه خونه کافیه.
+- No, I am an only child.|نه، تک‌فرزندم.|All the fruit for you! Lucky.|همه‌ی میوه‌ها مالِ خودت! خوش به حالت.
+- Yes, and they always eat my food.|آره، و همیشه غذای من رو می‌خورن.|Write your name on it. It doesn't work, but write it.|اسمت رو روش بنویس. فایده نداره، ولی بنویس.
+? My son eats one watermelon every day. Is that okay?|پسرم روزی یه هندونه می‌خوره. اشکالی نداره؟
+- Wow, that is a lot!|وای، خیلیه!|He sleeps in the bathroom now.|دیگه تو دستشویی می‌خوابه.
+- Yes, fruit is good for him.|نه، میوه براش خوبه.|Good for him, bad for my shop!|برای اون خوبه، برای مغازه‌م بده!
+- Is he a boy or a football team?|یه پسره یا یه تیمِ فوتبال؟|I ask him the same question every night!|من هم هر شب همین رو ازش می‌پرسم!
+! Who is the funniest person in your family?|بامزه‌ترین آدمِ خونواده‌ت کیه؟|Bring that person here! We need to laugh.|بیارش این‌جا! خنده لازم داریم.
+
+# A1|کدوم سنگین‌تره؟
+? Which is heavier, this melon or my baby?|کدوم سنگین‌تره، این خربزه یا بچه‌م؟
+- The melon.|خربزه.|Yes! And the melon doesn't cry at night.|آره! خربزه شب‌ها گریه هم نمی‌کنه.
+- The baby.|بچه.|No! But she eats more than the melon.|نه! ولی از خربزه بیشتر می‌خوره.
+- The melon, but the baby is louder.|خربزه، ولی صدای بچه بلندتره.|You know babies very well!|بچه‌ها رو خوب می‌شناسی!
+? Can you carry this big melon?|می‌تونی این خربزه‌ی بزرگ رو ببری؟
+- Yes, I am strong.|آره، قوی‌ام.|Bend your legs! Not your back!|زانوهات رو خم کن! نه کمرت رو!
+- No, it is too heavy.|نه، خیلی سنگینه.|Almas will carry it. For one carrot.|الماس می‌آردش. با یه هویج.
+- Yes, but please open the door for me.|آره، ولی لطفاً در رو برام باز کن.|Faster! Faster! It's falling!|تندتر! تندتر! داره می‌افته!
+! What is the heaviest thing in your bag?|سنگین‌ترین چیزِ تو کیفت چیه؟|No wonder your back hurts!|بی‌خود نیست کمرت درد می‌کنه!
+
+# A1|آبمیوه
+? It is hot. Orange juice or carrot juice?|هوا گرمه. آب پرتقال یا آب هویج؟
+- Orange juice, please.|آب پرتقال، لطفاً.|Fresh! I pressed it with this strong arm.|تازه! با همین بازوی قوی گرفتمش.
+- Carrot juice, please.|آب هویج، لطفاً.|Now you can see in the dark.|حالا تو تاریکی هم می‌بینی.
+- Half and half, with ice cream on top.|نصف‌نصف، با بستنی روش.|A professional! Sit in the first chair.|حرفه‌ای! بشین رو صندلیِ اول.
+? Do you want sugar in it?|توش شکر می‌خوای؟
+- No, thanks.|نه، ممنون.|Good! The fruit is sweet, like us.|خوبه! خودِ میوه شیرینه، مثلِ ما.
+- A little, please.|یه کم، لطفاً.|A little for you is a lot for the doctor.|یه کمِ تو برای دکتر خیلی زیاده.
+- No sugar, but can I have a funny straw?|شکر نه، ولی می‌شه یه نیِ بامزه بدی؟|Here, a pink one. It goes round and round.|بیا، صورتیه. هی می‌پیچه.
+! What do you drink on a hot day?|روزِ گرم چی می‌خوری؟|Now I am thirsty too!|حالا من هم تشنه‌م شد!
+
+# A1|موزِ بدقلق
+? Who put this banana skin here?|کی این پوستِ موز رو گذاشته این‌جا؟
+- It was not me!|من نبودم!|I know. It was that monkey, my nephew.|می‌دونم. کارِ اون میمونه‌ست، برادرزاده‌م.
+- Sorry, it was me.|ببخشید، من بودم.|Thank you for the truth. Now pick it up, dear.|ممنون که راستش رو گفتی. حالا برش دار عزیزم.
+- Be careful! A man is running this way.|مواظب باش! یه آقایی داره می‌دوه این طرف.|Oh! He flew! Sir, are you okay?|وای! پرواز کرد! آقا، خوبی؟
+? Did you ever fall in the street?|تا حالا تو خیابون افتادی؟
+- Yes, last winter.|آره، زمستونِ پیش.|Did you look around first, or did you cry first?|اول دور و برت رو نگاه کردی یا اول گریه کردی؟
+- No, never.|نه، هیچ‌وقت.|Knock on wood! Quick, here is some wood.|بزن به تخته! زود باش، بیا اینم تخته.
+- Yes, and I told everybody I was dancing.|آره، و به همه گفتم داشتم می‌رقصیدم.|Good idea! The floor was your partner.|فکرِ خوبیه! زمین هم‌رقصت بود.
+! What makes you laugh?|چی تو رو می‌خندونه؟|Laughing is free. Take a kilo.|خنده مجانیه. یه کیلو ببر.
+
+# A1|صبحِ بازار
+? I come here at five every morning. When does your day start?|من هر روز صبح ساعت پنج این‌جام. روزِ تو کِی شروع می‌شه؟
+- At seven.|ساعت هفت.|Seven is a good time. The sun is awake.|هفت خوبه. خورشید هم بیداره.
+- At ten, after two coffees.|ساعت ده، بعد از دو تا قهوه.|At ten I want to have lunch!|ساعت ده من دلم ناهار می‌خواد!
+- It starts when my mother opens the curtains.|از وقتی که مامانم پرده رو می‌کشه.|I do that too! With a song.|من هم همین کار رو می‌کنم! با آواز.
+? Do you eat breakfast?|صبحونه می‌خوری؟
+- Yes, every day.|آره، هر روز.|Good child! What a good child.|آفرین بچه‌ی خوب! چه بچه‌ی خوبی.
+- No, I don't have time.|نه، وقت ندارم.|Take this pear. It takes one minute.|این گلابی رو بگیر. یه دقیقه کار داره.
+- I eat it at eleven and call it lunch.|ساعت یازده می‌خورمش و اسمش رو می‌ذارم ناهار.|Two meals, one price. Smart!|دو وعده، یه قیمت. زرنگی!
+! Tell me about your morning, step by step.|از صبحت بگو، قدم به قدم.|You didn't say fruit. Not once.|یه بار هم نگفتی میوه.
+
+# A1|هدیه‌ی تولد
+? Today is my birthday! How old am I?|امروز تولدمه! چند سالمه؟
+- Happy birthday! Are you thirty?|تولدت مبارک! سی سالته؟|Thirty! Come here, let me kiss your face!|سی! بیا این‌جا یه ماچت کنم!
+- I don't know.|نمی‌دونم.|A clever answer. Stay like this.|جوابِ زرنگی بود. همین‌جوری بمون.
+- You are as fresh as your fruit.|مثلِ میوه‌هات تروتازه‌ای.|Take a watermelon. Take two!|یه هندونه ببر. دو تا ببر!
+? When is your birthday?|تولدِ تو کِیه؟
+- It is in summer.|تابستون.|A watermelon baby!|بچه‌ی هندونه‌ای!
+- It is in winter.|زمستون.|A pomegranate baby! The best kind.|بچه‌ی اناری! بهترین نوعش.
+- It was last week, and nobody remembered.|هفته‌ی پیش بود و هیچ‌کس یادش نبود.|What? Almas! Bring the cake back!|چی؟ الماس! کیک رو برگردون!
+! What do you want for your next birthday?|برای تولدِ بعدیت چی می‌خوای؟|I will tell the whole bazaar.|به کلِ بازار می‌گم.
+
+# A1|آب و هوا و میوه
+? Look at the sky. Will it rain today?|آسمون رو ببین. امروز بارون می‌آد؟
+- Yes, I think so.|آره، فکر کنم.|Quick! Help me with the cover.|زود باش! کمک کن روش رو بپوشونیم.
+- No, it is sunny.|نه، آفتابیه.|My knee says rain. My knee is never wrong.|زانوم می‌گه بارون. زانوم هیچ‌وقت اشتباه نمی‌کنه.
+- My phone says sun, but that cloud says no.|گوشیم می‌گه آفتاب، ولی اون ابره می‌گه نه.|Always believe the cloud.|همیشه حرفِ ابر رو باور کن.
+? Do you have an umbrella?|چتر داری؟
+- No, I don't.|نه، ندارم.|Take this banana box. It's a hat now.|این جعبه‌ی موز رو بگیر. از الان کلاهه.
+- Yes, a small one.|آره، یه کوچیکش.|Small is good for one head.|کوچیک برای یه کله خوبه.
+- I had one, but the wind liked it more.|داشتم، ولی باد بیشتر دوستش داشت.|The wind has all my scarves too.|همه‌ی روسری‌های من هم دستِ باده.
+! What is the weather like in your city now?|هوای شهرتون الان چه‌جوریه؟|Send us some of that, please!|یه کم از اون هوا برای ما هم بفرست، لطفاً!
+
+# A2|ترازوی خراب
+? My scale says this apple is ten kilos. What's wrong with it?|ترازوم می‌گه این سیب ده کیلوئه. چه‌شه؟
+- It's broken.|خرابه.|Or it is a very serious apple.|یا این یه سیبِ خیلی جدیه.
+- Your hand is on it.|دستت روشه.|My hand? Oh! So my hand is ten kilos!|دستم؟ اوه! پس دستِ من ده کیلوئه!
+- Your donkey is leaning on the table.|خرت تکیه داده به میز.|Almas! How many times did I tell you?|الماس! چند بار بهت گفتم؟
+? How can I weigh things today?|امروز چه‌جوری وزن کنم؟
+- Use your hands.|با دستات.|This is one kilo. Or two. Or a cat.|این یه کیلوئه. یا دو. یا گربه‌ست.
+- Borrow a scale from the baker.|یه ترازو از نونوا قرض بگیر.|His scale only knows bread. It gets confused.|ترازوی اون فقط نون بلده. قاطی می‌کنه.
+- Sell everything by the piece, not by the kilo.|همه‌چی رو دونه‌ای بفروش، نه کیلویی.|Grapes by the piece? We'll be here until Friday!|انگور رو دونه‌ای؟ تا جمعه این‌جاییم!
+! What broke in your house last? What did you do?|آخرین چیزی که تو خونه‌تون خراب شد چی بود؟ چی‌کار کردی؟|Everything breaks before the guests come.|همه‌چی قبلِ اومدنِ مهمون خراب می‌شه.
+
+# A2|شوهرم رفت خرید
+? I asked my husband for tomatoes, and he came back with a goldfish. What should I do?|به شوهرم گفتم گوجه بخر، با یه ماهیِ قرمز برگشت. چی‌کار کنم؟
+- Keep the fish!|ماهی رو نگه دار!|I did. Her name is Tomato now.|نگه داشتم. الان اسمش گوجه‌ست.
+- Write him a list next time.|دفعه‌ی بعد براش لیست بنویس.|I wrote one. He used it to wrap the fish.|نوشته بودم. ماهی رو لاش پیچیده بود.
+- Well, both of them are red and wet.|خب، جفتش قرمز و خیسه.|Now you sound like his mother!|حالا شدی مثلِ مامانش!
+? Who does the shopping in your house?|تو خونه‌ی شما کی خرید می‌کنه؟
+- My mother does.|مامانم.|And who carries the bags? I hope it's you.|کیسه‌ها رو کی می‌آره؟ امیدوارم تو باشی.
+- We all do it together.|همه با هم.|A family that shops together forgets the milk together.|خونواده‌ای که با هم خرید می‌کنن، با هم شیر رو یادشون می‌ره.
+- I do, and I always buy one thing I don't need.|من، و همیشه یه چیزی می‌خرم که لازم ندارم.|Only one? You're a saint.|فقط یکی؟ تو فرشته‌ای.
+! What strange thing did you buy once?|یه بار چه چیزِ عجیبی خریدی؟|My husband wants to be your friend.|شوهرم می‌خواد باهات رفیق شه.
+
+# A2|پسرکِ سیب‌دزد
+? A little boy took an apple and ran. Should I run after him?|یه پسربچه یه سیب برداشت و دوید. بدوم دنبالش؟
+- Yes, run!|آره، بدو!|In these shoes? He's already in the garden!|با این کفش‌ها؟ الان دیگه تو باغه!
+- No, he was probably hungry.|نه، احتمالاً گشنه‌ش بود.|That's what I think. I left another one by the wall.|من هم همین فکر رو می‌کنم. یکی دیگه گذاشتم کنارِ دیوار.
+- Call him back and give him a small job.|صداش کن برگرده و یه کارِ کوچیک بهش بده.|I did that last year. Now he is my best helper!|پارسال همین کار رو کردم. الان بهترین شاگردمه!
+? Did you do anything naughty when you were little?|بچه بودی شیطونی می‌کردی؟
+- Yes, a lot!|آره، خیلی!|I can see it in your smile.|از لبخندت معلومه.
+- No, I was a quiet child.|نه، بچه‌ی آرومی بودم.|The quiet ones paint on the walls.|همون آروم‌ها رو دیوار نقاشی می‌کشن.
+- I rang doorbells and ran away.|زنگِ خونه‌ها رو می‌زدم و در می‌رفتم.|So it was you! I burned my rice that day.|پس تو بودی! اون روز برنجم سوخت.
+! What was your favourite game when you were a child?|بچه که بودی چه بازی‌ای رو بیشتر دوست داشتی؟|Let's play it on Friday behind the shop.|جمعه پشتِ مغازه بازی‌ش کنیم.
+
+# A2|مربای آلبالو
+? I'm making sour cherry jam, and the whole kitchen is red. Can you help me clean?|دارم مربای آلبالو درست می‌کنم و کلِ آشپزخونه قرمز شده. کمک می‌کنی تمیز کنم؟
+- Of course. Where is the cloth?|حتماً. دستمال کجاست؟|There. It was white this morning.|اون‌جا. امروز صبح سفید بود.
+- Can I taste the jam first?|می‌شه اول مربا رو بچشم؟|Careful, it's hot! Did you burn your tongue?|مواظب باش، داغه! زبونت سوخت؟
+- It looks like a scene from a horror film.|شبیهِ صحنه‌ی فیلمِ ترسناکه.|The postman thought so too. He dropped my letters.|پستچی هم همین فکر رو کرد. نامه‌هام از دستش افتاد.
+? What do you like on your bread in the morning?|صبح‌ها رو نونت چی دوست داری؟
+- Butter and honey.|کره و عسل.|The bees and I thank you.|من و زنبورها ازت ممنونیم.
+- Cheese and walnuts.|پنیر و گردو.|A clever breakfast! Walnuts look like little brains.|صبحونه‌ی باهوش‌ها! گردو شبیهِ مغزه.
+- Your jam, if you give me a jar.|مربای تو، اگه یه شیشه بهم بدی.|Look at that smile. Take the big one.|لبخندش رو ببین. بزرگه رو ببر.
+! What food do you make well?|چه غذایی رو خوب درست می‌کنی؟|You cook, I bring the fruit. Deal?|تو بپز، من میوه می‌آرم. قبول؟
+
+# A2|بازیِ چشم‌بسته
+? Close your eyes and smell this. What is it?|چشمات رو ببند و این رو بو کن. چیه؟
+- Is it an orange?|پرتقاله؟|Yes! Your nose has a diploma.|آره! دماغت دیپلم داره.
+- It smells like summer.|بوی تابستون می‌ده.|It's a melon. Summer is the right answer!|خربزه‌ست. جوابِ درستش همون تابستونه!
+- I hope it isn't your husband's sock.|امیدوارم جورابِ شوهرت نباشه.|Ha! No, I sell those in winter.|ها! نه، اونا رو زمستون می‌فروشم.
+? Now touch this one. Is it soft or hard?|حالا به این دست بزن. نرمه یا سفت؟
+- It is soft, like a peach.|نرمه، مثلِ هلو.|It is a peach! Two points for you.|خودِ هلوئه! دو امتیاز.
+- It's hard and round.|سفت و گرده.|It's my son's head. Open your eyes!|کله‌ی پسرمه. چشمات رو باز کن!
+- It's moving. Why is it moving?|داره تکون می‌خوره. چرا تکون می‌خوره؟|Almas! I said stand still!|الماس! گفتم وایسا!
+! Describe a fruit, and I will guess it.|یه میوه رو توصیف کن تا من حدس بزنم.|I know it, I know it! But I won't say. You eat it.|می‌دونم، می‌دونم! ولی نمی‌گم. خودت بخورش.
+
+# A2|سبدِ عیادت
+? My friend is in hospital with a broken leg. What fruit should I take her?|رفیقم پاش شکسته و بیمارستانه. چه میوه‌ای براش ببرم؟
+- Take her some oranges.|براش پرتقال ببر.|Oranges for a leg. Why not?|پرتقال برای پا. چرا که نه؟
+- Bananas are easy to eat in bed.|موز رو راحت می‌شه تو تخت خورد.|You think of everything. Have you been there?|به همه‌چی فکر می‌کنی. خودت بستری شدی؟
+- Take a small basket, and stay for a long talk.|یه سبدِ کوچیک ببر و بشین حسابی حرف بزن.|You're right. She misses my stories more than fruit.|راست می‌گی. بیشتر از میوه دلش برای داستان‌های من تنگ شده.
+? How did you feel the last time you were ill?|آخرین بار که مریض شدی چه حالی داشتی؟
+- I was bored in bed.|تو تخت حوصله‌م سر رفته بود.|You should have called me. I never stop talking.|باید به من زنگ می‌زدی. من حرفم تموم نمی‌شه.
+- My mother gave me soup every hour.|مامانم هر ساعت بهم سوپ می‌داد.|Soup is love with a spoon.|سوپ یعنی عشق، با قاشق.
+- I pretended to be worse, so I could stay at home.|وانمود کردم بدترم که بمونم خونه.|My son does that every exam week!|پسرم هر هفته‌ی امتحان همین کار رو می‌کنه!
+! What do people in your family do when someone is ill?|وقتی یکی مریض می‌شه خونواده‌ت چی‌کار می‌کنن؟|Everybody becomes a doctor. Everybody!|همه دکتر می‌شن. همه!
+
+# A2|باغِ رؤیایی
+? One day I will have a garden with one hundred trees. What should I plant first?|یه روز یه باغ با صد تا درخت می‌خرم. اول چی بکارم؟
+- Apple trees.|درختِ سیب.|Apples for the neighbours, so they don't complain.|سیب برای همسایه‌ها، که غر نزنن.
+- Plant a big tree for shade.|یه درختِ بزرگ برای سایه بکار.|And a chair under it. And me on the chair.|و یه صندلی زیرش. و من رو صندلی.
+- Something slow, like a walnut, for your grandchildren.|یه چیزِ دیررس، مثلِ گردو، برای نوه‌هات.|Oh! You made me quiet. That never happens.|اوه! ساکتم کردی. این هیچ‌وقت پیش نمی‌آد.
+? Have you ever planted something?|تا حالا چیزی کاشتی؟
+- Yes, beans at school.|آره، لوبیا تو مدرسه.|In cotton! Everyone's bean grew except mine.|تو پنبه! لوبیای همه سبز شد به جز مالِ من.
+- No, but I would like to try.|نه، ولی دوست دارم امتحان کنم.|Take these seeds. Water, sun, and a little singing.|این تخم‌ها رو بگیر. آب، آفتاب، یه کم هم آواز.
+- I planted a cactus, and it gave up.|یه کاکتوس کاشتم، اون هم تسلیم شد.|A cactus? Oh dear. Let's start with a stone.|کاکتوس؟ ای وای. بیا با سنگ شروع کنیم.
+! What would you like to have in your own garden?|دوست داری تو باغِ خودت چی باشه؟|Leave a small gate for me, please.|یه درِ کوچیک هم برای من بذار، لطفاً.
+
+# A2|معلمِ کلاسِ دوم
+? The teacher called. My son told his class that fish grow on trees! What do I say?|معلمش زنگ زد. پسرم سرِ کلاس گفته ماهی رو درخت درمی‌آد! چی بگم؟
+- Say sorry to the teacher.|از معلمش عذرخواهی کن.|She was laughing so much that she couldn't hear me.|اون‌قدر می‌خندید که صدام رو نمی‌شنید.
+- Take him to the river and show him.|ببرش کنارِ رودخونه و نشونش بده.|Good idea! And we'll have a picnic.|فکرِ خوبیه! پیک‌نیک هم می‌کنیم.
+- Tell her that he has a wonderful imagination.|بهش بگو تخیلش فوق‌العاده‌ست.|He gets it from his father, the fish man.|به باباش رفته، آقای ماهی.
+? What subject did you like at school?|تو مدرسه چه درسی رو دوست داشتی؟
+- I liked maths.|ریاضی.|Then tell me, how much is six kilos and a half?|پس بگو ببینم، شیش کیلو و نیم می‌شه چند؟
+- I liked art.|هنر.|Paint me a new sign! I'll pay you in cherries.|یه تابلوی نو برام بکش! پولش رو گیلاس می‌دم.
+- I liked the bell at the end of the day.|زنگِ آخر رو دوست داشتم.|The sweetest music in the world!|شیرین‌ترین آهنگِ دنیا!
+! Tell me about a teacher you remember.|از یه معلمی بگو که یادته.|I hope someone remembers me like that.|کاش یکی هم من رو این‌جوری یادش بمونه.
+
+# A2|بلیتِ سینما
+? My husband has two cinema tickets for tonight. I'm so tired! Should I go?|شوهرم برای امشب دو تا بلیتِ سینما گرفته. خیلی خسته‌م! برم؟
+- Yes, go and have fun.|آره، برو خوش بگذره.|I will sleep there. It's dark and nobody asks for grapes.|همون‌جا می‌خوابم. تاریکه و هیچ‌کس انگور نمی‌خواد.
+- Stay at home and rest.|بمون خونه استراحت کن.|At home there are four children. That's not rest.|تو خونه چهار تا بچه‌ست. اون استراحت نیست.
+- Go, but let him buy the popcorn.|برو، ولی بذار پاپ‌کورن رو اون بخره.|Last time he bought fish food. You know him now!|دفعه‌ی قبل غذای ماهی خرید. دیگه می‌شناسیش!
+? What kind of films do you like?|چه فیلمایی دوست داری؟
+- I like funny films.|فیلمِ خنده‌دار.|Me too. Life is already serious enough.|من هم. زندگی خودش به اندازه‌ی کافی جدیه.
+- I like films about love.|فیلمِ عاشقونه.|I always cry before the film starts.|من همیشه قبل از شروعِ فیلم گریه می‌کنم.
+- I like films that end when you don't want them to.|فیلم‌هایی که وقتی تموم می‌شن دلت نمی‌خواد تموم شن.|That's how I feel about lunch.|من به ناهار همین حس رو دارم.
+! What film did you see last? What happened in it?|آخرین فیلمی که دیدی چی بود؟ چی شد توش؟|No, no, don't tell me the end!|نه، نه، آخرش رو نگو!
+
+# A2|گم شدنِ بچه تو بازار
+? There's a little girl here, and she can't find her mum. How can we help?|یه دختربچه این‌جاست که مامانش رو پیدا نمی‌کنه. چه‌جوری کمکش کنیم؟
+- Let's ask her name.|بیا اسمش رو بپرسیم.|She says her name is Princess Flower.|می‌گه اسمش پرنسس گله.
+- We should stay here, because her mum will come back.|باید همین‌جا بمونیم، چون مامانش برمی‌گرده.|Yes! Never leave the last place. Clever.|آره! نباید از جای آخر تکون خورد. باهوشی.
+- I'll shout, and you give her some grapes.|من داد می‌زنم، تو بهش انگور بده.|What a voice! Three mothers are coming!|چه صدایی! سه تا مامان دارن می‌آن!
+? Did you ever get lost when you were small?|بچه بودی تا حالا گم شدی؟
+- Yes, in a big shop.|آره، تو یه مغازه‌ی بزرگ.|And your name was on the loudspeaker?|و اسمت رو از بلندگو خوندن؟
+- No, I always held my father's hand.|نه، همیشه دستِ بابام رو می‌گرفتم.|A father's hand is the best map.|دستِ بابا بهترین نقشه‌ست.
+- I wasn't lost. My parents were.|من گم نشده بودم. مامان و بابام گم شده بودن.|Ha! And did you find them?|ها! پیداشون کردی؟
+! What do you do when you can't find your way?|وقتی راه رو گم می‌کنی چی‌کار می‌کنی؟|Look, she's hugging her mum. My eyes are wet.|ببین، مامانش رو بغل کرده. چشمام خیس شد.
+
+# A2|سالادِ میوه
+? I want to make a fruit salad for fifty people. What should I put in it?|می‌خوام برای پنجاه نفر سالادِ میوه درست کنم. چی توش بریزم؟
+- Apples, bananas and oranges.|سیب، موز و پرتقال.|The classic team! They never fight.|تیمِ کلاسیک! هیچ‌وقت دعواشون نمی‌شه.
+- Put in some mint and lemon.|یه کم نعنا و لیمو بریز.|Mint! Now it's a fruit salad with a tie.|نعنا! حالا شد سالادِ کراواتی.
+- Everything except onions, please.|همه‌چی به جز پیاز، لطفاً.|Then why are you looking at my onions like that?|پس چرا پیازهام رو اون‌جوری نگاه می‌کنی؟
+? Can you cut fruit fast?|می‌تونی میوه رو تند خرد کنی؟
+- Yes, watch me!|آره، نگاه کن!|Slow down! I want you to keep your fingers.|یواش! انگشتات رو لازم داری.
+- No, I'm very slow.|نه، خیلی کندم.|Slow hands make pretty pieces.|دستِ آروم تیکه‌های خوشگل درمی‌آره.
+- I cut one and eat one.|یکی خرد می‌کنم، یکی می‌خورم.|So I need to buy double. Good to know.|پس باید دو برابر بخرم. خوب شد گفتی.
+! You have fifty guests tonight. What will you do?|امشب پنجاه تا مهمون داری. چی‌کار می‌کنی؟|I'm coming, and I'm bringing my own chair!|من هم می‌آم، صندلیم رو هم خودم می‌آرم!
+
+# A2|پیامِ عجیب
+? Somebody sent me a message: meet me at the fountain at six. Who is it?|یکی برام پیام داده: ساعت شیش دمِ حوض باش. کی می‌تونه باشه؟
+- Maybe it's your husband.|شاید شوهرته.|He is sitting next to me, eating a cucumber.|اون بغل‌دستم نشسته داره خیار می‌خوره.
+- It might be a wrong number.|شاید شماره رو اشتباه گرفته.|Then someone is waiting there with flowers. Poor thing!|پس یکی اون‌جا با گل منتظره. طفلکی!
+- Don't go alone. Take Almas with you.|تنها نرو. الماس رو با خودت ببر.|Good. He bites, and he's a good listener.|خوبه. هم گاز می‌گیره، هم شنونده‌ی خوبیه.
+? Do you answer messages from strangers?|جوابِ پیامِ غریبه‌ها رو می‌دی؟
+- No, never.|نه، هیچ‌وقت.|Good. My aunt almost bought a hotel that way.|خوبه. خاله‌م این‌جوری نزدیک بود یه هتل بخره.
+- Only if they say hello nicely.|فقط اگه مؤدب سلام کنن.|Manners first. I like that.|اول ادب. خوشم اومد.
+- I send them a photo of a potato.|براشون عکسِ سیب‌زمینی می‌فرستم.|Do you need a better potato? I have models.|سیب‌زمینیِ خوشگل‌تر می‌خوای؟ مدلش رو دارم.
+! Who do you send the most messages to?|به کی از همه بیشتر پیام می‌دی؟|One call is worth a hundred messages, my dear.|یه زنگ می‌ارزه به صد تا پیام عزیزم.
+
+# A2|قایم‌باشکِ انگورها
+? Every evening some grapes are missing. Who eats them?|هر شب یه کم از انگورها کم می‌شه. کی می‌خوردشون؟
+- It's a bird.|کارِ پرنده‌ست.|A bird with a spoon? I found a spoon!|پرنده با قاشق؟ یه قاشق پیدا کردم!
+- Maybe it's your husband.|شاید شوهرت می‌خوره.|He said no. And then he burped.|گفت نه. بعد آروغ زد.
+- Put flour on the floor and look at the footprints.|رو زمین آرد بپاش و جای پاها رو نگاه کن.|You watch too many films. I love it. Abbas! Flour!|زیادی فیلم می‌بینی. عاشقشم. عباس! آرد!
+? What do you eat secretly?|تو یواشکی چی می‌خوری؟
+- Chocolate.|شکلات.|In the bathroom, with the water on?|تو دستشویی، با شیرِ آبِ باز؟
+- Nothing. I eat in front of everyone.|هیچی. جلوی همه می‌خورم.|A free person! I salute you.|آدمِ آزاد! احترام می‌ذارم.
+- Cold rice from the pot, at midnight, with my fingers.|برنجِ سرد از تو قابلمه، نصفه‌شب، با دست.|That's not secret. That is a national sport.|این که یواشکی نیست. ورزشِ ملیه.
+! What did you eat yesterday? Tell me everything.|دیروز چی خوردی؟ همه‌ش رو بگو.|And no fruit? I'm calling your mother.|و هیچ میوه‌ای نخوردی؟ الان زنگ می‌زنم به مامانت.
+# A2|عکسِ دسته‌جمعی
+? The bazaar is taking a group photo. Where should I stand?|می‌خوان از همه‌ی بازار عکس بگیرن. کجا وایسم؟
+- Stand in the middle!|وسط وایسا!|In the middle, with a pineapple on my head.|وسط، با یه آناناس رو سرم.
+- Stand next to someone taller.|کنارِ یکی قدبلندتر وایسا.|Next to Masoud? He'll say I'm taking his light.|کنارِ مسعود؟ می‌گه جلوی نورم رو گرفتی.
+- At the front, sitting on a melon, like a queen.|جلو، نشسته رو یه خربزه، مثلِ ملکه.|Now that is a photo for the wall!|این شد عکسی که می‌زنن به دیوار!
+? Do you like being in photos?|دوست داری تو عکس باشی؟
+- Yes, I always smile.|آره، همیشه لبخند می‌زنم.|Show me! Oh, the sun came out.|نشونم بده! وای، آفتاب شد.
+- No, I look strange in photos.|نه، تو عکس عجیب می‌شم.|Cameras are blind. You look lovely.|دوربین‌ها کورن. تو خیلی هم خوبی.
+- I'm always the one who blinks.|همیشه اونی که پلک می‌زنه منم.|Then close your eyes now, and open them on three!|پس الان ببندشون، با شماره‌ی سه بازشون کن!
+! Tell me about a photo that you love.|از یه عکسی بگو که خیلی دوستش داری.|Print it, dear. Phones forget.|چاپش کن عزیزم. گوشی یادش می‌ره.
+
+# B1|هلو فشارده
+? One customer squeezes every single peach and then buys nothing. How do I stop her?|یه مشتری همه‌ی هلوها رو فشار می‌ده و آخرش هیچی نمی‌خره. چه‌جوری جلوش رو بگیرم؟
+- Tell her not to touch them.|بهش بگو دست نزنه.|I told her. Now she squeezes with her eyes.|گفتم. حالا با چشماش فشار می‌ده.
+- Put up a sign that says please don't squeeze me.|یه تابلو بزن: لطفاً فشارم ندین.|My son wrote it. Now she squeezes the sign.|پسرم نوشت. حالا تابلو رو فشار می‌ده.
+- Pick the best ones for her, and she won't need to touch anything.|خودت بهترین‌ها رو براش جدا کن، دیگه لازم نیست دست بزنه.|You're right. Maybe she only wants some attention.|راست می‌گی. شاید فقط یه کم توجه می‌خواد.
+? How do you choose good fruit?|تو چه‌جوری میوه‌ی خوب انتخاب می‌کنی؟
+- I smell it.|بوش می‌کنم.|The nose is the best shopkeeper.|دماغ بهترین فروشنده‌ست.
+- I just trust the seller.|به فروشنده اعتماد می‌کنم.|I could cry. Take this one, it's the best I have.|می‌خوام گریه کنم. این رو ببر، بهترین چیزیه که دارم.
+- I watch what the old ladies buy and copy them.|نگاه می‌کنم خانم‌های مسن چی برمی‌دارن، از روشون تقلید می‌کنم.|Ha! They've been copying each other since the seventies.|ها! اونا خودشون از پنجاه سال پیش دارن از هم تقلید می‌کنن.
+! What annoys you when you are shopping?|موقعِ خرید چی اعصابت رو خرد می‌کنه؟|Tell me who it is. I'll give them the sour ones.|بگو کیه. ترش‌ها رو می‌دم بهش.
+
+# B1|شبِ یلدا
+? It's the longest night of the year, and everybody is buying pomegranates. What does your family do on this night?|شبِ یلداست و همه دارن انار می‌خرن. خونواده‌ی شما این شب چی‌کار می‌کنن؟
+- We go to my grandparents' house.|می‌ریم خونه‌ی مامان‌بزرگ و بابابزرگ.|Of course! All the coats in one room.|معلومه! همه‌ی کت‌ها تو یه اتاق.
+- We stay up late and eat too much.|تا دیروقت بیداریم و زیادی می‌خوریم.|One minute longer than other nights, and we eat for ten hours.|یه دقیقه از شب‌های دیگه طولانی‌تره، ما ده ساعت می‌خوریم.
+- My uncle reads poetry until somebody falls asleep.|عموم اون‌قدر شعر می‌خونه تا یکی خوابش ببره.|Then everybody quietly moves to the nuts.|بعد همه یواشکی می‌رن سراغِ آجیل.
+? How would you describe this night to a friend from another country?|این شب رو برای یه رفیقِ خارجی چه‌جوری توصیف می‌کنی؟
+- It is a winter party with red fruit.|یه مهمونیِ زمستونی با میوه‌های قرمز.|Short and tasty. I like it.|کوتاه و خوشمزه. خوشم اومد.
+- We celebrate the end of the dark.|پایانِ تاریکی رو جشن می‌گیریم.|From tomorrow, the days get longer. I love that part.|از فردا روزها بلندتر می‌شن. عاشقِ همین قسمتم.
+- I'd say it's one night when nobody is allowed to be alone.|می‌گم شبیه که هیچ‌کس حق نداره تنها باشه.|Oh, my dear. That is exactly it.|آخ عزیزم. دقیقاً همینه.
+! What night of the year is the most special for you?|کدوم شبِ سال برات از همه خاص‌تره؟|I hope the next one is even better.|امیدوارم بعدیش از این هم بهتر باشه.
+
+# B1|دخترم می‌خواد خواننده بشه
+? My daughter sings to the customers now. Some stay, and some run away. Should I stop her?|دخترم تازگی‌ها برای مشتری‌ها آواز می‌خونه. بعضی‌ها می‌مونن، بعضی‌ها فرار می‌کنن. جلوش رو بگیرم؟
+- No, let her sing!|نه، بذار بخونه!|You stand here for one hour, and then tell me again.|یه ساعت این‌جا وایسا، بعد دوباره بگو.
+- Maybe she could take some lessons.|شاید بتونه چند جلسه کلاس بره.|The teacher said she has a very strong voice. Very strong.|معلمش گفت صداش خیلی قویه. خیلی قوی.
+- If she loves it, she'll get better whether you help or not.|اگه عاشقش باشه بهتر می‌شه، چه کمک کنی چه نه.|Then I'd better help. And buy something for my ears.|پس بهتره کمک کنم. و یه چیزی هم برای گوشم بخرم.
+? Were you good at something when you were a teenager?|نوجوون که بودی تو چیزی خوب بودی؟
+- I was good at sports.|تو ورزش خوب بودم.|I can tell. You carried that melon like a feather.|معلومه. اون خربزه رو مثلِ پر بلند کردی.
+- I was good at making people laugh.|تو خندوندنِ بقیه خوب بودم.|You still are! Please don't stop.|هنوز هم هستی! لطفاً ادامه بده.
+- I thought I was good at the guitar, but the neighbours moved.|فکر می‌کردم گیتارم خوبه، ولی همسایه‌ها اسباب‌کشی کردن.|Then you understand me perfectly.|پس کاملاً من رو می‌فهمی.
+! What dream did you have when you were younger?|کوچیک‌تر که بودی چه آرزویی داشتی؟|It isn't too late. I sell fruit, not excuses.|هنوز دیر نشده. من میوه می‌فروشم، نه بهونه.
+
+# B1|اپِ میوه
+? A young man says I should sell fruit through an app. But how will people hear my jokes?|یه آقا پسر می‌گه باید میوه رو با اپ بفروشم. ولی پس مردم جوک‌هام رو چه‌جوری بشنون؟
+- You can send voice messages.|می‌تونی پیامِ صوتی بفرستی.|One joke with every kilo! I like it.|با هر کیلو یه جوک! خوشم اومد.
+- An app is useful for people who can't come here.|اپ برای کسایی خوبه که نمی‌تونن بیان این‌جا.|True. Old Mister Karimi can't walk so well now.|راست می‌گی. آقای کریمی دیگه خوب نمی‌تونه راه بره.
+- They'd get the apples, but they'd miss you.|سیب دستشون می‌رسه، ولی جای خودت خالیه.|Stop it, or I'll give you the whole shop!|بس کن، وگرنه کلِ مغازه رو می‌دم بهت!
+? What do you buy online, and what do you never buy online?|چی رو اینترنتی می‌خری و چی رو هیچ‌وقت نه؟
+- I buy books, but never shoes.|کتاب آره، ولی کفش هیچ‌وقت.|I bought shoes once. Two left ones!|من یه بار کفش خریدم. دو تا لنگه‌ی چپ!
+- I buy everything online.|همه‌چی رو اینترنتی می‌خرم.|Everything? When do you see the sun?|همه‌چی؟ پس کِی آفتاب می‌بینی؟
+- I would never buy something that I have to smell first.|چیزی رو که اول باید بو کنم هیچ‌وقت.|There! Tell that to the young man, please.|دیدی! لطفاً همین رو به اون آقا پسر بگو.
+! How has your phone changed your life, for better or worse?|گوشی زندگیت رو چه‌جوری عوض کرده، خوب یا بد؟|Put it down for a minute, and try this pear.|یه دقیقه بذارش زمین و این گلابی رو بخور.
+
+# B1|چه‌جوری با شوهرم آشنا شدم
+? Do you know how I met my husband? He stole my parking place! Have you ever met someone in a strange way?|می‌دونی چه‌جوری با شوهرم آشنا شدم؟ جای پارکم رو دزدید! تو تا حالا با کسی عجیب‌غریب آشنا شدی؟
+- Yes, in a lift.|آره، تو آسانسور.|Going up or going down? It matters!|داشت می‌رفت بالا یا پایین؟ مهمه!
+- No, just at school and at work.|نه، فقط تو مدرسه و سرِ کار.|Then something funny is still waiting for you.|پس هنوز یه اتفاقِ بامزه منتظرته.
+- We picked up the same suitcase at the airport.|تو فرودگاه هر دومون دستمون رفت سمتِ یه چمدون.|And who got the suitcase? Tell me you shared it!|آخرش چمدون به کی رسید؟ بگو که نصفش کردین!
+? He still says it was his place. After twenty years! Who is right?|هنوز هم می‌گه جای خودش بوده. بعد از بیست سال! حق با کیه؟
+- You are, of course.|معلومه، تو.|Say it louder. He's behind the tomatoes.|بلندتر بگو. پشتِ گوجه‌هاست.
+- I need to hear his side as well.|باید حرفِ اون رو هم بشنوم.|You want to live dangerously, I see.|می‌بینم که دنبالِ دردسری.
+- Neither of you, because the winner was love.|هیچ‌کدوم، چون برنده عشق بود.|Did you hear that, husband? Write it down!|شنیدی مرد؟ یادداشتش کن!
+! How did your parents or two friends of yours meet?|پدر و مادرت یا دو تا از دوستات چه‌جوری با هم آشنا شدن؟|Every couple has a parking place somewhere.|هر زوجی یه جا یه «جای پارک» داره.
+
+# B1|گل‌های ناشناس
+? Every Tuesday, someone leaves flowers in my apple boxes. There's no name. What would you think?|هر سه‌شنبه یکی گل می‌ذاره تو جعبه‌ی سیب‌هام. اسمی هم نداره. تو بودی چی فکر می‌کردی؟
+- Somebody loves you!|یکی عاشقته!|At my age? I have to buy a mirror.|تو این سن؟ باید یه آینه بخرم.
+- Maybe a customer wants to thank you.|شاید یه مشتری می‌خواد ازت تشکر کنه.|I once gave a boy free plums for his sick mother.|یه بار به یه پسر برای مامانِ مریضش آلوی مجانی دادم.
+- Check whether your husband smells of roses on Tuesdays.|ببین سه‌شنبه‌ها شوهرت بوی گل می‌ده یا نه.|He does sneeze every Tuesday! Oh, that silly man.|هر سه‌شنبه عطسه می‌کنه! آخ از دستِ این مرد.
+? What small surprise makes you happy?|چه غافلگیریِ کوچیکی خوشحالت می‌کنه؟
+- A call from an old friend.|زنگِ یه رفیقِ قدیمی.|Call one tonight. Be the surprise.|امشب به یکی زنگ بزن. خودت غافلگیری باش.
+- Finding money in my old jacket.|پیدا کردنِ پول تو جیبِ کتِ قدیمیم.|A present from you to you!|هدیه‌ی خودت به خودت!
+- When someone remembers a small thing that I told them.|وقتی یکی یه چیزِ کوچیکی رو که بهش گفتم یادش مونده باشه.|You like green apples. See? I remember.|تو سیبِ سبز دوست داری. دیدی؟ یادمه.
+! Tell me about the nicest surprise you ever had.|از قشنگ‌ترین غافلگیریِ زندگیت بگو.|I've got goosebumps. Look at my arm!|موهای تنم سیخ شد. دستم رو ببین!
+
+# B1|اجاره رفت بالا
+? The owner wants more rent for this shop. How should I talk to him?|صاحبِ مغازه اجاره‌ی بیشتری می‌خواد. چه‌جوری باهاش حرف بزنم؟
+- Tell him you can't pay more.|بگو بیشتر نمی‌تونی بدی.|I'll say it with sad eyes and a big basket of figs.|با چشمای غمگین و یه سبدِ بزرگ انجیر می‌گم.
+- Ask him to raise it slowly, a little every year.|بخواه یواش‌یواش ببردش بالا، هر سال یه کم.|That's fair. You talk like a lawyer.|منصفانه‌ست. مثلِ وکیل‌ها حرف می‌زنی.
+- Remind him how many people come here because of you.|یادش بنداز چقدر آدم به خاطرِ تو می‌آن این‌جا.|Even Almas brings customers. He's in three guidebooks.|حتی الماس هم مشتری می‌آره. اسمش تو سه تا کتابِ راهنماست.
+? Are you good at asking for things?|تو خواستنِ چیزها خوبی؟
+- No, I'm too shy.|نه، خیلی خجالتی‌ام.|Practise on me. Ask me for a peach.|با من تمرین کن. ازم یه هلو بخواه.
+- Yes, if I plan what to say.|آره، اگه از قبل فکر کنم چی بگم.|Good. A plan is a coat for a cold meeting.|خوبه. برنامه مثلِ کته برای یه جلسه‌ی سرد.
+- I smile first, and I never start with the word but.|اول لبخند می‌زنم و هیچ‌وقت با «ولی» شروع نمی‌کنم.|I'm stealing that. But... oh no, I said it!|این رو ازت می‌دزدم. ولی... ای وای، گفتمش!
+! Tell me about a time you asked for something and got it.|از وقتی بگو که یه چیزی خواستی و گرفتیش.|You see? The mouth is a key.|دیدی؟ دهن کلیده.
+
+# B1|دو راست و یک دروغ
+? Let's play. I once met a king, I can't swim, and I have twelve cousins called Ali. Which one is a lie?|بیا بازی. یه بار یه پادشاه دیدم، شنا بلد نیستم، و دوازده تا پسرعمو به اسمِ علی دارم. کدومش دروغه؟
+- You never met a king.|هیچ پادشاهی ندیدی.|Right! It was a man in a king's costume, at a chicken restaurant.|آفرین! یه آقایی بود با لباسِ پادشاه، جلوی یه مرغ‌فروشی.
+- Nobody has twelve cousins called Ali.|هیچ‌کس دوازده تا پسرعمو به اسمِ علی نداره.|Come to a family dinner and shout Ali. See what happens.|بیا مهمونیِ خونوادگی‌مون و داد بزن علی. ببین چی می‌شه.
+- I think you can swim, because you move your arms so much.|فکر کنم شنا بلدی، چون خیلی دستات رو تکون می‌دی.|Ha! I only swim in conversations.|ها! من فقط تو حرف شنا می‌کنم.
+? Now tell me one strange but true thing about you.|حالا یه چیزِ عجیب ولی راست درباره‌ی خودت بگو.
+- I can't whistle.|بلد نیستم سوت بزنم.|Me neither! Almas can, a little.|من هم! الماس یه کم بلده.
+- I have never eaten an olive.|تا حالا زیتون نخوردم.|Never? Stand still. Open your mouth.|هیچ‌وقت؟ تکون نخور. دهنت رو باز کن.
+- I talk to my plants, and I feel guilty if I skip one.|با گیاه‌هام حرف می‌زنم و اگه یکی‌شون رو جا بندازم عذاب وجدان می‌گیرم.|You're my kind of person. How are they today?|تو از جنسِ خودمی. امروز حالشون چطوره؟
+! Tell me two true things and one lie, and I will guess.|دو تا چیزِ راست و یه دروغ بگو تا من حدس بزنم.|The second one is a lie! Am I right? I'm always right.|دومی دروغه! درست گفتم؟ من همیشه درست می‌گم.
+
+# B1|مسافرِ خارجی
+? A tourist asked me for something in English, and I gave him cucumbers. He wanted the toilet! How can I learn quickly?|یه توریست به انگلیسی یه چیزی خواست، بهش خیار دادم. دستشویی می‌خواست! چه‌جوری زود یاد بگیرم؟
+- Learn five sentences a day.|روزی پنج تا جمله یاد بگیر.|Five! I'll start with where is the toilet.|پنج تا! از «دستشویی کجاست» شروع می‌کنم.
+- Stick English names on all your boxes.|اسمِ انگلیسی‌شون رو بچسبون رو جعبه‌ها.|My husband stuck banana on his forehead.|شوهرم کلمه‌ی موز رو چسبوند به پیشونیش.
+- Talk to every tourist, even when you're only half sure.|با همه‌ی توریست‌ها حرف بزن، حتی وقتی نصفه‌نیمه مطمئنی.|Half sure is my normal condition, dear!|نصفه‌نیمه مطمئن حالتِ عادیِ منه عزیزم!
+? What was your funniest language mistake?|خنده‌دارترین اشتباهت تو انگلیسی چی بوده؟
+- I mixed up kitchen and chicken.|آشپزخونه و مرغ رو قاطی کردم.|I love it. Welcome, please sit down in my chicken!|عالیه. خوش اومدی، بفرما بشین تو مرغم!
+- I said I was boring instead of bored.|به جای «حوصله‌م سر رفته» گفتم «من خسته‌کننده‌ام».|And they said, no, no, you're quite nice!|و اونا گفتن نه نه، خیلی هم خوبی!
+- I told my boss I was full, and he thought I was finished with the job.|به رئیسم گفتم پُرم، فکر کرد از کار بریدم.|Did he bring you food or a goodbye card?|برات غذا آورد یا کارتِ خداحافظی؟
+! Tell me about a time when you spoke English with somebody.|از یه باری بگو که با کسی انگلیسی حرف زدی.|And did they smile? Then your English was good.|لبخند زدن؟ پس انگلیسیت خوب بوده.
+
+# B1|رژیمِ شوهرم
+? My husband says he's on a diet. Then why are there chocolate fingerprints on the fridge?|شوهرم می‌گه رژیم داره. پس چرا رو یخچال جای انگشتِ شکلاتی هست؟
+- He is cheating!|داره تقلب می‌کنه!|He said the chocolate attacked him.|گفت شکلاته بهش حمله کرده.
+- Maybe it was one of the children.|شاید کارِ یکی از بچه‌ها بوده.|The fingerprints are as big as bananas, dear.|جای انگشت‌ها اندازه‌ی موزه عزیزم.
+- Hide the chocolate where he never looks, like inside the vacuum cleaner.|شکلات رو جایی قایم کن که هیچ‌وقت نمی‌ره سراغش، مثلاً تو جاروبرقی.|Safe forever! He thinks it's furniture.|تا ابد جاش امنه! فکر می‌کنه جزوِ مبلمانه.
+? What do you find difficult to say no to?|به چی سخته بگی نه؟
+- Ice cream.|بستنی.|Who says no to ice cream? Nobody I trust.|کی به بستنی می‌گه نه؟ کسی که من بهش اعتماد ندارم.
+- One more episode of a series.|یه قسمتِ دیگه‌ی سریال.|One more, one more, and suddenly it's morning.|یکی دیگه، یکی دیگه، یهو صبح شد.
+- Friends who say come on, it will only take five minutes.|رفیق‌هایی که می‌گن بیا دیگه، فقط پنج دقیقه کار داره.|Five minutes! I once came home after two days.|پنج دقیقه! من یه بار بعد از دو روز برگشتم خونه.
+! What would you like to change about your daily habits?|دوست داری کدوم عادتِ روزانه‌ت رو عوض کنی؟|Start on a Wednesday. Mondays are full of liars.|از چهارشنبه شروع کن. شنبه‌ها پر از قولِ الکیه.
+
+# B1|موسیقیِ خیابونی
+? A young man plays the violin next to my shop. It's beautiful, but he only knows sad songs. What should I tell him?|یه پسرِ جوون کنارِ مغازه‌م ویولن می‌زنه. قشنگه، ولی فقط آهنگِ غمگین بلده. چی بهش بگم؟
+- Ask him to play something happy.|بگو یه چیزِ شاد بزنه.|He tried. Now happy birthday sounds like a funeral.|سعی کرد. الان تولدت مبارک هم شبیهِ مجلسِ ختم شده.
+- Give him some fruit first, and then talk.|اول یه کم میوه بهش بده، بعد حرف بزن.|Good. Nobody can be sad with a mouth full of cherries.|خوبه. هیچ‌کس با دهنِ پر از گیلاس نمی‌تونه غمگین باشه.
+- Perhaps he's playing for somebody who has left.|شاید داره برای کسی می‌زنه که رفته.|Oh. I hadn't thought of that. I'll take him some tea.|اوه. به این فکر نکرده بودم. براش چای می‌برم.
+? What music do you listen to when you're sad?|وقتی ناراحتی چه آهنگی گوش می‌دی؟
+- Sad music.|آهنگِ غمگین.|We put salt on the salt. Everybody does it.|رو نمک، نمک می‌پاشیم. همه همین کار رو می‌کنن.
+- Loud, happy music.|آهنگِ شاد و بلند.|Dance in the kitchen! It works every time.|تو آشپزخونه برقص! همیشه جواب می‌ده.
+- Something without words, so I can put my own words in.|یه چیزِ بی‌کلام، که خودم کلمه‌هاش رو بذارم.|That's beautiful. The violin boy would like you.|چه قشنگ. پسرِ ویولن‌زن ازت خوشش می‌آد.
+! Which song reminds you of a person or a place?|کدوم آهنگ تو رو یادِ یه آدم یا یه جا می‌ندازه؟|Hum a little! I won't laugh. Much.|یه کم زمزمه‌ش کن! نمی‌خندم. زیاد نمی‌خندم.
+
+# B1|خونه‌ی به‌هم‌ریخته
+? Guests called. They'll be at my house in ten minutes, and it looks like an earthquake! What do I do first?|مهمون زنگ زد. ده دقیقه‌ی دیگه خونه‌مونن و خونه انگار زلزله اومده! اول چی‌کار کنم؟
+- Hide everything under the bed.|همه‌چی رو بریز زیرِ تخت.|There's no space. My son is hiding there too.|جا نیست. پسرم هم اون‌جا قایم شده.
+- Close all the doors except one.|همه‌ی درها رو ببند به جز یکی.|One clean room for the guests. That's called culture.|یه اتاقِ تمیز برای مهمون. به این می‌گن فرهنگ.
+- Put on your coat and say you were just about to leave.|کتت رو بپوش و بگو داشتی می‌رفتی بیرون.|You are a genius and a terrible person. Where's my coat?|تو هم نابغه‌ای هم آدمِ بدجنس. کتم کو؟
+? Do you like it when people visit you without calling?|خوشت می‌آد مردم بدونِ زنگ زدن بیان خونه‌ت؟
+- No! Call me first!|نه! اول زنگ بزن!|I'm the same. I need ten minutes and a miracle.|من هم همین‌طورم. ده دقیقه وقت می‌خوام و یه معجزه.
+- Yes, I love surprises.|آره، عاشقِ غافلگیری‌ام.|Give me your address. I have four children and a donkey.|آدرست رو بده. چهار تا بچه و یه خر دارم.
+- It depends on who it is and what I'm wearing.|بستگی داره کی باشه و چی تنم باشه.|I once opened the door with a cucumber on each eye.|یه بار در رو باز کردم با یه خیار رو هر چشمم.
+! What does your room look like right now? Be honest.|اتاقت الان چه شکلیه؟ راستش رو بگو.|Close the door, and come and eat a plum.|درش رو ببند و بیا یه آلو بخور.
+
+# B1|میوه‌ی خارجی
+? I've ordered a strange fruit with yellow spikes. It smells like old socks! Would you taste it?|یه میوه‌ی عجیب سفارش دادم با خارهای زرد. بوی جورابِ کهنه می‌ده! تو می‌چشی‌ش؟
+- No way!|عمراً!|Even Almas left the shop, and he eats paper.|حتی الماس هم از مغازه رفت بیرون، اون که کاغذ هم می‌خوره.
+- Yes, I'll try anything once.|آره، هر چیزی رو یه بار امتحان می‌کنم.|A hero! Hold your nose. Now swallow!|قهرمان! دماغت رو بگیر. حالا قورت بده!
+- If it tastes half as bad as it smells, I'm calling a lawyer.|اگه مزه‌ش نصفِ بوش بد باشه، وکیل می‌گیرم.|Sign here first, please. Just a little paper.|پس اول این‌جا رو امضا کن. فقط یه کاغذِ کوچیکه.
+? What's the most unusual food you have tried?|عجیب‌ترین غذایی که امتحان کردی چی بوده؟
+- Fish eggs.|تخمِ ماهی.|Tiny balls that swim in your mouth. Brave.|توپ‌های ریزی که تو دهنت شنا می‌کنن. شجاعی.
+- Sheep's head soup, at six in the morning.|کله‌پاچه، ساعت شیشِ صبح.|That isn't unusual, that's a real breakfast!|این که عجیب نیست، صبحونه‌ی واقعیه!
+- My friend's first attempt at lasagne.|اولین تلاشِ رفیقم برای پختنِ لازانیا.|And you're still friends? True love.|و هنوز رفیقین؟ عشقِ واقعی.
+! If a foreigner visits you, what food must they try?|اگه یه خارجی بیاد مهمونیت، حتماً چی رو باید بخوره؟|And tell them to wear loose trousers.|و بهش بگو شلوارِ گشاد بپوشه.
+
+# B1|تعادلِ کار و خونه
+? I work all day, and then I work at home. When am I supposed to breathe? How do you find time for yourself?|کلِ روز کار می‌کنم، بعد تو خونه هم کار می‌کنم. پس کِی نفس بکشم؟ تو چه‌جوری برای خودت وقت پیدا می‌کنی؟
+- I wake up a bit earlier.|یه کم زودتر بیدار می‌شم.|Earlier than five? My blanket would divorce me.|زودتر از پنج؟ پتوم طلاقم می‌ده.
+- I turn my phone off for an hour.|یه ساعت گوشیم رو خاموش می‌کنم.|My children don't have an off button. I've looked.|بچه‌های من دکمه‌ی خاموش ندارن. گشتم.
+- I've learned to leave some things unfinished.|یاد گرفتم بعضی کارها رو نصفه بذارم.|Unfinished! My mother just sat up in her chair.|نصفه! مامانم همین الان از جاش پرید.
+? If someone gave you a free day tomorrow, what would you do?|اگه یکی فردا رو بهت مرخصی بده، چی‌کار می‌کنی؟
+- I would sleep until noon.|تا ظهر می‌خوابیدم.|Sleep for me too. I'll pay you in apricots.|به جای من هم بخواب. پولش رو زردآلو می‌دم.
+- I would go to the mountains.|می‌رفتم کوه.|Fresh air, no customers, no mum, mum, mum.|هوای تازه، بدونِ مشتری، بدونِ مامان مامان مامان.
+- I'd plan ten things and happily do none of them.|ده تا برنامه می‌ریختم و با خوشحالی هیچ‌کدوم رو انجام نمی‌دادم.|The best plan I've heard all year!|بهترین برنامه‌ای که امسال شنیدم!
+! What helps you relax after a hard day?|بعد از یه روزِ سخت چی آرومت می‌کنه؟|For me, it's ten minutes with Almas. He never answers back.|برای من ده دقیقه با الماس. هیچ‌وقت جواب نمی‌ده.
+
+# B2|میوه‌ی زشت
+? Nobody buys the ugly carrots, though they taste exactly the same. Are we like that with people too?|هیچ‌کس هویجِ زشت نمی‌خره، با این‌که مزه‌ش دقیقاً همونه. با آدم‌ها هم همین‌جوری‌ایم؟
+- Yes, I'm afraid we are.|متأسفانه آره.|At least you're honest. Take an ugly carrot. Look, it has legs!|لااقل صادقی. یه هویجِ زشت ببر. ببین، پا داره!
+- At first, but not once we know them.|اولش آره، ولی نه وقتی بشناسیمشون.|Exactly. After ten minutes, you only see the person.|دقیقاً. بعد از ده دقیقه فقط خودِ آدم رو می‌بینی.
+- We say looks don't matter, and then we comb our hair before a phone call.|می‌گیم قیافه مهم نیست، بعد قبل از تماسِ تلفنی موهامون رو شونه می‌کنیم.|Ha! I put on lipstick before I speak to the bank.|ها! من قبل از حرف زدن با بانک رژ می‌زنم.
+? How could I sell them, do you think?|به نظرت چه‌جوری می‌تونم بفروشمشون؟
+- Make them cheaper.|ارزون‌ترشون کن.|The usual way. It works, but it's a little sad for them.|راهِ همیشگی. جواب می‌ده، ولی یه کم براشون غم‌انگیزه.
+- Give each of them a name.|رو هر کدوم یه اسم بذار.|This is Robert. He is single. Robert, stand up straight!|این روبرته. مجرده. روبرت، صاف وایسا!
+- Put them in the window and call them limited editions.|بذارشون پشتِ ویترین و اسمشون رو بذار نسخه‌ی محدود.|You belong in business! Or in prison. I can't decide.|تو باید بری تو کارِ تجارت! یا زندان. نمی‌تونم تصمیم بگیرم.
+! When did you change your mind about somebody?|کِی نظرت درباره‌ی یکی عوض شد؟|People are like melons. You have to open them.|آدم‌ها مثلِ خربزه‌ان. باید بازشون کنی.
+
+# B2|زنِ مغازه‌دار
+? When I opened this shop, the men in the market said I'd last one month. That was fifteen years ago. What would you have told them?|وقتی این مغازه رو باز کردم، مردهای بازار گفتن یه ماه هم دووم نمی‌آری. پونزده سال پیش بود. تو بودی چی بهشون می‌گفتی؟
+- I'd have said, watch me!|می‌گفتم نگاه کنین!|I said nothing, and I sold more cherries than all of them.|من هیچی نگفتم و از همه‌شون بیشتر گیلاس فروختم.
+- I would have asked them why.|ازشون می‌پرسیدم چرا.|One of them said because the boxes are heavy. I carried his too.|یکی‌شون گفت چون جعبه‌ها سنگینه. مالِ اون رو هم من بردم.
+- I wouldn't have wasted words, since results speak for themselves.|حرفم رو هدر نمی‌دادم، چون نتیجه خودش حرف می‌زنه.|That's my whole life in one sentence. Have a cherry.|کلِ زندگیم تو یه جمله. یه گیلاس بخور.
+? Has anyone ever told you that you couldn't do something?|تا حالا کسی بهت گفته تو نمی‌تونی؟
+- Yes, a teacher.|آره، یه معلم.|Send that teacher a postcard from the top of a mountain.|از بالای یه کوه براش کارت‌پستال بفرست.
+- Mostly me, to myself.|بیشتر خودم به خودم.|That's the hardest one to argue with. But you must win.|بحث کردن با این یکی از همه سخت‌تره. ولی باید ببری.
+- Yes, and I'm grateful, because it made me stubborn.|آره، و ممنونشم، چون لجبازم کرد.|Stubborn people move the world. And donkeys. Donkeys too.|لجبازها دنیا رو جلو می‌برن. خرها هم همین‌طور.
+! What are you proud of having done?|به کدوم کاری که کردی افتخار می‌کنی؟|Say it again, but louder, so the whole market hears.|دوباره بگو، ولی بلندتر، که کلِ بازار بشنون.
+
+# B2|هر چیزی فصلی داره
+? People want strawberries in January now. Why can't we wait any more?|الان مردم وسطِ زمستون توت‌فرنگی می‌خوان. چرا دیگه نمی‌تونیم صبر کنیم؟
+- Because we can get everything quickly.|چون همه‌چی زود گیرمون می‌آد.|Quick strawberries taste of water and sadness.|توت‌فرنگیِ عجله‌ای مزه‌ی آب و غم می‌ده.
+- Waiting feels like a waste of time.|صبر کردن انگار وقت تلف کردنه.|But waiting is the sugar, my dear! That's what makes it sweet.|ولی قندش همون صبره عزیزم! همونه که شیرینش می‌کنه.
+- If you can have it every day, it stops being special.|اگه هر روز بتونی داشته باشیش، دیگه خاص نیست.|I should close my shop for a week so you all miss me.|باید یه هفته مغازه رو ببندم که دلتون برام تنگ بشه.
+? What are you waiting for in your own life?|تو زندگیِ خودت منتظرِ چی هستی؟
+- For the summer.|منتظرِ تابستون.|Me too. I count the days on the wall, like a prisoner.|من هم. روزها رو رو دیوار خط می‌کشم، مثلِ زندانی‌ها.
+- For an answer about a job.|جوابِ یه کار.|Eat something while you wait. Worry needs energy.|تا منتظری یه چیزی بخور. نگرانی انرژی می‌خواد.
+- For the moment when I stop feeling that I'm behind everyone.|منتظرِ لحظه‌ای که دیگه حس نکنم از همه عقبم.|You're not late, dear. Figs come after cherries, that's all.|دیر نکردی عزیزم. انجیر بعد از گیلاس می‌رسه، همین.
+! What was worth waiting for in your life?|تو زندگیت چی ارزشِ صبر کردن رو داشت؟|I knew it. The slow ones are the sweetest.|می‌دونستم. دیررس‌ها از همه شیرین‌ترن.
+
+# B2|هنرِ چونه زدن
+? A tourist paid the first price I said. I almost fainted! Do you think bargaining is a game, or is it unfair?|یه توریست همون قیمتِ اول رو داد. نزدیک بود غش کنم! به نظرت چونه زدن بازیه یا بی‌انصافیه؟
+- It's a game, and I love it.|بازیه، من هم عاشقشم.|Then let's play. This melon is a million!|پس بیا بازی. این خربزه یه میلیونه!
+- It's unfair to people who don't know the rules.|برای کسایی که قانونش رو بلد نیستن بی‌انصافیه.|That's why I ran after him and gave him half back.|برای همین دویدم دنبالش و نصفش رو پس دادم.
+- It's a conversation, where the price is only an excuse to talk.|یه گفت‌وگوئه که قیمت توش فقط بهونه‌ی حرف زدنه.|Finally, someone who understands my job!|بالاخره یکی که شغلم رو می‌فهمه!
+? What is your best trick when you bargain?|بهترین فوت‌وفنت تو چونه زدن چیه؟
+- I walk away.|راهم رو می‌کشم می‌رم.|And you listen for footsteps behind you! I know that walk.|و گوش می‌دی صدای پا بیاد دنبالت! اون راه رفتن رو می‌شناسم.
+- I say I've seen it cheaper next door.|می‌گم بغل‌دستی ارزون‌تر داشت.|Next door sells carpets, dear.|بغل‌دستیم فرش می‌فروشه عزیزم.
+- I ask about the family first, so it's harder to say no to me.|اول حالِ خونواده رو می‌پرسم که نه گفتن بهم سخت‌تر بشه.|Dangerous! And how did you know my son has a cold?|خطرناکه! از کجا فهمیدی پسرم سرما خورده؟
+! Tell me about the best deal you ever made.|از بهترین معامله‌ای که کردی بگو.|I'd never want to sell you a carpet.|اصلاً دلم نمی‌خواد به تو فرش بفروشم.
+
+# B2|مزه‌ی خاطره
+? An old man ate one of my apricots and started to cry. He said it tasted like his village. Has food ever done that to you?|یه پیرمرد یکی از زردآلوهام رو خورد و گریه‌ش گرفت. گفت مزه‌ی دهاتشون رو می‌ده. تا حالا غذا با تو همچین کاری کرده؟
+- Yes, my grandmother's rice.|آره، برنجِ مامان‌بزرگم.|No restaurant can make it. Not one.|هیچ رستورانی نمی‌تونه درستش کنه. هیچ‌کدوم.
+- Not yet, but I understand him.|هنوز نه، ولی درکش می‌کنم.|One day a smell will catch you in the street. You'll see.|یه روز یه بو تو خیابون غافلگیرت می‌کنه. می‌بینی.
+- It isn't the taste itself, it's being seven years old again for a second.|خودِ مزه نیست، اینه که یه لحظه دوباره هفت سالت می‌شه.|Now I'm crying onto the apricots. They'll be salty!|حالا من هم دارم رو زردآلوها گریه می‌کنم. شور می‌شن!
+? If you had to describe your childhood as a flavour, what would it be?|اگه بخوای بچگیت رو یه طعم بدونی، چه طعمیه؟
+- Sweet, like watermelon.|شیرین، مثلِ هندونه.|With juice down your chin. I can see you!|با آبش که از چونه‌ت می‌چکه. می‌بینمت!
+- Sour plums with salt.|گوجه‌سبز با نمک.|Stop! My mouth is full of water now.|نگو! دهنم آب افتاد.
+- Bread that somebody else had warmed up for me.|نونی که یکی دیگه برام گرم کرده بود.|That isn't a flavour, that's love. But I'll accept it.|این طعم نیست، عشقه. ولی قبولش می‌کنم.
+! Which smell or taste would you put in a bottle and keep?|کدوم بو یا مزه رو می‌کردی تو شیشه و نگه می‌داشتی؟|I'd buy that bottle from you. No bargaining.|اون شیشه رو ازت می‌خریدم. بدونِ چونه.
+
+# B2|حرفِ مردم
+? In this bazaar, everybody knows everything. Is gossip always bad?|تو این بازار همه از همه‌چی خبر دارن. غیبت همیشه بده؟
+- Yes, it hurts people.|آره، آدم‌ها رو ناراحت می‌کنه.|You're right. So I'll stop. After this one little thing.|راست می‌گی. پس بس می‌کنم. بعد از همین یه چیزِ کوچولو.
+- No, sometimes it helps us look after each other.|نه، گاهی کمک می‌کنه هوای هم رو داشته باشیم.|True! That's how we knew the old teacher needed help.|درسته! همین‌جوری فهمیدیم معلمِ پیر کمک لازم داره.
+- The test is whether you'd say it with the person standing there.|معیارش اینه که جلوی خودِ طرف هم حاضر باشی بگی یا نه.|Ooh. That would make me silent on Mondays.|اوه. این‌جوری شنبه‌ها کلاً ساکت می‌شم.
+? What do you do when someone gossips about a friend of yours?|وقتی یکی پشتِ سرِ رفیقت حرف می‌زنه چی‌کار می‌کنی؟
+- I change the subject.|بحث رو عوض می‌کنم.|How about those tomatoes, eh? Like that?|«به‌به، چه گوجه‌هایی!» این‌جوری؟
+- I defend my friend.|از رفیقم دفاع می‌کنم.|You're a wall. A friend like that is a wall to lean on.|تو دیواری. همچین رفیقی دیوارِ آدمه برای تکیه دادن.
+- I ask one question: how do you know that?|یه سؤال می‌پرسم: از کجا می‌دونی؟|And suddenly everyone has to go home. Perfect.|و یهو همه یادشون می‌افته باید برن خونه. عالی.
+! What do you wish people knew about you?|دوست داری مردم چی رو درباره‌ت بدونن؟|Then I'll spread it. Good gossip travels too.|پس پخشش می‌کنم. خبرِ خوب هم راه می‌ره.
+
+# B2|بچه‌ها و گوشی
+? My youngest tried to swipe a real apple. She thought it was a screen! Should children have phones?|کوچیکه‌م خواست سیبِ واقعی رو با انگشت ورق بزنه. فکر کرد صفحه‌ست! بچه‌ها باید گوشی داشته باشن؟
+- No, not before twelve.|نه، نه قبل از دوازده سالگی.|Tell her yourself. She negotiates better than me.|خودت بهش بگو. از من بهتر چونه می‌زنه.
+- Yes, but with rules.|آره، ولی با قانون.|We have rules. She hides them under the sofa.|قانون داریم. قایمشون می‌کنه زیرِ مبل.
+- They'll copy whatever we do, so we have to put ours down first.|هر کاری بکنیم تقلید می‌کنن، پس اول ما باید مالِ خودمون رو بذاریم کنار.|Why are you looking at my hand? Fine. I'm putting it away.|چرا دستم رو نگاه می‌کنی؟ باشه. گذاشتمش کنار.
+? What did you play with before phones?|قبل از گوشی با چی بازی می‌کردی؟
+- A ball and two stones.|یه توپ و دو تا سنگ.|The stones were the goal. We were engineers!|سنگ‌ها دروازه بودن. مهندس بودیم ما!
+- Dolls, and later their hair.|عروسک، بعدتر هم موهاشون.|All my dolls were bald by summer.|همه‌ی عروسک‌های من تا تابستون کچل بودن.
+- Mostly boredom, which turned out to be an excellent toy.|بیشتر با حوصله‌سررفتگی، که اسباب‌بازیِ عالی‌ای از آب دراومد.|You should write that on every school wall.|باید این رو رو دیوارِ همه‌ی مدرسه‌ها بنویسی.
+! How will children play twenty years from now, do you think?|به نظرت بیست سالِ دیگه بچه‌ها چه‌جوری بازی می‌کنن؟|I hope there will still be mud. Mud is important.|امیدوارم هنوز گِل باشه. گِل مهمه.
+
+# C1|رسیدنِ میوه و آدم
+? A pear is ripe for about one day. Do people have a perfect moment too, or do we only see it afterwards?|گلابی حدودِ یه روز رسیده‌ست. آدم‌ها هم یه لحظه‌ی بی‌نقص دارن یا فقط بعداً می‌فهمیمش؟
+- We only see it afterwards.|فقط بعداً می‌فهمیم.|In a photo, usually. Laughing, with terrible hair.|معمولاً تو یه عکس. در حالِ خنده، با موهای افتضاح.
+- I think we have many small ones.|فکر کنم کلی لحظه‌ی کوچیکش رو داریم.|Like cherries! Not one big fruit, but a whole basket.|مثلِ گیلاس! نه یه میوه‌ی بزرگ، یه سبدِ کامل.
+- Maybe we ripen in patches, so that some part of us is always still green.|شاید تیکه‌تیکه می‌رسیم، یه گوشه‌مون هم همیشه کال می‌مونه.|Then I know exactly which part of my husband is green.|پس دقیقاً می‌دونم کجای شوهرم کاله.
+? Which part of your life feels ripe right now?|الان کدوم بخشِ زندگیت حسِ «رسیدن» داره؟
+- My friendships.|رفاقت‌هام.|Eat them while they're fresh. I mean, call them!|تا تازه‌ان بخورشون. یعنی بهشون زنگ بزن!
+- My work, finally.|کارم، بالاخره.|Finally is a lovely word. It has rested feet.|«بالاخره» کلمه‌ی قشنگیه. پاهاش استراحت کرده.
+- None of it yet, and strangely, I'm at peace with that.|هنوز هیچ‌کدوم، و عجیبه که باهاش کنار اومدم.|That peace, my dear, is the first sign of sugar.|همین آرامش عزیزم، اولین نشونه‌ی شیرین شدنه.
+! Which moment of your life would you like to have stayed in a little longer?|دوست داشتی تو کدوم لحظه‌ی زندگیت یه کم بیشتر بمونی؟|You went back there just now. I saw it on your face.|همین الان برگشتی اون‌جا. از قیافه‌ت فهمیدم.
+
+# C1|بخشندگی
+? The poorest woman on our street always gives the most. Why do you think that is?|بی‌پول‌ترین زنِ کوچه‌ی ما همیشه از همه بیشتر می‌بخشه. به نظرت چرا؟
+- Because she knows how it feels.|چون خودش می‌دونه چه حسیه.|Yes. Hunger has a good memory.|آره. گرسنگی حافظه‌ی خوبی داره.
+- She has less to be afraid of losing.|چیزِ کمتری داره که از از دست دادنش بترسه.|And I count my peaches twice. Now I feel small.|و من هلوهام رو دو بار می‌شمرم. الان حسِ کوچیکی کردم.
+- Generosity isn't about how much you have, but how much you believe there will be tomorrow.|بخشندگی به این نیست که چقدر داری، به اینه که چقدر به فردا باور داری.|I'll think about that all night. Thank you, and also, how dare you!|کلِ شب بهش فکر می‌کنم. ممنون، و در ضمن، چطور جرئت کردی!
+? Is it easier for you to give or to receive?|برات بخشیدن آسون‌تره یا گرفتن؟
+- To give.|بخشیدن.|Then practise the other one. Here, take this. Don't argue!|پس اون یکی رو تمرین کن. بیا، این رو بگیر. بحث هم نکن!
+- To receive, if I'm honest.|راستش گرفتن.|Ha! An honest person. I'll give you extra for that.|ها! آدمِ روراست. به خاطرِ همین یه کم اضافه می‌دم.
+- Receiving, I've found, takes far more humility.|فهمیدم که گرفتن خیلی فروتنیِ بیشتری می‌خواد.|My mother could never do it. She'd pay for her own birthday cake.|مامانم هیچ‌وقت نمی‌تونست. پولِ کیکِ تولدِ خودش رو هم خودش می‌داد.
+! What is the best thing someone gave you that cost nothing?|بهترین چیزی که کسی بهت داده و خرجی نداشته چی بوده؟|You see? I'm selling the wrong things.|دیدی؟ من دارم چیزِ اشتباهی می‌فروشم.
+
+# C1|روحِ بازار
+? They built a shiny shopping centre with perfect lights, but it feels dead. What makes a place feel alive?|یه پاساژِ براق با نورهای بی‌نقص ساختن، ولی انگار مرده‌ست. چی به یه جا جون می‌ده؟
+- The people.|آدم‌هاش.|And the noise, and the smell, and that boy with the drum.|و سروصدا و بوش و اون پسره با طبلش.
+- Things that aren't perfect.|چیزهایی که بی‌نقص نیستن.|Then my shop is the most alive place on earth.|پس مغازه‌ی من زنده‌ترین جای دنیاست.
+- A place comes alive when nobody is in complete control of it.|یه جا وقتی زنده‌ست که هیچ‌کس کاملاً کنترلش دستش نباشه.|You've just described this bazaar, and also my kitchen.|همین الان این بازار رو توصیف کردی، آشپزخونه‌م رو هم.
+? Where in the world do you feel most alive?|کجای دنیا بیشتر از همه حسِ زنده بودن داری؟
+- By the sea.|کنارِ دریا.|Go and see ours, then. It argues with the wind all day.|پس برو مالِ خودمون رو ببین. کلِ روز با باد بحث می‌کنه.
+- At home, with everyone talking at once.|تو خونه، وقتی همه با هم حرف می‌زنن.|Nobody is listening, and everyone is happy. Heaven.|هیچ‌کس گوش نمی‌ده و همه خوشحالن. بهشته.
+- In a city where I don't know a single person, oddly enough.|عجیبه، ولی تو شهری که حتی یه نفر رو هم نمی‌شناسم.|Not odd at all. You get to meet yourself there.|اصلاً هم عجیب نیست. اون‌جا خودت رو ملاقات می‌کنی.
+! Describe a place that you would never want to be modernised.|جایی رو توصیف کن که هیچ‌وقت نمی‌خوای مدرنش کنن.|Let's guard it together. I'll bring Almas.|بیا با هم ازش نگهبانی بدیم. الماس رو هم می‌آرم.
