@@ -71,6 +71,8 @@ const Mic = { ms: null, C: null, on: null, why: '', off: 0, echo: false,
     try { await C.audioWorklet.addModule('mic.js'); node = new AudioWorkletNode(C, 'mic', { numberOfInputs: 1, numberOfOutputs: 1, outputChannelCount: [1], channelCount: 1, channelCountMode: 'explicit' }); node.port.onmessage = e => take(e.data) }
     catch { node = C.createScriptProcessor(1024, 1, 1); node.onaudioprocess = e => take(e.inputBuffer.getChannelData(0).slice()) }
     src.connect(node); node.connect(z); this.node = node; ac(); return true },
+  async warm(echo) { // اگر اجازه از قبل هست، میکروفون قبل از اولین فشار آماده باشد تا اول جمله نیفتد
+    if (!ME.mic) return; try { if ((await navigator.permissions.query({ name: 'microphone' })).state === 'granted' && S) await this.open(echo) } catch {} },
   shut() { if (!this.ms) return; for (const t of this.ms.getTracks()) t.stop(); this.C.close().catch(() => {}); this.ms = this.C = this.on = null; session('playback'); ringer() },
   rest() { clearTimeout(this.off); this.off = setTimeout(() => { if (!S || S.kind === 'list') this.shut() }, 15000) } };
 const Ear = { st: 'off', p: 0, w: null, n: 0, jobs: new Map,
@@ -216,7 +218,7 @@ function sit(kind, o, more) { // شروع یک گفت‌وگو؛ با بستنش
   s.hint = t => { s.h = t; mui() }; s.line = (e, f, k) => { $('#tEn').textContent = e; $('#tFa').textContent = f || ''; $('#line').hidden = !e; s.k = k; $('#again').hidden = !k };
   s.close = () => { if (!s.live) return; s.live = false; s.tok++; S = null; stopRec(); s.kill(); s.bye?.(); $('#talk').hidden = true; body.replaceChildren(); V.offT = V.sideT = 0; V.soft = 1; if (kind !== 'quick') { V.m = 'walk'; V.yaw = turn(Math.atan2(V.p.x - P.x, V.p.z - P.z)); mode('walk') } mood(1); Mic.rest(); hud(); tell(1); if (Net) crowd() };
   $('#tName').textContent = o.kind === 'rov' ? 'رهگذر' : o.name; $('#tJob').textContent = o.kind === 'bot' ? o.job : ''; $('#talk').hidden = false; $('#foot').hidden = false; $('#near').hidden = true; $('#near').dataset.k = ''; body.replaceChildren(); s.line(''); $('#toast').classList.remove('on'); mood(0); mui();
-  if (kind !== 'quick') { mode('talk'); P.go = { ...beside(o), v: 5, still: 1 }; const a = Math.atan2(P.x - o.x, P.z - o.z); s.sideC = turn(Math.atan2(V.p.x - o.x, V.p.z - o.z) - a) >= 0 ? .8 : -.8; V.m = 'talk' } Ear.load(); tell(1); return s }
+  if (kind !== 'quick') { mode('talk'); P.go = { ...beside(o), v: 5, still: 1 }; const a = Math.atan2(P.x - o.x, P.z - o.z); s.sideC = turn(Math.atan2(V.p.x - o.x, V.p.z - o.z) - a) >= 0 ? .8 : -.8; V.m = 'talk' } Ear.load(); Mic.warm(kind === 'real'); tell(1); return s }
 const flat = () => innerHeight < 480 && innerWidth > 640; // گوشی خوابیده: برگه می‌رود کنار صفحه
 function room() { const e = M === 'start' ? $('#start') : $('#talk'), v = !e.hidden && (M === 'start' || S), f = flat(); V.offT = v && !f ? e.offsetHeight * (M === 'walk' ? .36 : .5) : 0; V.sideT = v && f ? e.offsetWidth / 2 : 0 } // شهر وسط جای خالی دیده شود
 const RO = new ResizeObserver(room); RO.observe($('#talk')); RO.observe($('#start'));
@@ -345,7 +347,7 @@ async function ringing(T) { // یکی زنگ زده
   T.on = k => { if (k === 'end') { off(); toast(o.name + ' منصرف شد') } }; n.onclick = () => { off(); T.on = null; T.end('no') }; y.onclick = async () => { ac(); off(); if (!await gate()) { T.on = null; return T.end('no') } if (T.st !== 'ring') return toast('دیر شد؛ ' + o.name + ' قطع کرد'); real(T, o); T.accept() } }
 function real(T, o) { // دو نفر واقعی: نوبتی، نگه دار و حرف بزن
   const s = sit('real', o, { T, max: 24 }), seed = [...T.id].reduce((a, c) => (a * 31 + c.charCodeAt(0)) >>> 0, 7), D = KART.map((c, i) => [(Math.imul(seed ^ i * 2654435761, 1597334677) >>> 0) + i, c]).sort((a, b) => a[0] - b[0]).map(x => x[1]); let ci = 0, mine = 0, his = 0, paid = -1, burst = 0, no = 0, q = [], qn = 0, ad = { p: 0, i: 0 }, live = false; const c0 = ME.coins;
-  $('#tJob').textContent = ''; s.line('', ''); body.replaceChildren(el('div', 'heard')); body.firstChild.append(el('small', '', `منتظرم ${o.name} جواب بده…`)); s.hint(''); if (T.role === 0) count('dast');
+  $('#tJob').textContent = ''; s.line('', ''); body.replaceChildren(el('div', 'heard')); body.firstChild.append(el('small', '', T.role ? 'دارم وصل می‌شم…' : `منتظرم ${o.name} جواب بده…`)); s.hint(''); if (T.role === 0) count('dast');
   const st = el('div', 'live'), bar = el('span', 'bar'), txt = el('span', '', ''), sub = el('p', 'sub en'), two = el('div', 'two'), nx = el('button', '', 'کارت بعدی'), bl = el('button', '', 'مسدود کن'); for (const h of [.6, 1, .75, 1, .5]) { const i = el('i'); i.style.setProperty('--m', h); bar.append(i) } st.append(bar, txt); two.append(nx, bl); sub.lang = 'en';
   const deck = () => { const c = D[ci % D.length]; s.line(c[0], c[1]); mine = his = 0 }, both = () => { if (paid !== ci && mine > 2500 && his > 2500) { paid = ci; pay(5, st) } };
   const ready = () => { if (live) return; live = true; T.say({ card: ci }); deck(); body.replaceChildren(st, sub, two); txt.textContent = 'وصل شدین! یه سلام بکن.'; s.hint('نگه دار، حرف بزن، ول کن'); sfx.good(); const u = o.id.split('-')[0]; if (!ME.met.includes(u)) { ME.met.push(u); if (ME.met.length > 300) ME.met.shift(); save() } };
