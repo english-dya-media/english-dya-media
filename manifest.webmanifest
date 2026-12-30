@@ -1,12 +1,12 @@
 {
  "name": "بازی‌خونه",
  "short_name": "بازی‌خونه",
- "description": "بازی‌های پیج english_dya",
+ "description": "بازی‌های رایگان برای تفریح و یادگیری زبان، از پیج english_dya. سکه‌ی همه‌ی بازی‌ها یکیه.",
  "lang": "fa",
  "dir": "rtl",
  "start_url": "./",
  "scope": "./",
- "id": "./",
+ "id": "/english-dya-media/",
  "display": "standalone",
  "background_color": "#0d1136",
  "theme_color": "#0d1136",
@@ -29,6 +29,50 @@
    "sizes": "512x512",
    "type": "image/png",
    "purpose": "maskable"
+  }
+ ],
+ "related_applications": [
+  {
+   "platform": "webapp",
+   "url": "https://english-dya-media.github.io/english-dya-media/manifest.webmanifest",
+   "id": "https://english-dya-media.github.io/english-dya-media/"
+  }
+ ],
+ "screenshots": [
+  {
+   "src": "nama/maman.webp",
+   "sizes": "432x864",
+   "type": "image/webp",
+   "form_factor": "narrow",
+   "label": "مامان انگلیسی شده"
+  },
+  {
+   "src": "nama/masoud.webp",
+   "sizes": "432x864",
+   "type": "image/webp",
+   "form_factor": "narrow",
+   "label": "فرار از دست مسعود"
+  },
+  {
+   "src": "nama/shahr.webp",
+   "sizes": "432x864",
+   "type": "image/webp",
+   "form_factor": "narrow",
+   "label": "شهر خانوما"
+  },
+  {
+   "src": "nama/porharf.webp",
+   "sizes": "432x864",
+   "type": "image/webp",
+   "form_factor": "narrow",
+   "label": "شهر پرحرف"
+  },
+  {
+   "src": "nama/pasgardani.webp",
+   "sizes": "432x864",
+   "type": "image/webp",
+   "form_factor": "narrow",
+   "label": "کلمات انگلیسی با پس‌گردنی"
   }
  ]
 }

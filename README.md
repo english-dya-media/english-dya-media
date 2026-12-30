@@ -6,6 +6,7 @@ GitHub Pages publishes this branch (`gh-pages`, root). The rest of the repositor
 
 - `index.html` home page. It draws one lit window per line of `items.js`.
   The Instagram page and the Telegram channel (https://t.me/EnglishDYA) are linked at the bottom. The blue plate under them (`#ad`) is for advertisers: it opens an Instagram direct message (`https://ig.me/m/<handle>`, Meta's own link) and is counted as `khane-tabligh`.
+  The white button on the roof (`#nasb`) puts بازی‌خونه on the phone like an app, see Installing below.
 - `items.js` the list, newest first.
 - `masoud/` one folder per game.
 - `pasgardani/` کلمات انگلیسی با پس‌گردنی, a two-player online word duel, no server of ours: players meet through free public MQTT relays (`BROKERS` in its `index.html`), which carry only a nickname, a hair style, the chosen level and the answers. If the game gets busy, move it to a dedicated relay by changing that one line.
@@ -45,6 +46,7 @@ GitHub Pages publishes this branch (`gh-pages`, root). The rest of the repositor
   Scripts are called with `?v=<hash>`; change it when a file changes. Opened with `#test` it counts on test counters and exposes `window.MAMAN`.
 - `fonts/`, `lib/three.min.js` (r160) shared by all games.
 - `lib/kif.js` the one purse of all games, see Coins below. `lib/sekke.svg` is the coin.
+- `lib/nasb.js`, `sw.js`, `manifest.webmanifest`, `manifest-iphone.webmanifest`, `nama/` the install button, see Installing.
 - `amar.html` play counts for the owner. It also follows `items.js`.
 - `seda.html` sound test page for iPhones, can be removed.
 
@@ -66,6 +68,21 @@ The scale is the same everywhere: a minute of normal play brings about 10 to 15 
 
 A new game stays in that range: small things for one round 2 to 10, looks 20 to 320. Nothing may be sold that brings back more coins than it costs, and there is no betting.
 
+## Installing
+
+There is one app, بازی‌خونه, and all games open inside it. The first part of the code is inline at the top of `index.html` (it must catch the browser's event and bring in carried data before anything else runs), the rest is `lib/nasb.js`.
+
+- Android and computers: one tap opens the browser's own install window (`beforeinstallprompt`). Chrome 133 and later send the event right after the page has loaded, older versions a few seconds after the first tap; until it comes the sheet waits, and after that it shows the way through the browser menu. The Persian menu words are Chromium's own translation (Chrome 159). `nama/*.webp` (432x864) are the pictures in Android's install window.
+- iPhone: no website may install itself, so the sheet shows which buttons to tap. They differ: Safari 27 three lines left of the address, Safari 26 three dots right of it, older ones the share button, Chrome the share button beside the address. Safari tells its real version only in `Version/…`. When Apple moves the button again, change `apple()`.
+- Inside Instagram, Telegram and the like nothing can be installed, so the button first opens the page in the real browser. `way()` has the link each app allows; the menu of the app is written below it in case the link stops working.
+- On Android the app and the browser share their storage. On iPhone the app has its own, and Instagram's browser has its own everywhere. So coins and records travel along, compressed, in the address after `#bia=`; that part is never sent to a server. `a` is read only by the installed iPhone app, `b` only by a browser within 15 minutes, and neither ever overwrites somebody who has already played there. Everything in localStorage goes along if its value is JSON.
+- iPhone reads the manifest once, with the address of that moment. That is why it is linked there only when the sheet opens, and why `manifest-iphone.webmanifest` has no `start_url`.
+- Every manifest needs its own `id`, written from the root of the site (`/english-dya-media/<dir>/`). With `./` all of them were one and the same app.
+- `sw.js` stores nothing. It only shows a page of ours when there is no internet, and old Chromes do not install without it.
+- `khane-nasb` counts installs: the first start of the installed app.
+
+After a change in `lib/nasb.js` or `lib/kif.js` change the `?v=` where it is loaded.
+
 ## Adding a game
 
 1. Make a folder with a short ASCII name. Put the game there as `index.html`, with `panjere.webp` (960x768, a scene from the game without text or buttons).
@@ -74,4 +91,5 @@ A new game stays in that range: small things for one round 2 to 10, looks 20 to 
 4. In the game: a link back to `../` on the start screen, and two counters like `Count` in `masoud/index.html`, named `<dir>-bazikon` (once per phone) and `<dir>-dast` (every round).
 5. iPhones mute Web Audio in silent mode. Copy `ringer()` from `masoud/index.html` and call it before the AudioContext is made. `maman/seda.js` has a fuller version that also survives a trip to another app.
 6. Put the new scene in `cover.jpg` (1200x630, link preview) if the new game should lead.
-7. Commit to `gh-pages` and push. GitHub publishes in about a minute. Browsers may keep the old page for up to ten minutes.
+7. If the game has a manifest, give it its own `id` (see Installing). A picture of it in `nama/` and in `screenshots` of `manifest.webmanifest` is optional; keep them few and small, Android loads them on every visit.
+8. Commit to `gh-pages` and push. GitHub publishes in about a minute. Browsers may keep the old page for up to ten minutes.

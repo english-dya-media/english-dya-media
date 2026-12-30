@@ -35,7 +35,7 @@ p{max-width:38ch;text-align:center;font-size:14px;color:#dfe2ff}
 const $ = i => document.getElementById(i), fa = n => n.toLocaleString('fa-IR'), KEY = 'khane-amar', NOTE = 'هر گوشی یک نفر حساب می‌شه و هر شروع بازی یک دست.';
 let old = {}; try { old = JSON.parse(localStorage.getItem(KEY)) || {}; } catch (e) {}
 // هر ردیف: [اسم، کلید شمارنده]. follow در items.js یعنی بازی دکمه‌ی فالوی پیج دارد
-const parts = [['', [['کسایی که لینک رو باز کردن', 'khane-bazdid'], ['زدن روی دکمه‌ی تبلیغات', 'khane-tabligh']]], ...ITEMS.map(g => [g.title, [['بازیکن', g.dir + '-bazikon'], ['دست بازی', g.dir + '-dast'], ...(g.follow ? [['زدن روی دکمه‌ی فالو', g.dir + '-follow']] : [])]])];
+const parts = [['', [['کسایی که لینک رو باز کردن', 'khane-bazdid'], ['نصب روی گوشی', 'khane-nasb'], ['زدن روی دکمه‌ی تبلیغات', 'khane-tabligh']]], ...ITEMS.map(g => [g.title, [['بازیکن', g.dir + '-bazikon'], ['دست بازی', g.dir + '-dast'], ...(g.follow ? [['زدن روی دکمه‌ی فالو', g.dir + '-follow']] : [])]])];
 const el = (t, x) => { const e = document.createElement(t); if (x) e.textContent = x; return e; };
 for (const [t, rows] of parts) { const s = el('section'); if (t) s.append(el('h2', t)); for (const [l, k] of rows) { const d = el('div'), a = el('span', l), m = el('small'), b = el('b', '…'); m.id = 'd-' + k; b.id = 'n-' + k; a.append(m); d.append(a, b); s.append(d); } $('m').append(s); }
 // شمارنده‌ای که هنوز کسی نزده وجود ندارد؛ یعنی صفر

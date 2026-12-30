@@ -1,0 +1,27 @@
+{
+ "id": "/english-dya-media/",
+ "name": "بازی‌خونه",
+ "short_name": "بازی‌خونه",
+ "description": "بازی‌های پیج english_dya",
+ "lang": "fa",
+ "dir": "rtl",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#0d1136",
+ "theme_color": "#0d1136",
+ "categories": [
+  "games"
+ ],
+ "icons": [
+  {
+   "src": "icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  }
+ ]
+}
