@@ -2,6 +2,7 @@
 // جواب: [انگلیسی، فارسی، واکنش، فارسی واکنش]. متن انگلیسی عوض شود، صدایش هم باید دوباره ساخته شود (README را ببین).
 window.AHALI = [
 { id: 'rahmat', at: 'chai', name: 'مش رحمت', job: 'چای‌خونه‌چی', voice: 'bm_george', pitch: .92,
+  mehmoon: ["Tea for everyone! It's on my friend here!", 'چای برای همه! مهمونِ این رفیقمون!'],
   talk: [
     ["Welcome, welcome! Sit down. Tea?", 'خوش اومدی، خوش اومدی! بشین. چای می‌خوری؟', [
       ["Yes, please.", 'بله، لطفاً.', "Good answer. It's the only one I accept.", 'جواب خوبی بود. جز این هم قبول نمی‌کنم.'],
@@ -193,6 +194,7 @@ window.AHALI = [
   bye: ["Don't slam the door! Please!", 'در رو محکم نبند! جونِ من!'] },
 
 { id: 'masoud', at: 'masoud', name: 'آقا مسعود', job: 'صاحب‌خونه', voice: 'am_onyx', pitch: .97,
+  hamsaye: ["So you're my new neighbour! Rule number one: don't touch my heater!", 'پس همسایه‌ی جدید تویی! قانونِ اول: به بخاریِ من دست نمی‌زنی!'],
   talk: [
     ["Who turned on the heater?! Was it you?", 'کی بخاری رو روشن کرد؟! تو بودی؟', [
       ["No, it wasn't me!", 'نه، من نبودم!', "Hmm. I'm watching you.", 'هوم. حواسم بهت هست.'],
@@ -327,6 +329,17 @@ window.DOKAN = [
   hi: ["A head without a hat is a house without a roof!", 'سرِ بی‌کلاه، خونه‌ی بی‌سقفه!'],
   yes1: ["It was made for you!", 'انگار برای خودت دوختنش!'], no1: ["No credit, my friend. Not even for you.", 'نسیه نمی‌دیم رفیق. حتی شما!'],
   bye: ["Hold on to your hat!", 'کلاهت رو سفت بچسب!'] } },
+{ id: 'pej', shop: 'پاتوق پیج', name: 'ادمین', voice: 'am_liam', pitch: 1.03, say: {
+  hi: ["Hey! Welcome to our page. Your daily gift is ready.", 'سلام! به پیجمون خوش اومدی. هدیه‌ی امروزت آماده‌ست.'], hi2: ["Back again? I like you already!", 'باز اومدی؟ خوشم اومد ازت!'],
+  gift: ["There you go! Come back tomorrow for more.", 'بفرما! فردا هم بیا، بازم دارم.'], fol: ["Follow us, and learn a new word every day.", 'فالومون کن و هر روز یه لغت تازه یاد بگیر.'],
+  thx: ["You're one of us now. Here's a little thank you!", 'دیگه از خودمونی. این هم یه تشکرِ کوچیک!'], photo: ["Say cheese! This one is for your story.", 'بگو سیب! این یکی برای استوریته.'],
+  no1: ["Sorry, I don't take likes. Only coins.", 'شرمنده، لایک قبول نمی‌کنم. فقط سکه.'], bye: ["See you on the page!", 'تو پیج می‌بینمت!'] } },
+{ id: 'jooje', shop: 'جوجه‌فروشی', name: 'ننه جوجه', voice: 'bf_alice', pitch: .95, say: {
+  hi: ["Pick one! They're small, but they eat a lot.", 'یکی رو بردار! کوچیکن، ولی خیلی می‌خورن.'], yes1: ["Be good to your new friend.", 'هوای رفیقِ تازه‌ت رو داشته باش.'],
+  no1: ["Don't count your chickens before you have the coins!", 'تا سکه نداری، جوجه نشمار!'], bye: ["Quiet, children! Say goodbye.", 'ساکت بچه‌ها! خداحافظی کنین.'] } },
+{ id: 'charkh', shop: 'چرخ‌فروشی', name: 'اوستا پنچری', voice: 'am_eric', pitch: .94, say: {
+  hi: ["Walking is for people with no coins.", 'پیاده‌روی مالِ آدم‌های بی‌سکه‌ست.'], yes1: ["Drive safely. The brakes work, most of the time.", 'با احتیاط برون. ترمزش بیشترِ وقت‌ها می‌گیره.'],
+  no1: ["With that money? I can sell you the bell.", 'با این پول؟ فقط زنگش رو می‌تونم بدم.'], bye: ["No refunds! Beep beep!", 'پس نمی‌گیریم! بوق بوق!'] } },
 ];
 
 // رهگذرها: صداها. حرف‌هایشان همان OMUMI است
@@ -347,6 +360,8 @@ window.OMUMI = {
   huh2: ["Hmm, the street is noisy. Once more, please?", 'هوم، خیابون شلوغه. یه بارِ دیگه، لطفاً؟'],
   hey: ["Excuse me! Can you help me with a word?", 'ببخشید! می‌شه تو یه کلمه کمکم کنی؟'],
   thx: ["Thank you! See you around.", 'ممنون! می‌بینمت.'],
+  pej1: ["You're good at this! I learn a new word on our page every day.", 'کارت خیلی درسته! من هر روز یه لغت تازه از پیجمون یاد می‌گیرم.'],
+  pej2: ["Nice one! Are you following our page yet?", 'دمت گرم! پیجمون رو فالو کردی؟'],
   done: ["Great job! Come back for more words any time.", 'کارت عالی بود! هر وقت خواستی برای کلمه‌های بیشتر برگرد.'],
 };
 

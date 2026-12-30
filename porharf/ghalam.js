@@ -24,6 +24,8 @@ const archIn = (w, sp, ap, d) => cached('ai' + key([w, sp, ap, d]), () => { cons
 class Geo {
   constructor() { this.p = []; this.n = []; this.c = []; this.t = []; this.i = []; this.M = new T.Matrix4 }
   at(x, y, z, ry, f, s = 1) { const o = this.M; this.M = o.clone().multiply(mat4(x, y, z, 0, ry, 0, s)); f(this); this.M = o; return this }
+  pushZ(z) { this.K = this.M; this.M = this.M.clone().multiply(mat4(0, 0, z)); return this }
+  popZ() { this.M = this.K }
   pos(x, y, z) { return new T.Vector3(x, y, z).applyMatrix4(this.M) }
   // o: l نام بافت، s کاشی در متر، rect [u0,v0,u1,v1] از بافت، k [تکرار افقی، عمودی] برای شکل‌های گرد، glow، ao
   put(g, m, col, o = {}) {
@@ -36,7 +38,7 @@ class Geo {
       this.p.push(_v.x, _v.y, _v.z); this.n.push(_n.x, _n.y, _n.z); this.c.push(c.r * q, c.g * q, c.b * q); this.t.push(u, v, lay, glow) }
     const I = g.index, flip = W.determinant() < 0; const tri = (a, b, c) => flip ? this.i.push(a, c, b) : this.i.push(a, b, c); if (I) for (let i = 0; i < I.count; i += 3) tri(base + I.getX(i), base + I.getX(i + 1), base + I.getX(i + 2)); else for (let i = 0; i < P.count; i += 3) tri(base + i, base + i + 1, base + i + 2); return this }
   box(c, w, h, d, x = 0, y = 0, z = 0, o = {}) { return this.put(o.r ? roundBox(w, h, d, o.r) : unitBox(), mat4(x, y + h / 2, z, o.rx || 0, o.ry || 0, o.rz || 0, ...(o.r ? [1] : [w, h, d])), c, o) }
-  cyl(c, r1, r2, h, x = 0, y = 0, z = 0, o = {}) { const s = sg(o.sg || 12); return this.put(cached(`cy${r1},${r2},${h},${s},${o.open ? 1 : 0}`, () => new T.CylinderGeometry(r1, r2, h, s, 1, !!o.open)), mat4(x, y + h / 2, z, o.rx || 0, o.ry || 0, o.rz || 0), c, o) }
+  cyl(c, r1, r2, h, x = 0, y = 0, z = 0, o = {}) { const s = sg(o.sg || 12); return this.put(cached(`cy${r1},${r2},${h},${s},${o.open ? 1 : 0}`, () => new T.CylinderGeometry(r1, r2, h, s, 1, !!o.open)), mat4(x, y + h / 2, z, o.rx || 0, o.ry || 0, o.rz || 0, o.sx || 1, 1, o.sz || 1), c, o) }
   ball(c, r, x = 0, y = 0, z = 0, o = {}) { const s = sg(o.sg || 12); return this.put(cached(`sp${s}`, () => { if (s < 6) { const g = new T.IcosahedronGeometry(1, 0), n = g.attributes.normal, p = g.attributes.position; for (let i = 0; i < p.count; i++) n.setXYZ(i, p.getX(i), p.getY(i), p.getZ(i)); return g } return new T.SphereGeometry(1, s, s < 8 ? 4 : max(5, floor(s * .7))) }), mat4(x, y, z, o.rx || 0, o.ry || 0, o.rz || 0, r * (o.sx || 1), r * (o.sy || 1), r * (o.sz || 1)), c, o) }
   dome(c, r, x, y, z, o = {}) { const s = sg(o.sg || 16); return this.put(cached(`dm${o.a || .5}${s}`, () => new T.SphereGeometry(1, s, max(3, s >> 1), 0, TAU, 0, PI * (o.a || .5))), mat4(x, y, z, o.rx || 0, o.ry || 0, o.rz || 0, r * (o.sx || 1), r * (o.sy || 1), r * (o.sz || 1)), c, o) }
   cap(c, r, l, x = 0, y = 0, z = 0, o = {}) { return this.put(cached(`cp${r},${l},${QF}`, () => new T.CapsuleGeometry(r, l, QF < 1 ? 2 : 3, QF < 1 ? 6 : 9)), mat4(x, y, z, o.rx || 0, o.ry || 0, o.rz || 0, o.sx || 1, o.sy || 1, o.sz || 1), c, o) }

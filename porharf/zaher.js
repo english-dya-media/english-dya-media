@@ -23,6 +23,9 @@ const SHOP = {
   harf: { s: 1, k: 6, kc: 4, r: '#e08a1c', t: '#17a2a0', st: 'mant', b: '#e23a4a', p: '#5a3420', x: ['tape', 'glasses', 'lips'], i: 'spool', z: .92 },
   talaffoz: { s: 2, k: 12, kc: 6, t: '#2b2f4a', st: 'hood', p: '#e2557a', x: ['phones', 'sport'], i: 'mic', sh: '#ffd34a' },
   kolah: { s: 0, k: 0, kc: 4, t: '#fff6e8', v: '#7a4a2e', st: 'vest', p: '#4a3a34', h: 'se', x: ['stache', 'tape'], i: 'hatpin' },
+  pej: { s: 1, k: 1, kc: 0, t: '#ffc62e', st: 'hood', p: '#1b2a6b', x: ['glasses', 'sport'], i: 'selfie', sh: '#e0243f' },
+  jooje: { s: 1, k: 6, kc: 5, r: '#e0567a', t: '#17a2a0', f: 1, st: 'dress', b: '#e0a83e', p: '#5a4a5a', x: ['apron', 'glasses'], a: '#fff1cf', h: 'jooje', i: 'juj', z: .96 },
+  charkh: { s: 2, k: 0, kc: 4, t: '#f2efe2', v: '#c8502a', st: 'over', p: '#c8502a', x: ['stache2', 'thick'], h: 'takht', i: 'charkh', z: 1.05 },
 };
 const ROV = [
   { s: 1, k: 6, kc: 0, r: '#e2557a', t: '#8a4fb0', st: 'mant', p: '#2b2f4a', x: ['lash', 'bag', 'lips'] }, { s: 0, k: 7, kc: 1, t: '#e8463a', st: 'hood', p: '#33405e', x: ['sport'] }, { s: 2, k: 8, kc: 0, r: '#0f7f86', t: '#f0c04a', st: 'mant', p: '#3b3440', x: ['lash', 'glasses'] },
