@@ -5,10 +5,10 @@
 <title>بازی‌خونه</title>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#0d1136">
-<meta name="description" content="بازی‌های پیج english_dya، رایگان و بدون نصب.">
+<meta name="description" content="بازی‌های english_dya و playenglishh، رایگان و بدون نصب.">
 <meta property="og:type" content="website"><meta property="og:locale" content="fa_IR">
 <meta property="og:title" content="بازی‌خونه">
-<meta property="og:description" content="بازی‌های پیج english_dya، رایگان و بدون نصب.">
+<meta property="og:description" content="بازی‌های english_dya و playenglishh، رایگان و بدون نصب.">
 <meta property="og:url" content="https://english-dya-media.github.io/english-dya-media/">
 <meta property="og:image" content="https://english-dya-media.github.io/english-dya-media/cover.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
@@ -57,15 +57,14 @@ h1{position:relative;align-self:center;margin-top:calc(clamp(14px,3.4svh,34px) +
 h1::before{content:"";position:absolute;z-index:-1;bottom:0;inset-inline:16%;height:44px;border:6px solid #4750bd;border-block-end:0;border-radius:3px 3px 0 0;background:linear-gradient(#4750bd,#4750bd) 50%/6px 100% no-repeat}
 /* خونه */
 main{position:relative;width:min(100% - 20px,520px);margin-inline:auto;flex:1;background:var(--wall) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='60' height='40'%3E%3Cpath d='M0 1H60M0 21H60M1 1V21M31 21V40' stroke='%232b318b' stroke-width='2'/%3E%3C/svg%3E");padding-bottom:calc(34px + env(safe-area-inset-bottom,0px))}
-.roof{min-height:46px;margin-inline:-10px;background:var(--slab);border-radius:4px;display:flex;align-items:center;justify-content:center;gap:0 28px;font-size:15.500px;font-weight:700;position:relative;white-space:nowrap}
+.roof{margin-inline:-10px;padding:21px 14px 12px;background:var(--slab);border-radius:4px;display:flex;flex-wrap:wrap;justify-content:center;gap:8px;position:relative}.shod{flex:1 0 100%;text-align:center;font-size:15.500px;font-weight:700}
 .roof::before{content:"";position:absolute;inset:-10px 0 auto;height:24px;border-radius:9px 9px 0 0;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='190' height='24'%3E%3Cpath d='M0 0H190V12C182 12 180 17 171 17S158 11 149 11 137 23 124 23 111 12 100 12 88 16 78 16 66 11 56 11 45 20 33 20 21 12 12 12 5 12 0 12Z' fill='%23f4f6ff'/%3E%3C/svg%3E") repeat-x}
-.roof a{color:var(--lamp);text-decoration:none}
+/* پیج‌ها (lib/pej.js): مثلِ پلاکِ کوچه، لعابِ آبی با خطِ سفید */
+.pej{--pej-ink:#fff}.pej a{background:var(--plate);box-shadow:inset 0 0 0 2px var(--plate),inset 0 0 0 3.500px #fff;border-radius:9px;padding:5px}.roof .pej{flex:2 1 0;max-width:420px}@media (max-width:449px){.nasbi .roof .pej svg{display:none}}.links .pej{grid-column:1/-1;gap:12px}.links .pej a{min-height:58px;font-size:22px}.links .pej bdi{font-size:14px}
 /* دکمه‌ی نصب، سرِ سقف (lib/nasb.js) */
-#nasb,.app .roof .bn{display:none}.nasbi .roof{justify-content:space-between;padding:22px 26px 12px}.nasbi .roof .bn{display:none}
-.nasbi #nasb{display:inline-flex;align-items:center;gap:10px;min-height:46px;padding:3px 0 6px;padding-inline:6px 16px;border:0;border-radius:14px;background:var(--snow);color:var(--ink);box-shadow:inset 0 -4px 0 #bcc3ea;font:400 21px/1 var(--disp);cursor:pointer;touch-action:manipulation}
-#nasb img{display:block;width:34px;height:34px;border-radius:9px}#nasb:active{transform:translateY(2px)}
-@media (max-width:429px){.nasbi .roof p{font-size:14px;line-height:1.5}.nasbi .roof p a{display:block;font-size:16.5px}}
-@media (max-width:349px){.nasbi .roof{padding-inline:16px;gap:0 10px}.nasbi #nasb{font-size:19px;gap:8px;padding-inline-end:12px}}
+#nasb{display:none}.nasbi #nasb{flex:1 1 0;max-width:210px;display:flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:3px 4px 6px;border:0;border-radius:12px;background:var(--snow);color:var(--ink);box-shadow:inset 0 -4px 0 #bcc3ea;font:400 18px/1.15 var(--disp);text-align:right;cursor:pointer;touch-action:manipulation}
+#nasb img{display:block;flex:none;width:30px;height:30px;border-radius:8px}#nasb:active{transform:translateY(2px)}
+@media (max-width:349px){.roof{padding-inline:9px;gap:6px}.nasbi #nasb{font-size:16.500px;gap:5px}#nasb img{width:25px;height:25px}}
 /* قلک: پنجره‌ی پهنِ روشن زیر سقف؛ سکه‌ی همه‌ی بازی‌ها این‌جا جمع می‌شود (lib/kif.js) */
 #gholak{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;column-gap:12px;width:calc(100% - 32px);margin:22px 16px 0;padding:0 12px 0 14px;border:9px solid var(--cream);border-bottom:0;background:var(--lamp);box-shadow:0 0 64px 8px #ffd43b5c;color:var(--ink);font:inherit;text-align:right;cursor:pointer;position:relative;touch-action:manipulation}
 #gholak::after{content:"";position:absolute;inset:auto -16px -13px;height:13px;background:var(--cream);border-radius:3px;box-shadow:0 7px 0 #1417452e}
@@ -115,18 +114,18 @@ body:not([data-many]) .flat .go{min-height:66px;border-radius:18px;font-size:32p
 .dark{height:128px;border:7px solid #8a90d6;background:linear-gradient(#8a90d6,#8a90d6) 50%/5px 100% no-repeat,linear-gradient(#8a90d6,#8a90d6) 50%/100% 5px no-repeat,linear-gradient(160deg,#1b2060 30%,#0d1136 30.500%)}
 .next h2{font:400 25px/1.2 var(--disp)}
 .next p{font-size:15.500px;line-height:1.7;color:#dfe2ff;text-wrap:balance}
-.links{grid-column:1/-1;display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:18px}
-.links a{display:grid;place-items:center;min-height:54px;padding:4px 10px 6px;border-radius:14px;background:#fff;color:#1d2264;font-size:17px;font-weight:800;text-align:center;text-decoration:none}
+.links{grid-column:1/-1;display:grid;gap:12px;margin-top:18px}
+.links>a{display:grid;place-items:center;min-height:54px;padding:4px 10px 6px;border-radius:14px;background:#fff;color:#1d2264;font-size:17px;font-weight:800;text-align:center;text-decoration:none}
 .links a:active,.ad:active,.share:active{transform:translateY(2px)}
 .ad{grid-column:1/-1;display:flex;align-items:center;justify-content:center;gap:12px;margin-top:8px;min-height:64px;padding:7px 16px 9px;border-radius:14px;background:var(--plate);box-shadow:inset 0 0 0 4px var(--plate),inset 0 0 0 6px #fff;color:#fff;text-decoration:none;font:400 23px/1.25 var(--disp)}.ad small{display:block;font:600 13.500px/1.4 Vazirmatn,Tahoma,sans-serif}.ad svg{width:32px;height:32px;flex:none}
 .share{grid-column:1/-1;display:flex;align-items:center;justify-content:center;gap:10px;margin-top:8px;min-height:54px;padding:4px 16px 6px;border:2px solid #fff;border-radius:14px;background:none;color:#fff;font:800 17px/1.4 Vazirmatn,Tahoma,sans-serif;cursor:pointer}
 .share svg{width:22px;height:22px;flex:none}
 a:focus-visible,.share:focus-visible{outline:4px solid #fff;outline-offset:4px;border-radius:6px}
-@media (max-height:660px) and (max-width:600px){h1{font-size:clamp(56px,17vw,80px)}.roof{min-height:42px}#gholak{margin-top:16px}#flats{padding-top:30px}body:not([data-many]) .flat .win{width:80%;align-self:center}body:not([data-many]) .flat .sill{width:calc(80% + 14px);align-self:center}body:not([data-many]) .flat .go{min-height:60px}}
+@media (max-height:660px) and (max-width:600px){h1{font-size:clamp(56px,17vw,80px)}#gholak{margin-top:16px}#flats{padding-top:30px}body:not([data-many]) .flat .win{width:80%;align-self:center}body:not([data-many]) .flat .sill{width:calc(80% + 14px);align-self:center}body:not([data-many]) .flat .go{min-height:60px}}
 @media (min-width:820px){
  main{width:min(100% - 80px,560px)}[data-many] main{width:min(100% - 80px,1080px)}
  #gholak{width:min(100% - 68px,520px);margin:30px auto 0}#gholak strong,#gholak.k strong,#gholak.kk strong{font-size:44px}#flats{padding:42px 34px 0}[data-many] #flats{grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:40px 30px}[data-many] .name{font-size:28px}[data-many] .line{font-size:16px}
- .next{padding-inline:34px}.nasbi .roof{justify-content:center;gap:34px}
+ .next{padding-inline:34px}.roof{gap:12px}
 }
 @media (prefers-reduced-motion:reduce){.snow::before,#gholak strong,.nsb .on{animation:none!important}}
 </style>
@@ -135,14 +134,14 @@ a:focus-visible,.share:focus-visible{outline:4px solid #fff;outline-offset:4px;b
 <div class="snow" aria-hidden="true"></div>
 <h1>بازی‌خونه</h1>
 <main>
-  <div class="roof"><p>بازی‌های پیج <a href="https://www.instagram.com/english_dya/"><bdi>@english_dya</bdi></a><span class="bn">، رایگان و بدون نصب</span></p><button id="nasb" type="button"><img src="icon-192.png" alt="" width="34" height="34"><span>نصب روی گوشی</span></button></div>
+  <div class="roof"><div class="pej mini" data-pej="khane"></div><button id="nasb" type="button"><img src="icon-192.png" alt="" width="34" height="34"><span>نصب روی گوشی</span></button></div>
   <button id="gholak" type="button" aria-haspopup="dialog">
     <span class="q"><svg viewBox="0 0 120 114" aria-hidden="true"><ellipse cx="60" cy="108" rx="50" ry="6" fill="#b88700" opacity=".55"/><path d="M60 6c8 0 12 5 12 10 0 5-4 7-4 11 24 5 42 22 42 45 0 20-14 36-30 36H40C24 108 10 92 10 72c0-23 18-40 42-45 0-4-4-6-4-11 0-5 4-10 12-10z" fill="#cb6238"/><path d="M60 6c8 0 12 5 12 10 0 5-4 7-4 11 24 5 42 22 42 45 0 20-14 36-30 36H64c18-8 28-22 28-40 0-20-10-34-30-41 0-4 4-6 4-11 0-4-2-8-6-10z" fill="#a34423"/><path d="M11 66q49 17 98 0 2 9-2 20-47 15-94 0-4-11-2-20z" fill="#0f8f8c"/><path d="M14 75l9.500 9 9.500-6.500 9 8 9-7 9 7.500 9-7.500 9 7 9-8 9.500 6.500 9.500-9" fill="none" stroke="#fff3cf" stroke-width="3.400" stroke-linejoin="round" stroke-linecap="round"/><rect x="40" y="37" width="40" height="8" rx="4" fill="#3f1508"/><path d="M23 60c4-11 11-17 20-20" stroke="#f3a57d" stroke-width="6" fill="none" stroke-linecap="round"/></svg><i></i></span>
     <span><strong><span id="sekke">۰</span><small>سکه</small></strong><span class="w">از همه‌ی بازی‌ها</span></span>
     <span class="go">چی بخرم؟</span>
   </button>
   <div id="flats"></div><noscript><p style="padding:26px 16px 0"><a class="go" href="masoud/">فرار از دست مسعود</a></p></noscript>
-  <script src="lib/kif.js?v=2d12f010"></script>
+  <script src="lib/kif.js?v=2d12f010"></script><script src="lib/pej.js?v=000455c3"></script>
   <script src="items.js"></script>
   <script>
   {
@@ -167,8 +166,8 @@ a:focus-visible,.share:focus-visible{outline:4px solid #fff;outline-offset:4px;b
   </script>
   <section class="next">
     <div class="dark" aria-hidden="true"></div>
-    <div><h2>به‌زودی بازی‌های بیشتر</h2><p>بازی‌های تازه برای یادگیری زبان و تفریح تو راهه. عضو پیج یا کانال شو تا زودتر خبردار بشی.</p></div>
-    <nav class="links" aria-label="پیج و کانال"><a href="https://www.instagram.com/english_dya/">پیج اینستاگرام</a><a href="https://t.me/EnglishDYA">کانال تلگرام</a></nav>
+    <div><h2>به‌زودی بازی‌های بیشتر</h2><p>بازی‌های تازه برای یادگیری زبان و تفریح تو راهه. پیج‌ها رو فالو کن یا عضو کانال شو تا زودتر خبردار بشی.</p></div>
+    <nav class="links" aria-label="پیج‌ها و کانال"><div class="pej" data-pej="khane"></div><a href="https://t.me/EnglishDYA">کانال تلگرام</a></nav>
     <a id="ad" class="ad" href="https://ig.me/m/english_dya" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 4.500v13L10 14.500H6A3.500 3.500 0 0 1 6 7.500h4z" fill="#ffd43b" stroke="#ffd43b"/><path d="M7.500 15l1.400 5h2.600l-1-4.500M22.500 9v4"/></svg><span>ارتباط با ما جهت تبلیغات<small>پیام توی دایرکت اینستاگرام</small></span></a>
     <button id="share" class="share"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8.500 10.700 15.500 6.500M8.500 13.300l7 4.200" stroke="currentColor" stroke-width="2.200"/><g fill="currentColor"><circle cx="6" cy="12" r="3"/><circle cx="18" cy="5.200" r="3"/><circle cx="18" cy="18.800" r="3"/></g></svg><span aria-live="polite">به اشتراک بذار</span></button>
   </section>
@@ -191,6 +190,6 @@ document.getElementById('ad').addEventListener('click', () => hit('tabligh'));
 // فایل سنگین بازی از همین‌جا بیاید تا بازی زودتر باز شود
 addEventListener('load', () => setTimeout(() => fetch('lib/three.min.js').catch(() => {}), 700));
 </script>
-<script src="lib/nasb.js?v=c38318fa"></script>
+<script src="lib/nasb.js?v=c5c9962e"></script>
 </body>
 </html>

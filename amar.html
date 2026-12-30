@@ -30,21 +30,26 @@ p{max-width:38ch;text-align:center;font-size:14px;color:#dfe2ff}
 <main id="m" aria-live="polite"></main>
 <button id="go">دوباره بشمار</button>
 <p id="note"></p>
-<script src="items.js"></script>
+<script src="items.js"></script><script src="lib/pej.js?v=000455c3"></script>
 <script>
-const $ = i => document.getElementById(i), fa = n => n.toLocaleString('fa-IR'), KEY = 'khane-amar', NOTE = 'هر گوشی یک نفر حساب می‌شه و هر شروع بازی یک دست.';
+const $ = i => document.getElementById(i), fa = n => n.toLocaleString('fa-IR'), KEY = 'khane-amar', NOTE = 'هر گوشی یک نفر حساب می‌شه و هر شروع بازی یک دست. عددِ فالو یعنی چند بار روی دکمه‌ش زدن؛ این‌که واقعاً فالو کردن یا نه، از این‌جا معلوم نمی‌شه.';
 let old = {}; try { old = JSON.parse(localStorage.getItem(KEY)) || {}; } catch (e) {}
-// هر ردیف: [اسم، کلید شمارنده]. follow در items.js یعنی بازی دکمه‌ی فالوی پیج دارد
-const parts = [['', [['کسایی که لینک رو باز کردن', 'khane-bazdid'], ['نصب روی گوشی', 'khane-nasb'], ['زدن روی دکمه‌ی تبلیغات', 'khane-tabligh']]], ...ITEMS.map(g => [g.title, [['بازیکن', g.dir + '-bazikon'], ['دست بازی', g.dir + '-dast'], ...(g.follow ? [['زدن روی دکمه‌ی فالو', g.dir + '-follow']] : [])]])];
-const el = (t, x) => { const e = document.createElement(t); if (x) e.textContent = x; return e; };
-for (const [t, rows] of parts) { const s = el('section'); if (t) s.append(el('h2', t)); for (const [l, k] of rows) { const d = el('div'), a = el('span', l), m = el('small'), b = el('b', '…'); m.id = 'd-' + k; b.id = 'n-' + k; a.append(m); d.append(a, b); s.append(d); } $('m').append(s); }
-// شمارنده‌ای که هنوز کسی نزده وجود ندارد؛ یعنی صفر
-async function count(k) { const r = await fetch('https://abacus.jasoncameron.dev/get/english-dya-media.github.io/' + k, { cache: 'no-store', credentials: 'omit' }); if (r.status === 404) return 0; if (!r.ok) throw r.status; return (await r.json()).value; }
+// هر ردیف: [اسم، کلید شمارنده]؛ چند کلید یعنی جمعشان. دکمه‌های فالو در lib/pej.js است، برای هر پیج یک شمارنده در هر بازی و یکی هم در صفحه‌ی اول
+const dirs = ['khane', ...ITEMS.map(g => g.dir)], name = p => '\u2066@' + p.id + '\u2069';
+const parts = [['', [['کسایی که لینک رو باز کردن', 'khane-bazdid'], ['نصب روی گوشی', 'khane-nasb'], ['زدن روی دکمه‌ی تبلیغات', 'khane-tabligh']]], ['دکمه‌ی فالو، همه‌جا روی هم', Pej.LIST.map(p => [name(p), dirs.map(d => d + '-' + p.k)])], ...ITEMS.map(g => [g.title, [['بازیکن', g.dir + '-bazikon'], ['دست بازی', g.dir + '-dast'], ...Pej.LIST.map(p => ['فالوی ' + name(p), g.dir + '-' + p.k])]])];
+const id = k => [].concat(k).join('+'), el = (t, x) => { const e = document.createElement(t); if (x) e.textContent = x; return e; };
+for (const [t, rows] of parts) { const s = el('section'); if (t) s.append(el('h2', t)); for (const [l, k] of rows) { const d = el('div'), a = el('span', l), m = el('small'), b = el('b', '…'); m.id = 'd-' + id(k); b.id = 'n-' + id(k); a.append(m); d.append(a, b); s.append(d); } $('m').append(s); }
+// شمارنده‌ای که هنوز کسی نزده وجود ندارد؛ یعنی صفر. خودِ سرویس در هر ده ثانیه فقط سی جواب می‌دهد (middleware/ratelimiting.go در گیت‌هابش)؛ بیشتر شد، کمی صبر و دوباره
+async function count(k, n = 0) {
+  try { const r = await fetch('https://abacus.jasoncameron.dev/get/english-dya-media.github.io/' + k, { cache: 'no-store', credentials: 'omit' }); if (r.status === 404) return 0; if (!r.ok) throw r.status; return (await r.json()).value; }
+  catch (e) { if (n > 3) throw e; await new Promise(r => setTimeout(r, 3500)); return count(k, n + 1); }
+}
 async function load() {
   $('go').disabled = true; $('note').textContent = NOTE;
   try {
-    const keys = parts.flatMap(p => p[1].map(r => r[1])), v = await Promise.all(keys.map(count)), now = {};
-    keys.forEach((k, i) => { now[k] = v[i]; $('n-' + k).textContent = fa(v[i]); $('d-' + k).textContent = k in old && v[i] > old[k] ? fa(v[i] - old[k]) + ' تا بیشتر از دفعه‌ی قبل' : ''; });
+    const rows = parts.flatMap(p => p[1].map(r => r[1])), keys = [...new Set(rows.flat())], one = {}, now = {};
+    const show = () => { for (const r of rows) { const k = id(r), L = [].concat(r); if (k in now || !L.every(q => q in one)) continue; const v = now[k] = L.reduce((a, q) => a + one[q], 0); $('n-' + k).textContent = fa(v); $('d-' + k).textContent = k in old && v > old[k] ? fa(v - old[k]) + ' تا بیشتر از دفعه‌ی قبل' : ''; } };
+    await Promise.all(keys.map(async k => { one[k] = await count(k); show(); }));
     try { localStorage.setItem(KEY, JSON.stringify(now)); } catch (e) {}
   } catch (e) { $('note').textContent = 'الان نشد آمار رو بگیرم. چند دقیقه‌ی دیگه دوباره بزن.'; }
   $('go').disabled = false;

@@ -263,7 +263,8 @@ a.go,a.pic{text-decoration:none}
 #rideB{position:absolute;left:12px;bottom:calc(16px + var(--safe));width:74px;height:74px;border-radius:18px;border:2.5px solid var(--ink);background:var(--paper);display:grid;justify-items:center;align-content:center;overflow:hidden;font-weight:800;font-size:12px;line-height:1}
 #rideB img{width:62px;height:50px;object-fit:cover;margin-top:-3px}#rideB.on{background:var(--sun)}
 #near.pej{background:#ffc62e;color:var(--ink);box-shadow:inset 0 0 0 3px #ffc62e,inset 0 0 0 5px var(--red)}
-#mine{text-align:center;font-weight:700;font-size:14px;color:var(--soft);line-height:1.6}#mine a{color:var(--red);font-weight:800;text-decoration:none;display:inline-flex;align-items:center;gap:4px;min-height:32px}#mine .ic svg{width:17px;height:17px;fill:currentColor;stroke:none}
+/* فالوی پیج‌ها (lib/pej.js): روی کارت‌های زرد قرمز، در صفحه‌ی شروع زرد؛ پیجی که به آن سر زده کم‌رنگ می‌شود */
+.pej{--pej:var(--red);--pej2:var(--red2);--pej-ink:#fff}.pej a{border-radius:14px}#mine{--pej:#ffc62e;--pej2:#cf9410;--pej-ink:#2b0f18}.pej a.did{--pej:var(--card);--pej2:var(--fold);--pej-ink:var(--ink)}
 .help{flex:none;position:relative;display:flex;align-items:center;gap:6px;height:34px;border-radius:10px;background:var(--lapis);color:#fff;font-weight:800;font-size:13.5px;padding:0 10px}.help::after{content:"";position:absolute;inset:-7px}
 .help span{display:flex;align-items:center;gap:3px}.help .coin{width:13px;height:13px}.help:disabled{opacity:.35}
 .tabs{display:flex;gap:4px;margin:2px 0 8px}.tabs button{flex:1 1 auto;height:42px;border-radius:11px;font:400 18px/1 Lalezar,Tahoma,sans-serif;padding:3px 2px 0;background:var(--card)}.tabs [aria-selected=true]{background:var(--ink);color:#ffe9a8}
@@ -279,7 +280,7 @@ a.go,a.pic{text-decoration:none}
 .story{display:block;margin:0 auto;height:min(54dvh,460px);aspect-ratio:9/16;border-radius:14px;-webkit-touch-callout:default;user-select:auto;-webkit-user-select:auto}.story+.note0{text-align:center;padding:8px 0}.bt{display:grid;gap:11px}
 .gift{padding:3px 3px 12px}.days{display:grid;grid-template-columns:repeat(7,1fr);gap:4px;padding-bottom:10px}.days div{display:grid;justify-items:center;border-radius:9px;background:var(--card);padding:5px 0 7px}.days small{font-weight:700;font-size:11px;line-height:1.3;color:var(--soft)}.days b{font:400 20px/1.15 Lalezar,Tahoma,sans-serif}.days .coin{width:13px;height:13px}.days .y{background:var(--mint);opacity:.75}.days .on{background:var(--sun);box-shadow:0 0 0 2.5px var(--ink)}.days .on small{color:var(--ink)}.gift .note0{padding:0;text-align:center}
 .pejF{background:#ffc62e;border-radius:14px;padding:10px 12px 14px;margin-bottom:12px;display:grid;gap:9px}.pejF p{font-weight:800;line-height:1.6;text-align:center;text-wrap:balance}.pejF .go{font-size:23px;padding-inline:10px}.pejF.ok{background:var(--mint)}
-.fw{display:grid;gap:7px}.fw .go{padding-inline:10px}.fw>small{text-align:center;font-weight:800;font-size:13.5px;line-height:1.5}.fw>small .mo{color:var(--red2);vertical-align:-3px}.fw>small .coin{width:15px;height:15px}
+.fw{display:grid;gap:7px}.fw .go{padding-inline:10px}.fw>small{text-align:center;font-weight:800;font-size:13.5px;line-height:1.5}.fw>small .mo{color:var(--red2);vertical-align:baseline}.fw>small .coin{width:15px;height:15px}
 .ban{padding-top:14px}.ban .go{min-height:48px;font-size:21px}
 .idm{display:flex;align-items:center;gap:12px;border-top:2px dashed var(--fold);padding:10px 0 12px}.idm>div{flex:1;display:grid}.idm small{color:var(--soft);font-weight:700}.idm .b{font-weight:800;font-size:18px;line-height:1.35}.idm bdi{text-align:left;line-height:1.45}.idm span{font-weight:700}
 .two2{display:grid;grid-template-columns:1fr 1fr;gap:9px;padding-bottom:4px}.pic{display:flex;align-items:center;justify-content:center;gap:8px;min-height:50px;border-radius:12px;background:var(--card);box-shadow:0 3px 0 var(--fold);font-weight:800;color:var(--ink)}.pic:only-child{grid-column:1/-1}
@@ -314,7 +315,7 @@ a.go,a.pic{text-decoration:none}
 <section class="sheet" id="start" hidden>
   <h1 class="sign">شهر پرحرف</h1>
   <p class="s">از دکان‌ها لغت و گرامر بخر، سکه جمع کن و با اهالی انگلیسی حرف بزن.</p>
-  <p id="mine"></p>
+  <div id="mine" class="pej" data-pej="porharf"></div>
   <label for="nm">اسمت<input id="nm" maxlength="14" autocomplete="nickname" enterkeyhint="done" placeholder="یه اسم مستعار"></label>
   <div id="dress"><button type="button" data-d="1">مو</button><button type="button" data-d="2"><i></i>رنگ مو</button><button type="button" data-d="3"><i></i>لباس</button><button type="button" data-d="0"><i></i>پوست</button></div>
   <footer><button class="go" id="enter" type="button">برو تو شهر</button><a href="../" aria-label="همه‌ی بازی‌ها"><svg class="i" viewBox="0 0 24 24"><path d="M3.500 11.500 12 4l8.500 7.500M6 10v9.500h12V10M10 19.500V14h4v5.500"/></svg></a></footer>
@@ -335,19 +336,20 @@ a.go,a.pic{text-decoration:none}
 
 <script src="../lib/three.min.js"></script>
 <script src="../lib/kif.js?v=2d12f010"></script>
-<script src="ahali.js?v=9"></script>
-<script src="naghsh.js?v=9"></script>
-<script src="ghalam.js?v=9"></script>
-<script src="mardom.js?v=9"></script>
-<script src="zaher.js?v=9"></script>
-<script src="hamrah.js?v=9"></script>
-<script src="city.js?v=9"></script><script src="mahalleh.js?v=9"></script>
-<script src="ahang.js?v=9"></script>
-<script src="goft.js?v=9"></script>
-<script src="dokan.js?v=9"></script>
-<script src="kharj.js?v=9"></script>
-<script src="bahaam.js?v=9"></script>
-<script src="khat.js?v=9"></script>
-<script src="bazi.js?v=9"></script>
+<script src="../lib/pej.js?v=000455c3"></script>
+<script src="ahali.js?v=10"></script>
+<script src="naghsh.js?v=10"></script>
+<script src="ghalam.js?v=10"></script>
+<script src="mardom.js?v=10"></script>
+<script src="zaher.js?v=10"></script>
+<script src="hamrah.js?v=10"></script>
+<script src="city.js?v=10"></script><script src="mahalleh.js?v=10"></script>
+<script src="ahang.js?v=10"></script>
+<script src="goft.js?v=10"></script>
+<script src="dokan.js?v=10"></script>
+<script src="kharj.js?v=10"></script>
+<script src="bahaam.js?v=10"></script>
+<script src="khat.js?v=10"></script>
+<script src="bazi.js?v=10"></script>
 </body>
 </html>

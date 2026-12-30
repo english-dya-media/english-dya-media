@@ -153,6 +153,7 @@ svg{display:block}
     <p>بخاری رو روشن کن و از دست آقا مسعود در برو!</p>
     <button id="go" class="big" disabled>دارم خونه رو می‌چینم…</button>
     <div class="row"><button id="bLogs" class="sub">رکوردها <b id="bestS"></b></button><button id="bShare" class="sub sq" aria-label="فرستادن بازی برای دوستان" hidden><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.200" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5" r="2.600"/><circle cx="6" cy="12" r="2.600"/><circle cx="18" cy="19" r="2.600"/><path d="M8.300 10.700l7.400-4.400M8.300 13.300l7.400 4.400"/></svg></button><button class="sub sq mute" aria-label="صدا"></button></div>
+    <div class="pej" data-pej="masoud"></div>
   </div>
 </section>
 
@@ -197,6 +198,7 @@ svg{display:block}
     <h3>رکوردهای تو</h3><ol id="rL"></ol>
   </div>
   <button id="bStory" class="sub"><svg viewBox="0 0 24 24" fill="none" stroke="#e85d04" stroke-width="2.200" stroke-linecap="round"><circle cx="12" cy="12" r="9.500" stroke-dasharray="4.200 3.260"/><path d="M12 8v8M8 12h8"/></svg><span>رکوردت رو استوری کن</span></button>
+  <div class="pej" data-pej="masoud"></div>
   <button id="again" class="big">دوباره روشنش کن</button>
 </section>
 <!-- عکس آماده‌ی استوری -->
@@ -206,6 +208,13 @@ svg{display:block}
 #stImg{flex:0 1 auto;min-height:0;max-width:100%;max-height:100%;aspect-ratio:9/16;object-fit:contain;border-radius:18px;border:4px solid #fff;box-shadow:0 14px 34px #0007;-webkit-touch-callout:default;-webkit-user-select:auto;user-select:auto}
 #story p{flex:none;text-align:center;font-size:16px;font-weight:700;line-height:1.55;text-wrap:balance}#story p bdi{color:#ffd48a;font-weight:900}#story .big{flex:none}#story .sub{flex:none;width:100%}
 @media (max-height:700px){#bill li:nth-child(n+3){display:none}}
+/* فالوی پیج‌ها (lib/pej.js): زیر رکوردها در صفحه‌ی اول، و بالای «دوباره روشنش کن» در قبض. گوشیِ خوابیده: گوشه‌ی صحنه */
+.pej{--pej:#fff3d6;--pej2:#e2c79c;--pej-ink:#8f1629}#start .pej{margin-top:11px}#bill .pej{flex:none;width:min(400px,100%)}
+@media (max-height:700px){#bill h3{display:none}#bill ol{padding-top:8px;gap:3px}#bill li{height:21px}.run strong{font-size:46px}#bill .paper{padding-bottom:11px}#bill .sub{min-height:46px}#bill .big{min-height:58px;font-size:28px}#bill .pej a{min-height:45px}}
+@media (max-height:700px) and (max-aspect-ratio:1/1){#start .foot{padding-bottom:calc(12px + var(--sab))}#start p{margin-bottom:10px;font-size:17px}#start .big{min-height:58px;font-size:28px}#start .row,#start .pej{margin-top:8px}#start .sub{min-height:45px}#start .pej a{min-height:45px}}
+@media (max-height:650px) and (max-aspect-ratio:1/1){#start p{display:none}}
+@media (max-height:640px){#bill dl{display:none}}
+@media (min-aspect-ratio:1/1){#start .pej,#bill .pej{position:fixed;right:calc(14px + env(safe-area-inset-right,0px));bottom:14px;width:292px;margin:0}}
 @media (min-aspect-ratio:1/1){#bStory{width:min(390px,46vw)}#story>div{width:min(760px,100%);display:grid;grid-template-columns:auto minmax(0,340px);grid-template-rows:1fr auto auto 1fr;gap:12px 28px;justify-content:center}#stImg{grid-row:1/-1;height:100%}#story p{align-self:end}#story .sub{align-self:start}}
 @media (min-aspect-ratio:1/1) and (max-height:480px){#bill .nick,#bill h3,#bill ol{display:none}}
 </style>
@@ -1997,7 +2006,7 @@ async function boot() {
   go.disabled = false; go.textContent = 'شروع بازی'; const wake = () => { SFX.init(); SFX.music(true); SFX.click(); };
   go.onclick = () => { wake(); wipe(() => startFree(false)); }; $('again').onclick = () => { wake(); wipe(() => startFree(true)); };
   $('bStory').onclick = () => { SFX.init(); SFX.click(); Story.open(); }; $('stGo').onclick = () => { SFX.click(); Story.send(); }; $('stBack').onclick = () => { SFX.click(); $('story').hidden = true; }; Story.init();
-  $('bLogs').onclick = () => { wake(); UI.logs(); }; if (navigator.share) { $('bShare').hidden = false; $('bShare').onclick = () => { SFX.init(); SFX.click(); navigator.share({ title: 'فرار از دست مسعود', text: 'بخاری رو روشن کن و از دست آقا مسعود در برو! تو چند ثانیه دووم میاری؟', url: location.href.split(/[?#]/)[0] }).catch(() => {}); }; } $('lBack').onclick = () => { SFX.click(); $('logs').hidden = true; }; $('bPause').onclick = () => pause(true); $('pGo').onclick = () => { SFX.init(); pause(false); }; $('pHome').onclick = () => wipe(toMenu); $('skip').onclick = skipDrag;
+  $('bLogs').onclick = () => { wake(); UI.logs(); }; Pej.tap = () => { SFX.init(); SFX.click(); }; if (navigator.share) { $('bShare').hidden = false; $('bShare').onclick = () => { SFX.init(); SFX.click(); navigator.share({ title: 'فرار از دست مسعود', text: 'بخاری رو روشن کن و از دست آقا مسعود در برو! تو چند ثانیه دووم میاری؟', url: location.href.split(/[?#]/)[0] }).catch(() => {}); }; } $('lBack').onclick = () => { SFX.click(); $('logs').hidden = true; }; $('bPause').onclick = () => pause(true); $('pGo').onclick = () => { SFX.init(); pause(false); }; $('pHome').onclick = () => wipe(toMenu); $('skip').onclick = skipDrag;
   if (window.__TEST__) { window.bk = { Deal, Gear, SK, HATS, wear, openShop, hatPics, strew, Story, G, P, D, V, player, inp, step, ignite, caught, startFree, toMenu, render: draw, gate, drag, agent, scene, renderer, Store, UI, T, npcs, items, ball, dropped, action, nav: { blocked, tall, flood, steer, homeF, cellAt, freeCell, lineFree, cx, cz, NN, NAV }, surface, placeOf, solids, info: () => renderer.info.render, slipP, skipDrag, speedD, SFX, drag }; window.ready = true; }
   else { lastT = performance.now(); requestAnimationFrame(loop); } Store.cloud();
 }
@@ -2006,7 +2015,7 @@ boot();
 };
 </script>
 
-<script src="../lib/kif.js?v=2d12f010"></script>
+<script src="../lib/kif.js?v=2d12f010"></script><script src="../lib/pej.js?v=000455c3"></script>
 <!-- three.js؛ اگر اولی باز نشد، بعدی -->
 <script>
 (function(){

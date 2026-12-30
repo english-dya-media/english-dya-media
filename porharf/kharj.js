@@ -3,11 +3,11 @@
 // عکس استوری از خود شهر، و هر حیوان و سواری‌ای که همراه آدم‌ها راه می‌آید.
 window.Kharj = A => {
 const { $, el, fa, any, wait, ME, save, sfx, tone, hiss, voice, Say, pay, toast, calm, now, ac, city, scene, FLAT, P, V, G, toward, dist, ease, clamp, turn, face, shop, who, folk, keep, rov, look, paint, openList, closeList, SEDA } = A, T = THREE, { sin, cos, PI, min, max, abs, random } = Math, H = Hamrah;
-const IG = 'https://www.instagram.com/english_dya/', TG = 'https://t.me/EnglishDYA', AT = '@english_dya';
+const TG = 'https://t.me/EnglishDYA', AT = '@english_dya'; // نشانیِ پیج‌ها در lib/pej.js است
 ME.mal ||= []; ME.pet ||= ''; ME.ride ||= ''; if (ME.on === undefined) ME.on = true; ME.gift ||= { d: '', n: 0 }; ME.tot ||= 0; ME.okN ||= 0;
 const has = k => ME.mal.includes(k), own = k => { if (!has(k)) ME.mal.push(k) }, coin = () => el('span', 'coin'), en = (t, c = 'en') => { const e = el('bdi', c, t); e.lang = 'en'; e.dir = 'ltr'; return e };
 const money = n => { const e = el('span', 'mo'); e.append(fa(n), coin()); return e }, svg = d => { const s = document.createElement('span'); s.className = 'ic'; s.innerHTML = `<svg class="i" viewBox="0 0 24 24">${d}</svg>`; return s };
-const HEART = '<path d="M12 20.300C6 15.900 3.200 12.600 3.200 9.100A4.600 4.600 0 0 1 12 7.200a4.600 4.600 0 0 1 8.800 1.900c0 3.500-2.800 6.800-8.800 11.200z"/>', CAM = '<path d="M4 8h3.500L9 5.500h6L16.500 8H20v11H4z"/><circle cx="12" cy="13" r="3.400"/>', PLANE = '<path d="M20.500 4 3.500 11l5.500 2.200M20.500 4 17 19.500l-8-6.300M20.500 4 9 13.200V19l3-3.300"/>';
+const CAM = '<path d="M4 8h3.500L9 5.500h6L16.500 8H20v11H4z"/><circle cx="12" cy="13" r="3.400"/>', PLANE = '<path d="M20.500 4 3.500 11l5.500 2.200M20.500 4 17 19.500l-8-6.300M20.500 4 9 13.200V19l3-3.300"/>';
 
 // ================================================================ جنس‌ها
 const BAGH = { goldoon: ['گلدونِ شمعدونی', 60], risheh: ['ریسه‌ی چراغ', 80], bokhari: ['بخاری', 150], takht: ['تخت و سماور', 200], anar: ['درختِ انار', 250], hoz: ['حوضِ ماهی', 300], badgir: ['بادگیر', 500] }, KHOONE = 1500;
@@ -17,13 +17,17 @@ const goods = () => { const L = []; for (const k of Zaher.HATK.slice(1)) { const
 
 // ================================================================ روز و هدیه
 const DAY = (n = 0) => { const d = new Date; d.setDate(d.getDate() + n); return `${d.getFullYear()}-${d.getMonth() + 1}-${d.getDate()}` }, GIFT = [15, 20, 25, 30, 40, 50, 100], ready = () => ME.gift.d !== DAY(), step = () => ME.gift.d === DAY() ? ME.gift.n : ME.gift.d === DAY(-1) ? ME.gift.n % 7 + 1 : 1; // چندمین روز پشت سر هم
-// فالو: بازی راهی ندارد بفهمد کسی واقعاً فالو کرده یا نه؛ سکه هدیه‌ی سر زدن به پیج است
+// فالو: بازی راهی ندارد بفهمد کسی واقعاً فالو کرده یا نه؛ سکه هدیه‌ی سر زدن به پیج است. sar: به کدام پیج‌ها سر زده؛ raft: رفته و هنوز برنگشته
 const link = (c, u, ...x) => { const a = el('a', c); a.href = u; a.target = '_blank'; a.rel = 'noopener'; a.append(...x); return a };
-const went = a => { a.addEventListener('click', () => { ac(); sfx.pop(); if (!ME.fol && !ME.folP) { ME.folP = Date.now(); save(); A.count('follow') } }); return a };
-function follow(c = 'go', short) { // دکمه‌ی فالو؛ سکه برای سر زدن است نه برای فالو کردن
-  const d = el('div', 'fw'), t = el('small', '', 'همین که سر بزنی، '); d.append(went(link(c, IG, svg(HEART), short || (ME.fol ? 'رفتن به پیج ' : 'فالو '), en(AT)))); if (!ME.fol) { t.append(money(50), ' هدیه داری'); d.append(t) } return d }
-const thanks = new Set; function back() { // از پیج برگشت
-  if (!ME.folP || ME.fol || document.hidden || Date.now() - ME.folP < 1500 || A.M === 'load' || A.M === 'start') return; ME.fol = Date.now(); ME.folP = 0; save(); pay(50, $('#talk').hidden ? $('#book') : $('#tName')); sfx.party(); const k = shop('pej'); if (A.S?.at === k) { voice(k, 'thx'); k.man.st.joy = 1.4; A.S.line(...k.say.thx, 'thx') } else toast('مرسی که به پیج سر زدی! این هم ۵۰ سکه.', 3400); for (const f of thanks) f(); A.hud() }
+ME.sar ||= ME.fol ? { [Pej.LIST[0].id]: ME.fol } : {}; ME.raft ||= ME.folP && !ME.fol ? { [Pej.LIST[0].id]: ME.folP } : {}; const HD = 50, left = () => Pej.LIST.filter(p => !ME.sar[p.id]), hame = () => !left().length;
+Pej.tap = p => { ac(); sfx.pop(); if (!ME.sar[p.id]) { ME.raft[p.id] = Date.now(); save() } };
+function follow() { // دکمه‌ی همه‌ی پیج‌ها؛ سکه برای سر زدن است نه برای فالو کردن
+  const d = el('div', 'fw'), b = el('div', 'pej'), L = left(); b.dataset.pej = 'porharf'; Pej.fill(b); Pej.LIST.forEach((p, i) => b.children[i].classList.toggle('did', !L.includes(p))); d.append(b);
+  if (L.length) { const t = el('small', '', L.length > 1 ? 'به هر کدوم سر بزنی، ' : 'به '); if (L.length < 2) t.append(en('@' + L[0].id), ' هم سر بزنی، '); t.append(money(HD), ' هدیه داری'); d.append(t) } return d }
+let away = Date.now(); const gone = () => { away = Date.now() }; addEventListener('pagehide', gone); addEventListener('blur', gone); document.addEventListener('visibilitychange', () => document.hidden && gone()); // آخرین باری که بازی از جلوی چشم رفت
+const thanks = new Set; function back() { // از پیج برگشت. اگر گوشی خبر نداد که صفحه عوض شده، کمی بیشتر صبر می‌کند: شاید اینستاگرام باز نشده و باید دوباره بزند
+  const id = Object.keys(ME.raft)[0], t = ME.raft[id]; if (!id || document.hidden || Date.now() - t < (away >= t ? 1500 : 8000) || A.M === 'load' || A.M === 'start') return; delete ME.raft[id]; if (ME.sar[id]) return save();
+  ME.sar[id] = Date.now(); save(); pay(HD, $('#talk').hidden ? $('#book') : $('#tName')); sfx.party(); const k = shop('pej'); if (A.S?.at === k) { voice(k, 'thx'); k.man.st.joy = 1.4; A.S.line(...k.say.thx, 'thx') } else toast('مرسی که به پیج سر زدی! این هم ۵۰ سکه.', 3400); for (const f of thanks) f(); A.hud() }
 document.addEventListener('visibilitychange', () => setTimeout(back, 350)); addEventListener('focus', () => setTimeout(back, 350)); setInterval(back, 1500);
 
 let IDM = null; const idiom = async () => IDM ||= (async () => { const L = (await A.bankOf('estelah')).filter(q => q.l > 0 && q.l < 5); let h = 7; for (const c of DAY()) h = Math.imul(h ^ c.charCodeAt(0), 16777619) >>> 0; return L[h % L.length] })().catch(() => (IDM = null));
@@ -31,8 +35,8 @@ let IDM = null; const idiom = async () => IDM ||= (async () => { const L = (awai
 // ---- برگه‌ی پاتوق پیج: هدیه، فالو، اصطلاح امروز، عکس
 async function page(o) {
   if (A.S?.at === o) return; ac(); A.reach(o); const s = A.sit('dokan', o), body = $('#body'); ME.didan = 1; save(); $('#foot').hidden = true; let k = ready() ? 'hi' : 'hi2';
-  const draw = () => { const n = step(), on = ready(), g = el('div', 'gift'), r = el('div', 'days'); GIFT.forEach((c, i) => { const d = el('div', i + 1 < n || !on && i + 1 === n ? 'y' : i + 1 === n ? 'on' : ''); d.append(el('small', '', 'روزِ ' + fa(i + 1)), el('b', '', fa(c)), coin()); r.append(d) }); g.append(r); if (on) { const b = el('button', 'go b', 'هدیه‌ی امروز'); b.append(money('+' + GIFT[n - 1])); b.onclick = () => { if (!ready()) return; ac(); ME.gift = { d: DAY(), n }; save(); pay(GIFT[n - 1], b); sfx.party(); o.man.st.joy = 1.4; s.line(...o.say.gift, 'gift'); voice(o, 'gift').then(async () => { await wait(700); if (s.live && s.k === 'gift' && !ME.fol && !ME.folP) { s.line(...o.say.fol, 'fol'); voice(o, 'fol') } }); setTimeout(() => s.live && draw(), calm ? 0 : 500) }; g.append(b) } else g.append(el('p', 'note0', `فردا هم بیا: ${fa(GIFT[n % 7])} سکه برات نگه می‌دارم.`));
-    const f = el('div', 'pejF' + (ME.fol ? ' ok' : '')); f.append(el('p', '', ME.fol ? 'دیگه از خودمونی! درس‌های تازه تو پیجه.' : 'هر روز لغت و اصطلاحِ تازه، با ویدیوهای خنده‌دار. فالو کن که جا نمونی!'), follow('go' + (ME.fol ? ' c' : '')));
+  const draw = () => { const n = step(), on = ready(), g = el('div', 'gift'), r = el('div', 'days'); GIFT.forEach((c, i) => { const d = el('div', i + 1 < n || !on && i + 1 === n ? 'y' : i + 1 === n ? 'on' : ''); d.append(el('small', '', 'روزِ ' + fa(i + 1)), el('b', '', fa(c)), coin()); r.append(d) }); g.append(r); if (on) { const b = el('button', 'go b', 'هدیه‌ی امروز'); b.append(money('+' + GIFT[n - 1])); b.onclick = () => { if (!ready()) return; ac(); ME.gift = { d: DAY(), n }; save(); pay(GIFT[n - 1], b); sfx.party(); o.man.st.joy = 1.4; s.line(...o.say.gift, 'gift'); voice(o, 'gift').then(async () => { await wait(700); if (s.live && s.k === 'gift' && !hame() && !Object.keys(ME.raft).length) { s.line(...o.say.fol, 'fol'); voice(o, 'fol') } }); setTimeout(() => s.live && draw(), calm ? 0 : 500) }; g.append(b) } else g.append(el('p', 'note0', `فردا هم بیا: ${fa(GIFT[n % 7])} سکه برات نگه می‌دارم.`));
+    const f = el('div', 'pejF' + (hame() ? ' ok' : '')); f.append(el('p', '', hame() ? 'دیگه از خودمونی! درس‌های تازه تو پیج‌هامونه.' : 'تو پیج‌هامون هر روز لغت و اصطلاحِ تازه داریم، با ویدیوهای خنده‌دار. فالو کن که جا نمونی!'), follow());
     const d = el('div', 'idm'); idiom().then(q => { if (!q || !s.live) return d.remove(); const sp = el('button', 'spk'); sp.setAttribute('aria-label', 'بشنو'); sp.innerHTML = '<svg class="i" viewBox="0 0 24 24"><path d="M4 9.500v5h3.500L12 19V5L7.500 9.500zM15.500 9a4 4 0 0 1 0 6M18 6.500a8 8 0 0 1 0 11"/></svg>'; sp.onclick = () => { ac(); Say.play(SEDA(q.e), null) }; const t = el('div'); t.append(el('small', '', 'اصطلاحِ امروز'), en(q.i, 'en b'), el('span', '', q.m), en(q.e)); d.replaceChildren(sp, t) });
     const w = el('div', 'two2'), p = el('button', 'pic'); p.append(svg(CAM), 'عکسِ استوری'); p.onclick = () => { ac(); s.close(); voice(o, 'photo'); store('aks') }; w.append(p, link('pic', TG, svg(PLANE), 'کانالِ تلگرام')); if (FLAT) p.remove(); body.replaceChildren(g, f, d, w) };
   thanks.clear(); thanks.add(() => s.live && draw()); A.says(s, o, k === 'hi2' ? vary(o, k) : [...o.say[k], k]); draw(); o.man.st.wave = 1.6; const bye0 = s.close; s.close = () => { if (!s.live) return; bye0(); if (A.M === 'walk') voice(o, vary(o, 'bye')[2]); A.lead() } }
@@ -70,7 +74,7 @@ const VIEW = {
 const HOMEO = { kind: 'home', get name() { return has('khoone') ? 'خونه‌ی خودم' : 'خونه‌ی فروشی' }, x: City.HOME.x, z: City.HOME.z, ry: 0, ry0: 0, man: { h: 1.4, st: {}, g: { visible: true } } };
 function home(t) { // برو جلوی خانه و نگاهش کن
   closeList(); const q = A.reachP(-39.2, -6.2); P.x = q.x; P.z = q.z; P.go = null; P.way = null; P.ry = PI; V.m = 'walk'; V.yaw = .12; V.snap = true; const r = RG.get(P); if (r?.pal) Object.assign(r.pal, { x: P.x + 1, z: P.z + .6, way: null }); sfx.party(); toast(t || 'مبارکه! این خونه مالِ توئه.', 3400) }
-function build() { $('#mine').append('ساخته‌ی پیجِ ', went(link('', IG, svg(HEART), en(AT)))); if (FLAT) return; City.plate(has('khoone') ? A.nameOf() : ''); for (const k in BAGH) if (has('bagh-' + k)) City.yard(k) }
+function build() { if (FLAT) return; City.plate(has('khoone') ? A.nameOf() : ''); for (const k in BAGH) if (has('bagh-' + k)) City.yard(k) }
 
 // ================================================================ حیوان و سواری هر کس
 const RG = new Map, drop = o => { if (!o) return; o.parent?.remove(o); o.traverse(q => q.geometry?.dispose()) };
@@ -133,19 +137,19 @@ async function snapIt(k) {
 // ================================================================ فالو و هدف بعدی، لابه‌لای بازی
 function extra() { // یک کارت پایین فاکتور: هدیه، فالو، یا جنس بعدی که سکه‌هایت به آن نزدیک است
   const d = el('button', 'extra'), G1 = goods().filter(x => !x.own && (!FLAT || x.tab === 'kolah')); if (ME.coins < 12 && ready()) { d.append(svg('<path d="M4 10h16v10H4zM3 6.500h18V10H3zM12 6.500V20M12 6.500C9 6.500 7.500 5.500 7.500 4.300 7.500 2 11 2.500 12 6.500c1-4 4.500-4.500 4.500-2.200 0 1.200-1.500 2.200-4.500 2.200z"/>'), el('b', '', 'کیسه‌ت خالیه؟'), el('small', '', 'ادمینِ پاتوقِ پیج هدیه‌ی امروزت رو نگه داشته.')); d.onclick = () => A.lead2(shop('pej')); return d }
-  if (!ME.fol && ME.kharid % 3 === 2) { const f = el('div', 'pejF'); f.append(el('p', '', 'هر روز از این لغت‌ها تو پیج هم داریم.'), follow()); return f }
+  if (!hame() && ME.kharid % 3 === 2) { const f = el('div', 'pejF'); f.append(el('p', '', 'هر روز از این لغت‌ها تو پیج‌هامون هم داریم.'), follow()); return f }
   const can = G1.filter(x => x.c <= ME.coins).pop(), next = G1.find(x => x.c > ME.coins), g = can && ME.kharid % 2 ? can : next || can; if (!g) return null; const u = g.tab === 'pet' || g.tab === 'ride' ? pics(g.tab)[g.id] : ''; if (u) d.append(img(u)); else d.append(svg('<path d="M4 20V10l8-6 8 6v10M9 20v-6h6v6"/>'.repeat(+(g.tab === 'khoone')) || '<path d="M3 17h18M6 17c0-7 2-11 6-11s6 4 6 11"/>'));
   if (g.c <= ME.coins) d.append(el('b', '', `پولت به ${g.t} می‌رسه!`), el('small', '', 'بزن که بریم بخریمش')); else { const p = el('i', 'bar1'); p.style.setProperty('--p', ME.coins / g.c * 100 + '%'); d.append(el('b', '', `${fa(g.c - ME.coins)} سکه تا ${g.t}`), p) } d.onclick = () => { ac(); A.S?.close(); store(g.tab) }; return d }
 function ad() { // کسی روی تابلوی پیج در شهر زده
-  sfx.pop(); const I = openList('پیج خودمون'), f = el('div', 'pejF' + (ME.fol ? ' ok' : '')), w = el('div', 'two2'), b = el('button', 'pic', ready() ? 'هدیه‌ی امروزت' : 'پاتوقِ پیج'); f.append(el('p', '', 'این تابلو مالِ پیجِ خودمونه. اون‌جا هر روز لغت و اصطلاحِ تازه داریم.'), follow('go' + (ME.fol ? ' c' : ''))); b.onclick = () => A.lead2(shop('pej')); w.append(b, link('pic', TG, svg(PLANE), 'کانالِ تلگرام')); I.append(f, w) }
+  sfx.pop(); const I = openList('پیج‌های خودمون'), f = el('div', 'pejF' + (hame() ? ' ok' : '')), w = el('div', 'two2'), b = el('button', 'pic', ready() ? 'هدیه‌ی امروزت' : 'پاتوقِ پیج'); f.append(el('p', '', 'این تابلو مالِ خودمونه! تو پیج‌هامون هر روز لغت و اصطلاحِ تازه داریم.'), follow()); b.onclick = () => A.lead2(shop('pej')); w.append(b, link('pic', TG, svg(PLANE), 'کانالِ تلگرام')); I.append(f, w) }
 function banner() { // بالای دفترچه
-  const d = el('div', 'pejF ban'), b = el('button', 'go b', ready() ? 'هدیه‌ی امروزت آماده‌ست' : 'بریم پاتوق پیج'); b.onclick = () => A.lead2(shop('pej')); d.append(b, follow('go c', ME.fol ? 'پیج ' : 'فالو ')); return d }
+  const d = el('div', 'pejF ban'), b = el('button', 'go b', ready() ? 'هدیه‌ی امروزت آماده‌ست' : 'بریم پاتوق پیج'); b.onclick = () => A.lead2(shop('pej')); d.append(b, follow()); return d }
 function nudge(s, o) { // رهگذری که از پیج می‌گوید؛ بعد از فالو دیگر دکمه‌ای در کار نیست
-  ME.rah = (ME.rah | 0) + 1; save(); const k = ME.fol ? 'pej1' : 'pej2'; if (ME.fol ? ME.rah % 7 : ME.rah % 3 !== 2) return null; return k }
+  ME.rah = (ME.rah | 0) + 1; save(); const k = hame() ? 'pej1' : 'pej2'; if (hame() ? ME.rah % 7 : ME.rah % 3 !== 2) return null; return k }
 
 // ---- دکمه‌ی سوار و پیاده
 const rb = $('#rideB'); let rk0 = ''; function btn() { const k = ME.ride && has('ride-' + ME.ride) ? ME.ride : '', y = k && !FLAT; rb.hidden = !y || !!A.P.seat || A.V.m === 'dur' || !!(A.S && A.S.kind !== 'quick'); if (!y) return; const u = pics('ride')[k]; if (rk0 !== k) { rk0 = k; rb.replaceChildren(img(u), el('span')) } rb.lastChild.textContent = ME.on ? 'پیاده شو' : 'سوار شو'; rb.classList.toggle('on', ME.on) }
 rb.onclick = () => { ac(); ME.on = !ME.on; save(); sfx.pop(); if (ME.on) horn(); btn(); A.tell(1) };
 
-return { store, page, ad, follow, extra, banner, nudge, tick, build, btn, sp, mounted, pals, cry, horn, tea, fire, take, poster, shot, ready, rig, RG, off, peerOf, HOMEO, has, own, goods, back, back0: () => back(), show, MAN, SP, code: () => [ME.pet && has('pet-' + ME.pet) ? H.PETS.indexOf(ME.pet) + 1 : 0, mounted() ? H.RIDES.indexOf(ME.ride) + 1 : 0], idiom, step, DAY, AT, IG };
+return { store, page, ad, follow, extra, banner, nudge, tick, build, btn, sp, mounted, pals, cry, horn, tea, fire, take, poster, shot, ready, rig, RG, off, peerOf, HOMEO, has, own, goods, back, back0: () => back(), show, MAN, SP, code: () => [ME.pet && has('pet-' + ME.pet) ? H.PETS.indexOf(ME.pet) + 1 : 0, mounted() ? H.RIDES.indexOf(ME.ride) + 1 : 0], idiom, step, DAY, AT };
 };

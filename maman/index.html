@@ -112,11 +112,10 @@ section{position:fixed;inset:0}svg,img{display:block}
 #lv [aria-checked=true]{background:var(--k);color:#fff;transform:translateY(-3px);box-shadow:inset 0 -5px 0 var(--k2),0 6px 14px #35102c3d}
 #card p{text-align:center;font-size:15.5px;font-weight:700;line-height:1.55;min-height:48px;display:grid;place-items:center;text-wrap:balance}
 #card .big{min-height:70px;font-size:33px}
-/* فالوی پیج: گوشه‌ی صحنه بالای کارت، و زیر کارنامه */
-.fol{display:flex;align-items:center;justify-content:center;gap:9px;min-height:50px;padding:2px 14px 5px;border-radius:16px;background:#d62976;color:#fff;text-decoration:none;white-space:nowrap;font:400 19px/1.2 var(--disp);box-shadow:inset 0 -4px 0 #9c1a55,0 5px 14px #35102c55}.fol svg{width:27px;height:27px;flex:none}.fol bdi{display:block;font:800 13.500px/1.25 var(--body)}.fol:active{transform:translateY(2px)}
-#card .fol{position:absolute;left:12px;top:-88px}#eF .fol{min-height:46px;font-size:20px}#eF .fol bdi{display:inline-block;font-size:15.500px;margin-inline-start:7px}
-@media (min-aspect-ratio:1/1){#card .fol,#eF .fol{position:fixed;left:calc(12px + env(safe-area-inset-left,0px));top:auto;bottom:12px;min-height:50px;font-size:19px}#eF .fol bdi{display:block;font-size:13.500px;margin:0}}
-@media (max-height:640px) and (max-aspect-ratio:1/1){.paper:has(#eW:not([hidden])) #eF .fol{display:none}}
+/* فالوی پیج‌ها (lib/pej.js): پایینِ کارت و زیر کارنامه. گوشیِ خوابیده: گوشه‌ی صحنه */
+.pej{--pej:#d62976;--pej2:#9c1a55;--pej-ink:#fff}.pej a{border-radius:16px}#eF .pej a{min-height:46px}
+@media (min-aspect-ratio:1/1){#card .pej,#eF .pej{position:fixed;left:calc(12px + env(safe-area-inset-left,0px));bottom:12px;width:296px}.pej a{box-shadow:inset 0 -4px 0 #9c1a55,0 5px 14px #35102c55}}
+@media (max-height:640px) and (max-aspect-ratio:1/1){.paper:has(#eW:not([hidden])) #eF .pej{display:none}#card p{display:none}}
 @media (max-height:640px){#card{gap:7px;padding-top:27px}#card p{font-size:14.5px;min-height:42px;line-height:1.45}#card .big{min-height:60px;font-size:28px}#lv b{font-size:22px}#start h1{top:calc(56px + var(--sat));font-size:clamp(32px,10.6vw,50px)}}
 @media (min-aspect-ratio:1/1){#card{align-self:flex-start;margin:0 max(3vw,16px) max(14px,3vh);border-radius:28px;width:min(400px,42vw)}#start h1{right:max(4vw,20px);top:10vh;font-size:min(13vh,84px);line-height:.95;-webkit-text-stroke-width:14px;transform:rotate(-4deg)}#start h1 span{display:block}}
 @media (min-aspect-ratio:1/1) and (max-height:460px){#start h1{display:none}#card{margin-bottom:10px;gap:7px;padding-top:26px}}
@@ -125,12 +124,12 @@ section{position:fixed;inset:0}svg,img{display:block}
   <div class="bar"><a class="ib" id="home" href="../" aria-label="همه‌ی بازی‌ها" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><path d="M3.500 11.500L12 4l8.500 7.500M6 10v9.500h12V10M10 19.500V14h4v5.500"/></svg></a><div class="purse" aria-label="سکه‌ها"><svg class="ci"><use href="#coin"/></svg><b class="bank">۰</b></div><button class="ib mute" aria-label="صدا"></button></div>
   <h1><span>مامان</span> <span>انگلیسی شده!</span></h1>
   <div id="card">
-    <a class="fol" href="https://www.instagram.com/english_dya/" target="_blank" rel="noopener" hidden><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><circle cx="9.500" cy="7.500" r="4.300"/><path d="M1.500 20.500c0-4.300 3.500-6.900 8-6.900s8 2.600 8 6.900z"/><path d="M19.500 5.200v6.600M16.200 8.500h6.600" stroke="currentColor" stroke-width="2.500" stroke-linecap="round"/></svg><span>پیج رو فالو کن <bdi dir="ltr">@english_dya</bdi></span></a>
     <button id="bMap"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.200" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5.500" r="2.500"/><circle cx="6" cy="18.500" r="2.500"/><path d="M15.500 5.500H9a3.300 3.300 0 0 0 0 6.500h6a3.300 3.300 0 0 1 0 6.500H8.500"/></svg><span>نقشه‌ی ۵۰ مرحله</span></button>
     <div id="lv" role="radiogroup" aria-label="سطح بازی"></div>
     <p id="lvT"></p>
     <button id="go" class="big two" disabled><span>دارم خونه رو می‌چینم…</span><small></small></button>
     <div class="row"><button id="bShop" class="sub"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.200" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10l1.300-5.500h13.400L20 10M4 10c0 3.300 5.300 3.300 5.300 0 0 3.300 5.400 3.300 5.400 0 0 3.300 5.300 3.300 5.300 0M5.500 12.500V20h13v-7.500M10 20v-4.500h4V20"/></svg>مغازه</button><button id="bLearn" class="sub"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.200" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5.500c3-1.300 5.500-1.300 8 .500 2.500-1.800 5-1.800 8-.500V19c-3-1.300-5.500-1.300-8 .500C9.500 17.700 7 17.700 4 19zM12 6v13.500"/></svg>تمرین کلمه‌ها</button></div>
+    <div class="pej" data-pej="maman" hidden></div>
   </div>
 </section>
 
@@ -160,7 +159,7 @@ section{position:fixed;inset:0}svg,img{display:block}
   <div id="eC"><div><svg class="ci"><use href="#coin"/></svg><b id="cIn">۰</b>گرفتی</div><div><svg class="ci"><use href="#coin"/></svg><b id="cOut">۰</b>جریمه شدی</div></div>
   <div id="eW"><h3></h3><ul></ul></div>
   <div id="eF"><button id="again" class="big two"><span></span><small></small></button>
-  <div class="row"><button id="bRe" class="sub"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.600" stroke-linecap="round" stroke-linejoin="round"><path d="M20 11a8 8 0 1 0-2.300 6.200M20.500 5v6h-6"/></svg>دوباره</button><button id="bMap2" class="sub"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.200" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5.500" r="2.500"/><circle cx="6" cy="18.500" r="2.500"/><path d="M15.500 5.500H9a3.300 3.300 0 0 0 0 6.500h6a3.300 3.300 0 0 1 0 6.500H8.500"/></svg>نقشه</button><button id="bStory" class="sub" style="flex:0 0 54px" aria-label="استوری کن"><svg viewBox="0 0 24 24" fill="none" stroke="#e2334d" stroke-width="2.200" stroke-linecap="round"><circle cx="12" cy="12" r="9.500" stroke-dasharray="4.200 3.260"/><path d="M12 8v8M8 12h8"/></svg></button><button id="bShop2" class="sub" style="flex:0 0 54px" aria-label="مغازه"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.200" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10l1.300-5.500h13.400L20 10M4 10c0 3.300 5.300 3.300 5.300 0 0 3.300 5.400 3.300 5.400 0 0 3.300 5.300 3.300 5.300 0M5.500 12.500V20h13v-7.500M10 20v-4.500h4V20"/></svg></button></div><a class="fol" href="https://www.instagram.com/english_dya/" target="_blank" rel="noopener" hidden><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><circle cx="9.500" cy="7.500" r="4.300"/><path d="M1.500 20.500c0-4.300 3.500-6.900 8-6.900s8 2.600 8 6.900z"/><path d="M19.500 5.200v6.600M16.200 8.500h6.600" stroke="currentColor" stroke-width="2.500" stroke-linecap="round"/></svg><span>پیج رو فالو کن <bdi dir="ltr">@english_dya</bdi></span></a></div>
+  <div class="row"><button id="bRe" class="sub"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.600" stroke-linecap="round" stroke-linejoin="round"><path d="M20 11a8 8 0 1 0-2.300 6.200M20.500 5v6h-6"/></svg>دوباره</button><button id="bMap2" class="sub"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.200" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5.500" r="2.500"/><circle cx="6" cy="18.500" r="2.500"/><path d="M15.500 5.500H9a3.300 3.300 0 0 0 0 6.500h6a3.300 3.300 0 0 1 0 6.500H8.500"/></svg>نقشه</button><button id="bStory" class="sub" style="flex:0 0 54px" aria-label="استوری کن"><svg viewBox="0 0 24 24" fill="none" stroke="#e2334d" stroke-width="2.200" stroke-linecap="round"><circle cx="12" cy="12" r="9.500" stroke-dasharray="4.200 3.260"/><path d="M12 8v8M8 12h8"/></svg></button><button id="bShop2" class="sub" style="flex:0 0 54px" aria-label="مغازه"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.200" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10l1.300-5.500h13.400L20 10M4 10c0 3.300 5.300 3.300 5.300 0 0 3.300 5.400 3.300 5.400 0 0 3.300 5.300 3.300 5.300 0M5.500 12.500V20h13v-7.500M10 20v-4.500h4V20"/></svg></button></div><div class="pej" data-pej="maman" hidden></div></div>
 </div></section>
 <section id="story" hidden><img id="stImg" alt="عکسِ مرحله‌ای که بهش رسیدی، آماده برای استوری"><p id="stTip"></p><button id="stGo" class="big">استوری کن</button><button id="stBack" class="sub">برگشت</button></section>
 <section id="pause" hidden><h2>نفس بگیر</h2><p id="pT"></p><button id="pGo" class="big">ادامه بده</button><div class="row"><button id="pRe" class="sub"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.600" stroke-linecap="round" stroke-linejoin="round"><path d="M20 11a8 8 0 1 0-2.300 6.200M20.500 5v6h-6"/></svg>از اول</button><button id="pMap" class="sub"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.200" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5.500" r="2.500"/><circle cx="6" cy="18.500" r="2.500"/><path d="M15.500 5.500H9a3.300 3.300 0 0 0 0 6.500h6a3.300 3.300 0 0 1 0 6.500H8.500"/></svg>نقشه</button></div><div class="row"><button id="pHome" class="sub">صفحه‌ی اول</button><button class="sub mute" style="flex:0 0 58px" aria-label="صدا"></button></div><button id="pEar">صدا نمیاد؟</button></section>
@@ -209,6 +208,7 @@ section{position:fixed;inset:0}svg,img{display:block}
 
 <script src="../lib/three.min.js"></script>
 <script src="../lib/kif.js?v=2d12f010"></script>
+<script src="../lib/pej.js?v=000455c3"></script>
 <script src="nur.js?v=1e19b7e9"></script>
 <script src="abzar.js?v=9fcd05ca"></script>
 <script src="sahne.js?v=7b21d354"></script>
@@ -233,6 +233,6 @@ section{position:fixed;inset:0}svg,img{display:block}
 <script src="seda.js?v=14e6afa1"></script>
 <script src="sekke.js?v=844f3617"></script>
 <script src="marhale.js?v=ccf6004e"></script>
-<script src="bazi.js?v=6bb82c23"></script>
+<script src="bazi.js?v=b0016b92"></script>
 </body>
 </html>

@@ -166,6 +166,12 @@ p{margin:0}
 #miss{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));column-gap:18px}
 #miss li{display:flex;justify-content:space-between;align-items:center;gap:10px;border-bottom:1.5px solid var(--rule);font-weight:700}
 #miss bdi{font-size:17px}.spk{display:flex;align-items:center;gap:8px;min-height:44px;padding:0 2px;background:none;font-weight:700}.spk svg{width:22px;height:22px;color:var(--blue)}#miss span{color:var(--ok)}
+/* فالوی پیج‌ها (lib/pej.js) */
+.pej{--pej:var(--blue);--pej2:#173a8d;--pej-ink:#fff}.pej a{border-radius:10px}
+/* گوشی‌ای که نوار مرورگر جا گرفته: همه‌ی صفحه‌ی اول، تا دکمه‌های فالو، یک‌جا دیده شود */
+@media(max-height:730px){#app[data-s=home] #word{font-size:clamp(40px,13.4vw,58px)}#sheet .pej a{min-height:45px}}
+@media(max-height:730px) and (max-width:560px){#app[data-s=home] #scene{height:108px}#app[data-s=home] #board{min-height:150px;padding-bottom:18px}#app[data-s=home] #sheet{padding-block:8px 11px}#app[data-s=home] #nm{height:42px}#app[data-s=home] #go{min-height:56px;font-size:26px}}
+@media(max-height:650px) and (max-width:560px){#app[data-s=home] #scene{height:96px}#app[data-s=home] #avs button{height:44px}#app[data-s=home] [data-p=home]{gap:6px}#app[data-s=end] #scene{height:128px}}
 .toast{position:fixed;z-index:9;inset:auto 12px 14px;max-width:560px;margin:auto;background:var(--ink);color:#fff;border-radius:12px;padding:10px 14px;display:flex;align-items:center;justify-content:space-between;gap:12px;font-weight:700}
 .toast button{background:var(--wall);color:var(--ink);border-radius:8px;min-height:44px;padding:4px 14px;font-weight:900;flex:none}
 </style>
@@ -176,6 +182,7 @@ p{margin:0}
     <div><p class="lvh"><b>سطحت</b><span id="lvT" aria-live="polite"></span></p><div id="lvs" role="radiogroup" aria-label="سطح کلمه‌ها"></div></div>
     <button class="cta" id="go" type="button">یه حریف آنلاین پیدا کن</button>
     <div class="two"><button class="alt" id="bot" type="button">تمرین با ربات</button><button class="alt" id="duo" type="button">دو نفری، یه گوشی</button></div>
+    <div class="pej" data-pej="pasgardani"></div>
   </div>
   <div data-p="search">
     <h2 id="sTitle"></h2><p id="sText"></p>
@@ -189,13 +196,14 @@ p{margin:0}
     <h2 id="eTitle"></h2>
     <div class="two"><button class="cta" id="again" type="button">انتقام!</button><button class="cta" id="next" type="button" style="background:var(--ink);box-shadow:0 5px 0 #000">حریف جدید</button></div>
     <div id="ke"></div>
+    <div class="pej" data-pej="pasgardani"></div>
     <p id="eText"></p><h2 id="mT" style="font-size:21px">کلمه‌هایی که غلط زدی</h2><ul id="miss"></ul>
   </div>
 </section>
 </div>
 </main>
 
-<script src="../lib/kif.js?v=2d12f010"></script>
+<script src="../lib/kif.js?v=2d12f010"></script><script src="../lib/pej.js?v=000455c3"></script>
 <script type="text/plain" id="bank">
 #A1 n
 apple:سیب|bread:نان|water:آب|milk:شیر|egg:تخم‌مرغ|cheese:پنیر|rice:برنج|meat:گوشت|chicken:مرغ|fish:ماهی|salt:نمک|sugar:شکر|tea:چای|fruit:میوه|house:خانه|door:در|window:پنجره|table:میز|chair:صندلی|bed:تخت‌خواب|kitchen:آشپزخانه|garden:باغ|key:کلید|book:کتاب|pen:خودکار|paper:کاغذ|school:مدرسه|teacher:معلم|student:دانش‌آموز|lesson:درس|question:سؤال|answer:جواب|name:اسم|family:خانواده|mother:مادر|father:پدر|brother:برادر|sister:خواهر|son:فرزند پسر|daughter:فرزند دختر|child:بچه|friend:دوست|man:مرد|woman:زن|baby:نوزاد|head:سر|hand:دست|eye:چشم|ear:گوش|nose:بینی|mouth:دهان|foot:پا|hair:مو|face:صورت|dog:سگ|cat:گربه|bird:پرنده|horse:اسب|cow:گاو|tree:درخت|flower:گل|sun:خورشید|moon:ماه|star:ستاره|rain:باران|snow:برف|day:روز|night:شب|week:هفته|year:سال|morning:صبح|city:شهر|street:خیابان|car:ماشین|bus:اتوبوس|train:قطار|plane:هواپیما|shop:مغازه|money:پول|shirt:پیراهن|shoe:کفش|hat:کلاه|color:رنگ|number:عدد|game:بازی|music:موسیقی|picture:عکس|phone:تلفن|river:رودخانه|sea:دریا|mountain:کوه|job:شغل|doctor:دکتر|hospital:بیمارستان|letter:نامه|box:جعبه|clock:ساعت دیواری|summer:تابستان|winter:زمستان
@@ -2897,7 +2905,7 @@ async function beat(w){ // کتک آخر بازی
 }
 $('#hit').onpointerdown=()=>{const g=G;if(g?.done&&!g.beat&&g.hits<300&&$('#hit').hidden===false){g.hits++;if(g.mode==='net')pubSoon()}};
 function finish(w,why){
-  const g=G,l=1-w,S=rep(g);clearTimeout(g.tm);noClock();g.ended=true;g.win=w;view('end');lower(0);lower(1);top('');say('','');
+  const g=G,l=1-w,S=rep(g);clearTimeout(g.tm);noClock();g.ended=true;g.win=w;view('end');pak();lower(0);lower(1);top('');say('','');
   if(why)sfx.bell();
   $('#k'+side(w)).classList.add('won');if(why)$('#k'+side(l)).style.opacity=why==='ran'?.35:1;
   const D=['خوب‌ها','بدها'].map((t,i)=>{const s=i?l:w,d=document.createElement('div'),h=document.createElement('small'),e=document.createElement('em');h.textContent=t;e.textContent=S.slaps[s]?(S.slaps[s]>8?fa(S.slaps[s])+'×':'×'.repeat(S.slaps[s])):' ';d.append(h,g.who[s].n,e);return d});$('#good').replaceChildren(...D);
@@ -2929,7 +2937,7 @@ const mid=e=>{const b=e.getBoundingClientRect();return[b.left+b.width/2,b.top+b.
 function earn(lv,i,fast){const g=G,n=half(YES[LV.indexOf(lv)]);if(fast){Kif.add(n)}else{const b=$('#opts').children[i],r=b.getBoundingClientRect();Kif.win(n,r.right-40,r.top+r.height/2);sfx.coin(g.run=(g.run??-1)+1)}g.got+=n}
 function drop(on,lv,fast){const g=G,n=half(NOT[LV.indexOf(lv)]);g.run=-1;const h=$('#k'+side(on)+' .hd');g.lost+=fast||!h?Kif.take(n):Kif.lose(n,...mid(h))}
 function pak(){ // دکمه‌ی «یه غلط رو پاک کن» فقط در نوبت خودم و یک بار برای هر کلمه
-  const g=G,S=g?.S,b=$('#pak'),on=S&&g.on&&!g.done&&S.phase==='ask'&&can(S.turn)&&g.shown>=S.steps.length&&g.paked!==S.q.id;b.hidden=!on;if(!on)return;const c=PAK[LV.indexOf(S.q.lv)];b.lastChild.innerHTML=Kif.COIN+fa(c);b.className=Kif.n<c?'far':'';
+  const g=G,S=g?.S,b=$('#pak'),on=S&&g.on&&!g.done&&!g.ended&&S.phase==='ask'&&can(S.turn)&&g.shown>=S.steps.length&&g.paked!==S.q.id;b.hidden=!on;if(!on)return;const c=PAK[LV.indexOf(S.q.lv)];b.lastChild.innerHTML=Kif.COIN+fa(c);b.className=Kif.n<c?'far':'';
 }
 $('#pak').onclick=()=>{const g=G,S=g?.S;if($('#pak').hidden||!S||S.phase!=='ask'||!can(S.turn))return;const c=PAK[LV.indexOf(S.q.lv)];if(Kif.n<c){sfx.poor();$('#note').textContent=fa(c-Kif.n)+' سکه‌ی دیگه لازم داری';return}g.paked=S.q.id;g.paid+=Kif.lose(c);sfx.rub();const w=[0,1,2].filter(i=>i!==S.q.right),b=$('#opts').children[any(w)];b.classList.add('gone');b.disabled=true;pak()};
 let ledger=null;
@@ -2943,6 +2951,7 @@ $('#palm').innerHTML=palm('#fff');
 const HN=i=>['فرفری','سیخ‌سیخی','کچل','کلاه‌دار','گوجه‌ای','خروسی'][i]||HEADS.find(h=>h[0]===i)[1];let lastH=me.a>5?me.a:HEADS.map(h=>h[0]).filter(i=>own.has('h'+i)).pop();
 function drawAvs(){if(me.a>5)lastH=me.a;$('#avs').innerHTML=[...(lastH?[lastH]:[]),0,1,2,3,4,5].map(i=>`<button type="button" role="radio" data-a="${i}" aria-label="${HN(i)}">${face(i)}</button>`).join('');markAv()} // آخرین کله‌ی خریده اول ردیف می‌آید
 const markAv=()=>{for(const b of $('#avs').children)b.setAttribute('aria-checked',+b.dataset.a===me.a)};
+Pej.tap=()=>sfx.pop();
 $('#avs').onclick=e=>{const b=e.target.closest('button');if(!b)return;me.a=+b.dataset.a;LS.set('a',me.a);markAv();scene(me);sfx.pop();pub()};
 $('#lvs').innerHTML=[0,1,2,3,4,5,6].map(q=>`<button type="button" role="radio" data-q="${q}" aria-label="${LN(q)}، ${LT[q]}">${LN(q)}</button>`).join('');
 const NW=[...LV.map(l=>BANK[l].length)];NW.push(NW.reduce((a,b)=>a+b));
