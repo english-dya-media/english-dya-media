@@ -104,7 +104,8 @@ function start(uid, cb) { // cb: change(), ask(call), open می‌گوید ال�
     T.live = () => { add(T.topic); if (T.st === 'key') T.st = 'join'; beat(); setTimeout(beat, 500); timer = setInterval(() => { if (Date.now() - last > 15000) return T.end('lost'); beat() }, 2500); last = Date.now() };
     T.end = (why, remote) => { if (T.st === 'end') return; const was = T.st; T.st = 'end'; clearInterval(timer); clearInterval(asks); if (!remote) { if (key) T.say({ bye: 1 }); put(inbox(peer), { i: id, k: role === 1 && was === 'ring' ? 'no' : 'bye', t: tid }) } if (role === 1) seen.set(tid, 'no'); setTimeout(() => del(T.topic), 600); if (call === T) call = null; T.on?.('end', why, was) };
     T.accept = async () => { if (T.st !== 'ring') return; T.st = 'key'; try { await T.secret(T.pk) } catch { return T.end('bye') } T.live(); const pk = await T.pub(), yes = () => { if (T.st === 'on' || T.st === 'end') return clearInterval(asks); put(inbox(peer), { i: id, k: 'yes', t: tid, pk }) }; yes(); asks = setInterval(yes, 1500) };
-    T.ring = async () => { const pk = await T.pub(), t0 = Date.now(), r = () => { if (T.st !== 'ring') return clearInterval(asks); if (Date.now() - t0 > 45000) return T.end('noanswer'); // طرف شاید اول باید اخطار ۱۸ سال را بخواند put(inbox(peer), { i: id, k: 'ask', t: tid, pk }) }; r(); asks = setInterval(r, 2500) };
+    T.ring = async () => { const pk = await T.pub(), t0 = Date.now(), r = () => { if (T.st !== 'ring') return clearInterval(asks); if (Date.now() - t0 > 45000) return T.end('noanswer'); put(inbox(peer), { i: id, k: 'ask', t: tid, pk }) }; r(); asks = setInterval(r, 2500) };
+    // ۴۵ ثانیه زنگ: طرف شاید اول باید اخطار ۱۸ سال را بخواند
     if (role === 1) setTimeout(() => { if (T.st === 'ring') T.end('noanswer') }, 47000);
     return T;
   }
