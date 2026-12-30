@@ -17,6 +17,11 @@ python3 mix.py place  <items.json> <posts …> --out m.json [--spread DAYS | --s
 python3 mix.py draw   <posts …> --out m.json       the next days that have not been drawn yet (growth/drawn.json says up to where):
                                                    every lesson clip on them changes places with a random one of its kind out
                                                    of all that are waiting, so the page never follows the order they were made
+python3 mix.py mirror <posts …> --games <g.json,…> --out m.json   the games' own page @playenglishh: every game reel that waits
+                                                   on @english_dya goes out there too, at the same moment. --games = saved results
+                                                   of getScheduledPosts of brand 9456960 over the same days, with commas between
+                                                   them, and from a week ago (what went out there is not posted twice).
+                                                   All the calls it prints are for that brand (blogId 9456960)
 python3 mix.py verify <m.json> <fresh posts …>     after the calls: is everything where it should be, text and tags intact?
                                                    (after a draw it also moves the date in growth/drawn.json)
 python3 mix.py tag    <posts …>                    which clip each post is (day58, trial60a, quote71 …), for the growth log
@@ -43,6 +48,7 @@ REEL_STORIES = ("10:00", "17:00")           # recall and mcq: the day after thei
 OWN_STORIES = {"quiz": "13:00", "ask": "22:00"}
 LESSONS = ("reel", "trial", "quote")        # made week by week, so these are what `draw` mixes
 DRAWN = os.path.join(HERE, "growth", "drawn.json")      # {"until": "YYYY-MM-DD"}: every day up to here has been drawn
+GAME = "🎮"                                 # in the caption of every reel for one of Salar's games (and in no other clip)
 AHEAD = 10                                  # `draw` goes at most this many days ahead: the rest stays in the pool
 # captions that belong to their date: never moved
 DATED = ("مبارک", "سال نو", "ولنتاین", "نوروز", "عید", "یلدا", "سپندارمذگان", "چهارشنبه‌سوری", "کریسمس", "رمضان", "فصل امتحان")
@@ -174,26 +180,34 @@ class Calendar:
             self.put(c, self.free_day(c.kind, self.now.date() + timedelta(days=2)))
 
 
+def content(p, t, draft=False):
+    """all of a post as it is, for the moment t"""
+    ig, r = p["instagramData"], t.astimezone(ROME)
+    info = {"autoPublish": p.get("autoPublish", True), "draft": draft, "media": p["media"],
+            "providers": [{"network": x["network"]} for x in p["providers"]],
+            "publicationDate": {"dateTime": r.strftime("%Y-%m-%dT%H:%M:%S"), "timezone": "Europe/Rome"}, "text": p.get("text", "")}
+    if p.get("firstCommentText"):
+        info["firstCommentText"] = p["firstCommentText"]
+    if "videoCoverMilliseconds" in p:
+        info["videoCoverMilliseconds"] = p["videoCoverMilliseconds"]
+    info["instagramData"] = {k: ig[k] for k in ("type", "isAiGenerated", "showReelOnFeed", "collaborators", "carouselTags") if ig.get(k) not in (None, [], {})}
+    if ig["type"] == "STORY":
+        info["instagramData"].pop("showReelOnFeed", None)
+    if "youtubeData" in p:
+        info["youtubeData"] = p["youtubeData"]
+    return info
+
+
+def move_call(c, t, draft=False):
+    return {"label": c.label + (" (take it off: draft)" if draft else ""), "from": c.old.strftime("%Y-%m-%d %H:%M"),
+            "to": t.strftime("%Y-%m-%d %H:%M"), "id": str(c.post["id"]), "uuid": c.post["uuid"], "info": esc(content(c.post, t, draft))}
+
+
 def moves(cal):
     out = []
     for c in sorted(cal.clips + cal.stories, key=lambda c: c.old or c.t):
         if c.post and c.t != c.old:
-            r = c.t.astimezone(ROME)
-            p, ig = c.post, c.post["instagramData"]
-            info = {"autoPublish": p.get("autoPublish", True), "draft": False, "media": p["media"],
-                    "providers": [{"network": x["network"]} for x in p["providers"]],
-                    "publicationDate": {"dateTime": r.strftime("%Y-%m-%dT%H:%M:%S"), "timezone": "Europe/Rome"}, "text": p.get("text", "")}
-            if p.get("firstCommentText"):
-                info["firstCommentText"] = p["firstCommentText"]
-            if "videoCoverMilliseconds" in p:
-                info["videoCoverMilliseconds"] = p["videoCoverMilliseconds"]
-            info["instagramData"] = {k: ig[k] for k in ("type", "isAiGenerated", "showReelOnFeed", "collaborators", "carouselTags") if ig.get(k) not in (None, [], {})}
-            if ig["type"] == "STORY":
-                info["instagramData"].pop("showReelOnFeed", None)
-            if "youtubeData" in p:
-                info["youtubeData"] = p["youtubeData"]
-            out.append({"label": c.label, "from": c.old.strftime("%Y-%m-%d %H:%M"), "to": c.t.strftime("%Y-%m-%d %H:%M"),
-                        "id": str(p["id"]), "uuid": p["uuid"], "info": esc(info)})
+            out.append(move_call(c, c.t))
     return out
 
 
@@ -318,6 +332,33 @@ def draw(cal, most):
     return max(end, until)
 
 
+def mirror(cal, games, files):
+    """the games' own page follows this one: same reel, same caption, same moment. Twins are recognised by their caption."""
+    soon, key = cal.now + timedelta(minutes=20), lambda text: re.sub(r"\s+", " ", text).strip()
+    gone = {key(p["text"]) for f in files for p in json.load(open(f, encoding="utf-8"))["data"] if p.get("draft")}
+    here = {key(c.info["text"]): c for c in sorted(cal.clips, key=lambda c: c.t) if GAME in c.info.get("text", "")}
+    there = {key(g.info["text"]): g for g in games if g.kind != "story"}
+    move, create = [], []
+    for k, c in here.items():
+        g = there.get(k)
+        if c.t <= soon or (g and g.t == c.t):
+            continue
+        if g is None:
+            info = content(c.post, c.t)
+            info["providers"] = [{"network": "instagram"}]
+            info.pop("youtubeData", None)
+            create.append({"label": c.label, "to": c.t.strftime("%Y-%m-%d %H:%M"), "date": c.t.astimezone(ROME).isoformat(), "info": esc(info)})
+        elif g.t > soon:
+            move.append(move_call(g, c.t))
+    for k, g in there.items():
+        if k not in here and g.t > soon:
+            if k in gone:
+                move.append(move_call(g, g.t, draft=True))
+            else:
+                cal.notes.append(f"{g.t:%Y-%m-%d %H:%M} «{g.label}» is not waiting in these files of @english_dya: if it already went out there, leave this one; if not, read the whole calendar and run this again")
+    return move, create
+
+
 def verify(plan, cal):
     by = {c.post["uuid"]: c.post for c in cal.clips + cal.stories}
     bad = []
@@ -337,6 +378,10 @@ def verify(plan, cal):
 
     for m in plan["move"]:
         p = by.get(m["uuid"])
+        if json.loads(m["info"])["draft"]:          # taken off: load() leaves drafts out
+            if p:
+                bad.append(f"{m['label']}: is still scheduled")
+            continue
         same(p, json.loads(m["info"]), m["label"]) if p else bad.append(f"{m['label']}: not found")
     for c in plan["create"]:
         w = json.loads(c["info"])
@@ -375,14 +420,14 @@ def tag(cal):
 
 def main():
     a, opt = sys.argv[1:], {}
-    for k in ("--out", "--seed", "--now", "--spread", "--most"):
+    for k in ("--out", "--seed", "--now", "--spread", "--most", "--games"):
         if k in a:
             i = a.index(k)
             opt[k[2:]] = a[i + 1]
             del a[i:i + 2]
     series = "--series" in a
     a = [x for x in a if x != "--series"]
-    if len(a) < 2 or a[0] not in ("show", "check", "place", "draw", "verify", "tag"):
+    if len(a) < 2 or a[0] not in ("show", "check", "place", "draw", "mirror", "verify", "tag"):
         raise SystemExit(__doc__)
     now = datetime.strptime(opt["now"], "%Y-%m-%d %H:%M").replace(tzinfo=TEHRAN) if "now" in opt else datetime.now(TEHRAN)
     seed = int(opt.get("seed") or random.SystemRandom().randrange(10 ** 6))
@@ -395,14 +440,19 @@ def main():
         return tag(cal)
     if cmd == "verify":
         return verify(first, cal)
-    new, until = [], None
-    if cmd == "check":
+    new, until, twins = [], None, None
+    if cmd == "mirror":
+        if "games" not in opt:
+            raise SystemExit("mirror needs --games <saved posts of brand 9456960>")
+        there = {p["uuid"]: p for f in opt["games"].split(",") for p in json.load(open(f, encoding="utf-8"))["data"]}
+        twins = mirror(cal, [Clip(p, tehran(p["publicationDate"]), p) for p in there.values() if not p.get("draft")], rest)
+    elif cmd == "check":
         check(cal)
     elif cmd == "draw":
         until = draw(cal, int(opt.get("most", 4))).isoformat()
     else:
         new = place(cal, first, "series" if series else "spread" if "spread" in opt else "end", int(opt.get("spread", 0)))
-    plan = {"seed": seed, "move": moves(cal), "create": creates(new), "notes": cal.notes}
+    plan = {"seed": seed, "move": twins[0] if twins else moves(cal), "create": twins[1] if twins else creates(new), "notes": cal.notes}
     if until:
         plan["drawn_until"] = until
     if "out" in opt:

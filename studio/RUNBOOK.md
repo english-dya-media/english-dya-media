@@ -28,6 +28,11 @@ the ones already made and the ones still to come**. This rule comes before every
 - Not drawn: a story series runs in order, **one part a day at 18:00 Tehran**, because its captions promise the next part
   («فردا ساعت ۶ عصر»); clips tied to a date (New Year, Valentine, Sepandarmazgan, Nowruz, exam season …) stay on it. They
   count in the 3.
+- **Game reels also go to the games' own page** (Salar, 30 Dec 2026): @playenglishh, Metricool brand `9456960` ("PlayEnglish",
+  Instagram only, no YouTube). Every reel for one of his games (its caption has a 🎮) that goes out on @english_dya goes out there
+  at the same moment, with the same video and caption. Nothing else is posted there, and its posts don't count in the 3.
+  `python3 mix.py mirror <files> --games <files of brand 9456960>` prints what is missing or has moved; run it whenever a game
+  reel was added, moved or taken off, and in the daily check (its step 4). All waiting game reels were put there on 30 Dec.
 - A daily reel owns two stories of the day after it (recall 10:00, mcq 17:00, «از ریلز دیروز»): when the reel moves, they
   move with it. `mix.py` does that.
 - Because days are drawn, no caption or video may promise "every night", "every day" or "tomorrow" (only the running series
@@ -61,7 +66,10 @@ scheduled before he says so. (The weekly run's own lessons go into the draw with
    clip gets a random day in the next 30 days (more than 15 clips: 2 days per clip); the clip that makes room for it goes to
    the end of the calendar. A clip that belongs to a date is not drawn: give it its day by hand, inside the 3.
 4. Make the `move` calls, then the `create` calls, read the calendar again and run `mix.py verify`.
-5. Tell him in one line which day(s) it got.
+5. A reel for a game: put it on @playenglishh too. Read that brand's calendar (from a week ago), run
+   `python3 mix.py mirror <fresh files> --games <its files> --out build/mirror.json`, make its calls with blogId `9456960`,
+   verify them with that brand's fresh files.
+6. Tell him in one line which day(s) it got.
 
 ## The format (keep it)
 
@@ -228,14 +236,15 @@ Work in `studio/`. Run each step, read its output, fix problems before moving on
 
 No new content: monitoring, plus the 3-a-day rule. Work in `studio/` (no setup needed). "Now" is the Rome time when you run.
 
-1. **Did yesterday's posts go out?** `getScheduledPosts` from yesterday 00:00 to now (Rome, `extendedRange` false).
+1. **Did yesterday's posts go out?** `getScheduledPosts` from yesterday 00:00 to now (Rome, `extendedRange` false), for
+   @english_dya (brand `7830959`) and for the games' page @playenglishh (brand `9456960`; what failed there is scheduled again there).
    Leave out drafts (`draft: true`): they are clips Salar took off the list (Metricool's tools can't delete a post, so it
    becomes a draft). A draft stays PENDING for ever: never schedule it again and never switch it back.
    Every post whose time has passed should be PUBLISHED. For a post in ERROR (or still PENDING over an hour after its
    time): schedule it again once with `createScheduledPost` — same media (its static.metricool.com URL), text and
    instagramData type, `autoPublish` true, at least 20 minutes from now and not within 30 minutes of another post. A clip
    goes on today only if today has fewer than 3 others, else on the first day with room (step 2 shows it).
-   Never touch posts that are PUBLISHED, nor waiting ones except as steps 2 and 3 say. Don't repost something already re-posted the day before.
+   Never touch posts that are PUBLISHED, nor waiting ones except as steps 2 to 4 say. Don't repost something already re-posted the day before.
    Video posts carry two networks: if only one failed, re-schedule that network alone (a YouTube-only copy with the
    same `youtubeData`, or an Instagram-only copy) so the other is never posted twice. If YouTube refused because of
    its daily upload limit, put the copy on the next day at a free time (not within 30 minutes of another video).
@@ -251,9 +260,15 @@ No new content: monitoring, plus the 3-a-day rule. Work in `studio/` (no setup n
    `python3 mix.py draw <all files> --out build/draw.json`: up to 4 more days. Make exactly its `move` calls with
    `updateScheduledPost`, a daily reel and its two stories together, then read the calendar again and run
    `python3 mix.py verify build/draw.json <fresh files>`. It must print OK; it then moves the date in `growth/drawn.json` itself.
-   Steps 2 and 3 are the only changes you may make to posts that are waiting.
 
-4. **Pull the numbers** with `getAnalyticsDataByMetrics` (brand 7830959):
+4. **Keep the games' page in step.** Read brand `9456960` from 7 days ago to 14 days ahead (one call) and run
+   `python3 mix.py mirror <the two files of step 2> --games <that file> --out build/mirror.json` (after moves in step 2 or 3:
+   with fresh files). "nothing to do": go on. If a `note:` names a reel that has not gone out on @english_dya yet, read the rest of
+   both calendars and run it again. Make exactly its `move` and `create` calls, all with blogId `9456960`, then
+   `python3 mix.py verify build/mirror.json <fresh files of 9456960>`.
+   Steps 2, 3 and 4 are the only changes you may make to posts that are waiting.
+
+5. **Pull the numbers** with `getAnalyticsDataByMetrics` (brand 7830959):
    - followers, from 8 days ago to today: `IGEV01` followers, `IGEV43` gained, `IGEV44` lost, `IGEV06` reach.
      Each row is `[followers, gained, lost, reach, "YYYYMMDD"]`; the latest days are often null (not in yet).
    - reels, from 15 days ago to today: `IGRE02` published (UTC yyyyMMddHHmmss), `IGRE06` url, `IGRE11` reach,
@@ -278,14 +293,14 @@ No new content: monitoring, plus the 3-a-day rule. Work in `studio/` (no setup n
      `yt_shorts`) and run `python3 growth/update.py build/today.json`. Its report has the month-to-date gain against
      the 5,000 goal, then YouTube: subscribers, views a day and every Short next to the same video's Instagram views.
 
-5. **Learn**: update `growth/learnings.md` (keep it under ~50 lines, keep its sections): the best and worst reels of the
+6. **Learn**: update `growth/learnings.md` (keep it under ~50 lines, keep its sections): the best and worst reels of the
    last 14 days with theme/format and numbers, how trial reels compare with daily reels, how each kind does on YouTube
    compared with Instagram and the subscriber trend, and 1–3 concrete instructions for the next weekly run. Only claim
    what the numbers show. Add a line to "Changes made" only if something changed.
 
-6. **Save**: commit `growth/` to `main` (`git pull --rebase origin main` first) and push.
+7. **Save**: commit `growth/` to `main` (`git pull --rebase origin main` first) and push.
 
-7. **Final reply** (goes to Salar's phone; English): no numbers — he wants no reports or analysis of Instagram or YouTube unless he asks. If nothing failed and nothing needs him, reply only "No action needed." Otherwise one or two short lines: what failed and what he has to do.
+8. **Final reply** (goes to Salar's phone; English): no numbers — he wants no reports or analysis of Instagram or YouTube unless he asks. If nothing failed and nothing needs him, reply only "No action needed." Otherwise one or two short lines: what failed and what he has to do.
    A post that failed and was re-scheduled needs nothing from him. The numbers stay in `growth/` for the weekly run
    and for when he asks.
 
@@ -293,9 +308,9 @@ No new content: monitoring, plus the 3-a-day rule. Work in `studio/` (no setup n
 
 - Never more than 3 clips a day, and never in the order they were made (see "3 clips a day" above).
 - A post with `draft: true` is a clip Salar removed (first one: «فرستادمش نون بخره», 19 Jan 2027). It must never go out.
-- Never publish immediately, edit or delete existing Metricool posts, or change account settings. Two exceptions: the daily
-  check re-schedules a post that failed, as a new post; and `mix.py` may move clips (and their stories) that are still
-  waiting to another day, with nothing else about them changed.
+- Never publish immediately, edit or delete existing Metricool posts, or change account settings. Three exceptions: the daily
+  check re-schedules a post that failed, as a new post; `mix.py` may move clips (and their stories) that are still waiting to
+  another day, with nothing else about them changed; and `mix.py mirror` keeps the game reels on @playenglishh in step.
 - If something fails halfway (e.g. scheduling stops at post 20), stop, don't retry blindly, and report exactly which
   posts were created so nothing is duplicated.
 - Keep the visual style and file formats; the owner approved them.
