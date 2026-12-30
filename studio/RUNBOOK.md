@@ -6,7 +6,8 @@ holds the whole pipeline. The owner's goal: **+5,000 followers every month**. Th
 started, so every week is built from what the numbers say (`growth/`).
 
 Two scheduled jobs use this file: the **weekly run** (Thursdays, makes and schedules new content when the calendar runs
-low) and the **daily check** (every day, monitors, logs and keeps the 3-a-day rule). Each has its own section below.
+low) and the **daily check** (every day, monitors, logs, keeps the 3-a-day rule and draws the coming days). Each has its own
+section below.
 
 ## 3 clips a day, drawn at random (owner's rule, 29 Dec 2026)
 
@@ -18,6 +19,12 @@ the ones already made and the ones still to come**. This rule comes before every
 - Metricool is the calendar, `mix.py` draws it (read its first lines). On 29 Dec the 245 clips that were waiting were drawn
   over 30 Dec 2026 – 21 Mar 2027, 3 a day (2 on the last day). New clips never get a day by hand: `mix.py place` gives them
   one (`--spread DAYS` mixes a few special clips, like reels for a new game, among the coming days).
+- **Never in the order they were made.** Salar, 30 Dec 2026: "say there are 200 reels: post any 3 of them a day, at random, not
+  by the date they were made". On 29 Dec only the surplus had been drawn, to the end of the calendar; the clips that kept their
+  day still stood in the order they were made, up to 19 Feb. So `mix.py draw` now goes through the days one after another: every
+  lesson clip (daily, trial, quote reel) on a day changes places with a random clip of its kind out of all that are waiting from
+  that day on. `growth/drawn.json` holds the last day that is done: 31 Dec – 13 Jan on 30 Dec, then the daily check goes on
+  (its step 3). What stands after that day is only the pool; its order means nothing, and new clips simply join it.
 - Not drawn: a story series runs in order, **one part a day at 18:00 Tehran**, because its captions promise the next part
   («فردا ساعت ۶ عصر»); clips tied to a date (New Year, Valentine, Sepandarmazgan, Nowruz, exam season …) stay on it. They
   count in the 3.
@@ -228,7 +235,7 @@ No new content: monitoring, plus the 3-a-day rule. Work in `studio/` (no setup n
    time): schedule it again once with `createScheduledPost` — same media (its static.metricool.com URL), text and
    instagramData type, `autoPublish` true, at least 20 minutes from now and not within 30 minutes of another post. A clip
    goes on today only if today has fewer than 3 others, else on the first day with room (step 2 shows it).
-   Never touch posts that are PUBLISHED, nor waiting ones except as step 2 says. Don't repost something already re-posted the day before.
+   Never touch posts that are PUBLISHED, nor waiting ones except as steps 2 and 3 say. Don't repost something already re-posted the day before.
    Video posts carry two networks: if only one failed, re-schedule that network alone (a YouTube-only copy with the
    same `youtubeData`, or an Instagram-only copy) so the other is never posted twice. If YouTube refused because of
    its daily upload limit, put the copy on the next day at a free time (not within 30 minutes of another video).
@@ -237,9 +244,16 @@ No new content: monitoring, plus the 3-a-day rule. Work in `studio/` (no setup n
    `days_over_3` empty: go on. If a day has more than 3 (a clip added in some chat, a post scheduled again), read the rest of
    the calendar up to its last day too, run `python3 mix.py check <all files> --out build/mix.json` and make exactly its `move`
    calls with `updateScheduledPost`; then `verify` (see "3 clips a day" above). Anything it leaves under `note:` goes in your
-   final reply. This is the only change you may make to posts that are waiting.
+   final reply.
 
-3. **Pull the numbers** with `getAnalyticsDataByMetrics` (brand 7830959):
+3. **Draw the coming days.** Look at `growth/drawn.json`: if `until` is 7 or more days from today, go on. If not, read the whole
+   calendar up to its last day (after step 2's moves, if there were any) and run
+   `python3 mix.py draw <all files> --out build/draw.json`: up to 4 more days. Make exactly its `move` calls with
+   `updateScheduledPost`, a daily reel and its two stories together, then read the calendar again and run
+   `python3 mix.py verify build/draw.json <fresh files>`. It must print OK; it then moves the date in `growth/drawn.json` itself.
+   Steps 2 and 3 are the only changes you may make to posts that are waiting.
+
+4. **Pull the numbers** with `getAnalyticsDataByMetrics` (brand 7830959):
    - followers, from 8 days ago to today: `IGEV01` followers, `IGEV43` gained, `IGEV44` lost, `IGEV06` reach.
      Each row is `[followers, gained, lost, reach, "YYYYMMDD"]`; the latest days are often null (not in yet).
    - reels, from 15 days ago to today: `IGRE02` published (UTC yyyyMMddHHmmss), `IGRE06` url, `IGRE11` reach,
@@ -264,20 +278,20 @@ No new content: monitoring, plus the 3-a-day rule. Work in `studio/` (no setup n
      `yt_shorts`) and run `python3 growth/update.py build/today.json`. Its report has the month-to-date gain against
      the 5,000 goal, then YouTube: subscribers, views a day and every Short next to the same video's Instagram views.
 
-4. **Learn**: update `growth/learnings.md` (keep it under ~50 lines, keep its sections): the best and worst reels of the
+5. **Learn**: update `growth/learnings.md` (keep it under ~50 lines, keep its sections): the best and worst reels of the
    last 14 days with theme/format and numbers, how trial reels compare with daily reels, how each kind does on YouTube
    compared with Instagram and the subscriber trend, and 1–3 concrete instructions for the next weekly run. Only claim
    what the numbers show. Add a line to "Changes made" only if something changed.
 
-5. **Save**: commit `growth/` to `main` (`git pull --rebase origin main` first) and push.
+6. **Save**: commit `growth/` to `main` (`git pull --rebase origin main` first) and push.
 
-6. **Final reply** (goes to Salar's phone; English): no numbers — he wants no reports or analysis of Instagram or YouTube unless he asks. If nothing failed and nothing needs him, reply only "No action needed." Otherwise one or two short lines: what failed and what he has to do.
+7. **Final reply** (goes to Salar's phone; English): no numbers — he wants no reports or analysis of Instagram or YouTube unless he asks. If nothing failed and nothing needs him, reply only "No action needed." Otherwise one or two short lines: what failed and what he has to do.
    A post that failed and was re-scheduled needs nothing from him. The numbers stay in `growth/` for the weekly run
    and for when he asks.
 
 ## Rules
 
-- Never more than 3 clips a day (see "3 clips a day" above).
+- Never more than 3 clips a day, and never in the order they were made (see "3 clips a day" above).
 - A post with `draft: true` is a clip Salar removed (first one: «فرستادمش نون بخره», 19 Jan 2027). It must never go out.
 - Never publish immediately, edit or delete existing Metricool posts, or change account settings. Two exceptions: the daily
   check re-schedules a post that failed, as a new post; and `mix.py` may move clips (and their stories) that are still

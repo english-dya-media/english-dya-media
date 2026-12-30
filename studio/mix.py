@@ -14,12 +14,16 @@ python3 mix.py place  <items.json> <posts …> --out m.json [--spread DAYS | --s
         --spread DAYS   one a day on random days of the next DAYS days, among the others (reels for a game, one-off clips);
                         the clip that has to make room goes to the end of the calendar
         --series        story parts, in the order of the list, one a day at 18:00 Tehran after the last scheduled part
+python3 mix.py draw   <posts …> --out m.json       the next days that have not been drawn yet (growth/drawn.json says up to where):
+                                                   every lesson clip on them changes places with a random one of its kind out
+                                                   of all that are waiting, so the page never follows the order they were made
 python3 mix.py verify <m.json> <fresh posts …>     after the calls: is everything where it should be, text and tags intact?
+                                                   (after a draw it also moves the date in growth/drawn.json)
 python3 mix.py tag    <posts …>                    which clip each post is (day58, trial60a, quote71 …), for the growth log
 
 m.json: {"move": [updateScheduledPost calls], "create": [createScheduledPost calls], "notes": [...]}. Send `info` exactly
 as printed (invisible characters are written as \\uXXXX so that they survive copying). Options: --seed N repeats a draw,
---now "YYYY-MM-DD HH:MM" (Tehran) is for tests.
+--most N draws at most N days in one go (default 4), --now "YYYY-MM-DD HH:MM" (Tehran) is for tests.
 """
 import glob, json, os, random, re, sys, unicodedata
 from collections import defaultdict
@@ -37,6 +41,9 @@ ANY_SLOT = ("15:00", "18:00", "19:00", "20:00", "21:00", "22:00", "23:00", "17:0
 ONCE = ("reel", "quote", "series")          # at most one of these kinds a day (a reel owns two stories of the next day)
 REEL_STORIES = ("10:00", "17:00")           # recall and mcq: the day after their daily reel («از ریلز دیروز»)
 OWN_STORIES = {"quiz": "13:00", "ask": "22:00"}
+LESSONS = ("reel", "trial", "quote")        # made week by week, so these are what `draw` mixes
+DRAWN = os.path.join(HERE, "growth", "drawn.json")      # {"until": "YYYY-MM-DD"}: every day up to here has been drawn
+AHEAD = 10                                  # `draw` goes at most this many days ahead: the rest stays in the pool
 # captions that belong to their date: never moved
 DATED = ("مبارک", "سال نو", "ولنتاین", "نوروز", "عید", "یلدا", "سپندارمذگان", "چهارشنبه‌سوری", "کریسمس", "رمضان", "فصل امتحان")
 
@@ -282,6 +289,35 @@ def place(cal, items, mode, spread):
     return clips + placed
 
 
+def swap(cal, a, b):
+    """two clips of one kind change places; a daily reel takes the two stories of the day after it along"""
+    def own(c):
+        return [s for s in cal.stories if c.kind == "reel" and s.day == c.day + timedelta(days=1) and s.slot in REEL_STORIES]
+    (sa, sb), (ta, tb) = (own(a), own(b)), (a.t, b.t)
+    a.t, b.t = tb, ta
+    for c, mine in ((a, sa), (b, sb)):
+        for s in mine:
+            s.t = at(c.day + timedelta(days=1), s.slot)
+            s.label = f"story of the reel «{first_line(c.info)}»"
+
+
+def draw(cal, most):
+    """the first `most` days after the last drawn one, at most AHEAD days from now: every lesson clip on them is drawn from
+    all clips of its kind that wait from there on (a shuffle done a few days at a time). Returns the last day drawn."""
+    today = cal.now.date()
+    until = date.fromisoformat(json.load(open(DRAWN, encoding="utf-8"))["until"]) if os.path.exists(DRAWN) else today
+    first = max(until, today) + timedelta(days=1)
+    end = min(cal.last(), today + timedelta(days=AHEAD), first + timedelta(days=most - 1))
+    for n in range((end - first).days + 1):
+        for t in [c.t for c in cal.movable(first + timedelta(days=n)) if c.kind in LESSONS]:
+            here = next(c for c in cal.clips if c.t == t and c.kind in LESSONS)
+            pool = [c for c in cal.clips if c.kind == here.kind and c.post and c.t >= t and not dated(c.info)]
+            pick = cal.rng.choice(sorted(pool, key=lambda c: c.t))
+            if pick is not here:
+                swap(cal, here, pick)
+    return max(end, until)
+
+
 def verify(plan, cal):
     by = {c.post["uuid"]: c.post for c in cal.clips + cal.stories}
     bad = []
@@ -311,6 +347,9 @@ def verify(plan, cal):
         else:
             same(hits[0], w, c["label"])
     print("OK" if not bad else "\n".join(bad))
+    if not bad and plan.get("drawn_until"):
+        json.dump({"until": plan["drawn_until"]}, open(DRAWN, "w", encoding="utf-8"))
+        print("drawn until", plan["drawn_until"])
 
 
 def tag(cal):
@@ -336,14 +375,14 @@ def tag(cal):
 
 def main():
     a, opt = sys.argv[1:], {}
-    for k in ("--out", "--seed", "--now", "--spread"):
+    for k in ("--out", "--seed", "--now", "--spread", "--most"):
         if k in a:
             i = a.index(k)
             opt[k[2:]] = a[i + 1]
             del a[i:i + 2]
     series = "--series" in a
     a = [x for x in a if x != "--series"]
-    if len(a) < 2 or a[0] not in ("show", "check", "place", "verify", "tag"):
+    if len(a) < 2 or a[0] not in ("show", "check", "place", "draw", "verify", "tag"):
         raise SystemExit(__doc__)
     now = datetime.strptime(opt["now"], "%Y-%m-%d %H:%M").replace(tzinfo=TEHRAN) if "now" in opt else datetime.now(TEHRAN)
     seed = int(opt.get("seed") or random.SystemRandom().randrange(10 ** 6))
@@ -356,12 +395,16 @@ def main():
         return tag(cal)
     if cmd == "verify":
         return verify(first, cal)
-    new = []
+    new, until = [], None
     if cmd == "check":
         check(cal)
+    elif cmd == "draw":
+        until = draw(cal, int(opt.get("most", 4))).isoformat()
     else:
         new = place(cal, first, "series" if series else "spread" if "spread" in opt else "end", int(opt.get("spread", 0)))
     plan = {"seed": seed, "move": moves(cal), "create": creates(new), "notes": cal.notes}
+    if until:
+        plan["drawn_until"] = until
     if "out" in opt:
         json.dump(plan, open(opt["out"], "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     print(f"seed {seed}: {len(plan['move'])} to move, {len(plan['create'])} to create" + ("" if plan["move"] or plan["create"] else " (nothing to do)"))
