@@ -1,0 +1,548 @@
+# A1|بلیت، لطفاً
+? Hello! Your ticket, please?|سلام! بلیتت، لطفاً؟
+- Here you are.|بفرما.|Thank you. This ticket is for a swimming pool.|ممنون. این بلیتِ استخره.
+- I don't have a ticket.|بلیت ندارم.|No ticket? No problem. We don't have a train.|بلیت نداری؟ عیبی نداره. ما هم قطار نداریم.
+- It is in my other coat.|تو اون یکی کتمه.|All the tickets in the world are in that coat.|همه‌ی بلیت‌های دنیا تو همون کتن.
+? Where do you want to go?|کجا می‌خوای بری؟
+- To the sea.|دریا.|The sea! It is ten minutes on foot.|دریا! پیاده ده دقیقه‌ست.
+- To the mountains.|کوه.|Take a warm hat. And a sandwich.|یه کلاهِ گرم ببر. یه ساندویچ هم.
+- I want to go home.|می‌خوام برم خونه.|Home! That is the best ticket. It is free.|خونه! بهترین بلیت همینه. مجانیه.
+! Which city do you like? What is there?|کدوم شهر رو دوست داری؟ چی داره؟|One day my train will go there!|یه روز قطارِ من می‌ره اون‌جا!
+
+# A1|قطار کی می‌رسه؟
+? The train is late again. What time is it now?|قطار باز هم دیر کرده. الان ساعت چنده؟
+- It is five to three.|پنج دقیقه به سه.|Good. The train comes at three. Or four. Or Friday.|خوبه. قطار ساعتِ سه می‌آد. یا چهار. یا جمعه.
+- It is three o'clock.|ساعتِ سه‌ست.|Listen! Is that a train? No, it is my stomach.|گوش کن! صدای قطاره؟ نه، شکممه.
+- The clock says six, but it is broken.|ساعت می‌گه شش، ولی خرابه.|It is right two times a day. That is better than the train!|روزی دو بار درست می‌گه. از قطار بهتره!
+? What can we do now?|حالا چی‌کار کنیم؟
+- We can wait.|می‌تونیم صبر کنیم.|Waiting is my job. I am very good at it.|صبر کردن شغلمه. خیلی توش خوبم.
+- Let's drink some tea.|بیا چای بخوریم.|Good idea! Two sugars for me.|فکرِ خوبیه! برای من دو تا قند.
+- Let's count the birds.|بیا پرنده‌ها رو بشمریم.|One, two, three... They are never late.|یک، دو، سه... اون‌ها هیچ‌وقت دیر نمی‌کنن.
+! What do you do when you wait?|وقتی منتظری چی‌کار می‌کنی؟|Good. Time goes faster like that.|خوبه. این‌جوری زمان زودتر می‌گذره.
+
+# A1|چمدونِ سنگین
+? Oh! This bag is very heavy. What is in it?|وای! این ساک خیلی سنگینه. توش چیه؟
+- Clothes.|لباس.|Clothes? It is moving!|لباس؟ داره تکون می‌خوره!
+- Books. Many books.|کتاب. یه عالمه کتاب.|Books! Mister Varagh will love you.|کتاب! آقای ورّاق عاشقت می‌شه.
+- My grandmother's food.|غذای مامان‌بزرگم.|Then I will carry it! What did she make?|پس من می‌آرمش! چی درست کرده؟
+? Is this small bag yours too?|این ساکِ کوچیکه هم مالِ توئه؟
+- Yes, it is.|آره.|Two bags, two hands. You are ready.|دو تا ساک، دو تا دست. آماده‌ای.
+- No, it isn't mine.|نه، مالِ من نیست.|Whose bag is it? It smells of fish!|مالِ کیه؟ بوی ماهی می‌ده!
+- It is my cat's bag.|ساکِ گربه‌مه.|The cat has a bag! First class, please.|گربه ساک داره! درجه یک، لطفاً.
+! You are going on a trip. What is in your bag?|داری می‌ری سفر. تو ساکت چیه؟|You forgot your toothbrush! Everybody does.|مسواکت یادت رفت! یادِ همه می‌ره.
+
+# A1|سکوی شماره...
+? You need platform two. Do you know where it is?|باید بری سکوی دو. می‌دونی کجاست؟
+- No, sorry.|نه، ببخشید.|It is next to platform one. We have only two.|کنارِ سکوی یکه. کلاً دو تا داریم.
+- Is it on the right?|سمتِ راسته؟|Yes! On the right, behind the sleeping man.|آره! سمتِ راست، پشتِ آقایی که خوابیده.
+- Yes, I can see it from here.|آره، از این‌جا می‌بینمش.|Good eyes! Can you see a train too?|چه چشم‌هایی! قطار هم می‌بینی؟
+? And where is the toilet? People ask me all day!|و دستشویی کجاست؟ از صبح تا شب ازم می‌پرسن!
+- It is over there.|اون‌جاست.|Thank you! Now you have my job.|ممنون! حالا شغلِ من مالِ توئه.
+- Go straight, then turn left.|مستقیم برو، بعد بپیچ چپ.|Perfect! You speak like a real map.|عالی! مثلِ یه نقشه‌ی واقعی حرف می‌زنی.
+- Follow the people who are running.|دنبالِ کسایی برو که دارن می‌دون.|Ha! That always works.|ها! همیشه جواب می‌ده.
+! How do I go from here to the big square?|از این‌جا چطور برم میدونِ بزرگ؟|Thank you! If I get lost, I will blame you.|ممنون! اگه گم شدم، تقصیرِ توئه.
+
+# A1|صندلی کنار پنجره
+? Do you want a window seat?|صندلیِ کنارِ پنجره می‌خوای؟
+- Yes, please.|آره، لطفاً.|Good! You can say hello to the cows.|خوبه! می‌تونی به گاوها سلام کنی.
+- No, thank you.|نه، ممنون.|You don't like windows? Then sit next to me.|پنجره دوست نداری؟ پس بشین کنارِ من.
+- I want a seat near the food.|صندلیِ نزدیکِ غذا می‌خوام.|Seat eleven! The tea man stops there first.|صندلیِ یازده! چای‌فروش اول اون‌جا وامی‌سته.
+? Somebody is in your seat! What do you say?|یکی رو صندلیت نشسته! چی می‌گی؟
+- Excuse me, this is my seat.|ببخشید، این صندلیِ منه.|Very good. Clear and polite.|خیلی خوبه. روشن و مؤدبانه.
+- It's OK. I can stand.|عیبی نداره. می‌تونم وایسم.|You are too kind! It is nine hours!|زیادی مهربونی! نُه ساعت راهه!
+- Can we share it?|می‌شه با هم بشینیم؟|One seat, two people. Do you know him?|یه صندلی، دو نفر. می‌شناسیش؟
+! What can you see from your window at home?|از پنجره‌ی خونه‌تون چی می‌بینی؟|Better than my window. I see a wall.|از پنجره‌ی من بهتره. من یه دیوار می‌بینم.
+
+# A1|گم‌شده‌ها
+? This is the lost property room. We have forty-three umbrellas! Did you lose something?|این اتاقِ اشیای گم‌شده‌ست. چهل و سه تا چتر داریم! چیزی گم کرده‌ای؟
+- Yes, my umbrella.|آره، چترم.|What colour is it? Black? They are all black!|چه رنگیه؟ مشکی؟ همه‌شون مشکی‌ان!
+- Yes, my phone.|آره، گوشیم.|It is ringing in this box. It's your mum.|داره تو این جعبه زنگ می‌خوره. مامانته.
+- No, I only want to look.|نه، فقط می‌خوام نگاه کنم.|Look! We have a trumpet, a wig and one skate.|نگاه کن! یه ترومپت، یه کلاه‌گیس و یه لنگه اسکیت داریم.
+? Here is a very small shoe. Who lost it?|این یه کفشِ خیلی کوچیکه. کی گمش کرده؟
+- A baby.|یه نی‌نی.|A baby with one cold foot. Poor thing!|یه نی‌نی با یه پای یخ. طفلکی!
+- A doll.|یه عروسک.|A doll was here on Monday! She looked angry.|دوشنبه یه عروسک این‌جا بود! عصبانی به نظر می‌اومد.
+- Somebody very, very short.|یه آدمِ خیلی خیلی کوتاه.|We will look under the seats!|زیرِ صندلی‌ها رو می‌گردیم!
+! What did you lose? Where was it?|چی گم کردی؟ کجا بود؟|Things are always in the last place you look.|چیزها همیشه تو آخرین جایی‌ان که می‌گردی.
+
+# A1|با کی سفر می‌کنی؟
+? Who do you like to travel with?|دوست داری با کی سفر کنی؟
+- With my family.|با خونواده‌م.|Family! Six people, twelve bags, one phone charger.|خونواده! شش نفر، دوازده تا ساک، یه شارژر.
+- With my best friend.|با بهترین رفیقم.|You laugh all the way. And nobody sleeps.|کلِ راه می‌خندین. هیچ‌کس هم نمی‌خوابه.
+- Alone, with my music.|تنها، با آهنگ‌هام.|Alone! Nobody eats your snacks.|تنها! کسی خوراکی‌هات رو نمی‌خوره.
+? What do you eat on the train?|تو قطار چی می‌خوری؟
+- A sandwich.|ساندویچ.|With eggs? Please open the window.|با تخم‌مرغ؟ لطفاً پنجره رو باز کن.
+- Fruit and nuts.|میوه و آجیل.|You are the person everybody wants to sit next to.|تو همون کسی هستی که همه می‌خوان کنارش بشینن.
+- Everything. I start before the train starts.|همه‌چی. قبل از راه افتادنِ قطار شروع می‌کنم.|Me too! At home, I eat half of it in the taxi.|منم! نصفش رو تو تاکسی می‌خورم.
+! Tell me about a trip with your family or friends.|از یه سفر با خونواده یا دوستات بگو.|I can see the photo in my head!|عکسش اومد جلوی چشمم!
+
+# A1|قانون‌های من
+? My station has rules. Rule one: no running! Can you guess rule two?|ایستگاهم قانون داره. قانونِ یک: دویدن ممنوع! می‌تونی قانونِ دو رو حدس بزنی؟
+- No smoking.|سیگار ممنوع.|Correct! And no singing after ten.|درسته! بعد از ده هم آواز ممنوع.
+- No animals.|حیوون ممنوع.|Animals are OK. Last week I had a chicken in first class.|حیوون عیبی نداره. هفته‌ی پیش تو درجه یک مرغ داشتیم.
+- No kissing!|بوسیدن ممنوع!|Two minutes only. It is a station!|فقط دو دقیقه. بالاخره ایستگاهه!
+? Can you stand behind the yellow line, please?|می‌شه پشتِ خطِ زرد وایسی، لطفاً؟
+- Of course.|حتماً.|Thank you! You are my favourite passenger.|ممنون! مسافرِ محبوبمی.
+- Which yellow line?|کدوم خطِ زرد؟|Hmm. It was yellow in the spring.|هوم. بهار زرد بود.
+- Yes, but my shoes are very long.|آره، ولی کفش‌هام خیلی درازن.|Then your shoes stand on the line, and you stand behind it.|پس کفش‌هات رو خط وایسن، خودت پشتش.
+! What is one rule in your house?|یه قانونِ خونه‌تون رو بگو.|A good rule. I will write it on my board.|قانونِ خوبیه. رو تخته‌م می‌نویسمش.
+
+# A1|کلاهِ رسمی
+? Do you like my uniform? It is new!|لباسِ فرمم رو دوست داری؟ نوئه!
+- Yes, it is very nice.|آره، خیلی قشنگه.|Thank you! It has seven pockets and seven pens.|ممنون! هفت تا جیب داره و هفت تا خودکار.
+- The hat is beautiful.|کلاهش خوشگله.|The hat is the boss. I only stand under it.|رئیس کلاهه‌ست. من فقط زیرش وایسادم.
+- You look like a pilot.|شبیهِ خلبان‌هایی.|A pilot! And my train is my plane. A slow one.|خلبان! قطارم هم هواپیمامه. یه کمی کند.
+? Do you wear a uniform at work or at school?|تو سرِ کار یا مدرسه فرم می‌پوشی؟
+- Yes, I do.|آره.|What colour? I hope it isn't brown.|چه رنگی؟ امیدوارم قهوه‌ای نباشه.
+- No, I wear my own clothes.|نه، لباسِ خودم رو می‌پوشم.|So every morning you ask, "What do I wear?"|پس هر روز صبح می‌پرسی «چی بپوشم؟»
+- My pyjamas are my uniform.|پیژامه‌م فرممه.|Comfortable! Do you have a badge on them?|چه راحت! نشان هم روش داری؟
+! What are you wearing today?|امروز چی پوشیدی؟|Very stylish! You need a hat like mine.|چه خوش‌تیپ! یه کلاه مثلِ مالِ من لازم داری.
+
+# A1|خداحافظی روی سکو
+? Look at those two people. They are saying goodbye. How do they feel?|اون دو نفر رو ببین. دارن خداحافظی می‌کنن. چه حسی دارن؟
+- They are sad.|غمگینن.|Yes. But wait. He is only going to the shop.|آره. ولی صبر کن. فقط داره می‌ره تا مغازه.
+- They are in love.|عاشق همدیگه‌ن.|I see it every day. I always have a tissue.|هر روز می‌بینم. همیشه دستمال دارم.
+- She is happy. Now the sofa is hers.|خانومه خوشحاله. حالا مبل مالِ خودشه.|Ha! Look, she is dancing!|ها! ببین، داره می‌رقصه!
+? When you say goodbye, what do you say?|موقعِ خداحافظی چی می‌گی؟
+- See you soon!|به زودی می‌بینمت!|I like "soon". It is a happy word.|از «به زودی» خوشم می‌آد. کلمه‌ی شادیه.
+- Take care.|مواظبِ خودت باش.|Two small words, and a warm coat inside them.|دو تا کلمه‌ی کوچیک، با یه پالتوی گرم توشون.
+- Call me when you arrive.|رسیدی زنگ بزن.|Every mother in the world says that!|همه‌ی مامان‌های دنیا همین رو می‌گن!
+! Who do you miss? Where is that person now?|دلت برای کی تنگ شده؟ الان کجاست؟|Send a message today. It arrives faster than my train.|امروز یه پیام بفرست. از قطارِ من زودتر می‌رسه.
+
+# A1|اعلامِ ایستگاه
+? I must speak on the loudspeaker. Can you help me? What do I say first?|باید تو بلندگو حرف بزنم. کمکم می‌کنی؟ اول چی بگم؟
+- Good evening, everybody.|شبِ همگی به‌خیر.|Good evening! ... It is morning. They are laughing.|شب به‌خیر! ... صبحه. دارن می‌خندن.
+- Attention, please!|توجه، لطفاً!|Attention, please! ... Oh, the chef thought it was for him.|توجه، لطفاً! ... اوه، آشپز فکر کرد با اونه.
+- One, two, three, test.|یک، دو، سه، امتحان می‌کنیم.|Test, test! Now three people are looking for the test.|امتحان، امتحان! حالا سه نفر دارن دنبالِ امتحان می‌گردن.
+? Now the train. When is it coming?|حالا قطار. کِی می‌آد؟
+- In five minutes.|پنج دقیقه‌ی دیگه.|"In five minutes." I say it every hour.|«پنج دقیقه‌ی دیگه». هر ساعت همین رو می‌گم.
+- At a quarter past four.|ساعتِ چهار و ربع.|Quarter past four! But I don't say the day.|چهار و ربع! ولی نمی‌گم چه روزی.
+- We are sorry. The train is sleeping.|متأسفیم. قطار خوابه.|They are clapping! They like the truth.|دارن دست می‌زنن! از راستگویی خوششون می‌آد.
+! Say something on the loudspeaker to the whole city!|یه چیزی تو بلندگو به کلِ شهر بگو!|Wow! Somebody on the beach said "me too"!|وای! یکی از تو ساحل گفت «منم همین‌طور»!
+
+# A1|روزِ تعطیلِ من
+? Tomorrow is my day off! What shall I do?|فردا روزِ تعطیلمه! چی‌کار کنم؟
+- Sleep all day.|کلِ روز بخواب.|Good! No clock, no whistle, no hat.|خوبه! نه ساعت، نه سوت، نه کلاه.
+- Go to the beach.|برو ساحل.|The beach! I will look at the sea and say "you are on time".|ساحل! به دریا نگاه می‌کنم و می‌گم «تو سرِ وقتی».
+- Take a train.|سوارِ قطار شو.|A train? On my day off? Are you joking?|قطار؟ تو روزِ تعطیلم؟ شوخی می‌کنی؟
+? Do you want to come with me?|می‌خوای باهام بیای؟
+- Yes, I'd love to.|آره، خیلی دوست دارم.|Great! At nine. Not nine and one minute.|عالی! ساعتِ نُه. نه نُه و یک دقیقه.
+- Sorry, I'm busy.|ببخشید، کار دارم.|OK. I will send you a photo of my feet in the sea.|باشه. یه عکس از پاهام تو دریا برات می‌فرستم.
+- Yes, but I am always late.|آره، ولی من همیشه دیر می‌کنم.|Always late? Did you study with my train?|همیشه دیر؟ با قطارم هم‌کلاسی بودی؟
+! What do you do on your day off?|روزِ تعطیلت چی‌کار می‌کنی؟|Lovely. Can I put that on my timetable?|چه خوب. می‌تونم بذارمش تو برنامه‌ی حرکت؟
+
+# A2|قطار عوضی
+? A man got on the wrong train yesterday. He wanted to go to a wedding! Where did he go, do you think?|دیروز یه آقایی سوارِ قطارِ اشتباهی شد. می‌خواست بره عروسی! به نظرت کجا رفت؟
+- To another city.|یه شهرِ دیگه.|Yes, and he went to another wedding there! The food was better.|آره، اون‌جا رفت یه عروسیِ دیگه! غذاش بهتر بود.
+- To the desert.|کویر.|With a suit and a big cake! The camels were very happy.|با کت‌وشلوار و یه کیکِ بزرگ! شترها خیلی خوشحال شدن.
+- He came back here.|برگشت همین‌جا.|Our train goes in a circle. Don't tell anyone.|قطارمون دورِ خودش می‌چرخه. به کسی نگو.
+? Have you ever gone the wrong way?|تا حالا راه رو اشتباه رفته‌ای؟
+- Yes, on the metro.|آره، تو مترو.|The metro! You sit down, you relax, and you're in another life.|مترو! می‌شینی، ریلکس می‌کنی، یهو تو یه زندگیِ دیگه‌ای.
+- No, I use a map on my phone.|نه، از نقشه‌ی گوشیم استفاده می‌کنم.|My phone told me to swim across the river.|گوشیِ من گفت از رودخونه شنا کن.
+- Yes, and I found the best ice cream shop.|آره، و بهترین بستنی‌فروشی رو پیدا کردم.|You see? Sometimes the wrong train is the right one.|دیدی؟ گاهی قطارِ اشتباهی، قطارِ درسته.
+! Tell me about a day when you got lost.|از روزی بگو که گم شدی.|And here you are! So you found the way.|و الان این‌جایی! پس راه رو پیدا کردی.
+
+# A2|همسفرِ پرحرف
+? The man next to you talks and talks. The trip is six hours. What do you do?|آقای بغل‌دستیت یه‌ریز حرف می‌زنه. سفر هم شش ساعته. چی‌کار می‌کنی؟
+- I close my eyes.|چشم‌هام رو می‌بندم.|He will say, "Oh, are you tired? I was tired once too..."|می‌گه «اِ، خسته‌ای؟ منم یه بار خسته بودم...»
+- I listen. Maybe it's interesting.|گوش می‌دم. شاید جالب باشه.|One man told me his whole life. I cried at his wedding.|یه آقایی کلِ زندگیش رو برام گفت. سرِ عروسیش گریه کردم.
+- I talk more than he does.|من از اون بیشتر حرف می‌زنم.|Then he will close his eyes! Very clever.|اون‌وقت اون چشم‌هاش رو می‌بنده! خیلی زرنگی.
+? Now he's offering you an egg from his pocket. What do you say?|حالا داره یه تخم‌مرغ از جیبش درمی‌آره بهت تعارف می‌کنه. چی می‌گی؟
+- No, thank you. I've just eaten.|نه، ممنون. تازه غذا خوردم.|The classic! It works for everything except grandmothers.|کلاسیکه! برای همه جواب می‌ده، جز مامان‌بزرگ‌ها.
+- Thank you, that's very kind.|ممنون، لطف دارین.|Brave! How old is the egg? Don't ask.|شجاعی! تخم‌مرغه چند وقتشه؟ نپرس.
+- Do you have any salt?|نمک هم دارین؟|He has! In the other pocket!|داره! تو اون یکی جیبش!
+! Tell me about a person you met on a trip.|از کسی بگو که تو یه سفر دیدیش.|People on trains are like short stories.|آدم‌های قطار مثلِ داستان‌های کوتاهن.
+
+# A2|هتل
+? You arrive at your hotel at midnight. They say there is no room! What do you say?|نصفِ شب می‌رسی هتل. می‌گن اتاق نداریم! چی می‌گی؟
+- But I booked a room!|ولی من اتاق رزرو کرده بودم!|Good. Show them your paper. Stay calm and stay there.|خوبه. برگه‌ت رو نشون بده. آروم باش و همون‌جا بمون.
+- Is there another hotel near here?|هتلِ دیگه‌ای این نزدیکی هست؟|A practical person! Yes, but it's full of singers.|چه آدمِ عمل‌گرایی! آره، ولی پرِ خواننده‌ست.
+- Can I sleep on this sofa?|می‌تونم رو این مبل بخوابم؟|I've done that! The sofa was better than the bed.|من این کار رو کرده‌م! مبله از تخته بهتر بود.
+? OK, they found a small room. What do you ask?|خب، یه اتاقِ کوچیک پیدا کردن. چی می‌پرسی؟
+- What time is breakfast?|صبحونه ساعت چنده؟|The most important question in travel!|مهم‌ترین سؤالِ سفر!
+- Is there a window?|پنجره داره؟|There is. It looks into the kitchen.|داره. رو به آشپزخونه.
+- What is the password for the internet?|رمزِ اینترنت چیه؟|"ilovethishotel". They make you write it.|«عاشقِ این هتلم». مجبورت می‌کنن بنویسیش.
+! Describe the best or the worst place you have slept.|بهترین یا بدترین جایی که خوابیده‌ای رو توصیف کن.|I'll never complain about my bed again.|دیگه هیچ‌وقت از تختم شکایت نمی‌کنم.
+
+# A2|هواپیما یا قطار؟
+? Which is better, a train or a plane? Be careful! Look at my hat before you answer.|قطار بهتره یا هواپیما؟ مواظب باش! قبل از جواب دادن به کلاهم نگاه کن.
+- A train, of course.|معلومه، قطار.|Good answer! You can have a free pen.|جوابِ خوبی بود! یه خودکارِ مجانی مالِ تو.
+- A plane. It's much faster.|هواپیما. خیلی سریع‌تره.|Faster? You wait three hours, and then you eat a very small bread.|سریع‌تر؟ سه ساعت صبر می‌کنی، بعد یه نونِ خیلی کوچیک می‌خوری.
+- A bike, because it's always on time.|دوچرخه، چون همیشه سرِ وقته.|Ouch. That one went to my heart.|آخ. این یکی خورد به قلبم.
+? What's the best thing about a long train trip?|بهترین چیزِ سفرِ طولانی با قطار چیه؟
+- Looking out of the window.|نگاه کردن از پنجره.|It's the only cinema where the film is never the same.|تنها سینماییه که فیلمش هیچ‌وقت تکراری نیست.
+- You can walk around.|می‌تونی راه بری.|Yes! And you can visit the tea man seven times.|آره! و می‌تونی هفت بار بری پیشِ چای‌فروش.
+- Nobody can ask you to do anything.|هیچ‌کس نمی‌تونه ازت کاری بخواد.|"Sorry, I'm on a train!" The best sentence in the world.|«ببخشید، تو قطارم!» بهترین جمله‌ی دنیا.
+! How do you like to travel, and why?|دوست داری با چی سفر کنی و چرا؟|Good reasons. But the hat stays on.|دلیل‌های خوبی بود. ولی کلاه سرِ جاش می‌مونه.
+
+# A2|پلیسِ بلیت
+? I found a man without a ticket. He says his dog ate it! Do you believe him?|یه آقایی رو بدونِ بلیت پیدا کردم. می‌گه سگم خوردتش! باور می‌کنی؟
+- No, it's an old excuse.|نه، بهونه‌ی قدیمیه.|That's what I thought. But the dog looked guilty.|منم همین فکر رو کردم. ولی سگه قیافه‌ش مقصر بود.
+- Maybe. Is the dog here?|شاید. سگه این‌جاست؟|Yes. And there's a small blue paper on his nose!|آره. یه کاغذِ آبیِ کوچولو هم رو دماغشه!
+- Then the dog has to pay.|پس سگه باید پولش رو بده.|He paid with one bone. It's in my drawer.|با یه استخون حساب کرد. تو کشومه.
+? What would you do in my job?|تو جای من بودی چی‌کار می‌کردی؟
+- I would let him go.|می‌ذاشتم بره.|You have a soft heart. My boss has a hard pen.|تو دلت نرمه. خودکارِ رئیسم سفته.
+- He should buy a new ticket.|باید یه بلیتِ نو بخره.|Fair. He bought two. One for the dog.|منصفانه‌ست. دو تا خرید. یکی برای سگه.
+- I would ask him to clean the train.|ازش می‌خواستم قطار رو تمیز کنه.|He cleaned it very well! He works here now.|خیلی خوب تمیز کرد! حالا همین‌جا کار می‌کنه.
+! Tell me the best excuse you've ever heard or used.|بهترین بهونه‌ای که شنیده‌ای یا آورده‌ای رو بگو.|I'm writing it down. For my boss.|دارم یادداشت می‌کنم. برای رئیسم.
+
+# A2|سوغاتی
+? You're going home tomorrow. Who do you buy presents for?|فردا برمی‌گردی خونه. برای کی سوغاتی می‌خری؟
+- For my mother.|برای مامانم.|What does she like? Don't say "nothing". They all say "nothing".|چی دوست داره؟ نگو «هیچی». همه‌شون می‌گن «هیچی».
+- For my friends.|برای دوست‌هام.|How many friends? The train has only twelve wagons.|چند تا رفیق؟ قطار فقط دوازده تا واگن داره.
+- For myself first.|اول برای خودم.|Good! You carried the bags, after all.|آفرین! بالاخره تو بارها رو کشیدی.
+? What's a good present from this city?|از این شهر چه سوغاتی‌ای خوبه؟
+- Something from the bazaar.|یه چیزی از بازار.|Spices! Your whole bag will smell of soup.|ادویه! کلِ ساکت بوی آش می‌گیره.
+- A small carpet.|یه فرشِ کوچیک.|It flies better than a plane, they say.|می‌گن از هواپیما بهتر پرواز می‌کنه.
+- A bottle of sea air.|یه بطری هوای دریا.|Cheap, light and romantic. You're an expert.|ارزون، سبک و رمانتیک. تو کاربلدی.
+! What was the best or strangest present someone brought you from a trip?|بهترین یا عجیب‌ترین سوغاتی که برات آورده‌ن چی بوده؟|Ha! My uncle brought me hotel soap. Eleven of them.|ها! داییم برام صابونِ هتل آورد. یازده تا.
+
+# A2|اولین سفرِ تنهایی
+? I took my first trip alone when I was eighteen. My mother gave me forty sandwiches! Have you travelled alone?|هجده سالم بود که اولین بار تنها سفر رفتم. مامانم چهل تا ساندویچ بهم داد! تو تنها سفر کرده‌ای؟
+- Yes, once.|آره، یه بار.|How was it? Did you talk to yourself?|چطور بود؟ با خودت حرف زدی؟
+- No, not yet.|نه، هنوز.|Start with one day. One day and four sandwiches.|با یه روز شروع کن. یه روز و چهار تا ساندویچ.
+- Yes, and I called my mother every hour.|آره، هر ساعت هم به مامانم زنگ می‌زدم.|She was sitting next to the phone. I'm sure.|کنارِ تلفن نشسته بود. مطمئنم.
+? What was I most afraid of? Guess!|من از چی از همه بیشتر می‌ترسیدم؟ حدس بزن!
+- The dark.|تاریکی.|A little. But I had a sandwich in each hand.|یه کم. ولی تو هر دستم یه ساندویچ بود.
+- Losing your money.|گم کردنِ پولت.|It was in my shoe! I walked like a duck.|تو کفشم بود! مثلِ اردک راه می‌رفتم.
+- That you would like it and never come back.|این‌که خوشت بیاد و دیگه برنگردی.|...My mother was afraid of that. How did you know?|...مامانم از همین می‌ترسید. از کجا فهمیدی؟
+! Where would you go alone? What would you do there?|تنها کجا می‌رفتی؟ اون‌جا چی‌کار می‌کردی؟|Go! And send me a postcard. To "the hat, the station".|برو! یه کارت‌پستال هم بفرست. به نشونیِ «کلاه، ایستگاه».
+
+# A2|بچه‌ی گم‌شده
+? This little boy is lost. He isn't crying. He wants ice cream! How can I find his parents?|این پسرکوچولو گم شده. گریه هم نمی‌کنه، بستنی می‌خواد! چطور پدر و مادرش رو پیدا کنم؟
+- Ask him his name.|اسمش رو بپرس.|He says he's a dinosaur. That doesn't help.|می‌گه دایناسورم. کمکی نمی‌کنه.
+- Use the loudspeaker.|تو بلندگو بگو.|"We have a dinosaur at the ticket office." Eleven parents came!|«یه دایناسور دمِ گیشه داریم». یازده تا پدر و مادر اومدن!
+- Buy him an ice cream and wait here.|یه بستنی براش بخر و همین‌جا صبر کن.|His parents found the ice cream first, and then the boy.|پدر و مادرش اول بستنی رو پیدا کردن، بعد پسره رو.
+? What did your parents tell you to do if you were lost?|پدر و مادرت می‌گفتن اگه گم شدی چی‌کار کنی؟
+- Stay in one place.|یه جا بمونم.|The best rule. Don't move, and look for a hat like mine.|بهترین قانون. تکون نخور و دنبالِ یه کلاه مثلِ مالِ من بگرد.
+- Remember our phone number.|شماره‌مون رو یادم باشه.|I still remember mine. The phone is gone, but the number is here.|من هنوز مالِ خودمون رو یادمه. تلفنش دیگه نیست، ولی شماره‌ش این‌جاست.
+- They told me not to get lost!|می‌گفتن گم نشو!|Ha! Very useful advice. Thank you, dad!|ها! چه نصیحتِ به‌دردبخوری. ممنون، بابا!
+! What were you like as a child?|بچه بودی چه‌جوری بودی؟|I think I met you once, near the ice cream.|فکر کنم یه بار دیدمت، نزدیکِ بستنی‌ها.
+# A2|چوبِ خطِ تأخیر
+? People are angry because the train is two hours late. What can I tell them?|مردم عصبانی‌ان چون قطار دو ساعت دیر کرده. بهشون چی بگم؟
+- I'm sorry for the delay.|بابتِ تأخیر عذر می‌خوام.|I say it so often that my cat says it too.|این‌قدر می‌گمش که گربه‌م هم یاد گرفته.
+- Give everybody free tea.|به همه چای مجانی بده.|Now nobody wants to leave! They like it here.|حالا هیچ‌کس نمی‌خواد بره! خوششون اومده.
+- Tell them the train is shy.|بگو قطار خجالتیه.|One little girl went to the track and said, "Don't be afraid!"|یه دختر کوچولو رفت لبِ ریل و گفت «نترس!».
+? How do you feel when you have to wait?|وقتی باید منتظر بمونی چه حسی داری؟
+- I get angry quickly.|زود عصبانی می‌شم.|Then never come on a Tuesday.|پس هیچ‌وقت سه‌شنبه نیا.
+- It's OK if I have a book.|اگه کتاب داشته باشم عیبی نداره.|A book is the best train. It always leaves on time.|کتاب بهترین قطاره. همیشه سرِ وقت راه می‌افته.
+- I look at people and invent stories about them.|آدم‌ها رو نگاه می‌کنم و براشون قصه می‌سازم.|Me too! That man is a secret king. Look at his socks.|منم! اون آقا یه پادشاهِ مخفیه. جورابش رو ببین.
+! What was the longest time you had to wait for something?|طولانی‌ترین زمانی که منتظرِ چیزی موندی چقدر بود؟|You could work here! You have the talent.|تو می‌تونی این‌جا کار کنی! استعدادش رو داری.
+
+# A2|نقشه‌ی کشور
+? I'm putting a new map on the wall. Where is your city, in the north or in the south?|دارم یه نقشه‌ی نو می‌زنم به دیوار. شهرِ تو کجاست، شمال یا جنوب؟
+- In the north.|شمال.|The north! Rain, trees and good rice.|شمال! بارون و درخت و برنجِ خوب.
+- In the south.|جنوب.|The south! Hot days and warm people.|جنوب! روزهای گرم و آدم‌های خون‌گرم.
+- In the middle, far from everything.|وسط، دور از همه‌چی.|In the middle you are the same distance from every party.|وسط که باشی، فاصله‌ت تا همه‌ی مهمونی‌ها یکیه.
+? How far is it from here?|از این‌جا چقدر راهه؟
+- About two hours by car.|با ماشین حدودِ دو ساعت.|Two hours! With my train, two days. But what a view!|دو ساعت! با قطارِ من دو روز. ولی چه منظره‌ای!
+- I don't know. I always sleep on the way.|نمی‌دونم. همیشه تو راه خوابم.|Then for you it's five minutes.|پس برای تو پنج دقیقه‌ست.
+- Far enough to miss my mother's cooking.|اون‌قدر که دلم برای دست‌پختِ مامانم تنگ بشه.|That is the real way to measure a country.|راهِ درستِ اندازه گرفتنِ یه کشور همینه.
+! What should visitors see and eat in your city?|مسافرها تو شهرِ تو چی باید ببینن و بخورن؟|I'm putting a gold star on it. On the map!|یه ستاره‌ی طلایی می‌زنم روش. رو نقشه!
+
+# A2|گربه‌ی ایستگاه
+? This cat has lived in the station for nine years. She has never taken a train! Why not, do you think?|این گربه نُه ساله تو ایستگاه زندگی می‌کنه. هیچ‌وقت سوارِ قطار نشده! به نظرت چرا؟
+- She likes it here.|این‌جا رو دوست داره.|Warm chairs, free fish. Who needs Paris?|صندلیِ گرم، ماهیِ مجانی. کی پاریس لازم داره؟
+- She is waiting for somebody.|منتظرِ کسیه.|I think so too. Every evening she sits at the same door.|منم همین فکر رو می‌کنم. هر غروب دمِ همون در می‌شینه.
+- She has read the timetable.|برنامه‌ی حرکت رو خونده.|Smart cat! She knows the truth.|گربه‌ی باهوشیه! حقیقت رو می‌دونه.
+? What name would you give her?|چه اسمی براش می‌ذاشتی؟
+- Ticket.|بلیت.|Ticket! Now people shout "I lost my ticket", and she runs.|بلیت! حالا مردم داد می‌زنن «بلیتم گم شد»، اونم می‌دوئه.
+- Madam.|خانم.|Madam! Yes, she walks like a queen.|خانم! آره، مثلِ ملکه‌ها راه می‌ره.
+- Ten Past Four, because she always comes then.|چهار و ده دقیقه، چون همیشه همون موقع می‌آد.|Finally! Something in this station is on time.|بالاخره یه چیز تو این ایستگاه سرِ وقته.
+! Do you like cats or dogs more? Why?|گربه رو بیشتر دوست داری یا سگ؟ چرا؟|She heard you. She'll think about it.|شنید چی گفتی. درباره‌ش فکر می‌کنه.
+
+# A2|تعمیر ریل
+? The track is broken! There's a big hole. How shall we fix it?|ریل خراب شده! یه سوراخِ گنده داره. چطور درستش کنیم؟
+- Call an engineer.|به مهندس زنگ بزن.|He's coming by train. Oh no...|با قطار داره می‌آد. ای وای...
+- Put a big stone in it.|یه سنگِ بزرگ بذار توش.|The coach has a stone that he uses as a chair!|مربیِ فوتبال یه سنگ داره که صندلیشه!
+- Paint it, and call it art.|رنگش کن و بگو هنره.|People are taking photos of it already!|مردم از همین الان دارن ازش عکس می‌گیرن!
+? Can you repair things yourself?|تو خودت بلدی چیزی رو تعمیر کنی؟
+- Yes, small things.|آره، چیزهای کوچیک.|Small things are the heart of everything. A screw is a king.|چیزهای کوچیک قلبِ همه‌چی‌ان. پیچ پادشاهه.
+- No, I break them more.|نه، بدترش می‌کنم.|That's also a skill. My uncle makes money from people like you.|اونم یه مهارته. داییم از آدم‌هایی مثلِ تو پول درمی‌آره.
+- I watch a video first, and then I call my dad.|اول یه ویدیو می‌بینم، بعد به بابام زنگ می‌زنم.|Dads! They come with one tool, and it's always the right one.|باباها! با یه آچار می‌آن، همیشه هم همون درسته‌ست.
+! What did you fix or break last?|آخرین چیزی که درست کردی یا شکستی چی بود؟|Well, at least you touched it with love.|خب، حداقل با محبت بهش دست زدی.
+
+# A2|شبِ ایستگاه
+? At night the station is very quiet. I hear steps, but nobody is there! What is it?|شب‌ها ایستگاه خیلی ساکته. صدای پا می‌آد ولی کسی نیست! چیه؟
+- A ghost!|روح!|A ghost with a suitcase! I heard the wheels.|روحِ چمدون‌به‌دست! صدای چرخش رو شنیدم.
+- It's only the wind.|فقط باده.|You're right. The wind wears heavy shoes.|راست می‌گی. باد کفشِ سنگین می‌پوشه.
+- It's the cat with your boots on.|گربه‌ست، با چکمه‌های تو.|My boots! So that's why they smell of fish!|چکمه‌هام! پس برای همین بوی ماهی می‌دن!
+? What were you doing last night at midnight?|دیشب نصفِ شب داشتی چی‌کار می‌کردی؟
+- I was sleeping.|خواب بودم.|Good for you! I was counting suitcases.|خوش به حالت! من داشتم چمدون می‌شمردم.
+- I was watching a film.|داشتم فیلم می‌دیدم.|A scary one? I live in one.|ترسناک؟ من خودم تو یکیش زندگی می‌کنم.
+- I was looking for something sweet in the kitchen.|تو آشپزخونه دنبالِ یه چیزِ شیرین می‌گشتم.|So the steps were yours!|پس صدای پا مالِ تو بود!
+! Tell me a scary or strange thing that happened at night.|یه اتفاقِ ترسناک یا عجیبِ شبونه رو تعریف کن.|Stay here with me until the sun comes up!|تا آفتاب دربیاد همین‌جا پیشم بمون!
+
+# A2|جشنِ صدسالگیِ ایستگاه
+? The station is a hundred years old next week. We want to have a party! What do we need?|هفته‌ی دیگه ایستگاه صدساله می‌شه. می‌خوایم جشن بگیریم! چی لازم داریم؟
+- Music and a big cake.|موسیقی و یه کیکِ بزرگ.|A cake like a train! It will come late, of course.|کیکِ قطاری! البته دیر می‌رسه.
+- Old photos on the walls.|عکس‌های قدیمی رو دیوار.|In one of them, a man is waiting. He's still here, I think.|تو یکیشون یه آقایی منتظر وایساده. فکر کنم هنوز همین‌جاست.
+- A train that comes on time, just once.|یه قطار که فقط یه بار سرِ وقت بیاد.|Don't ask for magic! It's a small party.|معجزه نخواه! جشنِ کوچیکیه.
+? What was life like a hundred years ago?|صد سال پیش زندگی چه‌جوری بود؟
+- People were less busy.|مردم کمتر گرفتار بودن.|They wrote long letters and took long lunches.|نامه‌های بلند می‌نوشتن و ناهارهای طولانی می‌خوردن.
+- It was much harder.|خیلی سخت‌تر بود.|Yes. My grandmother washed clothes in the river in winter.|آره. مامان‌بزرگم زمستون تو رودخونه رخت می‌شست.
+- There were no phones, so people looked at each other.|گوشی نبود، پس مردم همدیگه رو نگاه می‌کردن.|And they fell in love on platform two. It's in our book!|و رو سکوی دو عاشق می‌شدن. تو دفترمون نوشته!
+! What will this city be like in a hundred years?|این شهر صد سالِ دیگه چه‌جوریه؟|And the train will still be late. I'm sure of it.|و قطار هنوز هم دیر می‌کنه. مطمئنم.
+
+# B1|پروازِ لغوشده
+? Your flight has been cancelled, and you have to spend the night at the airport. What would you do first?|پروازت لغو شده و باید شب رو تو فرودگاه بگذرونی. اول چی‌کار می‌کردی؟
+- I'd look for a comfortable chair.|دنبالِ یه صندلیِ راحت می‌گشتم.|They don't exist. Airport chairs were invented by angry people.|وجود نداره. صندلیِ فرودگاه رو آدم‌های عصبانی اختراع کرده‌ن.
+- I'd ask the airline for a hotel.|از شرکتِ هواپیمایی هتل می‌خواستم.|Very good! Many people don't know they can ask.|خیلی خوبه! خیلی‌ها نمی‌دونن می‌شه خواست.
+- I'd make friends with the person next to the power socket.|با کسی که بغلِ پریزِ برقه رفیق می‌شدم.|The king of the airport! You understand modern life.|پادشاهِ فرودگاه! تو زندگیِ مدرن رو می‌فهمی.
+? Now imagine you've missed something important because of it. How do you explain it?|حالا فکر کن به خاطرش یه کارِ مهم رو از دست داده‌ای. چطور توضیح می‌دی؟
+- I'd just tell them the truth.|فقط راستش رو می‌گفتم.|With a photo of the board. People believe photos.|با یه عکس از تابلوی پروازها. مردم عکس رو باور می‌کنن.
+- I'd say sorry and suggest another day.|عذرخواهی می‌کردم و یه روزِ دیگه پیشنهاد می‌دادم.|Short, polite, and with a solution. Are you free on Mondays?|کوتاه، مؤدبانه و با راه‌حل. دوشنبه‌ها وقت داری؟
+- I'd make the story so funny that they'd forgive me.|این‌قدر بامزه تعریفش می‌کردم که ببخشنم.|I once got a free dinner that way!|من یه بار همین‌جوری شامِ مجانی گیرم اومد!
+! Tell me about a travel plan that went completely wrong.|از یه برنامه‌ی سفر بگو که کاملاً خراب شد.|Terrible trips make wonderful stories. That's the deal.|سفرِ بد، قصه‌ی خوب می‌سازه. قرارش همینه.
+
+# B1|نقشه یا گوشی؟
+? I still sell paper maps, but nobody has bought one since last year. Should I stop?|هنوز نقشه‌ی کاغذی می‌فروشم، ولی از پارسال کسی نخریده. دیگه نفروشم؟
+- Yes, everyone uses their phone.|آره، همه از گوشی استفاده می‌کنن.|And when the battery dies, they come to me with big eyes.|و وقتی شارژشون تموم می‌شه، با چشم‌های گِرد می‌آن پیشِ من.
+- No, some people still love them.|نه، بعضی‌ها هنوز عاشقشن.|You can't put a phone on your wall and dream.|گوشی رو که نمی‌شه بزنی به دیوار و خیال ببافی.
+- Sell them as wrapping paper.|به عنوانِ کاغذِ کادو بفروششون.|I've sold thirty since this morning! You're a genius!|از صبح تا حالا سی تا فروختم! تو نابغه‌ای!
+? Are you good at finding your way?|تو پیدا کردنِ راه خوبی؟
+- Yes, I never get lost.|آره، هیچ‌وقت گم نمی‌شم.|You have a pigeon in your family, I think.|فکر کنم تو خونواده‌تون کبوتر دارین.
+- No, I get lost in shopping centres.|نه، تو مرکزِ خرید هم گم می‌شم.|Everybody does! They're built that way on purpose.|همه گم می‌شن! عمداً این‌جوری می‌سازنشون.
+- I'd rather ask people than look at a map.|ترجیح می‌دم از مردم بپرسم تا به نقشه نگاه کنم.|And you get a story with every answer. Good choice.|و با هر جواب یه قصه هم گیرت می‌آد. انتخابِ خوبیه.
+! Explain how to get to your favourite place in your city.|توضیح بده چطور می‌شه به جای محبوبت تو شهرت رسید.|I was with you until the third turn. Is there a train?|تا پیچِ سوم باهات بودم. قطار نداره؟
+
+# B1|مسافرِ همیشگی
+? An old man comes here every evening, buys a ticket and never gets on the train. What do you think his story is?|یه پیرمرد هر غروب می‌آد این‌جا، بلیت می‌خره و هیچ‌وقت سوار نمی‌شه. به نظرت قصه‌ش چیه؟
+- He's lonely and likes the noise.|تنهاست و سروصدا رو دوست داره.|That's what I thought. So I put a chair there for him.|منم همین فکر رو کردم. برای همین یه صندلی براش گذاشتم.
+- He's waiting for someone who never came.|منتظرِ کسیه که هیچ‌وقت نیومد.|He told me once. She'd said "the evening train". She didn't say which year.|یه بار بهم گفت. اون خانوم گفته بوده «با قطارِ عصر». نگفته بوده چه سالی.
+- Maybe he just likes the idea that he could leave.|شاید فقط از این فکر خوشش می‌آد که می‌تونه بره.|A ticket in the pocket... Yes. I understand that very well.|بلیتِ تو جیب... آره. این رو خیلی خوب می‌فهمم.
+? Should I talk to him or leave him in peace?|باهاش حرف بزنم یا راحتش بذارم؟
+- Talk to him. Bring some tea.|باهاش حرف بزن. چای هم ببر.|We drink tea together now. He takes four sugars!|حالا با هم چای می‌خوریم. چهار تا قند می‌خوره!
+- Leave him. He looks happy enough.|ولش کن. به نظر راضی می‌آد.|You're right. Not every silence needs fixing.|راست می‌گی. هر سکوتی لازم نیست درست بشه.
+- Sit next to him and say nothing.|کنارش بشین و هیچی نگو.|I did. After ten minutes he said, "Thank you for the talk."|نشستم. بعد از ده دقیقه گفت «ممنون بابتِ گفت‌وگو».
+! Have you ever seen a stranger and wondered about their life?|تا حالا غریبه‌ای رو دیده‌ای و به زندگیش فکر کرده‌ای؟|Maybe someone is wondering about you right now.|شاید همین الان یکی داره به تو فکر می‌کنه.
+
+# B1|ویزا و مرز
+? The border officer is looking at your photo and then at you. For a long time. What do you say?|مأمورِ مرز داره به عکست نگاه می‌کنه، بعد به خودت. خیلی طولانی. چی می‌گی؟
+- It's me. I've changed my hair.|خودمم. موهام رو عوض کرده‌م.|He nodded. He changed his too, once. He understands.|سر تکون داد. اونم یه بار عوض کرده. درک می‌کنه.
+- Is there a problem, sir?|مشکلی هست، قربان؟|Calm and polite. "No problem. I just like your shirt."|آروم و مؤدبانه. «نه، فقط از پیرهنت خوشم اومده».
+- I know. It's a terrible photo.|می‌دونم. عکسِ افتضاحیه.|He laughed! He showed you his. It was worse.|خندید! مالِ خودش رو نشونت داد. بدتر بود.
+? He asks why you're visiting and how long you'll stay. What's your answer?|می‌پرسه برای چی اومدی و چقدر می‌مونی. جوابت چیه؟
+- I'm on holiday for two weeks.|برای تعطیلات اومده‌م، دو هفته.|Perfect. Short answers are the best answers there.|عالی. اون‌جا جوابِ کوتاه بهترین جوابه.
+- I'm visiting my family until the end of the month.|تا آخرِ ماه اومده‌م دیدنِ خونواده‌م.|Family! Keep their address in your hand, not in your bag.|خونواده! نشونیشون رو تو دستت نگه دار، نه تو ساک.
+- I'm here to eat, and I'll leave when I'm full.|اومدم غذا بخورم، سیر که شدم می‌رم.|I love it. But please don't really say that to him!|عاشقش شدم. ولی لطفاً واقعاً این رو بهش نگو!
+! Imagine I'm the officer. Tell me about your trip in three sentences.|فکر کن من مأمورم. سفرت رو تو سه جمله بگو.|Stamp! Welcome! Enjoy your stay!|مُهر! خوش اومدی! خوش بگذره!
+
+# B1|سفرِ ارزان
+? I have twenty coins and one free week. How can I travel cheaply?|بیست تا سکه و یه هفته وقتِ آزاد دارم. چطور ارزون سفر کنم؟
+- Travel by bus at night.|شب با اتوبوس برو.|You save a hotel! You lose your neck, but you save a hotel.|پولِ هتل می‌مونه! گردنت می‌ره، ولی پولِ هتل می‌مونه.
+- Stay with friends.|پیشِ دوست‌هات بمون.|I'll need friends in better places. Mine all live here.|باید تو جاهای بهتر رفیق داشته باشم. مالِ من همه همین‌جان.
+- Be a tourist in your own city.|تو شهرِ خودت توریست باش.|I tried it! Did you know we have a river?|امتحان کردم! خبر داشتی ما رودخونه داریم؟
+? What do you always spend too much money on when you travel?|تو سفر همیشه چی خرجت رو زیاد می‌کنه؟
+- Food, without a doubt.|غذا، بی‌بروبرگرد.|That isn't spending. That's research!|اون که خرج نیست، تحقیقه!
+- Presents for people I don't even like.|سوغاتی برای کسایی که حتی دوستشون ندارم.|Ha! Give them hotel soap.|ها! بهشون صابونِ هتل بده.
+- Small things that I'd never buy at home.|چیزهای کوچیکی که تو شهرِ خودم هیچ‌وقت نمی‌خرم.|I have a wooden spoon as tall as me. Don't ask why.|من یه قاشقِ چوبی هم‌قدِ خودم دارم. نپرس چرا.
+! Plan a cheap but perfect weekend for me.|یه آخرِ هفته‌ی ارزون ولی عالی برام برنامه‌ریزی کن.|I'm packing my hat. We leave at nine!|دارم کلاهم رو جمع می‌کنم. ساعتِ نُه راه می‌افتیم!
+
+# B1|توریستِ عصبانی
+? A tourist is angry because the sunset was "smaller than in the photos". What would you say to her?|یه توریست عصبانیه چون غروب «از عکس‌ها کوچیک‌تر» بوده. تو بودی بهش چی می‌گفتی؟
+- Photos always lie a little.|عکس‌ها همیشه یه کم دروغ می‌گن.|She showed me the photo. Yes, someone had painted the sky purple.|عکس رو نشونم داد. آره، یکی آسمون رو بنفش کرده بود.
+- Come back tomorrow. It's different every day.|فردا هم بیاین. هر روز یه جوره.|She came back! She brought a chair and stayed for a week.|برگشت! یه صندلی آورد و یه هفته موند.
+- We'll give you a bigger one next time.|دفعه‌ی بعد بزرگ‌ترش رو بهتون می‌دیم.|I wrote it in the complaints book. She was satisfied!|تو دفترِ شکایت‌ها نوشتمش. راضی شد!
+? Have you ever been disappointed by a famous place?|تا حالا یه جای معروف ناامیدت کرده؟
+- Yes, it was too crowded.|آره، زیادی شلوغ بود.|You see the back of eleven heads and one small corner of history.|پشتِ یازده تا کله رو می‌بینی و یه گوشه‌ی کوچیک از تاریخ.
+- No, I try not to expect too much.|نه، سعی می‌کنم توقعِ زیادی نداشته باشم.|Pack light, expect little. You're a real traveller.|بارِ سبک، توقعِ کم. تو یه مسافرِ واقعی هستی.
+- Yes, but the little street behind it was wonderful.|آره، ولی کوچه‌ی پشتش محشر بود.|It's always the street behind it! Always!|همیشه همون کوچه‌ی پشتیه‌ست! همیشه!
+! Which place was better than you expected, and why?|کدوم جا از اون چیزی که فکر می‌کردی بهتر بود و چرا؟|I'm writing it on my list with a green pen.|با خودکارِ سبز می‌نویسمش تو فهرستم.
+
+# B1|راننده‌ی قطار
+? Our train driver is retiring after forty years. He says he's never been to the last station! How is that possible?|راننده‌ی قطارمون بعد از چهل سال بازنشسته می‌شه. می‌گه هیچ‌وقت ایستگاهِ آخر رو ندیده! چطور ممکنه؟
+- He never got off the train.|هیچ‌وقت پیاده نشده.|Exactly! Ten minutes, and then back again. For forty years.|دقیقاً! ده دقیقه، بعد دوباره برگشت. چهل سال.
+- He's joking with you.|داره باهات شوخی می‌کنه.|I thought so. But his eyes were wet.|منم همین فکر رو کردم. ولی چشم‌هاش خیس بود.
+- We often forget to look at the places we pass every day.|ما بیشتر وقت‌ها یادمون می‌ره جاهایی که هر روز ازشون رد می‌شیم رو ببینیم.|I walked home slowly after he told me. I found a street with a lemon tree.|بعد از حرفش یواش رفتم خونه. یه کوچه پیدا کردم با یه درختِ لیمو.
+? What should we give him as a goodbye present?|هدیه‌ی خداحافظی چی بهش بدیم؟
+- A ticket to the last station.|یه بلیت به ایستگاهِ آخر.|As a passenger, by the window! We're all going to cry.|به عنوانِ مسافر، کنارِ پنجره! همه‌مون گریه‌مون می‌گیره.
+- A nice watch.|یه ساعتِ قشنگ.|A watch for our driver? That's a very dark joke.|ساعت برای راننده‌ی ما؟ شوخیِ خیلی سیاهیه.
+- A book with messages from the passengers.|یه دفتر با پیام‌های مسافرها.|One of them wrote, "I met my wife because you were late."|یکیشون نوشته «چون دیر کردی، با زنم آشنا شدم».
+! What place near your home have you never visited, and why not?|کدوم جای نزدیکِ خونه‌تونه که هیچ‌وقت نرفته‌ای و چرا؟|Go this week. That's an order from the hat.|همین هفته برو. دستورِ کلاهه.
+
+# B1|چمدان اشتباهی
+? You've picked up the wrong suitcase at the airport. Inside there are forty rubber ducks. What do you do?|تو فرودگاه چمدونِ اشتباهی رو برداشته‌ای. توش چهل تا اردکِ پلاستیکیه. چی‌کار می‌کنی؟
+- I'd take it back immediately.|فوری برش می‌گردوندم.|The owner was crying at the desk. The ducks have names!|صاحبش دمِ میز داشت گریه می‌کرد. اردک‌ها اسم دارن!
+- I'd look for a phone number inside.|توش دنبالِ شماره‌تلفن می‌گشتم.|There's a card! "If found, please keep them warm."|یه کارت هست! «اگه پیداشون کردین، لطفاً گرم نگهشون دارین».
+- I'd wonder what this person thinks of MY suitcase.|فکر می‌کردم اون آدم درباره‌ی چمدونِ من چی فکر می‌کنه.|He has your socks. He's very disappointed.|جوراب‌هات دستِ اونه. خیلی هم ناامید شده.
+? How do you make sure this doesn't happen again?|چی‌کار می‌کنی که دیگه این اتفاق نیفته؟
+- I put my name on it.|اسمم رو روش می‌نویسم.|Good. Big letters. Not only "suitcase".|خوبه. با حروفِ بزرگ. فقط ننویس «چمدون».
+- I tie something colourful to the handle.|یه چیزِ رنگی به دسته‌ش می‌بندم.|My aunt uses a red sock. Now everyone uses a red sock.|خاله‌م جورابِ قرمز می‌بنده. حالا همه جورابِ قرمز می‌بندن.
+- I travel with only one small bag.|فقط با یه ساکِ کوچیک سفر می‌کنم.|One bag, two shirts, total freedom. Teach me!|یه ساک، دو تا پیرهن، آزادیِ مطلق. یادم بده!
+! If a stranger opened your suitcase, what would they think about you?|اگه یه غریبه چمدونت رو باز می‌کرد، درباره‌ت چی فکر می‌کرد؟|I'd like that person. A little strange, but nice.|من از اون آدم خوشم می‌اومد. یه کم عجیب، ولی نازنین.
+
+# B1|زندگی تو یه کشورِ دیگه
+? My cousin moved to another country last year. She says the hardest thing is the silence on Sundays. Would you like to live abroad?|دخترعموم پارسال رفت یه کشورِ دیگه. می‌گه سخت‌ترین چیزش سکوتِ یک‌شنبه‌هاست. دوست داری خارج زندگی کنی؟
+- Yes, I want new experiences.|آره، تجربه‌ی تازه می‌خوام.|Take your curiosity, and a jar of your mother's pickles.|کنجکاویت رو ببر، با یه شیشه ترشیِ مامانت.
+- No, I'd miss home too much.|نه، دلم خیلی برای خونه تنگ می‌شد.|There's nothing wrong with roots. Trees are doing very well.|ریشه داشتن هیچ عیبی نداره. درخت‌ها حالشون خیلی خوبه.
+- For a few years, but not forever.|برای چند سال، ولی نه برای همیشه.|"Not forever" is what everyone writes on the first suitcase.|«نه برای همیشه» رو همه رو اولین چمدون می‌نویسن.
+? What would you miss that you can't put in a suitcase?|دلت برای چی تنگ می‌شد که تو چمدون جا نمی‌شه؟
+- My friends' jokes.|شوخی‌های دوست‌هام.|You can't translate them. She tried. Nobody laughed for a month.|ترجمه نمی‌شن. دخترعموم سعی کرد. یه ماه هیچ‌کس نخندید.
+- The smell of fresh bread in the morning.|بوی نونِ تازه تو صبح.|If I could sell that in a bottle, I'd buy a better train.|اگه می‌تونستم اون رو تو شیشه بفروشم، یه قطارِ بهتر می‌خریدم.
+- Being understood without having to explain myself.|این‌که بدونِ توضیح دادن فهمیده بشم.|...I'll call my cousin tonight. Thank you.|...امشب به دخترعموم زنگ می‌زنم. ممنون.
+! What advice would you give to somebody who has just moved to a new city?|به کسی که تازه رفته یه شهرِ جدید چه توصیه‌ای می‌کنی؟|I'll send her that. With pickles.|این رو براش می‌فرستم. با ترشی.
+
+# B1|بلندگوی شکایت
+? This is the complaints box. Listen: "Your station is too quiet. I can't sleep." How should I answer?|این صندوقِ شکایت‌هاست. گوش کن: «ایستگاهتون زیادی ساکته، خوابم نمی‌بره.» چی جواب بدم؟
+- Tell him to bring a radio.|بگو رادیو بیاره.|Next letter: "Someone has brought a radio. I can't sleep."|نامه‌ی بعدی: «یکی رادیو آورده، خوابم نمی‌بره».
+- Say that you'll look into it.|بگو پیگیری می‌کنیم.|"We will look into it." The most beautiful sentence in the world!|«پیگیری می‌کنیم». قشنگ‌ترین جمله‌ی دنیا!
+- Invite him to your office for tea.|برای چای دعوتش کن دفترت.|He came, he sat down, and he fell asleep in one minute.|اومد، نشست، یه دقیقه‌ای خوابش برد.
+? When was the last time you complained about something?|آخرین بار کی از چیزی شکایت کردی؟
+- Last week, in a shop.|هفته‌ی پیش، تو یه مغازه.|Did you stay calm? The calm ones always win.|آروم موندی؟ آروم‌ها همیشه می‌برن.
+- I never complain. I just don't go back.|هیچ‌وقت شکایت نمی‌کنم. فقط دیگه برنمی‌گردم.|That's worse! They'll never know why.|این که بدتره! هیچ‌وقت نمی‌فهمن چرا.
+- This morning, about the weather.|امروز صبح، از هوا.|I have forty letters about the weather. I look into them.|چهل تا نامه درباره‌ی هوا دارم. پیگیرشونم.
+! Make a polite complaint to me about something in this city.|یه شکایتِ مؤدبانه از یه چیزِ این شهر به من بکن.|Thank you. We will look into it. No, really, I will!|ممنون. پیگیری می‌کنیم. نه، جدی، پیگیری می‌کنم!
+
+# B1|سفر با بچه
+? A mother with three children has to travel for nine hours. How can I help her survive?|یه مامان با سه تا بچه باید نُه ساعت سفر کنه. چطور کمکش کنم دووم بیاره؟
+- Give the children paper and pens.|به بچه‌ها کاغذ و خودکار بده.|They drew on the paper, on the window and on a sleeping man.|رو کاغذ کشیدن، رو پنجره هم، رو یه آقای خوابیده هم.
+- Tell them a very long story.|یه قصه‌ی خیلی طولانی براشون بگو.|I've started one about a cat who runs a station. They want part twelve.|یکی شروع کردم درباره‌ی گربه‌ای که رئیسِ ایستگاهه. قسمتِ دوازده رو می‌خوان.
+- Hold the baby while she has a cup of tea.|بچه رو بگیر تا یه لیوان چای بخوره.|She drank it hot! She said it was the first time in two years.|داغ خوردش! گفت بعد از دو سال اولین باره.
+? What did you do on long trips when you were little?|بچه بودی تو سفرهای طولانی چی‌کار می‌کردی؟
+- I asked "Are we there yet?"|می‌پرسیدم «هنوز نرسیدیم؟»|Every four minutes! I hear it in my sleep.|هر چهار دقیقه! تو خوابم هم می‌شنومش.
+- I fought with my brother about the window.|با داداشم سرِ پنجره دعوا می‌کردم.|The great window wars. Did he win?|جنگ‌های بزرگِ پنجره. اون برد؟
+- I pretended to sleep so that my dad would carry me.|خودم رو به خواب می‌زدم که بابام بغلم کنه.|They always know, you see. And they carry you anyway.|می‌دونی، همیشه می‌فهمن. و باز هم بغلت می‌کنن.
+! What is your favourite travel memory from childhood?|بهترین خاطره‌ی سفرِ بچگیت چیه؟|You smiled the whole time. That's a first-class memory.|تمامِ مدت لبخند زدی. این یه خاطره‌ی درجه‌یکه.
+
+# B1|قطار سریع‌السیر
+? They want to replace our old train with one that does the trip in an hour instead of nine. Are you for it or against it?|می‌خوان به‌جای قطارِ قدیمیمون یکی بیارن که راه رو به‌جای نُه ساعت، یه ساعته بره. موافقی یا مخالف؟
+- For it! Time is valuable.|موافق! وقت باارزشه.|What would you do with the other eight hours? Be honest!|با هشت ساعتِ دیگه چی‌کار می‌کردی؟ راستش رو بگو!
+- Against it. The old one has a soul.|مخالف. قدیمیه روح داره.|It does. It also has a bird living in wagon four.|داره. تو واگنِ چهارش هم یه پرنده زندگی می‌کنه.
+- Keep both, one for people in a hurry and one for people in love.|هر دو رو نگه دارین، یکی برای عجول‌ها، یکی برای عاشق‌ها.|I'll put that in my letter to the minister. Word for word!|این رو می‌نویسم تو نامه‌م به وزیر. کلمه به کلمه!
+? Do you think life is too fast these days?|فکر می‌کنی این روزها زندگی زیادی تنده؟
+- Yes, I can't keep up.|آره، بهش نمی‌رسم.|Then sit on my bench. It hasn't moved since it was built.|پس بشین رو نیمکتِ من. از روزی که ساخته‌نش تکون نخورده.
+- No, I like it fast.|نه، تندش رو دوست دارم.|You'd get on with my new clock. It runs ahead of everybody.|با ساعتِ نوی من جور می‌شی. از همه جلو می‌زنه.
+- It's fast when I'm happy and slow in a queue.|وقتی خوشحالم تنده، تو صف کند.|Somebody won a big prize for saying that in a longer way.|یکی همین رو طولانی‌تر گفت و جایزه‌ی بزرگی گرفت.
+! What would you like to do more slowly in your life?|چی رو تو زندگیت دوست داری آروم‌تر انجام بدی؟|Do it on Sunday. Turn your watch around first.|یک‌شنبه انجامش بده. اول ساعتت رو برعکس ببند.
+
+# B1|نامه‌ی عاشقانه تو قطار
+? I found a love letter on seat fourteen. There's no name on it. What should I do with it?|رو صندلیِ چهارده یه نامه‌ی عاشقانه پیدا کردم. اسم نداره. باهاش چی‌کار کنم؟
+- Read it on the loudspeaker.|تو بلندگو بخونش.|I read one line. Three men and the ticket cat came running!|یه خطش رو خوندم. سه تا آقا و گربه‌ی ایستگاه دویدن!
+- Put it on the board without reading it.|بدونِ خوندن بزنش رو تابلو.|You're a gentleman, or a lady. Either way, well done.|چه آدمِ باشخصیتی هستی. آفرین.
+- Leave it on the seat. The right person may come back.|بذارش همون‌جا رو صندلی. شاید صاحبش برگرده.|She came back! She'd left it there on purpose. For the tea man!|برگشت! عمداً اون‌جا گذاشته بودش. برای چای‌فروش!
+? Have you ever written a letter by hand?|تا حالا با دست نامه نوشته‌ای؟
+- Yes, to a friend.|آره، برای یه دوست.|Your friend still has it. In a box, under something heavy.|رفیقت هنوز داردش. تو یه جعبه، زیرِ یه چیزِ سنگین.
+- No, only messages.|نه، فقط پیام.|Try one. A message says "I'm here". A letter says "I sat down for you".|یکی بنویس. پیام می‌گه «من هستم». نامه می‌گه «برات وقت گذاشتم».
+- Yes, but I was too shy to send it.|آره، ولی خجالت کشیدم بفرستمش.|The world is full of brave letters in drawers.|دنیا پر از نامه‌های شجاعیه که تو کشوها مونده‌ن.
+! Who would you write to, and what would the first line be?|برای کی می‌نوشتی و خطِ اولش چی بود؟|My stamp is in my hand! Give it to me!|تمبر تو دستمه! بدش به من!
+
+# B2|توریسمِ عکسی
+? People come here, take one photo in front of the clock, and leave by the next train. Is that still travelling?|مردم می‌آن این‌جا، یه عکس جلوی ساعت می‌گیرن و با قطارِ بعدی می‌رن. این هنوز سفره؟
+- Yes, everyone travels in their own way.|آره، هر کی به سبکِ خودش سفر می‌کنه.|Generous of you. One man didn't even look at the clock. It was stopped.|چه دست‌ودل‌باز. یه آقایی حتی به ساعت نگاه هم نکرد. خوابیده بود.
+- Not really. They've only collected a picture.|نه واقعاً. فقط یه عکس جمع کرده‌ن.|Like stamps from countries they've never written to.|مثلِ تمبر جمع کردن از کشورهایی که بهشون نامه ننوشته‌ن.
+- They're travelling through other people's eyes rather than their own.|دارن با چشمِ بقیه سفر می‌کنن، نه چشمِ خودشون.|I wish I'd said that to the man with the drone.|کاش این رو به اون آقای پهپادی گفته بودم.
+? Would you go somewhere beautiful if you weren't allowed to take a single photo?|اگه اجازه نداشتی حتی یه عکس بگیری، باز هم می‌رفتی یه جای قشنگ؟
+- Of course. I'd remember it better.|معلومه. بهتر یادم می‌موند.|Science agrees with you, and so does my grandmother.|علم هم باهات موافقه، مامان‌بزرگم هم.
+- Honestly, it would be hard for me.|راستش برام سخت بود.|I like that "honestly". My thumb would hurt too.|از اون «راستش» خوشم اومد. انگشتِ منم درد می‌گرفت.
+- Yes, and then I'd bore everyone by describing it.|آره، بعدش هم با تعریف کردنش حوصله‌ی همه رو سر می‌بردم.|Describing is a lost art! Bore me first.|تعریف کردن هنرِ فراموش‌شده‌ایه! اول حوصله‌ی من رو سر ببر.
+! Describe a beautiful moment that you have no photo of.|یه لحظه‌ی قشنگ رو توصیف کن که هیچ عکسی ازش نداری.|I can see it perfectly. No camera could have done better.|کاملاً می‌بینمش. هیچ دوربینی بهتر از این نمی‌تونست.
+
+# B2|مرزها
+? I've spent my life checking who may pass and who may not. Sometimes I wonder who decided. Do you think the world would be better with open borders?|عمرم رو صرفِ این کرده‌م که ببینم کی می‌تونه رد بشه و کی نه. گاهی فکر می‌کنم کی این رو تصمیم گرفته. به نظرت دنیا با مرزِ باز بهتر می‌شد؟
+- Yes, people should be free to move.|آره، آدم‌ها باید آزاد باشن جابه‌جا بشن.|The birds never show me anything. They just go over my hat.|پرنده‌ها هیچ‌وقت چیزی نشونم نمی‌دن. فقط از رو کلاهم رد می‌شن.
+- It's more complicated than that.|پیچیده‌تر از این حرف‌هاست.|It always is. Every rule I hate was once somebody's good reason.|همیشه همین‌طوره. هر قانونی که ازش بدم می‌آد، یه زمانی دلیلِ خوبِ یکی بوده.
+- It might work if people were equally safe and well off everywhere.|شاید اگه همه‌جا مردم به یه اندازه امن و مرفه بودن، جواب می‌داد.|Then nobody would need to run, only to visit. I'd like to stamp that.|اون‌وقت کسی لازم نبود فرار کنه، فقط می‌رفت مهمونی. دوست دارم اون رو مُهر بزنم.
+? How would you want to be treated if you arrived somewhere with nothing?|اگه بدونِ هیچی به یه جایی می‌رسیدی، دوست داشتی چطور باهات رفتار کنن؟
+- With respect.|با احترام.|It costs nothing, and yet it's always the first thing to run out.|خرجی نداره، ولی همیشه اولین چیزیه که تموم می‌شه.
+- I'd want someone to explain things slowly.|دوست داشتم یکی آروم برام توضیح بده.|And twice. When you're frightened, you only hear half.|و دو بار. آدم وقتی ترسیده، فقط نصفش رو می‌شنوه.
+- I'd want people to ask my name before they asked for my papers.|دوست داشتم قبل از مدارکم، اسمم رو بپرسن.|I'm going to start doing that. Tomorrow. No, today.|می‌خوام همین کار رو شروع کنم. فردا. نه، امروز.
+! Tell me about a time when a stranger made you feel welcome.|از یه وقتی بگو که یه غریبه کاری کرد حس کنی خوش اومده‌ای.|That's worth more than any stamp I've got.|این از هر مُهری که دارم باارزش‌تره.
+
+# B2|وقت‌شناسی
+? In some places, "seven o'clock" means seven. In others, it means nine. Is being late rude, or is it just culture?|یه جاهایی «ساعتِ هفت» یعنی هفت، یه جاهایی یعنی نُه. دیر رسیدن بی‌ادبیه یا فقط فرهنگه؟
+- It's rude everywhere.|همه‌جا بی‌ادبیه.|Please come and say that to my train. Loudly.|لطفاً بیا این رو به قطارم بگو. بلند.
+- It depends on the culture.|بستگی به فرهنگش داره.|My cousin arrived at a foreign dinner at nine. They were washing up.|دخترعموم ساعتِ نُه رسید به یه شامِ خارجی. داشتن ظرف می‌شستن.
+- It's only rude if you know the other person is counting the minutes.|فقط وقتی بی‌ادبیه که بدونی طرف داره دقیقه‌شماری می‌کنه.|So the real question is whether we care who's waiting. Nicely put.|پس سؤالِ اصلی اینه که کسی که منتظره برامون مهمه یا نه. قشنگ گفتی.
+? Are you usually the one who waits or the one who is waited for?|معمولاً تو کسی هستی که منتظر می‌مونه یا کسی که منتظرشن؟
+- I'm the one who waits.|من منتظر می‌مونم.|Then you've seen a lot of ceilings. Bring a book.|پس سقفِ زیاد دیده‌ای. کتاب بیار.
+- I'm the late one. I'm working on it.|من همونم که دیر می‌آد. دارم روش کار می‌کنم.|"I'm working on it." We say that about platform two.|«دارم روش کار می‌کنم». ما هم درباره‌ی سکوی دو همین رو می‌گیم.
+- It depends on how much I want to be there.|بستگی داره چقدر دلم بخواد اون‌جا باشم.|How honest! I'll never forgive my dentist's patients again.|چه راستگو! دیگه هیچ‌وقت مریض‌های دندون‌پزشکم رو نمی‌بخشم.
+! What does your relationship with time say about you?|رابطه‌ت با زمان چی درباره‌ت می‌گه؟|My watch just stopped to listen to you.|ساعتم همین الان وایساد که به حرفت گوش بده.
+
+# B2|رازِ مسافر
+? A passenger told me something terrible, and then he got off. I'll never see him again. Why do we tell strangers things we can't tell our family?|یه مسافر یه چیزِ وحشتناک بهم گفت، بعد پیاده شد. دیگه هیچ‌وقت نمی‌بینمش. چرا به غریبه‌ها چیزهایی می‌گیم که به خونواده‌مون نمی‌تونیم؟
+- Because strangers don't judge us.|چون غریبه‌ها قضاوتمون نمی‌کنن.|Oh, I judged him a little. But quietly, under the hat.|راستش یه کم قضاوتش کردم. ولی یواشکی، زیرِ کلاه.
+- Because we'll never have to see them again.|چون دیگه مجبور نیستیم ببینیمشون.|Like throwing a stone into a river. You hear the splash and walk away.|مثلِ سنگ انداختن تو رودخونه. صداش رو می‌شنوی و می‌ری.
+- With family, every confession has consequences at breakfast.|با خونواده، هر اعترافی سرِ صبحونه دنباله داره.|At breakfast! Yes! The silence of the butter!|سرِ صبحونه! آره! سکوتِ کره!
+? Do I have to keep his secret, even though I never promised?|باید رازش رو نگه دارم، با این‌که قولی ندادم؟
+- Yes. He trusted you.|آره. بهت اعتماد کرد.|Then it stays here, next to the umbrellas.|پس همین‌جا می‌مونه، کنارِ چترها.
+- Not if someone could get hurt.|نه، اگه ممکنه کسی آسیب ببینه.|Nobody could. Otherwise you'd be right, and I'd have made a call.|کسی آسیب نمی‌بینه. وگرنه حق با تو بود و زنگ می‌زدم.
+- You could tell it without the name, and let it help somebody.|می‌تونی بدونِ اسم تعریفش کنی و بذاری به دردِ یکی بخوره.|A secret with its label removed... becomes a story. I like that.|رازی که برچسبش رو بکنی... می‌شه قصه. خوشم اومد.
+! What makes you trust someone?|چی باعث می‌شه به کسی اعتماد کنی؟|Good. I'll try to be that person, at least until the train comes.|خوبه. سعی می‌کنم همون آدم باشم، حداقل تا قطار بیاد.
+
+# B2|سفرِ سبز
+? Flying is quick, but it's bad for the climate. The train is clean, but it's slow and sometimes costs more. What would make you choose the train?|هواپیما سریعه، ولی برای اقلیم بده. قطار پاکه، ولی کنده و گاهی گرون‌تره. چی باعث می‌شد قطار رو انتخاب کنی؟
+- A cheaper ticket.|بلیتِ ارزون‌تر.|I've written to the ministry eleven times about that. They like my handwriting.|یازده بار درباره‌ش به وزارتخونه نوشته‌م. از خطم خوششون می‌آد.
+- Better sleeping cabins.|کوپه‌ی خوابِ بهتر.|You go to bed in one city and wake up in another. It's almost magic.|تو یه شهر می‌خوابی، تو یه شهرِ دیگه بیدار می‌شی. تقریباً جادوئه.
+- Seeing the journey as part of the holiday.|این‌که خودِ راه رو بخشی از تعطیلات بدونم.|If everyone thought like you, I'd need a longer platform.|اگه همه مثلِ تو فکر می‌کردن، یه سکوی درازتر لازم داشتم.
+? Should we feel guilty about travelling at all?|اصلاً باید بابتِ سفر رفتن عذاب وجدان داشته باشیم؟
+- No, travel opens people's minds.|نه، سفر ذهنِ آدم رو باز می‌کنه.|Mine was opened by a man selling soup on a bridge.|ذهنِ من رو یه آقایی باز کرد که رو پل سوپ می‌فروخت.
+- A little guilt keeps us careful.|یه کم عذاب وجدان حواسمون رو جمع می‌کنه.|Like salt. Too much, and nobody can eat.|مثلِ نمک. زیاد که بشه، کسی نمی‌تونه بخوره.
+- I'd rather change my habits than carry the guilt.|ترجیح می‌دم عادتم رو عوض کنم تا بارِ عذاب وجدان رو بکشم.|Lighter luggage! That's what I always tell people.|بارِ سبک‌تر! همیشه به مردم همین رو می‌گم.
+! What small change could you make to travel more responsibly?|چه تغییرِ کوچیکی می‌تونی بدی که مسئولانه‌تر سفر کنی؟|If a thousand people do that, it's a whole train.|اگه هزار نفر این کار رو بکنن، می‌شه یه قطارِ کامل.
+
+# B2|ایستگاه تعطیل می‌شه؟
+? The company says our station loses money and should close. But it's the only thing holding this neighbourhood together. How would you defend it?|شرکت می‌گه ایستگاهمون ضررده‌ست و باید بسته بشه. ولی تنها چیزیه که این محله رو به هم وصل نگه داشته. تو بودی چطور ازش دفاع می‌کردی؟
+- I'd show how many people use it.|نشون می‌دادم چند نفر ازش استفاده می‌کنن.|Two hundred a day! And only thirty of them take the train.|روزی دویست نفر! فقط سی نفرشون سوارِ قطار می‌شن.
+- Not everything has to make a profit.|همه‌چی که نباید سود بده.|Say that again to the man with the calculator. Slowly.|این رو دوباره به اون آقای ماشین‌حساب‌به‌دست بگو. آروم.
+- I'd ask what it would cost the town to lose it.|می‌پرسیدم از دست دادنش برای شهر چقدر آب می‌خوره.|Turn the question around! He's stopped typing. Well done.|سؤال رو برگردوندی! دیگه تایپ نمی‌کنه. آفرین.
+? If it does close, what should the building become?|اگه واقعاً بسته شد، ساختمونش چی بشه؟
+- A library or a cafe.|کتابخونه یا کافه.|With the old clock still wrong on the wall. I could live with that.|با همون ساعتِ قدیمیِ غلط رو دیوار. می‌تونم باهاش کنار بیام.
+- A museum of late trains.|موزه‌ی قطارهای دیرکرده.|It would open at nine, more or less.|ساعتِ نُه باز می‌شد، کم و بیش.
+- A place where people can still say hello and goodbye.|جایی که مردم هنوز بتونن سلام و خداحافظی کنن.|You've understood what a station is for. Most companies haven't.|تو فهمیده‌ای ایستگاه به چه دردی می‌خوره. بیشترِ شرکت‌ها نفهمیده‌ن.
+! What building in your town would people fight for, and why?|مردم برای کدوم ساختمونِ شهرت می‌جنگن و چرا؟|I'd lie down in front of the machines with you. In my uniform.|باهات جلوی ماشین‌ها دراز می‌کشیدم. با لباسِ فرم.
+
+# B2|بازگشت به خانه
+? People always say the best part of travelling is coming home. But the ones who've been away for years look lost on this platform. Why is coming back so hard?|همیشه می‌گن بهترین قسمتِ سفر برگشتن به خونه‌ست. ولی اون‌هایی که سال‌ها نبوده‌ن، رو این سکو گیج به نظر می‌آن. چرا برگشتن این‌قدر سخته؟
+- Because everything has changed.|چون همه‌چی عوض شده.|One man cried because the bakery had a new door.|یه آقایی گریه کرد چون نونوایی درِ نو گذاشته بود.
+- Because they've changed, and home hasn't.|چون خودشون عوض شده‌ن و خونه نه.|Like trying on an old school coat. It's still yours, but your arms...|مثلِ پوشیدنِ پالتوی مدرسه. هنوز مالِ توئه، ولی آستین‌هاش...
+- They come back to a place that only exists in their memory.|برمی‌گردن به جایی که فقط تو خاطره‌شون وجود داره.|And I'm standing there in a hat, saying, "Mind the gap."|و من با کلاه اون‌جا وایسادم و می‌گم «مواظبِ فاصله‌ی سکو باشین».
+? What makes a place feel like home to you?|چی باعث می‌شه یه جا برات حسِ خونه داشته باشه؟
+- The people in it.|آدم‌هاش.|Then home can take a train and come to you.|پس خونه می‌تونه سوارِ قطار بشه و بیاد پیشت.
+- Knowing where the light switch is in the dark.|این‌که تو تاریکی بدونی کلیدِ برق کجاست.|That's the most exact definition I've ever heard.|دقیق‌ترین تعریفیه که تا حالا شنیده‌م.
+- Not having to be polite all the time.|این‌که مجبور نباشی همه‌ش مؤدب باشی.|Shoes off, hat off, manners off. Bliss.|کفش درآورده، کلاه برداشته، تعارف تعطیل. بهشته.
+! Where do you feel most at home, and has it ever changed?|کجا بیشتر از همه حسِ خونه داری؟ تا حالا عوض شده؟|I hope there's always a train that goes there.|امیدوارم همیشه یه قطار بره اون‌جا.
+
+# B2|انتخابِ مقصد
+? A woman came to my window and said, "Give me a ticket to anywhere." I didn't know what to do. What would you have given her?|یه خانومی اومد دمِ گیشه و گفت «یه بلیت به هر جا». نمی‌دونستم چی‌کار کنم. تو بودی چی بهش می‌دادی؟
+- The next train, wherever it goes.|قطارِ بعدی، هر جا که می‌ره.|I did. It went to a town famous for onions. She sends me one every year.|همین کار رو کردم. رفت شهری که پیازش معروفه. هر سال یکی برام می‌فرسته.
+- I'd ask her if she was all right.|ازش می‌پرسیدم حالش خوبه یا نه.|I should have. I asked, "Window or aisle?" It still bothers me.|باید می‌پرسیدم. پرسیدم «پنجره یا راهرو؟». هنوز اذیتم می‌کنه.
+- A return ticket, so she'd know she could come back.|یه بلیتِ رفت‌وبرگشت، که بدونه می‌تونه برگرده.|You'd be better at this window than I am.|تو پشتِ این گیشه از من بهتر بودی.
+? Have you ever wanted to leave without telling anybody?|تا حالا دلت خواسته بدونِ خبر دادن به کسی بذاری بری؟
+- Yes, on many Monday mornings.|آره، خیلی از دوشنبه‌صبح‌ها.|I sell more dreams on Mondays than tickets.|من دوشنبه‌ها از بلیت بیشتر رؤیا می‌فروشم.
+- No, someone would worry about me.|نه، یکی نگرانم می‌شد.|It's a good thing to have someone who'd worry.|خوبه که آدم کسی رو داشته باشه که نگرانش بشه.
+- Yes, but what I really wanted was for someone to stop me.|آره، ولی چیزی که واقعاً می‌خواستم این بود که یکی جلوم رو بگیره.|...Sit down for a minute. The train can wait. It's used to it.|...یه دقیقه بشین. قطار می‌تونه صبر کنه. عادت داره.
+! If I gave you a ticket to anywhere right now, where would you go, and who would you tell first?|اگه همین الان یه بلیت به هر جا بهت می‌دادم، کجا می‌رفتی و اول به کی خبر می‌دادی؟|It's printed. It has no date on it. Use it when you're ready.|چاپ شد. تاریخ هم نداره. هر وقت آماده بودی ازش استفاده کن.
+
+# C1|مقصد یا مسیر
+? "It's about the journey, not the destination." I hear that daily, usually from people whose train arrived on time. Do you buy it?|«مهم مسیره، نه مقصد». هر روز می‌شنومش، معمولاً از کسایی که قطارشون سرِ وقت رسیده. تو قبولش داری؟
+- Not entirely. I do want to get there.|نه کاملاً. دلم می‌خواد برسم هم.|Thank you. Someone had to defend arriving.|ممنون. بالاخره یکی باید از رسیدن دفاع می‌کرد.
+- Yes. Most of life happens between stations.|آره. بیشترِ زندگی بینِ ایستگاه‌ها می‌گذره.|In a corridor, with a cold sandwich, next to someone interesting.|تو یه راهرو، با یه ساندویچِ سرد، کنارِ یه آدمِ جالب.
+- It's a comforting thing to say once you've lost the map.|وقتی نقشه رو گم کرده‌ای، حرفِ دلگرم‌کننده‌ایه.|Ha! I'm having that engraved under the timetable.|ها! می‌دم این رو زیرِ برنامه‌ی حرکت حک کنن.
+? Is there a destination you've secretly stopped heading for?|مقصدی هست که یواشکی دیگه سمتش نری؟
+- Yes, and I feel relieved.|آره، و احساسِ سبکی می‌کنم.|Cancelled trains make very peaceful platforms.|قطارِ لغوشده سکوی خیلی آرومی می‌سازه.
+- I haven't stopped. I'm just taking the slow line.|ول نکرده‌م. فقط دارم از خطِ آروم می‌رم.|The slow line has the better views, and the worse coffee.|خطِ آروم منظره‌ش بهتره، قهوه‌ش بدتر.
+- I'd need to be braver than I am today to answer that.|برای جواب دادن به این باید از امروزم شجاع‌تر باشم.|That is an answer. I'll hold your seat.|این خودش جوابه. صندلیت رو نگه می‌دارم.
+! Describe a journey that ended somewhere you hadn't planned.|سفری رو توصیف کن که جایی تموم شد که برنامه‌ش رو نداشتی.|And would you change it back, if I had the lever? I thought not.|اگه اهرمش دستم بود، عوضش می‌کردی؟ فکرش رو می‌کردم که نه.
+
+# C1|جای سوم
+? Neither home nor work: that's how somebody described this station to me. A "third place". What do we lose when such places disappear?|نه خونه، نه محلِ کار: یکی ایستگاهم رو این‌جوری توصیف کرد. «جای سوم». وقتی همچین جاهایی از بین می‌رن چی رو از دست می‌دیم؟
+- Chances to meet people unlike ourselves.|فرصتِ دیدنِ آدم‌هایی که شبیهِ ما نیستن.|On platform one, a judge once shared an orange with a pickpocket.|یه بار رو سکوی یک، یه قاضی پرتقالش رو با یه جیب‌بر نصف کرد.
+- Somewhere to be alone without being lonely.|جایی که تنها باشی، بدونِ این‌که احساسِ تنهایی کنی.|Yes. Half of my passengers aren't going anywhere at all.|آره. نصفِ مسافرهام اصلاً جایی نمی‌رن.
+- We lose the habit of tolerating small annoyances from strangers.|عادتِ تحملِ آزارهای کوچیکِ غریبه‌ها رو از دست می‌دیم.|And without that habit, big annoyances become wars. I'd never seen it so clearly.|و بدونِ اون عادت، آزارهای بزرگ می‌شن جنگ. هیچ‌وقت این‌قدر روشن ندیده بودمش.
+? Can an online space ever be that kind of place?|یه فضای آنلاین می‌تونه همچین جایی باشه؟
+- Why not? People meet there every day.|چرا که نه؟ هر روز آدم‌ها اون‌جا همدیگه رو می‌بینن.|True. You and I are proof of something, though I'm not sure of what.|درسته. من و تو مدرکِ یه چیزی هستیم، هرچند مطمئن نیستم چی.
+- Partly, but you can leave too easily.|تا حدی، ولی خیلی راحت می‌شه رفت.|Exactly. On a delayed train you're forced to become a better person.|دقیقاً. تو قطارِ دیرکرده مجبوری آدمِ بهتری بشی.
+- Only if it leaves room for silence, which screens rarely do.|فقط اگه برای سکوت جا بذاره، که صفحه‌نمایش‌ها کم این کار رو می‌کنن.|Nobody has ever received a notification saying, "We're just sitting here together."|تا حالا هیچ‌کس اعلانی نگرفته که بگه «ما فقط این‌جا کنارِ هم نشسته‌یم».
+! Where is your "third place", and what happens there?|«جای سوم» تو کجاست و اون‌جا چی می‌گذره؟|Protect it. They always close the quiet ones first.|مراقبش باش. همیشه اول آروم‌هاشون رو می‌بندن.
+
+# C1|خداحافظی‌های ناتمام
+? I've watched thousands of goodbyes, and almost nobody says what they mean. They talk about sandwiches. Why do we do that?|هزاران خداحافظی دیده‌م و تقریباً هیچ‌کس منظورِ اصلیش رو نمی‌گه. از ساندویچ حرف می‌زنن. چرا این‌جوری می‌کنیم؟
+- Because we're afraid of crying.|چون از گریه کردن می‌ترسیم.|Heaven forbid that anyone should see us being human in public.|خدا نکنه کسی ما رو تو جمع در حالِ آدم بودن ببینه.
+- "Have you got your sandwich?" IS what they mean.|منظورشون دقیقاً همون «ساندویچت رو برداشتی؟» ـه.|...Yes. My father asked me about my gloves for thirty years.|...آره. بابام سی سال از دستکش‌هام پرسید.
+- Some feelings are too large to fit through a train window.|بعضی احساس‌ها بزرگ‌تر از اونن که از پنجره‌ی قطار رد بشن.|So we pass them through in slices. With cheese.|برای همین ورق‌ورقش می‌کنیم. با پنیر.
+? Is there something you wish you'd said to someone before they left?|چیزی هست که کاش قبل از رفتنِ کسی بهش گفته بودی؟
+- Yes. I think about it often.|آره. زیاد بهش فکر می‌کنم.|If they can still be reached, reach them. If not, tell me. I'm good at messages.|اگه هنوز می‌شه پیداش کرد، پیداش کن. اگه نه، به من بگو. من پیغام‌رسونِ خوبی‌ام.
+- No. I try to say things in time.|نه. سعی می‌کنم به‌موقع بگم.|On time! At last, a passenger my hat can salute.|سرِ وقت! بالاخره مسافری که کلاهم بهش احترام بذاره.
+- I said it, but far too quietly.|گفتم، ولی خیلی خیلی آروم.|People hear more than they let on. Especially through glass.|مردم بیشتر از اونی که نشون می‌دن می‌شنون. مخصوصاً از پشتِ شیشه.
+! How would you like people to say goodbye to you?|دوست داری چطور باهات خداحافظی کنن؟|Then I won't say anything clever. Have you got your sandwich?|پس حرفِ قلنبه نمی‌زنم. ساندویچت رو برداشتی؟

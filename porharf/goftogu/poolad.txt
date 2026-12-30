@@ -1,0 +1,548 @@
+# A1|گرم کردن
+? Hello, champion! Are you ready to run?|سلام، قهرمان! آماده‌ی دویدنی؟
+- Yes, I'm ready!|آره، آماده‌م!|Great! One, two, three... Wait, tie your shoes!|عالی! یک، دو، سه... صبر کن، بندِ کفشت رو ببند!
+- No, I'm tired.|نه، خسته‌م.|Tired? You only walked here!|خسته‌ای؟ تو که فقط تا این‌جا راه اومدی!
+- Can I run slowly?|می‌تونم آروم بدوم؟|Of course! Slow is faster than the sofa.|معلومه! آروم هم از مبل سریع‌تره.
+? Good! Now jump! How many times can you jump?|خوبه! حالا بپر! چند بار می‌تونی بپری؟
+- Ten times.|ده بار.|Ten! The ground is shaking!|ده بار! زمین داره می‌لرزه!
+- Three times.|سه بار.|Three! Tomorrow, four!|سه بار! فردا چهار بار!
+- Only once, but very high.|فقط یه بار، ولی خیلی بلند.|I saw it! A bird said hello to you.|دیدم! یه پرنده بهت سلام کرد.
+! What sport do you like?|چه ورزشی دوست داری؟|Nice! We can play it after football.|عالیه! بعد از فوتبال بازیش می‌کنیم.
+
+# A1|توپ کجاست؟
+? Oh no! Where is the ball?|ای وای! توپ کجاست؟
+- It is in the tree.|رو درخته.|In the tree! The tree plays better than my team.|رو درخت! درخته از تیمِ من بهتر بازی می‌کنه.
+- It is behind the goal.|پشتِ دروازه‌ست.|Behind the goal, again! We always go behind the goal.|باز هم پشتِ دروازه! ما همیشه می‌زنیم پشتِ دروازه.
+- Mister Masoud has it.|دستِ آقا مسعوده.|Then we need a new ball. And a fast runner.|پس یه توپِ نو لازم داریم. و یکی که تند بدوئه.
+? Who can get it for me?|کی می‌تونه برام بیاردش؟
+- I can!|من می‌تونم!|A hero! Take this helmet.|یه قهرمان! این کلاه‌ایمنی رو بگیر.
+- Not me. I'm afraid.|من نه. می‌ترسم.|Me too. Let's both go behind that big boy.|منم. بیا هر دو پشتِ اون پسر گنده بریم.
+- Your best player.|بهترین بازیکنت.|My best player is a goat. OK, go, goat!|بهترین بازیکنم یه بُزه. باشه، برو، بزی!
+! What games do you play with your friends?|با دوستات چه بازی‌هایی می‌کنی؟|Call me next time! I bring the whistle.|دفعه‌ی بعد خبرم کن! سوت رو من می‌آرم.
+
+# A1|شماره‌ی پیراهن
+? This is your team shirt! What number do you want?|این پیرهنِ تیمته! چه شماره‌ای می‌خوای؟
+- Number ten, please.|شماره‌ی ده، لطفاً.|Everybody wants ten! We have six number tens.|همه ده می‌خوان! شش تا شماره‌ی ده داریم.
+- Number seven.|شماره‌ی هفت.|Seven! A lucky number. We need luck.|هفت! عددِ شانسه. شانس لازم داریم.
+- Zero!|صفر!|Zero! That is also our number of goals.|صفر! تعدادِ گل‌هامون هم همینه.
+? Is the size OK? Small, medium or large?|اندازه‌ش خوبه؟ کوچیک، متوسط یا بزرگ؟
+- Medium is good.|متوسط خوبه.|Perfect. You look very fast now.|عالیه. حالا خیلی سریع به نظر می‌آی.
+- It is too big.|خیلی بزرگه.|Good! Your friend can wear it too. At the same time.|خوبه! رفیقت هم می‌تونه بپوشه. هم‌زمان.
+- It is too small. I can't move my arms.|خیلی کوچیکه. دستام تکون نمی‌خوره.|Great for a goalkeeper? No... Bad for a goalkeeper.|برای دروازه‌بان عالیه؟ نه... برای دروازه‌بان بده.
+! What is your lucky number? Why?|عددِ شانست چنده؟ چرا؟|I will put it on the team bus. When we have a bus.|می‌نویسمش رو اتوبوسِ تیم. وقتی اتوبوس داشتیم.
+
+# A1|چند چند؟
+? Did you see our game? What was the score?|بازیمون رو دیدی؟ چند چند شد؟
+- You lost, eight to zero.|هشت هیچ باختین.|Yes! Last week it was nine. We are getting better!|آره! هفته‌ی پیش نُه تا بود. داریم بهتر می‌شیم!
+- You won!|بردین!|We won? Really? No, that was the other team.|بردیم؟ جدی؟ نه، اون تیمِ دیگه بود.
+- I was asleep.|خواب بودم.|So was my goalkeeper!|دروازه‌بانم هم همین‌طور!
+? Do you want to play for us on Sunday?|یک‌شنبه می‌خوای برامون بازی کنی؟
+- Yes, I do!|آره، می‌خوام!|Now we have eleven and a half players!|حالا یازده تا و نصفی بازیکن داریم!
+- I can't play football.|فوتبال بلد نیستم.|Perfect! Nobody in my team can.|عالیه! تو تیمِ من هیچ‌کس بلد نیست.
+- Can I sit and shout?|می‌تونم بشینم و داد بزنم؟|Then you want my job!|پس تو کارِ من رو می‌خوای!
+! What do you do on Sundays?|یک‌شنبه‌ها چی‌کار می‌کنی؟|Good. But next Sunday, bring your shoes!|خوبه. ولی یک‌شنبه‌ی بعد، کفشت رو بیار!
+
+# A1|بدنِ من
+? My team has many problems. One player can't kick! What hurts, do you think?|تیمم خیلی مشکل داره. یه بازیکن نمی‌تونه شوت کنه! به نظرت کجاش درد می‌کنه؟
+- His foot.|پاش.|His foot! He kicked the wall. The wall is fine.|پاش! دیوار رو شوت کرد. دیوار حالش خوبه.
+- His leg.|ساقِ پاش.|Yes, his left leg. Or is it right? He forgot too.|آره، ساقِ چپش. یا راستش؟ خودش هم یادش رفته.
+- His heart. He loves a girl.|قلبش. عاشقِ یه دختر شده.|Oh! That is worse than a leg.|اوه! این که از پا بدتره.
+? And you? Do you feel OK today?|تو چی؟ امروز خوبی؟
+- Yes, I feel great.|آره، عالی‌ام.|Great! Give me five!|عالی! بزن قدش!
+- My back hurts.|کمرم درد می‌کنه.|Stand up straight. Now breathe. Better?|صاف وایسا. حالا نفس بکش. بهتر شد؟
+- My head hurts from your whistle.|سرم از سوتت درد می‌کنه.|Sorry! I will whistle in the other direction.|ببخشید! رو به اون طرف سوت می‌زنم.
+! What do you do when you feel tired?|وقتی خسته‌ای چی‌کار می‌کنی؟|Good. A rest is also training.|خوبه. استراحت هم تمرینه.
+
+# A1|غذای ورزشکار
+? A player must eat well. What did you have for breakfast?|بازیکن باید خوب غذا بخوره. صبحونه چی خوردی؟
+- Bread and cheese.|نون و پنیر.|Good! Simple and strong.|خوبه! ساده و مقوی.
+- Two eggs.|دو تا تخم‌مرغ.|Eggs! Now you can run like a chicken. A fast chicken.|تخم‌مرغ! حالا مثلِ مرغ می‌دوی. مرغِ تیزرو.
+- Nothing. I got up late.|هیچی. دیر پا شدم.|Nothing? Here, take my banana. Sit and eat.|هیچی؟ بیا، موزِ من رو بگیر. بشین بخور.
+? What do you like after a game?|بعد از بازی چی دوست داری؟
+- Cold water.|آبِ خنک.|Water! The best player in my team.|آب! بهترین بازیکنِ تیمم.
+- An orange.|یه پرتقال.|I always have oranges. Here, catch!|همیشه پرتقال دارم. بگیر، پرت کردم!
+- A pizza and a long sleep.|یه پیتزا و یه خوابِ طولانی.|You are honest. I like honest players.|راستگویی. از بازیکنِ راستگو خوشم می‌آد.
+! What fruit do you like?|چه میوه‌ای دوست داری؟|Bring some for the team. We are always hungry.|برای تیم هم بیار. ما همیشه گرسنه‌ایم.
+
+# A1|بازیکنِ تازه
+? This is our new player. He is seventy years old! Say hello to him.|این بازیکنِ تازه‌مونه. هفتاد سالشه! بهش سلام کن.
+- Hello, nice to meet you.|سلام، خوشوقتم.|He says hello. He can't hear you, but he likes you.|می‌گه سلام. صدات رو نمی‌شنوه، ولی ازت خوشش اومده.
+- Wow! He looks strong.|وای! قوی به نظر می‌آد.|He is! He carried the goal here alone.|قوی هم هست! دروازه رو تنهایی آورد این‌جا.
+- Can he run?|می‌تونه بدوئه؟|He can walk very, very fast.|می‌تونه خیلی خیلی تند راه بره.
+? He wants to know your name and your age. What will you say?|می‌خواد اسم و سنت رو بدونه. چی می‌گی؟
+- My name is a secret.|اسمم رازه.|A secret player! The other team will be afraid.|بازیکنِ مخفی! تیمِ حریف می‌ترسه.
+- I am younger than him.|از اون جوون‌ترم.|Everybody is younger than him!|همه ازش جوون‌ترن!
+- I am as old as my sister's cat plus twenty.|سنم اندازه‌ی گربه‌ی خواهرمه به‌علاوه‌ی بیست.|I need paper for this. And a phone.|برای این کاغذ لازم دارم. و یه گوشی.
+! Tell me about an old person you like.|از یه آدمِ مسن که دوستش داری بگو.|Bring them here! We need a goalkeeper.|بیارش این‌جا! دروازه‌بان لازم داریم.
+
+# A1|بارون وسط بازی
+? It's raining! Shall we stop the game?|بارون گرفت! بازی رو تعطیل کنیم؟
+- No, let's play!|نه، بازی کنیم!|Yes! Wet players slide very well.|آره! بازیکنِ خیس خوب سُر می‌خوره.
+- Yes, I'm cold.|آره، سردمه.|OK, everybody under the tree! It is a small tree.|باشه، همه زیرِ درخت! درختش کوچیکه.
+- Only if we can have hot tea.|فقط اگه چایِ داغ بخوریم.|Tea time! Football is finished. Good game!|وقتِ چاییه! فوتبال تموم شد. بازیِ خوبی بود!
+? Look, the ball is swimming! What do we need now?|ببین، توپ داره شنا می‌کنه! حالا چی لازم داریم؟
+- An umbrella.|یه چتر.|Eleven umbrellas! We look like mushrooms.|یازده تا چتر! شبیهِ قارچ شدیم.
+- New shoes.|کفشِ نو.|My shoes are full of water. There is a fish in the left one.|کفشم پرِ آبه. تو لنگه‌ی چپش ماهیه.
+- A boat!|یه قایق!|Captain! Captain! Bring your boat!|ناخدا! ناخدا! قایقت رو بیار!
+! What is your favourite weather? Why?|چه هوایی رو بیشتر دوست داری؟ چرا؟|Good. In that weather, we will win.|خوبه. تو همچین هوایی ما می‌بریم.
+
+# A1|سوتِ مربی
+? Listen! One whistle means "run". What do two whistles mean?|گوش کن! یه سوت یعنی «بدو». دو تا سوت یعنی چی؟
+- Stop!|وایسا!|Correct! You are smarter than my defenders.|درسته! از مدافع‌هام باهوش‌تری.
+- Go home?|برو خونه؟|Ha! My players think so too.|ها! بازیکن‌هام هم همین فکر رو می‌کنن.
+- Lunch is ready.|ناهار حاضره.|If I say that, they run like the wind!|اگه این رو بگم، مثلِ باد می‌دون!
+? Do you want to try my whistle?|می‌خوای سوتم رو امتحان کنی؟
+- Yes, give it to me!|آره، بدش من!|Wow! Three dogs are coming!|وای! سه تا سگ دارن می‌آن!
+- No, it's wet.|نه، خیسه.|Yes, it is. I use it a lot.|آره، خیسه. زیاد ازش استفاده می‌کنم.
+- Can I whistle with my fingers?|می‌تونم با انگشتام سوت بزنم؟|You can do that? Teach me! Please!|این کار رو بلدی؟ یادم بده! لطفاً!
+! What sound do you hate? What sound do you love?|از چه صدایی بدت می‌آد؟ عاشقِ چه صدایی هستی؟|I love the sound of a goal. I hear it from the other team.|من عاشقِ صدای گلم. از تیمِ حریف می‌شنومش.
+
+# A1|برنامه‌ی هفته
+? We train on Monday, Wednesday and Friday. Which day is good for you?|دوشنبه، چهارشنبه و جمعه تمرین داریم. کدوم روز برات خوبه؟
+- Monday is good.|دوشنبه خوبه.|Monday! You are the only one who likes Monday.|دوشنبه! تو تنها کسی هستی که دوشنبه رو دوست داره.
+- Friday, please.|جمعه، لطفاً.|Friday is full. Everybody comes for the cake.|جمعه پره. همه برای کیکش می‌آن.
+- I am free on Sunday.|یک‌شنبه آزادم.|On Sunday we play. And lose. Come!|یک‌شنبه بازی داریم. می‌بازیم هم. بیا!
+? What time do you finish work or school?|ساعت چند کار یا مدرسه‌ت تموم می‌شه؟
+- At four.|ساعتِ چهار.|We start at five. You have one hour to find your socks.|ساعتِ پنج شروع می‌کنیم. یه ساعت وقت داری جورابت رو پیدا کنی.
+- In the evening.|عصر.|In the evening! We can play with one lamp.|عصر! با یه چراغ هم می‌تونیم بازی کنیم.
+- I never finish. Help me!|هیچ‌وقت تموم نمی‌شه. کمک!|Put down your bag. Pick up this ball. Finished!|کیفت رو بذار زمین. این توپ رو بردار. تموم شد!
+! What do you do on Friday evenings?|جمعه شب‌ها چی‌کار می‌کنی؟|It sounds better than my Friday. I wash eleven shirts.|از جمعه‌ی من بهتره. من یازده تا پیرهن می‌شورم.
+
+# A1|تشویق
+? Our team needs a song! Do you like singing?|تیممون شعار می‌خواد! آواز خوندن دوست داری؟
+- Yes, I do.|آره.|Great! Sing it so the other team runs away.|عالی! جوری بخون که تیمِ حریف فرار کنه.
+- Only in the shower.|فقط تو حموم.|OK, we will put a shower next to the goal.|باشه، کنارِ دروازه دوش می‌ذاریم.
+- I can clap.|می‌تونم دست بزنم.|Clap! Clap! My players think they won!|دست بزن! بازیکن‌هام فکر می‌کنن بردن!
+? What shall we shout? Three words!|چی داد بزنیم؟ سه کلمه!
+- Go, team, go!|برو، تیم، برو!|Simple! Even my goalkeeper can remember it.|ساده‌ست! حتی دروازه‌بانم هم یادش می‌مونه.
+- We are here!|ما این‌جاییم!|Good! Sometimes nobody knows that.|خوبه! گاهی هیچ‌کس نمی‌دونه.
+- Please don't score!|لطفاً گل نزنین!|Very polite. Maybe it works!|خیلی مؤدبانه‌ست. شاید جواب بده!
+! Which team or person do you shout for?|کدوم تیم یا آدم رو تشویق می‌کنی؟|Shout for us too. We need it more.|ما رو هم تشویق کن. ما بیشتر لازم داریم.
+
+# A1|بعد از تمرین
+? Good work today! How do you feel?|امروز کارت خوب بود! چه حسی داری؟
+- I'm hungry.|گرسنه‌مه.|Me too! The chef gives us bread. If we lose, he gives us more.|منم! آشپز بهمون نون می‌ده. اگه ببازیم بیشتر می‌ده.
+- I'm happy.|خوشحالم.|Happy! That is better than a cup.|خوشحال! این از جام بهتره.
+- I can't feel my legs.|پاهام رو حس نمی‌کنم.|Good! Then they can't hurt.|خوبه! پس درد هم نمی‌گیرن.
+? See you tomorrow? Same time, same place?|فردا می‌بینمت؟ همین ساعت، همین‌جا؟
+- Yes, see you!|آره، می‌بینمت!|Tomorrow we learn to stop the ball. With the foot this time.|فردا نگه داشتنِ توپ رو یاد می‌گیریم. این دفعه با پا.
+- Maybe the day after tomorrow.|شاید پس‌فردا.|OK. The ball will miss you.|باشه. دلِ توپ برات تنگ می‌شه.
+- Yes, but I will only bring the oranges.|آره، ولی فقط پرتقال می‌آرم.|The orange person! Very important in a team.|مسئولِ پرتقال! تو تیم خیلی مهمه.
+! What will you do this evening?|امشب چی‌کار می‌کنی؟|Good plan. And drink water, champion!|برنامه‌ی خوبیه. آب هم بخور، قهرمان!
+
+# A2|دلیلِ باخت
+? We lost again yesterday. My players said the sun was in their eyes. It was night! What do you think went wrong?|دیروز باز هم باختیم. بازیکن‌هام گفتن آفتاب تو چشممون بود. شب بود! به نظرت مشکل چی بود؟
+- They didn't practise enough.|به اندازه‌ی کافی تمرین نکردن.|You're right. They practise the excuses more.|راست می‌گی. بهونه‌ها رو بیشتر تمرین می‌کنن.
+- The other team was better.|تیمِ حریف بهتر بود.|They were eight years old. But yes, they were better.|هشت سالشون بود. ولی آره، بهتر بودن.
+- Maybe the moon was too bright.|شاید ماه زیادی نورانی بوده.|The moon! I'll write to the moon tomorrow.|ماه! فردا برای ماه نامه می‌نویسم.
+? What should I tell them today?|امروز بهشون چی بگم؟
+- Don't give up!|تسلیم نشین!|I said that. They thought I was talking to the other team.|گفتم. فکر کردن با تیمِ حریفم.
+- You'll do better next time.|دفعه‌ی بعد بهتر می‌شین.|Next time! I love those two words.|دفعه‌ی بعد! عاشقِ این دو کلمه‌م.
+- First, show them which goal is ours.|اول نشونشون بده دروازه‌ی ما کدومه.|That was the problem all year!|مشکلِ کلِ سال همین بود!
+! Tell me about a game or a test that went badly.|از یه بازی یا امتحان بگو که بد پیش رفت.|You're still here and still smiling. That's a win.|هنوز این‌جایی و هنوز می‌خندی. این خودش برده.
+
+# A2|دروازه‌بانِ خوابالو
+? My goalkeeper fell asleep during the game! How can I keep him awake?|دروازه‌بانم وسطِ بازی خوابش برد! چطور بیدار نگهش دارم؟
+- Give him some coffee.|یه کم قهوه بهش بده.|I gave him coffee. He used it to keep his hands warm.|قهوه دادم. باهاش دستاش رو گرم کرد.
+- Talk to him all the time.|همه‌ش باهاش حرف بزن.|I'll give that job to my mother-in-law. Perfect!|این کار رو می‌دم به مادرزنم. عالیه!
+- Put a noisy chicken behind the goal.|یه مرغِ پرسروصدا بذار پشتِ دروازه.|We tried. Now the chicken is the goalkeeper.|امتحان کردیم. حالا مرغه دروازه‌بانه.
+? How many hours do you sleep?|تو چند ساعت می‌خوابی؟
+- About seven hours.|حدودِ هفت ساعت.|That's good. You could play for a real team.|خوبه. می‌تونی تو یه تیمِ واقعی بازی کنی.
+- Not enough. I stay up late.|کم. تا دیر بیدار می‌مونم.|With your phone? Put it in the kitchen at night.|با گوشیت؟ شب‌ها بذارش تو آشپزخونه.
+- As many as my neighbour's dog allows.|هر چقدر سگِ همسایه اجازه بده.|That dog! He should play in goal for us.|عجب سگی! باید بیاد دروازه‌بانمون بشه.
+! What helps you sleep well?|چی کمکت می‌کنه خوب بخوابی؟|I'll tell my goalkeeper. No, wait. I won't!|به دروازه‌بانم می‌گم. نه، صبر کن. نمی‌گم!
+
+# A2|کفشِ شانس
+? These shoes are fifteen years old. I scored my only goal in them! Should I throw them away?|این کفش‌ها پونزده سالشونه. تنها گلِ عمرم رو باهاشون زدم! بندازمشون دور؟
+- Yes, they smell terrible.|آره، بوی وحشتناکی می‌دن.|That's not a smell. That's history!|این بو نیست. تاریخه!
+- No, keep them on a shelf.|نه، بذارشون رو طاقچه.|My wife says the shelf is for plates. We are talking about it.|زنم می‌گه طاقچه جای بشقابه. داریم مذاکره می‌کنیم.
+- Plant flowers in them.|توشون گل بکار.|Beautiful! My goal will smell of roses!|قشنگه! گلم بوی گل می‌ده!
+? It was a great goal. Where was the goalkeeper, do you think?|گلِ محشری بود. به نظرت دروازه‌بان کجا بود؟
+- He was on the ground.|رو زمین بود.|He was laughing on the ground, yes.|آره، رو زمین داشت می‌خندید.
+- There was no goalkeeper!|دروازه‌بان نداشت!|He was tying his shoes. A goal is a goal!|داشت بندِ کفشش رو می‌بست. گل، گله!
+- He was your brother, and he was helping you.|داداشت بود و داشت کمکت می‌کرد.|Who told you? Please don't write that anywhere.|کی بهت گفت؟ لطفاً جایی ننویسش.
+! What old thing do you still love and use?|چه چیزِ کهنه‌ای هست که هنوز دوستش داری و استفاده‌ش می‌کنی؟|Old things have good memories in them. And sometimes holes.|تو چیزهای کهنه خاطره‌ی خوب هست. گاهی هم سوراخ.
+
+# A2|باشگاه رفتن
+? You go to the gym on the first of January. How long do you keep going?|روزِ اولِ سال می‌ری باشگاه. تا کِی ادامه می‌دی؟
+- All year!|همه‌ی سال!|A machine! My players think you're a myth.|عجب آدمی! بازیکن‌هام فکر می‌کنن افسانه‌ای.
+- For two weeks.|دو هفته.|Two weeks! The gym says thank you for your money.|دو هفته! باشگاه بابتِ پولت تشکر می‌کنه.
+- Until I find the snack machine.|تا وقتی که دستگاهِ خوراکی رو پیدا کنم.|That's the hardest machine in the gym!|سخت‌ترین دستگاهِ باشگاه همینه!
+? What's the best way to keep training?|بهترین راه برای این‌که تمرین رو ول نکنی چیه؟
+- Go with a friend.|با یه رفیق برو.|Yes! You can't say no when somebody is waiting.|آره! وقتی یکی منتظرته نمی‌تونی نه بگی.
+- Start with ten minutes a day.|با روزی ده دقیقه شروع کن.|Ten minutes! Small and strong, like an ant.|ده دقیقه! کوچیک و قوی، مثلِ مورچه.
+- Choose something that you enjoy.|یه چیزی انتخاب کن که ازش لذت ببری.|If you're smiling, it isn't exercise any more. It's a game!|اگه بخندی، دیگه ورزش نیست. بازیه!
+! What kind of exercise do you enjoy?|از چه ورزشی لذت می‌بری؟|Do that tomorrow. And the day after.|فردا هم همون رو انجام بده. پس‌فردا هم.
+
+# A2|داورِ سخت‌گیر
+? The referee gave me a red card. I was only sitting! What did I do, do you think?|داور بهم کارتِ قرمز داد. من فقط نشسته بودم! به نظرت چی‌کار کرده بودم؟
+- You said something bad.|یه حرفِ بد زدی.|I said "Nice glasses". He wasn't wearing any.|گفتم «چه عینکِ قشنگی». عینک نزده بود.
+- You shouted too much.|زیادی داد زدی.|I'm a coach! Shouting is how I breathe.|من مربی‌ام! داد زدن نفس کشیدنمه.
+- You were sitting on his jacket.|رو کتش نشسته بودی.|It was soft! How could I know?|نرم بود! از کجا باید می‌دونستم؟
+? He's coming over here. What should I do?|داره می‌آد این‌طرف. چی‌کار کنم؟
+- Say sorry to him.|ازش عذرخواهی کن.|I said sorry. He gave me his autograph!|عذرخواهی کردم. بهم امضا داد!
+- Offer him an orange.|یه پرتقال بهش تعارف کن.|He took two. We're friends now.|دو تا برداشت. حالا رفیقیم.
+- Hide behind the tall player.|پشتِ بازیکنِ قدبلنده قایم شو.|He can see my stomach. That was the problem.|شکمم رو می‌بینه. مشکل همین بود.
+! Are you a calm person or do you get angry quickly?|آدمِ آرومی هستی یا زود عصبانی می‌شی؟|Count to ten. I count to a hundred, and then I eat something.|تا ده بشمار. من تا صد می‌شمارم، بعدش یه چیزی می‌خورم.
+
+# A2|جامِ قهرمانی
+? I found this cup in a shop. It says "World's Best Dad". Can we use it for our team?|این جام رو تو یه مغازه پیدا کردم. روش نوشته «بهترین بابای دنیا». می‌تونیم برای تیممون ازش استفاده کنیم؟
+- Sure, a cup is a cup.|حتماً، جام، جامه.|Now we just need to win something.|حالا فقط باید یه چیزی ببریم.
+- No, that's cheating.|نه، این تقلبه.|You're right. I'll give it to my dad.|راست می‌گی. می‌دمش به بابام.
+- Cover the word "Dad" with a sticker.|روی کلمه‌ی «بابا» یه برچسب بزن.|"World's Best... Banana". It was the only sticker.|«بهترین... موزِ دنیا». فقط همین برچسب رو داشتم.
+? If we win a real cup one day, how are we going to celebrate?|اگه یه روز جامِ واقعی ببریم، چطور جشن می‌گیریم؟
+- With a big dinner.|با یه شامِ مفصل.|The chef is going to cook for free. He doesn't know it yet.|آشپز مجانی می‌پزه. هنوز خبر نداره.
+- Let's ride camels through the city!|بیا با شتر تو شهر رژه بریم!|Eleven camels and one bus stop. What a picture!|یازده تا شتر و یه ایستگاه اتوبوس. چه عکسی بشه!
+- We'll cry, and then we'll check the score again.|گریه می‌کنیم، بعد دوباره نتیجه رو نگاه می‌کنیم.|Three times. To be sure.|سه بار. محضِ اطمینان.
+! Have you ever won something? What was it?|تا حالا چیزی برده‌ای؟ چی بود؟|A winner in front of me! Can I touch your arm?|یه برنده جلومه! می‌تونم به بازوت دست بزنم؟
+
+# A2|آدمِ خجالتی تو تیم
+? A new boy joined us, but he never speaks. How can I help him?|یه پسرِ تازه اومده تیممون، ولی اصلاً حرف نمی‌زنه. چطور کمکش کنم؟
+- Ask him about his hobbies.|از سرگرمی‌هاش بپرس.|He likes maps! He drew one of our field. It's better than the field.|نقشه دوست داره! یه نقشه از زمینمون کشید. از خودِ زمین بهتره.
+- Give him some time.|بهش وقت بده.|You're right. Some people are like tea. They need to rest first.|راست می‌گی. بعضی‌ها مثلِ چایی‌ان. اول باید دم بکشن.
+- Put him next to someone friendly.|بذارش کنارِ یه آدمِ خوش‌برخورد.|I put him next to the chicken. They get on very well.|گذاشتمش کنارِ مرغه. خیلی با هم جورن.
+? Were you shy when you were younger?|بچه‌تر که بودی خجالتی بودی؟
+- Yes, very shy.|آره، خیلی خجالتی.|And now you talk to a man with a whistle! Look at you!|حالا داری با یه مردِ سوت‌به‌دست حرف می‌زنی! خودت رو ببین!
+- No, I talked all day.|نه، از صبح تا شب حرف می‌زدم.|Your teachers must have strong ears.|معلم‌هات باید گوش‌های قوی‌ای داشته باشن.
+- Only with people I didn't know.|فقط با کسایی که نمی‌شناختم.|That's normal. I still hide from my aunts.|عادیه. من هنوز از عمه‌هام قایم می‌شم.
+! How do you make friends in a new place?|تو یه جای تازه چطور دوست پیدا می‌کنی؟|Good idea! And always carry an extra orange.|فکرِ خوبیه! همیشه هم یه پرتقالِ اضافه همراهت باشه.
+
+# A2|ورزش‌های عجیب
+? In some countries, people run while they carry eggs on spoons. What strange sport do you know?|تو بعضی کشورها مردم با تخم‌مرغ رو قاشق می‌دون. تو چه ورزشِ عجیبی می‌شناسی؟
+- Chess with boxing!|شطرنج با بوکس!|First you think, then you can't think. Like marriage!|اول فکر می‌کنی، بعد دیگه نمی‌تونی فکر کنی. مثلِ ازدواج!
+- People roll cheese down a hill.|مردم پنیر رو از تپه قل می‌دن پایین.|My wife would never let me do that to cheese.|زنم هیچ‌وقت نمی‌ذاره این کار رو با پنیر بکنم.
+- Looking for a seat on the bus.|پیدا کردنِ جا تو اتوبوس.|An Olympic sport! I have a bronze medal in it.|ورزشِ المپیکیه! خودم توش مدالِ برنز دارم.
+? Let's invent a new one. What do we need?|بیا یه ورزشِ تازه اختراع کنیم. چی لازم داریم؟
+- A ball and a cat.|یه توپ و یه گربه.|The cat won in two seconds. Next!|گربه تو دو ثانیه برد. بعدی!
+- Two pillows and some music.|دو تا بالش و یه کم آهنگ.|Pillow dancing! My team fell asleep. Beautiful sport.|بالش‌رقصی! تیمم خوابش برد. ورزشِ قشنگیه.
+- Something where nobody can lose.|یه چیزی که کسی توش نبازه.|Finally! A sport for my team!|بالاخره! یه ورزش برای تیمِ من!
+! Explain the rules of a game you like.|قانون‌های یه بازی که دوست داری رو توضیح بده.|I understood half of it. That's more than usual!|نصفش رو فهمیدم. از همیشه بیشتره!
+
+# A2|دوچرخه یا ماشین؟
+? I come here by bike every day. My car is faster, but guess why I don't use it!|هر روز با دوچرخه می‌آم. ماشینم سریع‌تره، ولی حدس بزن چرا سوارش نمی‌شم!
+- Because it's healthier.|چون سالم‌تره.|That's what I tell people. The truth is it has no wheels.|به مردم همین رو می‌گم. راستش چرخ نداره.
+- Because of the traffic.|به خاطرِ ترافیک.|Yes! My bike and I say hello to everyone in the traffic jam.|آره! من و دوچرخه‌م به همه‌ی گیرکرده‌های تو ترافیک سلام می‌کنیم.
+- Your wife has the keys.|کلیدش دستِ زنته.|Do you know my wife? You know everything!|زنم رو می‌شناسی؟ تو همه‌چی رو می‌دونی!
+? How do you usually go to work or school?|تو معمولاً با چی می‌ری سرِ کار یا مدرسه؟
+- I walk.|پیاده می‌رم.|Good legs! Do you play on the left or on the right?|چه پاهای خوبی! چپ بازی می‌کنی یا راست؟
+- By bus or by metro.|با اتوبوس یا مترو.|Stand up all the way, and it becomes a gym.|تمامِ راه سرِ پا وایسا، می‌شه باشگاه.
+- I work from home, so I walk to the kitchen.|از خونه کار می‌کنم، پس تا آشپزخونه پیاده می‌رم.|How many times a day? That could be a marathon!|روزی چند بار؟ ممکنه خودش ماراتن باشه!
+! Which is better in your city, a car or a bike? Why?|تو شهرِ شما ماشین بهتره یا دوچرخه؟ چرا؟|Good point. And a bike never asks for petrol.|حرفِ خوبیه. دوچرخه هم هیچ‌وقت بنزین نمی‌خواد.
+
+# A2|دعوا سرِ پنالتی
+? Two of my players both want to take the penalty. How can we decide?|دو تا از بازیکن‌هام هر دو می‌خوان پنالتی رو بزنن. چطور تصمیم بگیریم؟
+- Throw a coin.|سکه بنداز.|I threw it. It fell in the river. Now we need another coin.|انداختم. افتاد تو رودخونه. حالا یه سکه‌ی دیگه لازم داریم.
+- The better player should take it.|بازیکنِ بهتر بزنه.|They both missed the bus this morning. Who is better?|هر دو امروز صبح به اتوبوس نرسیدن. کدوم بهترن؟
+- They can kick it together.|می‌تونن با هم بزننش.|They kicked each other! But the goalkeeper laughed, and it was a goal!|همدیگه رو زدن! ولی دروازه‌بان خندید و گل شد!
+? Do you like it when everybody is looking at you?|وقتی همه نگاهت می‌کنن خوشت می‌آد؟
+- Yes, I love it!|آره، عاشقشم!|You take the next penalty!|پنالتیِ بعدی با تو!
+- No, my hands shake.|نه، دستام می‌لرزه.|No problem. We only need your feet.|عیبی نداره. ما فقط پاهات رو لازم داریم.
+- Only when I have a good haircut.|فقط وقتی موهام خوب شده باشه.|Then you're ready today!|پس امروز آماده‌ای!
+! Tell me about a time when you were nervous.|از یه وقتی بگو که مضطرب بودی.|And you survived! Next time you'll be stronger.|و جونِ سالم به در بردی! دفعه‌ی بعد قوی‌تری.
+
+# A2|نامه‌ی طرفدار
+? We got our first fan letter! It says "You are the worst team, but I love you." Who wrote it?|اولین نامه‌ی طرفدارمون رسید! نوشته «شما بدترین تیمین، ولی دوستتون دارم». کی نوشته؟
+- Your mother!|مامانت!|She always signs with a little heart. You're right!|همیشه آخرش یه قلبِ کوچولو می‌کشه. راست می‌گی!
+- A real fan.|یه طرفدارِ واقعی.|A real fan! I'm going to put it in gold.|طرفدارِ واقعی! می‌ذارمش تو قابِ طلا.
+- The other team, because they always win.|تیمِ حریف، چون همیشه می‌برن.|That's why they brought us flowers!|پس برای همین برامون گل آوردن!
+? How shall we answer the letter?|جوابِ نامه رو چی بدیم؟
+- Thank you for your love.|ممنون از محبتت.|Short and nice. I'll add a photo of the chicken.|کوتاه و قشنگ. یه عکس از مرغه هم می‌ذارم.
+- Come and watch us on Sunday.|یک‌شنبه بیا بازیمون رو ببین.|We have two seats. One is mine. OK, one seat.|دو تا صندلی داریم. یکیش مالِ منه. باشه، یه صندلی.
+- We will try to be better, but we can't promise.|سعی می‌کنیم بهتر بشیم، ولی قول نمی‌دیم.|Honest! I like it. Write that down.|راست و حسینی! خوشم اومد. بنویسش.
+! Who is your biggest supporter?|بزرگ‌ترین حامیت کیه؟|Tell them thank you today. Really, today.|امروز ازش تشکر کن. جدی، همین امروز.
+
+# A2|برنامه‌ی تابستون
+? In summer we're going to a training camp in the mountains. Are you coming with us?|تابستون می‌ریم اردوی تمرینی تو کوه. باهامون می‌آی؟
+- Yes! When are we leaving?|آره! کِی راه می‌افتیم؟|At six in the morning. So, at nine.|ساعتِ شش صبح. یعنی ساعتِ نه.
+- Is there a good bed?|تختِ خوب داره؟|There is a good rock. It's flat on one side.|یه سنگِ خوب داره. یه طرفش صافه.
+- I'll come if the chicken stays at home.|اگه مرغه خونه بمونه می‌آم.|But she's the captain!|ولی اون کاپیتانه!
+? What are you going to bring?|چی با خودت می‌آری؟
+- Warm clothes.|لباسِ گرم.|Good. Last year, one player brought only swimming shorts.|خوبه. پارسال یه بازیکن فقط مایو آورده بود.
+- Lots of snacks.|یه عالمه خوراکی.|You will be the most popular person on the mountain.|محبوب‌ترین آدمِ کوه می‌شی.
+- Two things: a torch and earplugs.|دو تا چیز: چراغ‌قوه و گوش‌گیر.|You know that I snore! Who talks about me?|می‌دونی که خروپف می‌کنم! کی پشتِ سرم حرف می‌زنه؟
+! What are you going to do next summer?|تابستونِ بعد می‌خوای چی‌کار کنی؟|Sounds great. Send me a photo. With sun in it.|عالیه. یه عکس برام بفرست. با آفتاب.
+# A2|بلندتر، سریع‌تر
+? Who is the fastest person in your family?|تندترین آدمِ خونواده‌ت کیه؟
+- I am, of course.|معلومه، خودم.|Prove it! Run to that tree and back. I'm joking. Sit down.|ثابت کن! تا اون درخت بدو و برگرد. شوخی کردم. بشین.
+- My little sister.|خواهر کوچیکه‌م.|Little people have less air in front of them.|آدم‌های کوچیک هوای کمتری جلوشونه.
+- My mother, when somebody touches her cakes.|مامانم، وقتی یکی به کیک‌هاش دست بزنه.|I need her in defence!|برای دفاع لازمش دارم!
+? My team is slower than a bus, but we are faster than something. Guess what!|تیمم از اتوبوس کندتره، ولی از یه چیزی تندتره. حدس بزن از چی!
+- A tree?|درخت؟|Yes! Except in strong wind.|آره! مگه این‌که باد شدید باشه.
+- An old snail?|یه حلزونِ پیر؟|We raced. It was very close.|مسابقه دادیم. خیلی نزدیک بود.
+- The queue at the bank?|صفِ بانک؟|Nothing is slower than that! Good answer!|از اون کندتر چیزی نیست! جوابِ خوبی بود!
+! Compare two sports. Which is harder, and why?|دو تا ورزش رو مقایسه کن. کدوم سخت‌تره و چرا؟|I tried both on the same day. I slept for two.|من هر دو رو تو یه روز امتحان کردم. دو روز خوابیدم.
+
+# A2|قرارِ دکتر
+? The doctor told me to stop shouting for a week. A week! What can I do?|دکتر گفته یه هفته داد نزنم. یه هفته! چی‌کار کنم؟
+- Write on a board.|رو تخته بنویس.|I wrote "RUN". They read it, and then they sat down.|نوشتم «بدوین». خوندنش، بعد نشستن.
+- Use your hands.|از دستات استفاده کن.|I moved my arms a lot. A taxi stopped for me.|کلی دستام رو تکون دادم. یه تاکسی برام نگه داشت.
+- Ask someone louder to help you.|از یکی بلندصداتر کمک بگیر.|My wife came. Now they run before she speaks!|زنم اومد. حالا قبل از این‌که حرف بزنه می‌دون!
+? When did you last go to the doctor?|آخرین بار کی رفتی دکتر؟
+- Last month, for a check-up.|ماهِ پیش، برای چکاپ.|Well done! Even good cars need a check.|آفرین! ماشینِ خوب هم بازدید لازم داره.
+- I don't remember.|یادم نیست.|Then it's time to go, my friend. Call them tomorrow.|پس وقتشه بری، رفیق. فردا زنگ بزن.
+- I went last week, but only to visit a nurse I like.|هفته‌ی پیش رفتم، ولی فقط برای دیدنِ پرستاری که ازش خوشم می‌آد.|Ha! So your heart has a problem too!|ها! پس قلبِ تو هم یه مشکلی داره!
+! What do you do to stay healthy?|برای سالم موندن چی‌کار می‌کنی؟|You could be my assistant coach!|می‌تونی کمک‌مربیم بشی!
+
+# B1|سخنرانیِ رختکن
+? I need to give a speech before the final. Can I practise on you? "Listen up! We may be small, we may be slow..." How does it sound?|باید قبل از فینال سخنرانی کنم. می‌شه روی تو تمرین کنم؟ «گوش کنین! شاید کوچیک باشیم، شاید کند باشیم...» چطوره؟
+- Strong! Go on!|قوی بود! ادامه بده!|"...but we are also tired." Hmm, I need a better ending.|«...ولی خسته هم هستیم.» هوم، آخرش باید بهتر باشه.
+- It's a bit negative.|یه کم منفیه.|You're right. I'll change "slow" to "relaxed".|راست می‌گی. «کند» رو می‌کنم «ریلکس».
+- I think you should tell them why you believe in them.|فکر کنم باید بهشون بگی چرا باورشون داری.|Because they come back every week. Oh... I'm crying in my whistle.|چون هر هفته برمی‌گردن. اوه... دارم تو سوتم گریه می‌کنم.
+? What helps you when you've lost hope?|وقتی ناامید می‌شی چی کمکت می‌کنه؟
+- Talking to someone I trust.|حرف زدن با کسی که بهش اعتماد دارم.|A good friend is worth ten coaches.|یه رفیقِ خوب به ده تا مربی می‌ارزه.
+- A good night's sleep.|یه خوابِ درست‌حسابی.|Everything looks bigger at midnight. Except my salary.|نصفِ شب همه‌چی بزرگ‌تر به نظر می‌آد. به‌جز حقوقِ من.
+- Remembering how far I've already come.|یادم می‌آرم که تا الان چقدر راه اومده‌م.|That's going in my speech. I'll say I read it somewhere.|این رو می‌ذارم تو سخنرانیم. می‌گم یه جا خوندمش.
+! Say something to a friend who has just failed an exam.|به دوستی که تازه یه امتحان رو رد شده یه چیزی بگو.|If you had said that to me at school, I'd be a professor now.|اگه تو مدرسه این رو به من می‌گفتی، الان استاد دانشگاه بودم.
+
+# B1|مصدومیت
+? I hurt my knee when I was twenty, and I never played again. For a year I couldn't even watch football. What would have helped me, do you think?|بیست سالم بود که زانوم آسیب دید و دیگه بازی نکردم. یه سال حتی نمی‌تونستم فوتبال ببینم. به نظرت چی کمکم می‌کرد؟
+- A new hobby.|یه سرگرمیِ تازه.|I tried painting. I painted footballs.|نقاشی رو امتحان کردم. توپِ فوتبال کشیدم.
+- Friends who came to visit you.|دوست‌هایی که بیان دیدنت.|One friend came every Thursday. We never talked about it. He just came.|یه رفیق هر پنج‌شنبه می‌اومد. هیچ‌وقت درباره‌ش حرف نزدیم. فقط می‌اومد.
+- Finding another way to be part of the game.|پیدا کردنِ یه راهِ دیگه که بخشی از بازی باشی.|That's how I got this whistle. You understood in one second.|همین‌جوری این سوت دستم اومد. تو تو یه ثانیه فهمیدی.
+? Have you ever had to give up something you loved?|تا حالا مجبور شده‌ای چیزی که عاشقش بودی رو ول کنی؟
+- Yes, and I still miss it.|آره، هنوز هم دلم براش تنگ می‌شه.|Missing something means it was good. Keep the memory.|دلتنگی یعنی خوب بوده. خاطره‌ش رو نگه دار.
+- Not yet, luckily.|خوشبختانه هنوز نه.|Then enjoy it twice today. Once for me.|پس امروز دو برابر ازش لذت ببر. یه بارش به‌جای من.
+- Yes, but it made room for something new.|آره، ولی جا برای یه چیزِ تازه باز شد.|A door closes, and a coach walks in. Hello!|یه در بسته می‌شه، یه مربی می‌آد تو. سلام!
+! What would you do if you couldn't do your favourite activity any more?|اگه دیگه نمی‌تونستی کارِ محبوبت رو بکنی، چی‌کار می‌کردی؟|You'd be fine. I can hear it in your voice.|از پسش برمی‌اومدی. از صدات معلومه.
+
+# B1|تلویزیون اومده!
+? A TV reporter is coming to film the worst team in the city. That's us! Should we be proud or ashamed?|یه خبرنگارِ تلویزیون داره می‌آد از بدترین تیمِ شهر فیلم بگیره. یعنی ما! باید افتخار کنیم یا خجالت بکشیم؟
+- Proud! You'll be famous.|افتخار! مشهور می‌شین.|My mother has already told the whole street.|مامانم از الان به کلِ کوچه گفته.
+- I'd be a little ashamed, to be honest.|راستش من یه کم خجالت می‌کشیدم.|I was too. Then I saw how clean everyone's shoes were.|منم. بعد دیدم کفش‌های همه چقدر تمیزه.
+- Proud, because you keep playing even though you lose.|افتخار، چون با این‌که می‌بازین باز هم بازی می‌کنین.|Say that to the camera! I'll stand behind you and nod.|همین رو به دوربین بگو! من پشتت وامی‌ستم و سر تکون می‌دم.
+? She wants to ask me one question. What will it be, do you think?|می‌خواد یه سؤال ازم بپرسه. به نظرت چیه؟
+- "Why do you always lose?"|«چرا همیشه می‌بازین؟»|I'll say, "Somebody has to do it, and we do it well."|می‌گم «یکی باید این کار رو بکنه، ما هم خوب انجامش می‌دیم».
+- "What is your secret?"|«رازتون چیه؟»|Oranges. The answer is always oranges.|پرتقال. جواب همیشه پرتقاله.
+- "What keeps you going after so many defeats?"|«بعد از این همه باخت چی سرِ پا نگهتون می‌داره؟»|Hmm. I'd need a whole programme to answer that.|هوم. برای جواب دادنش یه برنامه‌ی کامل لازمه.
+! If a reporter followed you for a day, what would they film?|اگه یه خبرنگار یه روز دنبالت می‌اومد، از چی فیلم می‌گرفت؟|I'd watch that! With popcorn.|من که می‌دیدمش! با پاپ‌کورن.
+
+# B1|پول یا عشق؟
+? A rich club wants my best player. They're offering a lot of money. Should I let her go?|یه باشگاهِ پولدار بهترین بازیکنم رو می‌خواد. کلی پول پیشنهاد داده‌ن. بذارم بره؟
+- Yes, it's a big chance for her.|آره، فرصتِ بزرگیه براش.|You're right. A coach is a bus stop, not a prison.|راست می‌گی. مربی ایستگاهِ اتوبوسه، نه زندان.
+- No, you need her.|نه، بهش احتیاج داری.|We do! She's the only one who knows the rules.|آره که داریم! تنها کسیه که قانون‌ها رو بلده.
+- Ask her what she wants, not what the club wants.|از خودش بپرس چی می‌خواد، نه این‌که باشگاه چی می‌خواد.|Nobody had asked her. Not even me. I feel small now.|هیچ‌کس ازش نپرسیده بود. حتی من. احساسِ کوچیکی می‌کنم.
+? Would you change your job if someone offered you double the money?|اگه یکی دو برابر پول بهت پیشنهاد می‌داد، شغلت رو عوض می‌کردی؟
+- Yes, tomorrow!|آره، همین فردا!|Fast! You'd be a good striker.|چه سریع! مهاجمِ خوبی می‌شدی.
+- It depends on the people there.|بستگی به آدم‌هاش داره.|Bad people cost more than good money pays.|آدمِ بد بیشتر از پولِ خوب خرج رو دستت می‌ذاره.
+- Not if I had to wake up at five.|نه، اگه قرار بود ساعتِ پنج بیدار شم.|So sleep is worth more than gold. My goalkeeper agrees.|پس خواب از طلا باارزش‌تره. دروازه‌بانم موافقه.
+! What matters most to you in a job?|تو شغل چی برات از همه مهم‌تره؟|Good. Don't forget it when they show you the money.|خوبه. وقتی پول رو نشونت دادن، یادت نره.
+
+# B1|پدر و مادرهای پشتِ خط
+? The children play nicely, but their parents shout at everyone. What should I do with them?|بچه‌ها قشنگ بازی می‌کنن، ولی پدر و مادرهاشون سرِ همه داد می‌زنن. باهاشون چی‌کار کنم؟
+- Talk to them calmly.|آروم باهاشون حرف بزن.|I tried. One father showed me a yellow card!|سعی کردم. یه بابایی بهم کارتِ زرد نشون داد!
+- Make them play a match too.|خودشون رو هم بفرست بازی کنن.|Genius! After five minutes, nobody could shout. Or breathe.|نبوغه! بعد از پنج دقیقه دیگه کسی نمی‌تونست داد بزنه. نفس هم نمی‌تونست بکشه.
+- Give them each a lollipop before the game.|قبلِ بازی به هر کدوم یه آب‌نبات چوبی بده.|Silence! Forty adults with lollipops. The children filmed it.|سکوت! چهل تا آدم‌بزرگ با آب‌نبات چوبی. بچه‌ها فیلم گرفتن.
+? Did your parents push you when you were a child?|بچه بودی پدر و مادرت بهت فشار می‌آوردن؟
+- Yes, a lot.|آره، خیلی.|Too much wind breaks a kite. I hope they said "well done" too.|بادِ زیاد بادبادک رو می‌شکنه. امیدوارم «آفرین» هم گفته باشن.
+- Just enough.|به اندازه.|"Just enough" is the hardest thing in the world. Lucky you.|«به اندازه» سخت‌ترین کارِ دنیاست. خوش به حالت.
+- No, they let me choose my own way.|نه، گذاشتن راهِ خودم رو انتخاب کنم.|And you chose to talk to a football coach. They must be worried.|و تو انتخاب کردی با یه مربیِ فوتبال حرف بزنی. حتماً نگرانن.
+! How should parents support their children, in your opinion?|به نظرت پدر و مادر باید چطور از بچه‌شون حمایت کنن؟|I'll print that and put it on every chair.|این رو چاپ می‌کنم می‌ذارم رو همه‌ی صندلی‌ها.
+
+# B1|تکنولوژی تو فوتبال
+? They want to put a camera on our goal to check every shot. But we don't even have a net! What do you think?|می‌خوان رو دروازه‌مون دوربین بذارن که هر شوت رو چک کنه. ما حتی تور هم نداریم! نظرت چیه؟
+- It's fairer with a camera.|با دوربین عادلانه‌تره.|Then the whole world will see my goalkeeper sleeping.|اون‌وقت همه‌ی دنیا خوابیدنِ دروازه‌بانم رو می‌بینن.
+- Buy a net first!|اول یه تور بخر!|You think like my wife. That's a compliment.|مثلِ زنم فکر می‌کنی. این تعریفه.
+- I think arguing about the goal is half the fun.|به نظرم بحث کردن سرِ گل نصفِ کیفشه.|Yes! What would we do on Monday morning without it?|آره! اگه نباشه، دوشنبه صبح‌ها چی‌کار کنیم؟
+? How does technology help you to stay fit?|تکنولوژی چطور کمکت می‌کنه رو فرم بمونی؟
+- My phone counts my steps.|گوشیم قدم‌هام رو می‌شمره.|I put mine on the dog. I walked twenty kilometres yesterday!|من گوشیم رو بستم به سگ. دیروز بیست کیلومتر راه رفتم!
+- I watch exercise videos.|ویدیوی ورزشی می‌بینم.|And do you also do them, or do you only watch?|انجامشون هم می‌دی یا فقط می‌بینی؟
+- It doesn't. It keeps me on the sofa.|کمک نمی‌کنه. من رو رو مبل نگه می‌داره.|Then we have to take the sofa away from you.|پس باید مبل رو ازت بگیریم.
+! What technology would you like to have for your health?|دوست داری چه تکنولوژی‌ای برای سلامتیت داشته باشی؟|If they invent it, I want two. One for my knee.|اگه اختراعش کردن، دو تا می‌خوام. یکی برای زانوم.
+
+# B1|اولین برد
+? I have news. Sit down. We won! One to zero! Do you believe it?|یه خبر دارم. بشین. بردیم! یک هیچ! باورت می‌شه؟
+- Congratulations! I knew it!|تبریک می‌گم! می‌دونستم!|You were the only one. Even my dog looked surprised.|فقط تو می‌دونستی. حتی سگم هم تعجب کرد.
+- Who scored the goal?|کی گل زد؟|It was the seventy-year-old! He fell on the ball.|همون هفتادساله! افتاد رو توپ.
+- Did the other team show up?|تیمِ حریف اومده بود؟|Half of them. A win is a win!|نصفشون. برد، برده!
+? I don't know what to do now. I've only prepared for losing! What do winners do?|نمی‌دونم حالا چی‌کار کنم. فقط برای باختن آماده بودم! برنده‌ها چی‌کار می‌کنن؟
+- They celebrate and take photos.|جشن می‌گیرن و عکس می‌گیرن.|I've taken ninety photos. My thumb is in all of them.|نود تا عکس گرفتم. تو همه‌شون شستم معلومه.
+- They thank the people who helped them.|از کسایی که کمکشون کردن تشکر می‌کنن.|Then: thank you! I mean it. You listened to me every time.|پس: ممنون! جدی می‌گم. هر بار به حرفم گوش دادی.
+- They go back to training the next morning.|صبحِ روزِ بعد برمی‌گردن سرِ تمرین.|The next morning? Let me enjoy this until lunch.|صبحِ روزِ بعد؟ بذار تا ناهار کیفش رو ببرم.
+! Describe a moment when you felt really proud.|یه لحظه که واقعاً به خودت افتخار کردی رو توصیف کن.|I have goosebumps! The team is clapping for you!|مو به تنم سیخ شد! تیم داره برات دست می‌زنه!
+
+# B1|خستگیِ ذهنی
+? My player is fit, but she says her head is tired. How is that different from tired legs?|بازیکنم بدنش آماده‌ست، ولی می‌گه سرم خسته‌ست. این با خستگیِ پا چه فرقی داره؟
+- Legs get better after sleep.|پا با خواب خوب می‌شه.|And a head needs quiet too. I'll put the whistle away today.|سر هم سکوت می‌خواد. امروز سوت رو می‌ذارم کنار.
+- Maybe she's worried about something.|شاید نگرانِ یه چیزیه.|She has an exam tomorrow. Nobody knew. Thank you for asking that.|فردا امتحان داره. هیچ‌کس خبر نداشت. ممنون که به فکرت رسید.
+- You can't put ice on a tired mind.|رو ذهنِ خسته نمی‌شه یخ گذاشت.|That's a sentence for a wall. Which wall do you want?|این جمله جاش رو دیواره. کدوم دیوار رو می‌خوای؟
+? What do you do when you have too much on your mind?|وقتی فکرت خیلی شلوغه چی‌کار می‌کنی؟
+- I make a list.|فهرست می‌نویسم.|A list! Then the problems have to stand in a queue.|فهرست! اون‌وقت مشکل‌ها باید تو صف وایسن.
+- I call a friend.|به یه دوست زنگ می‌زنم.|Good. Two heads can carry a heavy thing.|خوبه. دو تا سر می‌تونن یه چیزِ سنگین رو بلند کنن.
+- I go outside and look at something far away.|می‌رم بیرون و به یه چیزِ دور نگاه می‌کنم.|The hill, the sea, my team's first point... All far away!|تپه، دریا، اولین امتیازِ تیمم... همه‌شون دورن!
+! What advice would you give to someone who is very stressed?|به کسی که خیلی استرس داره چه نصیحتی می‌کنی؟|You should talk to my whole team on Monday.|باید دوشنبه با کلِ تیمم حرف بزنی.
+
+# B1|زمینِ ما رو می‌خوان
+? Someone wants to build a car park on our football field! How can we stop them?|یکی می‌خواد رو زمینِ فوتبالمون پارکینگ بسازه! چطور جلوش رو بگیریم؟
+- Collect signatures.|امضا جمع کنیم.|We have four hundred! Three hundred are from my aunt.|چهارصد تا داریم! سیصد تاش مالِ خاله‌مه.
+- Talk to the mayor.|با شهردار حرف بزنیم.|He used to play here as a boy. I have a photo. He's crying in it.|بچه که بود این‌جا بازی می‌کرد. عکسش رو دارم. توش داره گریه می‌کنه.
+- Invite everyone to one last game, and the cameras too.|همه رو به آخرین بازی دعوت کن، دوربین‌ها رو هم.|One last game that never ends! You're dangerous. I love it.|آخرین بازی‌ای که هیچ‌وقت تموم نمی‌شه! خطرناکی. عاشقشم.
+? Why does a city need places like this?|چرا شهر به همچین جاهایی احتیاج داره؟
+- So children can play.|که بچه‌ها بازی کنن.|And so their parents can drink tea and pretend to watch.|و پدر و مادرهاشون چای بخورن و وانمود کنن دارن تماشا می‌کنن.
+- Because people meet each other here.|چون آدم‌ها این‌جا همدیگه رو می‌بینن.|Three couples met on that bench! And one divorce, but that was the referee's fault.|رو همون نیمکت سه تا زوج آشنا شدن! یه طلاق هم بود، که تقصیرِ داور بود.
+- A city without grass is just a big garage.|شهرِ بدونِ چمن فقط یه گاراژِ بزرگه.|Write that on a sign! In red! I'll hold the ladder.|این رو رو تابلو بنویس! با قرمز! من نردبون رو می‌گیرم.
+! What place in your city should never be changed?|کدوم جای شهرت هیچ‌وقت نباید عوض بشه؟|If they touch it, call me. I'll bring the team and the chicken.|اگه بهش دست زدن، خبرم کن. تیم و مرغه رو می‌آرم.
+
+# B1|پیر شدنِ ورزشکار
+? I found my old photo. I had a flat stomach and big dreams. Would you like to be twenty again?|عکسِ قدیمیم رو پیدا کردم. شکمم صاف بود و آرزوهام بزرگ. دوست داری دوباره بیست‌ساله بشی؟
+- Yes, for the energy.|آره، برای انرژیش.|And the knees! Nobody thanks their knees at twenty.|و زانوهاش! تو بیست‌سالگی کسی از زانوهاش تشکر نمی‌کنه.
+- No, I like myself better now.|نه، خودم رو الان بیشتر دوست دارم.|That's a gold medal, my friend. Not many people win it.|این مدالِ طلاست، رفیق. خیلی‌ها نمی‌برنش.
+- Only if I could keep what I know today.|فقط اگه می‌شد چیزهایی که امروز می‌دونم رو نگه دارم.|A young body with an old head! That's called cheating. Where do I sign?|بدنِ جوون با سرِ پیر! اسمش تقلبه. کجا رو امضا کنم؟
+? What would you tell yourself if you could go back?|اگه می‌تونستی برگردی، به خودت چی می‌گفتی؟
+- Worry less.|کمتر نگران باش.|And stretch more. Always stretch.|و بیشتر نرمش کن. همیشه نرمش کن.
+- Save some money.|یه کم پول پس‌انداز کن.|I'd say the same, but I wouldn't listen to me.|منم همین رو می‌گفتم، ولی به حرفِ خودم گوش نمی‌دادم.
+- Spend more time with your grandparents.|با پدربزرگ و مادربزرگت بیشتر وقت بگذرون.|Yes. That one hits the post and goes in.|آره. این یکی خورد به تیر و رفت تو.
+! How have you changed in the last five years?|تو پنج سالِ گذشته چه فرقی کرده‌ای؟|I'd choose the new you for my team. No question.|برای تیمم این نسخه‌ی تازه‌ت رو انتخاب می‌کردم. بی‌برو برگرد.
+
+# B1|تیمِ مادربزرگ‌ها
+? We played against a team of grandmothers yesterday. They destroyed us. Why were they so good, in your opinion?|دیروز با تیمِ مادربزرگ‌ها بازی کردیم. نابودمون کردن. به نظرت چرا این‌قدر خوب بودن؟
+- They've had years of practice.|سال‌ها تمرین دارن.|Running after us when we were children! Of course!|دویدن دنبالِ ما وقتی بچه بودیم! معلومه!
+- They work well together.|با هم خوب هماهنگن.|They talk about everyone and pass the ball at the same time.|هم‌زمان هم غیبتِ همه رو می‌کنن، هم پاس می‌دن.
+- Nobody dared to tackle someone who looks like their grandma.|کسی جرئت نمی‌کرد رو کسی که شبیهِ مامان‌بزرگشه تکل بره.|One of them pinched my striker's cheek and then scored!|یکیشون لپِ مهاجمم رو کشید، بعد گل زد!
+? After the match they gave us soup and advice. What's the best advice an older person has given you?|بعد از بازی بهمون سوپ و نصیحت دادن. بهترین نصیحتی که یه آدمِ مسن بهت کرده چی بوده؟
+- Don't go to bed angry.|با عصبانیت نخواب.|My wife says that too. We once stayed awake for two days.|زنم هم همین رو می‌گه. یه بار دو روز بیدار موندیم.
+- Always carry something to eat.|همیشه یه چیزِ خوردنی همراهت باشه.|Oranges! You see? I've been wise all along!|پرتقال! دیدی؟ من از اول آدمِ عاقلی بودم!
+- Be kind, but don't let people walk over you.|مهربون باش، ولی نذار کسی ازت سوءاستفاده کنه.|That's a complete life plan in one sentence!|این یه برنامه‌ی کاملِ زندگیه، تو یه جمله!
+! Tell me something about your grandmother or grandfather.|از مامان‌بزرگ یا بابابزرگت برام بگو.|They'd beat us too. I'm sure of it.|اونم ما رو می‌برد. مطمئنم.
+
+# B1|اعتراف
+? Can I be honest? I've never read the official rules of football. Should I tell my team?|می‌شه راستش رو بگم؟ من هیچ‌وقت قوانینِ رسمیِ فوتبال رو نخونده‌م. به تیمم بگم؟
+- No! Read them tonight!|نه! امشب بخونشون!|It has a hundred and forty pages! With no pictures!|صد و چهل صفحه‌ست! عکس هم نداره!
+- Yes, they'll laugh about it.|آره، می‌خندن بهش.|They laughed. Then they said, "Coach, neither have we."|خندیدن. بعد گفتن «مربی، ما هم نخوندیم».
+- I think they've already noticed.|فکر کنم خودشون فهمیده باشن.|Was it because I asked for a time-out to eat?|به خاطرِ این بود که وقتِ استراحت گرفتم غذا بخورم؟
+? Is there something everyone thinks you know, but you don't?|چیزی هست که همه فکر کنن بلدی، ولی بلد نباشی؟
+- Yes, how to cook rice.|آره، پلو پختن.|Ha! The chef will teach you. Don't say I sent you.|ها! آشپز یادت می‌ده. نگو من فرستادمت.
+- Computers! Everybody asks me for help.|کامپیوتر! همه از من کمک می‌خوان.|Turn it off and turn it on again. Now you're an expert.|خاموشش کن، دوباره روشنش کن. حالا متخصصی.
+- What to say when somebody gives me a compliment.|این‌که وقتی یکی ازم تعریف می‌کنه چی بگم.|Just say thank you! You have a nice voice, by the way.|فقط بگو ممنون! راستی، صدای قشنگی داری.
+! Tell me about something you learned later than everyone else.|از چیزی بگو که دیرتر از بقیه یادش گرفتی.|Late is fine. My team learned to throw in the ball last week.|دیر هم خوبه. تیمم هفته‌ی پیش اوت انداختن رو یاد گرفت.
+
+# B1|تیمِ ایده‌آل
+? If you could put anyone from this city in my team, who would you choose for goalkeeper?|اگه می‌شد هر کی از این شهر رو بذاری تو تیمم، کی رو دروازه‌بان می‌کردی؟
+- Mister Masoud, because everyone is afraid of him.|آقا مسعود، چون همه ازش می‌ترسن.|Nobody would shoot! They'd give him the ball and apologise.|هیچ‌کس شوت نمی‌زد! توپ رو می‌دادن بهش و عذرخواهی می‌کردن.
+- The baker. He has strong arms.|نونوا. بازوهای قوی‌ای داره.|And he's used to catching hot things!|تازه به گرفتنِ چیزهای داغ هم عادت داره!
+- A camel lying across the goal.|یه شتر که جلوی دروازه دراز کشیده باشه.|It's not in the rules! Well, I haven't read them.|تو قانون نیست! البته من نخوندمشون.
+? And what position would you play yourself?|خودت چه پستی بازی می‌کردی؟
+- I'd be a striker. I like to finish things.|مهاجم. دوست دارم کارها رو تموم کنم.|Good, because nobody here has ever finished anything.|خوبه، چون این‌جا هیچ‌کس هیچ‌وقت چیزی رو تموم نکرده.
+- Defence. I'm good at saying no.|دفاع. تو نه گفتن خوبم.|I need you at home when my cousins visit.|وقتی فامیل‌هام می‌آن خونه‌مون لازمت دارم.
+- I'd sit on the bench and keep everyone laughing.|می‌نشستم رو نیمکت و همه رو می‌خندوندم.|That's the heart of the team! The rest is just legs.|اون قلبِ تیمه! بقیه فقط پان.
+! Describe the perfect team for a group project.|تیمِ ایده‌آل برای یه کارِ گروهی رو توصیف کن.|I'd join that team. Even without oranges.|منم عضوِ اون تیم می‌شدم. حتی بدونِ پرتقال.
+
+# B2|برد به هر قیمتی
+? Last week the referee gave us a goal that wasn't a goal. I kept quiet. What would you have done?|هفته‌ی پیش داور یه گلِ الکی بهمون داد. من چیزی نگفتم. تو بودی چی‌کار می‌کردی؟
+- I'd have said something.|یه چیزی می‌گفتم.|My stomach told me the same thing all night.|شکمم هم کلِ شب همین رو بهم می‌گفت.
+- Nothing. That's the referee's job.|هیچی. این کارِ داوره.|That's what I told myself. It sounded better before dinner.|منم همین رو به خودم گفتم. قبلِ شام قشنگ‌تر به نظر می‌اومد.
+- It depends on whether I could look the other coach in the eye.|بستگی داشت بتونم تو چشمِ مربیِ حریف نگاه کنم یا نه.|I couldn't. I shook his hand and studied his shoes.|من نتونستم. باهاش دست دادم و کفش‌هاش رو نگاه کردم.
+? If I admit it now, we'll lose our only point this season. Is honesty worth that much?|اگه الان بگم، تنها امتیازِ فصلمون رو از دست می‌دیم. راستگویی این‌قدر می‌ارزه؟
+- Yes. A point is just a number.|آره. امتیاز فقط یه عدده.|A small, beautiful number. Fine. I'll write the letter.|یه عددِ کوچولوی قشنگ. باشه. نامه رو می‌نویسم.
+- I'd ask the players how they feel about it.|از بازیکن‌ها می‌پرسیدم چه حسی دارن.|The seventy-year-old said, "I'd like to die with a clean zero."|اون هفتادساله گفت «دوست دارم با یه صفرِ تمیز بمیرم».
+- What you teach them now will outlast any season.|چیزی که الان یادشون بدی از هر فصلی موندگارتره.|You've just coached the coach. I hope you're satisfied.|همین الان مربیِ مربی شدی. امیدوارم راضی باشی.
+! When is it hardest for you to be honest?|کِی راستگو بودن برات از همه سخت‌تره؟|Same here. It's a muscle, though. It grows.|منم همین‌طور. ولی عضله‌ست. رشد می‌کنه.
+
+# B2|استعداد یا تلاش
+? I've got a player with huge talent who never trains, and one with no talent who never stops. Who will go further?|یه بازیکن دارم با استعدادِ عجیب که هیچ‌وقت تمرین نمی‌کنه، یکی هم بی‌استعداد که هیچ‌وقت ول نمی‌کنه. کدوم جلوتر می‌ره؟
+- The hard worker, every time.|اونی که تلاش می‌کنه، همیشه.|He's already jogged past us twice during this conversation.|تو همین گفت‌وگو دو بار از کنارمون دویده.
+- Talent opens doors that work can't.|استعداد درهایی رو باز می‌کنه که تلاش نمی‌تونه.|True. But you still have to get up and walk through them.|درسته. ولی باز هم باید پا شی و ازشون رد شی.
+- The talented one, if somebody teaches him to be bored.|اون بااستعداده، اگه یکی بهش یاد بده حوصله‌ش سر بره.|To be bored! Yes, that's what training is. Nobody admits it.|حوصله‌ش سر بره! آره، تمرین همینه. هیچ‌کس هم نمی‌گه.
+? Were you ever praised for being gifted, and did it help you?|تا حالا بابتِ بااستعداد بودن ازت تعریف کرده‌ن؟ کمکت کرد؟
+- Yes, but it made me lazy.|آره، ولی تنبلم کرد.|Sugar for the ego. It tastes great and ruins your teeth.|شکر برای غروره. خوشمزه‌ست و دندون رو خراب می‌کنه.
+- Not really. I had to work for everything.|نه خیلی. برای همه‌چی باید زحمت می‌کشیدم.|Then nobody can take it away from you. Good.|پس هیچ‌کس نمی‌تونه ازت بگیردش. خوبه.
+- I'd rather have been praised for trying.|ترجیح می‌دادم بابتِ تلاشم ازم تعریف کنن.|I'm changing how I talk to my team. Starting tonight.|طرزِ حرف زدنم با تیمم رو عوض می‌کنم. از همین امشب.
+! Describe something you're good at. Was it talent, effort or luck?|از کاری بگو که توش خوبی. استعداد بود، تلاش یا شانس؟|Whatever it was, please teach it to my goalkeeper.|هر چی بود، لطفاً به دروازه‌بانم یاد بده.
+
+# B2|پولِ فوتبال
+? A footballer can earn more in a week than a nurse does in years. Does that seem fair to you?|یه فوتبالیست ممکنه تو یه هفته بیشتر از چند سالِ یه پرستار دربیاره. به نظرت عادلانه‌ست؟
+- No, it's ridiculous.|نه، مسخره‌ست.|I agree, and I say that as a man who earns oranges.|موافقم، اونم منی که حقوقم پرتقاله.
+- It's how the market works.|بازار همین‌جوریه.|The market never had to call a nurse at three in the morning.|بازار هیچ‌وقت مجبور نبوده ساعتِ سه‌ی صبح پرستار خبر کنه.
+- Fair or not, we pay for it every time we watch.|عادلانه باشه یا نه، هر بار که تماشا می‌کنیم خرجش رو ما می‌دیم.|You're right. I've bought four players' shoes with my TV bill.|راست می‌گی. با قبضِ تلویزیونم کفشِ چهار تا بازیکن رو خریده‌م.
+? If you were in charge, would you put a limit on salaries?|اگه دستِ تو بود، برای حقوق‌ها سقف می‌ذاشتی؟
+- Yes, and I'd raise the lowest ones.|آره، پایین‌ترین‌ها رو هم زیاد می‌کردم.|You've got my vote. And my whole team's. That's nine and a half votes.|رأیِ من با توئه. کلِ تیمم هم همین‌طور. می‌شه نُه و نیم رأی.
+- No, people should earn what they can.|نه، هر کی باید هر چقدر می‌تونه دربیاره.|Then I should ask for more oranges. I've been too modest.|پس باید پرتقالِ بیشتری بخوام. زیادی قانع بوده‌م.
+- I'd rather tax them properly and fund local clubs.|ترجیح می‌دادم درست ازشون مالیات بگیرم و خرجِ باشگاه‌های محلی کنم.|A net! We could finally buy a net!|تور! بالاخره می‌تونستیم تور بخریم!
+! Which jobs are underpaid, in your opinion, and why?|به نظرت حقوقِ کدوم شغل‌ها کمه و چرا؟|I'd clap for them, but clapping doesn't pay the rent.|براشون دست می‌زدم، ولی دست زدن اجاره‌خونه نمی‌شه.
+
+# B2|بدنِ ایده‌آل
+? My younger players compare themselves with people online and feel bad. What can I say that doesn't sound like an old man talking?|بازیکن‌های جوون‌ترم خودشون رو با آدم‌های اینترنت مقایسه می‌کنن و حالشون بد می‌شه. چی بگم که شبیهِ حرفِ پیرمردها نباشه؟
+- Tell them those photos aren't real.|بگو اون عکس‌ها واقعی نیستن.|They know. And they still feel bad. Strange, isn't it?|خودشون می‌دونن. باز هم حالشون بد می‌شه. عجیبه، نه؟
+- Talk about what their bodies can do, not how they look.|از کارهایی که بدنشون می‌تونه بکنه بگو، نه از قیافه‌ش.|"Your legs got you here in the rain." Yes. That I can say.|«پاهات تو بارون آوردنت این‌جا». آره. این رو می‌تونم بگم.
+- Maybe just listen first, without fixing anything.|شاید اول فقط گوش بدی، بدونِ این‌که چیزی رو درست کنی.|The hardest exercise I know. But all right, no whistle.|سخت‌ترین تمرینیه که می‌شناسم. ولی باشه، بدونِ سوت.
+? What made you feel good about yourself when you were their age?|هم‌سنِ اون‌ها که بودی، چی باعث می‌شد حسِ خوبی به خودت داشته باشی؟
+- My friends made me laugh.|دوست‌هام می‌خندوندنم.|Laughing people never check the mirror.|کسی که می‌خنده، آینه رو نگاه نمی‌کنه.
+- Being good at something.|این‌که تو یه کاری خوب بودم.|One small thing you do well can hold up a whole day.|یه کارِ کوچیک که خوب انجامش بدی، می‌تونه کلِ روز رو سرِ پا نگه داره.
+- Honestly, not much. I wish someone had asked.|راستش چیزِ زیادی نه. کاش یکی ازم می‌پرسید.|I'm asking now. Sit down, we have time.|من الان دارم می‌پرسم. بشین، وقت داریم.
+! What is something you like about yourself that nobody can see in a photo?|چی تو خودت دوست داری که تو هیچ عکسی دیده نمی‌شه؟|That's the first thing I'd put on the team sheet.|اولین چیزیه که تو برگه‌ی تیم می‌نوشتم.
+
+# B2|رهبریِ آروم
+? I shout. The coach of the other team whispers, and they win everything. Am I doing it wrong?|من داد می‌زنم. مربیِ تیمِ حریف پچ‌پچ می‌کنه و همه‌چی رو می‌برن. دارم اشتباه می‌کنم؟
+- Maybe try whispering once.|شاید بد نباشه یه بار پچ‌پچ کنی.|I whispered. They thought someone had died.|پچ‌پچ کردم. فکر کردن کسی مرده.
+- Everyone has their own style.|هر کی سبکِ خودش رو داره.|My style is called "neighbours complain".|اسمِ سبکِ من «شکایتِ همسایه‌ها»ست.
+- People listen to those who don't need to be loud.|مردم به کسی گوش می‌دن که لازم نداره بلند حرف بزنه.|...That was quite loud, for something so quiet.|...این حرف با این‌که آروم بود، خیلی صدا داشت.
+? Think of the best leader you've ever known. What made them good?|به بهترین رهبری که تا حالا شناخته‌ای فکر کن. چی خوبش می‌کرد؟
+- They were always fair.|همیشه منصف بود.|Fair people sleep well, and so do their teams.|آدمِ منصف خوب می‌خوابه، تیمش هم همین‌طور.
+- They admitted their mistakes.|اشتباهاش رو قبول می‌کرد.|I admitted one in spring. It was a small one, but still.|بهار یکیش رو قبول کردم. کوچیک بود، ولی خب.
+- They made everyone else feel important.|کاری می‌کرد بقیه احساسِ مهم بودن کنن.|Then a good leader is a good mirror. I'll clean mine tonight.|پس رهبرِ خوب، آینه‌ی خوبیه. امشب آینه‌م رو تمیز می‌کنم.
+! If you had to lead a group, what kind of leader would you try to be?|اگه مجبور بودی یه گروه رو رهبری کنی، سعی می‌کردی چه‌جور رهبری باشی؟|Come here on Monday. I'll hold the oranges, you hold the team.|دوشنبه بیا این‌جا. من پرتقال‌ها رو نگه می‌دارم، تو تیم رو.
+
+# B2|رفتن یا موندن
+? A better team in another city has offered me a job. My players don't know yet. How should I tell them?|یه تیمِ بهتر تو یه شهرِ دیگه بهم کار پیشنهاد داده. بازیکن‌هام هنوز نمی‌دونن. چطور بهشون بگم؟
+- Tell them directly.|مستقیم بهشون بگو.|I opened my mouth, and one of them offered me an orange.|دهنم رو باز کردم، یکیشون یه پرتقال بهم تعارف کرد.
+- Don't tell them until you're sure.|تا مطمئن نشدی نگو.|I'm sure on Mondays. On Sundays I'm not sure at all.|دوشنبه‌ها مطمئنم. یک‌شنبه‌ها اصلاً.
+- If it's this hard to say, maybe you've already decided.|اگه گفتنش این‌قدر سخته، شاید تصمیمت رو گرفته‌ای.|Hmm. You kick straight, don't you?|هوم. تو مستقیم شوت می‌زنی، نه؟
+? Would you leave a place where you're loved for a place where you'd grow?|حاضری از جایی که دوستت دارن بری به جایی که توش رشد می‌کنی؟
+- Yes, you can always come back.|آره، همیشه می‌شه برگشت.|My father said that too. Then he pretended to look for his glasses.|بابام هم همین رو گفت. بعد وانمود کرد داره دنبالِ عینکش می‌گرده.
+- No, love is harder to find.|نه، محبت سخت‌تر پیدا می‌شه.|A full stadium can't bring you soup when you're ill.|یه ورزشگاهِ پر هم نمی‌تونه وقتی مریضی برات سوپ بیاره.
+- I'd ask myself which one I'd regret in ten years.|از خودم می‌پرسیدم ده سال دیگه حسرتِ کدومش رو می‌خورم.|I asked. I saw the chicken's face. I'm staying.|پرسیدم. قیافه‌ی مرغه اومد جلوی چشمم. می‌مونم.
+! Tell me about a time you had to choose between two good things.|از یه وقتی بگو که مجبور شدی بینِ دو تا چیزِ خوب یکی رو انتخاب کنی.|Two good roads! That's a luxury problem. But it still hurts.|دو تا راهِ خوب! مشکلِ لاکچری‌ایه. ولی باز هم درد داره.
+
+# B2|ورزش و مدرسه
+? Some schools are cutting sports to make time for more maths. How do you feel about that?|بعضی مدرسه‌ها ورزش رو کم می‌کنن که وقت برای ریاضیِ بیشتر باز بشه. نظرت چیه؟
+- Maths is more important.|ریاضی مهم‌تره.|Maths tells me we've lost forty games. I know, I know!|ریاضی بهم می‌گه چهل تا بازی باخته‌یم. می‌دونم، می‌دونم!
+- It's a mistake. Children need to move.|اشتباهه. بچه‌ها باید تکون بخورن.|A child who sits all day thinks about one thing: standing up.|بچه‌ای که کلِ روز بشینه، فقط به یه چیز فکر می‌کنه: پا شدن.
+- They'd learn maths better after a good run.|بعد از یه دویدنِ درست‌حسابی ریاضی رو هم بهتر یاد می‌گیرن.|I'd love to test that. "Two plus two! Now run!"|دوست دارم امتحانش کنم. «دو به‌علاوه‌ی دو! حالا بدو!»
+? What did school fail to teach you that you had to learn on your own?|چی رو مدرسه یادت نداد و مجبور شدی خودت یاد بگیری؟
+- How to manage money.|مدیریتِ پول.|I still think a budget is a kind of bird.|من هنوز فکر می‌کنم بودجه یه جور پرنده‌ست.
+- How to deal with people.|رفتار با آدم‌ها.|A football team teaches that in one rainy afternoon.|تیمِ فوتبال این رو تو یه عصرِ بارونی یاد می‌ده.
+- How to fail without feeling like a failure.|این‌که شکست بخوری بدونِ این‌که حس کنی آدمِ شکست‌خورده‌ای هستی.|That's my speciality! I should open a university.|تخصصِ منه! باید دانشگاه باز کنم.
+! If you could add one subject to every school, what would it be?|اگه می‌تونستی یه درس به همه‌ی مدرسه‌ها اضافه کنی، چی بود؟|I'd sit in the front row. With my whistle.|من ردیفِ اول می‌نشستم. با سوتم.
+
+# C1|فلسفه‌ی باختن
+? We've lost so often that I've started to find it strangely peaceful. Is that wisdom, or have I simply given up?|این‌قدر باخته‌یم که دارم یه آرامشِ عجیبی توش پیدا می‌کنم. این حکمته یا فقط تسلیم شده‌م؟
+- It sounds like giving up to me.|به نظرِ من که شبیهِ تسلیم شدنه.|You could have lied. My wife lied.|می‌تونستی دروغ بگی. زنم گفت.
+- It's wisdom, as long as you still tie your shoes tightly.|حکمته، تا وقتی که هنوز بندِ کفشت رو سفت می‌بندی.|Double knots, every Sunday. Thank you, I feel better.|گره‌ی دوبل، هر یک‌شنبه. ممنون، حالم بهتر شد.
+- Perhaps you've separated your worth from the score, which few people manage.|شاید ارزشِ خودت رو از نتیجه جدا کرده‌ای، کاری که کم‌تر کسی از پسش برمی‌آد.|If that were true, I wouldn't still remember every goal we conceded.|اگه این‌جوری بود، تک‌تکِ گل‌هایی که خورده‌یم یادم نمی‌موند.
+? Would sport still mean anything if nobody kept score?|اگه هیچ‌کس امتیاز رو نگه نمی‌داشت، ورزش باز هم معنی داشت؟
+- Not much. The score gives it a shape.|نه زیاد. امتیاز بهش شکل می‌ده.|Like the last page of a book. Even a sad one.|مثلِ صفحه‌ی آخرِ کتاب. حتی اگه غمگین باشه.
+- Of course. Children play for hours without counting.|معلومه. بچه‌ها ساعت‌ها بدونِ شمردن بازی می‌کنن.|Until one of them grows up and buys a notebook.|تا وقتی که یکیشون بزرگ بشه و یه دفترچه بخره.
+- It would mean more, but fewer people would watch.|معنیش بیشتر می‌شد، ولی کمتر کسی تماشا می‌کرد.|You've just described my team's exact business model.|الان دقیقاً مدلِ کسب‌وکارِ تیمم رو توصیف کردی.
+! What has losing taught you that winning never could?|باختن چی یادت داده که بردن هیچ‌وقت نمی‌تونست؟|Say it again, slowly. I want the whole team to hear it.|دوباره بگو، آروم. می‌خوام کلِ تیم بشنوه.
+
+# C1|انگیزه
+? Everyone asks me how to stay motivated. I'm beginning to think motivation is overrated. Do you agree?|همه ازم می‌پرسن چطور انگیزه‌مون رو حفظ کنیم. دارم فکر می‌کنم انگیزه زیادی بزرگ شده. موافقی؟
+- No, nothing happens without it.|نه، بدونش هیچ اتفاقی نمی‌افته.|My alarm clock disagrees. It has never motivated me, and here I am.|ساعتِ زنگ‌دارم مخالفه. هیچ‌وقت بهم انگیزه نداده، ولی ببین، این‌جام.
+- Yes. Habits do the real work.|آره. کارِ اصلی رو عادت‌ها می‌کنن.|Motivation throws the party. Habit does the dishes.|انگیزه مهمونی می‌گیره، عادت ظرف‌ها رو می‌شوره.
+- It's often the result of starting, not the cause.|بیشتر وقت‌ها نتیجه‌ی شروع کردنه، نه علتش.|So we've had the whole thing backwards. That explains January.|پس همه‌چی رو برعکس فهمیده بودیم. باشگاهِ اولِ سال هم همین رو می‌گه.
+? What do you do on the days when you'd rather do anything else?|روزهایی که هر کاری رو به اون کار ترجیح می‌دی چی‌کار می‌کنی؟
+- I rest and try again tomorrow.|استراحت می‌کنم و فردا دوباره امتحان می‌کنم.|Sensible, provided that tomorrow is a real day and not a legend.|عاقلانه‌ست، به شرطی که فردا یه روزِ واقعی باشه، نه افسانه.
+- I promise myself just five minutes.|به خودم قول می‌دم فقط پنج دقیقه.|The oldest trick in the book, and I fall for it every time.|قدیمی‌ترین کلکِ دنیاست و من هر دفعه گولش رو می‌خورم.
+- I lower the bar until it's embarrassing not to do it.|این‌قدر توقع رو می‌آرم پایین که انجام ندادنش خجالت‌آور باشه.|My team's bar is underground by now. Somehow we still trip over it.|توقعِ تیمِ من الان زیرِ زمینه. باز هم یه جوری پامون بهش گیر می‌کنه.
+! What keeps you going when nobody is watching?|وقتی هیچ‌کس نگاه نمی‌کنه، چی تو رو ادامه می‌ده؟|That's the real answer to every question I've ever been asked.|جوابِ واقعیِ همه‌ی سؤال‌هاییه که تا حالا ازم پرسیده‌ن.
+
+# C1|قهرمان‌ها
+? When I was a boy, my hero turned out to be a cheat. I took his poster down, but I kept the tape marks. Should we judge people by their best moments or their worst?|بچه که بودم معلوم شد قهرمانم متقلبه. پوسترش رو کندم، ولی جای چسب‌ها رو نگه داشتم. آدم‌ها رو باید با بهترین لحظه‌شون قضاوت کرد یا بدترینش؟
+- Their worst. That's when you see the truth.|بدترینش. اون‌جاست که حقیقت رو می‌بینی.|Then I hope nobody was watching me at the petrol station last Tuesday.|پس امیدوارم سه‌شنبه‌ی پیش تو پمپ‌بنزین کسی من رو ندیده باشه.
+- Neither. Look at the ordinary days.|هیچ‌کدوم. روزهای معمولی رو ببین.|Ordinary Tuesdays... again. I should behave better on Tuesdays.|سه‌شنبه‌های معمولی... باز هم. باید سه‌شنبه‌ها بهتر رفتار کنم.
+- Perhaps the mistake was needing a hero in the first place.|شاید اشتباه همون احتیاج داشتن به قهرمان بود.|Tell that to a ten-year-old with a roll of tape.|این رو به یه بچه‌ی ده‌ساله با یه حلقه چسب بگو.
+? Can you still enjoy the work of someone who has disappointed you?|هنوز می‌تونی از کارِ کسی که ناامیدت کرده لذت ببری؟
+- No, it's ruined for me.|نه، برام خراب شده.|I understand. I still change the channel.|می‌فهمم. من هنوز کانال رو عوض می‌کنم.
+- Yes, the goal was still beautiful.|آره، اون گل هنوز هم قشنگ بود.|It was. It bent like a river. I hate how much I love it.|بود. مثلِ رودخونه پیچید. بدم می‌آد که این‌قدر عاشقشم.
+- I can, but never quite as innocently as before.|می‌تونم، ولی دیگه هیچ‌وقت به معصومیتِ قبل نه.|Innocence. Yes, that's what the tape marks are.|معصومیت. آره، اون جای چسب‌ها همینه.
+! Who did you look up to as a child, and has your view of them changed?|بچه بودی الگوت کی بود و نظرت درباره‌ش عوض شده؟|The good ones become smaller and somehow closer. Don't they?|خوب‌هاشون کوچیک‌تر می‌شن و یه جورایی نزدیک‌تر. نه؟
+
+# B1|ماراتنِ شهر
+? The city marathon is next month. I've signed us both up. Are you angry?|ماراتنِ شهر ماهِ دیگه‌ست. هر دومون رو ثبت‌نام کردم. عصبانی شدی؟
+- Yes! You should have asked me first!|آره! باید اول از من می‌پرسیدی!|You're right. But look, they gave us free hats!|راست می‌گی. ولی ببین، بهمون کلاهِ مجانی دادن!
+- No, I've always wanted to try.|نه، همیشه دلم می‌خواست امتحان کنم.|I knew it! You have the eyes of a runner. And the ears.|می‌دونستم! چشمِ دونده‌ها رو داری. گوششون رو هم.
+- That depends. Is walking allowed?|بستگی داره. راه رفتن هم مجازه؟|Walking, singing and stopping for ice cream are all allowed.|راه رفتن، آواز خوندن و وایسادن برای بستنی همه‌ش مجازه.
+? We're at the halfway point, and my legs have left me. What do you say to me?|رسیدیم به نصفِ راه و پاهام ولم کرده‌ن. بهم چی می‌گی؟
+- Keep going, you can do it!|ادامه بده، از پسش برمی‌آی!|Those words are worth one more kilometre. Say them again soon.|این حرف به اندازه‌ی یه کیلومتر می‌ارزه. زود دوباره بگو.
+- Let's sit down for a minute.|بیا یه دقیقه بشینیم.|If I sit down now, you'll have to come back with a camel.|اگه الان بشینم، باید با شتر برگردی دنبالم.
+- We've come this far, so let's finish it together.|تا این‌جا اومده‌یم، بیا با هم تمومش کنیم.|We finished last. They'd already packed up the finish line!|آخر شدیم. خطِ پایان رو هم جمع کرده بودن!
+! What is the longest or hardest thing you have ever finished?|طولانی‌ترین یا سخت‌ترین کاری که تا حالا تمومش کرده‌ای چیه؟|You've got more kilometres in you than you think.|بیشتر از اونی که فکر می‌کنی کیلومتر تو پاهات هست.

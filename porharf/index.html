@@ -52,7 +52,7 @@ body:not([data-m=walk]) #hud{opacity:0;visibility:hidden}
 #coins.shake{animation:nudge .4s}
 #botR{position:absolute;right:12px;bottom:calc(16px + var(--safe));display:flex;gap:8px}#botR[hidden]{display:none}
 #mapB,#shB{width:60px;height:60px;border-radius:16px;border:2.5px solid var(--ink);background:var(--paper);display:grid;place-items:center;align-content:center;gap:2px;font:400 15px/1 Lalezar,Tahoma,sans-serif}#mapB svg{width:26px;height:26px}
-#mapB{background:var(--lapis);color:#ffe9a8}
+#mapB{background:var(--lapis);color:#ffe9a8}#mapB.tap{animation:tapp 1.1s ease-in-out infinite}@keyframes tapp{50%{transform:scale(1.13);box-shadow:0 0 0 8px rgba(255,211,74,.6)}}@media (prefers-reduced-motion:reduce){#mapB.tap{animation:none;box-shadow:0 0 0 6px rgba(255,211,74,.75)}}
 #shB{position:absolute;left:12px;bottom:calc(16px + var(--safe));width:54px;height:54px}#shB svg{width:30px;height:30px}#rideB:not([hidden])~#shB{bottom:calc(98px + var(--safe))}
 #shP{position:absolute;left:12px;bottom:calc(78px + var(--safe));display:grid;grid-template-columns:repeat(3,52px);gap:6px;background:var(--paper);border:2.5px solid var(--ink);border-radius:16px;padding:7px;animation:none}#rideB:not([hidden])~#shP{bottom:calc(160px + var(--safe))}#shP[hidden]{display:none}#shP button{height:50px;border-radius:12px;background:var(--card);font-size:27px;line-height:1}#shP button:active{background:var(--sun)}
 #offB{position:absolute;left:50%;bottom:calc(20px + var(--safe));transform:translateX(-50%);width:auto;min-width:170px}#offB:active{transform:translate(-50%,3px)}
@@ -334,19 +334,19 @@ a.go,a.pic{text-decoration:none}
 <div id="pardeh" hidden></div>
 
 <script src="../lib/three.min.js"></script>
-<script src="ahali.js?v=5"></script>
-<script src="naghsh.js?v=5"></script>
-<script src="ghalam.js?v=5"></script>
-<script src="mardom.js?v=5"></script>
-<script src="zaher.js?v=5"></script>
-<script src="hamrah.js?v=5"></script>
-<script src="city.js?v=5"></script><script src="mahalleh.js?v=5"></script>
-<script src="ahang.js?v=5"></script>
-<script src="goft.js?v=5"></script>
-<script src="dokan.js?v=5"></script>
-<script src="kharj.js?v=5"></script>
-<script src="bahaam.js?v=5"></script>
-<script src="khat.js?v=5"></script>
-<script src="bazi.js?v=5"></script>
+<script src="ahali.js?v=6"></script>
+<script src="naghsh.js?v=6"></script>
+<script src="ghalam.js?v=6"></script>
+<script src="mardom.js?v=6"></script>
+<script src="zaher.js?v=6"></script>
+<script src="hamrah.js?v=6"></script>
+<script src="city.js?v=6"></script><script src="mahalleh.js?v=6"></script>
+<script src="ahang.js?v=6"></script>
+<script src="goft.js?v=6"></script>
+<script src="dokan.js?v=6"></script>
+<script src="kharj.js?v=6"></script>
+<script src="bahaam.js?v=6"></script>
+<script src="khat.js?v=6"></script>
+<script src="bazi.js?v=6"></script>
 </body>
 </html>

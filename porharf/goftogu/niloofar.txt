@@ -1,0 +1,548 @@
+# A1|سلام، بفرمایید
+? Good morning! Do you have an appointment?|صبح به‌خیر! وقتِ قبلی داری؟
+- Yes, at ten.|آره، ساعتِ ده.|Ten o'clock. You are early! I love you already.|ساعتِ ده. زود اومدی! از همین الان ازت خوشم اومد.
+- No, sorry.|نه، ببخشید.|No problem. My ten o'clock is asleep.|عیبی نداره. قرارِ ساعتِ دهم خوابه.
+- I am only looking for the bathroom.|فقط دنبالِ دستشویی می‌گردم.|Second door on the left. Come back, I have a job for you!|درِ دوم، سمتِ چپ. برگرد، برات کار دارم!
+? Please sit down. Which chair do you like?|بفرما بشین. کدوم صندلی رو دوست داری؟
+- The blue one.|آبیه.|The blue one makes a funny noise. It isn't you.|آبیه یه صدای بامزه می‌ده. تقصیرِ تو نیست.
+- The big one.|بزرگه.|That is my chair! OK, today you are the boss.|اون صندلیِ منه! باشه، امروز تو رئیسی.
+- The one near the window.|اونی که نزدیکِ پنجره‌ست.|Good choice. You can see the camels from there.|انتخابِ خوبیه. از اون‌جا شترها رو می‌بینی.
+! Tell me about yourself. What is your name, and what do you do?|از خودت بگو. اسمت چیه و چی‌کار می‌کنی؟|Very nice to meet you. I will write that down.|خیلی از دیدنت خوشحالم. یادداشتش می‌کنم.
+
+# A1|میزِ شلوغ
+? My desk is a mess! Can you see my pen?|میزم خیلی به‌هم‌ریخته‌ست! خودکارم رو می‌بینی؟
+- It is under the paper.|زیرِ کاغذه.|Which paper? There are two hundred!|کدوم کاغذ؟ دویست تاست!
+- It is behind your ear.|پشتِ گوشته.|Oh! It is always behind my ear.|اوه! همیشه پشتِ گوشمه.
+- I see three pens and a sandwich.|سه تا خودکار و یه ساندویچ می‌بینم.|The sandwich! I lost it on Tuesday.|ساندویچ! سه‌شنبه گمش کرده بودم.
+? What do you have on your desk?|رو میزِ تو چی هست؟
+- A computer.|یه کامپیوتر.|Only a computer? You are a very clean person.|فقط کامپیوتر؟ آدمِ خیلی مرتبی هستی.
+- Books and a cup.|چند تا کتاب و یه لیوان.|A cup of tea and a book. A perfect day!|یه لیوان چای و یه کتاب. یه روزِ عالی!
+- My cat. He never moves.|گربه‌م. اصلاً تکون نمی‌خوره.|Your cat works more than my printer.|گربه‌ت از پرینترِ من بیشتر کار می‌کنه.
+! Describe your room or your desk.|اتاقت یا میزت رو توصیف کن.|It sounds better than my office!|از دفترِ من بهتر به نظر می‌آد!
+
+# A1|روز اول کاری
+? Today is my first day with a new helper. She is under the table! Why?|امروز اولین روزم با یه دستیارِ تازه‌ست. رفته زیرِ میز! چرا؟
+- She is shy.|خجالتیه.|Hello, down there! Do you want some tea?|سلام، اون پایینی! چای می‌خوای؟
+- She is looking for something.|دنبالِ یه چیزی می‌گرده.|Yes! She lost her shoe. And her phone. And her job paper.|آره! کفشش رو گم کرده. گوشیش رو هم. قراردادش رو هم.
+- The printer is angry.|پرینتر عصبانیه.|You know our printer? Everybody is afraid of it.|پرینترِ ما رو می‌شناسی؟ همه ازش می‌ترسن.
+? What can I say to make her happy?|چی بگم که خوشحال بشه؟
+- Welcome to the team!|به تیممون خوش اومدی!|She is smiling! Good, now she can come out.|داره می‌خنده! خوبه، حالا می‌تونه بیاد بیرون.
+- Don't worry.|نگران نباش.|Simple and kind. I will say it every Monday.|ساده و مهربون. هر دوشنبه می‌گمش.
+- There is cake in the kitchen.|تو آشپزخونه کیک هست.|She ran! She is very fast. I like her.|دوید! خیلی تنده. ازش خوشم می‌آد.
+! How do you feel on a first day?|روزِ اول چه حسی داری؟|Everybody feels like that. Even the boss.|همه همین حس رو دارن. حتی رئیس.
+
+# A1|شماره‌ی تلفن
+? Can I have your phone number, please?|می‌شه شماره‌ت رو داشته باشم، لطفاً؟
+- Yes, of course.|آره، حتماً.|Thank you. I will only call you nine times a day.|ممنون. فقط روزی نُه بار بهت زنگ می‌زنم.
+- Sorry, I don't remember it.|ببخشید، یادم نیست.|Me too! I call myself from another phone.|منم! از یه گوشیِ دیگه به خودم زنگ می‌زنم.
+- No, but I can give you my email.|نه، ولی می‌تونم ایمیلم رو بدم.|An email! Quiet and polite. Very good.|ایمیل! بی‌صدا و مؤدب. خیلی خوبه.
+? When can I call you?|کِی می‌تونم بهت زنگ بزنم؟
+- In the morning.|صبح.|Morning! Before tea or after tea?|صبح! قبل از چای یا بعد از چای؟
+- After six.|بعد از شش.|After six I am at home, talking to my plants.|بعد از شش من خونه‌م، دارم با گلدون‌هام حرف می‌زنم.
+- Never on Friday, please.|جمعه‌ها هیچ‌وقت، لطفاً.|Never on Friday! That is my rule too.|جمعه‌ها هیچ‌وقت! قانونِ منم همینه.
+! Who do you call every day?|هر روز به کی زنگ می‌زنی؟|That is nice. Say hello from the office!|چه خوب. از طرفِ دفتر سلام برسون!
+
+# A1|وقتِ چای
+? It's eleven o'clock. Tea or coffee?|ساعتِ یازده‌ست. چای یا قهوه؟
+- Coffee, please.|قهوه، لطفاً.|Coffee! We have a lot of work and only one cup.|قهوه! کلی کار داریم و فقط یه لیوان.
+- Tea, please.|چای، لطفاً.|Tea! The tea man on the square is my best worker.|چای! چای‌خونه‌چیِ میدون بهترین کارمندمه.
+- Can I just have the biscuits?|می‌شه فقط بیسکوییت‌ها رو داشته باشم؟|You are honest. Take two. OK, three.|راستگویی. دو تا بردار. باشه، سه تا.
+? How long is your break?|زنگِ تفریحت چقدره؟
+- Ten minutes.|ده دقیقه.|Ten minutes! We need eleven. I walk slowly.|ده دقیقه! یازده تا لازم داریم. من یواش راه می‌رم.
+- One hour.|یه ساعت.|One hour! Can I work in your office?|یه ساعت! می‌تونم بیام تو دفترِ تو کار کنم؟
+- I don't know. Nobody comes back.|نمی‌دونم. هیچ‌کس برنمی‌گرده.|Ha! Then it isn't a break. It is a holiday.|ها! پس اون زنگِ تفریح نیست، تعطیلاته.
+! What do you do in your free time?|وقتِ آزادت چی‌کار می‌کنی؟|Good. Work is only half of life.|خوبه. کار فقط نصفِ زندگیه.
+
+# A1|آسانسور
+? Hello! Which floor?|سلام! کدوم طبقه؟
+- The third floor, please.|طبقه‌ی سوم، لطفاً.|Third floor! Marketing. Nobody knows what they do.|طبقه‌ی سوم! بازاریابی. هیچ‌کس نمی‌دونه چی‌کار می‌کنن.
+- The top floor.|طبقه‌ی آخر.|The top! You can see the sea from there.|بالای بالا! از اون‌جا دریا معلومه.
+- The same as you.|همون طبقه‌ی تو.|Good! We can talk for eleven seconds.|خوبه! یازده ثانیه می‌تونیم حرف بزنیم.
+? Oh! The lift stopped. What do we do?|اوه! آسانسور وایساد. چی‌کار کنیم؟
+- Press the red button.|دکمه‌ی قرمز رو بزن.|I pressed it. Now there is music. That's all.|زدم. حالا آهنگ پخش می‌شه. همین.
+- Let's call for help.|بیا کمک بخوایم.|Hello? ... He says "five minutes". It is always five minutes.|الو؟ ... می‌گه «پنج دقیقه». همیشه پنج دقیقه‌ست.
+- Do you have any food?|غذا داری؟|I have the Tuesday sandwich.|ساندویچِ سه‌شنبه رو دارم.
+! Do you use the stairs or the lift? Why?|از پله می‌ری یا آسانسور؟ چرا؟|Next time I will take the stairs with you.|دفعه‌ی بعد باهات از پله می‌آم.
+
+# A1|کار من
+? Guess my job! I have a big desk and no free time.|شغلم رو حدس بزن! میزم بزرگه و وقتِ آزاد ندارم.
+- You are the boss.|تو رئیسی.|Yes! But my mother doesn't believe it.|آره! ولی مامانم باور نمی‌کنه.
+- You are a teacher.|معلمی.|A little bit. I say "be quiet" all day.|یه کم. از صبح تا شب می‌گم «ساکت».
+- You are a pilot.|خلبانی.|A pilot with a desk? A very slow plane!|خلبانِ پشتِ میز؟ عجب هواپیمای کندی!
+? What job do you want?|تو چه شغلی می‌خوای؟
+- I want to be a doctor.|می‌خوام دکتر بشم.|Good! My back hurts. Can you start today?|خوبه! کمرم درد می‌کنه. می‌تونی از امروز شروع کنی؟
+- I like my job.|شغلم رو دوست دارم.|You like it? Can I take a photo of you?|دوستش داری؟ می‌تونم ازت عکس بگیرم؟
+- I want to sleep and get money.|می‌خوام بخوابم و پول بگیرم.|Everybody wants that. There are no free places.|همه همین رو می‌خوان. جای خالی نداریم.
+! What does your mother or father do?|مامان یا بابات چی‌کاره‌ست؟|That is an important job. Tell them I said so.|شغلِ مهمیه. بگو من گفتم.
+
+# A1|پرینترِ عصبانی
+? This is our printer. It is broken again! What does it say?|این پرینترمونه. باز هم خراب شده! چی نوشته؟
+- It says "no paper".|نوشته «کاغذ نداره».|But it is full of paper! It is lying!|ولی پرِ کاغذه! داره دروغ می‌گه!
+- It says "error".|نوشته «خطا».|"Error" is its first name.|«خطا» اسمِ کوچیکشه.
+- It says "leave me alone".|نوشته «ولم کن».|Ha! It always wants to be alone.|ها! همیشه می‌خواد تنها باشه.
+? How can I fix it?|چطور درستش کنم؟
+- Turn it off and on.|خاموش و روشنش کن.|It's working! No... It printed a black page.|کار کرد! نه... یه صفحه‌ی سیاه چاپ کرد.
+- Hit it gently.|یواش بزن بهش.|I did. Now we are both angry.|زدم. حالا هر دومون عصبانی‌ایم.
+- Say something nice to it.|یه چیزِ قشنگ بهش بگو.|"You are beautiful." It printed! It only wanted love!|«تو خوشگلی.» چاپ کرد! فقط محبت می‌خواست!
+! What thing in your house is often broken?|چه چیزی تو خونه‌تون زیاد خراب می‌شه؟|Maybe it wants love too.|شاید اونم محبت می‌خواد.
+
+# A1|تاریخ و ساعتِ جلسه
+? We have a meeting. Is Tuesday OK for you?|یه جلسه داریم. سه‌شنبه برات خوبه؟
+- Tuesday is fine.|سه‌شنبه خوبه.|Great! Tuesday. I will bring the long words.|عالی! سه‌شنبه. کلمه‌های گنده رو من می‌آرم.
+- No, I'm busy on Tuesday.|نه، سه‌شنبه کار دارم.|Busy! That is what important people say.|کار داری! آدم‌های مهم همین رو می‌گن.
+- Can we do it by email?|می‌شه با ایمیل انجامش بدیم؟|You are my hero. No meeting!|تو قهرمانِ منی. جلسه بی جلسه!
+? What time is good?|چه ساعتی خوبه؟
+- Nine in the morning.|نُهِ صبح.|Nine! Half of the team will be there. The other half will be in bed.|نُه! نصفِ تیم هستن. نصفِ دیگه تو تختن.
+- After lunch.|بعد از ناهار.|After lunch everybody closes their eyes and says "yes".|بعد از ناهار همه چشم‌هاشون رو می‌بندن و می‌گن «آره».
+- Five minutes before going home.|پنج دقیقه مونده به رفتن.|The shortest meeting in the world. I like it!|کوتاه‌ترین جلسه‌ی دنیا. خوشم اومد!
+! What do you do on Tuesdays?|سه‌شنبه‌ها چی‌کار می‌کنی؟|A good Tuesday! Mine is full of paper.|چه سه‌شنبه‌ی خوبی! مالِ من پرِ کاغذه.
+
+# A1|گلدانِ دفتر
+? This is our office plant. His name is Henry. How does he look?|این گلدونِ دفترمونه. اسمش هنریه. چطوره؟
+- He looks sad.|غمگین به نظر می‌آد.|Sad! Everybody talks near him about money.|غمگین! همه کنارش از پول حرف می‌زنن.
+- He is very green.|خیلی سبزه.|Yes, because he is plastic. Shh!|آره، چون پلاستیکیه. هیس!
+- He needs water.|آب لازم داره.|I gave him coffee. He can't sleep now.|بهش قهوه دادم. حالا خوابش نمی‌بره.
+? Do you have plants at home?|تو خونه گلدون داری؟
+- Yes, three.|آره، سه تا.|Three! Do they have names?|سه تا! اسم هم دارن؟
+- No, they always die.|نه، همیشه خشک می‌شن.|Try a cactus. It doesn't need you.|کاکتوس رو امتحان کن. به تو احتیاجی نداره.
+- Yes, and my mother talks to them more than to me.|آره، مامانم با اون‌ها بیشتر از من حرف می‌زنه.|Plants listen. They never say "one minute".|گلدون‌ها گوش می‌دن. هیچ‌وقت نمی‌گن «یه دقیقه».
+! What do you want to have in your office or room?|دوست داری تو دفتر یا اتاقت چی باشه؟|Good idea. Henry likes it too.|فکرِ خوبیه. هنری هم خوشش اومد.
+
+# A1|تعطیلی
+? It is five o'clock! What time do you go home?|ساعتِ پنج شد! ساعت چند می‌ری خونه؟
+- At five.|ساعتِ پنج.|At five! Run! Don't look back!|ساعتِ پنج! بدو! پشتِ سرت رو نگاه نکن!
+- At seven.|ساعتِ هفت.|Seven? Go home! Your sofa is crying.|هفت؟ برو خونه! مبلت داره گریه می‌کنه.
+- I am already at home.|من الان خونه‌م.|At home! In pyjamas? Perfect.|خونه‌ای! با پیژامه؟ عالیه.
+? What is the first thing you do at home?|اولین کاری که تو خونه می‌کنی چیه؟
+- I take off my shoes.|کفش‌هام رو درمی‌آرم.|The best moment of the day!|بهترین لحظه‌ی روز!
+- I eat something.|یه چیزی می‌خورم.|Me too. I eat in front of the open fridge.|منم همین‌طور. جلوی یخچالِ باز غذا می‌خورم.
+- I sit down and say nothing for ten minutes.|می‌شینم و ده دقیقه هیچی نمی‌گم.|Ten minutes of nothing. I want that too.|ده دقیقه هیچی. منم دلم خواست.
+! What will you do tonight?|امشب چی‌کار می‌کنی؟|Enjoy it! And no emails!|خوش بگذره! ایمیل هم تعطیل!
+
+# A1|لباس رسمی
+? I have an important day tomorrow. What should I wear?|فردا روزِ مهمیه برام. چی بپوشم؟
+- A black suit.|کت‌وشلوارِ مشکی.|Black! Like Mister Masoud. Everybody will run away.|مشکی! مثلِ آقا مسعود. همه فرار می‌کنن.
+- Something blue.|یه چیزِ آبی.|Blue is good. Blue says "I am calm".|آبی خوبه. آبی می‌گه «من آرومم».
+- Wear comfortable shoes.|کفشِ راحت بپوش.|Yes! Important days are very long.|آره! روزهای مهم خیلی طولانی‌ان.
+? Good. And my hair? Up or down?|خوبه. موهام چی؟ جمع یا باز؟
+- Up is better.|جمع بهتره.|Up! Then I can hide my pen in it.|جمع! اون‌وقت می‌تونم خودکارم رو توش قایم کنم.
+- Down, please.|باز، لطفاً.|Down! Now I look like a film star. In an office film.|باز! حالا شبیهِ ستاره‌ی سینما شدم. تو یه فیلمِ اداری.
+- Put a hat on it.|کلاه بذار روش.|A hat! There is a hat shop on the square. Smart!|کلاه! تو میدون کلاه‌فروشی هست. زرنگی!
+! What do you wear on an important day?|روزِ مهم چی می‌پوشی؟|You will look great. Stand up straight and smile!|عالی می‌شی. صاف وایسا و لبخند بزن!
+
+# A2|مصاحبه‌ی کاری
+? Welcome to your interview! Why do you want to work here?|به مصاحبه‌ت خوش اومدی! چرا می‌خوای این‌جا کار کنی؟
+- I need money.|پول لازم دارم.|Honest! We need money too. We have a lot in common.|چه راستگو! ما هم پول لازم داریم. خیلی به هم شبیهیم.
+- I like working with people.|کار کردن با آدم‌ها رو دوست دارم.|Good, because we have people. And one plant.|خوبه، چون آدم داریم. یه گلدون هم داریم.
+- I heard that you have free biscuits.|شنیدم بیسکوییتِ مجانی دارین.|Who told you? That's our biggest secret!|کی بهت گفت؟ این بزرگ‌ترین رازِ ماست!
+? What are you good at?|تو چه کاری خوبی؟
+- I'm good with computers.|با کامپیوتر خوبم.|Good! Please talk to the printer. It's behind that door.|خوبه! لطفاً با پرینتر حرف بزن. پشتِ اون دره.
+- I'm never late.|هیچ‌وقت دیر نمی‌آم.|Never? The clock on our wall is late. You can teach it.|هیچ‌وقت؟ ساعتِ دیواریمون عقبه. می‌تونی یادش بدی.
+- I can listen without looking at my phone.|می‌تونم بدونِ نگاه کردن به گوشیم گوش بدم.|You're hired! I haven't seen that since the spring.|استخدامی! از بهار تا حالا همچین چیزی ندیده‌م.
+! Tell me three good things about yourself.|سه تا چیزِ خوب درباره‌ی خودت بگو.|Don't be shy! Say it again, with a big voice.|خجالت نکش! یه بارِ دیگه، با صدای بلند.
+
+# A2|ایمیلِ اشتباهی
+? I sent a message to the wrong person! It says "Good night, my little potato". I sent it to a bank. What can I do?|پیام رو برای آدمِ اشتباهی فرستادم! نوشته «شب به‌خیر، سیب‌زمینی کوچولوی من». برای بانک فرستادم. چی‌کار کنم؟
+- Say sorry quickly.|زود عذرخواهی کن.|I said sorry. The bank answered, "Good night to you too".|عذرخواهی کردم. بانک جواب داد «شبِ شما هم به‌خیر».
+- Don't worry, they'll laugh.|نگران نباش، می‌خندن.|You're right. They put it on the wall.|راست می‌گی. زدنش رو دیوار.
+- Ask them for a better price now.|حالا ازشون تخفیف بخواه.|Clever! I am their little potato now.|زرنگی! حالا من سیب‌زمینی کوچولوشونم.
+? Have you ever sent a message to the wrong person?|تا حالا پیام اشتباهی فرستاده‌ای؟
+- Yes, to my teacher.|آره، برای معلمم.|Oh no! I hope it was only a sticker.|وای! امیدوارم فقط یه استیکر بوده باشه.
+- No, I always check.|نه، همیشه چک می‌کنم.|Always? You are the first person I've met who does.|همیشه؟ اولین کسی هستی می‌بینم که این کار رو می‌کنه.
+- Yes, and then I threw my phone away.|آره، بعد هم گوشیم رو پرت کردم.|I understand completely. I hid mine in the fridge.|کاملاً می‌فهمم. من مالِ خودم رو تو یخچال قایم کردم.
+! Tell me about something embarrassing that happened to you.|از یه اتفاقِ خجالت‌آور که برات افتاده بگو.|Thank you! I feel much better now.|ممنون! الان حالم خیلی بهتر شد.
+
+# A2|تلفنِ کاری
+? Quick, the phone is ringing! Can you answer it for me? What will you say?|زود باش، تلفن زنگ می‌خوره! می‌شه به‌جام جواب بدی؟ چی می‌گی؟
+- Hello, how can I help you?|سلام، چه کمکی از دستم برمی‌آد؟|Perfect! You sound better than our machine.|عالی! از دستگاهِ خودکارمون بهتر حرف می‌زنی.
+- She isn't here right now.|الان این‌جا نیست.|But I'm sitting here! Oh, I see. Good thinking!|ولی من که همین‌جا نشسته‌م! آهان، فهمیدم. فکرِ خوبیه!
+- Can you call back after lunch?|می‌شه بعد از ناهار زنگ بزنین؟|After lunch, she will also be "after lunch".|بعد از ناهار هم می‌گیم «بعد از ناهار».
+? He wants to leave a message. Do you have a pen?|می‌خواد پیغام بذاره. خودکار داری؟
+- Yes, go ahead.|آره، بفرمایین.|He says, "Your pizza is ready." That's the best message today.|می‌گه «پیتزاتون حاضره». بهترین پیغامِ امروز بود.
+- One moment, please.|یه لحظه، لطفاً.|It's behind my ear. Here!|پشتِ گوشمه. بیا!
+- Could you speak more slowly, please?|می‌شه یواش‌تر حرف بزنین، لطفاً؟|Good question! Never be afraid to ask that.|سؤالِ خوبیه! هیچ‌وقت از پرسیدنش نترس.
+! Do you like talking on the phone or writing messages? Why?|تلفنی حرف زدن رو دوست داری یا پیام دادن؟ چرا؟|I like letters. Nobody can hear me eating.|من نامه رو دوست دارم. کسی صدای غذا خوردنم رو نمی‌شنوه.
+
+# A2|همکارِ پرسروصدا
+? The man next to me sings all day while he works. I can't think! What should I do?|آقای بغل‌دستیم از صبح تا شب موقعِ کار آواز می‌خونه. نمی‌تونم فکر کنم! چی‌کار کنم؟
+- Talk to him politely.|مؤدبانه باهاش حرف بزن.|I did. He said thank you and sang louder.|حرف زدم. گفت ممنون و بلندتر خوند.
+- Use headphones.|هدفون بذار.|I did, but now I sing too.|گذاشتم، ولی حالا خودم هم می‌خونم.
+- Sing with him. Maybe he'll stop.|باهاش بخون. شاید بس کنه.|Now we have a concert every Thursday.|حالا هر پنج‌شنبه کنسرت داریم.
+? What do you do when somebody is too loud?|وقتی یکی خیلی سروصدا می‌کنه چی‌کار می‌کنی؟
+- I go to another room.|می‌رم یه اتاقِ دیگه.|I tried the kitchen. The fridge sings too.|آشپزخونه رو امتحان کردم. یخچال هم می‌خونه.
+- I look at them.|نگاهش می‌کنم.|The look! My mother can stop a bus with it.|اون نگاه! مامانم باهاش می‌تونه اتوبوس نگه داره.
+- I ask them to be quiet, but with a smile.|با لبخند ازش می‌خوام ساکت باشه.|With a smile! That's the difficult part.|با لبخند! قسمتِ سختش همینه.
+! Where do you work or study best?|کجا از همه بهتر کار می‌کنی یا درس می‌خونی؟|That sounds quiet. Do you have a free chair there?|به نظر ساکت می‌آد. صندلیِ خالی داری؟
+
+# A2|روزِ اولِ حقوق
+? It's payday! What are you going to do with the money?|روزِ حقوقه! می‌خوای با پولت چی‌کار کنی؟
+- I'm going to save it.|می‌خوام پس‌اندازش کنم.|Wonderful! Tell me tomorrow if you still have it.|عالیه! فردا بگو ببینم هنوز داریش یا نه.
+- I'm going to buy new shoes.|می‌خوام کفشِ نو بخرم.|Good shoes and a good bed. You are always in one of them.|کفشِ خوب و تختِ خوب. آدم همیشه تو یکیشونه.
+- First the rent, then a very small ice cream.|اول اجاره، بعد یه بستنیِ خیلی کوچیک.|That's adult life in one sentence!|زندگیِ آدم‌بزرگ‌ها تو یه جمله!
+? My salary finishes on the tenth of the month. Where does it go?|حقوقم دهمِ ماه تموم می‌شه. کجا می‌ره؟
+- On food.|خرجِ غذا.|Food! Yes, I can see it on my belt.|غذا! آره، از کمربندم معلومه.
+- You buy too many plants.|زیادی گلدون می‌خری.|Henry needs friends!|هنری رفیق لازم داره!
+- Write down everything that you buy.|هر چی می‌خری رو یادداشت کن.|I bought a beautiful notebook for that. It was very expensive.|برای این کار یه دفترچه‌ی خوشگل خریدم. خیلی گرون بود.
+! What did you buy last month that you really love?|ماهِ پیش چی خریدی که واقعاً دوستش داری؟|Money well spent! It makes you smile.|پولش حلالش! به لبخند می‌ندازتت.
+
+# A2|دیر رسیدن
+? You're twenty minutes late! What happened?|بیست دقیقه دیر کردی! چی شده؟
+- The bus was late.|اتوبوس دیر اومد.|The bus! It's always the bus. Poor bus.|اتوبوس! همیشه تقصیرِ اتوبوسه. بیچاره اتوبوس.
+- I'm sorry. I overslept.|ببخشید. خواب موندم.|The truth! I like it. Have some coffee.|راستش رو گفتی! خوشم اومد. یه قهوه بخور.
+- A camel was sleeping in the middle of the road.|یه شتر وسطِ خیابون خوابیده بود.|That's a good one! Oh wait, there is hair on your coat.|این خوب بود! اوه صبر کن، رو کتت پشمه.
+? What will you do tomorrow to come on time?|فردا چی‌کار می‌کنی که به‌موقع برسی؟
+- I'll get up earlier.|زودتر پا می‌شم.|Everybody says that in the evening.|همه شب‌ها همین رو می‌گن.
+- I'll use two alarms.|دو تا زنگ می‌ذارم.|Put one of them in the kitchen. Next to the coffee.|یکیش رو بذار تو آشپزخونه. کنارِ قهوه.
+- I'll sleep here in the office.|همین‌جا تو دفتر می‌خوابم.|The blue chair is free. It makes a funny noise at night.|صندلی آبیه خالیه. شب‌ها یه صدای بامزه می‌ده.
+! Tell me about your morning, from the alarm to the door.|از صبحت بگو، از زنگِ ساعت تا دمِ در.|I'm tired only from listening!|من فقط با گوش دادن خسته شدم!
+
+# A2|سفر کاری
+? I'm going on a business trip for three days. What must I take with me?|سه روز می‌رم سفرِ کاری. چی باید با خودم ببرم؟
+- Your laptop.|لپ‌تاپت رو.|And its charger! Last time I took the wrong one. It was a toaster.|شارژرش رو هم! دفعه‌ی قبل اشتباهی برداشتم. مالِ توستر بود.
+- One suit and three shirts.|یه کت و سه تا پیرهن.|Three clean shirts! You believe in me.|سه تا پیرهنِ تمیز! بهم اعتماد داری.
+- A small present for your family.|یه هدیه‌ی کوچیک برای خونواده‌ت.|That's for the way back. You think ahead!|اون مالِ برگشته. چقدر آینده‌نگری!
+? The meeting is only one hour. What shall I do with the other seventy-one?|جلسه فقط یه ساعته. با هفتاد و یک ساعتِ دیگه چی‌کار کنم؟
+- See the city.|شهر رو بگرد.|Yes! A map, good shoes and no plan.|آره! یه نقشه، کفشِ خوب و بدونِ برنامه.
+- Sleep in the hotel.|تو هتل بخواب.|A big white bed and nobody asks "Where is my sock?".|یه تختِ سفیدِ بزرگ و هیچ‌کس نمی‌پرسه «جورابم کو؟».
+- Eat something new every three hours.|هر سه ساعت یه چیزِ تازه بخور.|I need a bigger suit for that plan.|برای این برنامه یه کتِ بزرگ‌تر لازم دارم.
+! Which city would you like to visit for work? Why?|دوست داری برای کار به کدوم شهر بری؟ چرا؟|Take me with you! I'll carry the bags.|من رو هم ببر! کیف‌ها رو من می‌آرم.
+
+# A2|تولد تو دفتر
+? It's Henry's birthday! Yes, the plant. What shall we do for him?|تولدِ هنریه! آره، گلدونه. براش چی‌کار کنیم؟
+- Give him a bigger pot.|یه گلدونِ بزرگ‌تر بهش بدیم.|A new house! He's so happy that he lost a leaf.|یه خونه‌ی نو! از خوشحالی یه برگش افتاد.
+- Buy a cake.|کیک بخریم.|A cake for a plant? Who will eat it? Oh, I see!|کیک برای گلدون؟ کی می‌خوردش؟ آهان، فهمیدم!
+- Take him outside for a walk.|ببریمش بیرون هوا بخوره.|He's never seen the street! He was a bit nervous.|تا حالا خیابون رو ندیده بود! یه کم مضطرب بود.
+? When is your birthday, and do you like parties?|تولدِ تو کیه؟ مهمونی دوست داری؟
+- It's in spring, and I love parties.|بهاره، عاشقِ مهمونی‌ام.|Spring! Henry will send you a card.|بهار! هنری برات کارت می‌فرسته.
+- I prefer a quiet dinner.|یه شامِ ساکت رو ترجیح می‌دم.|Good food and three people. That's a real party.|غذای خوب و سه نفر آدم. مهمونیِ واقعی همینه.
+- Please don't tell anyone at work.|لطفاً تو محلِ کار به کسی نگو.|Too late. I've already ordered forty balloons.|دیر شد. چهل تا بادکنک سفارش داده‌م.
+! What was the best present you have ever got?|بهترین هدیه‌ای که تا حالا گرفته‌ای چی بوده؟|Beautiful. The best presents aren't always expensive.|چه قشنگ. بهترین هدیه‌ها همیشه گرون نیستن.
+
+# A2|رمزِ عبور
+? I forgot my password again. The computer says it must have a number, a sign and a big letter. Any ideas?|باز رمزم رو یادم رفت. کامپیوتر می‌گه باید عدد و علامت و حرفِ بزرگ داشته باشه. فکری داری؟
+- Write it on a piece of paper.|رو یه تیکه کاغذ بنویسش.|I wrote it down. Then I ate lunch on that paper.|نوشتمش. بعد رو همون کاغذ ناهار خوردم.
+- Use a long sentence that you like.|یه جمله‌ی بلند که دوستش داری بذار.|"I will never go to a meeting again." Easy to remember!|«دیگه هیچ‌وقت نمی‌رم جلسه». راحت یادم می‌مونه!
+- Don't use your birthday.|تاریخِ تولدت رو نذار.|Right. Everybody knows mine. I tell them every week.|درسته. مالِ من رو همه می‌دونن. هر هفته بهشون می‌گم.
+? It wants to know if I'm a robot. How can I show that I'm not?|می‌خواد بدونه رباتم یا نه. چطور نشون بدم نیستم؟
+- Click on the pictures of buses.|رو عکسِ اتوبوس‌ها بزن.|I clicked on a fish. Now it's sure that I'm a robot.|رو یه ماهی زدم. حالا مطمئن شده رباتم.
+- Tell it a joke.|یه جوک براش بگو.|It didn't laugh. Maybe IT is the robot.|نخندید. شاید خودش رباته.
+- Show it your messy desk.|میزِ شلوغت رو نشونش بده.|No robot can do this! Good idea.|هیچ رباتی از پسِ این برنمی‌آد! فکرِ خوبیه.
+! What do you often forget? How do you remember it?|چی رو زیاد یادت می‌ره؟ چطور یادت می‌مونه؟|I had good advice about that, but I forgot it.|براش یه راهِ خوب داشتم، ولی یادم رفت.
+
+# A2|ناهارِ اداری
+? We're ordering lunch for everyone. One wants fish, one hates fish, one eats only yellow things. What do we order?|داریم برای همه ناهار سفارش می‌دیم. یکی ماهی می‌خواد، یکی از ماهی بدش می‌آد، یکی فقط چیزهای زرد می‌خوره. چی سفارش بدیم؟
+- Pizza for everybody.|پیتزا برای همه.|Pizza! The cheese is yellow. You solved it!|پیتزا! پنیرش هم زرده. حلش کردی!
+- Everyone should order for themselves.|هر کی برای خودش سفارش بده.|Then we'll eat at midnight. But together!|اون‌وقت نصفِ شب ناهار می‌خوریم. ولی با هم!
+- Rice with saffron. It's yellow and nobody hates it.|پلوی زعفرونی. زرده و کسی هم ازش بدش نمی‌آد.|You should be the manager. Really.|تو باید مدیر باشی. جدی می‌گم.
+? Where do you usually have lunch?|تو معمولاً ناهار رو کجا می‌خوری؟
+- At my desk.|پشتِ میزم.|At your desk! Your keyboard has more bread than the bakery.|پشتِ میزت! کیبوردت از نونوایی بیشتر نون داره.
+- With my friends in the park.|با دوست‌هام تو پارک.|A park! That's a real lunch. Can Henry come?|پارک! ناهارِ واقعی همینه. هنری هم بیاد؟
+- I don't have time for lunch.|وقتِ ناهار ندارم.|Sit down. Take half of my sandwich. Not the Tuesday one.|بشین. نصفِ ساندویچم رو بگیر. نه اون سه‌شنبه‌ایه رو.
+! What is a good lunch for a busy day?|برای روزِ شلوغ چه ناهاری خوبه؟|I'll try that tomorrow. If I don't forget to eat.|فردا امتحانش می‌کنم. اگه غذا خوردن یادم نره.
+# A2|رئیسِ رئیس
+? My boss is coming today, and he never smiles. How can I make him happy?|رئیسم امروز می‌آد و هیچ‌وقت لبخند نمی‌زنه. چطور خوشحالش کنم؟
+- Make him a good coffee.|یه قهوه‌ی خوب براش درست کن.|He drank it. One side of his mouth moved!|خوردش. یه گوشه‌ی لبش تکون خورد!
+- Show him some good numbers.|چند تا عددِ خوب نشونش بده.|I showed him my phone number. That was a mistake.|شماره‌ی تلفنم رو نشونش دادم. اشتباه بود.
+- Ask him about his children.|از بچه‌هاش بپرس.|He showed me two hundred photos! He was crying from happiness.|دویست تا عکس نشونم داد! از خوشحالی گریه می‌کرد.
+? What makes a good boss?|رئیسِ خوب چه‌جوریه؟
+- A good boss listens.|رئیسِ خوب گوش می‌ده.|I'm listening. Sorry, what did you say?|دارم گوش می‌دم. ببخشید، چی گفتی؟
+- A good boss is fair and kind.|رئیسِ خوب منصف و مهربونه.|Fair and kind. I'll put it on my door.|منصف و مهربون. می‌زنمش به درِ اتاقم.
+- A good boss goes home early.|رئیسِ خوب زود می‌ره خونه.|Then everybody can go home early! You're a genius.|اون‌وقت همه می‌تونن زود برن خونه! تو نابغه‌ای.
+! Would you like to be a boss? Why, or why not?|دوست داری رئیس باشی؟ چرا؟|Interesting. You can have my chair for one hour.|جالبه. یه ساعت صندلیِ من مالِ تو.
+
+# A2|پشتِ خطِ خدماتِ مشتری
+? A customer says our product doesn't work. I asked what it does. He doesn't know! What do I say now?|یه مشتری می‌گه محصولتون کار نمی‌کنه. پرسیدم چی‌کار می‌کنه؟ نمی‌دونه! حالا چی بگم؟
+- Ask him to send a photo.|بگو عکسش رو بفرسته.|He sent a photo. It's a chair. We don't make chairs.|عکس فرستاد. صندلیه. ما صندلی نمی‌سازیم.
+- Give him his money back.|پولش رو پس بده.|He was so happy that he bought another one!|این‌قدر خوشحال شد که یکی دیگه خرید!
+- What does your company make?|شرکتتون چی می‌سازه؟|Good question. We have a meeting about that on Tuesday.|سؤالِ خوبیه. سه‌شنبه درباره‌ش جلسه داریم.
+? He's still on the phone. Now he's telling me about his cat! What should I do?|هنوز پشتِ خطه. حالا داره از گربه‌ش می‌گه! چی‌کار کنم؟
+- Listen for a few minutes.|چند دقیقه گوش بده.|The cat is called Sugar. She had a difficult summer.|اسمِ گربه‌ش شکره. تابستونِ سختی داشته.
+- Say you have another call.|بگو یه تماسِ دیگه داری.|He said, "No problem, I'll wait."|گفت «عیبی نداره، منتظر می‌مونم».
+- Maybe he only wants to talk to someone.|شاید فقط می‌خواد با یکی حرف بزنه.|You're right. I called him again on Friday. Sugar is fine.|راست می‌گی. جمعه دوباره بهش زنگ زدم. شکر حالش خوبه.
+! Tell me about a time when you called for help.|از یه وقتی بگو که برای کمک به جایی زنگ زدی.|And how long did the music play?|حالا آهنگِ انتظارش چقدر طول کشید؟
+
+# A2|کارت ویزیت
+? I need new business cards. What should be on them?|کارت‌ویزیتِ تازه لازم دارم. چی روش باشه؟
+- Your name and number.|اسم و شماره‌ت.|Simple and clear. Like good soup.|ساده و روشن. مثلِ سوپِ خوب.
+- A nice picture.|یه عکسِ قشنگ.|A picture of me or a picture of Henry? Henry is prettier.|عکسِ من یا عکسِ هنری؟ هنری خوشگل‌تره.
+- One sentence that people remember.|یه جمله که یادِ مردم بمونه.|"Call me, but not on Friday." Perfect!|«بهم زنگ بزن، ولی جمعه نه». عالیه!
+? How many shall I order?|چند تا سفارش بدم؟
+- One hundred.|صد تا.|I ordered a hundred last time. I still have ninety-eight.|دفعه‌ی قبل صد تا سفارش دادم. هنوز نود و هشت تاش رو دارم.
+- Not many. People use phones now.|زیاد نه. مردم الان گوشی دارن.|True. But you can't put a phone under a short table leg.|درسته. ولی گوشی رو نمی‌شه گذاشت زیرِ پایه‌ی میزِ لق.
+- Only one, and show it to everybody.|فقط یکی، به همه هم نشونش بده.|The cheapest idea of the year!|ارزون‌ترین فکرِ سال!
+! What would you write on your own card?|رو کارتِ خودت چی می‌نوشتی؟|I'd keep that card. In a safe place.|من که اون کارت رو نگه می‌داشتم. یه جای امن.
+
+# A2|تمیزکاریِ دفتر
+? It's cleaning day. We found an old cheese behind the fridge. How old is it, do you think?|روزِ تمیزکاریه. پشتِ یخچال یه پنیرِ قدیمی پیدا کردیم. به نظرت چند وقتشه؟
+- One month?|یه ماه؟|More! It has a moustache.|بیشتر! سبیل درآورده.
+- It's older than the printer.|از پرینتر هم قدیمی‌تره.|They were friends. That's why it was so angry.|با هم رفیق بودن. برای همین این‌قدر عصبانی بود.
+- Don't touch it! Call the doctor!|بهش دست نزن! به دکتر زنگ بزن!|The doctor said, "Open the window and run."|دکتر گفت «پنجره رو باز کنین و فرار کنین».
+? Who should clean the kitchen every week?|کی باید هر هفته آشپزخونه رو تمیز کنه؟
+- Everybody, in turns.|همه، نوبتی.|Fair! I made a list. The first name is mine. Oh no.|منصفانه‌ست! یه فهرست نوشتم. اولین اسم مالِ خودمه. ای وای.
+- The last person who eats there.|آخرین کسی که اون‌جا غذا می‌خوره.|So nobody will ever finish their lunch!|پس دیگه هیچ‌کس ناهارش رو تموم نمی‌کنه!
+- The person who left the cheese.|همونی که پنیر رو جا گذاشته.|It was the boss. We are not going to tell him.|کارِ رئیس بود. بهش نمی‌گیم.
+! What did you find the last time you cleaned your room?|آخرین بار که اتاقت رو تمیز کردی چی پیدا کردی؟|A treasure! I only find socks.|گنج! من فقط جوراب پیدا می‌کنم.
+
+# B1|نقطه‌ضعف
+? Every interview has this question: what's your biggest weakness? Don't say "I work too hard"!|تو هر مصاحبه‌ای این سؤال هست: بزرگ‌ترین نقطه‌ضعفت چیه؟ نگو «زیادی کار می‌کنم»!
+- I'm not very organised.|خیلی منظم نیستم.|Look at my desk. We'd be a wonderful disaster together.|میزِ من رو ببین. با هم یه فاجعه‌ی محشر می‌شدیم.
+- I find it hard to say no.|نه گفتن برام سخته.|Really? Could you work on Friday? ... You see? Practise!|جدی؟ می‌تونی جمعه کار کنی؟ ... دیدی؟ تمرین کن!
+- I get nervous when people ask me about my weaknesses.|وقتی یکی از نقطه‌ضعفم می‌پرسه مضطرب می‌شم.|Brilliant answer! I've waited years for that one.|جوابِ محشری بود! سال‌ها منتظرِ همین بودم.
+? And what are you doing to improve it?|برای بهتر شدنش چی‌کار می‌کنی؟
+- I practise a little every day.|هر روز یه کم تمرین می‌کنم.|A little every day beats a lot in January.|هر روز یه کم، از یه عالمه‌ی اولِ سال بهتره.
+- I ask other people for advice.|از بقیه راهنمایی می‌گیرم.|That's a strength, by the way. Write it in the other box.|راستی، این خودش نقطه‌ی قوته. تو اون یکی خونه بنویسش.
+- Nothing yet, but I've made a very nice plan.|هنوز هیچی، ولی یه برنامه‌ی خیلی خوشگل نوشته‌م.|You'll fit in here perfectly. We have forty nice plans.|این‌جا کاملاً جا می‌افتی. ما چهل تا برنامه‌ی خوشگل داریم.
+! What have you become better at in the last year?|تو یه سالِ گذشته تو چه کاری بهتر شده‌ای؟|Remember that answer. You'll need it one day.|این جواب رو یادت نگه دار. یه روز لازمت می‌شه.
+
+# B1|جلسه‌ای که می‌شد ایمیل باشه
+? We've been in this meeting for two hours, and we've only decided to have another meeting! How would you make it shorter?|دو ساعته تو این جلسه‌ایم و فقط تصمیم گرفتیم یه جلسه‌ی دیگه بذاریم! تو بودی چطور کوتاهش می‌کردی؟
+- Take away the chairs.|صندلی‌ها رو برمی‌داشتم.|Everyone was standing, and we finished in nine minutes!|همه سرِ پا بودن و نُه دقیقه‌ای تموم شد!
+- Write a list before you start.|قبل از شروع یه فهرست بنویس.|We spent an hour choosing the colour of the list.|یه ساعت داشتیم رنگِ فهرست رو انتخاب می‌کردیم.
+- Only invite the people who are really needed.|فقط کسایی رو دعوت کن که واقعاً لازمن.|I did. Nobody came. Not even me!|کردم. هیچ‌کس نیومد. حتی خودم!
+? What do people do in long meetings when nobody is looking?|تو جلسه‌های طولانی وقتی کسی حواسش نیست مردم چی‌کار می‌کنن؟
+- They draw little pictures.|نقاشی‌های کوچولو می‌کِشن.|I've drawn a whole village. It has a mayor now.|من یه روستای کامل کشیده‌م. الان شهردار هم داره.
+- They check their phones under the table.|زیرِ میز گوشیشون رو نگاه می‌کنن.|Everybody thinks nobody can see. Everybody can see.|همه فکر می‌کنن کسی نمی‌بینه. همه می‌بینن.
+- They say "I agree" without knowing to what.|می‌گن «موافقم» بدونِ این‌که بدونن با چی.|That's how we bought the yellow carpet!|همین‌جوری بود که فرشِ زرده رو خریدیم!
+! Describe the most boring hour of your week.|خسته‌کننده‌ترین ساعتِ هفته‌ت رو توصیف کن.|I yawned three times. You described it very well.|سه بار خمیازه کشیدم. خیلی خوب توصیفش کردی.
+
+# B1|افزایشِ حقوق
+? I haven't had a pay rise for four years. How would you ask for one?|چهار ساله حقوقم زیاد نشده. تو بودی چطور درخواست می‌کردی؟
+- I'd make a list of everything I've done.|یه فهرست از همه‌ی کارهایی که کرده‌م می‌نوشتم.|Mine starts with "kept Henry alive". Is that enough?|مالِ من با «هنری رو زنده نگه داشتم» شروع می‌شه. کافیه؟
+- I'd wait until he's in a good mood.|صبر می‌کردم تا سرِ حال باشه.|That was years ago, for about ten minutes.|آخرین بارش چند سال پیش بود، حدودِ ده دقیقه.
+- I'd find out what others earn before saying anything.|قبل از گفتنِ هر چیزی می‌فهمیدم بقیه چقدر می‌گیرن.|You'd be dangerous in a negotiation. In a good way.|تو مذاکره خطرناکی. از نوعِ خوبش.
+? He says there's no money, but he's just bought a new coffee machine. What now?|می‌گه پول نیست، ولی تازه یه قهوه‌سازِ نو خریده. حالا چی؟
+- Ask for more holiday instead.|به‌جاش مرخصیِ بیشتر بخواه.|Two extra weeks! I've never been so poor and so happy.|دو هفته‌ی اضافه! هیچ‌وقت این‌قدر بی‌پول و خوشحال نبوده‌م.
+- Look for another job.|دنبالِ یه کارِ دیگه بگرد.|I looked. The other company has our old printer.|گشتم. اون یکی شرکت پرینترِ قدیمیِ ما رو داره.
+- Drink a lot of coffee and think about it.|کلی قهوه بخور و بهش فکر کن.|I've had eight cups. I can hear colours.|هشت تا فنجون خوردم. صدای رنگ‌ها رو می‌شنوم.
+! Have you ever asked for something difficult? How did you say it?|تا حالا چیزِ سختی رو درخواست کرده‌ای؟ چطور گفتیش؟|Good. The worst they can say is "no", and we've all heard "no".|خوبه. بدترین جواب «نه» ـه، همه هم «نه» شنیده‌یم.
+
+# B1|ارائه جلوی جمع
+? I have to give a presentation tomorrow in front of eighty people. My knees are already shaking. Any tips?|فردا باید جلوی هشتاد نفر ارائه بدم. از الان زانوهام می‌لرزه. توصیه‌ای داری؟
+- Practise in front of a mirror.|جلوی آینه تمرین کن.|I tried. The woman in the mirror asked difficult questions.|امتحان کردم. خانومِ تو آینه سؤال‌های سخت می‌پرسید.
+- Start with a funny story.|با یه قصه‌ی خنده‌دار شروع کن.|The potato message! Eighty people and a bank will know.|همون پیامِ سیب‌زمینی! هشتاد نفر و یه بانک خبردار می‌شن.
+- Remember that they want you to do well.|یادت باشه که اون‌ها دوست دارن خوب پیش بری.|Nobody ever told me that. My knees have stopped!|هیچ‌کس این رو بهم نگفته بود. زانوهام آروم شد!
+? How do you feel when you have to speak in front of people?|وقتی باید جلوی جمع حرف بزنی چه حسی داری؟
+- I love it. I feel alive!|عاشقشم. حس می‌کنم زنده‌م!|Then you do it! Tomorrow, nine o'clock. I'll send you my slides.|پس تو برو! فردا، ساعتِ نُه. اسلایدهام رو برات می‌فرستم.
+- My mouth goes dry.|دهنم خشک می‌شه.|Take water. If you forget something, drink slowly. It looks clever.|آب ببر. اگه چیزی یادت رفت، آروم آب بخور. باکلاس به نظر می‌آد.
+- I'd rather fight a bear.|ترجیح می‌دم با خرس بجنگم.|A bear never says, "Next slide, please."|خرس هیچ‌وقت نمی‌گه «اسلایدِ بعدی، لطفاً».
+! Talk for one minute about something you know well. Go!|یه دقیقه درباره‌ی چیزی که خوب بلدی حرف بزن. شروع کن!|You see? You've just given a presentation. And nobody died!|دیدی؟ همین الان ارائه دادی. کسی هم نمُرد!
+
+# B1|دورکاری
+? Half of my team works from home now. One of them had a goat in the video call! Should I say something?|نصفِ تیمم الان از خونه کار می‌کنن. تو تماسِ تصویری یکیشون یه بُز بود! چیزی بگم؟
+- Yes, it isn't professional.|آره، حرفه‌ای نیست.|I said it politely. The goat ate the laptop.|مؤدبانه گفتم. بُزه لپ‌تاپ رو خورد.
+- No, it makes everyone happy.|نه، همه رو خوشحال می‌کنه.|You're right. We've finished every meeting on time since then.|راست می‌گی. از اون موقع همه‌ی جلسه‌ها سرِ وقت تموم شده.
+- Ask the goat for its opinion first.|اول نظرِ بُزه رو بپرس.|It said "maaa". That's more than most people say.|گفت «مَع». از بیشترِ آدم‌ها بیشتر حرف زد.
+? Would you rather work at home or in an office?|ترجیح می‌دی خونه کار کنی یا تو دفتر؟
+- At home, because I save time.|خونه، چون تو وقتم صرفه‌جویی می‌شه.|And you can wear a shirt on top and pyjamas below!|تازه می‌تونی بالاتنه پیرهن بپوشی، پایین پیژامه!
+- In an office. I need people around me.|دفتر. باید دورم آدم باشه.|Come on in! The blue chair has missed you.|بفرما تو! دلِ صندلی آبیه برات تنگ شده.
+- A bit of both would be ideal.|یه کم از هر دو ایده‌آله.|Two days of goats, three days of printers. Perfect balance.|دو روز بُز، سه روز پرینتر. تعادلِ کامل.
+! Describe your ideal working day, hour by hour.|روزِ کاریِ ایده‌آلت رو ساعت به ساعت توصیف کن.|Where do I sign? Is there a job for Henry too?|کجا رو امضا کنم؟ برای هنری هم کار هست؟
+
+# B1|رزومه
+? Someone wrote on his CV that he speaks nine languages. I said hello to him in one of them. He cried. Should people tell the whole truth on a CV?|یکی تو رزومه‌ش نوشته بود نُه تا زبون بلده. به یکیشون بهش سلام کردم. گریه‌ش گرفت. آدم باید تو رزومه همه‌ی حقیقت رو بگه؟
+- Always. Lies come back to you.|همیشه. دروغ برمی‌گرده سراغِ خودت.|Like that man. He's learning the other eight now.|مثلِ همون آقا. الان داره هشت تای دیگه رو یاد می‌گیره.
+- Mostly, but you can choose what to show.|بیشترش رو، ولی می‌تونی انتخاب کنی چی رو نشون بدی.|Like a photo! We all have a good side.|مثلِ عکس! همه‌مون یه نیم‌رخِ خوب داریم.
+- Everybody makes it a little prettier than it is.|همه یه کم خوشگل‌ترش می‌کنن.|Mine says "enjoys difficult machines". You've met the printer.|مالِ من نوشته «علاقه‌مند به دستگاه‌های سخت». پرینتر رو که دیده‌ای.
+? What would you put at the top of yours?|تو بالای مالِ خودت چی می‌نوشتی؟
+- My education.|تحصیلاتم.|Good. And something that isn't in any book?|خوبه. چیزی که تو هیچ کتابی نیست چی؟
+- My work experience.|سابقه‌ی کارم.|Experience! That's the name we give to our mistakes.|تجربه! اسمیه که رو اشتباهاتمون می‌ذاریم.
+- That I learn quickly and laugh easily.|این‌که زود یاد می‌گیرم و راحت می‌خندم.|I'd call you before I finished reading it.|قبل از این‌که تا تهش بخونم بهت زنگ می‌زدم.
+! Tell me about something you've done that you're proud of.|از کاری که کرده‌ای و بهش افتخار می‌کنی بگو.|That should be on the first line. In big letters!|این باید خطِ اول باشه. با حروفِ بزرگ!
+
+# B1|همکارِ تنبل
+? One person in our group does nothing, but he always says "we did a great job". What would you do?|یه نفر تو گروهمون هیچ کاری نمی‌کنه، ولی همیشه می‌گه «کارمون عالی بود». تو بودی چی‌کار می‌کردی؟
+- Talk to him alone first.|اول تنها باهاش حرف می‌زدم.|I did. He said, "We had a great talk."|حرف زدم. گفت «حرف زدنمون عالی بود».
+- Tell the boss about it.|به رئیس می‌گفتم.|He IS the boss's cousin. Life is complicated.|پسرخاله‌ی رئیسه! زندگی پیچیده‌ست.
+- Give him one small job with his name on it.|یه کارِ کوچیک با اسمِ خودش بهش می‌دادم.|He made one coffee and put his name on the cup. It's a start!|یه قهوه درست کرد و اسمش رو نوشت رو لیوان. باز شروع خوبیه!
+? Do you prefer working alone or in a group?|تنها کار کردن رو ترجیح می‌دی یا گروهی؟
+- Alone. It's faster.|تنها. سریع‌تره.|Faster, yes. But who tells you when your shirt is inside out?|سریع‌تره، آره. ولی کی بهت می‌گه پیرهنت پشت‌وروئه؟
+- In a group, because we get more ideas.|گروهی، چون فکرهای بیشتری به ذهنمون می‌رسه.|More ideas, more snacks, more noise. I agree.|فکرِ بیشتر، خوراکیِ بیشتر، سروصدای بیشتر. موافقم.
+- In a group, as long as everyone does their part.|گروهی، به شرطی که هر کی سهمش رو انجام بده.|"As long as..." You've been hurt before. I can tell.|«به شرطی که...» معلومه قبلاً ضربه خورده‌ای.
+! Tell me about a group project you'll never forget.|از یه کارِ گروهی بگو که هیچ‌وقت یادت نمی‌ره.|There's always one like that. If you can't find him, it's you!|همیشه یکی این‌جوری هست. اگه پیداش نمی‌کنی، خودتی!
+
+# B1|مهلتِ تحویل
+? The deadline is tomorrow morning, and we've only written the title. What's the plan?|مهلتش فردا صبحه و ما فقط عنوانش رو نوشته‌یم. برنامه چیه؟
+- Stay here all night.|کلِ شب بمونیم.|I've ordered pizza. The title now has cheese on it.|پیتزا سفارش دادم. حالا عنوانش پنیری شده.
+- Ask for one more day.|یه روزِ دیگه مهلت بخوایم.|They said yes! We've already wasted half of it celebrating.|گفتن باشه! نصفش رو هم صرفِ جشن گرفتن کردیم.
+- Divide the work and stop talking.|کار رو تقسیم کنیم و حرف نزنیم.|You're right. I'll be quiet. Starting now. ... This is so hard!|راست می‌گی. ساکت می‌شم. از همین الان. ... چقدر سخته!
+? Do you do things early or at the last minute?|کارها رو زود انجام می‌دی یا دقیقه‌ی نود؟
+- Early. I hate stress.|زود. از استرس بدم می‌آد.|I've heard of people like you. I thought it was a legend.|از آدم‌هایی مثلِ تو شنیده بودم. فکر می‌کردم افسانه‌ست.
+- At the last minute, always.|همیشه دقیقه‌ی نود.|If the last minute didn't exist, nothing would ever get done.|اگه دقیقه‌ی نود نبود، هیچ کاری تموم نمی‌شد.
+- I start early, and then I still finish late.|زود شروع می‌کنم، باز هم دیر تموم می‌کنم.|That takes talent! Are you related to my printer?|این استعداد می‌خواد! با پرینترم فامیلی؟
+! What are you putting off at the moment?|الان داری چه کاری رو عقب می‌ندازی؟|Do five minutes of it today. Just five. Then tell me.|امروز پنج دقیقه‌ش رو انجام بده. فقط پنج دقیقه. بعد بهم بگو.
+
+# B1|شایعه در آبدارخانه
+? Someone told me a secret about someone else in the kitchen. It's very interesting. Do you want to hear it?|یکی تو آشپزخونه یه راز درباره‌ی یکی دیگه بهم گفته. خیلی جالبه. می‌خوای بشنوی؟
+- Yes, tell me everything!|آره، همه‌چی رو بگو!|It was about YOU! No, no, I'm joking. Look at your face!|درباره‌ی خودت بود! نه بابا، شوخی کردم. قیافه‌ت رو ببین!
+- No, it isn't our business.|نه، به ما ربطی نداره.|You're a better person than everyone on this floor.|از همه‌ی آدم‌های این طبقه آدم‌تری.
+- If they tell you, they'll talk about you too.|کسی که به تو می‌گه، پشتِ سرِ تو هم می‌گه.|...I'm going to eat my lunch at my desk from now on.|...از این به بعد ناهارم رو پشتِ میزم می‌خورم.
+? How can we stop gossip in the office?|چطور جلوی غیبت رو تو دفتر بگیریم؟
+- Talk about people only when they're here.|فقط وقتی خودِ طرف هست درباره‌ش حرف بزنیم.|A good rule. The kitchen has been silent for three days.|قانونِ خوبیه. سه روزه آشپزخونه ساکته.
+- Change the subject.|موضوع رو عوض کنیم.|"Did you hear about Sara?" "Did you hear about cheese?" It works!|«خبر داری سارا چی شده؟» «خبر داری پنیر چی شده؟» جواب می‌ده!
+- Give them something more interesting to do.|یه کارِ جالب‌تر بهشون بدیم.|We bought a table football. Now they gossip about the score.|فوتبال‌دستی خریدیم. حالا سرِ نتیجه‌ش غیبت می‌کنن.
+! Has anyone ever said something untrue about you? What did you do?|تا حالا کسی چیزِ نادرستی درباره‌ت گفته؟ چی‌کار کردی؟|You handled it better than I would have. I'd have used the printer.|از من بهتر رفتار کردی. من بودم از پرینتر استفاده می‌کردم.
+
+# B1|تغییرِ شغل
+? Before this, I was a dance teacher. Everybody told me I was crazy to change. Have you ever thought of doing something completely different?|من قبلاً معلمِ رقص بودم. همه گفتن دیوونه‌ای که عوض می‌کنی. تا حالا به یه کارِ کاملاً متفاوت فکر کرده‌ای؟
+- Yes, all the time.|آره، همیشه.|What stops you? Don't say Monday.|چی جلوت رو می‌گیره؟ نگو دوشنبه.
+- No, I know what I want.|نه، می‌دونم چی می‌خوام.|You're lucky. I found out at thirty-eight, in a queue for bread.|خوش به حالت. من سی و هشت سالگی تو صفِ نونوایی فهمیدم.
+- I'd open a small cafe with bad music and great cakes.|یه کافه‌ی کوچیک می‌زدم با آهنگ‌های بد و کیک‌های محشر.|I'd come every day and complain about the music!|هر روز می‌اومدم و از آهنگش غر می‌زدم!
+? Guess what I still do when nobody is in the office!|حدس بزن وقتی کسی تو دفتر نیست هنوز چی‌کار می‌کنم!
+- You dance!|می‌رقصی!|With Henry! He's a terrible partner. Very stiff.|با هنری! هم‌رقصِ افتضاحیه. خیلی خشکه.
+- You sing to the printer.|برای پرینتر آواز می‌خونی.|Once. It printed forty pages of question marks.|یه بار خوندم. چهل صفحه علامتِ سؤال چاپ کرد.
+- You sit in the boss's chair and spin.|رو صندلیِ رئیس می‌شینی و می‌چرخی.|That's between me, you and the ceiling.|این بینِ من و تو و سقف می‌مونه.
+! If money didn't matter, what would you do every day?|اگه پول مهم نبود، هر روز چی‌کار می‌کردی؟|Do a little of it this weekend. Just to say hello to it.|آخرِ هفته یه کمش رو انجام بده. فقط برای این‌که بهش سلام کنی.
+
+# B1|زبانِ اداری
+? In my office, "interesting idea" means "no". What does "let's talk about it later" mean, do you think?|تو دفترِ ما «فکرِ جالبیه» یعنی «نه». به نظرت «بعداً درباره‌ش حرف بزنیم» یعنی چی؟
+- It means never.|یعنی هیچ‌وقت.|You speak perfect office! Where did you study?|زبونِ اداریت عالیه! کجا درس خونده‌ای؟
+- It means they forgot about it.|یعنی یادشون رفته.|I said it to my husband about the garden. The garden is a forest now.|درباره‌ی باغچه به شوهرم گفتمش. حالا باغچه جنگله.
+- It means "please leave my room".|یعنی «لطفاً از اتاقم برو بیرون».|With a smile and one hand on the door. Exactly.|با لبخند و یه دست رو دستگیره. دقیقاً.
+? How can I tell someone their work is bad without hurting them?|چطور به کسی بگم کارش بد بوده بدونِ این‌که ناراحت بشه؟
+- Start with something good.|با یه چیزِ خوب شروع کن.|"Your name is spelled correctly." It was the only good thing.|«اسمت رو درست نوشته‌ای». تنها چیزِ خوبش همین بود.
+- Show them how to make it better.|نشونش بده چطور بهترش کنه.|That takes longer than complaining. But you're right.|از غر زدن بیشتر وقت می‌بره. ولی راست می‌گی.
+- Say it the way you'd want to hear it.|جوری بگو که دوست داری به خودت بگن.|I'd want to hear it with cake. So, with cake!|من دوست دارم با کیک بشنوم. پس، با کیک!
+! What is a sentence that people say but don't really mean?|مردم چه جمله‌ای رو می‌گن ولی منظورشون اون نیست؟|"I'm five minutes away!" That's my favourite.|«پنج دقیقه‌ی دیگه می‌رسم!» این محبوبِ منه.
+
+# B1|مهمان خارجی
+? We have guests from three countries tomorrow. One will bow, one will shake hands, and one will kiss everybody. What do I do?|فردا از سه تا کشور مهمون داریم. یکی تعظیم می‌کنه، یکی دست می‌ده، یکی هم با همه روبوسی می‌کنه. چی‌کار کنم؟
+- Wait and copy them.|صبر کن و هر کاری کردن بکن.|They were waiting to copy ME. We stood there for a minute.|اون‌ها هم منتظر بودن از من تقلید کنن. یه دقیقه همون‌جا وایسادیم.
+- Just smile and say hello.|فقط لبخند بزن و سلام کن.|A smile needs no visa. Good!|لبخند ویزا نمی‌خواد. خوبه!
+- Read about their customs tonight.|امشب درباره‌ی رسم‌هاشون بخون.|I read until three. I bowed to the taxi driver.|تا ساعتِ سه خوندم. به راننده‌تاکسی تعظیم کردم.
+? What surprises foreigners most about your country?|تو کشورِ شما چی بیشتر از همه خارجی‌ها رو غافلگیر می‌کنه؟
+- How much people eat.|این‌که مردم چقدر غذا می‌خورن.|And how angry we are if they stop eating!|و این‌که اگه دست بکشن چقدر بهمون برمی‌خوره!
+- How we fight over the bill.|این‌که چطور سرِ حساب کردن دعوا می‌کنیم.|My uncle once paid for a stranger's wedding by accident.|داییم یه بار اشتباهی پولِ عروسیِ یه غریبه رو داد.
+- How long it takes us to say goodbye.|این‌که خداحافظیمون چقدر طول می‌کشه.|First in the room, then at the door, then at the car, then on the phone.|اول تو اتاق، بعد دمِ در، بعد دمِ ماشین، بعد هم تلفنی.
+! What advice would you give to someone visiting your country for the first time?|به کسی که اولین بار به کشورت می‌آد چه توصیه‌ای می‌کنی؟|I'll give that to our guests. With a map to the kebab shop.|این رو می‌دم به مهمون‌هامون. با نقشه‌ی کبابی.
+
+# B1|اشتباهِ بزرگ
+? I ordered a thousand chairs instead of ten. They're outside. All of them. How do I tell the boss?|به‌جای ده تا، هزار تا صندلی سفارش دادم. بیرونن. همه‌شون. چطور به رئیس بگم؟
+- Tell him right now.|همین الان بهش بگو.|I told him. He sat down. At least there was a chair.|گفتم. نشست. حداقل صندلی بود.
+- Send nine hundred and ninety back first.|اول نهصد و نود تاش رو پس بفرست.|They said, "Of course! In six to eight months."|گفتن «حتماً! شش تا هشت ماهِ دیگه».
+- Start a cinema.|یه سینما راه بنداز.|The cinema man next door bought three hundred! You saved my job!|سینمادارِ بغلی سیصد تاش رو خرید! شغلم رو نجات دادی!
+? When you make a mistake, do you say it or hide it?|وقتی اشتباه می‌کنی، می‌گیش یا قایمش می‌کنی؟
+- I say it, but my face goes red.|می‌گم، ولی صورتم سرخ می‌شه.|A red face is an honest face.|صورتِ سرخ، صورتِ راستگوئه.
+- I hide it and hope for the best.|قایمش می‌کنم و توکل به خدا.|I tried that with the chairs. They're not easy to hide.|با صندلی‌ها همین کار رو کردم. قایم کردنشون آسون نیست.
+- I fix it first, and then I say it.|اول درستش می‌کنم، بعد می‌گم.|Bad news with a solution is almost good news.|خبرِ بد با راه‌حل، تقریباً خبرِ خوبه.
+! What is the biggest mistake you've learned from?|بزرگ‌ترین اشتباهی که ازش درس گرفته‌ای چی بوده؟|Thank you. Have a chair. Have five!|ممنون. بفرما، یه صندلی. پنج تا بردار!
+
+# B2|هوش مصنوعی تو دفتر
+? My assistant used a computer programme to write a report. It was excellent, and she didn't understand a word of it. Is that a problem?|دستیارم با یه برنامه‌ی کامپیوتری گزارش نوشته. عالی بود، ولی خودش یه کلمه‌ش رو هم نفهمیده بود. این مشکله؟
+- Yes, she should understand her own work.|آره، باید کارِ خودش رو بفهمه.|I asked her one question. We both looked at the ceiling.|یه سؤال ازش پرسیدم. هر دومون به سقف نگاه کردیم.
+- Not if the result is good.|نه، اگه نتیجه خوب باشه.|Until the client calls. The programme doesn't answer the phone. Yet.|تا وقتی که مشتری زنگ بزنه. برنامه تلفن جواب نمی‌ده. فعلاً.
+- It's a tool. The danger is using it instead of thinking.|یه ابزاره. خطرش اینه که به‌جای فکر کردن ازش استفاده کنی.|Like a calculator in the hands of someone who can't count. Well put.|مثلِ ماشین‌حساب دستِ کسی که شمردن بلد نیست. خوب گفتی.
+? Which part of your work would you happily give to a machine?|کدوم بخش از کارت رو با خوشحالی می‌دادی به یه ماشین؟
+- Emails, all of them.|ایمیل‌ها، همه‌شون.|Then machines would write to machines, and we could all go to the beach.|اون‌وقت ماشین‌ها برای هم نامه می‌نوشتن و ما می‌رفتیم ساحل.
+- Anything repetitive.|هر کارِ تکراری.|Though I must say, I get my best ideas while doing boring things.|البته باید بگم بهترین فکرهام موقعِ کارهای خسته‌کننده به ذهنم می‌رسه.
+- None. I'd worry about forgetting how to do it myself.|هیچ‌کدوم. می‌ترسیدم خودم یادم بره چطور انجام می‌شه.|My grandmother said the same about the washing machine. She was half right.|مامان‌بزرگم درباره‌ی لباسشویی همین رو می‌گفت. نصفه‌نیمه حق داشت.
+! What can people do that a machine will never do as well?|آدم‌ها چه کاری می‌تونن بکنن که ماشین هیچ‌وقت به خوبیِ اون‌ها نمی‌کنه؟|I'd hire you for that sentence alone.|فقط به خاطرِ همین جمله استخدامت می‌کردم.
+
+# B2|تعادلِ کار و زندگی
+? I answered a work message at my own sister's wedding. During the ceremony. Where should we draw the line?|وسطِ عروسیِ خواهرم به یه پیامِ کاری جواب دادم. موقعِ خودِ مراسم. مرزش باید کجا باشه؟
+- Turn your phone off after work.|بعد از کار گوشیت رو خاموش کن.|I did, for an hour. I kept hearing it ring anyway.|یه ساعت خاموش کردم. باز هم صدای زنگش تو گوشم بود.
+- Your sister must have been furious.|خواهرت باید خیلی عصبانی شده باشه.|She threw the flowers at me. On purpose.|گل رو پرت کرد سمتم. عمدی.
+- If everything is urgent, then nothing is.|اگه همه‌چی فوری باشه، پس هیچی فوری نیست.|I'm going to answer all my emails with that sentence. Tomorrow. Not tonight.|به همه‌ی ایمیل‌هام همین جمله رو جواب می‌دم. فردا. نه امشب.
+? How do you know when you're working too much?|از کجا می‌فهمی داری زیادی کار می‌کنی؟
+- I stop sleeping well.|خوابم به هم می‌ریزه.|And you start writing reports in your dreams. Good reports, sadly.|و تو خواب گزارش می‌نویسی. متأسفانه گزارش‌های خوب.
+- My family tells me.|خونواده‌م بهم می‌گن.|Mine sent me a meeting invitation for dinner.|مالِ من برای شام دعوت‌نامه‌ی جلسه فرستاد.
+- When I'm proud of being tired.|وقتی به خستگیم افتخار می‌کنم.|That one went straight through my jacket.|این یکی مستقیم خورد به قلبم.
+! What do you protect in your life, no matter how busy you are?|هر چقدر هم سرت شلوغ باشه، چی رو تو زندگیت حفظ می‌کنی؟|Good. Guard it like the last biscuit.|خوبه. مثلِ آخرین بیسکوییت ازش مراقبت کن.
+
+# B2|استخدامِ دوست
+? My best friend has applied for a job here. She's lovely, but she isn't the best candidate. What would you do in my place?|بهترین دوستم برای کار تو این‌جا درخواست داده. نازنینه، ولی بهترین گزینه نیست. جای من بودی چی‌کار می‌کردی؟
+- Choose the best person.|بهترین نفر رو انتخاب می‌کردم.|Easy to say. She taught me to ride a bicycle.|گفتنش آسونه. دوچرخه‌سواری رو اون یادم داده.
+- Hire her. You trust her.|استخدامش می‌کردم. بهش اعتماد داری.|I'd trust her with my house. But not with a spreadsheet.|خونه‌م رو بهش می‌سپرم. ولی جدولِ حساب‌ها رو نه.
+- I'd step back and let someone else decide.|می‌کشیدم کنار و می‌ذاشتم یکی دیگه تصمیم بگیره.|That's the honest way out. Why do honest ways always feel so slow?|راهِ شرافتمندانه‌ش همینه. چرا راه‌های شرافتمندانه همیشه این‌قدر کندن؟
+? If she doesn't get it, how should I tell her?|اگه قبول نشد، چطور بهش بگم؟
+- In person, not by message.|حضوری، نه با پیام.|With tea and no jokes. That'll be hard for me.|با چای و بدونِ شوخی. برام سخته.
+- Explain the reasons clearly.|دلیل‌ها رو روشن توضیح بده.|Clear is kind. Unclear is just comfortable for me.|روشن بودن مهربونیه. مبهم بودن فقط برای خودم راحته.
+- As her friend first, and as the manager second.|اول به عنوانِ دوستش، بعد به عنوانِ مدیر.|She hugged me and said she'd never wanted to work with my printer.|بغلم کرد و گفت از اولش هم نمی‌خواسته با پرینترم کار کنه.
+! Have work and friendship ever got mixed up in your life?|تا حالا کار و رفاقت تو زندگیت با هم قاطی شده؟|That's a delicate one. You've thought about it a lot, haven't you?|موضوعِ حساسیه. خیلی بهش فکر کرده‌ای، نه؟
+
+# B2|محصولِ بی‌فایده
+? Our company makes something nobody needs, but the advertising is so good that everybody buys it. Would you be proud to work here?|شرکتمون چیزی می‌سازه که هیچ‌کس لازم نداره، ولی تبلیغش این‌قدر خوبه که همه می‌خرن. به کار کردن این‌جا افتخار می‌کردی؟
+- No, I'd feel like a cheat.|نه، حسِ کلاه‌بردار بودن بهم دست می‌داد.|I feel that every Tuesday. By Wednesday there's a new poster.|من هر سه‌شنبه همین حس رو دارم. تا چهارشنبه یه پوسترِ تازه می‌آد.
+- Yes, people are free to choose.|آره، مردم آزادن انتخاب کنن.|Are they? The poster follows them into the lift.|جدی؟ پوستره تا تو آسانسور دنبالشون می‌آد.
+- I'd try to turn it into something useful.|سعی می‌کردم به یه چیزِ به‌دردبخور تبدیلش کنم.|We could use it as a door stop! Finally, a purpose!|می‌تونیم بذاریمش پشتِ در! بالاخره یه کاربرد پیدا کرد!
+? What was the last thing you bought because of an advertisement?|آخرین چیزی که به خاطرِ تبلیغ خریدی چی بود؟
+- Something for the kitchen that I never use.|یه چیزِ آشپزخونه که هیچ‌وقت استفاده نمی‌کنم.|A banana cutter? We've all been there. I have two.|موزبُر؟ همه‌مون این مرحله رو گذرونده‌یم. من دو تا دارم.
+- I don't think adverts work on me.|فکر نکنم تبلیغ روم اثر کنه.|That's exactly what our best customers say.|بهترین مشتری‌هامون هم دقیقاً همین رو می‌گن.
+- Shoes, because the people in the video looked so happy.|کفش، چون آدم‌های تو ویدیو خیلی خوشحال بودن.|And are you? Look down. Do they at least fit?|حالا خوشحالی؟ پایین رو ببین. حداقل اندازه‌ته؟
+! Sell me your oldest pair of shoes. You have one minute.|کهنه‌ترین کفشت رو بهم بفروش. یه دقیقه وقت داری.|I'll take them! What size are they? Never mind, I'll take them!|می‌خرمشون! چه سایزیه؟ ولش کن، می‌خرمشون!
+
+# B2|مذاکره
+? The other side wants a twenty percent discount, and they've gone silent. Silence makes me say silly things. How do you handle it?|طرفِ مقابل بیست درصد تخفیف می‌خواد و حالا ساکت شده. سکوت باعث می‌شه حرفِ چرت بزنم. تو چطور باهاش کنار می‌آی؟
+- I count slowly in my head.|تو سرم آروم می‌شمارم.|I got to four and offered them my car.|من به چهار رسیدم و ماشینم رو بهشون پیشنهاد دادم.
+- I ask them a question.|ازشون سؤال می‌پرسم.|"How are your children?" They gave me five percent back!|«بچه‌هاتون چطورن؟» پنج درصد کوتاه اومدن!
+- I stay silent too, and let them feel it first.|منم ساکت می‌مونم تا اول اون‌ها حسش کنن.|Two silent sides and one loud clock. I was sweating, but it worked!|دو طرفِ ساکت و یه ساعتِ پرسروصدا. عرق کرده بودم، ولی جواب داد!
+? What's more important in the end, winning the deal or keeping the relationship?|آخرش کدوم مهم‌تره، بردنِ معامله یا حفظِ رابطه؟
+- The deal. It's business.|معامله. کسب‌وکاره دیگه.|My first boss said that. He eats lunch alone.|اولین رئیسم همین رو می‌گفت. ناهارش رو تنها می‌خوره.
+- The relationship. There'll be other deals.|رابطه. معامله باز هم پیش می‌آد.|Agreed. Bridges are cheaper to keep than to build.|موافقم. نگه داشتنِ پل از ساختنش ارزون‌تره.
+- A good deal is one that both sides would sign again.|معامله‌ی خوب اونیه که هر دو طرف حاضر باشن دوباره امضاش کنن.|I'm stealing that for my wall. I'll pay you in biscuits.|این رو برای دیوارم می‌دزدم. با بیسکوییت حساب می‌کنم.
+! Tell me about a time you bargained for something. Did you win?|از یه وقتی بگو که سرِ یه چیزی چونه زدی. بردی؟|You should be on our side of the table!|تو باید این طرفِ میز بشینی!
+
+# B2|نسلِ جدید
+? My youngest employee told me she won't answer messages after five, and that we should respect it. At her age I was afraid to go to the toilet! Is she right?|جوون‌ترین کارمندم بهم گفت بعد از ساعتِ پنج پیام جواب نمی‌ده و باید بهش احترام بذاریم. من هم‌سنِ اون بودم می‌ترسیدم برم دستشویی! حق با اونه؟
+- Yes, completely.|آره، کاملاً.|I know. It hurts because I never dared to say it.|می‌دونم. دردش اینه که من هیچ‌وقت جرئت نکردم بگم.
+- She should show more effort at the beginning.|اولِ کار باید بیشتر مایه بذاره.|That's what my generation says. We say it with back pain.|نسلِ ما همین رو می‌گه. با کمردرد هم می‌گه.
+- She's setting a boundary that helps everyone in the office.|داره مرزی می‌ذاره که به نفعِ همه‌ی دفتره.|The lights go out at five now. Even Henry looks greener.|حالا ساعتِ پنج چراغ‌ها خاموش می‌شه. حتی هنری هم سبزتر شده.
+? What could older and younger people learn from each other at work?|آدم‌های مسن‌تر و جوون‌تر تو کار چی می‌تونن از هم یاد بگیرن؟
+- Patience and new technology.|صبر و تکنولوژیِ تازه.|She fixed the printer in one minute. I taught her to write a letter by hand.|تو یه دقیقه پرینتر رو درست کرد. من بهش یاد دادم با دست نامه بنویسه.
+- The young ones ask why. The old ones know how.|جوون‌ها می‌پرسن چرا، قدیمی‌ها می‌دونن چطور.|Why and how... You've just described a perfect team.|چرا و چطور... الان یه تیمِ ایده‌آل رو توصیف کردی.
+- That both of them are slightly wrong about each other.|این‌که هر دو یه کم درباره‌ی هم اشتباه می‌کنن.|Only slightly? You're very diplomatic.|فقط یه کم؟ خیلی دیپلماتی.
+! What does your generation understand better than the one before it?|نسلِ تو چی رو از نسلِ قبل بهتر می‌فهمه؟|I'll put that in the next training. And I'll sit in the back and learn.|این رو می‌ذارم تو دوره‌ی بعدی. خودم هم می‌شینم تهِ کلاس و یاد می‌گیرم.
+
+# B2|اخراج
+? I had to let someone go today. The numbers said it was necessary. I still can't eat. What should I have done differently?|امروز مجبور شدم یکی رو اخراج کنم. عددها می‌گفتن لازمه. هنوز نمی‌تونم غذا بخورم. باید چی‌کارِ دیگه‌ای می‌کردم؟
+- Nothing. It's part of the job.|هیچی. بخشی از کاره.|People keep telling me that. It isn't a comfort. It's a job description.|همه همین رو بهم می‌گن. این دلداری نیست، شرحِ وظایفه.
+- Did you help him find something else?|کمکش کردی یه کارِ دیگه پیدا کنه؟|I've called six people so far. The seventh one is interested.|تا الان به شش نفر زنگ زده‌م. هفتمی علاقه‌منده.
+- The fact that you can't eat says something good about you.|همین که نمی‌تونی غذا بخوری، یه چیزِ خوب درباره‌ت می‌گه.|Thank you. I might manage half a biscuit now.|ممنون. شاید حالا بتونم نصفِ یه بیسکوییت بخورم.
+? How would you want to be told, if it were you?|اگه تو جای اون بودی، دوست داشتی چطور بهت بگن؟
+- Quickly and clearly.|سریع و روشن.|Yes. No small talk about the weather first. I hate that.|آره. بدونِ حرفِ هوا و بارون. از اون متنفرم.
+- By someone who knows my name and my work.|از زبونِ کسی که اسمم و کارم رو بشناسه.|Not a letter, not a stranger. A person. I did that much.|نه نامه، نه یه غریبه. یه آدم. حداقل این کار رو کردم.
+- With enough time to ask questions and be angry.|با وقتِ کافی که سؤال بپرسم و عصبانی بشم.|He was angry for ten minutes. Then he watered Henry. I'll never forget it.|ده دقیقه عصبانی بود. بعد هنری رو آب داد. هیچ‌وقت یادم نمی‌ره.
+! Tell me about bad news that you had to give or receive.|از یه خبرِ بد بگو که مجبور شدی بدی یا بگیری.|That was hard to hear, and harder to live. Thank you for trusting me.|شنیدنش سخت بود، گذروندنش سخت‌تر. ممنون که بهم اعتماد کردی.
+
+# C1|موفقیت یعنی چی؟
+? I've reached everything on the list I wrote at twenty-five, and I feel... fine. Just fine. Did I write the wrong list?|به همه‌ی چیزهای فهرستی که بیست‌وپنج‌سالگی نوشتم رسیده‌م و حسم... خوبه. فقط خوب. فهرست رو اشتباه نوشته بودم؟
+- Maybe you need a new list.|شاید یه فهرستِ تازه لازم داری.|I bought a notebook for it. It's been empty since March. It's beautiful.|براش دفترچه خریدم. از بهار خالیه. خوشگله.
+- "Fine" is seriously underrated.|«خوب» رو خیلی دستِ‌کم می‌گیرن.|My grandmother would have wept with joy at "fine".|مامان‌بزرگم از شنیدنِ «خوب» اشکِ شوق می‌ریخت.
+- The person who wrote it doesn't exist any more.|کسی که اون رو نوشته دیگه وجود نداره.|She'd be appalled by my carpet and impressed by my sleep.|از فرشم وحشت می‌کرد و خوابم رو تحسین می‌کرد.
+? What would you call a successful life, if nobody else were allowed to see it?|اگه هیچ‌کس اجازه نداشت ببیندش، به چی می‌گفتی زندگیِ موفق؟
+- One where I sleep peacefully.|زندگی‌ای که توش راحت بخوابم.|Remove the audience, and suddenly the furniture gets very simple.|تماشاچی رو که برداری، یهو اسبابِ خونه خیلی ساده می‌شه.
+- One in which a few people were glad I existed.|زندگی‌ای که چند نفر از بودنم خوشحال باشن.|A few. Not many. You've clearly done the maths.|چند نفر، نه خیلی. معلومه حسابش رو کرده‌ای.
+- I'm not sure I could tell the difference between success and applause.|مطمئن نیستم بتونم موفقیت رو از دست زدن تشخیص بدم.|That's the most honest thing anyone has said in this chair.|راست‌ترین حرفیه که تا حالا کسی رو این صندلی زده.
+! What did you want badly ten years ago that no longer matters to you?|ده سال پیش چی رو خیلی می‌خواستی که الان دیگه برات مهم نیست؟|It's a relief, isn't it, to outgrow a wish?|بزرگ‌تر شدن از یه آرزو، آدم رو سبک می‌کنه، نه؟
+
+# C1|حقیقت در محلِ کار
+? We ask people for "honest feedback" and then quietly remember who gave it. Can honesty really survive in a hierarchy?|از مردم «نظرِ صادقانه» می‌خوایم، بعد یواشکی یادمون می‌مونه کی نظر داد. صداقت واقعاً می‌تونه زیرِ دستِ رئیس دووم بیاره؟
+- No. People have rent to pay.|نه. مردم باید اجاره بدن.|Put bluntly, and I notice you don't work here.|رک گفتی، البته این‌جا هم کار نمی‌کنی.
+- Only if the boss goes first and admits something real.|فقط اگه رئیس اول شروع کنه و یه چیزِ واقعی رو قبول کنه.|I told them about the thousand chairs. The room changed.|قضیه‌ی هزار تا صندلی رو بهشون گفتم. فضا عوض شد.
+- It survives in jokes. Listen carefully to the jokes.|تو شوخی‌ها زنده می‌مونه. خوب به شوخی‌ها گوش بده.|They joke about the printer constantly... Good heavens. I'm the printer.|مدام با پرینتر شوخی می‌کنن... خدای من. پرینتر منم.
+? When was the last time criticism actually changed your mind?|آخرین بار کِی یه انتقاد واقعاً نظرت رو عوض کرد؟
+- Recently, but it took me a week to admit it.|همین تازگی، ولی یه هفته طول کشید تا قبولش کنم.|A week is quick. I once took eleven years.|یه هفته سریعه. من یه بار یازده سال طولش دادم.
+- When it came from someone who clearly liked me.|وقتی از طرفِ کسی بود که معلوم بود دوستم داره.|Yes. We check the sender before we open the letter.|آره. قبل از باز کردنِ نامه، فرستنده‌ش رو نگاه می‌کنیم.
+- It rarely changes my mind. It changes what I notice.|کم پیش می‌آد نظرم رو عوض کنه. چیزی که بهش توجه می‌کنم رو عوض می‌کنه.|That's subtler, and possibly more useful. Let me sit with that.|این ظریف‌تره، شاید هم مفیدتر. بذار یه کم باهاش خلوت کنم.
+! What is something true that nobody at your work or school says out loud?|چه حقیقتی هست که تو محلِ کار یا درست هیچ‌کس بلند نمی‌گه؟|I'll keep it off the record. But I'll be thinking about it.|جایی ثبتش نمی‌کنم. ولی بهش فکر می‌کنم.
+
+# C1|ارزشِ وقت
+? Our consultants have calculated what each minute of my day is worth. Since then I can't enjoy a cup of tea. How do I un-know this?|مشاورهامون حساب کرده‌ن هر دقیقه‌ی روزم چقدر می‌ارزه. از اون موقع نمی‌تونم از یه لیوان چای لذت ببرم. چطور فراموشش کنم؟
+- Drink it slowly, on purpose.|عمداً آروم بخورش.|I did. It was the most expensive tea in the city, and it was worth it.|خوردم. گرون‌ترین چایِ شهر بود و می‌ارزید.
+- They've measured the price, not the value.|قیمتش رو اندازه گرفته‌ن، نه ارزشش رو.|Say that to them slowly. They charge by the hour.|این رو آروم بهشون بگو. ساعتی پول می‌گیرن.
+- Perhaps ask what a minute of not calculating is worth.|شاید باید بپرسی یه دقیقه حساب نکردن چقدر می‌ارزه.|I asked. The spreadsheet returned an error. It was a lovely moment.|پرسیدم. جدول خطا داد. لحظه‌ی قشنگی بود.
+? What's the best thing you've ever wasted time on?|بهترین چیزی که تا حالا وقتت رو روش تلف کرده‌ای چیه؟
+- Long walks with no destination.|پیاده‌روی‌های طولانی بدونِ مقصد.|I got lost on one and found my husband. Well, he was lost too.|من تو یکیشون گم شدم و شوهرم رو پیدا کردم. البته اونم گم شده بود.
+- Learning something I'll never need.|یاد گرفتنِ چیزی که هیچ‌وقت لازمم نمی‌شه.|I can name every knot on that captain's boat. Pure luxury.|اسمِ همه‌ی گره‌های قایقِ اون ناخدا رو بلدم. لوکسِ خالص.
+- Conversations like this one.|گفت‌وگوهایی مثلِ همین.|And there goes another costly minute. Shall I put the kettle on?|و یه دقیقه‌ی گرونِ دیگه هم رفت. کتری رو بذارم؟
+! Describe an hour that looked useless but turned out to matter.|یه ساعتی رو توصیف کن که بی‌فایده به نظر می‌اومد ولی بعداً مهم از آب دراومد.|If I could invoice for that hour, I wouldn't. And that's the point.|اگه می‌تونستم برای اون ساعت فاکتور بزنم، نمی‌زدم. نکته‌ش همینه.
+
+# B1|یادداشتِ روی یخچال
+? Somebody ate my lunch, even though my name was on it! I'm writing a note for the fridge. How angry should it be?|یکی ناهارم رو خورده، با این‌که اسمم روش بود! دارم یه یادداشت برای یخچال می‌نویسم. چقدر عصبانی باشه؟
+- Very angry, in red letters.|خیلی عصبانی، با حروفِ قرمز.|I did that. Somebody corrected my spelling and ate my yoghurt.|همین کار رو کردم. یکی غلطِ املاییم رو گرفت و ماستم رو خورد.
+- Not angry at all. Make them feel guilty.|اصلاً عصبانی نباشه. کاری کن عذاب وجدان بگیرن.|"My mother made this for me." There was an apple in the fridge today!|«این رو مامانم برام درست کرده بود». امروز یه سیب تو یخچال بود!
+- Leave a very spicy lunch there tomorrow.|فردا یه ناهارِ خیلی تند اون‌جا بذار.|It was the accountant. He's still drinking water.|کارِ حسابدار بود. هنوز داره آب می‌خوره.
+? What annoys you most when you share a place with other people?|وقتی یه جا رو با بقیه شریکی، چی بیشتر از همه رو اعصابته؟
+- Dirty dishes in the sink.|ظرفِ کثیف تو سینک.|"I'll do it later." Later never comes. Later is on holiday.|«بعداً می‌شورم». بعداً هیچ‌وقت نمی‌آد. بعداً رفته تعطیلات.
+- People who don't close doors.|کسایی که در رو نمی‌بندن.|My husband was born in a tent, I think.|فکر کنم شوهرم تو چادر به دنیا اومده.
+- When someone finishes the coffee and says nothing.|وقتی یکی قهوه رو تموم می‌کنه و هیچی نمی‌گه.|That's a serious crime here. We have a meeting about it.|این‌جا جرمِ سنگینیه. درباره‌ش جلسه داریم.
+! Write me a short, polite note to a noisy or messy neighbour. Say it out loud!|یه یادداشتِ کوتاه و مؤدبانه برای یه همسایه‌ی شلوغ یا نامرتب بگو. بلند بگو!|Firm and friendly. I'd be quiet at once!|محکم و دوستانه. من بودم فوری ساکت می‌شدم!

@@ -1,0 +1,548 @@
+# A1|سلام از دریا
+? Ahoy! Do you like the sea?|آهای! دریا رو دوست داری؟
+- Yes, I love it.|آره، عاشقشم.|Good! The sea likes you too. It told me.|خوبه! دریا هم تو رو دوست داره. به من گفت.
+- It is big and blue.|بزرگ و آبیه.|Big, blue and wet. You know the sea!|بزرگ، آبی و خیس. دریا رو می‌شناسی!
+- I like it from here.|از همین‌جا دوستش دارم.|From here! That is very safe.|از همین‌جا! خیلی امنه.
+? Can you swim?|شنا بلدی؟
+- Yes, I can.|آره، بلدم.|Like a fish or like a chair?|مثلِ ماهی یا مثلِ صندلی؟
+- No, I can't.|نه، بلد نیستم.|No problem. My boat can swim for you.|عیبی نداره. قایقم به‌جات شنا می‌کنه.
+- Only a little.|فقط یه کم.|A little is enough. The water is not very deep.|یه کم کافیه. آب خیلی عمیق نیست.
+! What do you do at the beach?|تو ساحل چی‌کار می‌کنی؟|Good. But first, put on a hat!|خوبه. ولی اول کلاه بذار!
+
+# A1|ناهارم کجاست؟
+? Where is my sandwich? It was here!|ساندویچم کجاست؟ همین‌جا بود!
+- The bird has it.|دستِ پرنده‌ست.|Admiral! Come back! That is my lunch!|دریاسالار! برگرد! اون ناهارِ منه!
+- I don't know.|نمی‌دونم.|Look up. Do you see a fat white bird?|بالا رو نگاه کن. یه پرنده‌ی سفیدِ چاق می‌بینی؟
+- Is it under your hat?|زیرِ کلاهته؟|No, only my head is there.|نه، اون‌جا فقط کله‌مه.
+? He takes my food every day. What can I do?|هر روز غذام رو می‌بره. چی‌کار کنم؟
+- Eat faster.|تندتر بخور.|Faster? I am sixty years old!|تندتر؟ من شصت سالمه!
+- Make two sandwiches.|دو تا ساندویچ درست کن.|One for me, one for him. He wins again.|یکی برای من، یکی برای اون. باز هم اون برد.
+- Give him a small fish.|یه ماهیِ کوچیک بهش بده.|He doesn't like fish. He is a strange bird.|ماهی دوست نداره. پرنده‌ی عجیبیه.
+! What animals live near your house?|دورِ خونه‌تون چه حیوونایی هست؟|Do they steal your food too?|اون‌ها هم غذات رو می‌دزدن؟
+
+# A1|هوا چطوره؟
+? Look at the sky. How is the weather today?|آسمون رو ببین. امروز هوا چطوره؟
+- It is sunny.|آفتابیه.|Sunny! Good for my old bones.|آفتابی! برای استخون‌های پیرم خوبه.
+- It is windy.|باد می‌آد.|Hold your hat! Oh, too late.|کلاهت رو بگیر! اوه، دیر شد.
+- I can see one small cloud.|یه ابرِ کوچیک می‌بینم.|That is not a cloud. That is my brother's smoke.|اون ابر نیست. دودِ داداشمه.
+? Do you like hot days or cold days?|روزِ گرم دوست داری یا سرد؟
+- Hot days.|روزِ گرم.|Then you need water and a big hat.|پس آب و یه کلاهِ بزرگ لازم داری.
+- Cold days.|روزِ سرد.|On cold days, my beard is my coat.|روزِ سرد، ریشم پالتومه.
+- Not too hot, not too cold.|نه خیلی گرم، نه خیلی سرد.|Like good soup! I agree.|مثلِ سوپِ خوب! موافقم.
+! What do you wear on a cold day?|روزِ سرد چی می‌پوشی؟|And don't forget your socks!|جورابت هم یادت نره!
+
+# A1|قایق من
+? This is my boat. What colour is it?|این قایقِ منه. چه رنگیه؟
+- It is green.|سبزه.|Green! But last year it was red.|سبز! ولی پارسال قرمز بود.
+- Green and white.|سبز و سفید.|Very good eyes! You can be my helper.|چه چشم‌های خوبی! می‌تونی کمکم باشی.
+- It is old, but it is beautiful.|کهنه‌ست، ولی قشنگه.|Like me! Thank you, thank you.|مثلِ خودم! ممنون، ممنون.
+? Her name is Pearl. Do you want to come with us?|اسمش مرواریده. می‌خوای باهامون بیای؟
+- Yes, please!|آره، لطفاً!|Good! Sit in the middle and smile.|خوبه! وسط بشین و لبخند بزن.
+- Maybe tomorrow.|شاید فردا.|Tomorrow! The sea will wait for you.|فردا! دریا منتظرت می‌مونه.
+- Is there food on the boat?|تو قایق غذا هست؟|There was. Then Admiral came.|بود. بعد دریاسالار اومد.
+! What is your favourite colour? What things have this colour?|رنگِ محبوبت چیه؟ چه چیزهایی این رنگی‌ان؟|A good colour for a boat!|رنگِ خوبیه برای قایق!
+
+# A1|چند تا ماهی؟
+? Look in my basket. How many fish are there?|سبدم رو ببین. چند تا ماهی هست؟
+- There is one.|یکی هست.|One! But he is very handsome.|یکی! ولی خیلی خوش‌تیپه.
+- There are two.|دو تا.|Two? One of them is my shoe.|دو تا؟ یکیشون کفشمه.
+- It is empty!|خالیه!|Empty? Admiral! Where are you?|خالیه؟ دریاسالار! کجایی؟
+? Do you eat fish?|ماهی می‌خوری؟
+- Yes, I like fish.|آره، ماهی دوست دارم.|With lemon and rice. Now I am hungry.|با لیمو و پلو. گرسنه‌م شد.
+- No, I don't.|نه، نمی‌خورم.|The fish are very happy to hear this.|ماهی‌ها از شنیدنش خیلی خوشحالن.
+- Only fish in a can.|فقط ماهیِ کنسروی.|The can is a small house. Poor fish!|کنسرو یه خونه‌ی کوچیکه. بیچاره ماهی!
+! What did you eat today?|امروز چی خوردی؟|It sounds good. Next time, bring some for me.|به نظر خوب می‌آد. دفعه‌ی بعد برای من هم بیار.
+
+# A1|ساعتِ حرکت
+? My boat leaves at nine. What time is it now?|قایقم ساعتِ نه راه می‌افته. الان ساعت چنده؟
+- It is eight o'clock.|ساعتِ هشته.|One hour! I can sleep a little.|یه ساعت! می‌تونم یه کم بخوابم.
+- It is half past nine.|نه و نیمه.|Oh no! The boat left without me!|ای وای! قایق بدونِ من رفت!
+- I don't have a watch.|ساعت ندارم.|Me too. I ask the sun.|منم ندارم. از خورشید می‌پرسم.
+? What time do you get up?|ساعت چند پا می‌شی؟
+- At seven.|ساعتِ هفت.|The fish get up at four. They are crazy.|ماهی‌ها ساعتِ چهار پا می‌شن. دیوونه‌ن.
+- Very early.|خیلی زود.|Then we can drink tea together at five!|پس می‌تونیم ساعتِ پنج با هم چای بخوریم!
+- When I am not tired.|وقتی خسته نباشم.|Ha! That is not a time. But I like it.|ها! این که ساعت نیست. ولی خوشم اومد.
+! What do you do in the morning?|صبح‌ها چی‌کار می‌کنی؟|A busy morning! I only look at the water.|چه صبحِ شلوغی! من فقط آب رو نگاه می‌کنم.
+
+# A1|وسایلِ ساحل
+? You are going to the beach. What is in your bag?|داری می‌ری ساحل. تو کیفت چیه؟
+- A towel.|یه حوله.|Good. A dry person is a happy person.|خوبه. آدمِ خشک، آدمِ شادیه.
+- Water and fruit.|آب و میوه.|Very good! Hide the fruit from my bird.|خیلی خوبه! میوه رو از پرنده‌م قایم کن.
+- My phone and a book.|گوشیم و یه کتاب.|Read the book. The phone doesn't like sand.|کتاب رو بخون. گوشی ماسه دوست نداره.
+? You forgot one important thing! What is it?|یه چیزِ مهم یادت رفت! چیه؟
+- My hat?|کلاهم؟|Yes! Take this one. It has a fish on it.|آره! این رو بگیر. روش ماهی داره.
+- My sunglasses?|عینک‌آفتابیم؟|Yes! Now you look like a film star.|آره! حالا شبیهِ ستاره‌ی سینمایی.
+- My money for ice cream?|پولِ بستنیم؟|Ice cream! That is the most important thing.|بستنی! این از همه مهم‌تره.
+! What things are always in your bag?|چه چیزهایی همیشه تو کیفته؟|Your bag is bigger than my boat!|کیفت از قایقم بزرگ‌تره!
+
+# A1|خانواده‌ی ناخدا
+? I have five brothers. Do you have brothers or sisters?|من پنج تا برادر دارم. تو خواهر برادر داری؟
+- Yes, one brother.|آره، یه برادر.|One is quiet. Five is a storm!|یکی آرومه. پنج تا یعنی توفان!
+- Yes, two sisters.|آره، دو تا خواهر.|Two sisters! Do they take your things?|دو تا خواهر! وسایلت رو برمی‌دارن؟
+- No, I am the only one.|نه، تک‌فرزندم.|So all the cake is for you!|پس همه‌ی کیک مالِ توئه!
+? My mother is ninety. She still swims! How old is your mother?|مامانم نود سالشه. هنوز شنا می‌کنه! مامانِ تو چند سالشه؟
+- She is fifty.|پنجاه سالشه.|Fifty! Still a young fish.|پنجاه! هنوز ماهیِ جوونیه.
+- She says she is thirty.|می‌گه سی سالمه.|Then she is thirty. Don't ask again.|پس سی سالشه. دیگه نپرس.
+- I can't tell you. She will be angry.|نمی‌تونم بگم. عصبانی می‌شه.|Smart! Never make a mother angry.|زرنگی! هیچ‌وقت مامان‌ها رو عصبانی نکن.
+! Tell me about your family.|از خونواده‌ت برام بگو.|Say hello to them from the captain!|سلامِ ناخدا رو بهشون برسون!
+
+# A1|چپ یا راست؟
+? I am looking for my glasses. Are they on the left or on the right?|دنبالِ عینکم می‌گردم. سمتِ چپه یا راست؟
+- On the left.|سمتِ چپ.|Left... Yes! Now I can see my own nose.|چپ... آره! حالا دماغِ خودم رو می‌بینم.
+- On the right.|سمتِ راست.|Right... No, that is a fish. Try again!|راست... نه، این ماهیه. دوباره بگو!
+- They are on your head, Captain.|رو سرته، ناخدا.|Oh! They have been there since Monday!|اوه! از دوشنبه همون‌جاست!
+? Now, where is the city? Can you show me?|حالا شهر کدوم طرفه؟ نشونم می‌دی؟
+- It is behind you.|پشتِ سرته.|Behind me! So that is the noise I hear.|پشتِ سرم! پس این سروصدا از اونه.
+- Go straight and turn left.|مستقیم برو و بپیچ چپ.|Straight, then left. But I am in a boat!|مستقیم، بعد چپ. ولی من که تو قایقم!
+- Follow the smell of kebab.|بوی کباب رو دنبال کن.|My nose is ready. Let's go!|دماغم آماده‌ست. بزن بریم!
+! What can you see near your house?|نزدیکِ خونه‌تون چی می‌بینی؟|Now I can find your house with my old map.|حالا با نقشه‌ی قدیمیم خونه‌تون رو پیدا می‌کنم.
+
+# A1|بلیتِ قایق
+? One ticket is ten coins. How many tickets do you want?|هر بلیت ده تا سکه‌ست. چند تا می‌خوای؟
+- One, please.|یکی، لطفاً.|One ticket for one brave person.|یه بلیت برای یه آدمِ شجاع.
+- Two, please.|دو تا، لطفاً.|Two! Who is the lucky friend?|دو تا! اون رفیقِ خوش‌شانس کیه؟
+- Is it free for children?|برای بچه‌ها مجانیه؟|Free for children and for people who sing.|برای بچه‌ها و کسایی که آواز می‌خونن مجانیه.
+? Here you are. Where do you want to sit?|بفرما. کجا می‌خوای بشینی؟
+- At the front.|جلو.|At the front! You will get wet first.|جلو! اول از همه تو خیس می‌شی.
+- At the back.|عقب.|At the back! You can see everybody's hair.|عقب! موهای همه رو می‌بینی.
+- Next to you, Captain.|کنارِ تو، ناخدا.|Good! You can hold the map. Upside down is fine.|خوبه! نقشه رو تو بگیر. برعکس هم بود عیبی نداره.
+! Do you like buses, trains or boats? Why?|اتوبوس دوست داری یا قطار یا قایق؟ چرا؟|A boat is slow, but nobody honks at you.|قایق کنده، ولی کسی برات بوق نمی‌زنه.
+
+# A1|موجِ بزرگ
+? Look! A big wave! What do we do?|ببین! یه موجِ بزرگ! چی‌کار کنیم؟
+- Run!|فرار!|Run where? We are on a boat!|کجا فرار کنیم؟ تو قایقیم!
+- Hold my hand!|دستم رو بگیر!|Good! Now we are wet together.|خوبه! حالا با هم خیس می‌شیم.
+- Close your eyes and wait.|چشم‌هات رو ببند و صبر کن.|I closed them. Is it finished?|بستم. تموم شد؟
+? Are you OK? Are you wet?|خوبی؟ خیس شدی؟
+- Yes, I am very wet.|آره، خیلی خیس شدم.|You look like a cat after a bath.|شبیهِ گربه‌ی حموم‌رفته شدی.
+- I am fine, thank you.|خوبم، ممنون.|You are strong! I need a chair.|تو قوی هستی! من یه صندلی لازم دارم.
+- Only my shoes are wet.|فقط کفشام خیسه.|Give them to me. A fish can live in them.|بدشون به من. ماهی می‌تونه توشون زندگی کنه.
+! What are you afraid of?|از چی می‌ترسی؟|Me too. But don't tell the other captains.|منم همین‌طور. ولی به ناخداهای دیگه نگو.
+
+# A1|صدف
+? I found a shell. Put it on your ear. What do you hear?|یه صدف پیدا کردم. بذارش دمِ گوشت. چی می‌شنوی؟
+- The sea.|دریا.|Yes! The sea is calling you.|آره! دریا داره صدات می‌زنه.
+- Nothing.|هیچی.|Nothing? Then it is the wrong number.|هیچی؟ پس اشتباه گرفته.
+- Somebody is asking for his house.|یکی خونه‌ش رو می‌خواد.|Oh! Sorry, little crab. Here is your house.|اوه! ببخشید، خرچنگ کوچولو. این هم خونه‌ت.
+? Do you want to keep it?|می‌خوای نگهش داری؟
+- Yes, thank you.|آره، ممنون.|Put it near your bed. You will dream of fish.|بذارش کنارِ تختت. خوابِ ماهی می‌بینی.
+- No, it is for the sea.|نه، مالِ دریاست.|You are right. We only visit the sea.|راست می‌گی. ما فقط مهمونِ دریاییم.
+- Can I give it to my friend?|می‌تونم بدمش به دوستم؟|Of course! Tell your friend a captain found it.|معلومه! به دوستت بگو یه ناخدا پیداش کرده.
+! What small thing do you keep in your room?|تو اتاقت چه چیزِ کوچیکی نگه می‌داری؟|Small things are full of big days.|چیزهای کوچیک پر از روزهای بزرگن.
+
+# A2|ماهیِ این‌قدری
+? Yesterday I caught a fish. It was as big as my boat! Do you believe me?|دیروز یه ماهی گرفتم. به بزرگیِ قایقم بود! باور می‌کنی؟
+- Of course I do.|معلومه که آره.|You are my best friend from today.|از امروز بهترین رفیقمی.
+- Not really.|راستش نه.|OK, OK. It was as big as my arm.|باشه، باشه. به بزرگیِ بازوم بود.
+- Did it eat your boat?|قایقت رو خورد؟|Almost! We looked at each other and both ran away.|تقریباً! همدیگه رو نگاه کردیم و هر دو فرار کردیم.
+? You want to see it? I can't show you. Guess why!|می‌خوای ببینیش؟ نمی‌تونم نشونت بدم. حدس بزن چرا!
+- You ate it.|خوردیش.|I ate it with onions. I'm still full.|با پیاز خوردمش. هنوز سیرم.
+- It jumped back into the sea.|پرید دوباره تو دریا.|It said goodbye first. A very polite fish.|اول خداحافظی کرد. ماهیِ خیلی مؤدبی بود.
+- There was no fish, Captain.|ماهی‌ای در کار نبود، ناخدا.|Shh! My wife is listening!|هیس! زنم داره گوش می‌ده!
+! Tell me a small lie, then tell me the truth.|یه دروغِ کوچولو بگو، بعد راستش رو بگو.|Ha! You could be a fisherman.|ها! تو می‌تونی ماهیگیر بشی.
+
+# A2|دریازدگی
+? Can I tell you a secret? I feel sick on boats. Isn't that funny?|یه راز بهت بگم؟ من تو قایق حالم بد می‌شه. خنده‌دار نیست؟
+- Yes, it's very funny!|آره، خیلی خنده‌داره!|Don't laugh! OK, laugh. But quietly.|نخند! باشه، بخند. ولی یواش.
+- But you are a captain!|ولی تو ناخدایی!|I know! That's why the boat stays here.|می‌دونم! برای همینه که قایق همین‌جا می‌مونه.
+- Lots of people feel that way.|خیلی‌ها همین‌جوری‌ان.|You are kind. My doctor laughed for an hour.|چه مهربونی. دکترم یه ساعت خندید.
+? What should I do when I feel sick?|وقتی حالم بد می‌شه چی‌کار کنم؟
+- Look at the horizon.|به افق نگاه کن.|The horizon. It's the only thing that doesn't move.|افق. تنها چیزیه که تکون نمی‌خوره.
+- Drink some ginger tea.|یه کم چایِ زنجبیل بخور.|I drink it every day. My beard smells of it.|هر روز می‌خورم. ریشم بوش رو می‌ده.
+- Get a job in a library.|تو کتابخونه کار پیدا کن.|A quiet room, no waves... Don't make me cry.|یه اتاقِ ساکت، بدونِ موج... گریه‌م رو در نیار.
+! When did you last feel sick? What did you do?|آخرین بار کی حالت بد شد؟ چی‌کار کردی؟|I hope you are better now. Drink something warm.|امیدوارم الان بهتر باشی. یه چیزِ گرم بخور.
+
+# A2|نقشه‌ی گنج
+? I found an old map in a bottle. There is a red cross on it! What do you think it is?|تو یه بطری نقشه‌ی قدیمی پیدا کردم. یه ضربدرِ قرمز روشه! به نظرت چیه؟
+- It's a treasure!|گنجه!|Gold! I will buy a boat that doesn't move.|طلا! یه قایق می‌خرم که تکون نخوره.
+- Maybe it's a hospital.|شاید بیمارستانه.|A hospital on a small island? Hmm, useful.|بیمارستان تو یه جزیره‌ی کوچیک؟ هوم، به درد می‌خوره.
+- Somebody made a mistake with a red pen.|یکی با خودکارِ قرمز اشتباه کرده.|My teacher! He always did that.|معلمم! همیشه همین کار رو می‌کرد.
+? We need three things for the trip. What shall we take?|برای سفر سه تا چیز لازم داریم. چی ببریم؟
+- Water, bread and a rope.|آب، نون و طناب.|You are ready! And I'll bring my grandmother's spoon.|تو آماده‌ای! منم قاشقِ مامان‌بزرگم رو می‌آرم.
+- A good friend and two more.|یه رفیقِ خوب و دو تای دیگه.|Then we don't need a map at all.|پس اصلاً نقشه لازم نداریم.
+- A phone, a charger and a very long cable.|گوشی، شارژر و یه سیمِ خیلی دراز.|From here to the island? I like how you think.|از این‌جا تا جزیره؟ از طرزِ فکرت خوشم می‌آد.
+! You find a box of gold. What will you do with it?|یه صندوقِ طلا پیدا می‌کنی. باهاش چی‌کار می‌کنی؟|And ten percent for the captain, of course.|و البته ده درصد برای ناخدا.
+
+# A2|گم‌شده در دریا
+? Last year I got lost at sea for six hours. Guess how I came back!|پارسال شش ساعت تو دریا گم شدم. حدس بزن چطور برگشتم!
+- You used your phone.|با گوشیت.|My phone fell in the water. A fish is using it now.|گوشیم افتاد تو آب. الان دستِ یه ماهیه.
+- Somebody helped you.|یکی کمکت کرد.|Yes, a girl on a pink plastic duck.|آره، یه دختر روی یه اردکِ پلاستیکیِ صورتی.
+- You followed Admiral because he was hungry.|دنبالِ دریاسالار رفتی، چون گرسنه‌ش بود.|Yes! He always knows where lunch is.|آره! همیشه می‌دونه ناهار کجاست.
+? Have you ever been lost?|تا حالا گم شده‌ای؟
+- Yes, in a big city.|آره، تو یه شهرِ بزرگ.|Cities are harder than the sea. More corners.|شهر از دریا سخت‌تره. پیچش بیشتره.
+- No, never.|نه، هیچ‌وقت.|Then you haven't gone far enough!|پس هنوز به اندازه‌ی کافی دور نرفته‌ای!
+- Yes, in a supermarket when I was small.|آره، بچه بودم تو یه فروشگاه.|Did you stay near the ice cream? Smart child.|کنارِ بستنی‌ها موندی؟ بچه‌ی باهوش.
+! Tell me how to get from your house to a shop.|بگو از خونه‌تون تا یه مغازه چطور می‌رن.|I got lost at the second corner. Again, please!|سرِ پیچِ دوم گم شدم. یه بارِ دیگه، لطفاً!
+
+# A2|لباسِ ناخدا
+? My uniform is too small now. The sea made it small! Or was it the food?|لباسِ فرمم تنگ شده. دریا تنگش کرده! یا کارِ غذاست؟
+- It was the food.|کارِ غذاست.|You are honest. I don't like it today.|راستگویی. امروز خوشم نمی‌آد.
+- It was the sea, of course.|معلومه، کارِ دریاست.|Thank you! Tell that to my belt.|ممنون! این رو به کمربندم بگو.
+- You can wear it on one arm.|می‌تونی بندازیش رو یه بازوت.|A very small coat for my left hand. Fashion!|یه کتِ خیلی کوچیک برای دستِ چپم. مُد!
+? I want to buy a new one. Which colour is better, blue or white?|می‌خوام یه نو بخرم. آبی بهتره یا سفید؟
+- Blue is better.|آبی بهتره.|Blue! Then nobody can see me in the sea.|آبی! اون‌وقت تو دریا کسی من رو نمی‌بینه.
+- White looks cleaner.|سفید تمیزتر به نظر می‌آد.|Clean for ten minutes, with my bird.|با پرنده‌م، ده دقیقه تمیز می‌مونه.
+- A bigger one is better than a prettier one.|بزرگ‌ترش از قشنگ‌ترش بهتره.|Wise words! And with a pocket for fish.|چه حرفِ عاقلانه‌ای! با یه جیب برای ماهی.
+! Describe your favourite clothes.|لباسِ محبوبت رو توصیف کن.|You have better taste than my tailor.|سلیقه‌ت از خیاطم بهتره.
+
+# A2|کارت‌پستال
+? I'm writing a postcard to my sister. How do I start?|دارم برای خواهرم کارت‌پستال می‌نویسم. چطور شروع کنم؟
+- Dear sister, how are you?|خواهرِ عزیزم، حالت چطوره؟|Good. She will think I need money.|خوبه. فکر می‌کنه پول لازم دارم.
+- Tell her about the weather.|از هوا براش بگو.|"The weather is weather." Done!|«هوا، هواست.» تموم شد!
+- Say that you miss her.|بگو دلت براش تنگ شده.|I do miss her. But not her cooking.|واقعاً هم تنگ شده. ولی نه برای دست‌پختش.
+? There's a little space at the bottom. What shall I write there?|پایینش یه کم جا مونده. اون‌جا چی بنویسم؟
+- Love, your brother.|دوستدارت، برادرت.|Short and sweet. Like her husband.|کوتاه و شیرین. مثلِ شوهرش.
+- See you soon!|به زودی می‌بینمت!|If I write that, I have to go there!|اگه این رو بنویسم، باید برم اون‌جا!
+- Draw a picture of your boat.|عکسِ قایقت رو بکش.|It looks like a shoe. She'll love it.|شبیهِ کفش شد. عاشقش می‌شه.
+! Who would you send a postcard to? What would you write?|برای کی کارت‌پستال می‌فرستی؟ چی می‌نویسی؟|Send it! Real letters make people smile.|بفرستش! نامه‌ی واقعی آدم رو به لبخند می‌ندازه.
+
+# A2|قانون‌های قایق
+? On my boat we have three rules. Number one: never whistle. Do you know why?|تو قایقِ من سه تا قانون هست. اولیش: هیچ‌وقت سوت نزن. می‌دونی چرا؟
+- It brings bad luck.|بدشانسی می‌آره.|Yes! Old sailors say it calls the wind.|آره! ملوان‌های قدیمی می‌گن باد رو صدا می‌زنه.
+- Because you don't like music?|چون موسیقی دوست نداری؟|I love music. I just hate your music.|عاشقِ موسیقی‌ام. فقط از موسیقیِ تو خوشم نمی‌آد.
+- Because Admiral thinks it's lunchtime.|چون دریاسالار فکر می‌کنه وقتِ ناهاره.|You understand this boat better than I do.|تو این قایق رو از من بهتر می‌فهمی.
+? Rule two: you must wear this orange jacket. Is it comfortable?|قانونِ دو: باید این جلیقه‌ی نارنجی رو بپوشی. راحته؟
+- Yes, it's fine.|آره، خوبه.|It's not pretty, but it swims very well.|قشنگ نیست، ولی خیلی خوب شنا می‌کنه.
+- It's a bit tight.|یه کم تنگه.|Good. If it's loose, only the jacket gets saved.|خوبه. اگه گشاد باشه، فقط جلیقه نجات پیدا می‌کنه.
+- I look like a big carrot.|شبیهِ یه هویجِ گنده شدم.|A safe carrot! That is what I want.|یه هویجِ سالم! من همین رو می‌خوام.
+! What is an important safety rule at home or in the street?|یه قانونِ ایمنیِ مهم تو خونه یا خیابون بگو.|Good. Rules are boring, but hospitals are more boring.|خوبه. قانون خسته‌کننده‌ست، ولی بیمارستان خسته‌کننده‌تره.
+
+# A2|پیش‌بینیِ هوا
+? My knee hurts. That means rain! What does your weather app say?|زانوم درد می‌کنه. یعنی بارون! برنامه‌ی هوای گوشیت چی می‌گه؟
+- It says it will be sunny.|می‌گه آفتابیه.|Your phone has no knees. What does it know?|گوشیت که زانو نداره. چی می‌دونه؟
+- It says rain at five.|می‌گه ساعتِ پنج بارون.|You see? My knee and your phone are friends!|دیدی؟ زانوم و گوشیت رفیقن!
+- I think you should see a doctor.|فکر کنم باید بری دکتر.|The doctor? He calls ME about the weather!|دکتر؟ اون خودش برای هوا به من زنگ می‌زنه!
+? If it rains tomorrow, what will you do?|اگه فردا بارون بیاد، چی‌کار می‌کنی؟
+- I'll stay at home.|خونه می‌مونم.|With tea and a window. Perfect plan.|با چای و پنجره. نقشه‌ی عالی.
+- I'll take an umbrella and go out.|چتر برمی‌دارم و می‌رم بیرون.|In this wind? You'll fly like a kite!|تو این باد؟ مثلِ بادبادک پرواز می‌کنی!
+- I'll dance in the street.|تو خیابون می‌رقصم.|Call me! My knee will come too.|خبرم کن! زانوم هم می‌آد.
+! What do you like to do on a rainy day?|روزِ بارونی دوست داری چی‌کار کنی؟|That makes me want rain. Come on, knee!|دلم بارون خواست. یالا، زانو!
+
+# A2|یاد دادنِ شنا
+? I taught two hundred children to swim. Do you remember how you learned something difficult?|من به دویست تا بچه شنا یاد داده‌م. یادته یه چیزِ سخت رو چطور یاد گرفتی؟
+- Yes, my father taught me to ride a bike.|آره، بابام دوچرخه‌سواری یادم داد.|Did he run behind you? And then he let go!|پشتِ سرت می‌دوید؟ بعد هم ولت کرد!
+- I learned it alone.|تنهایی یاد گرفتم.|Alone! You are stubborn. Good.|تنهایی! لجبازی. خوبه.
+- I fell down many times.|خیلی زمین خوردم.|Everybody falls. The sea is softer than the street.|همه می‌افتن. دریا از خیابون نرم‌تره.
+? What is the first thing I tell my students?|اولین چیزی که به شاگردهام می‌گم چیه؟
+- Don't be afraid.|نترس.|Yes! And the second thing: close your mouth.|آره! دومی: دهنت رو ببند.
+- Take a deep breath.|یه نفسِ عمیق بکش.|Good! You already know half of swimming.|خوبه! نصفِ شنا رو از الان بلدی.
+- Wait an hour after lunch.|بعد از ناهار یه ساعت صبر کن.|My mother said that too. I waited all my life.|مامانم هم همین رو می‌گفت. من همه‌ی عمر صبر کردم.
+! What would you like to learn next year?|سالِ دیگه دوست داری چی یاد بگیری؟|Start small. Start tomorrow. Start wet!|کوچیک شروع کن. از فردا. خیس!
+
+# A2|ماهیگیرِ بداخلاق
+? That man over there has been fishing since morning. He hasn't caught anything. Shall we talk to him?|اون آقا از صبح داره ماهی می‌گیره. هیچی نگرفته. بریم باهاش حرف بزنیم؟
+- Yes, let's say hello.|آره، بریم سلام کنیم.|We said hello. He said "shh".|سلام کردیم. گفت «هیس».
+- No, he looks angry.|نه، عصبانی به نظر می‌آد.|He's not angry. That's just his face.|عصبانی نیست. قیافه‌ش همینه.
+- Let's bring him some tea first.|اول براش چای ببریم.|He smiled! I've never seen those teeth before.|لبخند زد! تا حالا اون دندون‌ها رو ندیده بودم.
+? Why do people love fishing? Nothing happens!|چرا مردم عاشقِ ماهیگیری‌ان؟ هیچ اتفاقی که نمی‌افته!
+- Because it's quiet.|چون ساکته.|Quiet! He has four children. Now I understand.|ساکت! چهار تا بچه داره. حالا فهمیدم.
+- Because fish are delicious.|چون ماهی خوشمزه‌ست.|Fish from the shop is also delicious. And dry.|ماهیِ مغازه هم خوشمزه‌ست. تازه خشک هم هست.
+- They are fishing for free time, not for fish.|اون‌ها وقتِ آزاد می‌گیرن، نه ماهی.|I'll write that on my boat!|این رو روی قایقم می‌نویسم!
+! Where do you go when you want to be quiet?|وقتی دنبالِ آرامشی کجا می‌ری؟|A good place. I won't tell anyone.|جای خوبیه. به کسی نمی‌گم.
+
+# A2|موزه‌ی دریا
+? I want to open a small museum here. What should I put in it?|می‌خوام این‌جا یه موزه‌ی کوچیک باز کنم. چی توش بذارم؟
+- Your old photos.|عکس‌های قدیمیت.|I had hair then! People won't believe it.|اون موقع مو داشتم! مردم باور نمی‌کنن.
+- A big fishing net.|یه تورِ ماهیگیریِ بزرگ.|Good. And it catches people who don't pay.|خوبه. کسایی رو هم که پول ندن می‌گیره.
+- Admiral, with a sign around his neck.|دریاسالار، با یه تابلو دورِ گردنش.|He ate the sign. But thank you.|تابلو رو خورد. ولی ممنون.
+? And how much should a ticket cost?|بلیتش چند باشه؟
+- It should be free.|باید مجانی باشه.|Free! Then I need a very cheap museum.|مجانی! پس یه موزه‌ی خیلی ارزون لازم دارم.
+- One fish for each person.|هر نفر یه ماهی.|A fish is good money. But it gets old quickly.|ماهی پولِ خوبیه. ولی زود کهنه می‌شه.
+- Cheap for students, expensive for your brothers.|برای دانش‌آموزها ارزون، برای برادرهات گرون.|All five of them! I'll be rich!|هر پنج تاشون! پولدار می‌شم!
+! What is the most interesting museum or old place you know?|جالب‌ترین موزه یا جای قدیمی که می‌شناسی کدومه؟|I want to go! Do they have a chair for me?|دلم خواست برم! صندلی هم برای من دارن؟
+
+# A2|جشنِ ساحل
+? We're having a party on the beach tonight. Can you help me?|امشب تو ساحل جشن داریم. کمکم می‌کنی؟
+- Sure! What do you need?|حتماً! چی لازم داری؟|A hundred chairs. Or fifty friendly people.|صد تا صندلی. یا پنجاه تا آدمِ خوش‌اخلاق.
+- I can bring music.|می‌تونم موسیقی بیارم.|Good. My brothers only know one song.|خوبه. برادرهام فقط یه آهنگ بلدن.
+- I'll help if I can dance too.|اگه بتونم منم برقصم، کمک می‌کنم.|You must dance! It is rule number three.|باید برقصی! قانونِ شماره‌ی سه‌ست.
+? It's getting dark. What can we use for light?|داره تاریک می‌شه. برای نور چی‌کار کنیم؟
+- Some candles.|چند تا شمع.|Beautiful! The wind says no.|قشنگه! باد می‌گه نه.
+- The moon is enough.|ماه کافیه.|You're right. The moon, and nobody sees my dancing.|راست می‌گی. ماه، و کسی هم رقصم رو نمی‌بینه.
+- Everybody can turn on their phones.|همه چراغِ گوشیشون رو روشن کنن.|Look! Little stars on the sand.|ببین! ستاره‌های کوچولو رو ماسه.
+! Describe the best party you have been to.|بهترین جشنی که رفته‌ای رو توصیف کن.|Next time you plan our party!|جشنِ بعدی رو تو برنامه‌ریزی کن!
+
+# A2|خریدنِ قایق
+? A man wants to buy my boat for a lot of money. Should I sell it?|یه آقایی می‌خواد قایقم رو با کلی پول بخره. بفروشمش؟
+- Yes, sell it!|آره، بفروش!|And then where will I drink my tea?|بعد کجا چای بخورم؟
+- No! You love that boat.|نه! تو عاشقِ اون قایقی.|I do. We have been together longer than me and my wife.|آره. از من و زنم هم بیشتر با همیم.
+- Sell it, but keep the bird.|بفروشش، ولی پرنده رو نگه دار.|The man said the opposite. Smart man.|آقاهه برعکسش رو گفت. آدمِ زرنگیه.
+? He says his boat will be faster and newer than mine. What is better about my boat?|می‌گه قایقِ اون سریع‌تر و نوتر از مالِ من می‌شه. قایقِ من چیش بهتره؟
+- It has more stories.|قصه‌هاش بیشتره.|Yes! Every hole in her has a name.|آره! هر سوراخش یه اسم داره.
+- It is quieter.|بی‌صداتره.|Very quiet. The engine stopped in spring.|خیلی بی‌صداست. موتورش بهار خاموش شد.
+- It has the most handsome captain.|خوش‌تیپ‌ترین ناخدا رو داره.|You can ride for free until you are ninety!|تا نودسالگی می‌تونی مجانی سوار شی!
+! What is something old that you don't want to sell?|چه چیزِ کهنه‌ای داری که نمی‌خوای بفروشیش؟|Keep it. Some things have no price.|نگهش دار. بعضی چیزها قیمت ندارن.
+
+# A2|تمیز کردنِ ساحل
+? Look at all these plastic bottles! Who left them here?|این همه بطریِ پلاستیکی رو ببین! کی گذاشته‌شون این‌جا؟
+- People who don't care.|آدم‌هایی که براشون مهم نیست.|The sea doesn't forget. It sends them back.|دریا یادش نمی‌ره. پسشون می‌فرسته.
+- Let's pick them up.|بیا جمعشون کنیم.|You are a good person. Here is a bag.|تو آدمِ خوبی هستی. بیا، این هم کیسه.
+- Maybe the fish had a party.|شاید ماهی‌ها جشن داشتن.|Ha! Fish always clean up after a party.|ها! ماهی‌ها همیشه بعد از جشن تمیز می‌کنن.
+? We collected thirty bottles! What can we make with them?|سی تا بطری جمع کردیم! باهاشون چی می‌تونیم درست کنیم؟
+- Some flower pots.|چند تا گلدون.|Flowers on my boat! My wife will marry me again.|گل رو قایقم! زنم دوباره باهام عروسی می‌کنه.
+- A small boat.|یه قایقِ کوچیک.|A boat from rubbish! And it won't sink.|قایق از آشغال! تازه غرق هم نمی‌شه.
+- We should recycle them.|باید بازیافتشون کنیم.|Right. The bin is behind the ice cream cart.|درسته. سطلش پشتِ گاریِ بستنیه.
+! What do you do to keep your city clean?|برای تمیز موندنِ شهرت چی‌کار می‌کنی؟|If everybody did that, I would swim more often.|اگه همه این کار رو می‌کردن، بیشتر شنا می‌کردم.
+# B1|پیام در بطری
+? I found a bottle with a letter inside. It was written forty years ago! Would you read it if you were me?|یه بطری پیدا کردم که توش نامه بود. مالِ چهل سال پیشه! جای من بودی می‌خوندیش؟
+- Of course, I'm too curious.|معلومه، خیلی کنجکاوم.|I read it. It says "Hello. Please send pizza."|خوندمش. نوشته «سلام. لطفاً پیتزا بفرستین.»
+- No, it might be private.|نه، شاید خصوصی باشه.|Who puts a private letter in the sea? My uncle, maybe.|کی نامه‌ی خصوصی رو می‌ندازه تو دریا؟ شاید داییم.
+- I'd try to find the person who wrote it.|سعی می‌کردم نویسنده‌ش رو پیدا کنم.|I'm trying! The name is Ali. There are a few of them.|دارم سعی می‌کنم! اسمش علیه. چند تایی ازشون هست.
+? If you put a letter in a bottle today, what would you write?|اگه امروز یه نامه تو بطری می‌ذاشتی، چی می‌نوشتی؟
+- Hello from the past!|سلام از گذشته!|Short, and a little scary. I like it.|کوتاه، یه کم هم ترسناک. خوشم اومد.
+- I'd describe an ordinary day in my life.|یه روزِ معمولیِ زندگیم رو توصیف می‌کردم.|Ordinary days are the ones people forget to write down.|روزهای معمولی همون‌هایی‌ان که یادمون می‌ره بنویسیم.
+- I'd ask whether people still drink tea.|می‌پرسیدم هنوز مردم چای می‌خورن یا نه.|If the answer is no, I don't want to see the future.|اگه جواب نه باشه، نمی‌خوام آینده رو ببینم.
+! What would you tell a person who lives fifty years from now?|به آدمی که پنجاه سالِ دیگه زندگی می‌کنه چی می‌گی؟|Give it to me. I know a good bottle and a slow wave.|بدش به من. یه بطریِ خوب و یه موجِ آروم سراغ دارم.
+
+# B1|توفانِ بزرگ
+? I've been through nine storms. In the last one I lost my hat, my lunch and my radio. Which one do you think I missed most?|از نه تا توفان جونِ سالم به در برده‌م. تو آخری کلاهم، ناهارم و بی‌سیمم رو از دست دادم. به نظرت دلم برای کدوم بیشتر تنگ شد؟
+- The radio, because you needed help.|بی‌سیم، چون کمک لازم داشتی.|That's what a clever person would say. It was the lunch.|آدمِ عاقل همین رو می‌گه. ولی ناهار بود.
+- The hat!|کلاه!|My mother made that hat. You understand me.|اون کلاه رو مامانم بافته بود. تو من رو می‌فهمی.
+- Knowing you, it was definitely the lunch.|با شناختی که ازت دارم، حتماً ناهار.|We have only met a few times, and you know me so well!|چند بار بیشتر همدیگه رو ندیدیم و این‌قدر خوب من رو می‌شناسی!
+? Have you ever been in really bad weather?|تا حالا تو هوای خیلی بد گیر کرده‌ای؟
+- Yes, I was stuck in the snow.|آره، تو برف گیر کرده بودم.|Snow is only a storm that whispers.|برف هم توفانه، فقط پچ‌پچ می‌کنه.
+- Yes, the electricity went off for a whole night.|آره، یه شبِ کامل برق رفت.|And suddenly the whole family talks to each other!|و یهو همه‌ی خونواده با هم حرف می‌زنن!
+- Not really. I check the forecast before I go anywhere.|نه زیاد. قبل از هر جا رفتن هواشناسی رو چک می‌کنم.|That's why you still have your hat.|برای همینه که هنوز کلاهت رو داری.
+! Tell me about a day when the weather changed your plans.|یه روزی رو تعریف کن که هوا برنامه‌ت رو عوض کرد.|The weather is the only boss I listen to.|هوا تنها رئیسیه که به حرفش گوش می‌دم.
+
+# B1|جزیره‌ی تنهایی
+? If you were alone on an island for a month, which three things would you take with you?|اگه یه ماه تو یه جزیره تنها بودی، کدوم سه تا چیز رو با خودت می‌بردی؟
+- A knife, a pot and matches.|چاقو، قابلمه و کبریت.|You've planned this before, haven't you?|قبلاً بهش فکر کرده‌ای، نه؟
+- Books, a hammock and sun cream.|چند تا کتاب، نَنو و کرمِ ضدآفتاب.|That's not survival. That's a holiday!|این که زنده موندن نیست. تعطیلاته!
+- A boat, so I could leave whenever I wanted.|یه قایق، که هر وقت خواستم برم.|Thirty years I've asked this question. You're the first to say that!|سی ساله این رو می‌پرسم. تو اولین نفری هستی که این رو می‌گه!
+? What would you miss most?|دلت برای چی بیشتر تنگ می‌شد؟
+- My bed, probably.|احتمالاً تختم.|Sand is soft, but it follows you home.|ماسه نرمه، ولی تا خونه دنبالت می‌آد.
+- Talking to people.|حرف زدن با آدم‌ها.|You'd start talking to a coconut. It happened to a friend of mine.|با نارگیل حرف می‌زدی. برای یکی از رفیقام پیش اومده.
+- Hot showers and cold drinks.|دوشِ گرم و نوشیدنیِ خنک.|On an island it's the other way round: cold showers, hot drinks.|تو جزیره برعکسه: دوشِ سرد، نوشیدنیِ گرم.
+! Describe your perfect island. What's on it, and who is with you?|جزیره‌ی ایده‌آلت رو توصیف کن. چی توشه و کی باهاته؟|Leave some space for a boat and a hungry bird.|یه کم جا هم برای یه قایق و یه پرنده‌ی گرسنه بذار.
+
+# B1|فانوسِ دریایی
+? The old lighthouse needs a keeper. It's quiet, there's a free room, but there's no internet. Would you take the job?|فانوسِ دریاییِ قدیمی نگهبان می‌خواد. ساکته، اتاقِ مجانی داره، ولی اینترنت نداره. این کار رو قبول می‌کردی؟
+- No internet? No way!|بدونِ اینترنت؟ عمراً!|Everyone says the same thing. The light is feeling lonely.|همه همین رو می‌گن. چراغه احساسِ تنهایی می‌کنه.
+- Yes, for a few months.|آره، برای چند ماه.|You'd come back with a long beard and a finished book.|با یه ریشِ بلند و یه کتابِ تموم‌شده برمی‌گشتی.
+- It depends on how many stairs there are.|بستگی داره چند تا پله داشته باشه.|Two hundred and twelve. I see. You're not interested either.|دویست و دوازده تا. فهمیدم. تو هم علاقه‌ای نداری.
+? What would you do there in the evenings?|شب‌ها اون‌جا چی‌کار می‌کردی؟
+- I'd read and listen to the waves.|کتاب می‌خوندم و به موج‌ها گوش می‌دادم.|The waves tell the same story every night. But they tell it well.|موج‌ها هر شب همون قصه رو می‌گن. ولی خوب می‌گن.
+- I'd learn to play an instrument.|یه ساز یاد می‌گرفتم.|Good idea. The nearest neighbour is eleven kilometres away.|فکرِ خوبیه. نزدیک‌ترین همسایه یازده کیلومتر اون‌ورتره.
+- I'd turn the light on and off to say hello to ships.|چراغ رو خاموش‌روشن می‌کردم که به کشتی‌ها سلام کنم.|Please don't. Last time, eleven ships came for dinner.|لطفاً نکن. دفعه‌ی قبل یازده تا کشتی برای شام اومدن.
+! Could you live without the internet for a month? What would change?|می‌تونی یه ماه بدونِ اینترنت زندگی کنی؟ چی عوض می‌شد؟|You might get bored. Then you'd get interesting.|شاید حوصله‌ت سر می‌رفت. بعدش آدمِ جالبی می‌شدی.
+
+# B1|دزدِ دریایی
+? A man with one eye and a parrot asked me the way to the bank. Should I have been worried?|یه مردِ یه‌چشم با یه طوطی ازم آدرسِ بانک رو پرسید. باید نگران می‌شدم؟
+- Yes! He's obviously a pirate!|آره! معلومه دزدِ دریاییه!|A pirate who stands in line and takes a number? Times have changed.|دزدِ دریایی که تو صف وایسه و نوبت بگیره؟ دوره زمونه عوض شده.
+- No, don't judge people by how they look.|نه، آدم‌ها رو از روی قیافه قضاوت نکن.|You're right. He was a teacher. The parrot was the pirate.|راست می‌گی. معلم بود. دزدِ دریایی طوطیه بود.
+- It depends on what the parrot was saying.|بستگی داره طوطیه چی می‌گفته.|It was saying "Don't tell him, don't tell him".|می‌گفت «بهش نگو، بهش نگو».
+? If you were a pirate for one day, what would you do?|اگه یه روز دزدِ دریایی بودی، چی‌کار می‌کردی؟
+- I'd look for treasure.|دنبالِ گنج می‌گشتم.|And who would dig? Pirates never talk about the digging.|و کی زمین رو می‌کَند؟ دزدهای دریایی هیچ‌وقت از کندنش حرف نمی‌زنن.
+- I'd take from the rich and give to the poor.|از پولدارها می‌گرفتم، می‌دادم به فقیرها.|That's a different job. That man wears green and lives in a forest.|اون یه شغلِ دیگه‌ست. اون آقا سبز می‌پوشه و تو جنگل زندگی می‌کنه.
+- I'd wear the hat, sing loudly and go home before dark.|کلاهش رو می‌ذاشتم، بلند آواز می‌خوندم و قبل از تاریکی می‌رفتم خونه.|The perfect pirate! No crime and excellent singing.|دزدِ دریاییِ ایده‌آل! بدونِ جرم و با صدای عالی.
+! Why do you think people love stories about pirates?|به نظرت چرا مردم عاشقِ قصه‌ی دزدهای دریایی‌ان؟|I think you've got it. And the hats help too.|فکر کنم زدی به هدف. کلاه‌هاشون هم بی‌تأثیر نیست.
+
+# B1|مسابقه‌ی قایق‌رانی
+? The boat race is next week. We've come last five years in a row. How can we do better?|هفته‌ی دیگه مسابقه‌ی قایق‌رانیه. پنج سالِ پشتِ سرِ هم آخر شده‌یم. چطور می‌تونیم بهتر بشیم؟
+- Practise every morning.|هر روز صبح تمرین کنین.|Every morning? My brothers don't know that mornings exist.|هر روز صبح؟ برادرهام خبر ندارن که صبح وجود داره.
+- Paint the boat a faster colour.|قایق رو یه رنگِ سریع‌تر بزنین.|Red! Everyone knows that red is faster.|قرمز! همه می‌دونن قرمز سریع‌تره.
+- Maybe you should all row in the same direction.|شاید بهتره همه‌تون به یه طرف پارو بزنین.|So THAT'S why we were turning in circles!|پس برای همین دورِ خودمون می‌چرخیدیم!
+? And if we lose again, how should we take it?|و اگه باز هم باختیم، چطور باهاش کنار بیایم؟
+- Smile and shake hands with the winners.|لبخند بزنین و با برنده‌ها دست بدین.|You're right. Then we'll quietly look at their boat.|راست می‌گی. بعدش یواشکی قایقشون رو وارسی می‌کنیم.
+- Have a big dinner together anyway.|به هر حال با هم یه شامِ مفصل بخورین.|We've lost five times and gained ten kilos.|پنج بار باخته‌یم و ده کیلو چاق شده‌یم.
+- Last place is a tradition now, so be proud of it.|آخر شدن دیگه سنتتونه، پس بهش افتخار کنین.|"Proudly last since the beginning." I want that on a flag!|«از اول تا حالا، با افتخار آخر». این رو روی پرچم می‌خوام!
+! Do you prefer competing or just taking part? Why?|رقابت رو بیشتر دوست داری یا فقط شرکت کردن رو؟ چرا؟|Come and join us. We need someone who thinks.|بیا تو تیمِ ما. یکی رو لازم داریم که فکر کنه.
+
+# B1|خرافات
+? Fishermen say you should never say goodbye before a trip. Do you believe in things like that?|ماهیگیرها می‌گن قبل از سفر نباید خداحافظی کنی. به این چیزها اعتقاد داری؟
+- No, not at all.|نه، اصلاً.|Brave. But I'll knock on this wood for you.|شجاعی. ولی من به‌جات می‌زنم به تخته.
+- A little bit, just in case.|یه کم، محضِ احتیاط.|"Just in case" has saved more sailors than swimming.|«محضِ احتیاط» از شنا هم بیشتر ملوان نجات داده.
+- I don't, but my grandmother believed enough for all of us.|من نه، ولی مامان‌بزرگم به‌جای همه‌مون اعتقاد داشت.|Every family has one! Did she throw salt too?|هر خونواده‌ای یکی داره! نمک هم می‌پاشید؟
+? What do people in your family do for good luck?|خونواده‌ی شما برای خوش‌شانسی چی‌کار می‌کنن؟
+- They wear something special.|یه چیزِ مخصوص می‌پوشن.|My lucky socks have more holes than my net.|جوراب‌های شانسم از تورم بیشتر سوراخ دارن.
+- They throw water behind a traveller.|پشتِ سرِ مسافر آب می‌ریزن.|I love that one. In my job, the water throws itself.|عاشقِ این یکی‌ام. تو شغلِ من آب خودش می‌ریزه.
+- They say luck comes to those who work hard.|می‌گن شانس سراغِ کسی می‌ره که سخت کار کنه.|And yet I met a very lazy man who found two wallets!|با این حال من یه آدمِ خیلی تنبل دیدم که دو تا کیفِ پول پیدا کرد!
+! Tell me about a time you were really lucky.|یه بار که واقعاً شانس آوردی رو تعریف کن.|Stay close to me tomorrow. I'm going fishing.|فردا نزدیکِ من باش. می‌رم ماهیگیری.
+
+# B1|بازنشستگی
+? My wife wants me to retire and grow tomatoes. Me! Tomatoes! What would you tell her?|زنم می‌خواد بازنشسته بشم و گوجه بکارم. من! گوجه! تو بودی بهش چی می‌گفتی؟
+- It sounds peaceful, actually.|راستش آرامش‌بخش به نظر می‌آد.|You're on her side! Did she pay you?|تو طرفِ اونی! پولت داده؟
+- Tell her you're not ready yet.|بهش بگو هنوز آماده نیستی.|I've been "not ready" since I was sixty.|از شصت‌سالگی دارم می‌گم «آماده نیستم».
+- Why not grow tomatoes on the boat?|چرا رو قایق گوجه نکاری؟|A floating garden! Everyone wins, except the fish.|باغچه‌ی شناور! همه برنده‌ن، به‌جز ماهی‌ها.
+? What will you do when you stop working one day?|یه روز که دیگه کار نکنی، چی‌کار می‌کنی؟
+- I'll travel around the world.|دورِ دنیا رو می‌گردم.|Send me a postcard from every port.|از هر بندری یه کارت‌پستال برام بفرست.
+- I'll sleep until noon every day.|هر روز تا ظهر می‌خوابم.|For one week it's heaven. After that, the walls start talking.|یه هفته بهشته. بعدش دیوارها شروع می‌کنن به حرف زدن.
+- I hope I'll never stop completely.|امیدوارم هیچ‌وقت کاملاً دست نکشم.|Spoken like a captain! Boats that stop moving start to sink.|حرفِ یه ناخدا بود! قایقی که راه نره، شروع می‌کنه به غرق شدن.
+! What have older people taught you about life?|آدم‌های مسن‌تر درباره‌ی زندگی چی یادت داده‌ن؟|Listen to us. But not about computers.|به حرفِ ما گوش بده. ولی نه درباره‌ی کامپیوتر.
+
+# B1|زبانِ دریا
+? I once worked with sailors from six countries, and none of us spoke the same language. How do you think we managed?|یه بار با ملوان‌هایی از شش تا کشور کار کردم و هیچ‌کدوم زبونِ همدیگه رو بلد نبودیم. به نظرت چطور سر کردیم؟
+- With your hands.|با دستاتون.|Yes! But careful: in some countries, this means "hungry", and in others... not.|آره! ولی مواظب باش: این تو بعضی کشورها یعنی «گرسنه»، تو بعضی‌ها هم... نه.
+- You learned a few words from each other.|از همدیگه چند تا کلمه یاد گرفتین.|I can say "soup is ready" in six languages.|می‌تونم به شش زبون بگم «سوپ حاضره».
+- When people are hungry and cold, they understand each other.|آدم‌ها وقتی گرسنه و سردشونه، همدیگه رو می‌فهمن.|You could have been on that ship with us.|انگار تو هم تو اون کشتی باهامون بودی.
+? What's the hardest thing about speaking English for you?|سخت‌ترین چیزِ انگلیسی حرف زدن برات چیه؟
+- Remembering the words.|یادم موندنِ کلمه‌ها.|Words are like fish. Go out every day, and some will stay.|کلمه‌ها مثلِ ماهی‌ان. هر روز برو سراغشون، چند تاشون می‌مونن.
+- Understanding people who speak fast.|فهمیدنِ کسایی که تند حرف می‌زنن.|Ask them to slow down. Even the wind stops sometimes.|بگو یواش‌تر. حتی باد هم گاهی وامی‌سته.
+- Being afraid of making mistakes.|ترس از اشتباه کردن.|My best friendship started with a mistake. I called him a potato.|بهترین رفاقتم با یه اشتباه شروع شد. بهش گفتم سیب‌زمینی.
+! Tell me a funny mistake you made in another language.|یه اشتباهِ خنده‌دارت تو یه زبونِ دیگه رو تعریف کن.|A mistake you can laugh about is a lesson you'll keep.|اشتباهی که بشه بهش خندید، درسیه که یادت می‌مونه.
+
+# B1|پرنده‌ی من مشهور شد
+? Somebody filmed Admiral stealing a sandwich, and now he has a million views! What should I do?|یکی از دریاسالار موقعِ دزدیدنِ ساندویچ فیلم گرفته، حالا یه میلیون بار دیده شده! چی‌کار کنم؟
+- Make more videos!|ویدیوی بیشتر بساز!|He refuses to work without cheese.|بدونِ پنیر کار نمی‌کنه.
+- Sell T-shirts with his face on them.|تی‌شرت با عکسش بفروش.|He looks fat in photos. I'll have to tell him gently.|تو عکس چاق می‌افته. باید با ملایمت بهش بگم.
+- Be careful. Fame can change a bird.|مواظب باش. شهرت ممکنه یه پرنده رو عوض کنه.|It already has! He only steals from tourists now.|عوضش کرده! حالا فقط از توریست‌ها می‌دزده.
+? Do you post things about your own life online?|تو از زندگیِ خودت چیزی تو اینترنت می‌ذاری؟
+- Yes, almost every day.|آره، تقریباً هر روز.|Then you and Admiral can talk about work.|پس تو و دریاسالار می‌تونین از کار حرف بزنین.
+- Only for close friends.|فقط برای دوست‌های نزدیک.|A small harbour is safer than the open sea.|بندرِ کوچیک از دریای آزاد امن‌تره.
+- No, I'd rather just look at other people's lunches.|نه، ترجیح می‌دم ناهارِ بقیه رو نگاه کنم.|Ha! So would my bird!|ها! پرنده‌ی منم همین‌طور!
+! What kind of videos do you like to watch, and why?|چه جور ویدیوهایی دوست داری ببینی و چرا؟|I watch boats. My wife says it isn't normal.|من قایق نگاه می‌کنم. زنم می‌گه عادی نیست.
+
+# B1|غرقِ گوشی
+? Everyone at the beach looks at their phones instead of the sea. Why do you think that is?|تو ساحل همه به‌جای دریا گوشیشون رو نگاه می‌کنن. به نظرت چرا؟
+- They're taking photos.|دارن عکس می‌گیرن.|Two hundred photos of the same wave. It isn't even my best one.|دویست تا عکس از یه موج. تازه بهترین موجم هم نیست.
+- They can't stop. It's a habit.|نمی‌تونن ول کنن. عادته.|A strong habit. One man walked into the water while typing.|عادتِ قوی‌ایه. یه آقایی همین‌طور که تایپ می‌کرد رفت تو آب.
+- Maybe the sea needs notifications.|شاید دریا باید اعلان بفرسته.|Ping! New wave! Hmm, it might work.|دینگ! موجِ تازه! هوم، شاید جواب بده.
+? I want to make one hour a day "no phone time" here. How can I convince people?|می‌خوام روزی یه ساعت این‌جا «بدونِ گوشی» باشه. چطور مردم رو راضی کنم؟
+- Offer them free ice cream.|بستنیِ مجانی بهشون بده.|Ice cream in one hand, a cone in the other. No hands left!|تو این دست بستنی، تو اون دست هم بستنی. دیگه دستی نمی‌مونه!
+- Organise a game for everyone.|یه بازی برای همه راه بنداز.|A sandcastle contest! My castles always look like potatoes.|مسابقه‌ی قلعه‌ی ماسه‌ای! قلعه‌های من همیشه شبیهِ سیب‌زمینی‌ان.
+- Don't force them. Just make the sunset worth looking at.|زورشون نکن. فقط کاری کن غروب ارزشِ دیدن داشته باشه.|I'll speak to the sun. We've known each other for years.|با خورشید حرف می‌زنم. ساله‌است همدیگه رو می‌شناسیم.
+! When do you put your phone away, and how does it feel?|کِی گوشیت رو کنار می‌ذاری و چه حسی داره؟|You see? The world is still there when you look up.|دیدی؟ سرت رو که بلند کنی، دنیا هنوز سرِ جاشه.
+
+# B1|هدیه‌ی سالگرد
+? It's our fortieth anniversary tomorrow, and I've bought nothing! What can I get at this hour?|فردا چهلمین سالگردِ ازدواجمونه و هیچی نخریده‌م! این وقتِ شب چی می‌تونم بگیرم؟
+- Flowers! There's a shop in the bazaar.|گل! تو بازار یه مغازه هست.|Last year I brought her seaweed. She still talks about it.|پارسال براش جلبک بردم. هنوز درباره‌ش حرف می‌زنه.
+- Write her a letter.|براش نامه بنویس.|A letter... My hand is shaking. That means it's a good idea.|نامه... دستم داره می‌لرزه. یعنی فکرِ خوبیه.
+- Name the boat after her.|اسمش رو بذار رو قایق.|Pearl IS her name! How do you think I got permission to buy it?|مروارید خودِ اسمشه! فکر کردی چطور اجازه‌ی خریدنش رو گرفتم؟
+? What should I say to her at dinner?|سرِ شام چی بهش بگم؟
+- Thank you for these forty years.|ممنون برای این چهل سال.|She'll ask what I broke this time.|می‌پرسه این دفعه چی رو شکستم.
+- Tell her how you felt when you first met.|بگو روزِ اول که دیدیش چه حسی داشتی.|Seasick! But in a good way.|دریازده! ولی از نوعِ خوبش.
+- Ask her questions, and really listen to the answers.|ازش سؤال بپرس و واقعاً به جواب‌هاش گوش بده.|Forty years, and nobody ever told me that. Thank you.|چهل ساله کسی این رو به من نگفته بود. ممنون.
+! What is the nicest thing someone has done for you?|قشنگ‌ترین کاری که کسی برات کرده چیه؟|Hold on to people like that. They don't float by every day.|این‌جور آدم‌ها رو سفت بچسب. هر روز از کنارت رد نمی‌شن.
+
+# B1|غواصی
+? There's a sunken ship near the pier. Would you dive down to see it?|نزدیکِ اسکله یه کشتیِ غرق‌شده هست. حاضری بری زیرِ آب ببینیش؟
+- Yes! It sounds exciting.|آره! هیجان‌انگیزه.|Good. Don't touch the captain's chair. A fish lives there.|خوبه. به صندلیِ ناخداش دست نزن. یه ماهی اون‌جا زندگی می‌کنه.
+- No, I'd be too scared.|نه، خیلی می‌ترسم.|It's fine to be scared. The ship was brave, and look where it is.|ترسیدن عیبی نداره. کشتیه شجاع بود، ببین حالا کجاست.
+- Only with someone who has done it before.|فقط با کسی که قبلاً این کار رو کرده باشه.|That's the right answer. The sea likes careful guests.|جوابِ درست همینه. دریا مهمونِ محتاط رو دوست داره.
+? People say there's still something valuable inside. What do you think it could be?|می‌گن هنوز یه چیزِ باارزش توشه. به نظرت چی می‌تونه باشه؟
+- Gold coins.|سکه‌ی طلا.|My brothers think so too. They've been digging in the wrong ship.|برادرهام هم همین فکر رو می‌کنن. دارن یه کشتیِ دیگه رو می‌گردن.
+- Old letters and photos.|نامه و عکس‌های قدیمی.|Nobody would pay for them. But somebody would cry for them.|کسی بابتشون پول نمی‌ده. ولی یکی براشون گریه می‌کنه.
+- Nothing. The story is worth more than the ship.|هیچی. قصه‌ش از خودِ کشتی باارزش‌تره.|You've discovered my secret! Tourists love that ship.|رازم رو کشف کردی! توریست‌ها عاشقِ اون کشتی‌ان.
+! What is the most exciting thing you have ever done?|هیجان‌انگیزترین کاری که تا حالا کرده‌ای چیه؟|My heart is beating fast, and I only listened!|قلبم داره تند می‌زنه، تازه من فقط گوش دادم!
+
+# B1|شاگردِ ناخدا
+? A young girl asked me to teach her everything I know. I'm not sure I know anything! What should I teach her first?|یه دخترِ جوون ازم خواسته هر چی بلدم یادش بدم. مطمئن نیستم چیزی بلد باشم! اول چی یادش بدم؟
+- How to tie a knot.|گره زدن.|I'll show her the one I can't open. We'll learn together.|اونی رو نشونش می‌دم که خودم نمی‌تونم بازش کنم. با هم یاد می‌گیریم.
+- How to read the sky.|چطور آسمون رو بخونه.|Red in the evening, good. Red in the morning, stay in bed.|غروبِ سرخ، خوبه. صبحِ سرخ، از تخت بیرون نیا.
+- That a good captain also asks for help.|این‌که ناخدای خوب هم کمک می‌خواد.|You should be teaching ME. Sit down, please.|تو باید به من درس بدی. بشین، لطفاً.
+? Her parents think it's a job for men. What would you say to them?|پدر و مادرش فکر می‌کنن این کار مردونه‌ست. تو بودی بهشون چی می‌گفتی؟
+- That's an old idea.|این فکر قدیمی شده.|Older than my boat! And my boat is very old.|از قایقم هم قدیمی‌تره! قایقم هم خیلی قدیمیه.
+- The sea doesn't care who holds the wheel.|برای دریا فرقی نداره کی سکان رو گرفته.|I'm going to say exactly that, and I'll pretend it's mine.|دقیقاً همین رو می‌گم و وانمود می‌کنم حرفِ خودمه.
+- Invite them on board and let her show them.|دعوتشون کن رو قایق و بذار خودش نشونشون بده.|She drove, I cooked, they cried. She starts on Monday!|اون روند، من آشپزی کردم، اون‌ها گریه کردن. از دوشنبه شروع می‌کنه!
+! Has anyone ever told you that you couldn't do something? What did you do?|تا حالا کسی بهت گفته نمی‌تونی یه کاری رو بکنی؟ چی‌کار کردی؟|Good! The best wind sometimes comes from behind people's doubts.|آفرین! گاهی بهترین باد از پشتِ شک‌های مردم می‌آد.
+
+# B2|دریا داره بالا می‌آد
+? When I was a boy, the water stopped at that rock. Now the rock is under it. How does that make you feel?|بچه که بودم آب تا اون سنگ می‌رسید. حالا اون سنگ زیرِ آبه. این چه حسی بهت می‌ده؟
+- Worried, to be honest.|راستش نگرانم می‌کنه.|Me too. The sea doesn't shout. It just moves the furniture.|منم همین‌طور. دریا داد نمی‌زنه، فقط وسایل رو جابه‌جا می‌کنه.
+- It makes me want to do something.|باعث می‌شه بخوام یه کاری بکنم.|That's the useful kind of worry. Hold on to it.|این نوعِ به‌دردبخورِ نگرانیه. ولش نکن.
+- Helpless, because the problem is so much bigger than me.|احساسِ ناتوانی می‌کنم، چون مشکل خیلی از من بزرگ‌تره.|I felt the same until I counted how many of us there are.|منم همین حس رو داشتم، تا وقتی شمردم ما چند نفریم.
+? Who should do more about it, ordinary people or big companies?|کی باید بیشتر کاری بکنه، مردمِ عادی یا شرکت‌های بزرگ؟
+- Big companies, without a doubt.|شرکت‌های بزرگ، بدونِ شک.|They have the biggest boats, so they make the biggest waves.|قایق‌های بزرگ دستِ اون‌هاست، پس موج‌های بزرگ هم کارِ اون‌هاست.
+- Both. We're all in the same boat.|هر دو. همه تو یه قایقیم.|I've waited years for someone to use that expression correctly!|سال‌هاست منتظرم یکی این اصطلاح رو درست به کار ببره!
+- People, because companies only listen when customers change.|مردم، چون شرکت‌ها فقط وقتی گوش می‌دن که مشتری عوض بشه.|So the smallest wave starts in somebody's kitchen. I like that.|پس کوچیک‌ترین موج از آشپزخونه‌ی یکی شروع می‌شه. خوشم اومد.
+! What is one change you'd be willing to make in your daily life?|حاضری تو زندگیِ روزمره‌ت چه تغییری بدی؟|Then I'll do it too. That's already two of us.|پس منم انجامش می‌دم. شد دو نفر.
+
+# B2|قایقِ خودران
+? They've invented a boat that sails itself. No captain needed. Should I start looking for another job?|یه قایق اختراع کرده‌ن که خودش می‌ره. ناخدا هم نمی‌خواد. باید دنبالِ یه کارِ دیگه بگردم؟
+- No, people will still trust humans more.|نه، مردم هنوز به آدم‌ها بیشتر اعتماد می‌کنن.|Clearly they haven't seen me park.|معلومه پارک کردنم رو ندیده‌ن.
+- Perhaps you could teach the boat.|شاید بتونی به قایق درس بدی.|Lesson one: ignore my brothers. It would learn that quickly.|درسِ اول: به برادرهام محل نذار. این رو زود یاد می‌گیره.
+- It might sail well, but could it tell a story?|شاید خوب برونه، ولی می‌تونه قصه بگه؟|It said "you have arrived". That's not a story, that's an ending.|گفت «به مقصد رسیدید». این که قصه نیست، آخرشه.
+? If machines did all the work, what would people do with their time?|اگه ماشین‌ها همه‌ی کارها رو می‌کردن، مردم با وقتشون چی‌کار می‌کردن؟
+- They'd finally rest.|بالاخره استراحت می‌کردن.|For a month. Then they'd invent a new problem.|یه ماه. بعد یه مشکلِ تازه اختراع می‌کردن.
+- They'd focus on art and family.|به هنر و خونواده می‌رسیدن.|My brothers and art... I'd like to see that. From a distance.|برادرهام و هنر... دوست دارم ببینم. از دور.
+- Some would create things, and others would just scroll.|بعضی‌ها چیز می‌ساختن، بعضی‌ها هم فقط صفحه بالا پایین می‌کردن.|Honest and slightly depressing. Have a biscuit.|راست و یه کم غم‌انگیز. یه بیسکوییت بخور.
+! Which jobs should never be done by machines, in your opinion?|به نظرت کدوم شغل‌ها رو هیچ‌وقت نباید ماشین انجام بده؟|I agree, and I'd add grandmothers to the list.|موافقم، مامان‌بزرگ‌ها رو هم اضافه می‌کنم.
+
+# B2|دروغِ مصلحتی
+? A tourist asked me if the water was cold. I said no. It was freezing. Was that wrong?|یه توریست پرسید آب سرده؟ گفتم نه. یخ بود. کارِ بدی کردم؟
+- Yes, you should have told the truth.|آره، باید راستش رو می‌گفتی.|You sound like my mother, and she's always right.|مثلِ مامانم حرف می‌زنی، اونم همیشه حق داره.
+- It was harmless, so it's fine.|ضرری نداشت، پس عیبی نداره.|He screamed, then he laughed, then he thanked me.|جیغ زد، بعد خندید، بعد ازم تشکر کرد.
+- If he'd known, he might never have gone in.|اگه می‌دونست، شاید اصلاً نمی‌رفت تو آب.|Exactly my defence! Will you speak to his wife?|دقیقاً دفاعیه‌ی خودمه! می‌شه با زنش حرف بزنی؟
+? Is there a difference between lying and not telling the whole story?|بینِ دروغ گفتن و نگفتنِ کلِ ماجرا فرقی هست؟
+- Not really. Both mislead people.|نه خیلی. هر دو آدم رو گمراه می‌کنن.|Hmm. Then I should mention that this chair is broken.|هوم. پس باید بگم که این صندلی شکسته.
+- Yes. Sometimes silence is kinder.|آره. گاهی سکوت مهربونانه‌تره.|Like when my wife asks about her singing.|مثلِ وقتی که زنم درباره‌ی آوازش می‌پرسه.
+- It depends on whom the silence protects.|بستگی داره سکوت از کی محافظت می‌کنه.|Now that is a compass. I'll keep it in my pocket.|این شد قطب‌نما. می‌ذارمش تو جیبم.
+! Tell me about a time when telling the truth was difficult.|از یه وقتی بگو که راست گفتن سخت بود.|That took more courage than any storm I've sailed through.|این از هر توفانی که من ازش رد شده‌م شجاعتِ بیشتری می‌خواست.
+
+# B2|زندگیِ بندری
+? Every summer the town fills with visitors, and every winter it's empty again. Would you rather live somewhere quiet or somewhere lively?|هر تابستون شهر پرِ مسافر می‌شه و زمستون‌ها دوباره خالی. تو ترجیح می‌دی جای ساکت زندگی کنی یا جای شلوغ؟
+- Quiet. I need my space.|ساکت. به خلوتم احتیاج دارم.|Come in January. You can have the whole beach and one angry goose.|دی‌ماه بیا. کلِ ساحل مالِ تو، به‌علاوه‌ی یه غازِ عصبانی.
+- Lively. I'd get bored otherwise.|شلوغ. وگرنه حوصله‌م سر می‌ره.|In August you can't get bored. You can't even sit down.|مرداد که نمی‌شه حوصله‌ت سر بره. حتی نمی‌شه بشینی.
+- Both, if I could change it with a button.|هر دو، اگه می‌شد با یه دکمه عوضش کرد.|We have that button. It's called the first day of school.|اون دکمه رو داریم. اسمش اولِ مهره.
+? Tourism brings money, but it also raises the rent. How should a small town deal with that?|گردشگری پول می‌آره، ولی اجاره رو هم بالا می‌بره. یه شهرِ کوچیک باید باهاش چی‌کار کنه؟
+- Limit the number of visitors.|تعدادِ مسافرها رو محدود کنه.|My cousin rents out his garage. He won't like you.|پسرعموم گاراژش رو اجاره می‌ده. ازت خوشش نمی‌آد.
+- Use some of the money to help local people.|یه بخشی از پولش رو خرجِ مردمِ محلی کنه.|You'd win the election here. Do you have a clean shirt?|این‌جا انتخابات رو می‌بردی. پیرهنِ تمیز داری؟
+- Encourage people to come in the quiet months instead.|مردم رو تشویق کنه ماه‌های خلوت بیان.|"Come for the rain, stay for the goose." I'll print it.|«برای بارون بیاین، برای غاز بمونین». چاپش می‌کنم.
+! How has the place where you live changed in the last ten years?|جایی که زندگی می‌کنی تو ده سالِ گذشته چه فرقی کرده؟|Places grow up like children. You blink, and they've got new shoes.|شهرها مثلِ بچه‌ها بزرگ می‌شن. پلک می‌زنی، کفشِ نو پاشونه.
+
+# B2|تصمیم در مه
+? I once turned back ten minutes from land because of fog. The crew was furious. Did I make the right decision?|یه بار ده دقیقه مونده به خشکی، به خاطرِ مه برگشتم. خدمه خیلی عصبانی شدن. تصمیمِ درستی گرفتم؟
+- Yes. Safety comes first.|آره. اول ایمنی.|That's what I shouted. They were shouting louder.|منم همین رو داد زدم. اون‌ها بلندتر داد می‌زدن.
+- I can't say without knowing more.|بدونِ اطلاعاتِ بیشتر نمی‌تونم بگم.|That's exactly the feeling. Imagine deciding with that in your stomach.|حسش دقیقاً همینه. فکر کن با همچین حالی باید تصمیم بگیری.
+- A decision can be right even if it turns out to be unnecessary.|یه تصمیم می‌تونه درست باشه، حتی اگه بعداً معلوم بشه لازم نبوده.|I've been trying to explain that to my cook for eleven years.|یازده ساله دارم این رو به آشپزم توضیح می‌دم.
+? How do you make up your mind when you don't have all the information?|وقتی همه‌ی اطلاعات رو نداری چطور تصمیم می‌گیری؟
+- I follow my instinct.|به غریزه‌م گوش می‌دم.|Mine usually says "go home and eat". It's been right so far.|مالِ من معمولاً می‌گه «برو خونه غذا بخور». تا الان هم درست گفته.
+- I ask people I trust.|از کسایی که بهشون اعتماد دارم می‌پرسم.|Good. But one captain must still hold the wheel.|خوبه. ولی آخرش یه ناخدا باید سکان رو بگیره.
+- I imagine the worst outcome and ask if I could live with it.|بدترین نتیجه رو تصور می‌کنم و می‌پرسم می‌تونم باهاش کنار بیام یا نه.|You'd do well in fog.|تو توی مه موفق می‌شدی.
+! Describe a difficult decision you made and how you feel about it now.|یه تصمیمِ سخت که گرفتی و حسِ الانت بهش رو توصیف کن.|Thank you for telling me. Fog always looks thinner from behind.|ممنون که گفتی. مه از پشتِ سر همیشه رقیق‌تر به نظر می‌آد.
+
+# B2|نجات
+? We rescued a man last spring, and he never even said thank you. Would that bother you?|بهارِ پارسال یه آقایی رو نجات دادیم، حتی یه تشکر هم نکرد. تو بودی ناراحت می‌شدی؟
+- Yes, it's just good manners.|آره، ادب حکم می‌کنه.|My wife said the same. She'd knitted him a hat.|زنم هم همین رو گفت. براش کلاه بافته بود.
+- He was probably in shock.|احتمالاً تو شوک بوده.|I hadn't thought of that. He did hug a chair for an hour.|به این فکر نکرده بودم. یه ساعت یه صندلی رو بغل کرده بود.
+- You didn't do it for the thanks, did you?|تو که برای تشکرش این کار رو نکردی، کردی؟|No. But my ego was standing right behind me, listening.|نه. ولی غرورم درست پشتِ سرم وایساده بود و گوش می‌داد.
+? A month later, he sent us a box with no name on it. What do you think was inside?|یه ماه بعد یه جعبه‌ی بی‌نام برامون فرستاد. به نظرت توش چی بود؟
+- A new radio for the boat.|یه بی‌سیمِ نو برای قایق.|You're close! It was a better radio than I've ever had.|نزدیک شدی! بهترین بی‌سیمی بود که تا حالا داشته‌م.
+- A long letter.|یه نامه‌ی بلند.|One line only: "I'm learning to swim."|فقط یه خط: «دارم شنا یاد می‌گیرم.»
+- The hat, washed and carefully folded.|همون کلاه، شسته و مرتب تاشده.|You've made an old sailor's eyes wet. It's the wind, of course.|چشمِ یه ملوانِ پیر رو خیس کردی. البته کارِ باده.
+! Has a stranger ever helped you? What happened?|تا حالا یه غریبه کمکت کرده؟ چی شد؟|The world has more good people than headlines.|آدمِ خوب تو دنیا از تیترِ خبرها بیشتره.
+
+# B2|خاطره‌ی غلط
+? My brother and I remember the same storm completely differently. In his version, he's the hero. How is that possible?|من و برادرم یه توفان رو کاملاً متفاوت یادمونه. تو نسخه‌ی اون، قهرمان خودشه. چطور ممکنه؟
+- One of you is lying!|یکیتون دروغ می‌گه!|He'd be so happy to hear that you think it's me.|اگه بشنوه فکر می‌کنی منم، خیلی خوشحال می‌شه.
+- Memory changes every time we tell a story.|هر بار که قصه رو تعریف می‌کنیم، خاطره عوض می‌شه.|Then after forty years, mine must be a completely new storm!|پس بعد از چهل سال، مالِ من باید یه توفانِ کاملاً تازه باشه!
+- Maybe you were both afraid, and neither of you wants to say so.|شاید هر دوتون ترسیده بودین و هیچ‌کدوم نمی‌خواد بگه.|...Admiral, pack my things. This one sees too much.|...دریاسالار، وسایلم رو جمع کن. این یکی زیادی می‌بینه.
+? Should I correct him when he tells it at family dinners?|وقتی سرِ شامِ خونوادگی تعریفش می‌کنه، حرفش رو اصلاح کنم؟
+- Yes, or his version will win.|آره، وگرنه نسخه‌ی اون برنده می‌شه.|The children already draw him with a cape.|بچه‌ها از الان با شنل می‌کِشنش.
+- No, let him enjoy it.|نه، بذار کیفش رو ببره.|I'll smile and eat his dessert. That's fair.|لبخند می‌زنم و دسرش رو می‌خورم. منصفانه‌ست.
+- Tell yours too, and let people love both.|تو هم مالِ خودت رو بگو و بذار مردم هر دو رو دوست داشته باشن.|Two storms for the price of one! You think like an artist.|دو تا توفان به قیمتِ یکی! مثلِ هنرمندها فکر می‌کنی.
+! Is there a story your family tells differently from you?|قصه‌ای هست که خونواده‌ت یه جورِ دیگه تعریفش کنن؟|The truth is probably swimming somewhere in between.|حقیقت احتمالاً یه جایی اون وسط‌ها داره شنا می‌کنه.
+
+# C1|دریا و آزادی
+? People come here and say the sea makes them feel free. I've worked on it all my life, and I'm not so sure. Is freedom a place or a state of mind?|مردم می‌آن این‌جا و می‌گن دریا حسِ آزادی بهشون می‌ده. من همه‌ی عمر روش کار کرده‌م و خیلی مطمئن نیستم. آزادی یه جاست یا یه حالِ درونی؟
+- A state of mind, definitely.|قطعاً یه حالِ درونی.|Then why does it leave me whenever I open the bills?|پس چرا هر وقت قبض‌ها رو باز می‌کنم از سرم می‌پره؟
+- Places help, though. Walls get into your head.|ولی جاها هم مؤثرن. دیوارها می‌رن تو سرِ آدم.|True. I've seen shoulders drop three centimetres at the end of this pier.|درسته. دیده‌م که تهِ همین اسکله شونه‌های آدم سه سانت می‌افته پایین.
+- Perhaps it's only visible to people who are about to leave again.|شاید فقط کسی می‌بیندش که قراره دوباره بره.|So I'm the one man here who can't see it. That explains a great deal.|پس من تنها آدمِ این‌جام که نمی‌بیندش. این خیلی چیزها رو روشن می‌کنه.
+? If you could be completely free of one obligation tomorrow, would you actually take the offer?|اگه می‌تونستی از فردا از یه مسئولیت کاملاً آزاد بشی، واقعاً قبول می‌کردی؟
+- In a heartbeat.|بلافاصله.|Said by someone who has slept badly this week. I recognise the tone.|این رو کسی می‌گه که این هفته بد خوابیده. لحنش رو می‌شناسم.
+- I'd hesitate. Some obligations hold me together.|تردید می‌کردم. بعضی مسئولیت‌ها من رو سرِ پا نگه می‌دارن.|Like ropes on a mast. Cut them all, and see how free it stands.|مثلِ طناب‌های دکل. همه رو ببُر، ببین چقدر آزاد می‌ایسته.
+- I'd take it, then quietly miss it by Thursday.|قبول می‌کردم، بعد تا پنج‌شنبه یواشکی دلم براش تنگ می‌شد.|I gave up night fishing for that reason. By Thursday I was fishing at night.|من به همین دلیل ماهیگیریِ شبونه رو کنار گذاشتم. پنج‌شنبه شب داشتم ماهی می‌گرفتم.
+! When have you felt most free, and what made it possible?|کِی بیشتر از همیشه حسِ آزادی کرده‌ای و چی باعثش شد؟|I'll think about that tonight, somewhere between the lamp and the water.|امشب بهش فکر می‌کنم، یه جایی بینِ چراغ و آب.
+
+# C1|مرزهای روی نقشه
+? On my old charts, half of the coast is labelled "unknown". On the new ones, everything has a name. Have we gained something, or lost it?|تو نقشه‌های قدیمیم نصفِ ساحل نوشته «ناشناخته». تو جدیدها همه‌چی اسم داره. چیزی به دست آورده‌یم یا از دست داده‌یم؟
+- Gained. Fewer ships hit the rocks.|به دست آورده‌یم. کشتی‌های کمتری به صخره می‌خورن.|Practical, and hard to argue with. The rocks are disappointed.|عملیه و نمی‌شه مخالفت کرد. صخره‌ها دلخورن.
+- Lost, in a way. Nothing is left to imagine.|یه جورایی از دست داده‌یم. چیزی برای خیال کردن نمونده.|We used to draw monsters in the empty parts. Now we draw car parks.|قدیم جاهای خالی هیولا می‌کشیدیم. حالا پارکینگ می‌کشیم.
+- The unknown hasn't gone. It has just moved somewhere less convenient.|ناشناخته نرفته. فقط رفته یه جایی که دم‌دست نیست.|Into the deep, into the stars, into teenagers. Yes, I see it.|تو اعماق، تو ستاره‌ها، تو نوجوون‌ها. آره، می‌بینمش.
+? Would you want to know everything about your own future, if there were a chart of it?|اگه نقشه‌ای از آینده‌ت بود، دلت می‌خواست همه‌چیزش رو بدونی؟
+- No, I'd rather be surprised.|نه، ترجیح می‌دم غافلگیر بشم.|Good. Surprises are the only post I still look forward to.|خوبه. غافلگیری تنها نامه‌ایه که هنوز منتظرشم.
+- Only the storms, not the harbours.|فقط توفان‌ها رو، نه بندرها رو.|A sailor's answer! Though every storm I skipped cost me a good story.|جوابِ یه ملوان! هرچند هر توفانی که ازش در رفتم، یه قصه‌ی خوب رو ازم گرفت.
+- I suspect I'd spend my life trying to prove it wrong.|حدس می‌زنم عمرم رو صرفِ این می‌کردم که ثابت کنم غلطه.|Then it would be a very accurate chart of a very stubborn person.|پس می‌شد نقشه‌ی خیلی دقیقِ یه آدمِ خیلی لجباز.
+! What part of your life would you label "unknown", and does it scare or excite you?|روی کدوم بخشِ زندگیت می‌نویسی «ناشناخته»؟ می‌ترسونتت یا هیجان‌زده‌ت می‌کنه؟|Draw a small monster there. A friendly one. It helps.|یه هیولای کوچولو اون‌جا بکش. از نوعِ مهربونش. کمک می‌کنه.
+
+# C1|آخرین سفر
+? Every captain has a last voyage, but hardly anyone knows it at the time. Would you want to be told?|هر ناخدایی یه سفرِ آخر داره، ولی تقریباً هیچ‌کس همون موقع نمی‌دونه. تو می‌خواستی بهت بگن؟
+- Yes, so that I could enjoy it properly.|آره، که درست‌حسابی ازش لذت ببرم.|Or you'd spend the whole trip taking photographs of the ropes.|یا کلِ سفر از طناب‌ها عکس می‌گرفتی.
+- No. Knowing would ruin it.|نه. دونستنش خرابش می‌کنه.|My father never knew. He came home, hung up his coat and complained about the soup.|بابام هیچ‌وقت نفهمید. اومد خونه، کتش رو آویزون کرد و از سوپ غر زد.
+- I'd like to treat every trip as though it might be.|دوست دارم با هر سفر جوری رفتار کنم انگار آخریشه.|Lovely in theory. In practice, someone still has to scrub the deck.|تو حرف قشنگه. ولی تو عمل یکی باید عرشه رو بسابه.
+? What do you find harder, starting things or letting them go?|کدوم برات سخت‌تره، شروع کردن یا رها کردن؟
+- Starting. I overthink everything.|شروع کردن. به همه‌چی زیادی فکر می‌کنم.|Untie one rope. The boat will handle the rest of the argument.|یه طناب رو باز کن. بقیه‌ی بحث با خودِ قایق.
+- Letting go, by a long way.|رها کردن، با اختلافِ زیاد.|I still have my first anchor. It's in the bedroom. We don't discuss it.|هنوز اولین لنگرم رو دارم. تو اتاق‌خوابه. درباره‌ش حرف نمی‌زنیم.
+- They're the same skill, seen from opposite ends.|هر دو یه مهارتن، از دو سرِ مختلف.|If I'd met you forty years ago, I'd have saved a fortune on anchors.|اگه چهل سال پیش دیده بودمت، کلی تو خرجِ لنگر صرفه‌جویی می‌کردم.
+! Tell me about something you had to let go of.|از یه چیزی بگو که مجبور شدی رهاش کنی.|Some things float off, and some keep us afloat. You chose well.|بعضی چیزها با آب می‌رن، بعضی‌ها ما رو رو آب نگه می‌دارن. خوب انتخاب کردی.

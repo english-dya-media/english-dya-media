@@ -95,8 +95,10 @@ const KAR = [{ kind: 'kar', id: 'falak', name: 'سوارِ چرخ‌وفلک ش�
 const SHOT = { kind: 'kar', id: 'shoot', name: 'شوت!', x: 0, z: 0, r: 1.9, act: shot };
 const things = () => { if (FLAT || P.seat || V.m === 'dur') return []; SHOT.x = B0.x; SHOT.z = B0.z; return foot.in ? [...KAR, SHOT] : KAR };
 
-function tick(dt) { hidden.t = (hidden.t || 0) + dt; if (FLAT) return; arena(dt); foot(dt); hidden(dt, hidden.t); ems(dt); shB.hidden = A.M !== 'walk'; if (P.seat && A.M !== 'walk' && A.M !== 'list') off() }
+function tick(dt) { hidden.t = (hidden.t || 0) + dt; if (FLAT) return; arena(dt); foot(dt); hidden(dt, hidden.t); ems(dt); guide(dt); shB.hidden = A.M !== 'walk'; if (P.seat && A.M !== 'walk' && A.M !== 'list') off() }
 if (!FLAT) boats(C.groupOf('rood')); setTimeout(rooz, 4000);
-$('#mapB').onclick = () => { ac(); openMap() };
+$('#mapB').onclick = () => { ac(); if (!ME.naq) { ME.naq = 1; save(); $('#mapB').classList.remove('tap') } openMap() };
+// یک بار، وقتی کمی بازی کرده: شهر بزرگ است، نقشه را نشانش بده
+let rah = 0; const guide = dt => { if (ME.naq || rah < 0 || A.M !== 'walk' || P.seat || !(ME.kharid || ME.done.length)) return; if ((rah += dt) < 5) return; rah = -1; $('#mapB').classList.add('tap'); toast('شهر خیلی بزرگه! بزن روی نقشه، تاکسی هر جا بخوای می‌بردت.', 5200) };
 return { taxi, taxiTo, openMap, tick, place, off, things, peerOf, board, durbin, durOff, cast, at, plc, emote, SEAT, KAR, B0, rooz, arena: () => ({ Q, inA, score, streak }), makeQ: n => makeQ(n), get inA() { return inA }, get busy() { return inA || !!foot.in }, code: () => ({ a: P.seat || 0, e: P.em | 0 }), day };
 };

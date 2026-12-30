@@ -1,0 +1,548 @@
+# A1|سلام از کویر
+? Peace, traveller. Are you thirsty?|سلام، مسافر. تشنه‌ای؟
+- Yes, very thirsty.|آره، خیلی تشنه.|Drink slowly. The desert is not running away.|آروم بنوش. کویر فرار نمی‌کنه.
+- No, I'm fine.|نه، خوبم.|Good. But take some water. The sun is a joker.|خوبه. ولی یه کم آب بردار. خورشید شوخی سرش نمی‌شه.
+- Do you have cold lemonade?|شربتِ آبلیموی خنک داری؟|I have warm water and a cold joke.|آبِ گرم دارم و یه جوکِ یخ.
+? This is my camel. Her name is Princess. What do you say to her?|این شترمه. اسمش شاهزاده‌ست. بهش چی می‌گی؟
+- Hello, Princess.|سلام، شاهزاده.|She likes you. When she hates people, she turns around.|ازت خوشش اومد. وقتی از کسی بدش بیاد، روش رو برمی‌گردونه.
+- She is so tall!|چقدر بلنده!|She knows. She looks down at everybody.|خودش می‌دونه. از بالا به همه نگاه می‌کنه.
+- Does she bite?|گاز می‌گیره؟|Only on Mondays. What day is it?|فقط دوشنبه‌ها. امروز چندشنبه‌ست؟
+! Did you see a desert before? What did you see there?|قبلاً کویر دیده‌ای؟ چی دیدی؟|Good. The desert is not empty. It is only quiet.|خوبه. کویر خالی نیست، فقط ساکته.
+
+# A1|چقدر داغه؟
+? The sun is very strong. What do you need?|آفتاب خیلی تنده. چی لازم داری؟
+- A hat.|یه کلاه.|A big hat is a small house.|کلاهِ بزرگ، یه خونه‌ی کوچیکه.
+- Some water.|یه کم آب.|Water first. Gold second.|اول آب، بعد طلا.
+- A tree.|یه درخت.|There is one tree. We take turns.|یه درخت هست. نوبتی می‌ریم زیرش.
+? What do you wear in summer?|تابستون چی می‌پوشی؟
+- A white shirt.|پیرهنِ سفید.|White is good. The sun looks at it and goes away.|سفید خوبه. خورشید نگاهش می‌کنه و می‌ره.
+- Short trousers.|شلوارک.|Short trousers! And red legs tomorrow.|شلوارک! فردا هم پای قرمز.
+- As little as possible.|هر چی کمتر، بهتر.|Ha! The camel wears a full coat and says nothing.|ها! شتر پالتوی کامل تنشه و هیچی نمی‌گه.
+! What is the hottest place you know?|داغ‌ترین جایی که می‌شناسی کجاست؟|I believe you. I can feel it here.|باور می‌کنم. از همین‌جا حسش می‌کنم.
+
+# A1|شترسواری
+? Do you want to ride Princess?|می‌خوای سوارِ شاهزاده بشی؟
+- Yes, please!|آره، لطفاً!|Hold on! She stands up back first. Whoops!|محکم بگیر! اول پشتش رو بلند می‌کنه. هوپ!
+- No, I'm afraid.|نه، می‌ترسم.|Then walk next to her. She likes to talk.|پس کنارش راه برو. دوست داره گپ بزنه.
+- Is she fast?|تنده؟|She is as fast as lunch.|به تندیِ ناهاره.
+? You are up there now! What can you see?|حالا اون بالایی! چی می‌بینی؟
+- I can see the city.|شهر رو می‌بینم.|The city! It looks small from up there, yes?|شهر! از اون بالا کوچیکه، نه؟
+- Sand and more sand.|ماسه و باز هم ماسه.|Good eyes! Look again. There is a flower.|چه چشمی! دوباره نگاه کن. یه گل هست.
+- I can see your head. You need a haircut.|کله‌ت رو می‌بینم. باید موهات رو کوتاه کنی.|The last barber here was a goat.|آخرین آرایشگرِ این‌جا یه بُز بود.
+! Do you like slow things or fast things? Why?|چیزهای آروم رو دوست داری یا تند؟ چرا؟|Princess likes your answer. She is walking slower now.|شاهزاده از جوابت خوشش اومد. داره آروم‌تر راه می‌ره.
+
+# A1|چای آتیشی
+? I make tea on the fire. How many sugars?|من چای آتیشی درست می‌کنم. چند تا قند؟
+- Two, please.|دو تا، لطفاً.|Two. One for you, one for the road.|دو تا. یکی برای تو، یکی برای راه.
+- No sugar, thank you.|بدونِ قند، ممنون.|No sugar! You are a strong person.|بدونِ قند! آدمِ قوی‌ای هستی.
+- One for me and three for the camel.|یکی برای من، سه تا برای شتر.|She heard you! Now you have a friend.|شنید! حالا یه رفیق پیدا کردی.
+? Is it good?|خوبه؟
+- It is very good.|خیلی خوبه.|It is the smoke. You can't buy smoke.|به خاطرِ دودشه. دود رو نمی‌شه خرید.
+- It is too hot.|خیلی داغه.|Wait. The best things need a minute.|صبر کن. بهترین چیزها یه دقیقه وقت می‌خوان.
+- There is sand in it.|توش ماسه‌ست.|The first one is free. For more sand, you pay.|اولیش مجانیه. ماسه‌ی بیشتر پولیه.
+! What do you drink when it is very hot?|وقتی هوا خیلی گرمه چی می‌نوشی؟|I will try that. Bring me one next time.|امتحانش می‌کنم. دفعه‌ی بعد برام بیار.
+
+# A1|ستاره‌ها
+? Look up. How many stars are there?|بالا رو نگاه کن. چند تا ستاره هست؟
+- A lot!|خیلی!|"A lot" is the right number.|«خیلی» عددِ درستشه.
+- One, two, three, four...|یک، دو، سه، چهار...|I started too. I was ten years old. I am still counting.|منم شروع کردم. ده سالم بود. هنوز دارم می‌شمرم.
+- One of them is moving!|یکیشون داره تکون می‌خوره!|That is a plane. People are eating small bread in it.|اون هواپیماست. آدم‌ها توش دارن نونِ کوچیک می‌خورن.
+? In the city, can you see the stars?|تو شهر ستاره‌ها رو می‌بینی؟
+- No, there is too much light.|نه، نور زیاده.|The city has its own small stars. They are called windows.|شهر ستاره‌های کوچیکِ خودش رو داره. اسمشون پنجره‌ست.
+- Yes, two or three.|آره، دو سه تا.|Say hello to them. They are the brave ones.|بهشون سلام کن. اون‌ها شجاع‌هاشونن.
+- I never look up.|هیچ‌وقت بالا رو نگاه نمی‌کنم.|Look up tonight. One time. Tell me tomorrow.|امشب نگاه کن. یه بار. فردا بهم بگو.
+! What do you see from your window at night?|شب‌ها از پنجره‌ت چی می‌بینی؟|It is good to look out before you sleep.|خوبه که آدم قبل از خواب بیرون رو نگاه کنه.
+
+# A1|صدای کویر
+? Shh. Listen. What do you hear?|هیس. گوش کن. چی می‌شنوی؟
+- Nothing.|هیچی.|Yes! Beautiful, isn't it?|آره! قشنگه، نه؟
+- The wind.|باد.|The wind is reading a book. Turning the pages.|باد داره کتاب می‌خونه. ورق می‌زنه.
+- The camel is eating my hat!|شتر داره کلاهم رو می‌خوره!|Princess! No! ... It was a good hat. She says thank you.|شاهزاده! نه! ... کلاهِ خوبی بود. می‌گه ممنون.
+? Do you like quiet places?|جاهای ساکت رو دوست داری؟
+- Yes, very much.|آره، خیلی.|Then sit. We can be quiet together.|پس بشین. می‌تونیم با هم ساکت باشیم.
+- No, I like music and people.|نه، موسیقی و آدم‌ها رو دوست دارم.|Good! The bazaar is that way. Say hello from me.|خوبه! بازار اون طرفه. از طرفِ من سلام برسون.
+- For ten minutes, yes.|برای ده دقیقه، آره.|Ten minutes! You already did one.|ده دقیقه! یکیش رو گذروندی.
+! Where is a quiet place in your day?|کجای روزت ساکته؟|Keep that place. Close the door softly.|اون‌جا رو نگه دار. درش رو هم آروم ببند.
+
+# A1|غذای کاروان
+? I have bread, dates and cheese. What do you want?|نون دارم و خرما و پنیر. چی می‌خوای؟
+- Some dates, please.|یه کم خرما، لطفاً.|Take three. Two is hungry, four is greedy.|سه تا بردار. دو تا گرسنگیه، چهار تا پرخوری.
+- Bread and cheese.|نون و پنیر.|Good. Kings eat this, too, when nobody looks.|خوبه. پادشاه‌ها هم وقتی کسی نمی‌بینه همین رو می‌خورن.
+- Is there any pizza?|پیتزا هم هست؟|Pizza? The boy with the bike never finds us.|پیتزا؟ اون پسرِ موتوری هیچ‌وقت پیدامون نمی‌کنه.
+? Do you share your food?|غذات رو با بقیه تقسیم می‌کنی؟
+- Always.|همیشه.|Then you will never eat alone.|پس هیچ‌وقت تنها غذا نمی‌خوری.
+- Yes, but not my chocolate.|آره، ولی شکلاتم رو نه.|Every wise person has one secret box.|هر آدمِ عاقلی یه جعبه‌ی مخفی داره.
+- Only when they look at me.|فقط وقتی نگاهم کنن.|Princess is looking at you now.|شاهزاده الان داره نگاهت می‌کنه.
+! What food can you eat every day?|چه غذایی رو هر روز می‌تونی بخوری؟|Simple food, long life. That is what my father said.|غذای ساده، عمرِ دراز. بابام همین رو می‌گفت.
+
+# A1|اسم شترها
+? I have four camels. This one has no name. What is a good name for him?|من چهار تا شتر دارم. این یکی اسم نداره. چه اسمی براش خوبه؟
+- Sultan.|سلطان.|Sultan! Look, he stands up straight now.|سلطان! ببین، صاف وایساد.
+- Biscuit.|بیسکوییت.|Biscuit! He is brown and dry. It is perfect.|بیسکوییت! قهوه‌ای و خشکه. عالیه.
+- Rocket.|موشک.|Rocket! He is laughing. I have never seen that.|موشک! داره می‌خنده. تا حالا ندیده بودم.
+? What is he doing now?|الان داره چی‌کار می‌کنه؟
+- He is sleeping.|خوابه.|A new name makes you tired.|اسمِ نو آدم رو خسته می‌کنه.
+- He is eating.|داره می‌خوره.|He is always eating. Even in the photo.|همیشه داره می‌خوره. حتی تو عکس.
+- He is looking at the pretty camel.|داره به اون شتر خوشگله نگاه می‌کنه.|Ah! That is Princess. Good luck, my boy.|آه! اون شاهزاده‌ست. موفق باشی، پسرم.
+! Do you like your name? What does it mean?|اسمت رو دوست داری؟ معنیش چیه؟|A name is the first present you get.|اسم اولین هدیه‌ایه که می‌گیری.
+
+# A1|شب سرد
+? The desert is hot in the day. How is it at night?|کویر روزها داغه. شب‌ها چطوره؟
+- It is cold.|سرده.|Very cold! The sun takes the blanket with it.|خیلی سرد! خورشید پتو رو با خودش می‌بره.
+- It is hot too.|اونم داغه.|No! Tonight you will ask for my coat.|نه! امشب خودت پالتوم رو می‌خوای.
+- It is dark.|تاریکه.|Dark and cold. But the fire tells stories.|تاریک و سرد. ولی آتیش قصه می‌گه.
+? Here is a blanket. Are you warm now?|این پتو. حالا گرم شدی؟
+- Yes, thank you.|آره، ممنون.|It smells like camel. After an hour, you don't notice.|بوی شتر می‌ده. بعد از یه ساعت دیگه نمی‌فهمی.
+- My feet are cold.|پاهام سرده.|Put them near Biscuit. He is a big stove.|بذارشون نزدیکِ بیسکوییت. یه بخاریِ گنده‌ست.
+- Can I have two?|می‌شه دو تا داشته باشم؟|Two blankets! You are from the city.|دو تا پتو! معلومه شهری هستی.
+! What do you do on a cold night?|شبِ سرد چی‌کار می‌کنی؟|That sounds warm. I can smell the soup.|چه گرم. بوی سوپش می‌آد.
+
+# A1|راه را گم کردی؟
+? You look lost. Where are you going?|انگار گم شده‌ای. کجا داری می‌ری؟
+- To the beach.|ساحل.|Beach! You found the sand. Now you need the water.|ساحل! ماسه‌ش رو پیدا کردی. حالا آبش رو لازم داری.
+- I don't know.|نمی‌دونم.|Then you are not lost. You are walking.|پس گم نشده‌ای. داری راه می‌ری.
+- I am looking for you.|دنبالِ تو می‌گردم.|For me? Did Princess eat your car?|دنبالِ من؟ شاهزاده ماشینت رو خورده؟
+? The city is that way. Is it far?|شهر اون طرفه. دوره؟
+- Yes, it is very far.|آره، خیلی دوره.|Far for the legs, near for the eyes.|برای پا دور، برای چشم نزدیک.
+- No, it is near.|نه، نزدیکه.|Young people always say that.|جوون‌ها همیشه همین رو می‌گن.
+- Can the camel take me?|شتر می‌تونه ببرتم؟|She can. But she stops for every plant.|می‌تونه. ولی دمِ هر بوته‌ای وامی‌سته.
+! How do you go home every day? What do you see on the way?|هر روز چطور می‌ری خونه؟ تو راه چی می‌بینی؟|Tomorrow, look at the left side. There is always something new.|فردا سمتِ چپ رو نگاه کن. همیشه یه چیزِ تازه هست.
+
+# A1|خارپشت
+? Look! A small animal! What is it?|ببین! یه حیوونِ کوچیک! چیه؟
+- It is a mouse.|موشه.|A mouse with needles? Look again!|موشِ خاردار؟ دوباره نگاه کن!
+- It is a hedgehog.|جوجه‌تیغیه.|Yes! Don't hug him. I tried.|آره! بغلش نکن. من امتحان کردم.
+- It is a walking brush.|یه بُرسِ راه‌رونده‌ست.|Ha! Good for the camel's hair!|ها! برای موی شتر خوبه!
+? What does he eat, do you think?|به نظرت چی می‌خوره؟
+- Insects.|حشره.|Yes! He cleans my tent and asks for nothing.|آره! چادرم رو تمیز می‌کنه و هیچی نمی‌خواد.
+- Grass.|علف.|There is no grass here! Poor boy.|این‌جا که علف نیست! طفلکی.
+- Your dates.|خرماهات رو.|So it was him! I said sorry to nobody!|پس کارِ اون بود! من الکی به شتر گیر دادم!
+! What is your favourite animal? Describe it.|حیوونِ محبوبت چیه؟ توصیفش کن.|A good animal. Can it carry a tent?|حیوونِ خوبیه. می‌تونه چادر حمل کنه؟
+
+# A1|خداحافظ، خورشید
+? The sun is going down. What colours do you see?|خورشید داره غروب می‌کنه. چه رنگ‌هایی می‌بینی؟
+- Red and orange.|قرمز و نارنجی.|Red, orange... and look, a little green line!|قرمز، نارنجی... ببین، یه خطِ سبزِ کوچولو هم!
+- Everything is gold.|همه‌چی طلاییه.|Gold for everyone. And it is free.|طلا برای همه. مجانی هم هست.
+- Pink, like a big ice cream.|صورتی، مثلِ یه بستنیِ گنده.|Ha! Princess wants to lick the sky.|ها! شاهزاده دلش می‌خواد آسمون رو لیس بزنه.
+? What do you say to the sun when it goes?|وقتی خورشید می‌ره بهش چی می‌گی؟
+- Good night!|شب به‌خیر!|Good night, old friend. See you at five.|شب به‌خیر، رفیقِ قدیمی. ساعتِ پنج می‌بینمت.
+- Thank you for the day.|ممنون بابتِ امروز.|That is a good word to finish with.|چه حرفِ خوبی برای تموم کردنِ روز.
+- Come back later tomorrow!|فردا دیرتر برگرد!|You like to sleep! So does the hedgehog.|تو هم خواب دوست داری! جوجه‌تیغی هم همین‌طور.
+! What was the best thing in your day today?|بهترین چیزِ امروزت چی بود؟|Good. Put it in your pocket and sleep well.|خوبه. بذارش تو جیبت و راحت بخواب.
+
+# A2|عجله نکن
+? You walk so fast! Where are you running to?|چقدر تند راه می‌ری! کجا داری می‌دوی؟
+- I'm late for something.|دیرم شده.|Something! It waited all morning. It can wait for one tea.|«یه چیزی»! از صبح صبر کرده. به اندازه‌ی یه چای هم صبر می‌کنه.
+- I always walk like this.|من همیشه این‌جوری راه می‌رم.|Then you have seen a lot of road and very few flowers.|پس جاده زیاد دیده‌ای و گل خیلی کم.
+- I'm running away from my work.|دارم از کارم فرار می‌کنم.|Hide behind Biscuit! Nobody looks there.|پشتِ بیسکوییت قایم شو! هیچ‌کس اون‌جا رو نمی‌گرده.
+? Sit for five minutes and do nothing. Can you do that?|پنج دقیقه بشین و هیچ کاری نکن. می‌تونی؟
+- Yes, of course.|آره، معلومه.|...You looked at your phone. Start again.|...به گوشیت نگاه کردی. از اول.
+- It's very difficult for me.|برام خیلی سخته.|It was for me too. I practised for forty years.|برای منم بود. چهل سال تمرین کردم.
+- Can I eat while I do nothing?|می‌تونم موقعِ هیچ‌کاری نکردن چیزی بخورم؟|Of course! That's how Biscuit does it.|معلومه! بیسکوییت هم همین‌جوری انجامش می‌ده.
+! What do you always do too quickly?|چه کاری رو همیشه زیادی تند انجام می‌دی؟|Tomorrow, do it half as fast. Only once.|فردا نصفِ اون سرعت انجامش بده. فقط یه بار.
+
+# A2|شترِ باهوش
+? Princess knows the way better than any map. Once, she saved my life! What happened, do you think?|شاهزاده راه رو از هر نقشه‌ای بهتر بلده. یه بار جونم رو نجات داد! به نظرت چی شد؟
+- She found water.|آب پیدا کرد.|Yes! She pulled my coat for an hour. I was angry, and she was right.|آره! یه ساعت پالتوم رو می‌کشید. من عصبانی بودم، حق با اون بود.
+- She carried you home.|بردت خونه.|I slept on her back. I woke up at my mother's door.|رو پشتش خوابم برد. دمِ درِ مامانم بیدار شدم.
+- She called an ambulance.|به اورژانس زنگ زد.|Ha! She has no pockets for a phone.|ها! جیب نداره که گوشی بذاره.
+? Who is cleverer, animals or people?|کی باهوش‌تره، حیوون‌ها یا آدم‌ها؟
+- People, because we can read.|آدم‌ها، چون می‌تونیم بخونیم.|We read "Don't touch!", and then we touch.|می‌خونیم «دست نزنید!»، بعد دست می‌زنیم.
+- Animals, because they never worry.|حیوون‌ها، چون هیچ‌وقت نگران نمی‌شن.|I've never seen a camel with a headache.|تا حالا شتری ندیده‌م که سردرد داشته باشه.
+- My cat is cleverer than me. I work, and she sleeps.|گربه‌م از من باهوش‌تره. من کار می‌کنم، اون می‌خوابه.|Then ask her for advice! She has time.|پس ازش مشورت بگیر! وقتش رو که داره.
+! Tell me a story about a clever animal.|یه قصه از یه حیوونِ باهوش بگو.|Princess says she could do that too.|شاهزاده می‌گه منم می‌تونم این کار رو بکنم.
+
+# A2|سراب
+? Look over there! I can see a lake! Can you see it?|اون‌جا رو ببین! یه دریاچه می‌بینم! تو هم می‌بینی؟
+- Yes! Let's go!|آره! بزن بریم!|We walked, and it walked too. It always does.|رفتیم، اونم رفت. همیشه همین کار رو می‌کنه.
+- No, it isn't real.|نه، واقعی نیست.|You have cool eyes. Hot eyes see what they want.|چشمِ خنکی داری. چشمِ داغ چیزی رو می‌بینه که دلش می‌خواد.
+- I can see it, and it has an ice cream shop.|می‌بینمش، یه بستنی‌فروشی هم داره.|Your thirst has a better imagination than mine!|تشنگیِ تو از مالِ من خیال‌پردازتره!
+? Did you ever see something that wasn't really there?|تا حالا چیزی دیده‌ای که واقعاً نبوده؟
+- Yes, I thought I saw my friend.|آره، فکر کردم دوستم رو دیدم.|And you waved at a stranger! We've all done it.|و برای یه غریبه دست تکون دادی! همه‌مون کرده‌یم.
+- No, never.|نه، هیچ‌وقت.|Stay here until noon tomorrow. You'll see my aunt on a bicycle.|تا فردا ظهر این‌جا بمون. عمه‌م رو روی دوچرخه می‌بینی.
+- Yes, a small price on some nice shoes.|آره، یه قیمتِ کم رو یه کفشِ خوشگل.|That's the cruellest mirage of all.|این بی‌رحم‌ترین سرابه.
+! What do you see when you close your eyes and dream of a good place?|وقتی چشم‌هات رو می‌بندی و به یه جای خوب فکر می‌کنی، چی می‌بینی؟|Keep walking that way. That one might be real.|به همون سمت برو. شاید این یکی واقعی باشه.
+
+# A2|خرید و فروشِ شتر
+? A man from the city wants to buy Biscuit. He offered me a car! What should I say?|یه آقایی از شهر می‌خواد بیسکوییت رو بخره. یه ماشین پیشنهاد داد! چی بگم؟
+- Take the car!|ماشین رو بگیر!|And what will the car say when I'm sad? "Beep"?|و وقتی غمگینم ماشینه چی می‌گه؟ «بیب»؟
+- No, he's your friend.|نه، اون رفیقته.|You're right. You don't sell a friend for four wheels.|راست می‌گی. آدم رفیقش رو به چهار تا چرخ نمی‌فروشه.
+- Ask Biscuit. It's his life.|از خودِ بیسکوییت بپرس. زندگیِ اونه.|I asked him. He sat on the car. That's a no.|ازش پرسیدم. نشست رو ماشین. یعنی نه.
+? Why is a camel better than a car?|چرا شتر از ماشین بهتره؟
+- It doesn't need petrol.|بنزین نمی‌خواد.|Only bushes. And your hat, sometimes.|فقط بوته. گاهی هم کلاهت.
+- You can talk to it.|می‌تونی باهاش حرف بزنی.|And it listens! It chews and listens.|گوش هم می‌ده! می‌جوه و گوش می‌ده.
+- It parks itself.|خودش پارک می‌کنه.|In front of the kebab shop, every time.|همیشه هم جلوی کبابی.
+! What thing or animal would you never sell?|چه چیز یا حیوونی رو هیچ‌وقت نمی‌فروختی؟|Good. That's how you know what you really have.|خوبه. این‌جوری می‌فهمی واقعاً چی داری.
+
+# A2|مهمونِ ناخونده
+? A stranger came to my tent last night. He was tired and hungry. What did I do first?|دیشب یه غریبه اومد دمِ چادرم. خسته و گرسنه بود. اول چی‌کار کردم؟
+- You asked his name.|اسمش رو پرسیدی.|No! Here, we wait three days before we ask that.|نه! این‌جا سه روز صبر می‌کنیم، بعد می‌پرسیم.
+- You gave him some water.|بهش آب دادی.|Water, then bread, then a soft place to sit. Then silence.|آب، بعد نون، بعد یه جای نرم برای نشستن. بعدش سکوت.
+- You hid your dates.|خرماهات رو قایم کردی.|Ha! I hid them from the hedgehog, not from him.|ها! از جوجه‌تیغی قایمشون کردم، نه از اون.
+? He left this morning. He forgot something on purpose. What was it?|امروز صبح رفت. یه چیزی رو عمداً جا گذاشت. چی بود؟
+- Some money.|یه کم پول.|I ran after him and gave it back. You can't pay for that.|دویدم دنبالش و پسش دادم. اون کار پولی نیست.
+- A letter.|یه نامه.|"I was lost, and you didn't ask why." That was all.|«گم شده بودم و نپرسیدی چرا». همین.
+- His shoes. He took yours!|کفش‌هاش رو. مالِ تو رو برد!|You're right! And they're two sizes bigger!|راست می‌گی! دو سایز هم بزرگ‌ترن!
+! What do you do when a guest comes to your house?|وقتی مهمون می‌آد خونه‌ت چی‌کار می‌کنی؟|I'm coming on Friday! I'm joking. I'll come on Thursday.|جمعه می‌آم! شوخی کردم. پنج‌شنبه می‌آم.
+
+# A2|توفانِ شن
+? I can see a brown wall in the sky. It's a sandstorm! What do we do now?|تو آسمون یه دیوارِ قهوه‌ای می‌بینم. توفانِ شنه! حالا چی‌کار کنیم؟
+- Run to the tent!|بدویم تو چادر!|Good! Close the door. And your mouth.|خوبه! در رو ببند. دهنت رو هم.
+- Cover our faces.|صورتمون رو بپوشونیم.|Take my scarf. It's older than you, and it never lets sand in.|شالم رو بگیر. از تو بزرگ‌تره و هیچ‌وقت شن راه نداده.
+- Hide behind the camels.|پشتِ شترها قایم شیم.|Yes! They close their eyes and wait. They have three eyelids!|آره! چشم‌هاشون رو می‌بندن و صبر می‌کنن. سه تا پلک دارن!
+? It's over. What do you look like now?|تموم شد. حالا چه شکلی شدی؟
+- I'm brown from head to foot.|از سر تا پا قهوه‌ای شدم.|You look like Biscuit's brother!|شبیهِ داداشِ بیسکوییت شدی!
+- I have sand in my ears.|تو گوشم شن رفته.|You'll hear the sea for a week.|یه هفته صدای دریا می‌شنوی.
+- I've lost one shoe and found another.|یه لنگه کفشم گم شد و یکی دیگه پیدا کردم.|The desert gives and takes. It has no idea about sizes.|کویر می‌ده و می‌گیره. از سایز هم سر در نمی‌آره.
+! What do you do when something is bigger than you and you can only wait?|وقتی یه چیزی از تو بزرگ‌تره و فقط می‌تونی صبر کنی، چی‌کار می‌کنی؟|Every storm gets tired. Remember that.|هر توفانی خسته می‌شه. این یادت باشه.
+
+# A2|آرزو با ستاره
+? A shooting star! Quick, make a wish! Did you do it?|شهاب! زود باش، آرزو کن! کردی؟
+- Yes, but it's a secret.|آره، ولی رازه.|Good. A wish is like bread. Don't open the oven too early.|خوبه. آرزو مثلِ نونه. درِ تنور رو زود باز نکن.
+- No, I was too slow!|نه، دیر جنبیدم!|Don't worry. There's another one in twenty minutes. Lie down.|عیبی نداره. بیست دقیقه‌ی دیگه یکی دیگه می‌آد. دراز بکش.
+- I wished for a softer pillow.|یه بالشِ نرم‌تر آرزو کردم.|Princess! Come here! Your wish is ready.|شاهزاده! بیا این‌جا! آرزوت حاضره.
+? What did you wish for when you were a child?|بچه بودی چی آرزو می‌کردی؟
+- A bicycle.|یه دوچرخه.|Did it come? Mine was a bicycle too. A camel came.|بهش رسیدی؟ منم دوچرخه می‌خواستم. شتر اومد.
+- To be tall.|این‌که قدم بلند بشه.|Sit on Princess. Done!|بشین رو شاهزاده. تموم شد!
+- To have no school.|این‌که مدرسه نباشه.|I had no school. I wished for one.|من مدرسه نداشتم. آرزوش رو می‌کردم.
+! If you had one wish for another person, what would it be?|اگه یه آرزو برای یه نفرِ دیگه داشتی، چی بود؟|That's the kind of wish that arrives.|این از اون آرزوهاست که می‌رسه.
+
+# A2|کویر یا شهر؟
+? I went to the city last week. Do you know what surprised me most?|هفته‌ی پیش رفتم شهر. می‌دونی از چی بیشتر تعجب کردم؟
+- The noise.|سروصدا.|Yes! Everything talks! Even the doors!|آره! همه‌چی حرف می‌زنه! حتی درها!
+- The tall buildings.|ساختمون‌های بلند.|People live on top of people! Do they like each other?|آدم‌ها رو سرِ هم زندگی می‌کنن! همدیگه رو دوست هم دارن؟
+- The price of a coffee.|قیمتِ یه قهوه.|I asked if the cup was gold. The girl didn't laugh.|پرسیدم فنجونش طلاست؟ دختره نخندید.
+? Which is better for you, the city or a small quiet place?|برای تو کدوم بهتره، شهر یا یه جای کوچیک و ساکت؟
+- The city is more exciting.|شهر هیجان‌انگیزتره.|True. But when did you last hear your own steps?|درسته. ولی آخرین بار کِی صدای قدم‌های خودت رو شنیدی؟
+- A small place is healthier.|جای کوچیک سالم‌تره.|And everybody knows your business! That's the price.|و همه از کارت خبر دارن! قیمتش همینه.
+- The city for five days and the desert for two.|پنج روز شهر، دو روز کویر.|Princess can come and get you on Fridays.|شاهزاده می‌تونه جمعه‌ها بیاد دنبالت.
+! What is the best and the worst thing about where you live?|بهترین و بدترین چیزِ جایی که زندگی می‌کنی چیه؟|Every place has two pockets. One is always empty.|هر جایی دو تا جیب داره. یکیش همیشه خالیه.
+
+# A2|درمانِ مادربزرگ
+? You have a cold! My grandmother had a cure. Hot milk, honey and an onion. Will you drink it?|سرما خورده‌ای! مامان‌بزرگم یه درمون داشت. شیرِ داغ، عسل و پیاز. می‌خوریش؟
+- No, thank you!|نه، ممنون!|You see? You feel better already. It works from far away.|دیدی؟ از همین الان بهتر شدی. از راهِ دور هم اثر داره.
+- OK, but without the onion.|باشه، ولی بدونِ پیاز.|The onion was for me. I like onions.|پیازش برای خودم بود. من پیاز دوست دارم.
+- Did it really help you?|واقعاً کمکت می‌کرد؟|I was never ill again. I was too afraid of the milk.|دیگه هیچ‌وقت مریض نشدم. زیادی از اون شیر می‌ترسیدم.
+? What do you do when you have a cold?|وقتی سرما می‌خوری چی‌کار می‌کنی؟
+- I stay in bed.|تو تخت می‌مونم.|Bed, tea and somebody who says "poor you".|تخت، چای و یکی که بگه «طفلکی».
+- I make some soup.|سوپ درست می‌کنم.|Soup is a warm hand inside you.|سوپ یه دستِ گرمه، از توی آدم.
+- I tell everyone that I'm dying.|به همه می‌گم دارم می‌میرم.|Biscuit does that too. For a small stone in his foot.|بیسکوییت هم همین کار رو می‌کنه. برای یه سنگ‌ریزه تو پاش.
+! What home cure do people in your family use?|تو خونواده‌تون چه درمونِ خونگی‌ای دارین؟|I'll try it on the hedgehog first.|اول رو جوجه‌تیغی امتحانش می‌کنم.
+
+# A2|بازیِ شب
+? We play a game by the fire. I say three things, and one is a lie. "I can sing. I was born in this tent. I've never seen snow." Which one is the lie?|کنارِ آتیش یه بازی داریم. سه تا چیز می‌گم، یکیش دروغه. «آواز بلدم. تو همین چادر به دنیا اومدم. تا حالا برف ندیده‌م». کدومش دروغه؟
+- You can't sing.|آواز بلد نیستی.|Correct! Even the hedgehog leaves when I sing.|درسته! وقتی می‌خونم حتی جوجه‌تیغی هم می‌ره.
+- You weren't born here.|این‌جا به دنیا نیومدی.|I was! Between two bags of dates.|چرا، همین‌جا! بینِ دو تا گونی خرما.
+- You have seen snow.|برف دیده‌ای.|Never! I thought the sky was breaking on television.|هیچ‌وقت! تو تلویزیون دیدم، فکر کردم آسمون داره می‌شکنه.
+? Now you! Who taught you to play games?|حالا تو! بازی کردن رو کی یادت داد؟
+- My older sister.|خواهر بزرگه‌م.|Older sisters change the rules when they lose.|خواهر بزرگه‌ها وقتی می‌بازن قانون رو عوض می‌کنن.
+- My grandfather.|بابابزرگم.|Grandfathers let you win, and then they yawn very loudly.|بابابزرگ‌ها می‌ذارن ببری، بعد بلند خمیازه می‌کِشن.
+- The children in our street.|بچه‌های کوچه‌مون.|A street full of children! The best school.|کوچه‌ی پر از بچه! بهترین مدرسه.
+! Tell me three things about yourself. One must be a lie!|سه تا چیز درباره‌ی خودت بگو. یکیش باید دروغ باشه!|Hmm... I think I know. But I'll only say it tomorrow!|هوم... فکر کنم فهمیدم. ولی فردا می‌گم!
+
+# A2|نامه‌ی شتر
+? A tourist wrote a letter to Princess! She says, "Thank you for the ride. I'm sorry I screamed." What should Princess answer?|یه توریست برای شاهزاده نامه نوشته! می‌گه «ممنون بابتِ سواری. ببخشید که جیغ زدم». شاهزاده چی جواب بده؟
+- "You are welcome."|«خواهش می‌کنم.»|Polite. She put her foot on the paper. That's her name.|مؤدبانه. پاش رو گذاشت رو کاغذ. امضاشه.
+- "Come back soon."|«زود برگرد.»|"And bring carrots." I added that for her.|«هویج هم بیار». این رو من از طرفش اضافه کردم.
+- "I screamed too, but inside."|«منم جیغ زدم، ولی تو دلم.»|Ha! She's looking at you. How did you know?|ها! داره نگاهت می‌کنه. از کجا فهمیدی؟
+? If you could talk to one animal, which would it be?|اگه می‌تونستی با یه حیوون حرف بزنی، کدوم بود؟
+- My cat. I have some questions.|گربه‌م. چند تا سؤال دارم.|"Why do you push the glass?" The whole world is waiting.|«چرا لیوان رو می‌ندازی؟» همه‌ی دنیا منتظرِ جوابن.
+- A bird, to learn about the sky.|یه پرنده، که از آسمون بگه.|It would say, "Stop feeding me bread. I want fish."|می‌گفت «این‌قدر نون بهم نده. ماهی می‌خوام».
+- My neighbour's dog, to tell him to be quiet.|سگِ همسایه‌مون، که بهش بگم ساکت باشه.|And he would say the same to you!|و اونم همین رو به تو می‌گفت!
+! What would you ask that animal? What would it say?|از اون حیوون چی می‌پرسیدی؟ چی جواب می‌داد؟|I'm sure it would talk about food first.|مطمئنم اول از غذا حرف می‌زد.
+
+# A2|پیاده تا کجا؟
+? My father walked from here to the sea with fifty camels. It took him thirty days! Could you do that?|بابام با پنجاه تا شتر از این‌جا تا دریا پیاده رفت. سی روز طول کشید! تو می‌تونستی؟
+- No, I'd be too tired.|نه، خیلی خسته می‌شدم.|He was too. He stopped every night and started every morning. That's all.|اونم می‌شد. هر شب وامی‌ساد و هر صبح راه می‌افتاد. همین.
+- Yes, with good shoes.|آره، با کفشِ خوب.|He had one pair. He came back with half of one.|اون یه جفت داشت. با نصفِ یه لنگه برگشت.
+- By plane it takes an hour.|با هواپیما یه ساعته.|An hour! And what would you tell your children about it?|یه ساعت! بعد برای بچه‌هات چی تعریف می‌کردی؟
+? What did he carry, do you think?|به نظرت چی می‌برد؟
+- Salt.|نمک.|Salt! Yes! People cried when it arrived. Food was food again.|نمک! آره! وقتی می‌رسید مردم گریه می‌کردن. غذا دوباره غذا می‌شد.
+- Carpets and spices.|فرش و ادویه.|The camels smelled better than the people!|شترها از آدم‌ها خوش‌بوتر بودن!
+- Stories and bad jokes.|قصه و جوکِ بی‌مزه.|I still tell them! They were old then, too.|هنوز تعریفشون می‌کنم! اون موقع هم قدیمی بودن.
+! What is the longest way you have walked? Where did you go?|طولانی‌ترین راهی که پیاده رفته‌ای چقدر بوده؟ کجا رفتی؟|Good legs! Come with us in the spring.|چه پاهایی! بهار با ما بیا.
+# A2|چاهِ قدیمی
+? This well is three hundred years old. What did people do here every morning, do you think?|این چاه سیصد سالشه. به نظرت مردم هر روز صبح این‌جا چی‌کار می‌کردن؟
+- They took water home.|آب می‌بردن خونه.|And they stayed for an hour! Water was heavy, and news was light.|یه ساعت هم می‌موندن! آب سنگین بود و خبر سبک.
+- They washed their clothes.|لباس می‌شستن.|And they sang! My grandmother's voice is still in the stones.|آواز هم می‌خوندن! صدای مامان‌بزرگم هنوز تو سنگ‌هاشه.
+- They looked for their phones in it.|توش دنبالِ گوشیشون می‌گشتن.|Two tourists did that last week! We found three!|هفته‌ی پیش دو تا توریست همین کار رو کردن! سه تا پیدا کردیم!
+? Say something into the well. It will answer!|یه چیزی توی چاه بگو. جواب می‌ده!
+- Hello!|سلام!|Hello... hello... It's happy that you came.|سلام... سلام... خوشحاله که اومدی.
+- How are you?|چطوری؟|"Are you... are you..." It always asks about you.|«طوری... طوری...» همیشه حالِ خودت رو می‌پرسه.
+- Is there any pizza down there?|اون پایین پیتزا هست؟|"There... there..." It says yes!|«هست... هست...» می‌گه آره!
+! Where do people in your street meet and talk?|مردمِ کوچه‌تون کجا جمع می‌شن و حرف می‌زنن؟|Every street needs a well. Even without water.|هر کوچه‌ای یه چاه لازم داره. حتی بدونِ آب.
+
+# A2|عکسِ یادگاری
+? A photographer took my picture. Now I'm on a big wall in the city! I look so serious. Was I sad?|یه عکاس ازم عکس گرفت. حالا رو یه دیوارِ بزرگ تو شهرم! خیلی جدی‌ام. غمگین بودم؟
+- You look wise.|دانا به نظر می‌آی.|I was thinking about lunch.|داشتم به ناهار فکر می‌کردم.
+- Maybe the sun was in your eyes.|شاید آفتاب تو چشمت بوده.|Yes! And people say, "Look at the pain in his eyes!"|آره! بعد مردم می‌گن «دردِ تو چشم‌هاش رو ببین!»
+- Biscuit was standing on your foot.|بیسکوییت رو پات وایساده بود.|He was! For ten minutes! That's art, they said.|دقیقاً! ده دقیقه! گفتن هنر یعنی این.
+? Do you like photos of yourself?|از عکسِ خودت خوشت می‌آد؟
+- No, I never look good.|نه، هیچ‌وقت خوب نمی‌افتم.|The camera is one second. You are all the other seconds.|دوربین یه ثانیه‌ست. تو همه‌ی ثانیه‌های دیگه‌ای.
+- Yes, I take a lot.|آره، زیاد می‌گیرم.|Good. One day you'll say, "I was beautiful, and I didn't know."|خوبه. یه روز می‌گی «خوشگل بودم و خبر نداشتم».
+- Only the ones where I'm laughing.|فقط اون‌هایی که توش می‌خندم.|Those are the only true ones.|راستکی فقط همون‌هان.
+! Describe a photo you love. Who is in it, and what is happening?|یه عکس که دوستش داری رو توصیف کن. کی توشه و چی داره می‌شه؟|I was standing in that photo for a moment. Thank you.|یه لحظه منم تو اون عکس وایساده بودم. ممنون.
+
+# B1|سه تا صافی
+? Before I say something, I ask three questions: Is it true? Is it kind? Is it useful? Yesterday I was silent all day! Do you think it's a good rule?|قبل از حرف زدن سه تا سؤال از خودم می‌پرسم: راسته؟ مهربونه؟ به درد می‌خوره؟ دیروز کلِ روز ساکت بودم! به نظرت قانونِ خوبیه؟
+- Yes, people talk too much.|آره، مردم زیادی حرف می‌زنن.|Hmm. That was my whole answer.|هوم. همه‌ی جوابم همین بود.
+- No, we need silly talk too.|نه، حرفِ بی‌خودی هم لازمه.|You're right. Jokes are never useful, and I'd die without them.|راست می‌گی. شوخی هیچ‌وقت به دردی نمی‌خوره، ولی من بدونش می‌میرم.
+- One "yes" out of three should be enough.|یه «آره» از سه تا باید کافی باشه.|Then I can finally tell my cousin about his hat!|پس بالاخره می‌تونم درباره‌ی کلاهِ پسرعموم نظر بدم!
+? Which one do people forget most often?|مردم بیشتر کدومش رو یادشون می‌ره؟
+- Is it kind?|«مهربونه؟»|Yes. Truth without kindness is just a stone with good aim.|آره. راستِ بی‌مهربونی فقط یه سنگه که خوب نشونه گرفته شده.
+- Is it true?|«راسته؟»|In the bazaar, a story grows a new tail at every shop.|تو بازار، قصه دمِ هر مغازه یه دُمِ تازه درمی‌آره.
+- They forget to stop before speaking at all.|اصلاً یادشون می‌ره قبل از حرف زدن مکث کنن.|One breath. That's all it takes. A camel takes five.|یه نفس. همین کافیه. شتر پنج تا می‌کشه.
+! Tell me about something you said and wished you hadn't.|از حرفی بگو که زدی و کاش نزده بودی.|Words are like birds. But some of them do come back, if you say sorry.|حرف مثلِ پرنده‌ست. ولی بعضی‌هاشون برمی‌گردن، اگه عذرخواهی کنی.
+
+# B1|پسرِ کوزه‌گر
+? Let me tell you a short story. A potter's son broke his father's best pot. He was afraid to go home. What should he have done?|بذار یه قصه‌ی کوتاه بگم. پسرِ یه کوزه‌گر بهترین کوزه‌ی باباش رو شکست. می‌ترسید بره خونه. باید چی‌کار می‌کرد؟
+- Tell his father the truth.|راستش رو به باباش می‌گفت.|He did, in the end. After three nights with my camels.|آخرش گفت. بعد از سه شب پیشِ شترهای من.
+- Make a new one himself.|خودش یکی دیگه می‌ساخت.|He tried! It looked like a potato. His father kept it all his life.|سعی کرد! شبیهِ سیب‌زمینی شد. باباش تا آخرِ عمر نگهش داشت.
+- Say that the cat did it.|می‌گفت کارِ گربه بود.|They had no cat. He had to buy one. It got complicated.|گربه نداشتن. مجبور شد یکی بخره. پیچیده شد.
+? His father said, "A pot is only clay. You are not." What did he mean?|باباش گفت «کوزه فقط گِله. تو نیستی». منظورش چی بود؟
+- That people matter more than things.|این‌که آدم‌ها از چیزها مهم‌ترن.|Simple. And we need to hear it once a week.|ساده‌ست. و هفته‌ای یه بار لازمه بشنویمش.
+- That he had already forgiven him.|این‌که از قبل بخشیده بودش.|Before the boy opened the door. That's how fathers are, on good days.|قبل از این‌که پسره در رو باز کنه. باباها تو روزهای خوبشون این‌جوری‌ان.
+- That you can't glue a child back together.|این‌که بچه رو نمی‌شه دوباره چسبوند.|...I've told this story for forty years, and you've just finished it.|...چهل ساله این قصه رو می‌گم، تو الان تمومش کردی.
+! Did you ever break something important? What happened next?|تا حالا چیزِ مهمی رو شکسته‌ای؟ بعدش چی شد؟|The best pots I know have a crack in them. The light gets in there.|بهترین کوزه‌هایی که می‌شناسم ترک دارن. نور از همون‌جا می‌آد تو.
+
+# B1|زندگی با کم
+? Everything I own fits on one camel. When I visited my cousin's flat, I counted eleven pillows on one sofa! How many things does a person really need?|همه‌ی دار و ندارم رو یه شتر جا می‌شه. رفتم خونه‌ی پسرعموم، رو یه مبل یازده تا کوسن شمردم! آدم واقعاً چند تا چیز لازم داره؟
+- A bed, a pot and a good friend.|یه تخت، یه قابلمه و یه رفیقِ خوب.|You could travel with us! Leave the bed. Bring the friend.|می‌تونی با ما سفر کنی! تخت رو بذار، رفیق رو بیار.
+- More than one camel can carry!|بیشتر از اونی که یه شتر ببره!|Princess heard that. She's lying down so nobody can load her.|شاهزاده شنید. دراز کشیده که کسی بارش نکنه.
+- Fewer things, but better ones.|چیزهای کمتر، ولی بهتر.|My knife is sixty years old. It has had three handles and two blades.|چاقوم شصت سالشه. سه بار دسته‌ش عوض شده، دو بار تیغه‌ش.
+? If you had to leave your house in five minutes, what would you take?|اگه مجبور بودی پنج دقیقه‌ای از خونه بری، چی برمی‌داشتی؟
+- My phone and my documents.|گوشیم و مدارکم.|Practical. And your shoes, please. Everyone forgets the shoes.|عاقلانه. کفشت رو هم، لطفاً. همه کفش یادشون می‌ره.
+- Our family photos.|عکس‌های خونوادگیمون.|Yes. You can buy a chair again, but not a summer.|آره. صندلی رو دوباره می‌شه خرید، تابستون رو نه.
+- My cat, even if she scratched me all the way.|گربه‌م، حتی اگه کلِ راه چنگم می‌زد.|Good. What scratches you is also what loves you, sometimes.|خوبه. گاهی چیزی که چنگت می‌زنه همونیه که دوستت داره.
+! What could you live without, and what could you never give up?|بدونِ چی می‌تونی زندگی کنی و از چی هیچ‌وقت نمی‌گذری؟|A light bag and a clear answer. You're ready for the road.|ساکِ سبک و جوابِ روشن. آماده‌ی راهی.
+
+# B1|گم شدن از قصد
+? Once a year I leave the path on purpose and walk until I don't know where I am. My wife calls it madness. What would you call it?|سالی یه بار از قصد از راه بیرون می‌زنم و اون‌قدر می‌رم که ندونم کجام. زنم می‌گه دیوونگیه. تو اسمش رو چی می‌ذاشتی؟
+- Dangerous!|خطرناک!|A little. I take water, a knife and a camel who disagrees with me.|یه کم. آب می‌برم و چاقو و شتری که باهام مخالفه.
+- Freedom, maybe.|شاید آزادی.|Maybe. It feels like freedom until about four in the afternoon.|شاید. تا حدودِ چهارِ عصر حسِ آزادی داره.
+- A way to see things with new eyes.|یه راه برای این‌که با چشمِ تازه ببینی.|Last year I found my own tent that way. I thought, "What a nice place!"|پارسال همین‌جوری چادرِ خودم رو پیدا کردم. گفتم «چه جای قشنگی!»
+? When did you last do something for the first time?|آخرین بار کِی یه کاری رو برای اولین بار کردی؟
+- Not long ago.|همین تازگی.|Then you're younger than your passport says.|پس از سنِ شناسنامه‌ت جوون‌تری.
+- I can't remember.|یادم نمی‌آد.|Then tomorrow, take another street home. It's a small start.|پس فردا از یه خیابونِ دیگه برو خونه. شروعِ کوچیکیه.
+- Right now, talking English to a man with camels.|همین الان، انگلیسی حرف زدن با یه مردِ شتردار.|Ha! And you're doing it very well.|ها! خیلی هم خوب از پسش برمی‌آی.
+! What new thing would you like to try this month?|این ماه دوست داری چه چیزِ تازه‌ای رو امتحان کنی؟|Do it before the moon is full. I'll ask you.|تا ماه کامل نشده انجامش بده. ازت می‌پرسم.
+
+# B1|بچه‌ها و صحرا
+? A school class visited me today. One boy asked, "Where's the off button for the sun?" What do children need to learn that isn't in books?|امروز یه کلاس مدرسه اومدن پیشم. یه پسره پرسید «دکمه‌ی خاموشِ خورشید کجاست؟». بچه‌ها چی باید یاد بگیرن که تو کتاب‌ها نیست؟
+- How to be bored.|این‌که حوصله‌شون سر بره.|Yes! From boredom comes a stick, and from a stick comes a horse.|آره! از بی‌حوصلگی یه چوب درمی‌آد، از چوب هم یه اسب.
+- How to look after something alive.|مراقبت از یه موجودِ زنده.|Each of them gave Biscuit water. Nobody touched a phone for an hour.|هر کدوم به بیسکوییت آب دادن. یه ساعت هیچ‌کس دست به گوشی نزد.
+- That the sun doesn't have a button, for a start.|اول از همه این‌که خورشید دکمه نداره.|I told him we turn it off at seven. He came back to check!|بهش گفتم ساعتِ هفت خاموشش می‌کنیم. برگشت که ببینه!
+? What did you learn from nature when you were small?|بچه بودی از طبیعت چی یاد گرفتی؟
+- That bees don't like to be touched.|این‌که زنبور از دست زدن خوشش نمی‌آد.|A quick lesson! One second, and you remember it for life.|چه درسِ سریعی! یه ثانیه، و تا آخرِ عمر یادته.
+- That everything has its season.|این‌که هر چیزی فصلی داره.|Even sadness. Especially sadness.|حتی غصه. مخصوصاً غصه.
+- Not much. I grew up on the ninth floor.|چیزِ زیادی نه. من طبقه‌ی نهم بزرگ شدم.|Then you know about wind and pigeons. That's a beginning.|پس باد و کبوتر رو می‌شناسی. برای شروع خوبه.
+! If you took a group of children outside for a day, where would you go, and what would you show them?|اگه یه گروه بچه رو یه روز می‌بردی بیرون، کجا می‌رفتین و چی نشونشون می‌دادی؟|I'd come too. I'll be the one asking about the button.|منم می‌اومدم. اونی که از دکمه می‌پرسه منم.
+
+# B1|معامله با همسایه
+? My neighbour's goats ate my only tree. He says goats don't know about borders. What would be a fair solution?|بزهای همسایه‌م تنها درختم رو خورده‌ن. می‌گه بُز از مرز سر در نمی‌آره. راه‌حلِ منصفانه‌ش چیه؟
+- He should pay for the tree.|باید پولِ درخت رو بده.|He offered me a goat. The same goat!|یه بُز بهم پیشنهاد داد. همون بُزه رو!
+- Build a fence together.|با هم یه حصار بسازین.|We built it. We talked for a week. Now we leave the door open.|ساختیمش. یه هفته با هم حرف زدیم. حالا درش رو باز می‌ذاریم.
+- Take the milk until a new tree grows.|تا درختِ نو بزرگ بشه، شیرِ بزها مالِ تو.|Seven years of milk! You should be a judge. Or a cheesemaker.|هفت سال شیر! باید قاضی بشی. یا پنیرساز.
+? How do people in your building solve their problems?|تو ساختمونِ شما مردم مشکلاتشون رو چطور حل می‌کنن؟
+- They write angry notes.|یادداشتِ عصبانی می‌نویسن.|A note can't see your face. That's why it's so brave.|یادداشت صورتت رو نمی‌بینه. برای همین این‌قدر شجاعه.
+- They talk about it on the stairs.|رو پله‌ها درباره‌ش حرف می‌زنن.|Good. Stairs are honest. Everyone is out of breath.|خوبه. پله‌ها راستگون. همه نفسشون گرفته.
+- They complain to the wrong person for years.|سال‌ها پیشِ آدمِ اشتباهی غر می‌زنن.|Ha! My neighbour complained to Princess about me!|ها! همسایه‌م از من پیشِ شاهزاده شکایت کرد!
+! Describe a disagreement that ended well.|یه اختلاف رو توصیف کن که آخرش خوب تموم شد.|That deserves a tea. With the person you disagreed with.|این یه چای می‌طلبه. با همون آدمی که باهاش اختلاف داشتی.
+
+# B1|خوابِ عجیب
+? I dreamed that the desert was full of water and my camels were ships. My grandmother would say it means something. Do dreams mean anything?|خواب دیدم کویر پرِ آب شده و شترهام کشتی‌ان. مامان‌بزرگم بود می‌گفت یه معنی‌ای داره. خواب معنی داره؟
+- No, it's just the brain cleaning up.|نه، فقط مغزه که داره تمیزکاری می‌کنه.|Then my brain has a very strange broom.|پس مغزِ من جاروی خیلی عجیبی داره.
+- Yes, they show what we hide.|آره، چیزهایی رو نشون می‌دن که قایم می‌کنیم.|I'm hiding ships? Maybe I just drank too much tea.|من کشتی قایم کرده‌م؟ شاید فقط زیادی چای خورده بودم.
+- It means you should visit the captain.|یعنی باید بری دیدنِ ناخدا.|I went! He'd dreamed that his boat was a camel!|رفتم! اونم خواب دیده بود قایقش شتر شده!
+? What's the strangest dream you've ever had?|عجیب‌ترین خوابی که دیده‌ای چی بوده؟
+- I could fly.|می‌تونستم پرواز کنم.|Everyone flies in dreams. Why do we ever wake up?|همه تو خواب پرواز می‌کنن. اصلاً چرا بیدار می‌شیم؟
+- I was in class without my trousers.|تو کلاس بودم، بدونِ شلوار.|All over the world! The same dream! We are one people.|تو همه‌ی دنیا! همون خواب! ما همه یه ملتیم.
+- My teeth fell out, and I sold them.|دندون‌هام ریخت و فروختمشون.|To whom?! No, don't tell me. I sleep near the bazaar.|به کی؟! نه، نگو. من نزدیکِ بازار می‌خوابم.
+! Tell me about a dream you still remember.|یه خواب رو تعریف کن که هنوز یادته.|I'll ask Princess what it means. She sighs very wisely.|از شاهزاده می‌پرسم یعنی چی. خیلی حکیمانه آه می‌کشه.
+
+# B1|ساربان و موبایل
+? My son gave me a smartphone. It says I've walked thirty kilometres today and that I should "take a short walk". What should I do with this thing?|پسرم بهم گوشیِ هوشمند داده. می‌گه امروز سی کیلومتر راه رفته‌ای و بهتره «یه پیاده‌رویِ کوتاه» کنی. با این چی‌کار کنم؟
+- Turn off the notifications.|اعلان‌هاش رو خاموش کن.|Can you do it? Oh... the silence! It's back!|تو می‌تونی؟ اوه... سکوت! برگشت!
+- Use it to call your son.|باهاش به پسرت زنگ بزن.|He said, "Dad, you can also text." I said, "I can also shout."|گفت «بابا، پیام هم می‌تونی بدی». گفتم «داد هم می‌تونم بزنم».
+- Take photos of your camels.|از شترهات عکس بگیر.|I took one. It has nine thousand likes. Princess is impossible now.|یکی گرفتم. نُه هزار تا لایک خورده. دیگه نمی‌شه با شاهزاده حرف زد.
+? How many hours a day do you spend with your phone?|تو روزی چند ساعت با گوشیتی؟
+- Two or three hours.|دو سه ساعت.|That's a donkey ride to the next village. Every day!|می‌شه یه خرسواری تا روستای بغلی. هر روز!
+- I'm afraid to check.|می‌ترسم نگاه کنم.|The honest ones always say that.|راستگوها همیشه همین رو می‌گن.
+- Less than before, because I put it in another room.|کمتر از قبل، چون می‌ذارمش یه اتاقِ دیگه.|Clever! Like tying a camel far from the kitchen.|زرنگی! مثلِ بستنِ شتر، دور از آشپزخونه.
+! What would you do with one extra hour every day?|اگه هر روز یه ساعت اضافه داشتی چی‌کار می‌کردی؟|You have it already. It's in your pocket, and it glows.|همین الان هم داریش. تو جیبته و نور می‌ده.
+
+# B1|پیشگویی از ماسه
+? People pay me to read their future in the sand. I only look at their shoes! What do your shoes say about you?|مردم بهم پول می‌دن که آینده‌شون رو تو ماسه بخونم. من فقط به کفششون نگاه می‌کنم! کفشِ تو چی درباره‌ت می‌گه؟
+- That I walk a lot.|این‌که زیاد راه می‌رم.|And more on the right side. You carry a bag, don't you?|بیشتر هم سمتِ راست. کیف دستت می‌گیری، نه؟
+- That I need new ones.|این‌که کفشِ نو لازم دارم.|I see a journey... to a shoe shop.|یه سفر می‌بینم... به کفش‌فروشی.
+- That I dress in the dark.|این‌که تو تاریکی لباس می‌پوشم.|Two different socks! The sand never lies.|دو تا جورابِ لنگه‌به‌لنگه! ماسه هیچ‌وقت دروغ نمی‌گه.
+? Would you like to know your future if you could?|اگه می‌شد، دوست داشتی آینده‌ت رو بدونی؟
+- Yes, to be ready for it.|آره، که براش آماده باشم.|Nobody is ever ready. They just learn to dance quickly.|هیچ‌کس هیچ‌وقت آماده نیست. فقط یاد می‌گیرن زود برقصن.
+- No, I'd stop enjoying today.|نه، دیگه از امروز لذت نمی‌بردم.|A melon tastes best when you don't know if it's sweet.|خربزه وقتی ندونی شیرینه یا نه، خوشمزه‌تره.
+- Only the football results.|فقط نتیجه‌ی فوتبال‌ها رو.|The coach's team will lose. That's free of charge.|تیمِ مربی می‌بازه. این یکی مجانی بود.
+! Where do you see yourself in five years?|پنج سالِ دیگه خودت رو کجا می‌بینی؟|I see it too. And better shoes.|منم می‌بینم. با کفشِ بهتر.
+
+# B1|روزه‌ی سکوت
+? A man came here from the city and didn't speak for ten days. On the last day he said one word. Can you guess it?|یه آقایی از شهر اومد این‌جا و ده روز حرف نزد. روزِ آخر یه کلمه گفت. می‌تونی حدس بزنی؟
+- "Thanks."|«ممنون.»|That's a beautiful guess. No. It was "kebab".|چه حدسِ قشنگی. نه. گفت «کباب».
+- "Wow."|«وای.»|He said that with his eyes on the third day.|اون رو روزِ سوم با چشم‌هاش گفت.
+- "Finally!"|«بالاخره!»|Ha! That was me, when he started talking again. No, before!|ها! اون رو من گفتم. وقتی حرف زد... نه، قبلش!
+? Could you be silent for a whole day?|می‌تونی یه روزِ کامل ساکت باشی؟
+- Never! I even talk in my sleep.|هیچ‌وقت! من تو خواب هم حرف می‌زنم.|Then the desert would learn a lot from you.|پس کویر خیلی چیزها ازت یاد می‌گرفت.
+- Yes, I think I'd enjoy it.|آره، فکر کنم خوشم می‌اومد.|The first hour is loud. All the noise is inside. Then it gets clear.|ساعتِ اولش پرسروصداست. همه‌ی صداها توی خودته. بعد صاف می‌شه.
+- Only if everybody else was silent too.|فقط اگه بقیه هم ساکت بودن.|That's called four o'clock in the morning. It's free.|اسمش ساعتِ چهارِ صبحه. مجانیه.
+! When is silence comfortable for you, and when is it not?|سکوت کِی برات راحته و کِی نیست؟|You explained that well. Let's have ten seconds of the good one.|خوب توضیح دادی. بیا ده ثانیه از اون خوبش رو داشته باشیم.
+
+# B1|بارِ اضافه
+? A trader put too much on Biscuit, and he sat down and refused to move. The man was furious. Who was right?|یه تاجر زیادی بارِ بیسکوییت کرد، اونم نشست و تکون نخورد. طرف خیلی عصبانی شد. حق با کی بود؟
+- Biscuit, of course.|معلومه، بیسکوییت.|He didn't shout, and he didn't explain. He just sat down. I admire that.|نه داد زد، نه توضیح داد. فقط نشست. تحسینش می‌کنم.
+- The trader. He paid for it.|تاجره. پولش رو داده بود.|He paid for a camel, not for a mountain.|پولِ شتر داده بود، نه پولِ کوه.
+- You should have stopped him earlier.|تو باید زودتر جلوش رو می‌گرفتی.|...Yes. That's the one I think about at night.|...آره. شب‌ها به همین فکر می‌کنم.
+? Do people ever put too much on you?|تا حالا شده مردم زیادی بار رو دوشت بذارن؟
+- Yes, and I don't know how to say no.|آره، و بلد نیستم نه بگم.|Learn from Biscuit. No words. Just sit.|از بیسکوییت یاد بگیر. بدونِ حرف. فقط بشین.
+- Sometimes, but I tell them.|گاهی، ولی بهشون می‌گم.|Good. A straw is light. It's the last one that breaks you.|خوبه. پرِ کاه سبکه. اون آخریشه که کمر رو می‌شکنه.
+- I put most of it on myself.|بیشترش رو خودم رو دوشِ خودم می‌ذارم.|Then you're the trader and the camel. Sit down together. Talk.|پس هم تاجری، هم شتر. با هم بشینین. حرف بزنین.
+! What helps you when you have too much to do?|وقتی کارت خیلی زیاده چی کمکت می‌کنه؟|Take one thing off your back today. Only one. Feel the difference.|امروز یه چیز رو از دوشت بردار. فقط یکی. فرقش رو حس کن.
+
+# B1|موسیقیِ بیابان
+? I sing to my camels while we walk. If I sing fast, they walk fast. What should I sing when we're going home?|موقعِ راه رفتن برای شترهام آواز می‌خونم. تند بخونم، تند می‌رن. وقتی داریم برمی‌گردیم خونه چی بخونم؟
+- Something fast! They want their dinner.|یه چیزِ تند! شامشون رو می‌خوان.|I tried. We arrived before the song was over.|امتحان کردم. قبل از تموم شدنِ آهنگ رسیدیم.
+- Something slow, to enjoy the way.|یه چیزِ آروم، که از راه لذت ببرین.|Yes. The road home is short even when it's long.|آره. راهِ خونه حتی وقتی درازه، کوتاهه.
+- Whatever your mother used to sing.|همونی که مامانت می‌خوند.|...I only know half of the words. The camels know the rest.|...من فقط نصفِ کلمه‌هاش رو بلدم. بقیه‌ش رو شترها بلدن.
+? Do you sing when nobody can hear you?|وقتی کسی صدات رو نمی‌شنوه آواز می‌خونی؟
+- Yes, in the car.|آره، تو ماشین.|A car is a small desert with doors. Good place.|ماشین یه کویرِ کوچیکِ دردارـه. جای خوبیه.
+- No, my voice is terrible.|نه، صدام افتضاحه.|So is mine! The hedgehog leaves, but the stars stay.|مالِ منم! جوجه‌تیغی می‌ره، ولی ستاره‌ها می‌مونن.
+- Yes, and I forget that the window is open.|آره، یادم هم می‌ره که پنجره بازه.|Then somebody in your street is smiling every evening.|پس هر شب یکی تو کوچه‌تون داره لبخند می‌زنه.
+! Tell me about a song from your childhood.|از یه آهنگِ بچگیت بگو.|Hum it to me one day. I'll teach it to Princess.|یه روز برام زمزمه‌ش کن. به شاهزاده یادش می‌دم.
+
+# B1|چراغِ کوچه
+? In the desert we leave a lamp outside all night, for people who are lost. Nobody has come for a month. Should I keep lighting it?|تو کویر کلِ شب یه چراغ بیرون روشن می‌ذاریم، برای کسایی که گم شده‌ن. یه ماهه هیچ‌کس نیومده. باز هم روشنش کنم؟
+- Yes, someone might need it tonight.|آره، شاید امشب یکی لازمش داشته باشه.|That's what my father said, every night for fifty years. Eleven people came.|بابام پنجاه سال هر شب همین رو می‌گفت. یازده نفر اومدن.
+- Once a week is enough.|هفته‌ای یه بار کافیه.|And if they get lost on the other six days?|اگه تو اون شش روزِ دیگه گم بشن چی؟
+- Maybe they saw it from far away and found their way.|شاید از دور دیدنش و راهشون رو پیدا کردن.|I'd never thought of that! So the empty nights may be the full ones!|هیچ‌وقت به این فکر نکرده بودم! پس شاید شب‌های خالی همون شب‌های پر باشن!
+? Who has been a lamp for you?|کی برای تو چراغ بوده؟
+- My mother.|مامانم.|Mothers are lamps that also ask if you've eaten.|مامان‌ها چراغ‌هایی‌ان که می‌پرسن غذا هم خوردی یا نه.
+- A teacher I had.|یه معلمی که داشتم.|Teachers never know which light reached whom.|معلم‌ها هیچ‌وقت نمی‌فهمن کدوم نورشون به کی رسیده.
+- A friend who answered the phone at three in the morning.|رفیقی که ساعتِ سه‌ی صبح گوشی رو برداشت.|Keep that friend close. Oil is expensive, and they burned theirs for you.|اون رفیق رو نزدیک نگه دار. نفت گرونه و اون مالِ خودش رو برات سوزوند.
+! How could you be a lamp for somebody this week?|این هفته چطور می‌تونی برای کسی چراغ باشی؟|Good. It doesn't have to be big. It only has to be on.|خوبه. لازم نیست بزرگ باشه. فقط باید روشن باشه.
+
+# B2|پیشرفت
+? They're building a road through the desert. Hospitals will be closer, but the silence will be gone. Should I be glad?|دارن از وسطِ کویر جاده می‌کِشن. بیمارستان نزدیک‌تر می‌شه، ولی سکوت از بین می‌ره. باید خوشحال باشم؟
+- Yes. Hospitals save lives.|آره. بیمارستان جون نجات می‌ده.|My brother would have lived with that road. I know. I still hear the machines.|با اون جاده داداشم زنده می‌موند. می‌دونم. باز هم صدای ماشین‌ها تو گوشمه.
+- You can be glad and sad at the same time.|می‌تونی هم خوشحال باشی، هم غمگین.|Two camels tied to one rope. They walk. Not straight, but they walk.|دو تا شتر به یه طناب. راه می‌رن. نه صاف، ولی می‌رن.
+- It depends on who decided it, and whether they asked you.|بستگی داره کی تصمیم گرفته و از تو پرسیده‌ن یا نه.|A young man asked me to sign. Then he asked what my name was.|یه جوونی ازم خواست امضا کنم. بعد پرسید اسمم چیه.
+? Is there progress that you'd undo if you could?|پیشرفتی هست که اگه می‌تونستی برش می‌گردوندی؟
+- Social media, probably.|احتمالاً شبکه‌های اجتماعی.|Princess would lose nine thousand friends.|شاهزاده نُه هزار تا رفیق از دست می‌داد.
+- Cars in the middle of cities.|ماشین تو مرکزِ شهرها.|My grandfather crossed the big square with a hundred sheep. Try that now.|بابابزرگم با صد تا گوسفند از میدونِ بزرگ رد می‌شد. الان امتحان کن.
+- None. I'd rather learn to use it better.|هیچ‌کدوم. ترجیح می‌دم یاد بگیرم درست‌تر ازش استفاده کنم.|A harder answer than it sounds. Fire was new once, too.|جوابِ سخت‌تریه از اونی که به نظر می‌آد. آتیش هم یه زمانی تازه بود.
+! What has improved in your lifetime, and what has got worse?|تو عمرِ تو چی بهتر شده و چی بدتر؟|I'll walk along the new road and think about it. Slowly, on the side.|رو جاده‌ی نو قدم می‌زنم و بهش فکر می‌کنم. آروم، از کنار.
+
+# B2|صبر یا ترس؟
+? People call me patient. But sometimes I wonder if I'm only afraid of change. How can you tell the difference?|مردم بهم می‌گن صبور. ولی گاهی فکر می‌کنم فقط از تغییر می‌ترسم. فرقش رو از کجا می‌شه فهمید؟
+- If you're calm, it's patience.|اگه آرومی، صبره.|My hands are calm. My stomach is having a different conversation.|دستام آرومن. شکمم داره یه حرفِ دیگه می‌زنه.
+- Ask yourself what you're waiting for.|از خودت بپرس منتظرِ چی هستی.|...Rain, I think. And a letter. The rain is more likely.|...فکر کنم بارون. و یه نامه. احتمالِ بارون بیشتره.
+- Patience has a direction. Fear just stands still.|صبر یه جهتی داره. ترس فقط سرِ جاش وامی‌سته.|Then on Mondays I'm patient, and from Tuesday on, I'm furniture.|پس من دوشنبه‌ها صبورم، از سه‌شنبه به بعد اثاثیه‌م.
+? What have you been putting off because of fear?|چی رو از ترس عقب انداخته‌ای؟
+- A difficult conversation.|یه گفت‌وگوی سخت.|Have it while walking. Words come easier when nobody has to look.|موقعِ راه رفتن حرفش رو بزن. وقتی لازم نباشه نگاه کنی، حرف راحت‌تر می‌آد.
+- A big change in my life.|یه تغییرِ بزرگ تو زندگیم.|Big changes are only small ones that arrived together.|تغییرِ بزرگ همون تغییرهای کوچیکه که با هم رسیده‌ن.
+- I'd rather not say, but I know exactly what it is.|ترجیح می‌دم نگم، ولی دقیقاً می‌دونم چیه.|Then half the work is done. The other half can wait until after tea.|پس نصفِ کار انجام شده. نصفِ دیگه‌ش می‌مونه برای بعد از چای.
+! Tell me about a time when waiting was the right thing to do.|از یه وقتی بگو که صبر کردن کارِ درستی بود.|I'll remember that on Tuesday.|سه‌شنبه یادم می‌آد.
+
+# B2|شادی
+? A researcher asked me to rate my happiness from one to ten. I asked her, "Before lunch or after?" Can happiness be measured?|یه پژوهشگر ازم خواست به خوشحالیم از یک تا ده نمره بدم. پرسیدم «قبل از ناهار یا بعدش؟». خوشحالی رو می‌شه اندازه گرفت؟
+- Roughly, yes.|تقریباً، آره.|She wrote "six". I was a seven, but the hedgehog had just bitten me.|نوشت «شش». هفت بودم، ولی جوجه‌تیغی تازه گازم گرفته بود.
+- No, it changes every minute.|نه، هر دقیقه عوض می‌شه.|Like the colour of that hill. Look now... and now.|مثلِ رنگِ اون تپه. حالا نگاه کن... حالا هم.
+- The moment you measure it, you start worrying about it.|همون لحظه‌ای که اندازه‌ش می‌گیری، نگرانش می‌شی.|Yes! I was perfectly fine until she asked!|آره! تا نپرسیده بود حالم کاملاً خوب بود!
+? What makes an ordinary day a good one for you?|چی باعث می‌شه یه روزِ معمولی برات روزِ خوبی باشه؟
+- Finishing something.|این‌که یه کاری رو تموم کنم.|Even a small thing. I fixed a rope today. I've been smiling since ten.|حتی یه کارِ کوچیک. امروز یه طناب درست کردم. از ساعتِ ده دارم لبخند می‌زنم.
+- Laughing with someone.|خندیدن با یکی.|A good laugh is like shade. You carry it with you for hours.|خنده‌ی خوب مثلِ سایه‌ست. ساعت‌ها همراهته.
+- Not noticing the time at all.|این‌که اصلاً متوجهِ زمان نشم.|Then we've just had a good hour, you and I.|پس من و تو همین الان یه ساعتِ خوب داشتیم.
+! When were you last happy without a reason?|آخرین بار کِی بی‌دلیل خوشحال بودی؟|"Without a reason" is the best reason I know.|«بی‌دلیل» بهترین دلیلیه که می‌شناسم.
+
+# B2|حرفِ پدر
+? My father taught me never to cry. When Princess's calf died, I cried in front of everyone, and the sky didn't fall. Do we teach boys the wrong things?|بابام یادم داد هیچ‌وقت گریه نکنم. وقتی بچه‌ی شاهزاده مُرد، جلوی همه گریه کردم و آسمون هم به زمین نیومد. به پسرها چیزِ اشتباهی یاد می‌دیم؟
+- Yes, everyone should be allowed to cry.|آره، همه باید اجازه‌ی گریه داشته باشن.|An old friend sat down next to me and cried too. We're both seventy.|یه رفیقِ قدیمی نشست کنارم و اونم گریه کرد. هر دومون هفتاد سالمونه.
+- Your father was probably protecting you.|احتمالاً بابات می‌خواسته ازت محافظت کنه.|He was. With the only coat he had. It was just the wrong size.|آره. با تنها پالتویی که داشت. فقط سایزش درست نبود.
+- Things are slowly changing, I think.|فکر کنم کم‌کم داره عوض می‌شه.|My grandson cries, laughs and eats, all in one minute. He's very healthy!|نوه‌م تو یه دقیقه گریه می‌کنه، می‌خنده و غذا می‌خوره. خیلی سالمه!
+? What did you have to unlearn from your childhood?|از بچگیت چی رو مجبور شدی از یاد ببری؟
+- That I must always please people.|این‌که همیشه باید همه رو راضی نگه دارم.|Even the sun can't please everyone. Ask the umbrella man.|حتی خورشید هم نمی‌تونه همه رو راضی کنه. از چترفروش بپرس.
+- That asking for help is weakness.|این‌که کمک خواستن ضعفه.|Four camels carry what one can't. Nobody calls them weak.|چهار تا شتر باری رو می‌برن که یکی نمی‌تونه. کسی هم بهشون نمی‌گه ضعیف.
+- That children should be seen and not heard.|این‌که بچه باید دیده بشه، ولی صداش درنیاد.|And here you are, talking to me. I hear you very well.|و الان این‌جایی و داری باهام حرف می‌زنی. صدات رو خیلی خوب می‌شنوم.
+! What would you teach a child that nobody taught you?|چی رو به یه بچه یاد می‌دادی که هیچ‌کس به تو یاد نداد؟|Tell them soon. Children grow in the time it takes to boil water.|زود بهش بگو. بچه‌ها اندازه‌ی جوش اومدنِ آب بزرگ می‌شن.
+
+# B2|راستِ گردشگر
+? Tourists photograph my "simple, happy life" and then go back to their hotels. Nobody photographs the unpaid bills. Does that bother you?|توریست‌ها از «زندگیِ ساده و شادِ» من عکس می‌گیرن و برمی‌گردن هتلشون. هیچ‌کس از قبض‌های پرداخت‌نشده عکس نمی‌گیره. این تو رو اذیت می‌کنه؟
+- A bit. They see what they want to see.|یه کم. چیزی رو می‌بینن که دلشون می‌خواد.|One of them told me I was lucky to have nothing. I looked at his watch.|یکیشون بهم گفت خوش به حالت که هیچی نداری. به ساعتش نگاه کردم.
+- They probably mean well.|احتمالاً قصدِ بدی ندارن.|They do. They send me the photos, too. I look very poor and very happy.|ندارن. عکس‌ها رو هم برام می‌فرستن. توشون خیلی فقیرم و خیلی خوشحال.
+- We do the same with each other online.|ما هم تو اینترنت با همدیگه همین کار رو می‌کنیم.|Ha! So we're all tourists in each other's tents.|ها! پس همه‌مون توریستِ چادرهای همدیگه‌ایم.
+? What do people often get wrong about your life?|مردم بیشتر چه چیزی رو درباره‌ی زندگیت اشتباه می‌فهمن؟
+- They think it's easier than it is.|فکر می‌کنن آسون‌تر از اونیه که هست.|From far away, every hill looks smooth.|از دور هر تپه‌ای صافه.
+- They think I'm always sure of myself.|فکر می‌کنن همیشه به خودم مطمئنم.|You hide it well. So do I. We could start a club.|خوب قایمش می‌کنی. منم همین‌طور. می‌تونیم یه انجمن بزنیم.
+- They never ask, so they never know.|هیچ‌وقت نمی‌پرسن، پس هیچ‌وقت نمی‌فهمن.|I'm asking. Sit down, and start anywhere.|من دارم می‌پرسم. بشین، از هر جا خواستی شروع کن.
+! Describe your real, unposed ordinary life in a few sentences.|زندگیِ معمولی و واقعیت رو، بدونِ ژست، تو چند جمله توصیف کن.|That's a better picture than any on their cameras.|این از هر عکسی که تو دوربینشونه قشنگ‌تره.
+
+# B2|آب
+? In my grandfather's time, two villages fought over one well for thirty years. Will the wars of the future be about water?|زمانِ بابابزرگم دو تا روستا سی سال سرِ یه چاه جنگیدن. جنگ‌های آینده سرِ آبه؟
+- I'm afraid so.|متأسفانه آره.|Then we should teach every child what a dry mouth feels like. Once.|پس باید به هر بچه‌ای یاد بدیم دهنِ خشک چه حسی داره. یه بار.
+- No, technology will solve it.|نه، تکنولوژی حلش می‌کنه.|I hope so. I've seen a machine that makes water from air. It was thirsty for money.|امیدوارم. یه دستگاه دیدم که از هوا آب می‌گیره. خودش تشنه‌ی پول بود.
+- Maybe, unless we learn to share before we're desperate.|شاید، مگه این‌که قبل از بیچارگی یاد بگیریم تقسیمش کنیم.|The two villages did, in the end. A girl from one married a boy from the other.|اون دو تا روستا آخرش یاد گرفتن. دخترِ این یکی با پسرِ اون یکی عروسی کرد.
+? What do you waste without thinking?|چی رو بدونِ فکر هدر می‌دی؟
+- Water, in long showers.|آب، با دوش‌های طولانی.|I wash with one bucket. It teaches you which parts are important.|من با یه سطل خودم رو می‌شورم. یادت می‌ده کجاها مهمن.
+- Time, mostly.|بیشتر وقت.|Time isn't wasted if you were happy. If you weren't... yes, that's a leak.|اگه خوشحال بوده‌ای، وقتت هدر نرفته. اگه نه... آره، اون نشتیه.
+- Food that I buy and forget.|غذایی که می‌خرم و یادم می‌ره.|The hedgehog would like your address.|جوجه‌تیغی نشونیت رو می‌خواد.
+! What could your neighbourhood share instead of everyone buying their own?|محله‌تون به‌جای این‌که هر کی یکی بخره، چی رو می‌تونه شریکی استفاده کنه؟|Start with one thing and one neighbour. That's how wells begin.|با یه چیز و یه همسایه شروع کن. چاه‌ها همین‌جوری شروع می‌شن.
+
+# B2|بخشیدن
+? A man stole my best camel twenty years ago. Last week he came back, old and ill, and asked for tea. What would you have done?|بیست سال پیش یه مردی بهترین شترم رو دزدید. هفته‌ی پیش پیر و مریض برگشت و چای خواست. تو بودی چی‌کار می‌کردی؟
+- I'd have sent him away.|ردش می‌کردم بره.|I stood up to do it. But the kettle was already singing.|پا شدم که همین کار رو بکنم. ولی کتری از قبل داشت قل می‌زد.
+- I'd have given him tea and asked him why.|بهش چای می‌دادم و می‌پرسیدم چرا.|I did. He said, "My daughter was ill." I'd have given him two camels for that.|پرسیدم. گفت «دخترم مریض بود». برای همچین چیزی دو تا شتر بهش می‌دادم.
+- Tea isn't forgiveness. You can offer one without the other.|چای که بخشش نیست. می‌شه یکی رو بدونِ اون یکی داد.|...I gave him the first that evening. The second took until morning.|...اولی رو همون غروب بهش دادم. دومی تا صبح طول کشید.
+? Is forgiving the same as forgetting?|بخشیدن همون فراموش کردنه؟
+- No, you can forgive and remember.|نه، می‌شه بخشید و یادت بمونه.|I remember every hair of that camel.|تک‌تکِ موهای اون شتر یادمه.
+- Forgetting is easier with time.|فراموش کردن با گذشتِ زمان آسون‌تر می‌شه.|Sand covers everything. But the wind can change.|ماسه روی همه‌چی رو می‌پوشونه. ولی باد ممکنه عوض بشه.
+- Forgiving is deciding not to carry it any more.|بخشیدن یعنی تصمیم بگیری دیگه بارش رو نکشی.|I felt it in my back. Truly. I slept until seven.|تو کمرم حسش کردم. جدی. تا هفت خوابیدم.
+! Is it easier for you to forgive others or yourself? Why?|بخشیدنِ بقیه برات آسون‌تره یا خودت؟ چرا؟|Pour yourself a tea tonight, too. You've come a long way.|امشب برای خودت هم یه چای بریز. راهِ درازی اومده‌ای.
+
+# C1|جای پا
+? By evening the wind has erased every footprint I made today. Some people find that sad; I find it a relief. Which are you?|تا غروب باد همه‌ی ردپاهای امروزم رو پاک کرده. بعضی‌ها این رو غمگین می‌دونن، من حسِ سبکی می‌کنم. تو کدومی؟
+- Sad. I'd like to leave something behind.|غمگین. دوست دارم یه چیزی از خودم به جا بذارم.|So did the man who carved his name on that rock. Nobody can read it now, but he had a lovely afternoon.|اون آقایی هم که اسمش رو رو اون سنگ کند همین رو می‌خواست. دیگه خونده نمی‌شه، ولی عصرِ قشنگی داشته.
+- Relieved. It takes the pressure off.|سبک می‌شم. فشار رو از رو آدم برمی‌داره.|Walk badly, fall over, dance. By six o'clock it never happened.|کج راه برو، بیفت، برقص. تا ساعتِ شش انگار نه انگار.
+- It depends whether anyone was walking beside me.|بستگی داره کسی کنارم راه می‌رفته یا نه.|Then the track is in two memories, and no wind can reach it there.|پس رد تو دو تا خاطره‌ست و هیچ بادی دستش بهش نمی‌رسه.
+? What do you suppose will remain of you that you don't even know about?|فکر می‌کنی چی از تو می‌مونه که خودت هم ازش خبر نداری؟
+- Some small habit that somebody copied from me.|یه عادتِ کوچیک که یکی از من یاد گرفته.|My father folded his scarf in three. My granddaughter does it. She never met him.|بابام شالش رو سه‌لا تا می‌کرد. نوه‌م هم همین کار رو می‌کنه. هیچ‌وقت هم ندیده بودش.
+- A sentence I said once and forgot.|یه جمله که یه بار گفتم و یادم رفت.|Be careful with your sentences, then. Seeds don't ask permission.|پس مواظبِ جمله‌هات باش. دونه از کسی اجازه نمی‌گیره.
+- I find I don't mind not knowing.|می‌بینم با ندونستنش مشکلی ندارم.|There. That's the sound of somebody putting down a heavy bag.|آها. این صدای کسیه که یه ساکِ سنگین رو گذاشت زمین.
+! What has someone left in you, perhaps without knowing it?|کسی چی رو در تو به جا گذاشته، شاید بدونِ این‌که خودش بدونه؟|If you can still tell them, do. If not, you've just told the desert, and it listens.|اگه هنوز می‌تونی، بهش بگو. اگه نه، الان به کویر گفتی و کویر گوش می‌ده.
+
+# C1|حقیقت و قصه
+? Every caravan told the story of the ghost lamp differently, and every version was, somehow, true. How is that possible?|هر کاروانی قصه‌ی چراغِ روح‌زده رو یه جور تعریف می‌کرد و همه‌شون هم یه جورایی راست بود. چطور ممکنه؟
+- They were all afraid of the same thing.|همه‌شون از یه چیز می‌ترسیدن.|Yes. The dark was the same. Only the lamp changed its colour.|آره. تاریکی همون بود. فقط چراغ رنگ عوض می‌کرد.
+- A story can be true without being accurate.|یه قصه می‌تونه راست باشه، بدونِ این‌که دقیق باشه.|My cousin's stories are accurate and completely dead.|قصه‌های پسرعموم دقیقن و کاملاً بی‌جون.
+- Perhaps each of them needed a slightly different ghost.|شاید هر کدومشون یه روحِ کمی متفاوت لازم داشتن.|Mine looked like my brother, and it always told me to go to bed.|مالِ من شبیهِ داداشم بود و همیشه می‌گفت برو بخواب.
+? Is there a story you tell about yourself that isn't quite accurate any more?|قصه‌ای هست که درباره‌ی خودت تعریف می‌کنی ولی دیگه خیلی دقیق نیست؟
+- That I'm shy. I don't think I am now.|این‌که خجالتی‌ام. فکر نکنم دیگه باشم.|You've been talking to a stranger with four camels. I'd retire that one.|داری با یه غریبه‌ی چهارشتره حرف می‌زنی. به نظرم اون قصه رو بازنشسته کن.
+- That I'm fine on my own.|این‌که تنهایی از پسِ خودم برمی‌آم.|A good coat, that one. Heavy in summer, though.|پالتوی خوبیه. ولی تابستون‌ها سنگینه.
+- I'd have to ask people who knew me before.|باید از کسایی بپرسم که قبلاً می‌شناختنم.|Careful. They'll remember a person you've already forgiven.|مواظب باش. اون‌ها آدمی رو یادشونه که تو خودت بخشیده‌ایش.
+! Tell me a family story that has probably grown a little over the years.|یه قصه‌ی خونوادگی بگو که احتمالاً تو این سال‌ها یه کم بزرگ‌تر شده.|Don't correct it. It's still growing.|درستش نکن. هنوز داره رشد می‌کنه.
+
+# C1|کافی بودن
+? A rich man told me he'd stop working once he had enough. That was thirty years and three houses ago. What is "enough", and who tells us?|یه مردِ پولدار بهم گفت وقتی به اندازه‌ی کافی داشته باشم دیگه کار نمی‌کنم. این مالِ سی سال و سه تا خونه پیشه. «کافی» چقدره و کی بهمون می‌گه؟
+- Nobody tells us. That's the problem.|هیچ‌کس نمی‌گه. مشکل همینه.|The camel does it well. She drinks, she lifts her head, and she's done.|شتر خوب بلده. می‌نوشه، سرش رو بلند می‌کنه و تمام.
+- Enough is a little more than you have now, always.|«کافی» همیشه یه کم بیشتر از چیزیه که الان داری.|Like the lake on the horizon. I've chased that one too.|مثلِ دریاچه‌ی تو افق. منم دنبالِ اون دویده‌م.
+- You find out when you give something away and don't miss it.|وقتی می‌فهمی که چیزی رو ببخشی و جای خالیش رو حس نکنی.|I gave away a carpet last winter. I'd forgotten I had it until I felt lighter.|زمستونِ پارسال یه فرش بخشیدم. یادم رفته بود دارمش، تا وقتی که سبک‌تر شدم.
+? In which part of your life do you already have enough?|تو کدوم بخشِ زندگیت همین الان هم به اندازه‌ی کافی داری؟
+- Friends. A few, but good ones.|دوست. کم، ولی خوب.|Then you're richer than the man with three houses. He eats alone in all of them.|پس از اون مردِ سه‌خونه پولدارتری. تو هر سه تاش تنها غذا می‌خوره.
+- Things. I could stop buying tomorrow.|وسایل. از فردا می‌تونم دیگه چیزی نخرم.|"Could." I like that small, honest word.|«می‌تونم». از این کلمه‌ی کوچیکِ راستگو خوشم می‌آد.
+- I'm not sure I've ever asked myself.|مطمئن نیستم تا حالا از خودم پرسیده باشم.|Then the question is your souvenir. It weighs nothing.|پس سوغاتیِ این سفرت همین سؤاله. هیچ وزنی هم نداره.
+! What would change if you decided, today, that you had enough?|اگه همین امروز تصمیم می‌گرفتی که به اندازه‌ی کافی داری، چی عوض می‌شد؟|Sleep on that, under the big roof. Goodnight, my friend.|امشب زیرِ این سقفِ بزرگ بهش فکر کن. شب به‌خیر، رفیق.
+
+# B1|درختِ تنها
+? That tree is the only one for thirty kilometres. Travellers tie pieces of cloth to it and make a wish. Would you do that?|اون درخت تا سی کیلومتر تنها درخته. مسافرها بهش پارچه می‌بندن و آرزو می‌کنن. تو این کار رو می‌کردی؟
+- Yes, why not?|آره، چرا که نه؟|Tie it loosely. The tree has to breathe too.|شُل ببند. درخت هم باید نفس بکشه.
+- No, I don't believe in it.|نه، اعتقادی ندارم.|Neither does the tree. But it likes the company.|درخت هم نداره. ولی از هم‌نشینی خوشش می‌آد.
+- I'd rather give it some water.|ترجیح می‌دم بهش آب بدم.|In forty years, you're the second person to say that. The first one was my wife.|تو چهل سال دومین نفری هستی که این رو می‌گه. اولی زنم بود.
+? Why do you think it's still alive, when all the others have died?|به نظرت چرا هنوز زنده‌ست، وقتی بقیه همه خشک شده‌ن؟
+- Its roots must be very deep.|ریشه‌هاش باید خیلی عمیق باشن.|Yes. What you see is small. What holds it up is bigger than my tent.|آره. چیزی که می‌بینی کوچیکه. چیزی که سرِ پا نگهش داشته از چادرم بزرگ‌تره.
+- Because people look after it.|چون مردم مراقبشن.|Three cups a day, from every caravan. Nobody told us to do it.|از هر کاروانی روزی سه تا لیوان. هیچ‌کس هم بهمون نگفته بود.
+- Maybe it's simply too stubborn to die.|شاید فقط زیادی لجبازه که بمیره.|Ha! Then we're family, that tree and I.|ها! پس من و اون درخت فامیلیم.
+! What gives you strength when things are dry and difficult?|وقتی همه‌چی خشک و سخته، چی بهت قدرت می‌ده؟|Those are your roots, then. Water them on the good days.|پس ریشه‌هات همونان. روزهای خوب بهشون آب بده.

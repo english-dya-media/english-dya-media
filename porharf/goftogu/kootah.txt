@@ -108,6 +108,83 @@ bye|Wait, take some food! Just a little pot.|صبر کن، یه کم غذا بب
 bye|Go safely, my dear. I'll watch from the window.|به سلامت عزیزم. از پنجره نگات می‌کنم.
 bye|Call me when you get home!|رسیدی خونه زنگ بزن!
 bye|Come back soon. And bring your appetite.|زود برگرد. اشتهات رو هم بیار.
+# kami
+again|My hungry friend! Come closer to the fire.|رفیقِ گرسنه‌م! بیا نزدیک‌ترِ آتیش.
+again|I kept the best tomato for you.|بهترین گوجه رو برات نگه داشتم.
+again|You smelled it from the bridge, didn't you?|از رو پل بوش به دماغت خورد، نه؟
+again|Good timing! The rice has just finished resting.|چه به موقع! برنج تازه دم کشیده.
+again|Look, mother! My best customer!|ببین مامان! بهترین مشتریم!
+again|Sit, sit! Talk to me while I turn the kebabs.|بشین، بشین! تا کباب‌ها رو برمی‌گردونم باهام حرف بزن.
+bye|Go slowly. You're full.|آروم برو. سیری.
+bye|Tell your friends! But not my brother.|به رفیق‌هات بگو! ولی به داداشم نه.
+bye|Take this bread with you. No, take two!|این نون رو با خودت ببر. نه، دو تا ببر!
+bye|Next time, bring a bigger stomach!|دفعه‌ی بعد یه شکمِ بزرگ‌تر بیار!
+# nakhoda
+again|Look who the waves brought back!|ببین موج‌ها کی رو برگردوندن!
+again|You're just in time. The tide is low, and the tea is high.|درست به موقع. آبِ دریا پایینه، چای هم تا لبه‌ی لیوان.
+again|Admiral, wake up! We have a guest.|دریاسالار، پاشو! مهمون داریم.
+again|My boat asked about you this morning.|قایقم امروز صبح حالت رو می‌پرسید.
+again|Come aboard! Watch the wet step.|بیا بالا! مواظبِ پله‌ی خیس باش.
+again|I have a new story, and it's almost true.|یه قصه‌ی تازه دارم، تقریباً هم راسته.
+bye|Keep your feet dry!|پاهات خشک بمونه!
+bye|If you get lost, follow the bird.|اگه گم شدی، دنبالِ پرنده برو.
+bye|Say hello to the land for me.|از طرفِ من به خشکی سلام برسون.
+bye|Come back with the next wave!|با موجِ بعدی برگرد!
+# poolad
+again|My star player! We lost again, but I'm happy to see you.|بازیکنِ ستاره‌م! باز هم باختیم، ولی خوشحالم می‌بینمت.
+again|You're back! Did you stretch?|برگشتی! نرمش کردی؟
+again|Catch! ... OK, next time use your hands.|بگیر! ... باشه، دفعه‌ی بعد از دستات استفاده کن.
+again|I was just drawing a new plan. It's a circle.|داشتم یه نقشه‌ی تازه می‌کشیدم. یه دایره‌ست.
+again|There you are! The bench was too quiet.|اومدی! نیمکت زیادی ساکت بود.
+again|Hello, champion! Orange?|سلام، قهرمان! پرتقال؟
+bye|Same time tomorrow! Bring your legs!|فردا همین ساعت! پاهات رو هم بیار!
+bye|Run home! No? OK, walk quickly.|تا خونه بدو! نه؟ باشه، تند راه برو.
+bye|You won today. I saw it.|امروز تو بردی. خودم دیدم.
+bye|Rest well. That's an order from the coach!|خوب استراحت کن. دستورِ مربیه!
+# niloofar
+again|Oh good, a real person! I've had emails all day.|چه خوب، یه آدمِ واقعی! از صبح فقط ایمیل داشتم.
+again|Come in! The printer is asleep, so speak quietly.|بیا تو! پرینتر خوابه، یواش حرف بزن.
+again|I have five minutes. For you, I have ten.|پنج دقیقه وقت دارم. برای تو، ده دقیقه.
+again|Your chair is free. Yes, the noisy one.|صندلیت خالیه. آره، همون پرسروصداهه.
+again|Perfect! You've saved me from a meeting.|عالیه! از یه جلسه نجاتم دادی.
+again|Henry has a new leaf. Look! Now, sit down.|هنری یه برگِ تازه درآورده. ببین! حالا بشین.
+bye|Great meeting! No notes, no slides.|جلسه‌ی خوبی بود! نه یادداشت، نه اسلاید.
+bye|Take the stairs. The lift is thinking.|از پله برو. آسانسور داره فکر می‌کنه.
+bye|Go home on time today. I mean it!|امروز سرِ وقت برو خونه. جدی می‌گم!
+bye|I'll write "excellent" next to your name.|کنارِ اسمت می‌نویسم «عالی».
+# mahtab
+again|You're early! I mean, the train is late.|زود اومدی! یعنی، قطار دیر کرده.
+again|I heard your steps and put my hat on straight.|صدای پات رو شنیدم، کلاهم رو صاف کردم.
+again|Come behind the yellow line, my friend.|بیا پشتِ خطِ زرد، رفیق.
+again|Good news! Nobody lost an umbrella today.|یه خبرِ خوب! امروز هیچ‌کس چترش رو گم نکرد.
+again|The clock stopped, but you came on time.|ساعت خوابید، ولی تو سرِ وقت اومدی.
+again|I saved you the seat next to the window.|صندلیِ کنارِ پنجره رو برات نگه داشتم.
+bye|Mind the gap!|مواظبِ فاصله‌ی سکو باش!
+bye|Have you got your ticket? And your sandwich?|بلیتت رو برداشتی؟ ساندویچت رو چی؟
+bye|I'll wave until I can't see you.|تا وقتی ببینمت دست تکون می‌دم.
+bye|Next stop, home. Goodbye!|ایستگاهِ بعد، خونه. خداحافظ!
+# bahram
+again|Action! No, wait, come in again, but happier.|حرکت! نه، صبر کن، دوباره بیا تو، ولی خوشحال‌تر.
+again|My mirror told me that you were coming.|آینه‌م گفت داری می‌آی.
+again|Finally, somebody who understands art!|بالاخره یکی که هنر رو می‌فهمه!
+again|The camel is on a break. Talk to me!|شتره رفته استراحت. با من حرف بزن!
+again|You look like a sequel. Even better than part one!|شبیهِ قسمتِ دومی. حتی از قسمتِ اول هم بهتر!
+again|Shh! I was practising my speech for the prize.|هیس! داشتم سخنرانیِ جایزه‌م رو تمرین می‌کردم.
+bye|Leave slowly, and don't look back. Beautiful!|آروم برو و پشتِ سرت رو نگاه نکن. قشنگه!
+bye|Your name will be in the film. In very small letters.|اسمت تو فیلم می‌آد. با حروفِ خیلی ریز.
+bye|Fade to black!|تصویر سیاه می‌شود!
+bye|Don't call us. We'll call you. I'm joking, call me!|زنگ نزن، خودمون زنگ می‌زنیم. شوخی کردم، زنگ بزن!
+# sarban
+again|I saw your dust from far away. Welcome.|گرد و خاکت رو از دور دیدم. خوش اومدی.
+again|The fire is still warm. So is your place.|آتیش هنوز گرمه. جای تو هم.
+again|Princess stood up. She never stands up for me.|شاهزاده پا شد. برای من هیچ‌وقت پا نمی‌شه.
+again|You walk more slowly now. Good.|حالا آروم‌تر راه می‌ری. خوبه.
+again|The tea and I were waiting for you.|من و چای منتظرت بودیم.
+again|Ah, my friend. The hills asked about you.|آه، رفیق. تپه‌ها حالت رو می‌پرسیدن.
+bye|Keep the sun on your left.|خورشید رو سمتِ چپت نگه دار.
+bye|Drink before you are thirsty.|قبل از این‌که تشنه بشی آب بخور.
+bye|The road is long, but it likes you.|راه درازه، ولی دوستت داره.
+bye|Go in peace. Biscuit says goodbye too.|به سلامت. بیسکوییت هم خداحافظی می‌کنه.
 # *
 word|Ready for some words? I'll start easy.|آماده‌ی لغت هستی؟ از آسون شروع می‌کنم.
 word|Five words. Let's see what you've got!|پنج تا لغت. ببینم چی تو چنته داری!

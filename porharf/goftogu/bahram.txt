@@ -1,0 +1,548 @@
+# A1|دوربین، حرکت!
+? Lights, camera, action! Wait. Who are you?|نور، دوربین، حرکت! صبر کن. تو کی هستی؟
+- I am an actor.|من بازیگرم.|An actor! At last! My last actor was a chair.|بازیگر! بالاخره! بازیگرِ قبلیم صندلی بود.
+- I am only walking here.|فقط دارم از این‌جا رد می‌شم.|Beautiful! Walk again! But slowly, and sad.|قشنگ بود! دوباره رد شو! ولی آروم و غمگین.
+- I am your new boss.|من رئیسِ تازه‌تم.|My boss? Please sit in my chair! It has only three legs.|رئیسم؟ بفرما رو صندلیم بشین! فقط سه تا پایه داره.
+? You are in my film now. Are you happy?|حالا تو فیلمِ منی. خوشحالی؟
+- Yes, I am very happy.|آره، خیلی خوشحالم.|Too happy! It is a sad film. Again!|زیادی خوشحالی! فیلمِ غمگینیه. دوباره!
+- No, I'm afraid.|نه، می‌ترسم.|Perfect! That is the face I need!|عالی! همین قیافه رو لازم دارم!
+- Is there any money?|پول هم داره؟|Money? No. But there is popcorn.|پول؟ نه. ولی پاپ‌کورن هست.
+! Do you want to be in a film? What do you do in it?|دوست داری تو یه فیلم باشی؟ توش چی‌کار می‌کنی؟|I can see it! Your name in big lights!|می‌بینمش! اسمت با چراغ‌های بزرگ!
+
+# A1|چه فیلمی دوست داری؟
+? What films do you like?|چه فیلمی دوست داری؟
+- Funny films.|فیلمِ خنده‌دار.|Funny! I made a sad film, and everybody laughed.|خنده‌دار! من یه فیلمِ غمگین ساختم، همه خندیدن.
+- Scary films.|فیلمِ ترسناک.|Scary! I watch them behind a pillow.|ترسناک! من از پشتِ بالش می‌بینمشون.
+- Short films. I fall asleep.|فیلمِ کوتاه. خوابم می‌بره.|My film is three hours. Bring a blanket.|فیلمِ من سه ساعته. پتو بیار.
+? Do you watch films at home or at the cinema?|فیلم رو تو خونه می‌بینی یا سینما؟
+- At home.|خونه.|At home! With socks and soup. I understand.|خونه! با جوراب و سوپ. درک می‌کنم.
+- At the cinema.|سینما.|Yes! The big, dark room! My second home!|آره! اون اتاقِ بزرگِ تاریک! خونه‌ی دومِ من!
+- On my phone, on the bus.|تو گوشیم، تو اتوبوس.|My film, so small! My heart is broken.|فیلمم، این‌قدر کوچیک! قلبم شکست.
+! What is your favourite film? Who is in it?|فیلمِ محبوبت چیه؟ کی توش بازی می‌کنه؟|Good film! But mine has a camel in it.|فیلمِ خوبیه! ولی مالِ من شتر داره.
+
+# A1|پاپ‌کورن
+? Welcome to the cinema! Popcorn? Sweet or salty?|به سینما خوش اومدی! پاپ‌کورن؟ شیرین یا شور؟
+- Salty, please.|شور، لطفاً.|Salty! Then you need a drink too. Very clever cinema.|شور! پس نوشیدنی هم لازم داری. چه سینمای زرنگی.
+- Sweet, please.|شیرین، لطفاً.|Sweet, like the end of my film. No, everybody dies at the end.|شیرین، مثلِ آخرِ فیلمم. نه، آخرش همه می‌میرن.
+- Both, in one big box.|هر دو، تو یه جعبه‌ی بزرگ.|You are an artist! Sweet, salty, sweet, salty!|تو هنرمندی! شیرین، شور، شیرین، شور!
+? Where do you want to sit?|کجا می‌خوای بشینی؟
+- At the back.|عقب.|At the back! For love or for sleep?|عقب! برای عشق یا برای خواب؟
+- In the middle.|وسط.|The middle is the best. The director sits there.|وسط بهترینه. کارگردان همون‌جا می‌شینه.
+- Near the door. I drink a lot of water.|نزدیکِ در. من زیاد آب می‌خورم.|Good planning! You know yourself.|برنامه‌ریزیِ خوبیه! خودت رو می‌شناسی.
+! What do you eat or drink when you watch a film?|وقتِ فیلم دیدن چی می‌خوری؟|Please don't open the bag in the quiet part!|لطفاً تو قسمتِ ساکتش پاکت رو باز نکن!
+
+# A1|نقشِ مرده
+? I was in twelve films. In all of them I was a dead man! Can you be dead?|من تو دوازده تا فیلم بودم. تو همه‌شون مرده بودم! تو می‌تونی مرده باشی؟
+- Yes, look at me.|آره، نگاهم کن.|Very good! But dead people don't smile.|خیلی خوبه! ولی مرده‌ها لبخند نمی‌زنن.
+- No, I laugh.|نه، خنده‌م می‌گیره.|Me too! That is why I lie on my face.|منم! برای همین دَمَر می‌خوابم.
+- It is easy. I do it every Sunday.|آسونه. هر یک‌شنبه انجامش می‌دم.|A professional! Can you teach my students?|یه حرفه‌ای! می‌تونی به شاگردهام درس بدی؟
+? Now I want to be alive in a film. What can I be?|حالا می‌خوام تو یه فیلم زنده باشم. چی می‌تونم باشم؟
+- A king.|پادشاه.|A king! Do you have a gold hat?|پادشاه! کلاهِ طلایی داری؟
+- A taxi driver.|راننده‌تاکسی.|A taxi driver with a secret! I love it.|راننده‌تاکسی با یه راز! عاشقش شدم.
+- A tree.|درخت.|A tree! Alive, but quiet. A good first step.|درخت! زنده، ولی ساکت. برای شروع خوبه.
+! Who is your favourite actor? What does he or she look like?|بازیگرِ محبوبت کیه؟ چه شکلیه؟|I look the same, no? In the dark?|منم همون شکلی‌ام، نه؟ تو تاریکی؟
+
+# A1|خوشحال، غمگین، عصبانی
+? I will make a face. How do I feel? Look!|یه قیافه می‌گیرم. چه حسی دارم؟ ببین!
+- You are happy.|خوشحالی.|No! I am hungry. It is the same face.|نه! گرسنه‌مه. همون قیافه‌ست.
+- You are angry.|عصبانی هستی.|Yes! Somebody ate my popcorn!|آره! یکی پاپ‌کورنم رو خورده!
+- Your tooth hurts.|دندونت درد می‌کنه.|It was love! That was my love face!|عاشق بودم! اون قیافه‌ی عاشقیم بود!
+? Now you! Make a sad face. Why are you sad?|حالا تو! قیافه‌ی غمگین بگیر. چرا غمگینی؟
+- I lost my cat.|گربه‌م گم شده.|Oh no! I am crying! Real water!|ای وای! دارم گریه می‌کنم! آبِ واقعی!
+- It is Monday.|دوشنبه‌ست.|Monday! The saddest film in the world.|دوشنبه! غم‌انگیزترین فیلمِ دنیا.
+- My ice cream fell on the floor.|بستنیم افتاد زمین.|Stop! Stop! It is too sad! I can't watch!|بسه! بسه! خیلی غم‌انگیزه! نمی‌تونم ببینم!
+! What makes you happy? What makes you angry?|چی خوشحالت می‌کنه؟ چی عصبانیت می‌کنه؟|Good! Real feelings make good films.|خوبه! احساسِ واقعی فیلمِ خوب می‌سازه.
+
+# A1|عینک آفتابی
+? I wear sunglasses at night. Do you know why?|من شب هم عینک‌آفتابی می‌زنم. می‌دونی چرا؟
+- Because you are famous.|چون مشهوری.|Yes! Three people know my name. One is my mother.|آره! سه نفر اسمم رو می‌دونن. یکیشون مامانمه.
+- Because you look cool.|چون خوش‌تیپ می‌شی.|Thank you! But I can't see the stairs.|ممنون! ولی پله‌ها رو نمی‌بینم.
+- Because you are tired.|چون خسته‌ای.|Shh! There is a big blue bag under each eye.|هیس! زیرِ هر چشمم یه کیسه‌ی آبیِ گنده‌ست.
+? Do you want to try them?|می‌خوای امتحانش کنی؟
+- Yes, please!|آره، لطفاً!|Wow! Now you look like a singer.|وای! حالا شبیهِ خواننده‌ها شدی.
+- No, thanks. It's dark.|نه، ممنون. تاریکه.|A star needs the dark! OK, watch the step.|ستاره تاریکی لازم داره! باشه، مواظبِ پله باش.
+- Can I take a photo with them?|می‌تونم باهاش عکس بگیرم؟|Of course! Look left. No smile. Beautiful!|معلومه! چپ رو نگاه کن. لبخند نزن. قشنگ شد!
+! Describe a famous person. What does he or she wear?|یه آدمِ معروف رو توصیف کن. چی می‌پوشه؟|I know! It's me! No? Almost me.|فهمیدم! منم! نه؟ تقریباً منم.
+
+# A1|بلیت سینما
+? Two tickets for the seven o'clock film. Who is coming with you?|دو تا بلیت برای فیلمِ ساعتِ هفت. کی باهات می‌آد؟
+- My friend.|دوستم.|Good! One watches, and one asks, "Who is that?"|خوبه! یکی می‌بینه، یکی می‌پرسه «این کیه؟».
+- My mum.|مامانم.|Mums always have food in their bags. Sit near her.|مامان‌ها همیشه تو کیفشون خوراکی دارن. نزدیکش بشین.
+- Nobody. One seat is for my coat.|هیچ‌کس. یه صندلی برای کتمه.|A coat never talks in a film. Good choice!|کت هیچ‌وقت وسطِ فیلم حرف نمی‌زنه. انتخابِ خوبیه!
+? The film starts at seven. When do you come?|فیلم ساعتِ هفت شروع می‌شه. تو کِی می‌آی؟
+- At half past six.|شش و نیم.|Early! You can see all the adverts. All forty of them.|زود! همه‌ی تبلیغ‌ها رو می‌بینی. هر چهل تا رو.
+- At seven.|ساعتِ هفت.|At seven! Run to your seat in the dark.|ساعتِ هفت! تو تاریکی بدو تا صندلیت.
+- At ten past seven, with a big hat.|هفت و ده دقیقه، با یه کلاهِ بزرگ.|You are the person behind me every week!|تو همونی که هر هفته جلوی من می‌شینه!
+! When did you last go to the cinema? What did you see?|آخرین بار کی رفتی سینما؟ چی دیدی؟|Did you cry? I cry when the lights come on.|گریه کردی؟ من وقتی چراغ‌ها روشن می‌شه گریه‌م می‌گیره.
+
+# A1|گریم
+? You are a monster in my next film. What colour is your face?|تو فیلمِ بعدیم تو هیولایی. صورتت چه رنگیه؟
+- Green.|سبز.|Green! With one big eye. Very handsome.|سبز! با یه چشمِ گنده. خیلی خوش‌تیپه.
+- Blue, with red hair.|آبی، با موی قرمز.|Oh! You look like my aunt at a wedding.|اوه! شبیهِ عمه‌م تو عروسی شدی.
+- My normal colour. I am scary in the morning.|رنگِ خودم. من صبح‌ها ترسناکم.|Me too! No make-up, please, we save money!|منم! گریم نمی‌خواد، پولمون می‌مونه!
+? What sound does your monster make?|هیولات چه صدایی درمی‌آره؟
+- A very loud sound.|یه صدای خیلی بلند.|Aaah! The popcorn is on the floor!|آااه! پاپ‌کورن‌ها ریخت زمین!
+- He says "please" and "thank you".|می‌گه «لطفاً» و «ممنون».|A polite monster! Now I'm really scared.|هیولای مؤدب! حالا واقعاً ترسیدم.
+- He sings.|آواز می‌خونه.|He sings! And he is very bad. Run!|آواز می‌خونه! خیلی هم بد. فرار کنین!
+! Describe a monster. How many eyes, arms and legs?|یه هیولا رو توصیف کن. چند تا چشم و دست و پا داره؟|Can he come on Tuesday? I have work for him.|سه‌شنبه می‌تونه بیاد؟ براش کار دارم.
+
+# A1|موزیک فیلم
+? Listen to this music. Is it for a love film or for a scary film?|به این آهنگ گوش کن. مالِ فیلمِ عاشقونه‌ست یا ترسناک؟
+- A love film.|عاشقونه.|Love! Two people run in the rain. One falls down.|عشق! دو نفر زیرِ بارون می‌دون. یکیشون می‌افته.
+- A scary film.|ترسناک.|Yes! Somebody opens a door. Don't open the door!|آره! یکی یه در رو باز می‌کنه. در رو باز نکن!
+- It is your phone.|گوشیته.|Oh! Hello? Yes, mum. I am working, mum.|اوه! الو؟ آره مامان. دارم کار می‌کنم مامان.
+? Can you sing or play music?|بلدی آواز بخونی یا ساز بزنی؟
+- I can sing a little.|یه کم آواز بلدم.|Sing! ... Thank you. Can you dance too?|بخون! ... ممنون. رقص هم بلدی؟
+- I play the guitar.|گیتار می‌زنم.|A guitar! You sit under a window, and the star cries.|گیتار! زیرِ یه پنجره می‌شینی و ستاره‌ی فیلم گریه می‌کنه.
+- I can only play the radio.|فقط رادیو بلدم بزنم.|Ha! And you play it very well.|ها! خیلی هم خوب می‌زنی.
+! What music do you like? When do you listen to it?|چه آهنگی دوست داری؟ کِی گوش می‌دی؟|That goes in my film! In the kitchen part.|این رو می‌ذارم تو فیلمم! قسمتِ آشپزخونه.
+
+# A1|شترِ بازیگر
+? This is my star. He is a camel! Is he tall?|این ستاره‌ی فیلممه. شتره! قدش بلنده؟
+- Yes, very tall.|آره، خیلی بلند.|His head is never in the picture.|سرش هیچ‌وقت تو کادر نمی‌آد.
+- He has beautiful eyes.|چشم‌هاش قشنگه.|Yes! He gets more letters than I do.|آره! از من بیشتر نامه می‌گیره.
+- He is eating your script!|داره فیلم‌نامه‌ت رو می‌خوره!|No! Page eleven! That was the best page!|نه! صفحه‌ی یازده! بهترین صفحه‌ش بود!
+? What animal do you want in a film?|دوست داری تو فیلم چه حیوونی باشه؟
+- A dog.|سگ.|A dog! He finds the bad man and wants a biscuit.|سگ! آدم‌بده رو پیدا می‌کنه و بیسکوییت می‌خواد.
+- A cat.|گربه.|A cat? A cat never listens to the director.|گربه؟ گربه هیچ‌وقت به حرفِ کارگردان گوش نمی‌ده.
+- A very small elephant.|یه فیلِ خیلی کوچیک.|Small? How small? Can he sit in my hat?|کوچیک؟ چقدر؟ تو کلاهم جا می‌شه؟
+! Do you know an animal from a film? Tell me about it.|یه حیوونِ تو فیلم‌ها می‌شناسی؟ ازش بگو.|I want his phone number!|شماره‌ش رو می‌خوام!
+
+# A1|کات!
+? Cut! Cut! Something is wrong. What is it?|کات! کات! یه چیزی درست نیست. چیه؟
+- It is too dark.|خیلی تاریکه.|You are right! Oh, my sunglasses.|راست می‌گی! اوه، عینکم.
+- Your shirt is inside out.|پیرهنت پشت‌ورو‌ئه.|Since this morning! And nobody told me!|از صبح! هیچ‌کس هم بهم نگفت!
+- There is a man with a sandwich in the picture.|یه آقا با ساندویچ تو کادره.|That man! He is in all of my films!|اون آقا! تو همه‌ی فیلم‌هام هست!
+? OK, one more time! Are you ready?|خب، یه بارِ دیگه! آماده‌ای؟
+- Yes, I'm ready.|آره، آماده‌م.|Three, two, one... Action! ... Where is the camera?|سه، دو، یک... حرکت! ... دوربین کجاست؟
+- Wait, I'm thirsty.|صبر کن، تشنه‌مه.|Water for the star! And for the camel!|آب برای ستاره! برای شتره هم!
+- One more time? This is number forty!|یه بارِ دیگه؟ این چهلمیه!|Forty is nothing! The camel did ninety.|چهل که چیزی نیست! شتره نود بار گرفت.
+! What do you do again and again to be better at it?|چی رو هی تکرار می‌کنی که توش بهتر بشی؟|Again! And again! That is how stars are made.|باز هم! باز هم! ستاره‌ها همین‌جوری ساخته می‌شن.
+
+# A1|پایان خوش
+? My film needs an ending. Do they go home or do they go to the sea?|فیلمم پایان می‌خواد. می‌رن خونه یا می‌رن دریا؟
+- They go to the sea.|می‌رن دریا.|The sea! They run. The music plays. The camel can't swim.|دریا! می‌دون. آهنگ پخش می‌شه. شتره شنا بلد نیست.
+- They go home and eat dinner.|می‌رن خونه و شام می‌خورن.|Dinner! That is the happiest ending in the world.|شام! خوش‌ترین پایانِ دنیا همینه.
+- They miss the bus.|به اتوبوس نمی‌رسن.|They miss the bus... and find love! You are a writer!|به اتوبوس نمی‌رسن... و عاشق می‌شن! تو نویسنده‌ای!
+? What are the last words of the film?|آخرین حرفِ فیلم چیه؟
+- "I love you."|«دوستت دارم.»|Three small words. Everybody is crying. I am crying!|سه تا کلمه‌ی کوچیک. همه گریه می‌کنن. منم!
+- "The end."|«پایان.»|Simple! I like it. Turn on the lights!|ساده! خوشم اومد. چراغ‌ها رو روشن کنین!
+- "Where is my other shoe?"|«اون یکی کفشم کو؟»|Yes! And then part two!|آره! بعدش هم قسمتِ دو!
+! Tell me a very short story with a happy ending.|یه قصه‌ی خیلی کوتاه با پایانِ خوش بگو.|I'm clapping! Can you hear me?|دارم دست می‌زنم! می‌شنوی؟
+
+# A2|تستِ بازیگری
+? Here is your test. Say this: "You ate my cake!" First happy, then angry. Ready?|این تستِ توئه. بگو: «کیکم رو خوردی!» اول خوشحال، بعد عصبانی. آماده‌ای؟
+- You ate my cake!|کیکم رو خوردی!|Wow! I felt that in my stomach! I want to say sorry.|وای! تو شکمم حسش کردم! دلم خواست عذرخواهی کنم.
+- Can I be sad first?|می‌شه اول غمگین باشم؟|Sad about cake! Of course! It's the deepest feeling.|غمگین برای کیک! معلومه! عمیق‌ترین احساسه.
+- I can't be angry about cake.|من نمی‌تونم سرِ کیک عصبانی بشم.|Think about your phone at one percent. There! That face!|به گوشیت با یه درصد شارژ فکر کن. آها! همین قیافه!
+? You got the job! It's a small part. You open a door and say one word. What word?|نقش رو گرفتی! نقشِ کوچیکیه. یه در رو باز می‌کنی و یه کلمه می‌گی. چه کلمه‌ای؟
+- "Surprise!"|«سورپرایز!»|Everybody jumps! The camel runs away! Perfect!|همه می‌پرن! شتره فرار می‌کنه! عالی!
+- "Dinner!"|«شام!»|The most important word in every house.|مهم‌ترین کلمه تو هر خونه‌ای.
+- "Sorry, wrong room."|«ببخشید، اتاقِ اشتباهی.»|That's three words! But it's so good that I'll keep it.|اون سه تا کلمه‌ست! ولی این‌قدر خوبه که نگهش می‌دارم.
+! Say one sentence in a very dramatic way. Go on!|یه جمله رو خیلی دراماتیک بگو. یالا!|I have goosebumps! Look at my arm!|مو به تنم سیخ شد! بازوم رو ببین!
+
+# A2|خلاصه‌ی فیلم
+? I fell asleep in the cinema. What happened in the film?|تو سینما خوابم برد. تو فیلم چه اتفاقی افتاد؟
+- The good man won.|آدم‌خوبه برد.|He always wins! I slept for nothing.|اون همیشه می‌بره! الکی خوابیدم.
+- They got married.|عروسی کردن.|Who? The policeman and the thief? I missed the best part!|کی؟ پلیسه و دزده؟ بهترین جاش رو از دست دادم!
+- I don't know. I was asleep too.|نمی‌دونم. منم خواب بودم.|Then the film was very relaxing. Five stars.|پس فیلمِ خیلی آرامش‌بخشی بوده. پنج ستاره.
+? Why do people sleep in the cinema?|چرا مردم تو سینما می‌خوابن؟
+- Because it's dark and warm.|چون تاریک و گرمه.|Like a bed with music! I should sell pyjamas.|مثلِ تختی که آهنگ داره! باید پیژامه بفروشم.
+- Because they are tired after work.|چون بعد از کار خسته‌ن.|Poor people. I'll make the sound a bit lower.|طفلکی‌ها. صداش رو یه کم کم می‌کنم.
+- Because of the film.|به خاطرِ فیلمه.|...You've seen my films, I think.|...فکر کنم فیلم‌های من رو دیده‌ای.
+! Tell me the story of a film you know. Start with "There was a..."|قصه‌ی یه فیلم که دیده‌ای رو تعریف کن. با «یکی بود...» شروع کن.|Don't tell me the end! OK, tell me. Quietly.|آخرش رو نگو! باشه، بگو. یواش.
+
+# A2|بدلکار
+? My stuntman is on holiday. Can you jump from this window? It isn't high.|بدلکارم رفته تعطیلات. می‌تونی از این پنجره بپری؟ بلند نیست.
+- No way!|عمراً!|Smart. The last person said yes. He's still on holiday.|عاقلی. نفرِ قبلی گفت باشه. هنوز تعطیلاته.
+- How high is it?|چقدر بلنده؟|One metre. But the music makes it look like a mountain.|یه متر. ولی با آهنگش شبیهِ کوه می‌شه.
+- Let's use a pillow with my shirt on it.|بیا یه بالش بذاریم با پیرهنِ من.|The pillow is a wonderful actor! Soft and brave.|بالشه بازیگرِ محشریه! نرم و شجاع.
+? What is the bravest thing you have done?|شجاعانه‌ترین کاری که کرده‌ای چیه؟
+- I spoke in front of my class.|جلوی کلاسم حرف زدم.|That's harder than jumping from a window!|این از پریدن از پنجره سخت‌تره!
+- I went on a very fast ride.|سوارِ یه وسیله‌ی خیلی تند شدم.|Did you open your eyes? No? Me neither.|چشم‌هات رو باز کردی؟ نه؟ منم نه.
+- I told my friend the truth.|به دوستم راستش رو گفتم.|Oh... That's a real film. I would watch that one.|اوه... این یه فیلمِ واقعیه. من که می‌دیدمش.
+! Are you a brave person? Give me an example.|آدمِ شجاعی هستی؟ یه مثال بزن.|You have the heart of a star. And the arms of a stuntman!|قلبِ ستاره‌ها رو داری. بازوی بدلکارها رو هم!
+
+# A2|لباسِ صحنه
+? The film happens two hundred years ago. But my actor is wearing a digital watch! What else is wrong?|فیلم مالِ دویست سال پیشه. ولی بازیگرم ساعتِ دیجیتال بسته! دیگه چی اشتباهه؟
+- He is chewing gum.|داره آدامس می‌جوه.|Gum! In the king's palace! Take it out!|آدامس! تو قصرِ پادشاه! درش بیار!
+- His shoes are too modern.|کفش‌هاش زیادی مدرنه.|They have little lights in them. I thought it was magic.|توشون چراغ داره. فکر کردم جادوئه.
+- There's a car behind the horse.|پشتِ اسب یه ماشینه.|That's my car! OK, the king is very rich.|اون ماشینِ منه! باشه، پادشاهه خیلی پولداره.
+? Would you like to live two hundred years ago?|دوست داشتی دویست سال پیش زندگی کنی؟
+- No, I need hot water.|نه، من آبِ گرم لازم دارم.|Hot water is better than a crown.|آبِ گرم از تاج بهتره.
+- Yes, for the clothes.|آره، به خاطرِ لباس‌هاش.|You need one hour to put them on, and two people to take them off.|پوشیدنش یه ساعت طول می‌کشه، درآوردنش هم دو نفر می‌خواد.
+- Only for a weekend.|فقط برای یه آخرِ هفته.|A weekend with no phone and no toilet. Enjoy!|آخرِ هفته بدونِ گوشی و دستشویی. خوش بگذره!
+! What was different when your grandparents were young?|وقتی پدربزرگ و مادربزرگت جوون بودن چی فرق داشت؟|You could write my next film! I'm serious.|می‌تونی فیلمِ بعدیم رو بنویسی! جدی می‌گم.
+
+# A2|گوشی تو سینما
+? Somebody's phone rang in the quietest part of my film! What should we do with that person?|تو ساکت‌ترین جای فیلمم گوشیِ یکی زنگ خورد! باهاش چی‌کار کنیم؟
+- Ask him to turn it off.|ازش بخوایم خاموشش کنه.|He said, "One minute, I'm in the cinema." To the phone!|گفت «یه دقیقه، تو سینمام». به گوشیش!
+- Take his popcorn.|پاپ‌کورنش رو بگیریم.|That's too strong! But fair.|زیادی سنگینه! ولی منصفانه‌ست.
+- Put him in the film. Everybody will remember him.|بذارش تو فیلم. دیگه یادِ همه می‌مونه.|"The Man Who Answered". It's my best film!|«مردی که جواب داد». بهترین فیلممه!
+? What do people do in the cinema that makes you angry?|مردم تو سینما چی‌کار می‌کنن که عصبانیت می‌کنه؟
+- They talk all the time.|همه‌ش حرف می‌زنن.|"Who's that? Why is he running?" We are all watching the same film!|«این کیه؟ چرا می‌دوئه؟» همه داریم یه فیلم رو می‌بینیم دیگه!
+- They kick my seat.|لگد می‌زنن به صندلیم.|Every kick on the good part. How do they know?|درست جاهای خوبش لگد می‌زنن. از کجا می‌فهمن؟
+- They open crisps very, very slowly.|چیپس رو خیلی خیلی آروم باز می‌کنن.|Slowly is worse! Just open it! Be brave!|آروم بدتره! بازش کن بره! شجاع باش!
+! What rules would you make for my cinema?|برای سینمام چه قانون‌هایی می‌ذاشتی؟|Good rules. Rule one will be on the big screen.|قانون‌های خوبیه. قانونِ یک رو می‌زنیم رو پرده.
+
+# A2|فیلمِ زندگیِ من
+? I'm making a film about my life. Who can play me? He must be tall, handsome and very modest.|دارم فیلمِ زندگیم رو می‌سازم. کی می‌تونه نقشِ من رو بازی کنه؟ باید قدبلند، خوش‌تیپ و خیلی متواضع باشه.
+- You can play yourself.|خودت نقشِ خودت رو بازی کن.|But then who will shout "action"? I can't do everything!|ولی اون‌وقت کی داد بزنه «حرکت»؟ همه‌ی کارها رو که نمی‌تونم بکنم!
+- The camel.|شتره.|He is tall and handsome. But he isn't modest.|قدبلند و خوش‌تیپه. ولی متواضع نیست.
+- Nobody is as modest as you.|هیچ‌کس به اندازه‌ی تو متواضع نیست.|I know! I tell everybody that!|می‌دونم! به همه همین رو می‌گم!
+? What would be the first scene?|صحنه‌ی اولش چی باشه؟
+- You are born, and it's raining.|به دنیا می‌آی و بارون می‌آد.|Rain! And the baby is wearing sunglasses. Yes!|بارون! بچه هم عینک‌آفتابی زده. آره!
+- You are a little boy in a cinema.|یه پسرکوچولویی تو سینما.|...That's true. I was seven. I never really left.|...درسته. هفت سالم بود. هیچ‌وقت واقعاً از اون‌جا بیرون نیومدم.
+- You wake up late and look for your shoes.|دیر بیدار می‌شی و دنبالِ کفشات می‌گردی.|That's every scene of my life!|این که همه‌ی صحنه‌های زندگیمه!
+! They're making a film about you! What is it called, and who plays you?|دارن فیلمِ تو رو می‌سازن! اسمش چیه و کی نقشت رو بازی می‌کنه؟|I'd buy a ticket. Front row. Two boxes of popcorn.|من که بلیت می‌خریدم. ردیفِ اول. با دو تا جعبه پاپ‌کورن.
+
+# A2|زیرنویس یا دوبله؟
+? Do you watch films with subtitles or with Persian voices?|فیلم رو با زیرنویس می‌بینی یا دوبله؟
+- With subtitles. It's good for my English.|با زیرنویس. برای انگلیسیم خوبه.|Smart! Then try it without. One minute first.|زرنگی! بعد بدونِ زیرنویس امتحان کن. اول یه دقیقه.
+- With Persian voices.|دوبله.|I love those voices! My grandmother thinks all actors speak Persian.|عاشقِ اون صداهام! مامان‌بزرگم فکر می‌کنه همه‌ی بازیگرها فارسی بلدن.
+- With no sound. I make up my own story.|بدونِ صدا. قصه‌ی خودم رو می‌سازم.|Then every film is your film. Very smart and very cheap!|پس هر فیلمی فیلمِ توئه. هم باهوشانه‌ست هم ارزون!
+? What English words have you learned from films?|از فیلم‌ها چه کلمه‌های انگلیسی‌ای یاد گرفته‌ای؟
+- "Let's go!"|«بزن بریم!»|They say it in every film! And then they really go.|تو همه‌ی فیلم‌ها می‌گن! بعد هم واقعاً می‌رن.
+- "Are you OK?"|«حالت خوبه؟»|They always ask that after an explosion. No, he's not OK!|همیشه بعد از انفجار می‌پرسن. نه، حالش خوب نیست!
+- Some words I can't say to my teacher.|چند تا کلمه که به معلمم نمی‌تونم بگم.|Ha! Keep those for the traffic.|ها! اون‌ها رو برای ترافیک نگه دار.
+! Which film or series is good for learning English? Why?|کدوم فیلم یا سریال برای یاد گرفتنِ انگلیسی خوبه؟ چرا؟|I'm going to watch it tonight. With a pen!|امشب می‌بینمش. با خودکار!
+
+# A2|فروشِ بلیت
+? Last night only four people watched my film. How can I get more people?|دیشب فقط چهار نفر فیلمم رو دیدن. چطور آدمِ بیشتری بیارم؟
+- Make the tickets cheaper.|بلیت رو ارزون‌تر کن.|They were free! That was the problem, I think.|مجانی بود! فکر کنم مشکل همین بود.
+- Put a big poster in the square.|یه پوسترِ بزرگ بزن تو میدون.|With my face on it! ... Now three people come.|با عکسِ خودم! ... حالا سه نفر می‌آن.
+- Give away kebab with every ticket.|با هر بلیت کباب بده.|The line goes to the river! Nobody is looking at the screen!|صفش تا رودخونه رفته! هیچ‌کس به پرده نگاه نمی‌کنه!
+? How do you choose a film?|تو چطور فیلم انتخاب می‌کنی؟
+- I ask my friends.|از دوست‌هام می‌پرسم.|Friends! And if it's bad, you have someone to blame.|رفیق! اگه بد بود، یکی هست که بندازی گردنش.
+- I look at the picture.|به عکسش نگاه می‌کنم.|So my picture must be better. Should I take off my shirt?|پس عکسم باید بهتر باشه. پیرهنم رو دربیارم؟
+- I read about it for an hour, and then it's too late to watch.|یه ساعت درباره‌ش می‌خونم، بعد دیگه برای دیدنش دیره.|That's what everyone does! Choosing is the new watching.|همه همین کار رو می‌کنن! انتخاب کردن شده خودِ فیلم دیدن.
+! Tell your friends to come to my film. What do you say?|به دوست‌هات بگو بیان فیلمم رو ببینن. چی می‌گی؟|I'd come! And I've seen it ninety times.|من که می‌اومدم! تازه نود بار هم دیده‌مش.
+
+# A2|جایزه
+? They gave me a prize! It says "Longest Film of the Year". Is that good?|بهم جایزه دادن! نوشته «طولانی‌ترین فیلمِ سال». خوبه؟
+- A prize is a prize!|جایزه، جایزه‌ست!|You're right! It's a bit heavy. I use it for the door.|راست می‌گی! یه کم سنگینه. می‌ذارمش پشتِ در.
+- How long is the film?|فیلمه چقدره؟|Five hours. But there is a break for dinner. And for breakfast.|پنج ساعت. ولی برای شام استراحت داره. برای صبحونه هم.
+- It means "please stop".|یعنی «لطفاً دیگه بس کن».|...They were smiling when they gave it to me. Now I understand.|...وقتی دادنش لبخند می‌زدن. حالا فهمیدم.
+? I must say something on the stage. Who shall I thank?|باید رو صحنه یه چیزی بگم. از کی تشکر کنم؟
+- Your mother.|مامانت.|My mother! She was in the first row with a big flag.|مامانم! ردیفِ اول بود، با یه پرچمِ گنده.
+- The camel.|شتره.|He came on the stage and ate the flowers.|اومد رو صحنه و گل‌ها رو خورد.
+- Everyone who stayed awake.|همه‌ی کسایی که بیدار موندن.|That's two people. Thank you, Ali. Thank you, Ali's wife.|می‌شن دو نفر. ممنون، علی. ممنون، خانومِ علی.
+! You have won a prize! Make a short speech.|تو یه جایزه برده‌ای! یه سخنرانیِ کوتاه بکن.|Bravo! Look, the camel is crying too!|براوو! ببین، شتره هم داره گریه می‌کنه!
+
+# A2|صدای جلوه
+? In films, nothing is real. The sound of rain is rice on a plate! How can we make the sound of a horse?|تو فیلم‌ها هیچی واقعی نیست. صدای بارون، برنجه رو بشقاب! صدای اسب رو چطور دربیاریم؟
+- With two cups.|با دو تا فنجون.|Clip, clop, clip, clop! A horse on a table!|تلق، تلوق! اسب روی میز!
+- Bring a real horse.|یه اسبِ واقعی بیار.|He was very quiet. He's a shy horse.|خیلی ساکت بود. اسبِ خجالتی‌ایه.
+- Run in your grandmother's shoes.|با کفشِ مامان‌بزرگت بدو.|It sounds perfect! But now my feet hurt.|صداش عالیه! ولی حالا پاهام درد می‌کنه.
+? What sound do you hear every morning?|هر روز صبح چه صدایی می‌شنوی؟
+- Birds.|پرنده‌ها.|Birds! Your life starts like a love film.|پرنده! زندگیت مثلِ فیلمِ عاشقونه شروع می‌شه.
+- Cars and buses.|ماشین و اتوبوس.|A city film! Black and white, with a sad piano.|فیلمِ شهری! سیاه‌وسفید، با پیانوی غمگین.
+- My mother shouting my name.|مامانم که اسمم رو داد می‌زنه.|An action film! From the first second!|فیلمِ اکشن! از همون ثانیه‌ی اول!
+! Close your eyes. What can you hear around you now?|چشم‌هات رو ببند. الان دورت چی می‌شنوی؟|I recorded everything with my heart.|همه‌ش رو با قلبم ضبط کردم.
+
+# A2|برداشتِ دوم
+? In a film, you can say "cut" and do it again. What moment would you do again in real life?|تو فیلم می‌تونی بگی «کات» و دوباره بگیری. تو زندگیِ واقعی کدوم لحظه رو دوباره می‌گرفتی؟
+- My last exam.|آخرین امتحانم.|Take two! This time, read the question first.|برداشتِ دو! این دفعه اول سؤال رو بخون.
+- My first day at school.|اولین روزِ مدرسه‌م.|The big bag, the new shoes... and no crying this time.|کیفِ گنده، کفشِ نو... این دفعه هم بدونِ گریه.
+- My lunch today. It was wonderful.|ناهارِ امروزم. محشر بود.|Ha! Take two, take three... and take a nap!|ها! برداشتِ دو، برداشتِ سه... بعدش هم خواب!
+? And what moment was perfect the first time?|و کدوم لحظه همون بارِ اول عالی بود؟
+- When I met my best friend.|وقتی بهترین دوستم رو دیدم.|No script, no music, one take. That's magic.|نه فیلم‌نامه، نه آهنگ، یه برداشت. جادو یعنی این.
+- When my little brother was born.|وقتی داداش کوچیکه‌م به دنیا اومد.|A new actor on the stage! And very loud.|یه بازیگرِ تازه رو صحنه! خیلی هم پرسروصدا.
+- When the teacher didn't come.|وقتی معلم نیومد.|The whole class stood up and clapped! I know that scene!|کلِ کلاس پا شدن دست زدن! این صحنه رو می‌شناسم!
+! Tell me about one perfect day in your life.|از یه روزِ عالیِ زندگیت بگو.|Print it! We don't need another take.|همین خوبه! برداشتِ دیگه لازم نیست.
+# A2|شخصیتِ بد
+? My bad guy is too nice. He says sorry to everyone! How can I make him scarier?|آدم‌بده‌ی فیلمم زیادی مهربونه. از همه عذرخواهی می‌کنه! چطور ترسناک‌ترش کنم؟
+- Give him a deep voice.|یه صدای بم بهش بده.|"I... am... sorry." Oh! It's worse! I'm afraid now!|«من... متأسفم.» اوه! بدتر شد! حالا می‌ترسم!
+- Dress him in black.|لباسِ مشکی تنش کن.|Now everybody thinks he's Mister Masoud. The street is empty!|حالا همه فکر می‌کنن آقا مسعوده. کوچه خالی شد!
+- Make him smile when he's angry.|کاری کن وقتی عصبانیه لبخند بزنه.|My first teacher did that. I still can't sleep.|معلمِ اولم این کار رو می‌کرد. هنوز خوابم نمی‌بره.
+? Why does he want to destroy the city?|چرا می‌خواد شهر رو نابود کنه؟
+- Nobody came to his birthday.|هیچ‌کس تولدش نیومد.|Oh, poor man! Now I want to give him a hug.|آخی، بیچاره! حالا دلم می‌خواد بغلش کنم.
+- He wants all the money.|همه‌ی پول‌ها رو می‌خواد.|Old, but it always works. Like my car.|قدیمیه، ولی همیشه جواب می‌ده. مثلِ ماشینم.
+- His neighbour plays the drums at night.|همسایه‌ش شب‌ها طبل می‌زنه.|Then he's not the bad guy! He's the hero!|پس اون آدم‌بده نیست! قهرمانه!
+! Describe the best bad guy you know from a film or a book.|بهترین آدم‌بده‌ای که از فیلم یا کتاب می‌شناسی رو توصیف کن.|I'm looking under my bed tonight.|امشب زیرِ تختم رو نگاه می‌کنم.
+
+# A2|فصلِ دوم
+? People stay up all night to watch one more episode. Have you ever done that?|مردم کلِ شب بیدار می‌مونن که یه قسمتِ دیگه ببینن. تا حالا این کار رو کرده‌ای؟
+- Yes, until four in the morning.|آره، تا چهارِ صبح.|"Just one more." The biggest lie in the world!|«فقط یکی دیگه». بزرگ‌ترین دروغِ دنیا!
+- No, I need my sleep.|نه، من خوابم رو لازم دارم.|You are strong! I'm a slave to the word "next".|تو قوی هستی! من برده‌ی کلمه‌ی «بعدی»‌ام.
+- Yes, and I dreamed about the actors.|آره، خوابِ بازیگرها رو هم دیدم.|Did they pay you? You worked all night!|پول هم بهت دادن؟ کلِ شب کار کردی!
+? Is it better to watch everything in one night or one episode a week?|بهتره همه رو یه شب ببینی یا هفته‌ای یه قسمت؟
+- All in one night!|همه رو یه شب!|Like eating a whole cake. Wonderful, and then not so wonderful.|مثلِ خوردنِ یه کیکِ کامل. محشره، بعدش نه خیلی.
+- One a week. Waiting is part of the fun.|هفته‌ای یکی. انتظارش هم کیف داره.|And you can talk about it on Monday with everybody.|و دوشنبه می‌تونی با همه درباره‌ش حرف بزنی.
+- Only the last ten minutes of each one.|از هر کدوم فقط ده دقیقه‌ی آخرش.|You just want the answers! Were you like that at school?|تو فقط جواب‌ها رو می‌خوای! تو مدرسه هم همین‌جوری بودی؟
+! What series do you want to watch again for the first time?|کدوم سریال رو دوست داری دوباره برای اولین بار ببینی؟|Oh, to forget everything and start again! I'm jealous of my grandfather.|آخ، که همه‌چی یادت بره و از اول ببینی! به بابابزرگم حسودیم می‌شه.
+
+# A2|پشتِ صحنه
+? The film looks beautiful, but look behind the wall. What can you see?|فیلم خیلی قشنگه، ولی پشتِ دیوار رو ببین. چی می‌بینی؟
+- It's only wood and paper!|فقط چوب و کاغذه!|Shh! Yes, the palace is made of boxes. Don't sneeze.|هیس! آره، قصر از کارتنه. عطسه نکن.
+- Many people and many cables.|یه عالمه آدم و سیم.|That man holds a light for six hours. He never complains.|اون آقا شش ساعت چراغ رو نگه می‌داره. هیچ‌وقت هم غر نمی‌زنه.
+- The king is eating a sandwich.|پادشاهه داره ساندویچ می‌خوره.|With his crown on! It's his break.|با تاجش! وقتِ استراحتشه.
+? How many people worked on this film, do you think?|به نظرت چند نفر رو این فیلم کار کردن؟
+- About twenty.|حدودِ بیست نفر.|Eighty! And one camel. He counts as two.|هشتاد نفر! و یه شتر. اون دو نفر حساب می‌شه.
+- Hundreds.|صدها نفر.|If you count my cousins, yes.|اگه فامیل‌هام رو حساب کنی، آره.
+- Count the names at the end.|اسم‌های آخرش رو بشمر.|Nobody ever reads them! Please stay and read one. Just one.|هیچ‌کس هیچ‌وقت نمی‌خوندشون! لطفاً بمون و یکیش رو بخون. فقط یکی.
+! Who does important work that nobody sees?|کی کارِ مهمی می‌کنه که هیچ‌کس نمی‌بینه؟|Let's clap for them. Louder!|بیا براش دست بزنیم. بلندتر!
+
+# B1|لو دادنِ آخرِ فیلم
+? Someone told me the ending of a film I'd waited a year for! How would you punish him?|یکی آخرِ فیلمی رو لو داد که یه سال منتظرش بودم! تو بودی چطور تنبیهش می‌کردی؟
+- I'd tell him the ending of everything he likes.|آخرِ هر چی دوست داره رو بهش می‌گفتم.|Cruel and fair! I've already started with his favourite series.|هم بی‌رحمانه، هم منصفانه! از سریالِ محبوبش شروع کرده‌م.
+- I'd forgive him. It's only a film.|می‌بخشیدمش. فقط یه فیلمه.|Only a film... Please sit down. We need to talk.|«فقط یه فیلمه»... بشین لطفاً. باید با هم حرف بزنیم.
+- I'd make him watch it again next to you, in silence.|مجبورش می‌کردم کنارت دوباره ببیندش، ساکت.|He was so quiet! I could hear him holding the words in.|چقدر ساکت بود! صدای قورت دادنِ حرف‌هاش رو می‌شنیدم.
+? If you already know the ending, can you still enjoy a film?|اگه آخرش رو بدونی، باز هم می‌تونی از فیلم لذت ببری؟
+- No, the surprise is everything.|نه، غافلگیری همه‌چیه.|Then never talk to me before you've seen mine. I can't keep secrets.|پس قبل از دیدنِ فیلمم با من حرف نزن. من دهنم قرص نیست.
+- Yes, because I notice more details.|آره، چون به جزئیاتِ بیشتری دقت می‌کنم.|You watch like a director! Did you see the sandwich man?|مثلِ کارگردان‌ها نگاه می‌کنی! آقای ساندویچی رو دیدی؟
+- Of course. I've watched my favourite one twenty times.|معلومه. فیلمِ محبوبم رو بیست بار دیده‌م.|And every time, you hope they'll make a better decision.|و هر بار امیدواری تصمیمِ بهتری بگیرن.
+! Which ending of a film or book surprised you most? Tell me!|آخرِ کدوم فیلم یا کتاب بیشتر از همه غافلگیرت کرد؟ بگو!|You've just ruined it for me. But you told it beautifully!|الان برام خرابش کردی. ولی قشنگ گفتی!
+
+# B1|بازسازیِ فیلم
+? They want to make my old film again, with younger actors and a dog instead of a camel. Should I agree?|می‌خوان فیلمِ قدیمیم رو دوباره بسازن، با بازیگرهای جوون‌تر و سگ به‌جای شتر. قبول کنم؟
+- No! The camel was the best part.|نه! شتره بهترین قسمتش بود.|He heard about it. He hasn't eaten my script for two days.|خبر به گوشش رسیده. دو روزه فیلم‌نامه‌م رو نخورده.
+- Yes, if they pay you well.|آره، اگه خوب پول بدن.|They offered me enough to fix my car. My heart says no, my car says yes.|اندازه‌ی تعمیرِ ماشینم پیشنهاد دادن. قلبم می‌گه نه، ماشینم می‌گه آره.
+- Let them do it, and people will look for the old one.|بذار بسازن، اون‌وقت مردم می‌رن دنبالِ قدیمیه.|You have the brain of a producer and the heart of a poet!|مغزِ تهیه‌کننده داری و قلبِ شاعر!
+? Are new versions ever better than the originals?|نسخه‌های جدید هیچ‌وقت از اصلی بهتر می‌شن؟
+- Almost never.|تقریباً هیچ‌وقت.|"Almost" is where I live. Give me hope.|من تو همون «تقریباً» زندگی می‌کنم. امید بده بهم.
+- Sometimes, because the technology is better.|گاهی، چون تکنولوژی بهتره.|Yes. In my old film, the moon was a pizza box.|آره. تو فیلمِ قدیمیم ماه یه جعبه‌ی پیتزا بود.
+- We think the old ones are better because we were younger.|فکر می‌کنیم قدیمی‌ها بهترن چون خودمون جوون‌تر بودیم.|I need a chair. And a tissue. That was too true.|یه صندلی لازم دارم. یه دستمال هم. زیادی راست بود.
+! Which old film or song should never be changed?|کدوم فیلم یا آهنگِ قدیمی رو هیچ‌وقت نباید عوض کرد؟|If anyone touches it, we'll stand in front of the studio together.|اگه کسی بهش دست بزنه، با هم می‌ریم جلوی استودیو وامی‌ستیم.
+
+# B1|بداهه
+? I've forgotten the script at home. We have to make up the scene! You're a doctor, I'm a patient. What's wrong with me?|فیلم‌نامه رو خونه جا گذاشتم. باید صحنه رو از خودمون دربیاریم! تو دکتری، من مریض. چه‌م شده؟
+- You've eaten too much popcorn.|زیادی پاپ‌کورن خورده‌ای.|Doctor! How did you know? Is it the noise I make when I walk?|دکتر! از کجا فهمیدین؟ از صدایی که موقعِ راه رفتن می‌دم؟
+- You need to rest for a week.|باید یه هفته استراحت کنی.|A week! But who will shout at the camel?|یه هفته! پس کی سرِ شتره داد بزنه؟
+- I'm sorry, but you've become a camel.|متأسفم، ولی تو شتر شده‌ای.|...That explains the hair. And why I love page eleven.|...پس موها برای همینه. و این‌که چرا عاشقِ صفحه‌ی یازدهم.
+? Cut! You're wonderful! New scene. You're a waiter, and I've found a shoe in my soup!|کات! محشری! صحنه‌ی بعد. تو پیشخدمتی، من تو سوپم کفش پیدا کرده‌م!
+- I'm so sorry! I'll bring you another one.|خیلی عذر می‌خوام! الان یکی دیگه می‌آرم.|Another shoe? I only need one, thank you!|یه کفشِ دیگه؟ ممنون، همون یکی کافیه!
+- Is it your size, sir?|سایزتون هست، قربان؟|It is! What a restaurant! I'll take the left one too.|هست! عجب رستورانی! لنگه‌ی چپش رو هم می‌برم.
+- That will be two coins more. Shoes are extra.|دو تا سکه بیشتر می‌شه. کفش جداست.|Ha! You'd be rich in this city!|ها! تو این شهر پولدار می‌شدی!
+! Make up a scene. You're lost in a strange city, and I'm a policeman. Start!|یه صحنه بساز. تو یه شهرِ غریب گم شده‌ای و من پلیسم. شروع کن!|And... cut! The whole team is standing and clapping!|و... کات! کلِ گروه سرِ پا دارن دست می‌زنن!
+
+# B1|مشهور شدن
+? If you became famous overnight, what would be the best thing about it, and what would be the worst?|اگه یه‌شبه مشهور می‌شدی، بهترین و بدترین چیزش چی بود؟
+- The money, and the photographers.|پولش، و عکاس‌هاش.|One followed me once. He thought I was someone else.|یه بار یکیشون دنبالم کرد. فکر کرده بود یکی دیگه‌م.
+- I'd love the free clothes but hate the questions.|عاشقِ لباسِ مجانیش می‌شدم ولی از سؤال‌هاش بدم می‌اومد.|"Who are you wearing?" A sheep, madam. It's wool.|«لباستون کارِ کیه؟» گوسفند، خانم. پشمه.
+- I couldn't go to the shop in my slippers any more.|دیگه نمی‌تونستم با دمپایی برم مغازه.|Freedom is a pair of slippers. That's my new film's title!|آزادی یعنی یه جفت دمپایی. اسمِ فیلمِ بعدیم همینه!
+? Why do so many young people want to be famous?|چرا این همه جوون می‌خوان مشهور بشن؟
+- They want people to notice them.|می‌خوان دیده بشن.|Everyone does. I waved at a camera in a bank for ten minutes.|همه می‌خوان. من تو یه بانک ده دقیقه برای دوربین دست تکون دادم.
+- It looks easy on social media.|تو شبکه‌های اجتماعی آسون به نظر می‌آد.|They don't show the other twenty-three hours of the day.|بیست و سه ساعتِ دیگه‌ی روز رو نشون نمی‌دن.
+- Maybe nobody told them they already matter.|شاید هیچ‌کس بهشون نگفته که همین حالا هم مهمن.|Cut. ... No, don't cut. Keep that. Keep all of it.|کات. ... نه، کات نکن. این رو نگه دار. همه‌ش رو نگه دار.
+! Would you like to be famous? What for?|دوست داری مشهور باشی؟ برای چی؟|Then start today. I'll be your first fan. I have a T-shirt.|پس از امروز شروع کن. من اولین طرفدارتم. تی‌شرتش رو هم دارم.
+
+# B1|فیلمِ ترسناکِ کم‌هزینه
+? I've got no money, one torch and an old house. I want to make a scary film. What's the first scene?|پول ندارم، یه چراغ‌قوه دارم و یه خونه‌ی قدیمی. می‌خوام فیلمِ ترسناک بسازم. صحنه‌ی اول چیه؟
+- The lights go out.|برق می‌ره.|That happens here every Thursday. We don't need to pay for it!|این‌جا هر پنج‌شنبه برق می‌ره. خرج هم نداره!
+- A child is laughing in an empty room.|یه بچه تو یه اتاقِ خالی می‌خنده.|No, no, no. Please write that down and take it away from me.|نه نه نه. لطفاً این رو بنویس و از من دورش کن.
+- The phone rings, and it's your mother asking if you've eaten.|تلفن زنگ می‌زنه، مامانته، می‌پرسه غذا خوردی؟|The scariest part is that I haven't!|ترسناک‌ترین قسمتش اینه که نخورده‌م!
+? What are people really afraid of in scary films?|مردم تو فیلمِ ترسناک واقعاً از چی می‌ترسن؟
+- Sudden noises.|صداهای ناگهانی.|My neighbour drops a pan every night. I live in a scary film.|همسایه‌م هر شب یه ماهیتابه می‌ندازه. من تو فیلمِ ترسناک زندگی می‌کنم.
+- Not being able to see what's there.|این‌که نبینن چی اون‌جاست.|Exactly! The monster you don't see is free. It saves a lot of money.|دقیقاً! هیولایی که دیده نشه مجانیه. کلی پول صرفه‌جویی می‌شه.
+- Being alone when something goes wrong.|تنها بودن وقتی یه مشکلی پیش می‌آد.|That's why we hold hands in the dark. Even with strangers.|برای همینه که تو تاریکی دستِ هم رو می‌گیریم. حتی غریبه‌ها.
+! Tell me a scary story in one minute. I'll hold the camel.|تو یه دقیقه یه قصه‌ی ترسناک بگو. من شتر رو بغل می‌کنم.|Is somebody behind me? Don't look. Is there?|کسی پشتِ سرمه؟ نگاه نکن. هست؟
+
+# B1|عاشقِ تصادفی
+? In films, people fall in love when they drop their books. How do people really meet these days?|تو فیلم‌ها وقتی کتاب از دستشون می‌افته عاشق می‌شن. این روزها مردم واقعاً چطور آشنا می‌شن؟
+- At work or at university.|سرِ کار یا دانشگاه.|I drop my books at the office every day. Nobody helps me.|من هر روز تو دفتر کتابم رو می‌ندازم. هیچ‌کس کمکم نمی‌کنه.
+- Online, mostly.|بیشتر آنلاین.|His photo was six years old. So was her dog.|عکسِ پسره مالِ شش سال پیش بود. سگِ دختره هم شش سالش بود.
+- Through friends who can't stop interfering.|از طریقِ دوست‌هایی که نمی‌تونن دخالت نکنن.|My aunt has made nine marriages and four wars that way.|عمه‌م این‌جوری نُه تا ازدواج و چهار تا جنگ راه انداخته.
+? What would be a good first line for a love story?|برای یه قصه‌ی عاشقانه چه خطِ اولی خوبه؟
+- "Excuse me, is this seat taken?"|«ببخشید، این صندلی خالیه؟»|A classic! It has filled more wedding halls than any poem.|کلاسیکه! از هر شعری بیشتر تالارِ عروسی پر کرده.
+- "You have something on your nose."|«رو دماغت یه چیزی هست.»|Honest from the first second. That marriage will last.|راستگو از ثانیه‌ی اول. اون ازدواج می‌مونه.
+- "They met because the train was late."|«با هم آشنا شدن چون قطار دیر کرد.»|The lady at the station says that happens twice a week!|خانومِ ایستگاه می‌گه هفته‌ای دو بار پیش می‌آد!
+! How did your parents or two people you know meet?|پدر و مادرت یا دو نفری که می‌شناسی چطور با هم آشنا شدن؟|I'm not crying. The wind is blowing. Inside.|گریه نمی‌کنم. باده. تو خونه.
+
+# B1|سانسور مادر
+? My mother watches every film before I show it, and she cuts the kisses, the fights and the bad words. Now it's four minutes long. What do I do?|مامانم همه‌ی فیلم‌هام رو قبل از پخش می‌بینه و بوس و دعوا و حرفِ بد رو درمی‌آره. حالا فیلم شده چهار دقیقه. چی‌کار کنم؟
+- Explain to her that it's art.|براش توضیح بده که این هنره.|She said, "Art should wear a jacket."|گفت «هنر باید کاپشن تنش باشه».
+- Make a film that she would love.|یه فیلم بساز که اون عاشقش بشه.|It's about a son who calls every day. She's seen it thirty times.|درباره‌ی پسریه که هر روز زنگ می‌زنه. سی بار دیده‌ش.
+- Four minutes is perfect for the internet.|چهار دقیقه برای اینترنت عالیه.|Two million views! My mother is now a famous editor.|دو میلیون بازدید! مامانم الان تدوینگرِ معروفیه.
+? What did your parents not let you watch when you were young?|بچه بودی پدر و مادرت نمی‌ذاشتن چی ببینی؟
+- Scary films.|فیلمِ ترسناک.|So you watched them at your friend's house, didn't you?|پس خونه‌ی رفیقت می‌دیدی، نه؟
+- Anything after nine o'clock.|هر چی که بعد از ساعتِ نُه بود.|I listened from the stairs. I know the sound of forty films.|من از رو پله‌ها گوش می‌دادم. صدای چهل تا فیلم رو بلدم.
+- Nothing. They trusted me.|هیچی. بهم اعتماد داشتن.|Trust is the strongest rule of all. It works even in the dark.|اعتماد از هر قانونی قوی‌تره. حتی تو تاریکی هم کار می‌کنه.
+! What would you never let a child watch, and why?|نمی‌ذاشتی یه بچه چی ببینه و چرا؟|My mother would like you very much. She'd give you scissors.|مامانم خیلی ازت خوشش می‌اومد. یه قیچی هم بهت می‌داد.
+
+# B1|بازیگرِ لجباز
+? My lead actor refuses to come out of his room. He says his sandwich "has no soul". How do I get him out?|بازیگرِ اصلیم از اتاقش بیرون نمی‌آد. می‌گه ساندویچم «روح نداره». چطور بیارمش بیرون؟
+- Order him a kebab.|براش کباب سفارش بده.|The chef sang to the kebab first. Now it has too much soul.|آشپز اول برای کباب آواز خوند. حالا زیادی روح داره.
+- Tell him the camel can play his part.|بهش بگو شتره می‌تونه نقشش رو بازی کنه.|He came out in four seconds! The camel looked disappointed.|چهار ثانیه‌ای اومد بیرون! شتره ناامید شد.
+- Ask him what's really bothering him.|ازش بپرس واقعاً چی اذیتش می‌کنه.|He's afraid that he's not good enough. It was never the sandwich.|می‌ترسه به اندازه‌ی کافی خوب نباشه. قضیه هیچ‌وقت ساندویچ نبود.
+? Do you know anybody who is difficult but wonderful?|کسی رو می‌شناسی که سخت باشه ولی محشر؟
+- Yes, my brother.|آره، داداشم.|Brothers! They break your toys, and then they carry your sofa.|داداش‌ها! اسباب‌بازیت رو می‌شکنن، بعد مبلت رو برات می‌آرن.
+- Yes, my best teacher.|آره، بهترین معلمم.|The strict ones stay in your head. In a good way, after ten years.|سخت‌گیرها تو سرت می‌مونن. بعد از ده سال، از نوعِ خوبش.
+- I think that person is me.|فکر کنم اون آدم خودمم.|Then come in! This building is full of us.|پس بفرما تو! این ساختمون پرِ ماهاست.
+! How do you deal with somebody who gets upset easily?|با کسی که زود ناراحت می‌شه چطور رفتار می‌کنی؟|You could be a director. It's ninety percent that and ten percent cameras.|می‌تونی کارگردان بشی. نود درصدش همینه، ده درصدش دوربین.
+
+# B1|فیلمِ مستند
+? I'm making a documentary about ordinary people. May I follow you for a day? What would I see?|دارم درباره‌ی آدم‌های معمولی مستند می‌سازم. می‌شه یه روز دنبالت بیام؟ چی می‌بینم؟
+- Me, working all day.|من رو، که کلِ روز کار می‌کنم.|People love that! There's a film of a man making a chair. I cried.|مردم عاشقشن! یه فیلم هست که یه آقایی صندلی می‌سازه. گریه کردم.
+- Nothing special, I'm afraid.|متأسفانه هیچ چیزِ خاصی.|That's what everyone says before the interesting part.|همه قبل از قسمتِ جالبش همین رو می‌گن.
+- You'd see me looking for my keys, twice.|من رو می‌دیدی که دو بار دنبالِ کلیدم می‌گردم.|Suspense! Will they find them? I can't breathe!|هیجان! پیداشون می‌کنه؟ نفسم بالا نمی‌آد!
+? What would you be embarrassed about if there were a camera in your house?|اگه تو خونه‌ت دوربین بود از چی خجالت می‌کشیدی؟
+- My dancing in the kitchen.|رقصیدنم تو آشپزخونه.|That's the poster! Right there!|پوستر همینه! دقیقاً همین!
+- How long I spend on my phone.|این‌که چقدر سرم تو گوشیه.|We'd have to cut it down to four hours. A day.|مجبور می‌شدیم کوتاهش کنیم به چهار ساعت. در روز.
+- The way I talk to my plants.|طرزِ حرف زدنم با گلدون‌هام.|There's a lady in the office tower who'd like to meet you.|یه خانومی تو برجِ اداری هست که دوست داره باهات آشنا بشه.
+! Describe an ordinary moment in your day as if it were a film scene.|یه لحظه‌ی معمولیِ روزت رو جوری توصیف کن که انگار صحنه‌ی فیلمه.|You see? There are no ordinary moments. Only bad cameramen.|دیدی؟ لحظه‌ی معمولی وجود نداره. فقط فیلم‌بردارِ بد هست.
+
+# B1|رقیبِ من
+? The other director in this city wins every prize, and her films are really good. It makes me sick! How do you deal with jealousy?|اون یکی کارگردانِ این شهر همه‌ی جایزه‌ها رو می‌بره، فیلم‌هاش هم واقعاً خوبن. حرصم می‌گیره! تو با حسودی چطور کنار می‌آی؟
+- I try to learn from the person.|سعی می‌کنم از طرف یاد بگیرم.|I went to her film with a notebook. I filled it with "How?".|با دفترچه رفتم فیلمش رو ببینم. پرش کردم از «چطوری؟».
+- I tell myself that I'm also good.|به خودم می‌گم منم خوبم.|I'm also good. I'm also good. My mirror wants a second opinion.|منم خوبم. منم خوبم. آینه‌م نظرِ یکی دیگه رو هم می‌خواد.
+- I congratulate them, and it slowly goes away.|بهش تبریک می‌گم، کم‌کم خودش می‌ره.|I did it! She said she watches MY films when she can't sleep!|این کار رو کردم! گفت وقتی خوابش نمی‌بره فیلم‌های من رو می‌بینه!
+? Is a little jealousy good for us?|یه کم حسودی برامون خوبه؟
+- Yes, it pushes you forward.|آره، هُلت می‌ده جلو.|Like someone behind you in a queue. Annoying, but you move.|مثلِ کسی که تو صف پشتِ سرته. رو اعصابه، ولی می‌ری جلو.
+- No, it only makes you unhappy.|نه، فقط ناراحتت می‌کنه.|True. I've never seen a jealous person enjoy an ice cream.|درسته. تا حالا ندیده‌م یه آدمِ حسود از بستنیش لذت ببره.
+- It shows you what you really want.|نشونت می‌ده واقعاً چی می‌خوای.|Then I don't want her prizes. I want her courage. Oh. That's new.|پس من جایزه‌هاش رو نمی‌خوام. شجاعتش رو می‌خوام. اوه. این تازه بود.
+! Who do you admire in your work or studies, and why?|تو کار یا درس کی رو تحسین می‌کنی و چرا؟|Tell them! People don't hear it as often as you'd think.|بهش بگو! آدم‌ها کمتر از اونی که فکر می‌کنی این رو می‌شنون.
+
+# B1|انتخابِ موسیقیِ زندگی
+? If your life had background music, what would be playing right now?|اگه زندگیت موسیقیِ متن داشت، الان چی پخش می‌شد؟
+- Something calm.|یه چیزِ آروم.|Lucky you. I have drums. All day, just drums.|خوش به حالت. مالِ من طبله. از صبح تا شب فقط طبل.
+- Fast music, because I'm always late.|موسیقیِ تند، چون همیشه دیرم شده.|Running through the bazaar with a violin behind you! I can see it!|دویدن تو بازار با یه ویولن پشتِ سرت! می‌بینمش!
+- The music they play when you're waiting on the phone.|همون آهنگی که وقتی پشتِ خط منتظری پخش می‌کنن.|"Your life is important to us. Please hold." I love that!|«زندگیِ شما برای ما مهم است. لطفاً منتظر بمانید.» عاشقش شدم!
+? How does music change your mood?|موسیقی چطور حالت رو عوض می‌کنه؟
+- It gives me energy.|بهم انرژی می‌ده.|I once cleaned the whole cinema because of one song.|یه بار به خاطرِ یه آهنگ کلِ سینما رو تمیز کردم.
+- Sad songs make me feel better, strangely.|عجیبه، ولی آهنگِ غمگین حالم رو بهتر می‌کنه.|Not strange at all. A sad song says, "Move over, I'll sit with you."|اصلاً عجیب نیست. آهنگِ غمگین می‌گه «برو اون‌ورتر، پیشت بشینم».
+- One song can take me back ten years.|یه آهنگ می‌تونه من رو ده سال ببره عقب.|A time machine that costs nothing! What do you see there?|ماشینِ زمانِ مجانی! اون‌جا چی می‌بینی؟
+! Tell me about a song that reminds you of a person or a place.|از آهنگی بگو که تو رو یادِ یه آدم یا یه جا می‌ندازه.|Play it tonight. And don't do anything else while it plays.|امشب بذارش. تا تموم نشده هیچ کارِ دیگه‌ای نکن.
+
+# B1|پایانِ باز
+? My film ends with a woman standing at a door. We never see if she opens it. Half of the audience loved it, and the other half wanted their money back. Which half are you in?|فیلمم این‌جوری تموم می‌شه که یه زن جلوی یه در وایساده. نمی‌فهمیم بازش می‌کنه یا نه. نصفِ تماشاچی‌ها عاشقش شدن، نصفِ دیگه پولشون رو پس خواستن. تو تو کدوم نصفی؟
+- I'd want my money back!|من پولم رو پس می‌خواستم!|Fine! She opens it. It's the pizza. Are you happy now?|باشه! بازش می‌کنه. پیتزاست. راضی شدی؟
+- I'd love it. I like to imagine the rest.|عاشقش می‌شدم. دوست دارم بقیه‌ش رو خودم تصور کنم.|You're finishing my film for me. I should pay YOU!|تو داری فیلمم رو برام تموم می‌کنی. من باید به تو پول بدم!
+- It depends on what she was leaving behind.|بستگی داره چی رو داشت پشتِ سرش جا می‌ذاشت.|Nobody has ever asked that! Everyone asks about the door!|هیچ‌کس تا حالا این رو نپرسیده بود! همه از در می‌پرسن!
+? What do YOU think is behind the door?|به نظرِ تو پشتِ در چیه؟
+- Someone she loves.|کسی که دوستش داره.|With flowers, I hope. And without an explanation.|امیدوارم با گل. و بدونِ توضیح.
+- Nothing. That's why she's waiting.|هیچی. برای همین منتظره.|Now I have to go home and lie down.|حالا باید برم خونه دراز بکشم.
+- Her own future, but she's forgotten her keys.|آینده‌ی خودش، ولی کلیدش رو جا گذاشته.|Ha! That's funnier and sadder than my whole film.|ها! این از کلِ فیلمم هم خنده‌دارتره، هم غم‌انگیزتر.
+! Finish my film for me. She opens the door, and then...|فیلمم رو برام تموم کن. در رو باز می‌کنه و بعد...|That's it! I'm calling everyone back! We film tomorrow!|همینه! همه رو خبر می‌کنم! فردا می‌گیریمش!
+
+# B1|سینمای تابستونی
+? We're showing a film on the beach tonight, under the stars. What could go wrong?|امشب تو ساحل، زیرِ ستاره‌ها فیلم نشون می‌دیم. چی ممکنه خراب بشه؟
+- It might rain.|شاید بارون بیاد.|Then it will be a film WITH effects. No extra charge!|اون‌وقت می‌شه فیلم با جلوه‌ی ویژه. بدونِ هزینه‌ی اضافه!
+- The wind could blow the screen away.|ممکنه باد پرده رو ببره.|It did! The captain caught it. He says it's a very good sail.|برد! ناخدا گرفتش. می‌گه بادبونِ خیلی خوبیه.
+- That bird will steal everyone's snacks.|اون پرنده خوراکیِ همه رو می‌دزده.|Admiral! He's on the guest list. He came with a friend.|دریاسالار! اسمش تو فهرستِ مهمون‌هاست. با رفیقش اومده.
+? What kind of film would be perfect for a warm night by the sea?|برای یه شبِ گرم کنارِ دریا چه فیلمی عالیه؟
+- A romantic comedy.|یه کمدیِ عاشقانه.|Love, jokes and sand in your shoes. Yes!|عشق، شوخی و ماسه تو کفش. آره!
+- Anything except one with sharks.|هر چی، به‌جز اونی که کوسه داره.|You're right. Last year nobody went swimming for a month.|راست می‌گی. پارسال یه ماه هیچ‌کس شنا نرفت.
+- An old silent film, with the waves as the music.|یه فیلمِ صامتِ قدیمی، با موج‌ها به‌جای موسیقی.|...Who ARE you? Do you want a job?|...تو کی هستی؟ کار می‌خوای؟
+! Describe the best summer night you remember.|بهترین شبِ تابستونی که یادته رو توصیف کن.|I didn't want it to end. That's the sign of a good film.|دلم نمی‌خواست تموم بشه. نشونه‌ی فیلمِ خوب همینه.
+
+# B2|بازیگرِ دیجیتال
+? A studio wants to scan my face so that I can "act" for them forever, even after I die. They're offering good money. Would you sign?|یه استودیو می‌خواد صورتم رو اسکن کنه که تا ابد براشون «بازی کنم»، حتی بعد از مرگم. پولِ خوبی هم می‌ده. تو امضا می‌کردی؟
+- No, my face belongs to me.|نه، صورتم مالِ خودمه.|My mother says it belongs to her. She made it.|مامانم می‌گه مالِ اونه. خودش ساخته‌تش.
+- Maybe, if my family got the money.|شاید، اگه پولش می‌رسید به خونواده‌م.|I'd be the first dead man to pay the gas bill. In my speciality!|می‌شدم اولین مرده‌ای که قبضِ گاز می‌ده. تو تخصصِ خودم!
+- Only if I could refuse roles from beyond the grave.|فقط اگه بتونم از اون دنیا نقش رد کنم.|"The late Bahram regrets that the script is weak." I want that clause!|«مرحوم بهرام متأسف است که فیلم‌نامه ضعیف است». این بند رو می‌خوام!
+? What makes a performance feel human?|چی باعث می‌شه یه بازی انسانی به نظر برسه؟
+- Real emotion.|احساسِ واقعی.|And a real nose. Mine moves when I lie. No computer would dare.|و دماغِ واقعی. مالِ من موقعِ دروغ گفتن تکون می‌خوره. هیچ کامپیوتری جرئتش رو نداره.
+- The small mistakes.|اشتباه‌های کوچیک.|My best scene was an accident. I really had fallen down the stairs.|بهترین صحنه‌م تصادفی بود. واقعاً از پله‌ها افتاده بودم.
+- Knowing that the person had something to lose.|این‌که بدونی اون آدم چیزی برای از دست دادن داشته.|Yes. A machine never risks looking foolish. We do it for a living.|آره. ماشین هیچ‌وقت خطرِ مضحک شدن رو نمی‌پذیره. ما شغلمون همینه.
+! Where would you draw the line for using someone's face or voice after they die?|برای استفاده از صورت یا صدای کسی بعد از مرگش، مرز رو کجا می‌ذاشتی؟|I'm going to put that in my will. Next to the camel's allowance.|این رو می‌نویسم تو وصیت‌نامه‌م. کنارِ مقرریِ شتره.
+
+# B2|هنر یا پول؟
+? I can make one film I believe in, or five silly ones that pay the rent. I'm fifty-three. What's your advice?|یا می‌تونم یه فیلم بسازم که بهش باور دارم، یا پنج تا فیلمِ آبکی که اجاره رو بده. پنجاه و سه سالمه. توصیه‌ت چیه؟
+- Follow your heart.|به حرفِ دلت گوش بده.|My heart has terrible timing and no bank account.|دلم خیلی وقت‌نشناسه و حسابِ بانکی هم نداره.
+- Make the silly ones first, then the real one.|اول آبکی‌ها رو بساز، بعد اون اصلیه رو.|That's what I said at thirty. "After the next one."|تو سی‌سالگی هم همین رو گفتم. «بعد از این یکی».
+- Could you hide the film you believe in inside a silly one?|نمی‌تونی اون فیلمِ واقعی رو توی یه فیلمِ آبکی قایم کنی؟|...A comedy about a dead man who finally speaks. Get me a pen!|...یه کمدی درباره‌ی مرده‌ای که بالاخره حرف می‌زنه. یه خودکار بیار!
+? Does having less money make people more creative?|پولِ کمتر آدم رو خلاق‌تر می‌کنه؟
+- Sometimes. Limits force you to think.|گاهی. محدودیت مجبورت می‌کنه فکر کنی.|We had no horse, so the king had bad knees. The best scene in the film!|اسب نداشتیم، پس پادشاه زانودرد گرفت. بهترین صحنه‌ی فیلم شد!
+- No, being poor is just exhausting.|نه، بی‌پولی فقط آدم رو خسته می‌کنه.|Thank you. Rich people love telling us how inspiring it is.|ممنون. پولدارها عاشقِ اینن که بهمون بگن چقدر الهام‌بخشه.
+- It helps the work, but it hurts the worker.|به کار کمک می‌کنه، ولی به آدمش آسیب می‌زنه.|That should be written over the door of every art school.|این رو باید بالای درِ همه‌ی مدرسه‌های هنر بنویسن.
+! What would you create if you had plenty of time and money?|اگه کلی وقت و پول داشتی، چی خلق می‌کردی؟|Start it with what you have. A torch, a sheet and one friend.|با همین چیزهایی که داری شروعش کن. یه چراغ‌قوه، یه ملافه و یه رفیق.
+
+# B2|نقدِ تند
+? A critic called my last film "a long yawn with a camel in it". I've read it a hundred times. Why do we remember the insults and forget the praise?|یه منتقد به آخرین فیلمم گفته «یه خمیازه‌ی طولانی با یه شتر». صد بار خونده‌مش. چرا توهین یادمون می‌مونه و تعریف نه؟
+- Because insults hurt more.|چون توهین دردش بیشتره.|My mother wrote me three pages of praise. I can't quote a word.|مامانم سه صفحه برام تعریف نوشته. یه کلمه‌ش رو هم یادم نیست.
+- Maybe part of us believes them.|شاید یه بخشی از ما باورش می‌کنه.|Yes. The critic only moved in with someone who already lived there.|آره. منتقده فقط هم‌خونه‌ی کسی شد که از قبل اون‌جا زندگی می‌کرد.
+- It was a funny line, to be fair.|انصافاً جمله‌ی بامزه‌ای بود.|It WAS! I laughed before I cried. I hate good writers.|آره دیگه! اول خندیدم، بعد گریه کردم. از نویسنده‌های خوب بدم می‌آد.
+? How do you tell useful criticism from cruelty?|نقدِ مفید رو چطور از بدجنسی تشخیص می‌دی؟
+- Useful criticism is specific.|نقدِ مفید مشخصه.|"The second hour is slow." Specific. True. I'll never forgive him.|«ساعتِ دوم کنده». مشخص. درست. هیچ‌وقت نمی‌بخشمش.
+- It's about the work, not about you.|درباره‌ی کاره، نه خودت.|"Bahram should try gardening." I think that one was about me.|«بهرام بهتره باغبونی کنه». فکر کنم این یکی درباره‌ی خودم بود.
+- Afterwards, you want to work, not to hide.|بعدش دلت می‌خواد کار کنی، نه این‌که قایم بشی.|What a beautiful test. I've been hiding since Thursday.|چه محکِ قشنگی. از پنج‌شنبه قایم شده‌م.
+! Tell me about a comment that stayed with you for years.|از حرفی بگو که سال‌ها باهات مونده.|I'd like to edit that memory for you. But look what you did with it.|دلم می‌خواد اون خاطره رو برات تدوین کنم. ولی ببین تو باهاش چی‌کار کردی.
+
+# B2|حقیقت در فیلم
+? My film is "based on a true story". The true part is that there was a man. Is it wrong to change the facts?|فیلمم «براساسِ داستانِ واقعی»ـه. قسمتِ واقعیش اینه که یه آقایی وجود داشته. عوض کردنِ واقعیت اشتباهه؟
+- Yes, people will believe it.|آره، مردم باورش می‌کنن.|His own grandson now thinks he fought a bear.|نوه‌ی خودش الان فکر می‌کنه با خرس جنگیده.
+- No, a film isn't a history lesson.|نه، فیلم که کلاسِ تاریخ نیست.|Tell that to my old history teacher. He walked out during the dance.|این رو به معلمِ تاریخم بگو. وسطِ رقص پا شد رفت.
+- You can change the facts, but not what they meant.|می‌تونی واقعیت‌ها رو عوض کنی، ولی معنیشون رو نه.|He was a quiet man who was brave once. Then the bear can stay.|یه مردِ ساکت بود که یه بار شجاعت کرد. پس خرسه می‌تونه بمونه.
+? Have you ever believed something because you saw it in a film?|تا حالا چیزی رو به خاطرِ این‌که تو فیلم دیدی باور کرده‌ای؟
+- Yes, that you can outrun an explosion.|آره، این‌که می‌شه از انفجار تندتر دوید.|Not even the camel can do that. We checked.|حتی شتره هم نمی‌تونه. امتحان کردیم.
+- That love solves everything.|این‌که عشق همه‌چی رو حل می‌کنه.|I'm sorry. That was partly my fault.|متأسفم. یه کمش تقصیرِ من بود.
+- That a good speech changes people's minds.|این‌که یه سخنرانیِ خوب نظرِ مردم رو عوض می‌کنه.|In real life, somebody's phone rings halfway through.|تو زندگیِ واقعی، وسطش گوشیِ یکی زنگ می‌خوره.
+! What true story should someone make into a film?|کدوم داستانِ واقعی رو باید فیلم کرد؟|I promise not to add a bear. Maybe a small one.|قول می‌دم خرس بهش اضافه نکنم. شاید یه کوچولوش.
+
+# B2|خنده یا گریه
+? It took me a week to make people cry, and four years to make them laugh. Why is comedy so much harder?|یه هفته طول کشید مردم رو به گریه بندازم، چهار سال که بخندونمشون. چرا کمدی این‌قدر سخت‌تره؟
+- Everybody finds different things funny.|هر کی به یه چیز می‌خنده.|My uncle only laughs at funerals. He's no help at all.|داییم فقط سرِ خاکسپاری می‌خنده. هیچ کمکی نمی‌کنه.
+- Timing is everything.|همه‌چیش زمان‌بندیه.|Wait for it... wait... Now! You see?|صبر کن... صبر... حالا! دیدی؟
+- Because to laugh, people have to feel safe first.|چون آدم برای خندیدن اول باید احساسِ امنیت کنه.|So a joke is a kind of roof. I've been building windows.|پس شوخی یه جور سقفه. من همه‌ش پنجره می‌ساختم.
+? Is there anything we shouldn't joke about?|چیزی هست که نباید باهاش شوخی کنیم؟
+- Yes, other people's pain.|آره، دردِ بقیه.|I agree. Your own pain, on the other hand, is free material.|موافقم. ولی دردِ خودت موادِ اولیه‌ی مجانیه.
+- No, but it depends on who's telling it.|نه، ولی بستگی داره کی بگه.|I can joke about my nose. You can't. Well, a small one.|من می‌تونم با دماغم شوخی کنم. تو نه. خب، یه کوچولو.
+- Ask who's laughing, and who's being laughed at.|ببین کی داره می‌خنده و به کی دارن می‌خندن.|If it's the same person, you've got a masterpiece.|اگه هر دو یه نفر باشن، شاهکار ساخته‌ای.
+! Tell me something that made you laugh until you cried.|از چیزی بگو که از خنده اشکت رو درآورد.|I'm laughing and I don't even know these people!|دارم می‌خندم، تازه این آدم‌ها رو نمی‌شناسم!
+
+# B2|سینما می‌میره؟
+? They say nobody will go to the cinema in ten years because every living room has a big screen. Do you think they're right?|می‌گن ده سالِ دیگه هیچ‌کس سینما نمی‌ره، چون هر پذیرایی‌ای یه صفحه‌ی بزرگ داره. به نظرت راست می‌گن؟
+- Yes, home is more comfortable.|آره، خونه راحت‌تره.|Comfortable, yes. But when did your sofa last give you goosebumps?|راحته، آره. ولی مبلت آخرین بار کِی مو به تنت سیخ کرده؟
+- No, people like going out.|نه، مردم دوست دارن برن بیرون.|They even dress up! One man wore a tie for my camel.|تازه تیپ هم می‌زنن! یه آقایی برای شترم کراوات زد.
+- Laughing in a dark room with strangers can't be downloaded.|خندیدن تو یه اتاقِ تاریک با غریبه‌ها رو نمی‌شه دانلود کرد.|I'm putting that on the front of the building! In lights!|این رو می‌زنم سرِ درِ سینما! با چراغ!
+? What could a cinema do to bring people back?|سینما چی‌کار کنه که مردم برگردن؟
+- Better seats and cheaper snacks.|صندلیِ بهتر و خوراکیِ ارزون‌تر.|My popcorn costs more than my film did.|پاپ‌کورنم از خرجِ فیلمم گرون‌تره.
+- Invite the director to talk afterwards.|بعدش کارگردان رو دعوت کنه حرف بزنه.|I talked for two hours. They turned the lights off. I continued.|دو ساعت حرف زدم. چراغ‌ها رو خاموش کردن. ادامه دادم.
+- Show films people can't find anywhere else.|فیلم‌هایی نشون بده که جای دیگه پیدا نمی‌شه.|Like mine! Nobody can find them. Not even me.|مثلِ مالِ من! هیچ‌کس نمی‌تونه پیداشون کنه. حتی خودم.
+! What experience can't be replaced by a screen at home, in your opinion?|به نظرت کدوم تجربه رو صفحه‌ی توی خونه نمی‌تونه جایگزین کنه؟|Exactly. I'll see you in row five, then.|دقیقاً. پس ردیفِ پنج می‌بینمت.
+
+# B2|نقش بازی کردن در زندگی
+? I act for a living, but I've noticed that everybody does it. The polite voice on the phone, the smile at work... When are you NOT acting?|من از بازیگری نون می‌خورم، ولی دیده‌م همه همین کار رو می‌کنن. صدای مؤدبِ پشتِ تلفن، لبخندِ سرِ کار... تو کِی بازی نمی‌کنی؟
+- With my close friends.|با دوست‌های نزدیکم.|People who've seen you with toothpaste on your chin. Keep them.|کسایی که با خمیردندون رو چونه‌ت دیده‌نت. نگهشون دار.
+- When I'm alone.|وقتی تنهام.|I bow to the mirror. I'm afraid I never stop.|من به آینه تعظیم می‌کنم. می‌ترسم هیچ‌وقت تموم نشه.
+- When something surprises me and I forget to prepare a face.|وقتی یه چیزی غافلگیرم می‌کنه و یادم می‌ره قیافه بگیرم.|Those are the faces I try to film. They last half a second.|همون قیافه‌هاییه که سعی می‌کنم ازشون فیلم بگیرم. نیم ثانیه می‌مونن.
+? Is it dishonest to behave differently with different people?|این‌که با هر کسی یه جور رفتار کنی، دورویی‌ـه؟
+- A little, yes.|یه کم، آره.|Then I'm a small crowd of dishonest men, and one of them owes you popcorn.|پس من یه جمعِ کوچیک از آدم‌های دوروئم، یکیشون هم به تو پاپ‌کورن بدهکاره.
+- No, it's just good manners.|نه، فقط ادبه.|True. I wouldn't speak to a judge the way I speak to the camel.|درسته. با قاضی مثلِ شتره حرف نمی‌زنم.
+- Not if the same person is standing behind every version.|نه، اگه پشتِ همه‌ی نسخه‌ها همون یه آدم وایساده باشه.|One actor, many costumes. I can sleep tonight.|یه بازیگر، چند دست لباس. امشب راحت می‌خوابم.
+! What "role" do you play most often, and do you enjoy it?|بیشتر از همه چه «نقشی» بازی می‌کنی و ازش لذت می‌بری؟|Take a bow. And then take the evening off.|تعظیم کن. بعدش هم امشب رو مرخصی بگیر.
+
+# C1|هنر برای کی؟
+? If a film is shown in an empty cinema, is it still a film? I ask because it was my entire Wednesday.|اگه یه فیلم تو سینمای خالی پخش بشه، باز هم فیلمه؟ می‌پرسم چون کلِ چهارشنبه‌م همین بود.
+- Of course. Its value doesn't depend on the audience.|معلومه. ارزشش به تماشاچی بستگی نداره.|A noble thought. Unfortunately, the electricity does.|فکرِ شریفیه. متأسفانه قبضِ برقش بستگی داره.
+- Half of one, perhaps. The other half is supposed to sit down.|شاید نصفش. نصفِ دیگه‌ش باید بیاد بشینه.|So I've been making excellent halves for thirty years.|پس من سی ساله نصفه‌های عالی می‌سازم.
+- It was for you, then. Were you moved?|پس برای خودت بوده. تحتِ تأثیر قرار گرفتی؟|I... yes. In the second hour. Nobody has ever asked me that.|من... آره. ساعتِ دوم. هیچ‌کس تا حالا این رو ازم نپرسیده بود.
+? Do you make anything purely for its own sake, with no intention of showing it?|چیزی هست که فقط به خاطرِ خودش بسازی، بدونِ این‌که بخوای به کسی نشونش بدی؟
+- No, I'd lose interest.|نه، علاقه‌م رو از دست می‌دادم.|At least you admit it. I've got a drawer full of people pretending otherwise.|حداقل قبولش می‌کنی. من یه کشو دارم پر از آدم‌هایی که وانمود می‌کنن این‌جوری نیستن.
+- Yes, I write things and then delete them.|آره، چیزهایی می‌نویسم و بعد پاک می‌کنم.|Like drawing on a foggy window. The finger remembers, though.|مثلِ نقاشی رو شیشه‌ی بخارگرفته. ولی انگشت یادش می‌مونه.
+- I cook, which disappears by nine o'clock.|آشپزی می‌کنم، که تا ساعتِ نُه ناپدید می‌شه.|The purest art form there is. It even leaves dishes as evidence.|خالص‌ترین هنرِ موجود. تازه ظرف‌ها رو هم به عنوانِ مدرک جا می‌ذاره.
+! Is there something you once made that nobody ever saw? Tell me about it.|چیزی هست که یه زمانی ساخته باشی و هیچ‌کس ندیده باشه؟ ازش بگو.|Consider it seen. That makes one of us, and one is an audience.|دیده‌شده حسابش کن. شد یه نفر، و یه نفر یعنی تماشاچی.
+
+# C1|فراموش شدن
+? I looked up my first film yesterday. It has eleven ratings, and nine of them are my relatives. How do you make peace with being forgotten?|دیروز اولین فیلمم رو جست‌وجو کردم. یازده نفر بهش امتیاز داده‌ن که نُه تاشون فامیلمن. آدم چطور با فراموش شدن کنار می‌آد؟
+- By focusing on the present.|با تمرکز رو همین حالا.|The present keeps leaving, though. Rather like my audience.|ولی «حالا» مدام داره می‌ره. مثلِ تماشاچی‌هام.
+- Most of what shaped me was made by people I couldn't name.|بیشترِ چیزهایی که من رو ساخته‌ن، کارِ کسایی بوده که اسمشون رو هم نمی‌دونم.|So I might be an unnamed brick in somebody's house. I can live with brick.|پس شاید منم یه آجرِ بی‌اسم تو خونه‌ی یکی باشم. با آجر بودن کنار می‌آم.
+- Two of those ratings came from strangers. Think about them.|دو تا از اون امتیازها مالِ غریبه‌ها بوده. به اون‌ها فکر کن.|One gave me ten out of ten and wrote "camel". I think I love him.|یکیشون ده از ده داده و نوشته «شتر». فکر کنم عاشقشم.
+? Would you rather be loved by a few or known by millions?|ترجیح می‌دی چند نفر عاشقت باشن یا میلیون‌ها نفر بشناسنت؟
+- Loved by a few, easily.|چند نفر عاشقم باشن، بی‌تردید.|Everyone says so, and then checks how many people heard them say it.|همه همین رو می‌گن، بعد نگاه می‌کنن چند نفر شنیدن.
+- Known by millions, if I'm honest.|اگه راستش رو بگم، میلیون‌ها نفر بشناسنم.|Finally, an honest one! Come, let's be shallow together.|بالاخره یه آدمِ راستگو! بیا با هم سطحی باشیم.
+- I'd settle for being properly understood by one.|به این راضی‌ام که یه نفر درست بفهمدم.|That's the most ambitious answer of the three.|از بینِ این سه تا جواب، این از همه بلندپروازانه‌تره.
+! What would you like people to remember about you?|دوست داری مردم چی رو از تو یادشون بمونه؟|I'd remember that. I'm terrible with names, but I'd remember that.|این یادم می‌مونه. تو اسم افتضاحم، ولی این یادم می‌مونه.
+
+# C1|سکوت روی پرده
+? The best minute I ever filmed was a man peeling an orange and saying nothing. The producer cut it. What do people have against silence?|بهترین یه دقیقه‌ای که تو عمرم گرفتم، مردی بود که پرتقال پوست می‌کند و هیچی نمی‌گفت. تهیه‌کننده درش آورد. مردم با سکوت چه مشکلی دارن؟
+- They get bored without action.|بدونِ هیجان حوصله‌شون سر می‌ره.|He was deciding whether to forgive his brother! Inside the orange!|داشت تصمیم می‌گرفت داداشش رو ببخشه یا نه! توی همون پرتقال!
+- Silence makes them hear themselves.|سکوت باعث می‌شه صدای خودشون رو بشنون.|And they'd paid good money to avoid exactly that.|و پولِ خوبی داده بودن که دقیقاً ازش فرار کنن.
+- Perhaps it was a test, and the producer was the first to fail it.|شاید یه آزمون بود و تهیه‌کننده اولین کسی بود که رد شد.|I'm going to put the orange back. All sixty seconds of it.|پرتقاله رو برمی‌گردونم سرِ جاش. هر شصت ثانیه‌ش رو.
+? When is saying nothing the most powerful thing you can do?|کِی هیچی نگفتن قوی‌ترین کاریه که می‌تونی بکنی؟
+- When someone is grieving.|وقتی کسی عزاداره.|Yes. Words arrive with their shoes on. Silence takes them off.|آره. کلمه‌ها با کفش می‌آن تو. سکوت کفشش رو درمی‌آره.
+- In an argument you've already won.|تو بحثی که از قبل برده‌ای.|That requires a self-control I've only ever written for other people.|این یه خویشتن‌داری‌ای می‌خواد که من فقط برای شخصیت‌هام نوشته‌مش.
+- When the other person is about to say the thing that matters.|وقتی طرفِ مقابل داره می‌رسه به حرفِ اصلیش.|Then go on. I'm not saying another word.|پس ادامه بده. من دیگه یه کلمه هم حرف نمی‌زنم.
+! Describe a silence you still remember.|یه سکوت رو توصیف کن که هنوز یادته.|Thank you. I nearly said something clever. I'm glad I didn't.|ممنون. نزدیک بود یه حرفِ بامزه بزنم. خوشحالم که نزدم.
+
+# B1|دیالوگِ ماندگار
+? I need one sentence that people will repeat for a hundred years. What makes a line unforgettable?|یه جمله لازم دارم که مردم صد سال تکرارش کنن. چی باعث می‌شه یه دیالوگ یادِ آدم بمونه؟
+- It should be short.|باید کوتاه باشه.|"Run!" Short! Everyone in the bazaar ran. The police came.|«فرار کنین!» کوتاهه! همه تو بازار فرار کردن. پلیس اومد.
+- It should be true for everybody.|باید برای همه صدق کنه.|"I only came for one thing." Everyone in every shop has said it!|«فقط برای یه چیز اومده بودم». تو هر مغازه‌ای همه این رو گفتن!
+- It should sound like something you were about to say yourself.|باید مثلِ چیزی باشه که خودت همون لحظه می‌خواستی بگی.|That sentence was better than my whole script. Write it on my hand!|این جمله از کلِ فیلم‌نامه‌م بهتر بود. رو دستم بنویسش!
+? Do you ever think of the perfect answer when it's too late?|تا حالا شده بهترین جواب وقتی به ذهنت برسه که دیگه دیر شده؟
+- Always! Usually in the shower.|همیشه! معمولاً زیرِ دوش.|I've won every argument of my life in the shower.|من همه‌ی دعواهای زندگیم رو زیرِ دوش برده‌م.
+- Yes, on the way home.|آره، تو راهِ خونه.|I once walked back forty minutes to say it. He'd moved house.|یه بار چهل دقیقه برگشتم که بگمش. اسباب‌کشی کرده بود.
+- I write them down and wait for the next time.|یادداشتشون می‌کنم و منتظرِ دفعه‌ی بعد می‌مونم.|A list of perfect answers! You're dangerous, and I admire you.|یه فهرست از جواب‌های عالی! آدمِ خطرناکی هستی، تحسینت می‌کنم.
+! Tell me a sentence, from a film or from real life, that you'll never forget.|یه جمله از فیلم یا زندگیِ واقعی بگو که هیچ‌وقت یادت نمی‌ره.|I'm going to walk around the block with that in my head.|می‌رم یه دور قدم بزنم و بهش فکر کنم.

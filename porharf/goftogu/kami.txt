@@ -1,0 +1,548 @@
+# A1|چی میل داری؟
+? Hello! Hungry?|سلام! گرسنه‌ای؟
+- Yes, very.|آره، خیلی.|Good! I like hungry people.|خوبه! من آدم‌های گرسنه رو دوست دارم.
+- A little bit.|یه کم.|A little bit? Come closer and smell this.|یه کم؟ بیا جلوتر و این رو بو کن.
+- I'm not, but I can still eat.|نیستم، ولی باز هم می‌تونم بخورم.|You are my favourite customer already.|از همین الان مشتریِ محبوبمی.
+? Rice or bread with your kebab?|کبابت با برنج باشه یا نون؟
+- Rice, please.|برنج، لطفاً.|A mountain of rice! Bring a spoon and a rope.|یه کوه برنج! قاشق و طناب بیار.
+- Bread, please.|نون، لطفاً.|The bread hugs the kebab. Beautiful.|نون کباب رو بغل می‌کنه. چه قشنگ.
+- Half and half, please.|نصف نصف، لطفاً.|You can't choose! I understand. Me too.|نمی‌تونی انتخاب کنی! می‌فهمم. منم همین‌طور.
+! What is your favourite food?|غذای محبوبت چیه؟|Good choice! But is it better than kebab?|انتخابِ خوبیه! ولی از کباب بهتره؟
+
+# A1|گوجه‌ی کبابی
+? How many grilled tomatoes do you want?|چند تا گوجه‌ی کبابی می‌خوای؟
+- One, please.|یکی، لطفاً.|One lonely tomato. It will cry.|یه گوجه‌ی تنها. گریه‌ش می‌گیره.
+- Two, please.|دو تا، لطفاً.|Two! Now they can talk to each other.|دو تا! حالا می‌تونن با هم حرف بزنن.
+- Three, and burn them a little.|سه تا، یه کم هم بسوزونشون.|Burnt! You really know kebab.|سوخته! تو واقعاً کباب‌شناسی.
+? Do you want onion too?|پیاز هم می‌خوای؟
+- Yes, lots of onion!|آره، پیازِ زیاد!|Brave! Your friends will sit far away.|شجاعی! رفیقات دور می‌شینن.
+- No, thank you.|نه، ممنون.|Are you seeing someone today? Good luck!|امروز با کسی قرار داری؟ موفق باشی!
+- Only if you eat it too.|فقط اگه خودت هم بخوری.|Then nobody can complain. Smart!|این‌جوری دیگه کسی غر نمی‌زنه. زرنگی!
+! What vegetables do you like?|چه سبزی‌هایی دوست داری؟|Your mother is proud of you.|مامانت بهت افتخار می‌کنه.
+
+# A1|نوشیدنی
+? What would you like to drink?|چی می‌نوشی؟
+- Doogh, please.|دوغ، لطفاً.|Doogh! In ten minutes you will be asleep.|دوغ! ده دقیقه‌ی دیگه خوابی.
+- Just water.|فقط آب.|Water! Simple and wise, like a fish.|آب! ساده و دانا، مثلِ ماهی.
+- Something cold with ice.|یه چیزِ خنک با یخ.|Cold it is! Put it on your head first.|خنک، چشم! اول بذارش رو سرت.
+? A big glass or a small one?|لیوانِ بزرگ یا کوچیک؟
+- A small one.|کوچیک.|Small. You can always ask for another.|کوچیک. هر وقت خواستی یکی دیگه بگو.
+- A big one, please.|بزرگ، لطفاً.|I will bring you a bucket.|برات سطل می‌آرم.
+- The one that is bigger than my head.|اونی که از سرم بزرگ‌تره.|Let me measure your head. Wow.|بذار سرت رو اندازه بگیرم. اوه اوه.
+! What do you drink in summer?|تابستون چی می‌نوشی؟|That sounds fresh. I want one now.|چه خنک! الان دلم یکی خواست.
+
+# A1|صورت‌حساب
+? Did you like the food?|غذا رو دوست داشتی؟
+- Yes, it was great.|آره، عالی بود.|Great! Tell my mother. She doesn't believe me.|عالی! به مامانم بگو. حرفِ من رو باور نمی‌کنه.
+- It was a little salty.|یه کم شور بود.|Those are my tears. I cut onions.|اون‌ها اشک‌های منه. پیاز خرد کردم.
+- Look at my plate. It is clean!|بشقابم رو ببین. تمیزه!|It is so clean, I don't need to wash it.|این‌قدر تمیزه که لازم نیست بشورمش.
+? How do you want to pay?|چه‌جوری حساب می‌کنی؟
+- By card.|با کارت.|The machine is slow. Tell it something nice.|دستگاهش کنده. یه چیزِ قشنگ بهش بگو.
+- In cash.|نقدی.|Real money! I almost forgot its face.|پولِ واقعی! داشت قیافه‌ش یادم می‌رفت.
+- My friend is paying today.|امروز رفیقم حساب می‌کنه.|Your friend just ran away!|رفیقت همین الان فرار کرد!
+! Do you usually eat at home or in restaurants?|معمولاً خونه غذا می‌خوری یا رستوران؟|Home is good. But who washes the dishes?|خونه خوبه. ولی ظرف‌ها رو کی می‌شوره؟
+
+# A1|میزِ کنارِ پنجره
+? A table for how many people?|میز برای چند نفر؟
+- For one.|برای یه نفر.|One! Then I will sit and talk with you.|یه نفر! پس خودم می‌شینم باهات حرف می‌زنم.
+- For two, please.|برای دو نفر، لطفاً.|Two! I will bring a candle.|دو نفر! شمع می‌آرم.
+- For ten. My cousins are coming.|برای ده نفر. دخترخاله پسرخاله‌هام دارن می‌آن.|Ten cousins! I need more meat.|ده تا! گوشتِ بیشتر لازم دارم.
+? Inside or outside?|داخل یا بیرون؟
+- Inside. It is warm.|داخل. گرمه.|Good. The kitchen will sing for you.|خوبه. آشپزخونه برات آواز می‌خونه.
+- Outside, please.|بیرون، لطفاً.|Outside! Watch your kebab. The cats are fast.|بیرون! حواست به کبابت باشه. گربه‌ها سریعن.
+- Next to the window.|کنارِ پنجره.|So everybody can see how happy you are.|که همه ببینن چقدر خوشحالی.
+! Who do you like to eat with?|دوست داری با کی غذا بخوری؟|Good company is better than good sauce.|هم‌سفره‌ی خوب از سسِ خوب بهتره.
+
+# A1|تند یا ملایم؟
+? Do you like spicy food?|غذای تند دوست داری؟
+- No, not at all.|نه، اصلاً.|Then I will talk to the pepper. Pepper, sit down!|پس با فلفل حرف می‌زنم. فلفل، بشین!
+- Yes, a little.|آره، یه کم.|One small kiss of pepper. Done.|یه بوسِ کوچیکِ فلفل. تموم شد.
+- The hotter, the better.|هر چی تندتر، بهتر.|Sign this paper first, please.|اول این کاغذ رو امضا کن، لطفاً.
+? Is your mouth on fire? What do you need?|دهنت آتیش گرفته؟ چی لازم داری؟
+- Water!|آب!|No, no! Water makes it angry.|نه، نه! آب عصبانی‌ترش می‌کنه.
+- Some bread.|یه کم نون.|Bread is the best firefighter.|نون بهترین آتیش‌نشانه.
+- Yoghurt, quickly!|ماست، زود!|Yoghurt! Open your mouth. Better?|ماست! دهنت رو باز کن. بهتر شد؟
+! What food is too hot or too strange for you?|چه غذایی برات خیلی تند یا عجیبه؟|I will never put that on the menu. I promise.|قول می‌دم هیچ‌وقت نذارمش تو منو.
+
+# A1|ساعتِ ناهار
+? What time do you eat lunch?|ساعت چند ناهار می‌خوری؟
+- At twelve.|ساعتِ دوازده.|Early! You are first in the line.|زود! تو نفرِ اولِ صفی.
+- At two o'clock.|ساعتِ دو.|Two is perfect. The kebab is singing at two.|دو عالیه. ساعتِ دو کباب آواز می‌خونه.
+- When my stomach calls me.|وقتی شکمم صدام کنه.|I can hear it from here!|از همین‌جا صداش رو می‌شنوم!
+? Do you eat fast or slowly?|تند غذا می‌خوری یا آروم؟
+- Fast.|تند.|I blinked, and your plate was empty.|پلک زدم، بشقابت خالی شد.
+- Slowly.|آروم.|You respect the food. Thank you.|به غذا احترام می‌ذاری. ممنون.
+- Fast at the start, sad at the end.|اولش تند، آخرش غمگین.|The last bite is always the saddest.|لقمه‌ی آخر همیشه غم‌انگیزتره.
+! What do you eat for breakfast?|صبحونه چی می‌خوری؟|No kebab for breakfast? We must talk.|صبحونه کباب نه؟ باید با هم حرف بزنیم.
+
+# A1|بوی خوب
+? Close your eyes. What can you smell?|چشم‌هات رو ببند. چه بویی می‌آد؟
+- Kebab!|کباب!|Correct! Open your eyes, champion.|درسته! چشم‌هات رو باز کن، قهرمان.
+- Hot bread.|نونِ داغ.|Bread! Your nose is a good friend.|نون! دماغت رفیقِ خوبیه.
+- Smoke. Is something burning?|دود. چیزی داره می‌سوزه؟|My shirt! Thank you, you saved me.|پیرهنم! ممنون، نجاتم دادی.
+? Do you cook at home?|خونه آشپزی می‌کنی؟
+- No, I can't cook.|نه، بلد نیستم.|Then you need me. Good for business!|پس به من احتیاج داری. برای کاسبی خوبه!
+- Yes, I make eggs.|آره، تخم‌مرغ درست می‌کنم.|Eggs! Every great chef starts with eggs.|تخم‌مرغ! هر سرآشپزِ بزرگی از تخم‌مرغ شروع کرده.
+- I cook, and my family orders pizza.|من می‌پزم، خونواده‌م پیتزا سفارش می‌دن.|Ha! They don't understand art.|ها! هنر سرشون نمی‌شه.
+! What can you smell in your house in the morning?|صبح‌ها تو خونه‌تون چه بویی می‌آد؟|A house with a good smell is a rich house.|خونه‌ای که بوی خوب بده، خونه‌ی پولداریه.
+
+# A1|چاقو کجاست؟
+? I can't find my big knife. Is it on the table?|چاقوی بزرگم رو پیدا نمی‌کنم. رو میزه؟
+- No, it isn't.|نه، نیست.|Hmm. Then it is on holiday.|هوم. پس رفته تعطیلات.
+- Yes, it is under the towel.|آره، زیرِ حوله‌ست.|Sleeping! What a lazy knife.|خوابیده! چه چاقوی تنبلی.
+- It is in your hand, chef.|تو دستته، آشپز.|Oh. Don't tell anyone, please.|اوه. به کسی نگو، لطفاً.
+? Thank you! Now, can you pass me the salt?|ممنون! حالا می‌شه نمک رو بدی؟
+- Here you are.|بفرما.|Fast hands! Do you want a job?|چه دستِ فرزی! کار می‌خوای؟
+- Which one is the salt?|نمک کدومه؟|The white one. Not the sugar! Not again!|اون سفیده. نه شکر! باز هم نه!
+- Here is the salt, and here is the pepper.|این نمک، این هم فلفل.|You gave me both. You are born for this kitchen.|هر دو رو دادی. تو برای این آشپزخونه ساخته شدی.
+! What is in your kitchen? Tell me three things.|تو آشپزخونه‌ت چی هست؟ سه تا چیز بگو.|With those three things, I can make dinner.|با همون سه تا چیز می‌تونم شام درست کنم.
+
+# A1|برای بردن
+? For here, or to take away?|همین‌جا می‌خوری یا می‌بری؟
+- For here, please.|همین‌جا، لطفاً.|Good! Kebab doesn't like to travel.|خوبه! کباب سفر رو دوست نداره.
+- To take away.|می‌برم.|Walk fast. It gets cold in five minutes.|تند برو. پنج دقیقه‌ای سرد می‌شه.
+- One for here and one for my mother.|یکی همین‌جا، یکی هم برای مامانم.|What a good child! Here, a free tomato.|چه بچه‌ی خوبی! بیا، یه گوجه‌ی مجانی.
+? Do you need a bag?|پلاستیک می‌خوای؟
+- Yes, please.|آره، لطفاً.|This bag is strong. It carried my brother once.|این پلاستیک محکمه. یه بار داداشم رو کشیده.
+- No, I have one.|نه، خودم دارم.|You carry a bag! The earth says thank you.|با خودت کیسه داری! زمین تشکر می‌کنه.
+- No, I will eat it on the way.|نه، تو راه می‌خورمش.|It will never see your house. Poor kebab.|هیچ‌وقت خونه‌تون رو نمی‌بینه. بیچاره کباب.
+! Where is the best place to eat outside?|بهترین جا برای غذا خوردن تو فضای باز کجاست؟|Next time, take me and my grill with you.|دفعه‌ی بعد من و منقلم رو هم ببر.
+
+# A1|دسر جا داری؟
+? Do you have space for dessert?|برای دسر جا داری؟
+- No, I'm full.|نه، سیرم.|Full? There is always a small room for sweets.|سیری؟ برای شیرینی همیشه یه اتاقِ کوچیک هست.
+- Yes, always.|آره، همیشه.|Always! That is a good way to live.|همیشه! این‌جوری باید زندگی کرد.
+- My stomach says no, but my eyes say yes.|شکمم می‌گه نه، ولی چشم‌هام می‌گه آره.|Listen to the eyes. They are smarter.|به چشم‌هات گوش بده. باهوش‌ترن.
+? Saffron ice cream or fruit?|بستنیِ زعفرونی یا میوه؟
+- Ice cream!|بستنی!|Yellow and cold. My two favourite things.|زرد و سرد. دو تا چیزِ محبوبم.
+- Fruit, please.|میوه، لطفاً.|Healthy! The doctor sent you, yes?|سالم! دکتر فرستادتت، آره؟
+- Can I have both with one spoon?|می‌شه هر دو رو با یه قاشق داشته باشم؟|One spoon, two bowls. You are a genius.|یه قاشق، دو تا کاسه. تو نابغه‌ای.
+! What sweet food do you love?|عاشقِ چه شیرینی‌ای هستی؟|Stop, stop! Now I am hungry again.|بسه، بسه! دوباره گرسنه‌م شد.
+
+# A1|کمک در آشپزخانه
+? I need help today. Can you wash the tomatoes?|امروز کمک لازم دارم. می‌تونی گوجه‌ها رو بشوری؟
+- Yes, of course.|آره، حتماً.|Wonderful! You have a hat now. Wear it.|عالی! حالا کلاه داری. بذار سرت.
+- How many tomatoes?|چند تا گوجه؟|Only four hundred. Don't be afraid.|فقط چهارصد تا. نترس.
+- I can, but I sing when I work.|می‌تونم، ولی موقعِ کار آواز می‌خونم.|Sing! The tomatoes grow bigger.|بخون! گوجه‌ها بزرگ‌تر می‌شن.
+? Now, cut the cucumber. Big or small?|حالا خیارها رو خرد کن. درشت یا ریز؟
+- Small.|ریز.|Small, smaller! That is a real salad.|ریز، ریزتر! سالاد یعنی این.
+- Big pieces.|درشت.|Big! This cucumber looks like a car.|درشت! این خیار شبیهِ ماشینه.
+- Any size, but keep your fingers.|هر اندازه‌ای، فقط انگشتات بمونه.|Rule number one of the kitchen! Well said.|قانونِ شماره‌ی یکِ آشپزخونه! آفرین.
+! How do you help at home?|تو خونه چه کمکی می‌کنی؟|You should visit my house too.|باید به خونه‌ی منم سر بزنی.
+
+# A2|سفارش رو اشتباه آوردم
+? Here is your fish! Wait, did you order fish?|بفرما ماهیت! صبر کن، ماهی سفارش دادی؟
+- No, I ordered chicken.|نه، مرغ سفارش دادم.|Chicken, fish. One swims, one runs. Sorry!|مرغ، ماهی. یکی شنا می‌کنه، یکی می‌دوه. ببخشید!
+- I think this is for that table.|فکر کنم مالِ اون میزه.|You are right! That man looks like a fish person.|راست می‌گی! اون آقا قیافه‌ش ماهی‌خوره.
+- I didn't, but it looks better than mine.|نه، ولی از مالِ من بهتر به نظر می‌آد.|Take it! We won't tell the other table.|برش دار! به اون میز چیزی نمی‌گیم.
+? I will bring the right plate. Can you wait five minutes?|الان بشقابِ درست رو می‌آرم. پنج دقیقه صبر می‌کنی؟
+- Sure, no problem.|حتماً، مشکلی نیست.|You are kind. Here, eat this bread and be happy.|چه مهربونی. بیا، این نون رو بخور و شاد باش.
+- Five real minutes or five kitchen minutes?|پنج دقیقه‌ی واقعی یا پنج دقیقه‌ی آشپزخونه‌ای؟|Ha! You have been here before.|ها! تو قبلاً هم این‌جا بودی.
+- Only if the drink is free.|فقط اگه نوشیدنی مجانی باشه.|Deal! You will be a rich businessman one day.|قبوله! یه روز تاجرِ پولداری می‌شی.
+! Tell me about a mistake in a restaurant or a shop.|از یه اشتباه تو رستوران یا مغازه برام بگو.|We are only humans with big spoons.|ما فقط آدمیم با قاشق‌های بزرگ.
+
+# A2|راز کبابِ خوب
+? People ask me for my secret. What do you think it is?|ازم رازم رو می‌پرسن. به نظرِ تو چیه؟
+- Good meat.|گوشتِ خوب.|That is half of it. Guess again!|این نصفشه. یه بارِ دیگه حدس بزن!
+- You cook it slowly.|آروم می‌پزیش.|Yes! Kebab doesn't like people in a hurry.|آره! کباب از آدمِ عجول خوشش نمی‌آد.
+- You talk to it while it cooks.|موقعِ پختن باهاش حرف می‌زنی.|Who told you? Was it my brother?|کی بهت گفت؟ داداشم بود؟
+? How long should I cook this one?|این یکی رو چقدر بپزم؟
+- Five more minutes.|پنج دقیقه‌ی دیگه.|Five! Exactly what my grandfather said.|پنج! دقیقاً حرفِ بابابزرگم.
+- Until it is brown on both sides.|تا وقتی دو طرفش قهوه‌ای بشه.|You talk like a real chef.|مثلِ یه سرآشپزِ واقعی حرف می‌زنی.
+- Until I can't wait any longer.|تا وقتی که دیگه طاقت نداشته باشم.|So, two seconds! Here, take it.|پس دو ثانیه! بیا، بگیر.
+! What food can you make? How do you make it?|چه غذایی بلدی؟ چه‌جوری درستش می‌کنی؟|I am writing this down. Go on!|دارم یادداشت می‌کنم. ادامه بده!
+
+# A2|رزرو میز
+? Kami's Kebab, good evening! Do you want to book a table?|کبابیِ کامی، شب به‌خیر! می‌خوای میز رزرو کنی؟
+- Yes, for tonight.|آره، برای امشب.|Tonight we are full. But for you, I will move my chair.|امشب پُریم. ولی برای تو صندلیِ خودم رو جابه‌جا می‌کنم.
+- Yes, a table for four at eight.|آره، یه میزِ چهارنفره برای ساعتِ هشت.|Four people at eight. I wrote it on my hand.|چهار نفر، ساعتِ هشت. رو دستم نوشتم.
+- Is it possible to have the quiet corner?|می‌شه گوشه‌ی ساکت رو داشته باشم؟|The quiet corner! I will tell my brother not to sing.|گوشه‌ی ساکت! به داداشم می‌گم آواز نخونه.
+? What name shall I write?|به چه اسمی بنویسم؟
+- My name is easy to write.|اسمم راحت نوشته می‌شه.|Good! My pen is almost empty.|خوبه! جوهرِ خودکارم داره تموم می‌شه.
+- Write my family name, please.|فامیلیم رو بنویس، لطفاً.|How do you spell it? Slowly, I am holding a spoon.|چه‌جوری نوشته می‌شه؟ آروم، قاشق دستمه.
+- Just write "the hungry one".|فقط بنویس «اون گرسنه‌هه».|I already have six of those tonight!|امشب شش تا از اون‌ها دارم!
+! When was the last time you ate out? Who was with you?|آخرین بار کی بیرون غذا خوردی؟ با کی بودی؟|That sounds like a nice evening. Next time, here!|چه شبِ خوبی. دفعه‌ی بعد، این‌جا!
+
+# A2|حساسیت
+? Before I cook, is there anything you can't eat?|قبل از این‌که بپزم، چیزی هست که نتونی بخوری؟
+- No, I eat everything.|نه، همه‌چی می‌خورم.|Everything? Even my brother's soup?|همه‌چی؟ حتی سوپِ داداشم؟
+- I can't eat nuts.|آجیل نمی‌تونم بخورم.|Thank you for telling me. No nuts near your plate!|ممنون که گفتی. آجیل نزدیکِ بشقابت نمی‌آد!
+- I don't eat meat, actually.|راستش من گوشت نمی‌خورم.|In a kebab house? You are very brave. Mushrooms!|تو کبابی؟ خیلی شجاعی. قارچ!
+? Do you want to see the menu again?|می‌خوای منو رو دوباره ببینی؟
+- Yes, please.|آره، لطفاً.|Turn it over. The good things are on the back.|برعکسش کن. چیزهای خوب پشتشه.
+- No, you choose for me.|نه، تو برام انتخاب کن.|Trust! The best word a chef can hear.|اعتماد! بهترین کلمه برای یه آشپز.
+- What do you recommend for someone like me?|برای یکی مثلِ من چی پیشنهاد می‌دی؟|For a nice person like you? Everything twice.|برای آدمِ نازنینی مثلِ تو؟ همه‌چی، دو بار.
+! What food did you hate as a child? Do you like it now?|بچگی از چه غذایی بدت می‌اومد؟ حالا دوستش داری؟|Our tongues grow up too, my friend.|زبونمون هم بزرگ می‌شه، رفیق.
+
+# A2|ظرف‌ها رو کی می‌شوره؟
+? My dishwasher is broken. Can you wash dishes?|ماشینِ ظرف‌شوییم خرابه. بلدی ظرف بشوری؟
+- Yes, I can.|آره، بلدم.|You are a hero with soap.|تو یه قهرمانِ کف‌دار هستی.
+- I can dry them.|می‌تونم خشکشون کنم.|You take the clean part! Clever.|قسمتِ تمیزش رو برمی‌داری! زرنگی.
+- I break one plate for every ten I wash.|از هر ده تا بشقاب که می‌شورم، یکیش رو می‌شکونم.|That is better than my last helper!|از شاگردِ قبلیم بهتره!
+? We finished! What do you want for your work?|تموم شد! برای کارت چی می‌خوای؟
+- A kebab, please.|یه کباب، لطفاً.|One kebab, and a big thank you.|یه کباب، با یه تشکرِ بزرگ.
+- Nothing. It was fun.|هیچی. خوش گذشت.|Fun? I will call you every night!|خوش گذشت؟ هر شب صدات می‌کنم!
+- Teach me how to make your sauce.|درست کردنِ سست رو یادم بده.|Come closer. First, you need a very old lemon.|بیا جلوتر. اول، یه لیموی خیلی پیر لازم داری.
+! What job at home do you like, and what job do you hate?|کدوم کارِ خونه رو دوست داری و از کدومش بدت می‌آد؟|I hate cleaning the grill. It bites.|من از تمیز کردنِ منقل بدم می‌آد. گاز می‌گیره.
+
+# A2|صبحِ بازار
+? I went to the market at five this morning. When did you wake up?|امروز صبح ساعتِ پنج رفتم بازار. تو کی بیدار شدی؟
+- I woke up at seven.|ساعتِ هفت بیدار شدم.|At seven, I was on my third tea.|من ساعتِ هفت چایِ سومم رو می‌خوردم.
+- I woke up very late.|خیلی دیر بیدار شدم.|Late! The good tomatoes were already gone.|دیر! گوجه‌های خوب دیگه رفته بودن.
+- I didn't sleep. I watched a film.|نخوابیدم. فیلم دیدم.|A film! Then have double tea today.|فیلم! پس امروز چای رو دوبل بخور.
+? Look at this onion. Did I pay too much for it?|این پیاز رو ببین. زیاد پولش رو دادم؟
+- How much was it?|چند بود؟|I can't say it. The onion is not the one crying.|نمی‌تونم بگم. این دفعه پیاز گریه نمی‌کنه، من می‌کنم.
+- No, it looks very fresh.|نه، خیلی تازه به نظر می‌آد.|Fresh! It was in the ground yesterday.|تازه! دیروز هنوز تو خاک بود.
+- Next time, take me with you. I can bargain.|دفعه‌ی بعد من رو ببر. چونه زدن بلدم.|Five o'clock, in front of my door! Don't be late.|ساعتِ پنج، دمِ در! دیر نکنی.
+! What did you buy last week?|هفته‌ی پیش چی خریدی؟|Good. Money is for eating and smiling.|خوبه. پول برای خوردن و لبخند زدنه.
+
+# A2|آشپزِ بچه
+? I cooked my first meal when I was seven. It was terrible. Guess what it was!|هفت سالم بود که اولین غذام رو پختم. افتضاح بود. حدس بزن چی بود!
+- An egg?|تخم‌مرغ؟|Yes! It was black. The egg and the wall.|آره! سیاه شد. هم تخم‌مرغ، هم دیوار.
+- Was it rice?|برنج بود؟|Rice! We used it to fix the window.|برنج! باهاش پنجره رو تعمیر کردیم.
+- Something with too much salt, I'm sure.|یه چیزی با نمکِ زیاد، مطمئنم.|My father drank water for three days.|بابام سه روز آب خورد.
+? But my grandmother ate all of it. Why, do you think?|ولی مامان‌بزرگم همه‌ش رو خورد. به نظرت چرا؟
+- Because she loved you.|چون دوستت داشت.|Yes. That was the real recipe.|آره. دستورِ پختِ واقعی همون بود.
+- Maybe she was very hungry.|شاید خیلی گرسنه‌ش بود.|Ha! That is also possible.|ها! اینم ممکنه.
+- She wanted you to try again.|می‌خواست دوباره امتحان کنی.|And look at me now. Thank you, grandma.|و حالا من رو ببین. ممنون، مامان‌بزرگ.
+! Who taught you something important when you were a child?|بچه بودی کی یه چیزِ مهم یادت داد؟|Call that person today. Say hello from me.|امروز به اون آدم زنگ بزن. سلامِ من رو هم برسون.
+
+# A2|داداشم یا من؟
+? My brother has a kebab shop too. People say his kebab is better! What do you say?|داداشم هم کبابی داره. مردم می‌گن کبابِ اون بهتره! تو چی می‌گی؟
+- Yours is better.|مالِ تو بهتره.|You will eat free today. Say it louder!|امروز مجانی می‌خوری. بلندتر بگو!
+- I need to try both.|باید هر دو رو امتحان کنم.|Both? You just want two lunches!|هر دو؟ تو فقط دو تا ناهار می‌خوای!
+- His meat is softer, but your sauce is tastier.|گوشتِ اون نرم‌تره، ولی سسِ تو خوشمزه‌تره.|Honest and careful. You should be a judge.|راستگو و محتاط. باید قاضی بشی.
+? He is older, and I am taller. Who is more handsome?|اون بزرگ‌تره، من قدبلندترم. کی خوش‌تیپ‌تره؟
+- You are, chef.|تو، آشپز.|I will write this on the wall.|این رو رو دیوار می‌نویسم.
+- You look the same!|شبیهِ همین!|That is the worst answer. For both of us.|این بدترین جوابه. برای هر دومون.
+- The kebab is the most handsome one here.|این‌جا کباب از همه خوش‌تیپ‌تره.|You win! Nobody can fight with that.|تو بردی! کسی حریفِ این جواب نمی‌شه.
+! Compare two people in your family. Who is funnier?|دو نفر از خونواده‌ت رو مقایسه کن. کی بامزه‌تره؟|Every family needs one funny person and one good cook.|هر خونواده‌ای یه آدمِ بامزه لازم داره و یه آشپزِ خوب.
+
+# A2|باید و نباید
+? In my kitchen we have rules. What should you do first?|تو آشپزخونه‌ی من قانون داریم. اول باید چی‌کار کنی؟
+- Wash my hands.|دستام رو بشورم.|Correct! Front, back, and between the fingers.|درسته! رو، پشت و لای انگشت‌ها.
+- Wear an apron.|پیش‌بند ببندم.|Good. This one has a story. And some ketchup.|خوبه. این یکی قصه داره. یه کم هم سس.
+- I should ask the chef for coffee.|باید از سرآشپز قهوه بگیرم.|You learn the important things fast.|چیزهای مهم رو زود یاد می‌گیری.
+? And what should you never do?|و چی‌کار نباید هیچ‌وقت بکنی؟
+- Touch the hot grill.|دست به منقلِ داغ بزنم.|Never! It doesn't like to shake hands.|هیچ‌وقت! از دست دادن خوشش نمی‌آد.
+- Run in the kitchen.|تو آشپزخونه بدوم.|Never run, unless the food is free.|هیچ‌وقت ندو، مگه این‌که غذا مجانی باشه.
+- I shouldn't say your brother's name.|نباید اسمِ داداشت رو بیارم.|Rule number three! You read my mind.|قانونِ شماره‌ی سه! ذهنم رو خوندی.
+! What rules do you have at home or at work?|تو خونه یا سرِ کار چه قانون‌هایی دارین؟|Good rules make a good soup.|قانونِ خوب، سوپِ خوب می‌سازه.
+
+# A2|موزیکِ آشپزخونه
+? I am going to play music. What shall we listen to?|می‌خوام آهنگ بذارم. چی گوش بدیم؟
+- Something happy.|یه چیزِ شاد.|Happy music makes the meat dance.|آهنگِ شاد گوشت رو می‌رقصونه.
+- Let's listen to an old song.|بیا یه آهنگِ قدیمی گوش بدیم.|An old song! My mother loved this one.|آهنگِ قدیمی! مامانم عاشقِ این یکی بود.
+- Anything, but please don't sing.|هر چی، فقط لطفاً خودت نخون.|Too late! I already opened my mouth.|دیر شد! دهنم رو باز کردم.
+? Are you going to dance with me?|باهام می‌رقصی؟
+- Yes, let's go!|آره، بزن بریم!|Careful with the spoon! One, two, three!|مواظبِ قاشق باش! یک، دو، سه!
+- I am going to watch you.|من تو رو تماشا می‌کنم.|Then clap, please. Artists need love.|پس دست بزن، لطفاً. هنرمند محبت می‌خواد.
+- I will dance when the food is ready.|وقتی غذا حاضر شد می‌رقصم.|In my shop, everybody dances at that moment.|تو مغازه‌ی من، اون لحظه همه می‌رقصن.
+! What music do you listen to when you work or study?|موقعِ کار یا درس چه آهنگی گوش می‌دی؟|I will put that on tomorrow. Come and dance.|فردا همون رو می‌ذارم. بیا برقص.
+
+# A2|یه مشتریِ مشهور
+? Yesterday, a famous actor came here. Guess what he ate!|دیروز یه بازیگرِ معروف اومد این‌جا. حدس بزن چی خورد!
+- Kebab, of course.|معلومه، کباب.|He ate four! And he cried a little.|چهار تا خورد! یه کم هم گریه کرد.
+- Only a salad?|فقط سالاد؟|Yes! A salad! I was so sad that I couldn't cook.|آره! سالاد! این‌قدر غصه خوردم که نتونستم آشپزی کنم.
+- He probably ate in secret, under the table.|حتماً یواشکی، زیرِ میز خورد.|How did you know? He wore my hat too!|از کجا فهمیدی؟ کلاهِ من رو هم سرش گذاشت!
+? I forgot to take a photo with him! What would you do?|یادم رفت باهاش عکس بگیرم! تو بودی چی‌کار می‌کردی؟
+- I would run after him.|می‌دویدم دنبالش.|I ran! But his car ran faster.|دویدم! ولی ماشینش تندتر می‌دوید.
+- I would keep his fork.|چنگالش رو نگه می‌داشتم.|Look at the wall. The fork is in gold!|دیوار رو ببین. چنگالش تو قابِ طلاییه!
+- Don't worry. He will come back for the kebab.|نگران نباش. برای کباب برمی‌گرده.|From your mouth to his stomach!|از دهنِ تو به شکمِ اون!
+! Which famous person would you like to eat with?|دوست داری با کدوم آدمِ معروف غذا بخوری؟|I will set the table for two. Bring your camera.|میز رو برای دو نفر می‌چینم. دوربینت رو بیار.
+
+# A2|اندازه‌ها
+? I need a cup of oil, two spoons of salt, and what else?|یه فنجون روغن، دو قاشق نمک، دیگه چی لازم دارم؟
+- A little pepper.|یه کم فلفل.|A little! With your fingers, like this.|یه کم! با انگشت‌هات، این‌جوری.
+- Half a lemon.|نصفِ لیمو.|Half a lemon. The other half is for my tea.|نصفِ لیمو. نصفِ دیگه‌ش مالِ چاییمه.
+- A lot of patience.|یه عالمه صبر.|Oh, I finished that last week.|اوه، اون رو هفته‌ی پیش تموم کردم.
+? How much rice do we need for six people?|برای شش نفر چقدر برنج لازم داریم؟
+- Six cups.|شش پیمانه.|Six cups, and one for the pot. She is hungry too.|شش تا، با یکی برای قابلمه. اونم گرسنه‌ست.
+- A kilo, maybe?|شاید یه کیلو؟|A kilo! You invite people like my aunt.|یه کیلو! مثلِ خاله‌م مهمونی می‌دی.
+- Enough to have some for tomorrow.|اون‌قدر که برای فردا هم بمونه.|Tomorrow's rice is the best rice.|برنجِ فردا بهترین برنجه.
+! Describe your perfect breakfast table.|میزِ صبحونه‌ی ایده‌آلت رو توصیف کن.|I am coming at eight. Save me a chair.|ساعتِ هشت می‌آم. یه صندلی برام نگه دار.
+
+# A2|دعوت به مهمونی
+? My mother is making dinner on Friday. Would you like to come?|مامانم جمعه شام می‌پزه. دوست داری بیای؟
+- Yes, thank you!|آره، ممنون!|Good! Don't eat on Thursday. She cooks for forty people.|خوبه! پنج‌شنبه چیزی نخور. برای چهل نفر غذا می‌پزه.
+- I'm sorry, I'm busy on Friday.|ببخشید، جمعه کار دارم.|Then I'll send you a plate. My mother doesn't accept no.|پس یه بشقاب برات می‌فرستم. مامانم «نه» قبول نمی‌کنه.
+- Can I bring something with me?|می‌تونم چیزی با خودم بیارم؟|Flowers for my mother, and a big belt for you.|برای مامانم گل، برای خودت هم یه کمربندِ گشاد.
+? She always asks three times if you want more. What will you say the third time?|همیشه سه بار می‌پرسه باز هم می‌خوای یا نه. بارِ سوم چی می‌گی؟
+- No, thank you. I'm full.|نه، ممنون. سیرم.|She heard "yes, please". She always does.|اون شنید «آره، لطفاً». همیشه همین رو می‌شنوه.
+- Just a little, please.|فقط یه کم، لطفاً.|In her language, a little is three spoons. Big spoons.|تو زبونِ اون، یه کم یعنی سه کفگیر. کفگیرِ بزرگ.
+- Yes, and can I live here?|آره، می‌شه همین‌جا هم زندگی کنم؟|She's already cleaning my old room!|داره اتاقِ قدیمیم رو تمیز می‌کنه!
+! What do people eat at parties in your family?|تو مهمونی‌های خونواده‌ی شما چی می‌خورن؟|Tell them I'm free every weekend.|بهشون بگو من همه‌ی آخرهفته‌ها بیکارم.
+
+# A2|پیتزای کبابی
+? I made a new food: kebab pizza. Do you want to try it?|یه غذای تازه اختراع کردم: پیتزای کبابی. می‌خوای امتحان کنی؟
+- Yes, please!|آره، لطفاً!|Careful, it's hot. And it's very heavy.|مواظب باش، داغه. خیلی هم سنگینه.
+- Is it a pizza or a kebab?|پیتزاست یا کباب؟|It doesn't know. It's a young food.|خودش هم نمی‌دونه. هنوز جوونه.
+- I will try it if you try it first.|اگه اول خودت بخوری، منم می‌خورم.|I tried it yesterday. Look, I'm still standing!|دیروز خوردم. ببین، هنوز سرِ پام!
+? What shall I put on top?|روش چی بریزم؟
+- More cheese.|پنیرِ بیشتر.|Cheese is never wrong.|پنیر هیچ‌وقت اشتباه نمی‌کنه.
+- Some fresh basil.|یه کم ریحونِ تازه.|Green on red! It looks like a garden now.|سبز رو قرمز! حالا شبیهِ باغ شده.
+- Another pizza.|یه پیتزای دیگه.|A pizza on a pizza. You think bigger than me!|پیتزا رو پیتزا. تو از منم بلندپروازتری!
+! Invent a new food. What is in it, and what is its name?|یه غذای تازه اختراع کن. توش چیه و اسمش چیه؟|I will cook it tomorrow. If it's bad, it was your idea!|فردا می‌پزمش. اگه بد شد، فکرِ تو بود!
+# B1|مشتریِ بداخلاق
+? A customer said my soup was cold. It was ice cream! What would you have said to him?|یه مشتری گفت سوپم سرده. بستنی بود! تو بودی چی بهش می‌گفتی؟
+- I would have laughed.|می‌خندیدم.|I laughed too. He laughed after me. Then he ordered soup.|منم خندیدم. اونم بعدش خندید. بعد سوپ سفارش داد.
+- I would have explained it politely.|مؤدبانه براش توضیح می‌دادم.|You are nicer than me. I brought him a blanket.|تو از من مهربون‌تری. من براش پتو آوردم.
+- I would have offered to warm it up.|پیشنهاد می‌دادم گرمش کنم.|Warm ice cream! That is just sweet milk with regret.|بستنیِ گرم! اون که فقط شیرِ شیرینه با پشیمونی.
+? He wants his money back now. Should I give it to him?|حالا پولش رو پس می‌خواد. بهش بدم؟
+- Yes, or he will write something bad.|آره، وگرنه یه چیزِ بد می‌نویسه.|You're right. One angry man can type very fast.|راست می‌گی. یه آدمِ عصبانی خیلی تند تایپ می‌کنه.
+- No. He ate the whole thing!|نه. همه‌ش رو خورده!|Exactly! Even the little paper umbrella!|دقیقاً! حتی چترِ کاغذیش رو!
+- Give him half, because he was half right.|نصفش رو بده، چون نصفه‌نیمه حق داشت.|Half a refund for half a problem. That's justice.|نصفِ پول برای نصفِ مشکل. عدالت یعنی این.
+! Tell me about a time when you complained about something.|یه بار که از چیزی شکایت کردی رو برام تعریف کن.|You did the right thing. Next time, bring a photo of the soup.|کارِ درستی کردی. دفعه‌ی بعد عکسِ سوپ رو هم بیار.
+
+# B1|بازرسِ بهداشت
+? The health inspector is coming in ten minutes! What should we hide first?|بازرسِ بهداشت ده دقیقه‌ی دیگه می‌آد! اول چی رو قایم کنیم؟
+- Hide? You should clean!|قایم؟ باید تمیز کنی!|Clean? In ten minutes? You believe in magic!|تمیز؟ تو ده دقیقه؟ تو به جادو اعتقاد داری!
+- The cat that is sleeping on the flour.|گربه‌ای که رو آرد خوابیده.|That isn't a cat. Oh wait, it is.|اون گربه نیست. اوه، صبر کن، هست.
+- Your brother's cooking, obviously.|معلومه، دست‌پختِ داداشت.|Quick! Put his soup behind the door!|زود! سوپش رو بذار پشتِ در!
+? He is here! He's looking at the ceiling. What do I say?|رسید! داره سقف رو نگاه می‌کنه. چی بگم؟
+- Say hello and smile.|سلام کن و لبخند بزن.|I smiled too much. Now he's suspicious.|زیادی لبخند زدم. حالا مشکوک شده.
+- Tell him the truth.|راستش رو بگو.|The truth is that the ceiling was white in summer.|راستش اینه که سقف تابستون سفید بود.
+- Offer him something to eat before he looks down.|قبل از این‌که پایین رو نگاه کنه، یه چیزی بده بخوره.|He took one bite and forgot his job. Beautiful!|یه لقمه خورد و کارش یادش رفت. چه زیبا!
+! What makes a restaurant clean and good, in your opinion?|به نظرت چی یه رستوران رو تمیز و خوب می‌کنه؟|I will put that on a big sign. Next to the cat.|این رو رو یه تابلوی بزرگ می‌نویسم. کنارِ گربه.
+
+# B1|دستورِ پختِ گم‌شده
+? I've lost my grandmother's recipe book! Where would you look for it?|کتابِ آشپزیِ مامان‌بزرگم رو گم کرده‌م! تو بودی کجا دنبالش می‌گشتی؟
+- Behind the fridge.|پشتِ یخچال.|I found a sock and three potatoes. No book.|یه جوراب و سه تا سیب‌زمینی پیدا کردم. کتاب نه.
+- Have you asked your brother?|از داداشت پرسیده‌ای؟|My brother! His kebab has been better lately!|داداشم! تازگی‌ها کبابش بهتر شده!
+- Maybe you don't need it, because you know it by heart.|شاید لازمش نداری، چون از بَری.|I do know it by heart. Except the salt. And the time.|از بَرم. به‌جز نمکش. و زمانش.
+? If we can't find it, how can I remember her secret sauce?|اگه پیداش نکنیم، چه‌جوری سسِ مخصوصش یادم بیاد؟
+- Ask someone else in your family.|از یکی دیگه تو خونواده بپرس.|My aunt knows it. But she wants my car.|خاله‌م بلده. ولی ماشینم رو می‌خواد.
+- Try different things until it tastes the same.|چیزهای مختلف رو امتحان کن تا همون مزه رو بده.|I've tried forty times. Now I'm afraid of sauce.|چهل بار امتحان کرده‌م. حالا از سس می‌ترسم.
+- Close your eyes and remember the smell of her kitchen.|چشم‌هات رو ببند و بوی آشپزخونه‌ش رو به یاد بیار.|Garlic, dried lime... and she's telling me to stand up straight!|سیر، لیموعمانی... و داره بهم می‌گه صاف وایسا!
+! Is there a food that reminds you of someone? Tell me about it.|غذایی هست که تو رو یادِ کسی بندازه؟ برام بگو.|That's the magic of food. It brings people back to the table.|جادوی غذا همینه. آدم‌ها رو برمی‌گردونه سرِ سفره.
+
+# B1|کلاسِ آشپزی
+? I'm giving a cooking class this week. Would you come?|این هفته کلاسِ آشپزی می‌ذارم. می‌آی؟
+- Sure! What will we cook?|حتماً! چی می‌پزیم؟|First, water. Many people burn it.|اول، آب. خیلی‌ها می‌سوزوننش.
+- I'm not sure. I've never cooked before.|مطمئن نیستم. تا حالا آشپزی نکرده‌م.|Perfect! You haven't learned any bad habits yet.|عالی! هنوز هیچ عادتِ بدی یاد نگرفته‌ای.
+- I'd love to, as long as we eat what we make.|خیلی دوست دارم، به شرطی که دست‌پختمون رو بخوریم.|We eat it or we bury it. It depends.|یا می‌خوریمش یا دفنش می‌کنیم. بستگی داره.
+? What's the first thing that I should teach?|اولین چیزی که باید یاد بدم چیه؟
+- How to hold a knife safely.|چه‌جوری چاقو رو درست دست بگیرن.|Right! Ten fingers when you arrive, ten when you leave.|درسته! با ده تا انگشت می‌آی، با ده تا هم می‌ری.
+- How to make a simple rice dish.|چه‌جوری یه پلوی ساده درست کنن.|Simple rice? My friend, rice is a university.|پلوی ساده؟ رفیق، برنج خودش یه دانشگاهه.
+- How to stay calm when something is on fire.|وقتی یه چیزی آتیش گرفته، چه‌جوری آروم بمونن.|You have clearly visited my kitchen before.|معلومه قبلاً آشپزخونه‌ی من رو دیده‌ای.
+! What would you like to learn to cook, and why?|دوست داری پختنِ چی رو یاد بگیری و چرا؟|Come on Saturday. Wear something you don't love.|شنبه بیا. یه لباسی بپوش که دوستش نداری.
+
+# B1|سه ماه بدونِ شکر
+? My doctor told me to stop eating sugar for three months. How would you feel?|دکترم گفته سه ماه شکر نخورم. تو بودی چه حسی داشتی؟
+- Terrible!|افتضاح!|Terrible is the word. I've been smelling cakes through windows.|دقیقاً افتضاح. از پشتِ پنجره کیک بو می‌کشم.
+- I'd be fine. I prefer salty things.|مشکلی نداشتم. شور رو بیشتر دوست دارم.|Then we should exchange doctors.|پس بیا دکترهامون رو عوض کنیم.
+- I'd probably dream about cakes every night.|احتمالاً هر شب خوابِ کیک می‌دیدم.|Last night a cake was chasing me. I didn't run very fast.|دیشب یه کیک دنبالم می‌کرد. خیلی تند ندویدم.
+? It's my birthday tomorrow. Can I break the rule just once?|فردا تولدمه. می‌تونم فقط یه بار قانون رو بشکنم؟
+- Ask your doctor first.|اول از دکترت بپرس.|She said no before I finished the question.|قبل از این‌که سؤالم تموم بشه گفت نه.
+- You could have fruit instead.|می‌تونی به‌جاش میوه بخوری.|A watermelon with candles! Actually, that's beautiful.|هندونه با شمع! راستش قشنگه‌ها.
+- We'll eat the cake, and you'll blow out the candles.|ما کیک رو می‌خوریم، تو شمع‌ها رو فوت می‌کنی.|What a friend! Remind me to forget your birthday.|چه رفیقی! یادم بنداز تولدت رو یادم بره.
+! Have you ever tried to stop a habit? What happened?|تا حالا سعی کرده‌ای یه عادت رو ترک کنی؟ چی شد؟|Habits are like cats. You push them out, they come back in.|عادت مثلِ گربه‌ست. می‌ندازیش بیرون، برمی‌گرده تو.
+
+# B1|شیفتِ شب
+? We were so busy last night that I put salt in the tea. Have you ever been that tired?|دیشب این‌قدر شلوغ بود که نمک ریختم تو چایی. تا حالا این‌قدر خسته بوده‌ای؟
+- Yes, many times.|آره، خیلی وقت‌ها.|Then you understand why I said good night to the fridge.|پس می‌فهمی چرا به یخچال گفتم شب به‌خیر.
+- Yes. I once put my phone in the fridge.|آره. یه بار گوشیم رو گذاشتم تو یخچال.|So that's a normal thing! What a relief.|پس عادیه! خیالم راحت شد.
+- Not really, because I go to bed early.|نه خیلی، چون زود می‌خوابم.|Early! I remember that word from my childhood.|زود! این کلمه رو از بچگیم یادمه.
+? I need two more people to help me at night. What kind of person should I look for?|برای شب‌ها دو نفرِ دیگه لازم دارم. دنبالِ چه‌جور آدمی بگردم؟
+- Someone who is never late.|کسی که هیچ‌وقت دیر نمی‌آد.|Such a person exists only in stories.|چنین آدمی فقط تو قصه‌هاست.
+- Someone who stays friendly when it's busy.|کسی که وقتِ شلوغی هم خوش‌اخلاق بمونه.|Yes! You can teach cooking, but you can't teach smiling.|آره! آشپزی رو می‌شه یاد داد، لبخند رو نه.
+- Someone who doesn't eat more than he serves.|کسی که بیشتر از اونی که سرو می‌کنه نخوره.|My last helper left ten kilos heavier!|شاگردِ قبلیم ده کیلو سنگین‌تر رفت!
+! Are you a morning person or a night person? Describe your best hour of the day.|آدمِ صبحی یا شب؟ بهترین ساعتِ روزت رو توصیف کن.|Then come at that hour, and I'll cook for you.|پس همون ساعت بیا، برات می‌پزم.
+
+# B1|غذای خیابونی
+? Some people say street food tastes better than restaurant food. Do you agree?|بعضی‌ها می‌گن غذای خیابونی از غذای رستوران خوشمزه‌تره. موافقی؟
+- Yes, because it's hot and quick.|آره، چون داغ و سریعه.|And because you eat it standing, like a hero.|و چون ایستاده می‌خوریش، مثلِ قهرمان‌ها.
+- No, I like to sit down.|نه، من دوست دارم بشینم.|My chairs thank you. All six of them.|صندلی‌هام ازت ممنونن. هر شش تاشون.
+- It depends on how long the line is.|بستگی داره صفش چقدر باشه.|True! A long line is better than any advertisement.|درسته! صفِ طولانی از هر تبلیغی بهتره.
+? If I had a food cart, what should I sell on it?|اگه یه گاریِ غذا داشتم، روش چی بفروشم؟
+- Corn with lots of butter.|بلال با کره‌ی زیاد.|Corn! It looks simple, but it stays in your teeth for a week.|بلال! ساده‌ست، ولی یه هفته لای دندونات می‌مونه.
+- Small sandwiches that people can hold in one hand.|ساندویچ‌های کوچیک که با یه دست بشه گرفت.|One hand for the food, one hand for the phone. Modern!|یه دست برای غذا، یه دست برای گوشی. مدرن!
+- Something that smells so good that nobody can pass by.|یه چیزی که این‌قدر خوش‌بو باشه که کسی نتونه رد بشه.|Fried onion! It has caught more people than the police.|پیازداغ! از پلیس هم بیشتر آدم گرفته.
+! What's the best thing you've ever eaten in the street?|بهترین چیزی که تا حالا تو خیابون خورده‌ای چی بوده؟|My mouth is watering. That's not good for the soup.|دهنم آب افتاد. برای سوپ خوب نیست.
+
+# B1|نظرِ آنلاین
+? Somebody wrote online that my kebab is as hard as a shoe. What should I write back?|یکی تو اینترنت نوشته کبابم مثلِ کفش سفته. چی جواب بدم؟
+- Say sorry and invite him again.|عذرخواهی کن و دوباره دعوتش کن.|I'll invite him, and I'll check his shoes at the door.|دعوتش می‌کنم، دمِ در هم کفش‌هاش رو چک می‌کنم.
+- Don't answer. Everyone has an opinion.|جواب نده. هر کسی یه نظری داره.|But my mother has already answered him. In capital letters.|ولی مامانم جوابش رو داده. با حروفِ بزرگ.
+- Ask him how he knows what a shoe tastes like.|ازش بپرس از کجا می‌دونه کفش چه مزه‌ای می‌ده.|Ha! That's going on the menu!|ها! این رو می‌ذارم تو منو!
+? The next review says it's the best kebab in the world. Which one should I believe?|نظرِ بعدی می‌گه بهترین کبابِ دنیاست. کدوم رو باور کنم؟
+- The good one!|اون خوبه رو!|I like you. You make life simple.|ازت خوشم می‌آد. زندگی رو ساده می‌کنی.
+- Neither. The truth is in the middle.|هیچ‌کدوم. حقیقت وسطه.|In the middle? So it's the best shoe in the world!|وسطه؟ پس بهترین کفشِ دنیاست!
+- Was that one written by your mother too?|اون یکی رو هم مامانت نوشته؟|It has the same capital letters... Oh, mum.|همون حروفِ بزرگ رو داره... ای وای، مامان.
+! Do you read reviews before you buy something? Why?|قبل از خریدن نظرها رو می‌خونی؟ چرا؟|Wise. But sometimes you just have to taste it yourself.|عاقلانه‌ست. ولی گاهی باید خودت بچشی.
+
+# B1|شامِ خواستگاری
+? A man wants to propose to his girlfriend here tonight. Where should I put the ring?|یه آقایی می‌خواد امشب این‌جا از دوستش خواستگاری کنه. حلقه رو کجا بذارم؟
+- In a small box on the table.|تو یه جعبه‌ی کوچیک رو میز.|Safe and simple. Nobody has to go to the dentist.|امن و ساده. کسی هم دندون‌پزشک لازم نمی‌شه.
+- In the dessert.|تو دسر.|Last time, she ate it. We waited two days for the answer.|دفعه‌ی قبل قورتش داد. دو روز منتظرِ جواب موندیم.
+- On top of the kebab, if she really loves kebab.|رو کباب، اگه واقعاً عاشقِ کبابه.|If she takes the kebab first, we'll know the truth.|اگه اول کباب رو برداره، حقیقت معلوم می‌شه.
+? And if she says no, what should I do?|و اگه بگه نه، من چی‌کار کنم؟
+- Turn off the music.|آهنگ رو قطع کن.|And bring the bill very, very slowly.|و صورت‌حساب رو خیلی خیلی آروم ببر.
+- Pretend that you didn't see anything.|وانمود کن چیزی ندیدی.|I'll look at the ceiling. The health inspector taught me.|سقف رو نگاه می‌کنم. از بازرسِ بهداشت یاد گرفتم.
+- Give him a double portion and don't ask questions.|یه پرسِ دوبل بهش بده و سؤال نکن.|You understand people. And portions.|تو آدم‌ها رو می‌فهمی. پرس‌ها رو هم.
+! Tell me about the most romantic or funniest dinner you know.|از رمانتیک‌ترین یا خنده‌دارترین شامی که می‌شناسی بگو.|I'm crying. No, it's the onions. No, it's the story.|دارم گریه می‌کنم. نه، پیازه. نه، قصه‌ته.
+
+# B1|مواد اولیه تموم شد
+? We've run out of meat, and twenty people have just sat down! What do we do?|گوشت تموم شده، بیست نفر هم همین الان نشستن! چی‌کار کنیم؟
+- Go and buy some more.|برو باز هم بخر.|My brother went. He's been gone for an hour. Without his shoes.|داداشم رفته. یه ساعته رفته. بدونِ کفش.
+- Tell them it's vegetable day.|بگو امروز روزِ سبزیجاته.|Vegetable day! I'll draw a happy carrot on the door.|روزِ سبزیجات! یه هویجِ خندون رو در می‌کشم.
+- Serve bread and salad while someone gets the meat.|تا یکی گوشت بیاره، نون و سالاد بده.|Bread buys time. You should run a restaurant!|نون وقت می‌خره. تو باید رستوران‌دار بشی!
+? They loved it! Should I change my whole menu now?|عاشقش شدن! حالا کلِ منو رو عوض کنم؟
+- No, just add one new dish.|نه، فقط یه غذای تازه اضافه کن.|One step at a time. I'll call it "The Emergency".|قدم به قدم. اسمش رو می‌ذارم «اورژانسی».
+- Yes! It's cheaper and healthier.|آره! ارزون‌تر و سالم‌تره.|But then what would I do with all these swords?|ولی اون‌وقت با این همه سیخ چی‌کار کنم؟
+- Keep it as a surprise for one day a week.|به عنوانِ سورپرایز، هفته‌ای یه روز نگهش دار.|A surprise day! Even I won't know what's for lunch.|روزِ سورپرایز! خودم هم نمی‌دونم ناهار چیه.
+! Tell me about a time when things went wrong but ended well.|یه بار که همه‌چی خراب شد ولی آخرش خوب شد رو تعریف کن.|The best stories always start with "oh no".|بهترین قصه‌ها همیشه با «ای وای» شروع می‌شن.
+
+# B1|غذای خارجی
+? I want to cook something from another country. Which country should I choose?|می‌خوام یه غذای خارجی بپزم. کدوم کشور رو انتخاب کنم؟
+- Italy. Everyone likes pasta.|ایتالیا. همه پاستا دوست دارن.|I'll make pasta kebab. Please don't tell the Italians.|پاستا کباب درست می‌کنم. لطفاً به ایتالیایی‌ها نگو.
+- India, because you like spices.|هند، چون ادویه دوست داری.|Spices! I'd need a bigger nose.|ادویه! یه دماغِ بزرگ‌تر لازم دارم.
+- Japan, if you can stop cooking everything.|ژاپن، اگه بتونی همه‌چی رو نپزی.|Fish without fire? My grill would be so offended.|ماهیِ بدونِ آتیش؟ به منقلم خیلی برمی‌خوره.
+? Have you ever tried a foreign food that surprised you?|تا حالا یه غذای خارجی خورده‌ای که غافلگیرت کنه؟
+- Yes, it was much spicier than I expected.|آره، خیلی تندتر از اونی بود که فکر می‌کردم.|I know that face. First red, then silent.|اون قیافه رو می‌شناسم. اول سرخ، بعد ساکت.
+- Not yet, but I'd like to.|هنوز نه، ولی دوست دارم.|Then you'll be my taster. Bring water.|پس تو چِشنده‌ی منی. آب هم بیار.
+- Yes, I had no idea what it was, and I ate all of it.|آره، نمی‌دونستم چیه و همه‌ش رو خوردم.|That's exactly how my brother eats at home.|داداشم هم خونه دقیقاً همین‌جوری غذا می‌خوره.
+! If a tourist came to your city, which food would you order for them?|اگه یه توریست می‌اومد شهرت، چه غذایی براش سفارش می‌دادی؟|They'll never want to go home. Well done.|دیگه دلش نمی‌خواد برگرده خونه. آفرین.
+
+# B1|پیشخدمتِ تازه
+? My new waiter forgets everything. Yesterday he forgot his own name! Should I fire him?|پیشخدمتِ تازه‌م همه‌چی یادش می‌ره. دیروز اسمِ خودش رو یادش رفت! اخراجش کنم؟
+- No, give him more time.|نه، بیشتر بهش وقت بده.|Time? He forgot what time is.|وقت؟ یادش رفته وقت چیه.
+- Give him a notebook.|یه دفترچه بهش بده.|I gave him one. We are looking for it.|دادم. داریم دنبالش می‌گردیم.
+- Is he kind to the customers, at least?|دست‌کم با مشتری‌ها مهربونه؟|They adore him. He forgets to bring the bill!|عاشقشن. یادش می‌ره صورت‌حساب رو ببره!
+? How can I train him better?|چه‌جوری بهتر آموزشش بدم؟
+- Teach him one thing a day.|روزی یه چیز یادش بده.|Today: the door. Tomorrow: the kitchen.|امروز: در. فردا: آشپزخونه.
+- Let him work next to someone experienced.|بذار کنارِ یه آدمِ باتجربه کار کنه.|Next to me? Then he'll learn to sing too.|کنارِ من؟ پس آواز خوندن رو هم یاد می‌گیره.
+- Praise him whenever he remembers something.|هر وقت یه چیزی یادش موند، تشویقش کن.|He remembered my name! We all clapped. He cried.|اسمم یادش موند! همه دست زدیم. گریه کرد.
+! Have you ever had a teacher or a boss who was very patient?|تا حالا معلم یا رئیسی داشته‌ای که خیلی صبور باشه؟|We need more people like that. And more notebooks.|آدم‌های این‌جوری بیشتر لازم داریم. دفترچه هم بیشتر.
+
+# B1|غذا دور ریختن
+? Every night I throw away a lot of bread. It breaks my heart. What could I do with it?|هر شب کلی نون دور می‌ریزم. دلم می‌سوزه. باهاش چی‌کار می‌تونم بکنم؟
+- Give it to people who need it.|بده به کسایی که لازم دارن.|Yes. From tonight there is a box outside my door.|آره. از امشب یه جعبه دمِ درم هست.
+- Make bread soup.|آشِ نون درست کن.|My grandmother made that! It's humble and wonderful.|مامان‌بزرگم درست می‌کرد! ساده و محشره.
+- Bake less, and check the numbers every evening.|کمتر بپز و هر شب عددها رو چک کن.|A chef with a calculator. My father would faint.|آشپز با ماشین‌حساب. بابام اگه بود غش می‌کرد.
+? And what do you do with old food at home?|تو خونه با غذای مونده چی‌کار می‌کنی؟
+- We eat it the next day.|روزِ بعد می‌خوریمش.|Yesterday's food has had time to think. It tastes better.|غذای دیروز وقت داشته فکر کنه. خوشمزه‌تره.
+- I must admit that I throw it away.|باید اعتراف کنم که دور می‌ریزمش.|Thank you for being honest. We'll fix it together.|ممنون که راستش رو گفتی. با هم درستش می‌کنیم.
+- We mix everything and give it a fancy name.|همه رو قاطی می‌کنیم و یه اسمِ باکلاس روش می‌ذاریم.|That's how half of the world's recipes were born!|نصفِ غذاهای دنیا همین‌جوری به دنیا اومدن!
+! How could people waste less food? Give me one idea.|مردم چه‌جوری می‌تونن کمتر غذا هدر بدن؟ یه فکر بهم بده.|That's a good one. Start tomorrow, and I'll start with you.|فکرِ خوبیه. از فردا شروع کن، منم باهات شروع می‌کنم.
+
+# B1|مسابقه‌ی آشپزی
+? I've been invited to a cooking competition on TV! Should I go?|به یه مسابقه‌ی آشپزی تو تلویزیون دعوت شده‌م! برم؟
+- Of course! You'll win.|معلومه! می‌بری.|If I win, your name is on the first plate!|اگه ببرم، بشقابِ اول به اسمِ توئه!
+- Only if you can handle stress.|فقط اگه بتونی استرس رو تحمل کنی.|I handle twelve hungry uncles every Friday.|من هر جمعه دوازده تا داییِ گرسنه رو تحمل می‌کنم.
+- Go, but don't let your brother choose your clothes.|برو، ولی نذار داداشت لباست رو انتخاب کنه.|He has already bought me a gold jacket.|یه کتِ طلایی برام خریده.
+? I have to cook something in thirty minutes. What would impress the judges?|باید تو سی دقیقه یه چیزی بپزم. چی داورها رو تحت تأثیر قرار می‌ده؟
+- Your kebab, made perfectly.|کبابِ خودت، بی‌نقص.|Do what you know, and do it well. I like it.|کاری که بلدی رو خوب انجام بده. خوشم اومد.
+- Something they have never seen.|یه چیزی که تا حالا ندیده باشن.|Kebab ice cream! Nobody has ever seen that. For a reason.|بستنیِ کباب! تا حالا هیچ‌کس ندیده. البته دلیل هم داره.
+- A simple dish with a good story behind it.|یه غذای ساده که یه قصه‌ی خوب پشتش باشه.|I'll cook my grandma's rice and cry on live television.|پلوی مامان‌بزرگم رو می‌پزم و زنده جلوی دوربین گریه می‌کنم.
+! Have you ever taken part in a competition? How did it go?|تا حالا تو مسابقه‌ای شرکت کرده‌ای؟ چطور پیش رفت؟|The brave ones are the ones who stand up. Well done.|شجاع اونیه که پا می‌شه و می‌ره. آفرین.
+
+# B2|شعبه‌ی دوم
+? An investor wants to open ten branches of my shop. I'm tempted, but something bothers me. What do you think it is?|یه سرمایه‌گذار می‌خواد ده تا شعبه از مغازه‌م باز کنه. وسوسه شدم، ولی یه چیزی اذیتم می‌کنه. به نظرت چیه؟
+- You're worried about the quality.|نگرانِ کیفیتی.|Exactly. I can't taste ten soups in ten cities at once.|دقیقاً. نمی‌تونم هم‌زمان ده تا سوپ تو ده تا شهر بچشم.
+- You'd spend your days in meetings, not in the kitchen.|روزهات تو جلسه می‌گذره، نه تو آشپزخونه.|Me, in a tie! I'd probably use it to clean the grill.|من، با کراوات! احتمالاً باهاش منقل رو تمیز می‌کردم.
+- Maybe you enjoy being the only one.|شاید از این‌که تک باشی لذت می‌بری.|Ouch. That's the truest thing anyone has said today.|آخ. این درست‌ترین حرفی بود که امروز شنیدم.
+? He says that if I refuse, he'll invest in my brother instead. How would you deal with that?|می‌گه اگه قبول نکنم، رو داداشم سرمایه‌گذاری می‌کنه. تو بودی چی‌کار می‌کردی؟
+- I'd let him. Pressure is a bad sign.|می‌ذاشتم بکنه. زور کردن نشونه‌ی بدیه.|You're right. A good partner waits. A bad one counts down.|راست می‌گی. شریکِ خوب صبر می‌کنه، شریکِ بد شمارشِ معکوس.
+- I'd talk to my brother before talking to him.|قبل از حرف زدن با اون، با داداشم حرف می‌زدم.|Together against the investor! We haven't agreed on anything since school.|با هم جلوی سرمایه‌گذار! از مدرسه تا حالا سرِ هیچی توافق نداشته‌یم.
+- I'd suggest starting with one branch and seeing how it goes.|پیشنهاد می‌دادم با یه شعبه شروع کنیم ببینیم چی می‌شه.|One branch, one year, one very detailed contract. You're hired!|یه شعبه، یه سال، یه قراردادِ خیلی دقیق. استخدامی!
+! Would you rather have a small business you love or a big one that makes you rich?|ترجیح می‌دی یه کاسبیِ کوچیک داشته باشی که عاشقشی، یا یه بزرگ که پولدارت کنه؟|That tells me a lot about you. Good things, mostly.|این خیلی چیزها درباره‌ت بهم گفت. بیشترش خوب.
+
+# B2|منتقدِ غذا
+? There's a food critic at table five, pretending to be a normal customer. How did I know, do you think?|سرِ میزِ پنج یه منتقدِ غذا نشسته که وانمود می‌کنه مشتریِ عادیه. به نظرت از کجا فهمیدم؟
+- He's taking notes under the table.|زیرِ میز داره یادداشت برمی‌داره.|And he smelled the salt. Who smells salt?|تازه نمک رو هم بو کرد. کی نمک رو بو می‌کنه؟
+- He ordered one bite of everything.|از هر چیزی یه لقمه سفارش داد.|Eleven plates for one thin man. It was obvious.|یازده تا بشقاب برای یه آدمِ لاغر. تابلو بود.
+- Nobody wears sunglasses and a fake moustache to eat lentils.|هیچ‌کس برای عدسی خوردن عینک‌آفتابی و سبیلِ مصنوعی نمی‌زنه.|The moustache fell into the lentils! I returned it politely.|سبیلش افتاد تو عدسی! مؤدبانه پسش دادم.
+? Should I treat him specially, or would that be dishonest?|باهاش ویژه رفتار کنم یا این‌جوری صادقانه نیست؟
+- Treat him like everyone else.|مثلِ بقیه باهاش رفتار کن.|You're right. Everyone gets my best, even my brother.|راست می‌گی. به همه بهترینم رو می‌دم، حتی به داداشم.
+- A little extra attention wouldn't hurt.|یه کم توجهِ بیشتر ضرری نداره.|I've already asked him three times if he's comfortable.|تا الان سه بار ازش پرسیده‌م راحته یا نه.
+- If you need to change something for him, change it for everybody.|اگه لازمه برای اون چیزی رو عوض کنی، برای همه عوضش کن.|That should be written above every kitchen door.|این رو باید بالای درِ همه‌ی آشپزخونه‌ها نوشت.
+! Do you think critics are useful, or do they do more harm than good?|به نظرت منتقدها مفیدن یا ضررشون بیشتره؟|You could be a critic yourself. A kind one, I hope.|خودت هم می‌تونی منتقد بشی. امیدوارم از نوعِ مهربونش.
+
+# B2|گوشتِ آزمایشگاهی
+? They can now grow meat in a laboratory. Would you serve it if you were me?|حالا می‌تونن تو آزمایشگاه گوشت درست کنن. اگه جای من بودی سروش می‌کردی؟
+- Yes, if it tastes the same.|آره، اگه همون مزه رو بده.|Taste is one thing. But who do I thank before I cook it?|مزه یه چیزه. ولی قبل از پختن از کی تشکر کنم؟
+- I'd want to know what's in it first.|اول می‌خواستم بدونم توش چیه.|So would I. The label was longer than my menu.|منم همین‌طور. برچسبش از منوی من درازتر بود.
+- I'd offer both and let the customers decide.|هر دو رو می‌ذاشتم و انتخاب رو می‌دادم به مشتری.|Freedom on a plate! My brother would call it confusion.|آزادی تو بشقاب! داداشم بهش می‌گه سردرگمی.
+? Supporters say it could reduce pollution. Is that a good enough reason to change what we eat?|طرفدارهاش می‌گن می‌تونه آلودگی رو کم کنه. این دلیلِ کافی‌ایه که غذامون رو عوض کنیم؟
+- Yes, we should all do our part.|آره، همه باید سهمِ خودمون رو انجام بدیم.|You're right. Though my grill would like to say goodbye first.|راست می‌گی. هرچند منقلم دوست داره اول خداحافظی کنه.
+- Not on its own. People need better reasons.|تنهایی نه. مردم دلیل‌های بهتری لازم دارن.|Price, taste, habit. Habit is the hardest to cook.|قیمت، مزه، عادت. پختنِ عادت از همه سخت‌تره.
+- Eating a bit less meat might be a simpler solution.|شاید یه کم کمتر گوشت خوردن راه‌حلِ ساده‌تری باشه.|You said that inside a kebab shop. I respect your courage.|این رو وسطِ کبابی گفتی. به شجاعتت احترام می‌ذارم.
+! What will people eat fifty years from now, in your opinion?|به نظرت پنجاه سالِ دیگه مردم چی می‌خورن؟|If that's true, I'm glad I was born early.|اگه این‌جوریه، خوشحالم که زود به دنیا اومدم.
+
+# B2|سنت یا نوآوری
+? A young chef told me that tradition is just old people being afraid. How would you respond?|یه آشپزِ جوون بهم گفت سنت یعنی ترسِ آدم‌های پیر. تو بودی چی جواب می‌دادی؟
+- That's a bit rude.|یه کم بی‌ادبیه.|It was rude. It was also said with my bread in his mouth.|بی‌ادبی بود. اونم وقتی نونِ من تو دهنش بود.
+- Some traditions are worth keeping.|بعضی سنت‌ها ارزشِ نگه داشتن دارن.|Like grilling slowly. And calling your mother.|مثلِ آروم کباب کردن. و زنگ زدن به مامان.
+- Every tradition was somebody's crazy new idea once.|هر سنتی یه روزی ایده‌ی تازه و دیوونه‌وارِ یکی بوده.|Imagine the first man who put a tomato on fire!|اولین آدمی رو تصور کن که گوجه رو گذاشت رو آتیش!
+? He puts chocolate on kebab. Would you taste it with an open mind?|رو کباب شکلات می‌ریزه. حاضری بدونِ پیش‌داوری بچشیش؟
+- An open mind, but a closed mouth.|با ذهنِ باز، ولی دهنِ بسته.|Ha! I'll put that on a T-shirt.|ها! این رو رو تی‌شرت چاپ می‌کنم.
+- Sure, I'd try anything once.|حتماً، هر چیزی رو یه بار امتحان می‌کنم.|I tried it. I'm ashamed to say it wasn't bad.|من امتحانش کردم. خجالت می‌کشم بگم بد نبود.
+- Yes, provided that nobody films my face.|آره، به شرطی که کسی از صورتم فیلم نگیره.|Too late. My brother is behind the plant with a camera.|دیر شد. داداشم با دوربین پشتِ گلدونه.
+! Name a tradition you'd like to keep and one you'd happily change.|یه سنت که دوست داری بمونه و یکی که با خوشحالی عوضش می‌کنی بگو.|You've thought about this before. It shows.|معلومه قبلاً بهش فکر کرده‌ای.
+
+# B2|آشپزی به عنوانِ درمان
+? After a hard day, I chop onions for an hour and feel better. Why does cooking calm people down?|بعد از یه روزِ سخت یه ساعت پیاز خرد می‌کنم و بهتر می‌شم. چرا آشپزی آدم رو آروم می‌کنه؟
+- Because your hands are busy.|چون دستات مشغوله.|Busy hands, quiet head. My grandfather lived by that.|دستِ مشغول، سرِ آروم. بابابزرگم با همین زندگی می‌کرد.
+- And you get something to eat at the end.|آخرش هم یه چیزی برای خوردن داری.|Therapy with lunch included! No doctor offers that.|درمان با ناهار! هیچ دکتری این رو نداره.
+- Perhaps the onions give you permission to cry.|شاید پیاز بهت اجازه می‌ده گریه کنی.|You've just explained thirty years of my life.|الان سی سال از زندگیم رو توضیح دادی.
+? What do you do to clear your head?|تو برای خالی شدنِ سرت چی‌کار می‌کنی؟
+- I go for a long walk.|یه پیاده‌رویِ طولانی می‌رم.|Good. Walk past here, and I'll wave a spoon at you.|خوبه. از این‌جا رد شو، برات قاشق تکون می‌دم.
+- I turn off my phone and do absolutely nothing.|گوشیم رو خاموش می‌کنم و هیچ کاری نمی‌کنم.|Nothing! That takes real talent these days.|هیچی! این روزها واقعاً استعداد می‌خواد.
+- I clean the house as if a king were coming.|خونه رو جوری تمیز می‌کنم انگار قراره شاه بیاد.|If you're ever really upset, my kitchen is open to you.|اگه یه روز واقعاً ناراحت بودی، درِ آشپزخونه‌م به روت بازه.
+! Describe an activity that makes you forget the time.|یه کاری رو توصیف کن که باعث می‌شه زمان یادت بره.|Hold on to that. Not everyone finds one.|ولش نکن. همه پیداش نمی‌کنن.
+
+# B2|انعام
+? In some countries people tip, and in others it's almost an insult. Which system makes more sense to you?|تو بعضی کشورها انعام می‌دن، تو بعضی‌ها تقریباً توهینه. به نظرِ تو کدوم منطقی‌تره؟
+- Tipping. It rewards good service.|انعام دادن. پاداشِ سرویسِ خوبه.|Fair enough. My waiter once got a goat.|منطقیه. پیشخدمتِ من یه بار بُز گرفت.
+- No tips. Just pay people properly.|بدونِ انعام. فقط حقوقِ درست بده.|I agree, and I say that as the one who pays.|موافقم، اونم منی که حقوق می‌دم.
+- It should be possible, but never expected.|باید ممکن باشه، ولی نباید انتظارش رو داشت.|Like a compliment! It's worth more when nobody asks for it.|مثلِ تعریف! وقتی کسی نخوادش، ارزشش بیشتره.
+? A regular customer never tips, but he always washes his own plate. How do you see that?|یه مشتریِ همیشگی هیچ‌وقت انعام نمی‌ده، ولی همیشه بشقابش رو خودش می‌شوره. این رو چطور می‌بینی؟
+- That's better than money.|از پول بهتره.|That's what I told my waiter. He asked to see the plate at the bank.|منم به پیشخدمتم همین رو گفتم. گفت بشقاب رو ببر بانک.
+- It's kind, but a bit strange.|مهربونیه، ولی یه کم عجیبه.|Last week he washed the car of table six too.|هفته‌ی پیش ماشینِ میزِ شش رو هم شست.
+- He's showing respect in the only way he can afford.|داره جوری که از دستش برمی‌آد احترام می‌ذاره.|You saw it at once. It took me a year.|تو همون اول فهمیدی. من یه سال طول کشید.
+! How do you thank people who do small things for you every day?|از کسایی که هر روز کارهای کوچیک برات می‌کنن چه‌جوری تشکر می‌کنی؟|Lovely. A thank you is the cheapest spice, and the best.|چه قشنگ. تشکر ارزون‌ترین ادویه‌ست، و بهترینش.
+
+# B2|اگه آشپز نمی‌شدم
+? If I hadn't become a chef, I'd have been an opera singer. Can you picture that?|اگه آشپز نمی‌شدم، خواننده‌ی اپرا می‌شدم. می‌تونی تصورش کنی؟
+- Yes! You have the voice for it.|آره! صداش رو داری.|And the stomach! All the great ones had a stomach.|شکمش رو هم! همه‌ی بزرگ‌هاشون شکم داشتن.
+- Honestly, no. But I'd buy a ticket.|راستش نه. ولی بلیت می‌خریدم.|One ticket sold! My mother would have bought the rest.|یه بلیت فروش رفت! بقیه‌ش رو مامانم می‌خرید.
+- It would have been a loss for kebab lovers everywhere.|برای کباب‌دوست‌های همه‌جای دنیا ضرر می‌شد.|You should write my advertisements. Seriously.|باید تبلیغ‌هام رو تو بنویسی. جدی می‌گم.
+? Do you think we choose our jobs, or do they choose us?|به نظرت ما شغلمون رو انتخاب می‌کنیم یا اون ما رو؟
+- We choose, if we're lucky.|اگه خوش‌شانس باشیم، ما انتخاب می‌کنیم.|Luck, and a father who says "do whatever makes you happy".|شانس، و بابایی که بگه «هر کاری خوشحالت می‌کنه بکن».
+- It's usually a mixture of both.|معمولاً ترکیبی از هر دوئه.|Like a good marinade. You can't separate it afterwards.|مثلِ یه مزه‌ی خوب برای کباب. بعداً نمی‌شه جداش کرد.
+- I came in to escape the rain and stayed for years.|اومدم تو که از بارون فرار کنم، سال‌ها موندم.|That's my story exactly! Were you standing behind me?|این که دقیقاً قصه‌ی منه! پشتِ سرم وایساده بودی؟
+! If you could start again, what job would you try?|اگه می‌تونستی از اول شروع کنی، چه شغلی رو امتحان می‌کردی؟|It isn't too late. I learned to swim at fifty.|دیر نشده. من پنجاه‌سالگی شنا یاد گرفتم.
+
+# C1|تجربه‌ی اصیل
+? Tourists keep asking me for an "authentic" experience. I've started to wonder whether the word means anything at all. Does it?|توریست‌ها مدام ازم تجربه‌ی «اصیل» می‌خوان. دارم شک می‌کنم این کلمه اصلاً معنی داره یا نه. داره؟
+- It means something real, not made for tourists.|یعنی یه چیزِ واقعی، نه ساخته‌شده برای توریست.|Then the most authentic thing here is my electricity bill.|پس اصیل‌ترین چیزِ این‌جا قبضِ برقمه.
+- It's mostly a marketing word these days.|این روزها بیشتر یه کلمه‌ی تبلیغاتیه.|I sold twice as much soup after I wrote it on the board. I'm not proud.|از وقتی رو تخته نوشتمش دو برابر سوپ فروختم. افتخار نمی‌کنم.
+- The moment you go looking for it, you've already lost it.|همون لحظه‌ای که دنبالش بگردی، از دستش داده‌ای.|Then the lost tourists are the lucky ones. I'll stop giving directions.|پس توریست‌های گم‌شده خوش‌شانس‌ترن. دیگه آدرس نمی‌دم.
+? One of them was disappointed because I was listening to jazz while grilling. Whose problem is that, his or mine?|یکیشون دلخور شد چون موقعِ کباب کردن جَز گوش می‌دادم. این مشکلِ کیه، اون یا من؟
+- His. People aren't museum pieces.|اون. آدم‌ها اشیای موزه نیستن.|Thank you! I dust myself every morning, but still.|ممنون! البته هر روز صبح گردگیری می‌شم، ولی خب.
+- A bit of both. You're selling an atmosphere, after all.|یه کم هر دو. بالاخره تو داری فضا می‌فروشی.|That stings, but I can't argue with it. The lamps are for the photos.|سوزش داشت، ولی نمی‌تونم مخالفت کنم. چراغ‌ها برای عکسه.
+- He came to see his own imagination, and you got in the way.|اومده بود خیالِ خودش رو ببینه، تو جلوش وایسادی.|I shall apologise to his imagination and turn up the saxophone.|از خیالش عذرخواهی می‌کنم و صدای ساکسیفون رو زیاد می‌کنم.
+! What do visitors usually misunderstand about the place you come from?|معمولاً مسافرها چه چیزی از شهر یا کشورِ تو رو اشتباه می‌فهمن؟|I'd like to print that and hand it out with the menus.|دوست دارم این رو چاپ کنم و همراهِ منو پخش کنم.
+
+# C1|بوی حافظه
+? They say smell is the sense most closely tied to memory. If you could bottle one smell, which one would it be?|می‌گن بویایی نزدیک‌ترین حس به حافظه‌ست. اگه می‌تونستی یه بو رو تو شیشه کنی، کدوم بود؟
+- Rain on dry earth.|بارون رو خاکِ خشک.|They've tried to bottle that one. It never comes out quite right.|سعی کرده‌ن اون رو تو شیشه کنن. هیچ‌وقت کاملاً درنمی‌آد.
+- My grandmother's kitchen on a Friday morning.|آشپزخونه‌ی مامان‌بزرگم، صبحِ جمعه.|You'd open it once a year, and never tell anyone why you were smiling.|سالی یه بار بازش می‌کردی و به کسی نمی‌گفتی چرا لبخند می‌زنی.
+- I'd rather leave it to chance. That's half its power.|ترجیح می‌دم بسپرمش به شانس. نصفِ قدرتش همینه.|True. A memory you can order is only a souvenir.|درسته. خاطره‌ای که بشه سفارشش داد، فقط سوغاتیه.
+? A man once cried over my rice and wouldn't explain. Should I have asked?|یه بار یه آقایی سرِ پلوی من گریه کرد و توضیح نداد. باید می‌پرسیدم؟
+- No. Some things are private.|نه. بعضی چیزها خصوصیه.|I just refilled his water. He came back every year on the same day.|فقط لیوانِ آبش رو پر کردم. هر سال همون روز برمی‌گشت.
+- Gently, perhaps. He may have wanted to be asked.|شاید با ملایمت. ممکنه دلش می‌خواسته یکی بپرسه.|I've turned that over in my mind more often than any recipe.|بیشتر از هر دستورِ پختی به این فکر کرده‌م.
+- You did ask, in your own way, by cooking it like that.|تو به شیوه‌ی خودت پرسیدی، با اون‌جور پختنش.|I'm going to need a minute. Watch the grill for me.|یه دقیقه بهم وقت بده. حواست به منقل باشه.
+! Describe a taste or a smell that takes you straight back to another time.|یه مزه یا بو رو توصیف کن که مستقیم تو رو می‌بره به یه زمانِ دیگه.|I was there with you for a moment. Thank you for that.|یه لحظه اون‌جا کنارت بودم. ممنون بابتش.
+
+# C1|کمال‌گرایی
+? I threw away an entire pot of soup last night because it was merely good. Is that high standards, or something less flattering?|دیشب یه قابلمه سوپ رو دور ریختم چون فقط «خوب» بود. این معیارِ بالاست یا یه چیزِ نه‌چندان قشنگ؟
+- It sounds like a waste to me.|به نظرِ من که اسراف بوده.|My mother used stronger words than that.|مامانم از کلمه‌های سنگین‌تری استفاده کرد.
+- Perfectionism, dressed up as professionalism.|کمال‌گرایی، با لباسِ حرفه‌ای بودن.|You've undressed it rather quickly. I feel cold.|خیلی زود لباسش رو درآوردی. سردم شد.
+- You were punishing yourself, and the soup was in the way.|داشتی خودت رو تنبیه می‌کردی، سوپ هم سرِ راه بود.|The poor soup. It was innocent, wasn't it?|بیچاره سوپ. بی‌گناه بود، نه؟
+? At what point does "good enough" stop being an excuse and start being wisdom?|«همین‌قدر خوبه» از کجا دیگه بهانه نیست و می‌شه عقل؟
+- When you've truly done your best.|وقتی واقعاً تمامِ تلاشت رو کرده باشی.|And how would I know? My best keeps moving house.|و از کجا بفهمم؟ «تمامِ تلاشم» مدام خونه‌ش رو عوض می‌کنه.
+- When nobody but you can tell the difference.|وقتی کسی جز خودت فرقش رو نمی‌فهمه.|So the last ten percent is only for my own vanity. Noted.|پس ده درصدِ آخر فقط برای غرورِ خودمه. یادداشت شد.
+- When getting it right starts costing you the people it was meant for.|وقتی درست درآوردنش، به قیمتِ کسایی تموم بشه که براشون بوده.|My daughter's birthday dinner was two hours late. It was perfect. She was asleep.|شامِ تولدِ دخترم دو ساعت دیر شد. بی‌نقص بود. خوابش برده بود.
+! Is there an area of your life where you've learned to accept "good enough"?|جایی از زندگیت هست که یاد گرفته باشی با «همین‌قدر خوبه» کنار بیای؟|Teach me how. I'll pay in soup. Merely good soup.|یادم بده. با سوپ حساب می‌کنم. سوپِ فقط خوب.
