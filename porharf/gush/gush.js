@@ -19,7 +19,9 @@ function fbank(x,at,out,o){ // یک قاب از x که از at شروع می‌�
 }
 
 // ---- جمله → تکه‌های مدل (sentencepiece unigram)
-const norm=t=>t.toUpperCase().replace(/[’`]/g,"'").replace(/[^A-Z']+/g,' ').trim();
+const N1=['OH','ONE','TWO','THREE','FOUR','FIVE','SIX','SEVEN','EIGHT','NINE','TEN','ELEVEN','TWELVE','THIRTEEN','FOURTEEN','FIFTEEN','SIXTEEN','SEVENTEEN','EIGHTEEN','NINETEEN'],N10=['','','TWENTY','THIRTY','FORTY','FIFTY','SIXTY','SEVENTY','EIGHTY','NINETY'],n2=n=>n<20?N1[n]:N10[n/10|0]+(n%10?' '+N1[n%10]:'');
+const year=(_,a,b,s)=>{const x=n2(+a)+' '+(+b?(+b<10?'OH ':'')+n2(+b):'HUNDRED');return s?x.replace(/Y$/,'IES'):x}; // سال‌ها همان‌طور که گفته می‌شوند: 1602 یعنی sixteen oh two
+const norm=t=>t.toUpperCase().replace(/\b(\d\d)(\d\d)(S?)\b/g,year).replace(/[’`]/g,"'").replace(/[^A-Z']+/g,' ').trim();
 function ids(t){const s='▁'+norm(t).replace(/ /g,'▁'),n=s.length,B=new Float64Array(n+1).fill(-1e9),P=new Int32Array(n+1),K=new Int32Array(n+1);B[0]=0;
   for(let i=0;i<n;i++)if(B[i]>-1e8)for(let l=1;l<=16&&i+l<=n;l++){const k=IDS.get(s.substr(i,l));if(k!==undefined&&B[i]+PIECE[k][1]>B[i+l]){B[i+l]=B[i]+PIECE[k][1];P[i+l]=i;K[i+l]=k}}
   const o=[];for(let i=n;i>0;i=P[i])o.unshift(K[i]);return o}

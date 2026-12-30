@@ -1,292 +1,350 @@
 // اهالی شهر پرحرف. هر نفر: چهار سؤال، برای هر سؤال سه جواب از آسان به سخت، و یک سؤال آزاد آخرش.
-// جواب: [انگلیسی، فارسی، واکنش ربات، فارسی واکنش]. متن انگلیسی ربات‌ها عوض شود، صدایش هم باید دوباره ساخته شود (README را ببین).
+// جواب: [انگلیسی، فارسی، واکنش، فارسی واکنش]. متن انگلیسی عوض شود، صدایش هم باید دوباره ساخته شود (README را ببین).
 window.AHALI = [
-{ id: 'mia', name: 'Mia', job: 'کافه‌چی', sign: 'THE BIG CUP', voice: 'af_bella',
+{ id: 'rahmat', at: 'chai', name: 'مش رحمت', job: 'چای‌خونه‌چی', voice: 'bm_george', pitch: .92,
   talk: [
-    ["Hi! Welcome to the Big Cup. What can I get you?", 'سلام! به فنجون بزرگ خوش اومدی. چی برات بیارم؟', [
-      ["A coffee, please.", 'یه قهوه، لطفاً.', "One coffee, coming right up!", 'یه قهوه، الان میاد!'],
-      ["Can I have a tea with lemon?", 'می‌شه یه چای با لیمو بدی؟', "Lemon tea! Good for cold, cloudy mornings.", 'چای لیمو! برای صبح‌های سرد و ابری عالیه.'],
-      ["I'll have whatever you recommend, as long as it's warm.", 'هر چی تو پیشنهاد بدی می‌خورم، فقط گرم باشه.', "Brave! Then you're getting my cinnamon cocoa.", 'چه شجاع! پس کاکائوی دارچینی خودم رو برات میارم.']]],
-    ["How sweet do you like it?", 'چقدر شیرین دوست داری؟', [
-      ["No sugar, thanks.", 'شکر نه، ممنون.', "Nice and simple. I like that.", 'ساده و خوب. خوشم اومد.'],
-      ["Just a little, please.", 'فقط یه کم، لطفاً.', "A tiny spoon for you, then.", 'پس یه قاشق خیلی کوچولو.'],
-      ["The sweeter, the better. I had a rough day.", 'هر چی شیرین‌تر بهتر. روز سختی داشتم.', "Oh no! Three sugars and a cookie, on the house.", 'ای وای! سه تا شکر و یه کلوچه، مهمون ما.']]],
-    ["Is it for here or to go?", 'همین‌جا می‌خوری یا می‌بری؟', [
-      ["For here.", 'همین‌جا.', "Great, sit by the window. You can see the turtle's head!", 'عالیه، کنار پنجره بشین. سر لاک‌پشت رو می‌بینی!'],
-      ["To go, please. I'm in a hurry.", 'می‌برم. عجله دارم.', "No problem. Careful, the cup is hot.", 'مشکلی نیست. مراقب باش، لیوان داغه.'],
-      ["I was hoping to sit outside, if there's a free table.", 'امیدوار بودم بیرون بشینم، اگه میز خالی باشه.', "There is! Just hold your cup when the turtle sneezes.", 'هست! فقط وقتی لاک‌پشت عطسه می‌کنه لیوانت رو بگیر.']]],
-    ["That's four coins. How would you like to pay?", 'می‌شه چهار سکه. چطوری پرداخت می‌کنی؟', [
-      ["Cash.", 'نقد.', "Thank you. Here's your change.", 'ممنون. این هم بقیه‌ی پولت.'],
-      ["Can I pay by card?", 'می‌شه با کارت بدم؟', "Of course. Just tap it here.", 'البته. بزنش همین‌جا.'],
-      ["I think I left my wallet at home. Could I pay you tomorrow?", 'فکر کنم کیف پولم رو خونه جا گذاشتم. می‌شه فردا بدم؟', "Ha! Everyone says that. Fine, but you owe me a story.", 'ها! همه همین رو می‌گن. باشه، ولی یه داستان بهم بدهکاری.']]]],
-  free: ["So tell me, what do you usually drink in the morning?", 'خب بگو ببینم، صبح‌ها معمولاً چی می‌خوری؟', [
-    ['coffee espresso latte', "Coffee people are my favorite people.", 'قهوه‌خورها رو از همه بیشتر دوست دارم.'],
-    ['tea', "Tea in the morning? You and my grandma would be best friends.", 'صبح چای؟ تو و مامان‌بزرگم رفیق جون‌جونی می‌شدید.'],
-    ['milk juice water', "Healthy choice! I should try that.", 'انتخاب سالمیه! من هم باید امتحانش کنم.']],
-    ["Interesting! I'll put it on the menu.", 'جالبه! می‌ذارمش تو منو.']],
-  again: ["You're back! A chat, or some words today?", 'برگشتی! امروز گپ بزنیم یا لغت‌بازی کنیم؟'],
-  bye: ["Enjoy your drink, and come back soon!", 'نوش جان، زود برگرد!'] },
+    ["Welcome, welcome! Sit down. Tea?", 'خوش اومدی، خوش اومدی! بشین. چای می‌خوری؟', [
+      ["Yes, please.", 'بله، لطفاً.', "Good answer. It's the only one I accept.", 'جواب خوبی بود. جز این هم قبول نمی‌کنم.'],
+      ["Could I have it with saffron sugar?", 'می‌شه با نبات زعفرونی باشه؟', "Ah, someone with taste! Right away.", 'به‌به، یه آدم باسلیقه! الان می‌آرم.'],
+      ["I've already had six glasses today, but who's counting?", 'امروز شیش تا استکان خوردم، ولی کی می‌شمره؟', "Nobody! Number seven is the lucky one.", 'هیچ‌کس! هفتمی شانس می‌آره.']]],
+    ["How strong do you like it?", 'کم‌رنگ دوست داری یا پررنگ؟', [
+      ["Not too strong.", 'خیلی پررنگ نباشه.', "Light as a morning in Shiraz, then.", 'پس کم‌رنگ، مثل صبحِ شیراز.'],
+      ["Dark, like your moustache used to be.", 'پررنگ، مثل سیبیلِ جوونی‌هات.', "Ha! Careful, I still have the spoon.", 'ها! مواظب باش، قاشق هنوز دستمه.'],
+      ["Strong enough to wake the neighbours.", 'اون‌قدر که همسایه‌ها رو بیدار کنه.', "Then don't tell Mister Masoud. He needs his sleep.", 'پس به آقا مسعود نگو. اون به خوابش احتیاج داره.']]],
+    ["That will be nothing. You are my guest.", 'قابلی نداره. مهمون منی.', [
+      ["No, no. Let me pay!", 'نه، نه. بذار حساب کنم!', "Very good! You know how this game works.", 'آفرین! بلدی این بازی چه‌جوریه.'],
+      ["Thank you, that's very kind of you.", 'ممنون، خیلی لطف داری.', "Wait, you were supposed to say no first!", 'صبر کن، اول باید می‌گفتی نه!'],
+      ["I insist. At least let me leave something for the cat.", 'اصرار دارم. لااقل بذار یه چیزی برای گربه بذارم.', "For the cat? How can I say no to that?", 'برای گربه؟ مگه می‌شه بگم نه؟']]],
+    ["Do you play backgammon?", 'تخته‌نرد بازی می‌کنی؟', [
+      ["No, teach me!", 'نه، یادم بده!', "Rule one: when you lose, blame the dice.", 'قانون اول: باختی، بنداز گردنِ تاس.'],
+      ["A little. My uncle taught me.", 'یه کم. عموم یادم داده.', "Uncles teach you just enough to beat you.", 'عموها فقط اون‌قدری یادت می‌دن که خودشون ببرن.'],
+      ["I haven't lost a game since I was ten.", 'از ده‌سالگی تا حالا یه دست هم نباختم.', "Big words! Pull up a chair, champion.", 'چه حرفِ گنده‌ای! صندلی رو بکش جلو، قهرمان.']]]],
+  free: ["So tell me, my friend, what makes a good day for you?", 'خب بگو ببینم رفیق، یه روزِ خوب برای تو چه‌جوریه؟', [
+    ['tea coffee food eat breakfast lunch dinner', "Food and tea! You will live a hundred years.", 'غذا و چای! صد سال عمر می‌کنی.'],
+    ['friend friends family mother father', "Good people around you. That's real sugar.", 'آدم‌های خوب دور و برت. شیرینیِ واقعی همینه.'],
+    ['sleep rest home bed', "Sleep! Mister Masoud would agree with you.", 'خواب! آقا مسعود هم باهات موافقه.']],
+    ["I'll drink to that!", 'به افتخارش یه چای می‌خورم!']],
+  again: ["You're back! The tea is still hot. Talk, or words?", 'برگشتی! چای هنوز داغه. گپ بزنیم یا لغت؟'],
+  bye: ["Go safely, and don't be a stranger!", 'به سلامت، باز هم به ما سر بزن!'] },
 
-{ id: 'bruno', name: 'Bruno', job: 'نونوا', sign: 'DONUT WORRY', voice: 'am_fenrir',
+{ id: 'abbas', at: 'nan', name: 'شاطر عباس', job: 'نونوا', voice: 'am_fenrir', pitch: .97,
   talk: [
-    ["Good morning! Everything is fresh. What would you like?", 'صبح بخیر! همه‌چی تازه‌ست. چی می‌خوای؟', [
-      ["Two donuts, please.", 'دو تا دونات، لطفاً.', "Two donuts! One for you, one for your other hand.", 'دو تا دونات! یکی برای خودت، یکی برای اون یکی دستت.'],
-      ["What is the best thing here?", 'بهترین چیز این‌جا چیه؟', "The chocolate bread. People cross the clouds for it.", 'نون شکلاتی. مردم به خاطرش از روی ابرها رد می‌شن.'],
-      ["Everything smells so good that I can't make up my mind.", 'همه‌چی این‌قدر بوی خوب می‌ده که نمی‌تونم تصمیم بگیرم.', "Take your time. Smelling is free.", 'عجله نکن. بو کردن مجانیه.']]],
-    ["Are you allergic to anything? Nuts, milk, eggs?", 'به چیزی حساسیت داری؟ آجیل، شیر، تخم‌مرغ؟', [
-      ["No, nothing.", 'نه، هیچی.', "Lucky you! You can eat the whole shop.", 'خوش به حالت! می‌تونی کل مغازه رو بخوری.'],
-      ["Yes, I can't eat nuts.", 'آره، آجیل نمی‌تونم بخورم.', "Good that you told me. I'll use a clean knife.", 'خوب شد گفتی. از یه چاقوی تمیز استفاده می‌کنم.'],
-      ["Not that I know of, but dairy doesn't agree with me.", 'تا جایی که می‌دونم نه، ولی لبنیات بهم نمی‌سازه.', "No milk, then. I have a lovely bread for you.", 'پس شیر نه. یه نون خوشمزه برات دارم.']]],
-    ["Do you bake at home?", 'تو خونه چیزی می‌پزی؟', [
-      ["No, never.", 'نه، هیچ‌وقت.', "Never? We have to change that!", 'هیچ‌وقت؟ باید یه فکری براش بکنیم!'],
-      ["Sometimes I make cakes.", 'گاهی کیک درست می‌کنم.', "Cakes! I knew you were one of us.", 'کیک! می‌دونستم از خودمونی.'],
-      ["I tried once, and the fire department had to come.", 'یه بار امتحان کردم، آتش‌نشانی مجبور شد بیاد.', "Every great baker starts with a small fire.", 'همه‌ی نونواهای بزرگ با یه آتیش کوچیک شروع کردن.']]],
-    ["I need a new name for this cake. Any ideas?", 'یه اسم تازه برای این کیک می‌خوام. نظری داری؟', [
-      ["Sweet Cloud.", 'ابر شیرین.', "Sweet Cloud. Yes! It's perfect.", 'ابر شیرین. آره! عالیه.'],
-      ["How about Happy Turtle?", 'لاک‌پشت خوشحال چطوره؟', "The turtle will love it!", 'لاک‌پشت عاشقش می‌شه!'],
-      ["Call it One More Bite, because nobody can stop.", 'بذار «یه لقمه‌ی دیگه»، چون هیچ‌کس نمی‌تونه نخوره.', "Genius! I'm writing it on the board right now.", 'نابغه‌ای! همین الان رو تابلو می‌نویسمش.']]]],
-  free: ["What food from your country should I learn to make?", 'کدوم غذای کشورت رو یاد بگیرم درست کنم؟', [
-    ['kebab kabob kebabs cabob', "Kebab? In a bakery? You know what, I'll try it!", 'کباب؟ تو نونوایی؟ می‌دونی چیه، امتحانش می‌کنم!'],
-    ['rice', "Rice! I always burn the bottom. Wait, that's the best part?", 'برنج! من همیشه ته‌ش رو می‌سوزونم. صبر کن، بهترین جاش همونه؟'],
-    ['bread', "Bread baked on hot stones? Teach me, please!", 'نونی که روی سنگ داغ می‌پزه؟ تو رو خدا یادم بده!'],
-    ['stew soup herbs beans', "A stew with herbs! I can almost smell it.", 'خورش با سبزی! انگار بوش رو حس می‌کنم.']],
-    ["I've never tried that. Write down the recipe for me!", 'تا حالا نخوردم. دستورش رو برام بنویس!']],
-  again: ["My favorite customer! Talk, or words?", 'مشتری محبوبم! حرف بزنیم یا لغت؟'],
-  bye: ["Take this one for the road. Bye!", 'این یکی هم برای تو راهت. خداحافظ!'] },
+    ["Hot bread! Hot sangak! How many would you like?", 'نون داغ! سنگک داغ! چند تا می‌خوای؟', [
+      ["Two, please.", 'دو تا، لطفاً.', "Two! One of them never gets home.", 'دو تا! یکیش که هیچ‌وقت به خونه نمی‌رسه.'],
+      ["One with sesame, if you have it.", 'یکی کنجدی، اگه داری.', "Shake it well, or your car will look like a field.", 'خوب بتکونش، وگرنه ماشینت می‌شه مزرعه.'],
+      ["As many as I can carry without burning my fingers.", 'هر چند تا که بتونم ببرم و انگشتام نسوزه.', "So, zero! Everybody burns their fingers.", 'پس هیچی! همه انگشتاشون می‌سوزه.']]],
+    ["There is a line, you know. Who is last?", 'صفه‌ها! نفرِ آخر کیه؟', [
+      ["I'm last.", 'من آخرم.', "An honest person! Come to the front.", 'یه آدمِ راستگو! بیا جلو.'],
+      ["That man said he'd be right back.", 'اون آقا گفت الان برمی‌گرده.', "He said that on Tuesday.", 'سه‌شنبه هم همین رو گفت.'],
+      ["I only want one loaf, so could I skip the queue?", 'من فقط یه دونه می‌خوام، می‌شه خارج از صف بگیرم؟', "Everybody only wants one loaf, my friend.", 'همه فقط یه دونه می‌خوان، رفیق.']]],
+    ["What do you eat with fresh bread?", 'با نونِ تازه چی می‌خوری؟', [
+      ["Cheese and walnuts.", 'پنیر و گردو.', "A breakfast for kings.", 'صبحونه‌ی شاهانه‌ست.'],
+      ["I eat it on the way home, with nothing.", 'تو راهِ خونه، خالی می‌خورمش.', "You and the whole city.", 'تو و همه‌ی شهر.'],
+      ["My grandmother's stew, and there is never enough of it.", 'با آبگوشتِ مامان‌بزرگم، که هیچ‌وقت هم بس نیست.', "When is dinner? I'm asking for a friend.", 'شام کیه؟ برای یکی از دوستام می‌پرسم.']]],
+    ["I wake up at three every morning. And you?", 'من هر روز ساعت سه‌ی صبح بیدار می‌شم. تو چی؟', [
+      ["At eight.", 'ساعت هشت.', "Eight? That's lunchtime for me!", 'هشت؟ برای من که وقتِ ناهاره!'],
+      ["I'm not a morning person.", 'من آدمِ صبحِ زود نیستم.', "Nobody is. The bread wakes me up.", 'هیچ‌کس نیست. من رو نون بیدار می‌کنه.'],
+      ["I press the snooze button until my mum starts shouting.", 'اون‌قدر زنگ رو عقب می‌ندازم تا مامانم داد بزنه.', "Mothers are the best alarm clocks.", 'مامان‌ها بهترین ساعتِ زنگ‌دارن.']]]],
+  free: ["What is the best thing you have ever eaten?", 'خوشمزه‌ترین چیزی که تو عمرت خوردی چی بوده؟', [
+    ['kebab kabob kebabs cabob kebob', "Kebab without sangak is just sad meat.", 'کباب بدون سنگک فقط یه تیکه گوشتِ غمگینه.'],
+    ['rice tahdig', "Tell the truth: you only want the crispy bottom.", 'راستش رو بگو: تو فقط ته‌دیگش رو می‌خوای.'],
+    ['pizza burger pasta sandwich', "Good, but did it come off hot stones?", 'خوبه، ولی از روی سنگِ داغ دراومده بود؟'],
+    ['mother mum mom grandmother', "A mother's food always wins.", 'غذای مامان همیشه اوله.']],
+    ["Now I'm hungry. Look what you did!", 'حالا گشنه‌م شد. ببین چی کار کردی!']],
+  again: ["Hello again! A chat, or some words?", 'باز هم سلام! گپ بزنیم یا لغت؟'],
+  bye: ["Eat it while it's hot!", 'تا داغه بخورش!'] },
 
-{ id: 'rosa', name: 'Rosa', job: 'میوه‌فروش', sign: 'FRESH FRUIT', voice: 'af_nova',
+{ id: 'golab', at: 'miveh', name: 'گلی خانم', job: 'میوه‌فروش', voice: 'af_bella',
   talk: [
-    ["Hello, hello! Look at these colors. What do you need today?", 'سلام، سلام! این رنگ‌ها رو ببین. امروز چی لازم داری؟', [
-      ["Some apples.", 'چند تا سیب.', "Red or green? I'll give you both.", 'قرمز یا سبز؟ از هر دو بهت می‌دم.'],
-      ["I'd like a kilo of oranges.", 'یه کیلو پرتقال می‌خوام.', "Good eye! They came this morning.", 'خوب چیزی دیدی! همین امروز صبح رسیدن.'],
-      ["I'm looking for something sweet that isn't too expensive.", 'دنبال یه چیز شیرینم که خیلی گرون نباشه.', "Then take the cherries. Small price, big smile.", 'پس گیلاس ببر. قیمت کوچیک، لبخند بزرگ.']]],
-    ["Do you want to taste one first?", 'می‌خوای اول یکی‌ش رو بچشی؟', [
-      ["Yes, please!", 'آره، لطفاً!', "Here. Careful, it's juicy.", 'بیا. مراقب باش، آبداره.'],
-      ["No, thank you. I trust you.", 'نه، ممنون. بهت اعتماد دارم.', "That's the nicest thing I've heard today.", 'این قشنگ‌ترین چیزی بود که امروز شنیدم.'],
-      ["Only if you try it with me.", 'فقط اگه تو هم باهام امتحان کنی.', "Deal! Three, two, one, mmm!", 'قبوله! سه، دو، یک، به‌به!']]],
-    ["How many people are you shopping for?", 'برای چند نفر خرید می‌کنی؟', [
-      ["Just me.", 'فقط خودم.', "A small bag, then.", 'پس یه کیسه‌ی کوچیک.'],
-      ["My family. We are four.", 'خونواده‌م. چهار نفریم.', "Four people? Take the big melon.", 'چهار نفر؟ اون خربزه بزرگه رو ببر.'],
-      ["I'm having friends over tonight, so probably a dozen.", 'امشب مهمون دارم، پس احتمالاً ده دوازده نفر.', "A party! And nobody invited me?", 'مهمونی! و هیچ‌کس من رو دعوت نکرد؟']]],
-    ["That will be ten coins.", 'می‌شه ده سکه.', [
-      ["Okay, here you are.", 'باشه، بفرما.', "Thank you, my friend.", 'ممنون، رفیق.'],
-      ["That's too expensive!", 'خیلی گرونه!', "Too expensive? Okay, okay. Eight.", 'گرونه؟ باشه، باشه. هشت تا.'],
-      ["Could you give me a discount if I buy two bags?", 'اگه دو تا کیسه بخرم تخفیف می‌دی؟', "You are good at this! Two bags for fifteen.", 'کارت خوبه‌ها! دو تا کیسه، پونزده تا.']]]],
-  free: ["What's your favorite fruit, and why?", 'میوه‌ی مورد علاقه‌ت چیه، و چرا؟', [
-    ['watermelon melon', "Watermelon on a hot night. Nothing beats it.", 'هندونه تو یه شب گرم. هیچی به پاش نمی‌رسه.'],
-    ['pomegranate pomegranates', "Pomegranate! It's like a box of little jewels.", 'انار! مثل یه جعبه جواهر ریزه.'],
-    ['apple apples orange oranges banana bananas', "A classic. It never goes out of style.", 'کلاسیکه. هیچ‌وقت از مد نمی‌افته.'],
-    ['cherry cherries grape grapes strawberry strawberries peach peaches', "Sweet and juicy. You have good taste!", 'شیرین و آبدار. خوش‌سلیقه‌ای!']],
-    ["Good choice! I'll keep the best ones for you.", 'انتخاب خوبیه! بهترین‌هاش رو برات نگه می‌دارم.']],
-  again: ["Hello again! Are you here for a chat, or for some words?", 'باز هم سلام! برای گپ اومدی یا برای لغت؟'],
-  bye: ["See you soon! Bring your friends next time.", 'زود می‌بینمت! دفعه‌ی بعد دوستات رو هم بیار.'] },
+    ["Come closer! These pomegranates are red as rubies.", 'بیا جلوتر! این انارها مثل یاقوت سرخن.', [
+      ["How much are they?", 'چندن؟', "Cheaper than rubies, don't worry.", 'نگران نباش، از یاقوت ارزون‌تره.'],
+      ["Are they sweet or sour?", 'شیرینن یا ترش؟', "Like my husband: sour outside, sweet inside.", 'مثل شوهرم: بیرونش ترش، توش شیرین.'],
+      ["They look too good to be true. Can I taste one?", 'زیادی خوبن، باورم نمی‌شه. می‌شه یکیش رو بچشم؟', "Taste one, buy five. That's the rule.", 'یکی بچش، پنج تا بخر. قانونش همینه.']]],
+    ["Would you like a watermelon? I can knock on it for you.", 'هندونه می‌خوای؟ می‌تونم برات بزنم روش.', [
+      ["Yes, a big one.", 'آره، یه بزرگش رو.', "Knock, knock. This one says: take me home!", 'تق تق. این یکی می‌گه: من رو ببر خونه!'],
+      ["What does the sound tell you?", 'صداش بهت چی می‌گه؟', "Honestly? Nobody knows. We all pretend.", 'راستش؟ هیچ‌کس نمی‌دونه. همه ادا درمی‌آریم.'],
+      ["Only if you promise it won't be white inside.", 'فقط اگه قول بدی توش سفید نباشه.', "If it's white, bring it back, and we'll cry together.", 'اگه سفید بود برش گردون، با هم گریه می‌کنیم.']]],
+    ["One kilo, or two?", 'یه کیلو یا دو کیلو؟', [
+      ["One kilo, please.", 'یه کیلو، لطفاً.', "Oh, it's a little more. Is that okay?", 'ای وای، یه کم بیشتر شد. اشکال نداره؟'],
+      ["Half a kilo is enough for me.", 'نیم کیلو برام بسه.', "Half? What will your guests say?", 'نیم کیلو؟ جوابِ مهمون‌هات رو چی می‌دی؟'],
+      ["Whatever fits in this bag without breaking it.", 'هر چی تو این کیسه جا بشه و پاره‌ش نکنه.', "I love a customer who dreams big.", 'عاشقِ مشتری‌ای‌ام که آرزوهاش بزرگه.']]],
+    ["Do you want to bargain? Everybody bargains.", 'چونه می‌زنی؟ همه چونه می‌زنن.', [
+      ["Can you make it cheaper?", 'می‌شه ارزون‌تر حساب کنی؟', "My children are hungry! Fine, ten percent.", 'بچه‌هام گشنه‌ن! باشه، ده درصد.'],
+      ["No, the price is fair.", 'نه، قیمتش منصفانه‌ست.', "What? Are you ill? Sit down, have some water.", 'چی؟ حالت خوبه؟ بشین، یه کم آب بخور.'],
+      ["I'll give you half, and that's my final offer.", 'نصفش رو می‌دم، حرفِ آخرم هم همینه.', "Walk away slowly. Slower. Okay, come back!", 'آروم برو. آروم‌تر. باشه، برگرد!']]]],
+  free: ["If you were a fruit, which one would you be? And why?", 'اگه میوه بودی، کدوم میوه بودی؟ چرا؟', [
+    ['watermelon melon', "A watermelon! Big heart, many seeds.", 'هندونه! دلِ بزرگ، تخمه‌ی زیاد.'],
+    ['apple', "An apple! Honest, and a little round.", 'سیب! روراست، یه کم هم گرد.'],
+    ['orange lemon', "Something with a bite! I like your style.", 'یه چیزِ تندوتیز! از سبکت خوشم اومد.'],
+    ['banana', "A banana! So you're always in a good mood.", 'موز! پس همیشه سرحالی.'],
+    ['pomegranate', "A pomegranate! A hundred secrets inside.", 'انار! صد تا راز تو خودت داری.']],
+    ["I would put you right at the front of the shop.", 'می‌ذاشتمت درست جلوی مغازه.']],
+  again: ["My favourite customer! Shall we talk, or play with words?", 'مشتریِ محبوبم! حرف بزنیم یا لغت‌بازی کنیم؟'],
+  bye: ["Wash them before you eat them!", 'قبل از خوردن بشورشون!'] },
 
-{ id: 'page', name: 'Mr. Page', job: 'کتاب‌فروش', sign: 'BOOKS', voice: 'bm_george',
+{ id: 'varagh', at: 'ketab', name: 'آقای ورّاق', job: 'کتاب‌فروش', voice: 'bm_fable', pitch: .97,
   talk: [
-    ["Hello there. Are you looking for a book?", 'سلام. دنبال کتابی؟', [
-      ["Yes, a funny one.", 'آره، یه کتاب خنده‌دار.', "Funny books are upstairs. You will hear the laughing.", 'کتاب‌های خنده‌دار طبقه‌ی بالان. صدای خنده رو می‌شنوی.'],
-      ["I need a book for learning English.", 'یه کتاب برای یاد گرفتن انگلیسی می‌خوام.', "Then read one page every day. Just one.", 'پس هر روز یه صفحه بخون. فقط یکی.'],
-      ["I'd like a story I can't put down until the very end.", 'داستانی می‌خوام که تا آخرش نتونم زمین بذارمش.', "Ah, a page turner. Be careful, you won't sleep tonight.", 'آها، از اون‌ها که ول نمی‌کنی. مراقب باش، امشب نمی‌خوابی.']]],
-    ["What did you read last?", 'آخرین چیزی که خوندی چی بود؟', [
-      ["I don't read much.", 'زیاد کتاب نمی‌خونم.', "Then we start with a thin one.", 'پس با یه نازکش شروع می‌کنیم.'],
-      ["I read a book about history.", 'یه کتاب درباره‌ی تاریخ خوندم.', "History! It's gossip, but very old.", 'تاریخ! همون غیبته، فقط خیلی قدیمی.'],
-      ["To be honest, the last thing I read was a menu.", 'راستش آخرین چیزی که خوندم منوی غذا بود.', "Ha! A short story with a happy ending.", 'ها! یه داستان کوتاه با پایان خوش.']]],
-    ["Do you like paper books, or reading on your phone?", 'کتاب کاغذی دوست داری یا خوندن با گوشی؟', [
-      ["Paper books.", 'کتاب کاغذی.', "Me too. You can't smell a phone.", 'من هم همین‌طور. گوشی رو که نمی‌شه بو کرد.'],
-      ["My phone, because it's light.", 'گوشیم، چون سبکه.', "Fair enough. But please don't tell the books.", 'قبول. ولی به کتاب‌ها نگو.'],
-      ["Either is fine, as long as I can read in bed.", 'فرقی نداره، فقط بتونم تو تخت بخونم.', "The best place to read, no doubt.", 'بی‌شک بهترین جا برای خوندنه.']]],
-    ["How do you learn new words?", 'کلمه‌های جدید رو چطوری یاد می‌گیری؟', [
-      ["I play games.", 'بازی می‌کنم.', "Then you are in the right city!", 'پس درست اومدی به این شهر!'],
-      ["I write them down in a notebook.", 'تو یه دفتر می‌نویسمشون.', "Good. Your hand remembers what your head forgets.", 'خوبه. دستت چیزی رو یادش می‌مونه که سرت فراموش می‌کنه.'],
-      ["I watch movies and pause whenever I hear something new.", 'فیلم می‌بینم و هر وقت چیز جدیدی می‌شنوم نگه‌ش می‌دارم.', "Clever! So one movie takes you three days.", 'زرنگی! پس یه فیلم سه روز طول می‌کشه.']]]],
-  free: ["Tell me about a book or a movie you love.", 'از کتاب یا فیلمی که دوست داری برام بگو.', [
-    ['love romance romantic', "A love story! I always cry at the end.", 'داستان عاشقانه! من همیشه آخرش گریه می‌کنم.'],
-    ['funny comedy laugh', "Laughing is the best way to learn.", 'خندیدن بهترین راه یاد گرفتنه.'],
-    ['scary horror ghost', "Scary! I keep those ones locked in a box.", 'ترسناک! اون‌ها رو تو یه صندوق قفل‌شده نگه می‌دارم.'],
-    ['action war fight hero', "Lots of noise and running. I need tea after those.", 'کلی سروصدا و بدوبدو. بعدش چای لازم دارم.']],
-    ["That sounds wonderful. I'll order a copy.", 'عالی به نظر میاد. یه نسخه سفارش می‌دم.']],
-  again: ["Ah, welcome back. Shall we talk, or shall I test your words?", 'آه، خوش برگشتی. حرف بزنیم یا لغت‌هات رو امتحان کنم؟'],
-  bye: ["Come back when you finish the last page.", 'صفحه‌ی آخر رو که تموم کردی برگرد.'] },
+    ["Shh. The books are sleeping. How can I help you?", 'هیس. کتاب‌ها خوابن. چه کمکی از دستم برمی‌آد؟', [
+      ["I want an easy book.", 'یه کتابِ آسون می‌خوام.', "This one has more pictures than words. I love it.", 'این یکی عکسش از نوشته‌ش بیشتره. عاشقشم.'],
+      ["Do you have anything funny?", 'چیزِ خنده‌دار داری؟', "Yes. The prices.", 'آره. قیمت‌ها.'],
+      ["I'm looking for a book that will change my life.", 'دنبالِ کتابی‌ام که زندگیم رو عوض کنه.', "Third shelf, next to the cookbooks.", 'طبقه‌ی سوم، کنارِ کتاب‌های آشپزی.']]],
+    ["Do you finish every book you start?", 'هر کتابی رو شروع کنی تموم می‌کنی؟', [
+      ["No, never.", 'نه، هیچ‌وقت.', "At last, an honest reader.", 'بالاخره یه کتاب‌خونِ راستگو.'],
+      ["Only the good ones.", 'فقط خوب‌هاش رو.', "Life is short. That's the right way.", 'عمر کوتاهه. درستش همینه.'],
+      ["I read the last page first, to see if it's worth it.", 'اول صفحه‌ی آخر رو می‌خونم ببینم می‌ارزه یا نه.', "You monster! Please don't tell the other books.", 'ای هیولا! به بقیه‌ی کتاب‌ها نگو.']]],
+    ["Someone folded the corner of this page. Was it you?", 'یکی گوشه‌ی این صفحه رو تا کرده. کارِ تو بود؟', [
+      ["No, it wasn't me.", 'نه، کارِ من نبود.', "Hmm. That's what they all say.", 'هوم. همه همین رو می‌گن.'],
+      ["Sorry, I didn't have a bookmark.", 'ببخشید، چوب‌الف نداشتم.', "Here, take one. Never do that again.", 'بیا، این یکی مالِ تو. دیگه این کار رو نکن.'],
+      ["I promise it was like that when I got here.", 'قول می‌دم وقتی اومدم همین‌جوری بود.', "I believe you. The book doesn't.", 'من باورت می‌کنم. کتاب نه.']]],
+    ["Shall I read you some poetry?", 'می‌خوای یه کم شعر برات بخونم؟', [
+      ["Yes, I love poetry.", 'آره، عاشقِ شعرم.', "Then let's ask Hafez about your future.", 'پس بیا از حافظ درباره‌ی آینده‌ت بپرسیم.'],
+      ["Is it long?", 'طولانیه؟', "Only two lines. And three hours of explaining.", 'فقط دو خطه. سه ساعت هم توضیحشه.'],
+      ["Only if you explain it, because my old Persian is rusty.", 'فقط اگه توضیحش بدی، چون فارسیِ قدیمم زنگ زده.', "Everyone's is. We just nod and say, wow.", 'مالِ همه زنگ زده. فقط سر تکون می‌دیم و می‌گیم به‌به.']]]],
+  free: ["Tell me about a story or a film that you never forgot.", 'از یه داستان یا فیلمی بگو که هیچ‌وقت یادت نرفت.', [
+    ['love romance romantic', "Ah, love! Page one is always the best.", 'آخ، عشق! صفحه‌ی اولش همیشه بهترینه.'],
+    ['sad cry cried death died', "I keep tissues under the desk for that one.", 'برای همون زیرِ میزم دستمال‌کاغذی گذاشتم.'],
+    ['funny comedy laugh', "Laughing is good for the spine. Books know that.", 'خنده برای ستونِ فقرات خوبه. کتاب‌ها می‌دونن.'],
+    ['war hero king rostam', "Heroes! They never have to look for their keys.", 'قهرمان‌ها! هیچ‌وقت دنبالِ کلیدشون نمی‌گردن.']],
+    ["You should write that down. I would sell it.", 'باید بنویسیش. خودم می‌فروشمش.']],
+  again: ["Ah, my reader is back. A talk, or some words?", 'به‌به، کتاب‌خونم برگشت. گپ یا لغت؟'],
+  bye: ["Close the door softly. Chapter two is asleep.", 'در رو آروم ببند. فصلِ دو خوابه.'] },
 
-{ id: 'olive', name: 'Olive', job: 'مسئول هتل', sign: 'SLEEPY KEY HOTEL', voice: 'bf_emma',
+{ id: 'toranj', at: 'hotel', name: 'ترنج', job: 'مسئولِ مسافرخونه', voice: 'bf_emma',
   talk: [
-    ["Good evening, and welcome to the Sleepy Key. Do you have a reservation?", 'عصر بخیر، به هتل کلید خواب‌آلود خوش اومدی. جا رزرو کردی؟', [
-      ["No, I don't.", 'نه، نکردم.', "No problem. We have one room left.", 'مشکلی نیست. یه اتاق خالی داریم.'],
-      ["Yes, it's under my name.", 'بله، به اسم خودمه.', "Let me check. Yes! I found you.", 'بذار نگاه کنم. آره! پیدات کردم.'],
-      ["I booked online, but I never got a confirmation email.", 'اینترنتی رزرو کردم، ولی ایمیل تأییدش هیچ‌وقت نیومد.', "That happens up here. Clouds eat emails.", 'این بالا پیش میاد. ابرها ایمیل‌ها رو می‌خورن.']]],
-    ["How many nights are you staying?", 'چند شب می‌مونی؟', [
-      ["One night.", 'یه شب.', "Short and sweet.", 'کوتاه و شیرین.'],
-      ["Three nights, please.", 'سه شب، لطفاً.', "Three nights. You'll love the breakfast.", 'سه شب. عاشق صبحونه‌ش می‌شی.'],
-      ["I haven't decided yet. Is it possible to extend my stay?", 'هنوز تصمیم نگرفتم. می‌شه بعداً بیشترش کنم؟', "Of course. The turtle isn't going anywhere fast.", 'البته. لاک‌پشت که با عجله جایی نمی‌ره.']]],
-    ["Would you like a room with a view?", 'اتاق با چشم‌انداز می‌خوای؟', [
-      ["Yes, please.", 'بله، لطفاً.', "Then you'll wake up above the clouds.", 'پس بالای ابرها از خواب بیدار می‌شی.'],
-      ["Is it more expensive?", 'گرون‌تره؟', "Only two coins more. The sunrise is free.", 'فقط دو سکه بیشتر. طلوع آفتابش مجانیه.'],
-      ["I'd rather have a quiet room, since I'm a light sleeper.", 'ترجیح می‌دم اتاقم ساکت باشه، چون خوابم سبکه.', "The back rooms are quiet. Well, the turtle snores a little.", 'اتاق‌های پشتی ساکتن. البته لاک‌پشت یه کم خروپف می‌کنه.']]],
-    ["Here is your key. Anything else?", 'این هم کلیدت. چیز دیگه‌ای لازم داری؟', [
-      ["What time is breakfast?", 'صبحونه ساعت چنده؟', "From seven to ten. Don't miss the pancakes.", 'هفت تا ده. پنکیک‌ها رو از دست نده.'],
-      ["Is there wifi in the room?", 'اتاق وای‌فای داره؟', "Yes. The password is slow turtle, all one word.", 'بله. رمزش اسلوترتله، سرهم.'],
-      ["Could someone wake me up at six? I have an early flight.", 'می‌شه یکی ساعت شیش بیدارم کنه؟ پروازم صبح زوده.', "At six? I'll send the rooster. He's very reliable.", 'شیش؟ خروس رو می‌فرستم. خیلی کارش درسته.']]]],
-  free: ["Where did you go on your last trip?", 'آخرین سفرت کجا رفتی؟', [
-    ['sea beach ocean north', "The sea! Did you swim, or just eat?", 'دریا! شنا کردی یا فقط خوردی؟'],
-    ['mountain mountains hiking village forest', "Fresh air and tall trees. I need that too.", 'هوای تازه و درخت‌های بلند. من هم لازمش دارم.'],
-    ['nowhere home', "Home is a nice place too. But stay here a while.", 'خونه هم جای خوبیه. ولی یه کم این‌جا بمون.'],
-    ['turkey istanbul dubai italy paris london germany france', "Lucky you! I've only seen it from above.", 'خوش به حالت! من فقط از بالا دیدمش.']],
-    ["That sounds lovely. Did you take many photos?", 'چه خوب. عکس زیاد گرفتی؟']],
-  again: ["Lovely to see you again! Would you like a chat, or some words?", 'چه خوب که دوباره دیدمت! گپ می‌خوای یا لغت؟'],
-  bye: ["Sleep well. Sweet dreams!", 'خوب بخوابی. خواب‌های شیرین ببینی!'] },
+    ["Good evening, and welcome to Hotel Toranj. Do you have a reservation?", 'شب بخیر، به مسافرخونه‌ی ترنج خوش اومدی. رزرو داری؟', [
+      ["No, I don't.", 'نه، ندارم.', "No problem. We have one room, and one very loud rooster.", 'اشکالی نداره. یه اتاق داریم و یه خروسِ خیلی پرسروصدا.'],
+      ["Yes, for two nights.", 'بله، برای دو شب.', "Lovely. The second night is quieter.", 'چه خوب. شبِ دوم ساکت‌تره.'],
+      ["I booked online, but I can't find the email.", 'اینترنتی رزرو کردم، ولی ایمیلش رو پیدا نمی‌کنم.', "Don't worry, I can see it in your tired eyes.", 'نگران نباش، از چشم‌های خسته‌ت معلومه.']]],
+    ["Would you like a view of the garden or the bazaar?", 'اتاقِ رو به باغ می‌خوای یا رو به بازار؟', [
+      ["The garden, please.", 'باغ، لطفاً.', "Good choice. The birds start at five.", 'انتخابِ خوبیه. پرنده‌ها از ساعت پنج شروع می‌کنن.'],
+      ["Which one is quieter?", 'کدومش ساکت‌تره؟', "The one that isn't next to Mister Masoud.", 'اونی که همسایه‌ی آقا مسعود نیست.'],
+      ["The bazaar, as long as the window closes properly.", 'بازار، به شرطی که پنجره‌ش درست بسته بشه.', "Oh, it closes. Opening it is the problem.", 'بسته که می‌شه. باز کردنش مشکله.']]],
+    ["Can I help you with your bags?", 'کمکت کنم چمدون‌ها رو ببری؟', [
+      ["Yes, thank you.", 'بله، ممنون.', "Oh! What's in here, stones?", 'وای! این تو چیه، سنگ؟'],
+      ["No, I can manage.", 'نه، خودم می‌تونم.', "The lift is broken, so good luck.", 'آسانسور خرابه، پس موفق باشی.'],
+      ["Be careful with that one. It's full of pistachios for my aunt.", 'مواظبِ اون یکی باش. پر از پسته‌ست برای خاله‌م.', "I'll guard it with my life. Well, most of it.", 'با جونم مراقبشم. خب، مراقبِ بیشترش.']]],
+    ["What time would you like breakfast?", 'صبحونه رو ساعت چند می‌خوای؟', [
+      ["At ten.", 'ساعت ده.', "Ten it is. Eggs, or more eggs?", 'ده، چشم. تخم‌مرغ، یا باز هم تخم‌مرغ؟'],
+      ["Is it included?", 'صبحونه با اتاقه؟', "Of course! Our guests are our crown.", 'معلومه! مهمون تاجِ سرِ ماست.'],
+      ["Could you send it up to my room?", 'می‌شه بفرستیش بالا تو اتاقم؟', "Certainly. The rooster will bring it.", 'حتماً. خروسه برات می‌آره.']]]],
+  free: ["Where did you go on your best trip?", 'بهترین سفرت کجا بوده؟', [
+    ['sea beach north caspian kish', "The sea! I can almost smell the salt.", 'دریا! انگار بوی نمکش رو حس می‌کنم.'],
+    ['shiraz isfahan esfahan yazd tabriz tehran mashhad kerman', "What a city! Did you take a hundred photos of old doors?", 'چه شهری! صد تا عکس از درهای قدیمی گرفتی؟'],
+    ['mountain mountains desert nature village', "Fresh air and no signal. Perfect.", 'هوای تازه و بدونِ آنتن. عالیه.'],
+    ['turkey istanbul italy france paris germany dubai london', "So far away! Did you miss the tea?", 'چه دور! دلت برای چای تنگ نشد؟']],
+    ["I would love to go there one day.", 'دلم می‌خواد یه روز برم اون‌جا.']],
+  again: ["Welcome back! A little chat, or some words?", 'خوش برگشتی! یه گپِ کوچولو یا لغت؟'],
+  bye: ["Sleep well, and ignore the rooster!", 'خوب بخوابی، به خروسه هم محل نده!'] },
 
-{ id: 'nora', name: 'Dr. Nora', job: 'دکتر', sign: 'DOCTOR', voice: 'af_sarah',
+{ id: 'mina', at: 'matab', name: 'دکتر مینا', job: 'پزشک', voice: 'af_sarah',
   talk: [
-    ["Come in, sit down. What's the problem?", 'بیا تو، بشین. مشکل چیه؟', [
-      ["My head hurts.", 'سرم درد می‌کنه.', "A headache. Did you drink enough water today?", 'سردرد. امروز به اندازه‌ی کافی آب خوردی؟'],
-      ["I have a cold and a sore throat.", 'سرما خوردم و گلوم درد می‌کنه.', "Open your mouth, please. Yes, it's a little red.", 'دهنت رو باز کن. آره، یه کم قرمزه.'],
-      ["I've been feeling dizzy ever since I got up this morning.", 'از وقتی صبح بیدار شدم سرم گیج می‌ره.', "Well, we are on a flying turtle. But let's check.", 'خب، روی یه لاک‌پشت پرنده‌ایم. ولی بذار معاینه‌ت کنم.']]],
-    ["How long have you felt like this?", 'چند وقته این‌جوری هستی؟', [
-      ["Two days.", 'دو روز.', "Two days. That's not too bad.", 'دو روز. خیلی هم بد نیست.'],
-      ["Since last week.", 'از هفته‌ی پیش.', "A whole week? You should have come earlier.", 'یه هفته‌ی کامل؟ باید زودتر می‌اومدی.'],
-      ["It comes and goes, but it's worse at night.", 'میاد و می‌ره، ولی شب‌ها بدتره.', "Too much phone before bed, maybe?", 'شاید قبل خواب زیادی گوشی دستته؟']]],
-    ["Do you sleep well?", 'خوب می‌خوابی؟', [
-      ["Yes, I do.", 'آره.', "Good, that makes my job easy.", 'خوبه، کارم رو راحت می‌کنه.'],
-      ["Not really. I go to bed late.", 'نه زیاد. دیر می‌خوابم.', "Go to bed one hour earlier. Start tonight.", 'یه ساعت زودتر بخواب. از همین امشب.'],
-      ["I would, if my neighbors weren't so noisy.", 'می‌خوابیدم، اگه همسایه‌هام این‌قدر سروصدا نداشتن.', "Noisy neighbors! I have no medicine for that.", 'همسایه‌ی پرسروصدا! برای اون دارویی ندارم.']]],
-    ["You need rest. Can you stay in bed for two days?", 'باید استراحت کنی. می‌تونی دو روز تو تخت بمونی؟', [
-      ["Yes, of course.", 'بله، حتماً.', "The perfect patient! I'm so happy.", 'بیمار نمونه! چقدر خوشحالم.'],
-      ["I can't. I have work.", 'نمی‌تونم. کار دارم.', "Work can wait. Your body can't.", 'کار می‌تونه صبر کنه. بدنت نه.'],
-      ["Only if you write a note for my boss.", 'فقط اگه یه یادداشت برای رئیسم بنویسی.', "Here you are. Doctor's orders, no meetings.", 'بفرما. دستور دکتره، جلسه بی‌جلسه.']]]],
-  free: ["What do you do to stay healthy?", 'برای سالم موندن چی‌کار می‌کنی؟', [
-    ['walk walking run running gym exercise sport sports swim swimming football yoga', "Excellent! Moving is the best medicine.", 'عالیه! تحرک بهترین داروئه.'],
-    ['sleep', "Sleep! So simple, and everyone forgets it.", 'خواب! این‌قدر ساده، و همه یادشون می‌ره.'],
-    ['fruit fruits vegetables vegetable water eat food salad', "Good food is half the job.", 'غذای خوب نصف کاره.'],
-    ['nothing', "At least you're honest. Start with a short walk.", 'حداقل راستش رو گفتی. با یه پیاده‌روی کوتاه شروع کن.']],
-    ["Good. Keep doing it, little by little.", 'خوبه. کم‌کم ادامه بده.']],
-  again: ["Hello again! Are we talking, or exercising your words today?", 'باز هم سلام! امروز حرف می‌زنیم یا لغت‌هات رو ورزش می‌دیم؟'],
-  bye: ["Get well soon!", 'زود خوب شی!'] },
+    ["Hello. Please take a seat. What seems to be the problem?", 'سلام. بفرما بشین. مشکل چیه؟', [
+      ["I have a headache.", 'سردرد دارم.', "Too much screen, not enough sleep. I know you.", 'گوشیِ زیاد، خوابِ کم. می‌شناسمت.'],
+      ["I've had a cough for three days.", 'سه روزه سرفه می‌کنم.', "Did your mother say it's because of your wet hair?", 'مامانت گفت به‌خاطرِ موی خیسه؟'],
+      ["I feel tired all the time, no matter how much I sleep.", 'هر چقدر هم می‌خوابم، همیشه خسته‌ام.', "Same here. Let's check us both.", 'من هم همین‌طور. بیا هر دومون رو معاینه کنیم.']]],
+    ["How much water do you drink?", 'چقدر آب می‌خوری؟', [
+      ["Not enough.", 'کم.', "And tea doesn't count, before you ask.", 'قبل از این‌که بپرسی: چای حساب نیست.'],
+      ["About eight glasses a day.", 'حدودِ هشت لیوان در روز.', "Excellent! Please come and teach my other patients.", 'عالیه! بیا به بقیه‌ی مریض‌هام هم یاد بده.'],
+      ["Does the ice in my lemonade count?", 'یخِ توی لیمونادم حسابه؟', "Nice try. No.", 'تلاشِ خوبی بود. نه.']]],
+    ["Are you afraid of needles?", 'از آمپول می‌ترسی؟', [
+      ["Yes, very much!", 'آره، خیلی!', "Don't worry, I'm only asking. For now.", 'نگران نباش، فقط پرسیدم. فعلاً.'],
+      ["A little. Can I look away?", 'یه کم. می‌شه نگاه نکنم؟', "Of course. Look at the eye chart.", 'حتماً. به تابلوی بینایی نگاه کن.'],
+      ["I'd rather eat ten lemons than get one injection.", 'ده تا لیمو بخورم بهتره تا یه آمپول بزنم.', "Everyone says that, until they see the lemons.", 'همه همین رو می‌گن، تا وقتی لیموها رو می‌بینن.']]],
+    ["Do you exercise?", 'ورزش می‌کنی؟', [
+      ["I walk every day.", 'هر روز پیاده‌روی می‌کنم.', "Great. Keep going, the garden is beautiful.", 'چه خوب. ادامه بده، باغ هم قشنگه.'],
+      ["I'm going to start on Saturday.", 'از شنبه شروع می‌کنم.', "Ah, the famous Saturday. It never comes.", 'آخ، همون شنبه‌ی معروف. هیچ‌وقت نمی‌رسه.'],
+      ["Only when Mister Masoud is chasing me.", 'فقط وقتی آقا مسعود دنبالمه.', "Then leave your heater on. Doctor's orders!", 'پس بخاری رو روشن بذار. دستورِ پزشکه!']]]],
+  free: ["What do you do to feel better on a bad day?", 'وقتی روزت بده، چی کار می‌کنی حالت بهتر بشه؟', [
+    ['music song songs listen', "Music! No side effects at all.", 'موسیقی! هیچ عوارضی هم نداره.'],
+    ['sleep nap bed', "Sleep. The cheapest medicine.", 'خواب. ارزون‌ترین دارو.'],
+    ['friend friends talk family', "Talking helps. That's why I have two chairs.", 'حرف زدن کمک می‌کنه. برای همینه که دو تا صندلی دارم.'],
+    ['chocolate cake ice food eat', "Chocolate? I didn't hear that. Give me some.", 'شکلات؟ من چیزی نشنیدم. یه کم به من هم بده.'],
+    ['walk run gym sport football', "Moving! Your heart says thank you.", 'تحرک! قلبت ازت ممنونه.']],
+    ["That sounds healthy. Keep doing it.", 'به نظر سالم می‌آد. ادامه‌ش بده.']],
+  again: ["Feeling better? A chat, or some words?", 'بهتری؟ گپ بزنیم یا لغت؟'],
+  bye: ["Drink water, and get some sleep!", 'آب بخور، یه کم هم بخواب!'] },
 
-{ id: 'kiko', name: 'Kiko', job: 'مجری رادیو', sign: 'TURTLE RADIO', voice: 'am_puck',
+{ id: 'reza', at: 'taxi', name: 'آقا رضا', job: 'راننده تاکسی', voice: 'am_michael',
   talk: [
-    ["We're live on Turtle Radio! How are you feeling today?", 'روی آنتن رادیو لاک‌پشت هستیم! امروز چطوری؟', [
-      ["I'm great!", 'عالی‌ام!', "Did you hear that, city? Great!", 'شنیدی شهر؟ عالیه!'],
-      ["A little nervous.", 'یه کم استرس دارم.', "Don't be! Only ten thousand people are listening.", 'نداشته باش! فقط ده هزار نفر دارن گوش می‌دن.'],
-      ["I've never been on the radio, so this is a dream come true.", 'تا حالا تو رادیو نبودم، رؤیام داره به حقیقت می‌پیونده.', "Stop it, I'm going to cry on air!", 'نگو، الان رو آنتن گریه‌م می‌گیره!']]],
-    ["What kind of music do you like?", 'چه جور موسیقی‌ای دوست داری؟', [
-      ["Pop music.", 'پاپ.', "Pop! Let's dance in the studio.", 'پاپ! بزن تو استودیو برقصیم.'],
-      ["I listen to old songs.", 'آهنگ‌های قدیمی گوش می‌دم.', "Old songs never get old.", 'آهنگ‌های قدیمی هیچ‌وقت قدیمی نمی‌شن.'],
-      ["It depends on my mood. When I'm sad, I play something loud.", 'بستگی به حالم داره. وقتی ناراحتم یه چیز پرسروصدا می‌ذارم.', "Loud and sad. That's my whole playlist!", 'بلند و غمگین. کل لیست پخش من همینه!']]],
-    ["Can you sing?", 'بلدی آواز بخونی؟', [
-      ["No, sorry!", 'نه، ببخشید!', "That's what they all say.", 'همه همین رو می‌گن.'],
-      ["Only in the shower.", 'فقط زیر دوش.', "The shower has the best microphone in the world.", 'دوش حموم بهترین میکروفون دنیاست.'],
-      ["I can, but I wouldn't do that to your listeners.", 'بلدم، ولی این کار رو با شنونده‌هات نمی‌کنم.', "Very kind of you. Thank you from all of us.", 'خیلی لطف داری. از طرف همه ممنون.']]],
-    ["Say something to the whole city!", 'یه چیزی به کل شهر بگو!', [
-      ["Hello, everybody!", 'سلام به همگی!', "Hello! They are all waving at you.", 'سلام! همه دارن برات دست تکون می‌دن.'],
-      ["Have a wonderful day!", 'روز فوق‌العاده‌ای داشته باشید!', "The turtle is smiling right now.", 'لاک‌پشت الان داره لبخند می‌زنه.'],
-      ["Be kind to each other, and never skip breakfast.", 'با هم مهربون باشید، و هیچ‌وقت صبحونه رو جا نندازید.', "Somebody put that on a poster!", 'یکی این رو بزنه رو پوستر!']]]],
-  free: ["What makes you happy? You have the microphone.", 'چی خوشحالت می‌کنه؟ میکروفون دست توئه.', [
-    ['family mother father sister brother friend friends', "People you love. That's the best answer tonight.", 'کسایی که دوستشون داری. بهترین جواب امشب بود.'],
-    ['music song songs dance dancing sing', "Music! You just made my day.", 'موسیقی! روزم رو ساختی.'],
-    ['food eat eating pizza chocolate coffee', "Food! The truest love of all.", 'غذا! واقعی‌ترین عشق دنیا.'],
-    ['football game games play playing', "Play more! Life is short, and the turtle is slow.", 'بیشتر بازی کن! زندگی کوتاهه، لاک‌پشت هم آروم.'],
-    ['money', "Honest! I like it.", 'روراستی! خوشم اومد.']],
-    ["Beautiful. Ladies and gentlemen, a big hand!", 'چه قشنگ. خانم‌ها و آقایون، یه دست مرتب!']],
-  again: ["Look who's here! Talk show, or word show?", 'ببین کی این‌جاست! برنامه‌ی گفت‌وگو یا برنامه‌ی لغت؟'],
-  bye: ["That was amazing. You're a star!", 'فوق‌العاده بود. ستاره‌ای!'] },
+    ["Taxi! Where to, boss?", 'تاکسی! کجا بریم، رئیس؟', [
+      ["To the airport, please.", 'فرودگاه، لطفاً.', "The airport? In this traffic? See you next week.", 'فرودگاه؟ تو این ترافیک؟ هفته‌ی دیگه می‌رسیم.'],
+      ["Just around the corner.", 'همین سرِ نبش.', "You could walk, but then who would I talk to?", 'پیاده هم می‌شه رفت، ولی اون‌وقت من با کی حرف بزنم؟'],
+      ["Anywhere you like, as long as there's air conditioning.", 'هر جا دوست داری، فقط کولر داشته باشه.', "Air conditioning? Open the window, my friend.", 'کولر؟ شیشه رو بکش پایین، رفیق.']]],
+    ["Do you know a shortcut?", 'میان‌بُر بلدی؟', [
+      ["Yes, turn left here.", 'آره، این‌جا بپیچ چپ.', "Left? That's a wall. But I like your confidence.", 'چپ؟ اون‌جا دیواره. ولی از اعتمادبه‌نفست خوشم اومد.'],
+      ["No, I'm new here.", 'نه، تازه اومدم این‌جا.', "Perfect. Then we'll get lost together.", 'عالیه. پس با هم گم می‌شیم.'],
+      ["My phone says this road is closed until May.", 'گوشیم می‌گه این راه تا اردیبهشت بسته‌ست.', "Phones know roads. I know people.", 'گوشی‌ها راه رو بلدن. من آدم‌ها رو.']]],
+    ["What do you think of my driving?", 'رانندگیم چطوره؟', [
+      ["It's very good.", 'خیلی خوبه.', "Thank you! My mother closes her eyes.", 'ممنون! مامانم چشم‌هاش رو می‌بنده.'],
+      ["Could you slow down, please?", 'می‌شه لطفاً آروم‌تر بری؟', "Slow down? We're parked!", 'آروم‌تر؟ ما که پارکیم!'],
+      ["I've never held a door handle this tightly.", 'تا حالا دستگیره‌ی در رو این‌قدر محکم نگرفته بودم.', "That handle has seen many things.", 'اون دستگیره خیلی چیزها دیده.']]],
+    ["That's twenty coins. Do you have change?", 'می‌شه بیست سکه. پولِ خرد داری؟', [
+      ["Yes, here you are.", 'آره، بفرما.', "Real change! I haven't seen that in years.", 'پولِ خردِ واقعی! سال‌ها بود ندیده بودم.'],
+      ["Twenty? Yesterday it was ten!", 'بیست؟ دیروز ده تا بود!', "Yesterday I was younger.", 'دیروز جوون‌تر بودم.'],
+      ["Keep the change, you've been a wonderful listener.", 'بقیه‌ش مالِ خودت، شنونده‌ی فوق‌العاده‌ای بودی.', "Same time next week, then?", 'پس هفته‌ی دیگه همین ساعت؟']]]],
+  free: ["Tell me, what annoys you most in a big city?", 'بگو ببینم، تو یه شهرِ بزرگ چی بیشتر از همه رو اعصابته؟', [
+    ['traffic cars car', "Traffic! I've read three novels at one red light.", 'ترافیک! من پشتِ یه چراغ قرمز سه تا رمان خوندم.'],
+    ['noise loud noisy', "Noise! What? I can't hear you!", 'سروصدا! چی؟ نمی‌شنوم چی می‌گی!'],
+    ['pollution air dirty smoke', "True. I once saw a blue sky. In a photo.", 'راست می‌گی. من یه بار آسمونِ آبی دیدم. تو عکس.'],
+    ['price prices expensive money', "Don't say prices in my taxi. It cries.", 'تو تاکسیِ من حرفِ قیمت نزن. گریه‌ش می‌گیره.'],
+    ['people crowded crowd', "Too many people! Except you, of course.", 'آدمِ زیاد! البته به جز شما.']],
+    ["You're right! I should be the mayor.", 'راست می‌گی! من باید شهردار می‌شدم.']],
+  again: ["Hop in! A chat, or some words?", 'بپر بالا! گپ بزنیم یا لغت؟'],
+  bye: ["Don't slam the door! Please!", 'در رو محکم نبند! جونِ من!'] },
 
-{ id: 'finn', name: 'Captain Finn', job: 'ناخدا', sign: 'CAPTAIN', voice: 'bm_lewis',
+{ id: 'masoud', at: 'masoud', name: 'آقا مسعود', job: 'صاحب‌خونه', voice: 'am_onyx', pitch: .97,
   talk: [
-    ["Ahoy! Is this your first time on a flying turtle?", 'آهای! اولین باره سوار لاک‌پشت پرنده می‌شی؟', [
-      ["Yes, it is.", 'آره.', "Then hold on tight, and don't look down.", 'پس محکم بگیر، پایین رو هم نگاه نکن.'],
-      ["No, I've been here before.", 'نه، قبلاً هم این‌جا بودم.', "An old sailor! Welcome back.", 'یه ملوان کارکشته! خوش برگشتی.'],
-      ["It is, and I'm slightly afraid of heights.", 'آره، و یه کم از ارتفاع می‌ترسم.', "Slightly? That's fine. So is the turtle.", 'یه کم؟ اشکالی نداره. لاک‌پشت هم می‌ترسه.']]],
-    ["Where do you want to go next?", 'دیگه کجا بریم؟', [
-      ["To the sea.", 'به سمت دریا.', "The sea it is! Three days, if nobody hurries her.", 'پیش به سوی دریا! سه روز، اگه کسی هولش نکنه.'],
-      ["Let's go to the mountains.", 'بریم کوهستان.', "Mountains ahead! Bring a warm coat.", 'کوه‌ها در پیشن! یه پالتوی گرم بیار.'],
-      ["Somewhere I've never been, the farther the better.", 'یه جایی که تا حالا نرفتم، هر چی دورتر بهتر.', "Now that's how a captain talks!", 'یه ناخدا این‌جوری حرف می‌زنه!']]],
-    ["Can you read a map?", 'نقشه بلدی بخونی؟', [
-      ["Yes, I can.", 'آره، بلدم.', "Good. Because I can't.", 'خوبه. چون من بلد نیستم.'],
-      ["A little. Which way is north?", 'یه کم. شمال کدوم طرفه؟', "North is where her nose points. Usually.", 'شمال همون‌جاست که دماغش نشون می‌ده. معمولاً.'],
-      ["I'd be lost without my phone, to be honest.", 'راستش بدون گوشیم گم می‌شم.', "Same here. But don't tell the crew.", 'من هم همین‌طور. ولی به خدمه نگو.']]],
-    ["A storm is coming! What do we do?", 'توفان داره میاد! چی‌کار کنیم؟', [
-      ["Go down!", 'برو پایین!', "Down, girl! Easy, easy.", 'پایین، دختر خوب! آروم، آروم.'],
-      ["Turn left, quickly!", 'بپیچ چپ، سریع!', "Left! Everybody hold your cups!", 'چپ! همه لیواناتون رو بگیرید!'],
-      ["Stay calm, and wait until it passes.", 'آروم باش و صبر کن تا رد بشه.', "Wise words. You'll make a fine captain one day.", 'حرف عاقلانه‌ای بود. یه روز ناخدای خوبی می‌شی.']]]],
-  free: ["If you could travel anywhere, where would you go?", 'اگه می‌تونستی هر جا سفر کنی، کجا می‌رفتی؟', [
-    ['japan tokyo korea china', "The far east! She loves the fish there.", 'شرق دور! عاشق ماهی‌های اون‌جاست.'],
-    ['italy rome paris france spain europe germany switzerland', "Europe! Small streets, big ice creams.", 'اروپا! کوچه‌های باریک، بستنی‌های بزرگ.'],
-    ['iran tehran shiraz isfahan tabriz persia', "A beautiful place. The turtle always slows down over it.", 'جای قشنگیه. لاک‌پشت همیشه بالاش یواش می‌ره.'],
-    ['america canada york australia', "That's a long way. Pack a lunch.", 'راهش دوره. ناهار بردار.'],
-    ['space moon stars mars', "The moon? She's been asking me about it too.", 'ماه؟ خودش هم همه‌ش ازم درباره‌ش می‌پرسه.']],
-    ["I'll draw it on my map. Thank you!", 'می‌کشمش رو نقشه‌م. ممنون!']],
-  again: ["Ahoy again! A chat, or a few words for the road?", 'باز هم درود! یه گپ، یا چند تا لغت برای راه؟'],
-  bye: ["Fair winds, my friend!", 'باد موافق، رفیق!'] },
+    ["Who turned on the heater?! Was it you?", 'کی بخاری رو روشن کرد؟! تو بودی؟', [
+      ["No, it wasn't me!", 'نه، من نبودم!', "Hmm. I'm watching you.", 'هوم. حواسم بهت هست.'],
+      ["It was cold, so I turned it on.", 'سرد بود، برای همین روشنش کردم.', "Are you cold? Put on some socks!", 'سردته؟ جوراب بپوش!'],
+      ["I only touched it, and it came on by itself.", 'فقط دستم خورد، خودش روشن شد.', "By itself! And does it pay the bill by itself too?", 'خودش! لابد قبضش رو هم خودش می‌ده؟']]],
+    ["Do you know how much gas costs?", 'می‌دونی گاز چنده؟', [
+      ["No. Is it expensive?", 'نه. گرونه؟', "Expensive? I sleep with my jacket on!", 'گرونه؟ من با کت می‌خوابم!'],
+      ["Sorry, I'll turn it off now.", 'ببخشید، الان خاموشش می‌کنم.', "Good. Slowly. Don't break the button.", 'خوبه. یواش. دکمه‌ش رو نشکنی.'],
+      ["Let me pay half of the bill this month.", 'بذار این ماه نصفِ قبض رو من بدم.', "Half? Come in, come in! Have a biscuit!", 'نصفش رو؟ بیا تو، بیا تو! بیسکویت بخور!']]],
+    ["I was making a speech, and you broke my flow!", 'داشتم سخنرانی می‌کردم، شقشقه‌ی منو به هم ریختی!', [
+      ["I'm so sorry!", 'خیلی ببخشید!', "Now I have to start again. Ahem. Heaters!", 'حالا باید از اول بگم. اِهِم. بخاری‌ها!'],
+      ["What was it about?", 'درباره‌ی چی بود؟', "Slippers. It was going to be historic.", 'دمپایی. قرار بود تاریخی بشه.'],
+      ["Please go on. I was all ears.", 'ادامه بدین. سراپا گوش بودم.', "Really? Nobody ever says that. Sit, sit!", 'واقعاً؟ هیچ‌کس این رو بهم نمی‌گه. بشین، بشین!']]],
+    ["You see this slipper? What do you think it's for?", 'این دمپایی رو می‌بینی؟ فکر می‌کنی برای چیه؟', [
+      ["For walking.", 'برای راه رفتن.', "For walking! Ha! You're funny.", 'برای راه رفتن! ها! بامزه‌ای.'],
+      ["Please don't throw it at me!", 'تو رو خدا پرتش نکن طرفم!', "Relax. It only flies when the heater is on.", 'آروم باش. فقط وقتی بخاری روشنه پرواز می‌کنه.'],
+      ["It's a work of art, and it belongs in a museum.", 'یه اثرِ هنریه، جاش تو موزه‌ست.', "Finally, someone with culture.", 'بالاخره یه آدمِ بافرهنگ.']]]],
+  free: ["If you were the boss of this house, what would you change?", 'اگه تو رئیسِ این خونه بودی، چی رو عوض می‌کردی؟', [
+    ['heater heat warm gas temperature', "Don't even look at the heater!", 'به بخاری نگاه هم نکن!'],
+    ['slipper slippers shoes', "The slippers stay. They're family.", 'دمپایی‌ها می‌مونن. عضوِ خونواده‌ن.'],
+    ['food eat fridge kitchen', "The fridge? Close it! The light is on!", 'یخچال؟ ببندش! چراغش روشن مونده!'],
+    ['internet wifi phone tv television', "The internet? I pay for that too, you know!", 'اینترنت؟ پولِ اون رو هم من می‌دم‌ها!']],
+    ["Let the experts weigh in, my friend.", 'بذار کارشناس‌ها نظر بدن، جانم.']],
+  again: ["You again! Is the heater off? Fine. Talk, or words?", 'باز تو! بخاری خاموشه؟ خب. حرف یا لغت؟'],
+  bye: ["And turn off the lights when you leave!", 'رفتی بیرون چراغ‌ها رو هم خاموش کن!'] },
 
-{ id: 'dot', name: 'Dot', job: 'دختر گربه‌گم‌کرده', sign: '', voice: 'af_sky', pitch: 1.13,
+{ id: 'gol', at: 'gol', name: 'گلنار', job: 'گربه‌ش گم شده', voice: 'af_jessica', pitch: 1.17,
   talk: [
-    ["Excuse me! Have you seen my cat?", 'ببخشید! گربه‌ی من رو ندیدی؟', [
-      ["No, sorry.", 'نه، متأسفم.', "Oh no. She's been gone all morning.", 'ای وای. از صبح نیستش.'],
-      ["What does she look like?", 'چه شکلیه؟', "She's orange, and she has a very long tail.", 'نارنجیه، دمش هم خیلی درازه.'],
-      ["I haven't, but I'd be happy to help you look for her.", 'نه، ولی با کمال میل کمکت می‌کنم دنبالش بگردی.', "Really? You're the best!", 'واقعاً؟ تو محشری!']]],
-    ["Her name is Pickle. She hides when she's scared.", 'اسمش پیکله. وقتی می‌ترسه قایم می‌شه.', [
-      ["Don't worry.", 'نگران نباش.', "Okay. I'll try.", 'باشه. سعی می‌کنم.'],
-      ["Where did you see her last?", 'آخرین بار کجا دیدیش؟', "I'll tell you. Listen carefully!", 'الان می‌گم. خوب گوش کن!'],
-      ["Cats usually come back when they get hungry.", 'گربه‌ها معمولاً وقتی گشنه‌شون بشه برمی‌گردن.', "But she ate my whole sandwich!", 'ولی کل ساندویچم رو خورد!']]]],
+    ["Hi! I'm Golnar. I'm seven and a half. What's your name?", 'سلام! من گلنارم. هفت سال و نیممه. اسمِ تو چیه؟', [
+      ["Hi! Nice to meet you.", 'سلام! از آشناییت خوشحالم.', "You talk like my teacher. Nice to meet you too!", 'مثل معلمم حرف می‌زنی. من هم خوشحالم!'],
+      ["You can call me captain.", 'می‌تونی بهم بگی کاپیتان.', "Okay, captain! I'm the captain too.", 'باشه کاپیتان! من هم کاپیتانم.'],
+      ["It's a long story, but I can give you a hint.", 'داستانش درازه، ولی می‌تونم یه راهنمایی بکنم.', "I love hints! And stories! And ice cream!", 'عاشقِ راهنمایی‌ام! و قصه! و بستنی!']]],
+    ["Do you like the swing or the slide?", 'تاب رو دوست داری یا سرسره رو؟', [
+      ["The swing!", 'تاب!', "Me too! I can almost touch the clouds.", 'من هم! نزدیکه دستم به ابرها برسه.'],
+      ["The slide, but it's too small for me.", 'سرسره، ولی برام کوچیکه.', "You're not too big. The slide is just shy.", 'تو بزرگ نیستی. سرسره خجالتیه.'],
+      ["I haven't been on a swing since I was your age.", 'از وقتی هم‌سنِ تو بودم سوارِ تاب نشدم.', "That's the saddest thing I've ever heard.", 'غمگین‌ترین چیزیه که تا حالا شنیدم.']]],
+    ["Why do grown-ups drink so much tea?", 'چرا بزرگ‌ترها این‌قدر چای می‌خورن؟', [
+      ["Because they are tired.", 'چون خسته‌ن.', "They should have a nap. I have naps.", 'باید چرت بزنن. من چرت می‌زنم.'],
+      ["Because they like talking.", 'چون حرف زدن رو دوست دارن.', "My grandma can talk for ten teas.", 'مامان‌بزرگم اندازه‌ی ده تا چای حرف می‌زنه.'],
+      ["Nobody knows. It's one of life's great mysteries.", 'هیچ‌کس نمی‌دونه. یکی از رازهای بزرگِ زندگیه.', "I knew it!", 'می‌دونستم!']]],
+    ["I'm a little sad today. I lost my cat, Pashmak.", 'امروز یه کم ناراحتم. گربه‌م، پشمک، گم شده.', [
+      ["Oh no! I'll help you.", 'ای وای! کمکت می‌کنم.', "Really? You're the best!", 'واقعاً؟ تو بهترینی!'],
+      ["What does he look like?", 'چه شکلیه؟', "He's orange, and he thinks he's a lion.", 'نارنجیه و فکر می‌کنه شیره.'],
+      ["Don't worry, cats always come back when they're hungry.", 'نگران نباش، گربه‌ها گشنه‌شون که بشه برمی‌گردن.', "But he ate five breakfasts today!", 'ولی امروز پنج تا صبحونه خورده!']]]],
   clue: {
-    mia: ["She was sitting next to the giant cup.", 'کنار اون فنجون غول‌پیکر نشسته بود.'],
-    bruno: ["I saw her behind the shop with the big donut.", 'پشت مغازه‌ای دیدمش که دونات بزرگ داره.'],
-    page: ["She likes quiet places with a lot of books.", 'جاهای ساکت و پر از کتاب رو دوست داره.'],
-    olive: ["Somebody saw her near the golden key.", 'یکی نزدیک کلید طلایی دیدتش.'],
-    finn: ["I think she went to look at the turtle's head.", 'فکر کنم رفته سر لاک‌پشت رو تماشا کنه.'] },
-  wait: ["Please find Pickle! I'll wait right here.", 'تو رو خدا پیکل رو پیدا کن! همین‌جا منتظرم.'],
-  found: ["Pickle! You found her! Thank you, thank you!", 'پیکل! پیداش کردی! مرسی، مرسی!'],
-  free: ["Do you have a pet? Tell me about it!", 'حیوون خونگی داری؟ برام تعریف کن!', [
-    ['cat cats kitten', "A cat! Pickle wants to be friends.", 'گربه! پیکل می‌خواد باهاش دوست شه.'],
-    ['dog dogs puppy', "A dog! Pickle is a little scared of them.", 'سگ! پیکل یه کم ازشون می‌ترسه.'],
-    ['bird birds parrot fish', "So cute! Pickle, don't even think about it.", 'چه بامزه! پیکل، حتی فکرش هم نکن.'],
-    ['no don\'t', "That's okay. You can visit Pickle any time.", 'اشکالی نداره. هر وقت خواستی بیا پیش پیکل.']],
-    ["That's so cool! I want to see it.", 'چه باحال! می‌خوام ببینمش.']],
-  again: ["Hi again! Do you want to talk, or play with words?", 'باز هم سلام! می‌خوای حرف بزنیم یا با لغت‌ها بازی کنیم؟'],
-  bye: ["Bye bye! Say goodbye, Pickle.", 'بای بای! خداحافظی کن، پیکل.'] },
+    chai: ["He loves warm things. Maybe he is near the tea house, next to the samovar.", 'عاشقِ چیزهای گرمه. شاید نزدیکِ چای‌خونه‌ست، پیشِ سماور.'],
+    nan: ["This morning he smelled like bread. Look around the bakery!", 'امروز صبح بوی نون می‌داد. دور و برِ نونوایی رو بگرد!'],
+    ketab: ["He likes quiet places with lots of paper. Try the bookshop.", 'جاهای ساکت و پر از کاغذ رو دوست داره. کتاب‌فروشی رو ببین.'],
+    taxi: ["He likes to sleep under yellow cars. Go and look in the street.", 'دوست داره زیرِ ماشین‌های زرد بخوابه. برو تو خیابون رو نگاه کن.'],
+    masoud: ["He always steals slippers. Somebody in the alley must be angry!", 'همیشه دمپایی می‌دزده. حتماً یکی تو کوچه عصبانیه!'] },
+  wait: ["Please bring him back. He has a red collar with a little bell.", 'تو رو خدا بیارش. یه قلاده‌ی قرمز با یه زنگوله‌ی کوچیک داره.'],
+  found: ["Pashmak! You found him! Look, he's so happy. Thank you, thank you!", 'پشمک! پیداش کردی! ببین چقدر خوشحاله. ممنون، ممنون!'],
+  free: ["If Pashmak could talk, what would he say?", 'اگه پشمک حرف می‌زد، چی می‌گفت؟', [
+    ['food eat hungry fish milk chicken', "Yes! He only thinks about food.", 'آره! همه‌ش تو فکرِ غذاست.'],
+    ['love thank thanks', "Aww! I love him too.", 'آخی! من هم دوستش دارم.'],
+    ['sleep tired bed', "He says that with his eyes every day.", 'هر روز با چشم‌هاش همین رو می‌گه.']],
+    ["Ha ha! Look, he is nodding!", 'ها ها! ببین، داره سر تکون می‌ده!']],
+  again: ["Hi, captain! Talk, or words?", 'سلام کاپیتان! حرف بزنیم یا لغت؟'],
+  bye: ["Bye! Pashmak says bye too!", 'خداحافظ! پشمک هم خداحافظی می‌کنه!'] },
 
-{ id: 'gus', name: 'Old Gus', job: 'ماهیگیر ابرها', sign: '', voice: 'am_santa',
+{ id: 'bibi', at: 'bibi', name: 'بی‌بی گل', job: 'مامان‌بزرگِ محله', voice: 'bf_isabella', pitch: .94,
   talk: [
-    ["Quiet, don't scare the clouds. Do you want to sit down?", 'یواش، ابرها رو نترسون. می‌خوای بشینی؟', [
-      ["Thank you.", 'ممنون.', "Good. Sitting is half of fishing.", 'خوبه. نشستن نصف ماهیگیریه.'],
-      ["What are you doing here?", 'این‌جا چی‌کار می‌کنی؟', "Fishing for clouds. The small ones taste better.", 'ابر می‌گیرم. کوچیک‌هاش خوشمزه‌ترن.'],
-      ["Only for a minute. It's so peaceful out here.", 'فقط یه دقیقه. این‌جا چقدر آرومه.', "A minute becomes an hour. You'll see.", 'یه دقیقه می‌شه یه ساعت. حالا می‌بینی.']]],
-    ["Nice weather today, isn't it?", 'هوا خوبه امروز، نه؟', [
-      ["Yes, it's beautiful.", 'آره، قشنگه.', "The wind is soft, and the light is pink.", 'باد ملایمه، نور هم صورتی.'],
-      ["It's a bit cold for me.", 'برای من یه کم سرده.', "Take my blanket. It smells like fish, though.", 'پتوی من رو بگیر. البته بوی ماهی می‌ده.'],
-      ["I heard it might rain later this afternoon.", 'شنیدم شاید بعدازظهر بارون بیاد.', "Rain? We are above the rain, my friend!", 'بارون؟ ما بالای بارونیم، رفیق!']]],
-    ["What did you do yesterday?", 'دیروز چی‌کار کردی؟', [
-      ["I stayed home.", 'خونه موندم.', "Home is good. This is my home.", 'خونه خوبه. خونه‌ی من هم این‌جاست.'],
-      ["I met some friends.", 'چند تا از دوستام رو دیدم.', "Friends are like clouds. They go, and they come back.", 'دوست‌ها مثل ابرن. می‌رن، ولی برمی‌گردن.'],
-      ["I was so busy that I forgot to eat lunch.", 'این‌قدر سرم شلوغ بود که یادم رفت ناهار بخورم.', "Never forget lunch! Here, have half of mine.", 'ناهار رو هیچ‌وقت یادت نره! بیا، نصف مال من.']]],
-    ["Do you want to hear a secret?", 'می‌خوای یه راز بشنوی؟', [
-      ["Yes, tell me!", 'آره، بگو!', "The turtle can talk. But only when nobody is listening.", 'لاک‌پشت حرف می‌زنه. ولی فقط وقتی کسی گوش نمی‌ده.'],
-      ["I can keep a secret.", 'من رازدارم.', "I have never caught a single cloud.", 'تا حالا حتی یه ابر هم نگرفتم.'],
-      ["That depends. Will I get in trouble if I know it?", 'بستگی داره. اگه بدونم به دردسر می‌افتم؟', "Only a little. I ate the captain's cake.", 'فقط یه کم. کیک ناخدا رو من خوردم.']]]],
-  free: ["What do you like to do on a quiet day?", 'تو یه روز آروم دوست داری چی‌کار کنی؟', [
-    ['read reading book books', "A book and a soft wind. Perfect.", 'یه کتاب و یه نسیم ملایم. عالیه.'],
-    ['sleep sleeping bed', "Sleeping! A fellow expert.", 'خوابیدن! پس همکاریم.'],
-    ['walk walking nature park', "A slow walk. The turtle agrees with you.", 'یه پیاده‌روی آروم. لاک‌پشت هم باهات موافقه.'],
-    ['movie movies film films series watch', "Movies! I always fall asleep in the middle.", 'فیلم! من همیشه وسطش خوابم می‌بره.'],
-    ['cook cooking food', "Cook for two next time, and call me.", 'دفعه‌ی بعد برای دو نفر بپز، من رو هم صدا کن.']],
-    ["That sounds just right.", 'خیلی خوب به نظر میاد.']],
-  again: ["You came back. Good. Do you want to talk, or do you want words?", 'برگشتی. خوبه. می‌خوای حرف بزنیم یا لغت می‌خوای؟'],
-  bye: ["Walk slowly, friend. There's no hurry here.", 'آروم برو، رفیق. این‌جا عجله‌ای نیست.'] },
+    ["Come, my dear. Have you eaten?", 'بیا عزیزم. غذا خوردی؟', [
+      ["Yes, thank you.", 'آره، ممنون.', "You look thin. Have some more.", 'لاغر شدی. یه کم دیگه بخور.'],
+      ["Not yet, but I'm fine.", 'هنوز نه، ولی خوبم.', "Not yet? At this hour? Sit down!", 'هنوز نه؟ این وقتِ روز؟ بشین!'],
+      ["I couldn't eat another bite, honestly.", 'راستش دیگه یه لقمه هم جا ندارم.', "Just some fruit, then. Fruit doesn't count.", 'پس یه کم میوه. میوه که حساب نیست.']]],
+    ["Guess who this scarf is for.", 'حدس بزن این شال‌گردن رو برای کی می‌بافم.', [
+      ["Is it for me?", 'برای منه؟', "It is now!", 'حالا دیگه آره!'],
+      ["For your grandson?", 'برای نوه‌ت؟', "He has eleven already. He's hiding from me.", 'اون یازده تا داره. ازم قایم می‌شه.'],
+      ["Judging by the size, it must be for a giraffe.", 'با این اندازه، حتماً برای زرافه‌ست.', "Cheeky! Fine, I'll stop at three metres.", 'ای شیطون! باشه، سه متر که شد ولش می‌کنم.']]],
+    ["We had no phones when I was young. Do you know what we did?", 'جوون که بودم گوشی نداشتیم. می‌دونی چی کار می‌کردیم؟', [
+      ["You talked to people.", 'با آدم‌ها حرف می‌زدین.', "Yes! On the roof, all night long.", 'آره! رو پشت‌بوم، تا خودِ صبح.'],
+      ["You told each other stories.", 'برای هم قصه می‌گفتین.', "The same three stories. They got better every year.", 'همون سه تا قصه. هر سال هم بهتر می‌شد.'],
+      ["You must have been bored to death!", 'حتماً از بی‌حوصلگی می‌مردین!', "Bored? I had seven brothers.", 'بی‌حوصلگی؟ من هفت تا برادر داشتم.']]],
+    ["So, when are you getting married?", 'خب، کِی عروسی می‌کنی؟', [
+      ["Not now!", 'الان نه!', "That's what my sister said. She's eighty.", 'خواهرم هم همین رو می‌گفت. الان هشتاد سالشه.'],
+      ["I'm already married.", 'من ازدواج کردم.', "Wonderful! And why wasn't I invited?", 'به‌به! پس چرا من رو دعوت نکردی؟'],
+      ["As soon as I find someone who cooks like you.", 'همین که یکی رو پیدا کنم که مثلِ تو آشپزی کنه.', "What a charmer! Take two more cookies.", 'ای زبون‌باز! دو تا کلوچه‌ی دیگه بردار.']]]],
+  free: ["Tell me about your childhood, dear. What do you remember?", 'از بچگی‌هات بگو عزیزم. چی یادته؟', [
+    ['grandmother grandma grandfather grandpa', "Grandmothers are the best. I'm not saying it because I am one.", 'مامان‌بزرگ‌ها بهترینن. برای این نمی‌گم که خودم یکی‌شونم.'],
+    ['play played game games football ball', "We played until the street lights came on.", 'ما هم تا روشن شدنِ چراغ‌های کوچه بازی می‌کردیم.'],
+    ['school teacher', "School! I still remember my teacher's ruler.", 'مدرسه! هنوز خط‌کشِ معلمم یادمه.'],
+    ['summer holiday village garden', "Summers were longer then. I'm sure of it.", 'تابستون‌ها اون موقع طولانی‌تر بود. مطمئنم.']],
+    ["What a sweet memory. Keep it safe.", 'چه خاطره‌ی شیرینی. خوب نگهش دار.']],
+  again: ["My dear! Sit, sit. A chat, or some words?", 'عزیزم! بشین، بشین. گپ بزنیم یا لغت؟'],
+  bye: ["Take a jacket, dear. It gets cold.", 'یه ژاکت بردار عزیزم. هوا سرد می‌شه.'] },
 ];
 
-// جمله‌هایی که همه‌ی ربات‌ها با صدای خودشان می‌گویند
+// دکان‌دارها: خوشامد، دو تا «درست»، دو تا «غلط»، حرف آخر وقتی خوب یا بد خریده‌ای
+window.DOKAN = [
+{ id: 'loghat', shop: 'لغت‌فروشی', name: 'آقای واژه‌پور', voice: 'bm_lewis', pitch: 1.02, say: {
+  hi: ["Welcome! Fresh words, picked this morning!", 'خوش اومدی! لغتِ تازه، همین امروز صبح چیدم!'],
+  yes1: ["Sold! That word is yours.", 'فروخته شد! این لغت مالِ توئه.'], yes2: ["Beautiful! Shall I wrap it for you?", 'به‌به! بپیچم براتون؟'],
+  no1: ["Oh dear, wrong jar.", 'ای بابا، شیشه رو اشتباه برداشتی.'], no2: ["No, no. Smell it again.", 'نه، نه. دوباره بو کن.'],
+  good: ["What a customer! Come back tomorrow.", 'چه مشتری‌ای! فردا هم بیا.'], bad: ["Words are like nuts. Some are hard to crack.", 'لغت مثل آجیله؛ بعضیاش سفته.'] } },
+{ id: 'gerammar', shop: 'گرامرفروشی', name: 'اوستا قاعده', voice: 'am_michael', pitch: .93, say: {
+  hi: ["Broken sentence? Bring it here, I'll fix it.", 'جمله‌ت خرابه؟ بیار این‌جا، درستش می‌کنم.'],
+  yes1: ["Perfect fit!", 'جفتِ جفت شد!'], yes2: ["Tight and strong. Good work.", 'سفت و محکم. دمت گرم.'],
+  no1: ["Careful, you broke a screw!", 'یواش، پیچش رو هرز کردی!'], no2: ["That part doesn't fit here.", 'این قطعه به این‌جا نمی‌خوره.'],
+  good: ["You could work in my shop!", 'تو می‌تونی شاگردِ خودم بشی!'], bad: ["Don't worry. Even my hammer makes mistakes.", 'نگران نباش. چکشِ من هم اشتباه می‌زنه.'] } },
+{ id: 'fel', shop: 'فعل‌فروشی', name: 'خانم بدوبدو', voice: 'af_bella', pitch: 1.05, say: {
+  hi: ["Go, went, gone! No standing still in my shop.", 'بدو، دوید، دویده! تو مغازه‌ی من وایسادن نداریم.'],
+  yes1: ["That's your size!", 'اندازه‌ی پاته!'], yes2: ["Run with it!", 'بپوش و بدو!'],
+  no1: ["Ouch, wrong foot.", 'آخ، لنگه‌به‌لنگه پوشیدی.'], no2: ["Too tight. Try another pair.", 'تنگه. یه جفتِ دیگه امتحان کن.'],
+  good: ["You're faster than my shoes!", 'تو از کفش‌های من هم تندتری!'], bad: ["Slow down. We'll run again tomorrow.", 'یواش‌تر. فردا دوباره می‌دویم.'] } },
+{ id: 'emla', shop: 'املافروشی', name: 'خانم املایی', voice: 'af_sarah', pitch: 1.03, say: {
+  hi: ["Good morning, class. Pencils ready?", 'صبح بخیر بچه‌ها. مدادها آماده‌ست؟'],
+  yes1: ["A gold star for you!", 'یه ستاره‌ی طلایی گرفتی!'], yes2: ["Not one letter wrong.", 'یه حرفش هم اشتباه نبود.'],
+  no1: ["Oh, my poor red pen!", 'طفلکی خودکارِ قرمزم!'], no2: ["Look closer. One letter is lying.", 'دقیق‌تر ببین. یکی از حرف‌ها داره دروغ می‌گه.'],
+  good: ["Twenty out of twenty! Tell your mother.", 'بیستِ بیست! برو به مامانت بگو.'], bad: ["Write it ten times. I'm joking. Five.", 'ده بار بنویس. شوخی کردم. پنج بار.'] } },
+{ id: 'jomle', shop: 'جمله‌فروشی', name: 'آقای فرشچی', voice: 'am_fenrir', pitch: .93, say: {
+  hi: ["Every sentence is a carpet. Let's weave one.", 'هر جمله یه فرشه. بیا یکی ببافیم.'],
+  yes1: ["What a weave! Look at those knots.", 'چه بافتی! گره‌هاش رو ببین.'], yes2: ["This one is worth a palace.", 'این یکی به یه قصر می‌ارزه.'],
+  no1: ["The pattern is upside down, my friend.", 'نقشه‌ش برعکس شد، رفیق.'], no2: ["One knot is in the wrong place.", 'یه گره‌ش جابه‌جاست.'],
+  good: ["I'll hang your carpet on my best wall.", 'فرشت رو می‌زنم به بهترین دیوارم.'], bad: ["A good carpet takes years. Come again.", 'فرشِ خوب سال‌ها کار می‌بره. باز هم بیا.'] } },
+{ id: 'estelah', shop: 'اصطلاح‌فروشی', name: 'میرزا کنایه', voice: 'bm_george', say: {
+  hi: ["Old sayings, older than my hat!", 'حرف‌های قدیمی، از کلاهم هم قدیمی‌تر!'],
+  yes1: ["You hit the nail on the head!", 'زدی تو خال!'], yes2: ["That was easy as pie for you.", 'برات مثل آب خوردن بود.'],
+  no1: ["You're barking up the wrong tree.", 'سوراخِ دعا رو گم کردی.'], no2: ["Close, but no cigar.", 'نزدیک بود، ولی نشد.'],
+  good: ["You speak like my grandfather!", 'مثل پدربزرگم حرف می‌زنی!'], bad: ["Rome wasn't built in a day.", 'رم رو هم یه‌شبه نساختن.'] } },
+{ id: 'harf', shop: 'حرف‌اضافه‌فروشی', name: 'خاله‌ریزه', voice: 'bf_emma', pitch: 1.05, say: {
+  hi: ["In, on, at. Small things, big trouble!", 'چیزهای ریز، دردسرهای درشت!'],
+  yes1: ["Right on the button!", 'صاف نشست سرِ جاش!'], yes2: ["Lovely! It matches perfectly.", 'به‌به! قشنگ سِت شد.'],
+  no1: ["That button is from another shirt.", 'این دکمه مالِ یه پیرهنِ دیگه‌ست.'], no2: ["Oops, you dropped it.", 'اوه، از دستت افتاد.'],
+  good: ["Such sharp eyes! Do you want a job?", 'چه چشمِ تیزی! کار نمی‌خوای؟'], bad: ["These little words fool everyone.", 'این کلمه‌های ریز همه رو گول می‌زنن.'] } },
+{ id: 'talaffoz', shop: 'تلفظ‌فروشی', name: 'دی‌جی حنجره', voice: 'am_puck', pitch: 1.05, say: {
+  hi: ["Check, check! One, two! Turn it up!", 'امتحان می‌کنیم! یک، دو! صداش رو زیاد کن!'],
+  yes1: ["That was music!", 'این خودش آهنگ بود!'], yes2: ["Crystal clear!", 'صاف و زلال!'],
+  no1: ["Too much noise on the line.", 'خط خیلی خش‌خش داشت.'], no2: ["Listen one more time, superstar.", 'یه بارِ دیگه گوش کن، ستاره.'],
+  good: ["You're coming on tour with me!", 'با خودم می‌برمت کنسرت!'], bad: ["Even my cat sings off key.", 'گربه‌م هم خارج می‌خونه.'] } },
+{ id: 'kolah', shop: 'کلاه‌فروشی', name: 'آقای کلاه‌دوز', voice: 'bm_lewis', pitch: .94, say: {
+  hi: ["A head without a hat is a house without a roof!", 'سرِ بی‌کلاه، خونه‌ی بی‌سقفه!'],
+  yes1: ["It was made for you!", 'انگار برای خودت دوختنش!'], no1: ["No credit, my friend. Not even for you.", 'نسیه نمی‌دیم رفیق. حتی شما!'],
+  bye: ["Hold on to your hat!", 'کلاهت رو سفت بچسب!'] } },
+];
+
+// رهگذرها: صداها. حرف‌هایشان همان OMUMI است
+window.ROVLAR = [['r0', 'af_kore'], ['r1', 'am_puck'], ['r2', 'af_aoede'], ['r3', 'am_michael'], ['r4', 'af_nova'], ['r5', 'bm_daniel']];
+
+// جمله‌هایی که همه با صدای خودشان می‌گویند
 window.OMUMI = {
   word: ["Let's play with words! You see it in Persian, you say it in English.", 'بیا کلمه‌بازی! فارسی‌ش رو می‌بینی، انگلیسی‌ش رو می‌گی.'],
   ask1: ["How do you say this in English?", 'این به انگلیسی چی می‌شه؟'],
-  ask2: ["What's the English word for this?", 'کلمه‌ی انگلیسی این چیه؟'],
+  ask2: ["What's the English word for this?", 'کلمه‌ی انگلیسیِ این چیه؟'],
   ask3: ["And this one?", 'این یکی چی؟'],
   yes1: ["That's right!", 'درسته!'],
   yes2: ["Perfect!", 'عالی!'],
   yes3: ["Yes! Well done.", 'آره! آفرین.'],
   no: ["Not quite. Listen, and say it after me.", 'نه دقیقاً. گوش کن و بعد از من بگو.'],
-  near: ["Almost! One more time.", 'نزدیک بود! یه بار دیگه.'],
+  near: ["Almost! One more time.", 'نزدیک بود! یه بارِ دیگه.'],
   huh1: ["Sorry, could you say that again?", 'ببخشید، می‌شه دوباره بگی؟'],
-  huh2: ["Hmm, the wind is loud. Once more, please?", 'اوم، صدای باد زیاده. یه بار دیگه، لطفاً؟'],
+  huh2: ["Hmm, the street is noisy. Once more, please?", 'هوم، خیابون شلوغه. یه بارِ دیگه، لطفاً؟'],
   hey: ["Excuse me! Can you help me with a word?", 'ببخشید! می‌شه تو یه کلمه کمکم کنی؟'],
   thx: ["Thank you! See you around.", 'ممنون! می‌بینمت.'],
   done: ["Great job! Come back for more words any time.", 'کارت عالی بود! هر وقت خواستی برای کلمه‌های بیشتر برگرد.'],
@@ -295,7 +353,7 @@ window.OMUMI = {
 // کارت‌های حرف برای وقتی که با یک آدم واقعی حرف می‌زنی
 window.KART = [
   ["What did you eat today?", 'امروز چی خوردی؟'], ["What time do you wake up?", 'ساعت چند بیدار می‌شی؟'], ["Do you like tea or coffee?", 'چای دوست داری یا قهوه؟'],
-  ["What is your favorite color?", 'رنگ مورد علاقه‌ت چیه؟'], ["What do you do on weekends?", 'آخر هفته‌ها چی‌کار می‌کنی؟'], ["What food can you cook?", 'چه غذایی بلدی بپزی؟'],
+  ["What is your favourite Persian food?", 'غذای ایرانیِ مورد علاقه‌ت چیه؟'], ["What do you do on weekends?", 'آخر هفته‌ها چی‌کار می‌کنی؟'], ["What food can you cook?", 'چه غذایی بلدی بپزی؟'],
   ["Tell me about your best friend.", 'از بهترین دوستت برام بگو.'], ["What movie did you watch last?", 'آخرین فیلمی که دیدی چی بود؟'], ["Do you like the sea or the mountains?", 'دریا رو دوست داری یا کوه؟'],
   ["Why are you learning English?", 'چرا انگلیسی یاد می‌گیری؟'], ["What was the best day of your life?", 'بهترین روز زندگیت کدوم بود؟'], ["If you had three wishes, what would they be?", 'اگه سه تا آرزو داشتی چی می‌خواستی؟'],
   ["What superpower would you like to have?", 'دوست داشتی چه قدرت ماورایی داشته باشی؟'], ["What makes you laugh?", 'چی می‌خندونتت؟'], ["Would you rather live in the past or in the future?", 'ترجیح می‌دی تو گذشته زندگی کنی یا آینده؟'],

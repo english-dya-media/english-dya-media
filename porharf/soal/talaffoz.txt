@@ -1,0 +1,426 @@
+#A1
+tell|tail;tear;ten|تعریف کردن
+call|coal;car;core|زنگ زدن
+life|live;lie;line|زندگی
+cut|cat;but;cup|بریدن
+dance|dense;dancer;chance|رقصیدن
+dear|dare;tear;ear|عزیز
+think|sink;thing;thick|فکر کردن
+star|stall;start;story|ستاره
+pen|pan;pain;ten|خودکار
+eight|aid;eat;wait|هشت
+get|gate;good;gift|به دست آوردن
+low|row;slow;blow|کم‌ارتفاع
+bed|bad;bet;bird|تخت‌خواب
+long|lawn;wrong;lung|دراز
+chair|cheer;share;cherry|صندلی
+come|calm;gum;cut|آمدن
+green|grin;glean;grain|سبز
+sit|seat;city;spit|نشستن
+thing|sing;thin;think|چیز
+good|get;kid;guide|خوب
+but|bat;bud;butter|اما
+pet|pit;bet;pest|حیوان خانگی
+which|wish;rich;switch|کدام
+hit|heat;height;hint|ضربه زدن
+rain|lane;rainy;train|باران
+feel|fill;peel;fail|احساس کردن
+cold|gold;old;coal|سرد
+live|leave;life;alive|زندگی کردن
+read|lead;bread;thread|خواندن
+shoe|chew;sue;show|کفش
+tail|tell;trail;tailor|دم
+right|ride;light;white|راست
+full|fool;pull;feel|پر
+letter|later;litter;let|نامه
+glass|grass;last;glance|لیوان
+doll|tall;door;dull|عروسک
+when|wing;wean;wane|چه وقت
+boat|both;vote;boot|قایق
+hat|hut;hot;have|کلاه
+let|late;lead;left|اجازه دادن
+there|dare;air;hair|آنجا
+wish|which;wing;with|آرزو کردن
+tree|three;tray;treat|درخت
+back|bag;pack;black|پشت
+use|youth;news;used|استفاده کردن
+white|wide;wait;write|سفید
+lip|leap;rip;limp|لب
+bag|beg;back;big|کیف
+sing|thing;sin;singer|آواز خواندن
+door|doll;or;dark|در
+ear|air;ill;year|گوش
+miss|myth;mess;mix|دلتنگ شدن
+wait|wet;white;waiter|منتظر ماندن
+bad|bed;bud;bat|بد
+write|light;ride;white|نوشتن
+both|boat;bow;bowl|هر دو
+last|less;lest;lash|آخرین
+great|grade;gate;gray|عالی
+hot|hat;hut;heart|داغ
+spell|spill;spare;sell|هجی کردن
+why|vie;weigh;eye|چرا
+rice|race;rise;price|برنج
+very|wary;bury;fairy|خیلی
+late|let;light;eight|دیر
+three|tree;free;theory|سه
+show|sew;shoe;owe|نشان دادن
+some|thumb;son;summer|مقداری
+sell|sale;shell;spell|فروختن
+hill|heel;hell;ill|تپه
+face|faith;vase;phase|صورت
+#A2
+lend|land;end;lead|قرض دادن
+sand|send;sad;stand|شن
+free|three;flee;freeze|آزاد
+pass|path;past;pan|قبول شدن
+deer|dare;tear;ear|آهو
+bride|bright;pride;ride|عروس
+gold|cold;old;goal|طلا
+through|true;throw;three|از میانِ
+deep|dip;cheap;keep|عمیق
+dry|try;die;drive|خشک
+wear|well;rare;air|پوشیدن
+save|shave;safe;say|پس‌انداز کردن
+pull|pool;bull;full|کشیدن
+pan|pen;ban;fan|ماهیتابه
+pig|big;pick;fig|خوک
+ride|right;wide;bride|سوار شدن
+grow|crow;glow;go|رشد کردن
+grade|great;gray;greed|نمره
+still|steel;style;skill|هنوز
+sick|thick;seek;six|مریض
+bee|pea;beach;beat|زنبور
+while|vile;wire;whale|در حالی که
+fall|far;four;follow|افتادن
+weigh|why;wait;whale|وزن کردن
+sheep|ship;cheap;shape|گوسفند
+sale|sell;seal;sailor|حراج
+leave|live;leaf;sleeve|ترک کردن
+seat|sit;seed;sweet|جای نشستن
+wrist|rest;list;receipt|مچ دست
+goat|coat;ghost;go|بز
+bear|pair;bell;air|خرس
+try|dry;tray;tie|تلاش کردن
+pill|peel;bill;fill|قرص
+die|tie;day;dry|مردن
+same|shame;seem;say|یکسان
+peel|pill;feel;pea|پوست کندن
+lead|lid;let;red|رهبری کردن
+lock|luck;lack;clock|قفل
+past|pest;fast;pass|گذشته
+west|vest;waste;rest|غرب
+luck|lack;lock;lucky|شانس
+cheek|chick;cheeky;week|گونه
+win|wing;wean;twin|برنده شدن
+chick|cheek;check;chin|جوجه
+tip|dip;type;trip|انعام
+pick|peak;pig;pink|چیدن
+rest|wrist;west;lest|استراحت کردن
+pool|pull;poor;fool|استخر
+crash|crush;clash;cash|تصادف کردن
+sign|shine;sane;sin|علامت
+so|show;snow;soap|پس
+sew|show;slow;snow|خیاطی کردن
+path|pass;pack;pan|راه باریک
+taste|test;tasty;toast|چشیدن
+whale|veil;well;while|نهنگ
+cheer|chair;sheer;chill|هورا کشیدن
+heart|hard;halt;hoard|قلب
+fill|feel;fear;pill|پر کردن
+thick|sick;think;chick|ضخیم
+fear|fair;fill;veer|ترس
+pea|bee;pay;fee|نخودفرنگی
+suit|soot;shoot;sue|کت‌وشلوار
+witch|wish;rich;itch|جادوگر
+thin|sin;tin;thing|نازک
+bill|bell;pill;build|صورت‌حساب
+road|load;rude;row|جاده
+send|sand;scent;spend|فرستادن
+ship|sheep;sip;shape|کشتی
+tear|deer;tell;dare|پاره کردن
+air|ear;tear;pair|هوا
+#B1
+seek|sick;see;speak|جست‌وجو کردن
+heat|hit;heed;hate|گرما
+height|hide;hate;high|ارتفاع
+fail|veil;feel;pale|شکست خوردن
+bald|bold;bored;bad|کچل
+pest|past;best;pet|آفت
+mine|main;nine;mind|معدن
+death|debt;deaf;depth|مرگ
+sink|think;sick;sin|در آب فرو رفتن
+threat|thread;fret;treat|تهدید
+sense|since;scene;serene|حس
+dough|though;toe;do|خمیر
+raw|row;law;rot|خام
+bat|bet;but;bad|خفاش
+shore|sore;shoe;or|لب دریا
+lawn|long;loan;learn|چمن حیاط
+crush|crash;crutch;rush|له کردن
+hut|hat;hot;what|کلبه
+hell|hill;hair;hello|جهنم
+scene|sin;seem;see|صحنه
+youth|use;yogurt;huge|جوانی
+possession|position;profession;possessive|دارایی
+dip|deep;tip;drip|در مایع فرو بردن
+load|loathe;road;loud|بار زدن
+sin|thin;scene;sing|گناه
+waist|west;wait;wrist|کمر
+collar|color;call;scholar|یقه
+leak|lick;wreak;lake|نشت کردن
+beg|bag;big;egg|التماس کردن
+knot|nut;nod;naughty|گره
+vary|wary;bury;fairy|متغیر بودن
+dare|there;dear;tear|جرئت کردن
+pain|pen;pay;plane|درد
+clue|glue;crew;cute|سرنخ
+steal|still;steady;stale|دزدیدن
+crew|clue;crow;screw|خدمه
+fashion|fasten;passion;faction|مد لباس
+sorrow|thorough;sore;sparrow|غصه
+lack|luck;lock;black|کمبود
+flesh|flash;fresh|گوشت تن
+steel|still;seal;stale|فولاد
+coal|call;goal;cool|زغال‌سنگ
+weight|wet;white;wheat|وزن
+fasten|fashion;false;flatten|محکم بستن
+chase|chess;chaos;cease|تعقیب کردن
+row|raw;low;road|ردیف
+lick|leak;link;like|لیس زدن
+breed|breathe;bleed;read|تولیدمثل کردن
+rat|wrath;rot;cat|موش صحرایی
+heel|hill;here;wheel|پاشنه
+faith|face;fate;faint|ایمان
+tin|thin;ten;tiny|قوطی کنسرو
+share|chair;shell;sheer|به اشتراک گذاشتن
+sort|short;salt;sword|دسته‌بندی کردن
+feast|fist;east;forest|ضیافت
+shell|sell;share;shelf|صدف
+salary|celery;slavery;solar|حقوق ماهانه
+breathe|breed;breeze;breath|نفس کشیدن
+tie|thigh;die;try|گره زدن
+peak|pick;speak;pea|قله
+heal|hill;here;help|شفا یافتن
+dye|tie;day;dice|رنگ کردن مو
+leap|lip;reap;leaf|جهش
+cell|sale;shell;smell|سلول
+shame|same;share;aim|خجالت
+well|whale;where;wealth|چاه
+bell|bill;bail;bear|زنگ
+lid|lead;kid;lip|در ظرف
+though|dough;through;tough|گرچه
+inner|enter;winner;injure|درونی
+#B2
+greed|greet;creed;grade|حرص
+bleed|breed;plead;blade|خونریزی کردن
+breeze|breathe;breezy;freeze|نسیم
+stall|store;star;tall|غرفه
+command|commend;common|فرمان
+arrogant|elegant;aberrant;abrogate|متکبر
+faithful|fateful;fruitful|باوفا
+mop|mob;mope;map|تی
+rub|rob;rubber;rough|مالیدن
+fate|faith;fade;fight|سرنوشت
+grate|grade;greet;gray|رنده کردن
+fist|feast;fixed;fish|مشت
+tame|time;team;aim|رام
+relieve|relief;really;retrieve|خلاص کردن از درد
+tight|tide;thigh;tie|تنگ
+core|call;carve;scar|هسته
+sue|shoe;zoo;so|به دادگاه کشاندن
+bud|bad;but;blood|غنچه
+cord|court;guard;car|ریسمان
+pose|pause;oppose;poet|ژست گرفتن
+adapt|adept;adopt|سازگار شدن
+fade|fate;feed;faded|کم‌رنگ شدن
+rational|rationale;irrational;reaction|منطقی
+vest|west;vast;best|جلیقه
+blend|bland;lend;bend|با هم آمیختن
+aid|eight;shade;avid|کمک‌رسانی
+layer|liar;player;later|لایه
+slip|sleep;sip;slipper|لیز خوردن
+delicate|delegate;dedicate;delineate|ظریف
+nod|knot;odd;gnaw|سر تکان دادن
+pierce|fierce;piece;price|سوراخ کردن
+debt|death;dead;dirt|بدهی
+vast|vest;fast;vase|پهناور
+stuff|staff;tough;suffer|چپاندن
+faulty|forty;faculty;fault|خراب
+curl|girl;call;curly|فر کردن
+beam|bean;bee;bear|پرتو
+thorough|sorrow;through;throw|همه‌جانبه
+brew|blue;broom;bruise|دم کردن
+choke|chalk;joke;choice|به گلو پریدن غذا
+neat|knit;need;meat|تروتمیز
+deceased|desist;decrease;deceit|مرحوم
+peek|pick;pea;speak|دزدکی نگاه کردن
+dense|dance;define;denote|متراکم
+scent|saint;send;scant|رایحه
+bet|bat;bait;bed|شرط‌بندی
+drip|trip;rip;dip|چکه کردن
+bail|bell;veil;pale|وثیقه
+pale|bail;pile;peel|رنگ‌پریده
+rip|reap;lip;whip|دریدن
+grin|green;grim;grind|نیش باز کردن
+vain|wane;feign;veil|خودشیفته
+wander|wonder;waver;water|پرسه زدن
+launch|lunch;lawn;laugh|راه‌اندازی کردن
+flash|flesh;lash;flag|برق زدن
+grieve|grief;grave;green|غصه خوردن
+knit|neat;net;knight|بافتن
+extent|extend;extant;event|حد و اندازه
+weep|whip;reap;sweep|اشک ریختن
+celery|salary;clergy;clearly|کرفس
+whip|weep;rip;wipe|شلاق
+bare|bell;pear;air|لخت
+reign|lane;resign;grain|دوران سلطنت
+soot|suit;shoot;soft|دوده
+veil|whale;fail;bail|حجاب
+loan|lawn;low;own|وام
+spare|spell;sparse;sparrow|یدکی
+sigh|thigh;shy;say|آه کشیدن
+fund|fond;fun;feud|صندوق مالی
+thigh|sigh;tie;eye|ران
+#C1
+allegation|allocation;altercation;adulation|اتهام
+loathe|load;low;leather|بیزار بودن
+feat|feed;fate;eat|کار خارق‌العاده
+wrath|rat;wretch;watch|غضب
+novice|nervous;notice;niece|تازه‌کار
+plunder|blunder;ponder;plunge|غارت کردن
+fraud|flawed;broad;frog|کلاهبرداری
+distinction|destination;distraction;distinctive|تمایز
+slender|slander;splendor;surrender|باریک‌اندام
+haunt|hunt;aunt;hot|دست از سر برنداشتن
+recede|receipt;precede;receive|پس رفتن آب
+integrate|integral;interact;intricate|یکپارچه کردن
+stout|south;strut;shout|چهارشانه
+sly|slight;sigh;lie|موذی
+bait|bet;bite;beat|طعمه
+compel|compare;comply;compose|وادار کردن
+trait|trade;treat;traitor|ویژگی
+abort|apart;about;abhor|نیمه‌کاره رها کردن
+freight|fret;fate;frighten|بار
+wither|weather;waiter;writhe|پژمردن
+flatter|flutter;flatten;flat|چاپلوسی کردن
+delegate|delicate;delineate;deplete|تفویض کردن
+clash|crash;cash;lash|برخورد
+sever|savor;ever;severe|بریدن و جدا کردن
+bias|pious;biased;bask|سوگیری
+hoarse|harsh;house;haste|صداگرفته
+reap|rip;leap;weep|درو کردن
+meager|merger;eager;message|اندک
+strife|strive;stifle;striped|نزاع
+restrictive|restriction;retroactive;repetitive|محدودکننده
+contradiction|contradictory;contribution;contamination|تناقض
+halt|heart;hat;haul|متوقف کردن
+repel|repair;rebel;revel|دفع کردن
+plight|plate;flight;polite|وضع اسف‌بار
+shun|sun;ocean;stun|دوری جستن
+plead|bleed;pleased;lead|تمنا کردن
+creed|greed;read;create|کیش
+strive|strife;starve;sterile|کوشیدن
+notion|motion;ocean;nothing|تصور
+thaw|saw;awe;law|یخ باز کردن
+rebel|repel;revel;reveal|شورش کردن
+breach|preach;branch;breath|نقض کردن
+prune|prone;peruse;pursue|هرس کردن
+flutter|flatter;flattery;falter|بال‌بال زدن
+sane|sign;scene;same|دارای عقل سالم
+lush|lash;rush;blush|سرسبز
+obese|abyss;obtuse|بسیار چاق
+transition|tradition;transaction;transmission|گذار
+peril|barrel;feral;pearl|مهلکه
+concede|coincide;concrete;conclude|کوتاه آمدن
+commend|command;comment;common|ستودن
+wail|veil;well;while|شیون کردن
+sheer|share;cheer;sever|محض
+lash|lush;last;flash|شلاق زدن
+bland|blend;blond;land|بی‌طعم
+repay|reap;reply;ready|قرض را پس دادن
+crumble|grumble;crumple|فرو ریختن
+decree|degree;decrease;deceive|حکم حکومتی
+derive|deprive;deride;deserve|سرچشمه گرفتن
+stale|style;steal;stable|بیات
+flawed|flood;fraud;flaw|ایراددار
+expertise|exercise;expletive;experience|تخصص
+defiant|deviant;define;definite|نافرمان
+correlation|corporation;congregation;corruption|همبستگی آماری
+concession|congestion;conclusion;confusion|امتیازدهی
+deem|team;dream;deer|تلقی کردن
+weary|wary;eerie;wear|خسته
+defect|effect;defeat;deficit|عیب
+contend|content;contender|مدعی بودن
+residue|reside;resident;rescue|پس‌مانده
+#C2
+muster|master;mutter;mustard|شجاعت جمع کردن
+mope|mop;move;mow|بق کردن
+stoke|stock;soak;store|آتش را تیز کردن
+cull|call;color;cult|گلچین کردن
+wily|widely;wail;while|ناقلا
+slander|slender;squander|افترا
+interlude|intruder;interloper;intercede|میان‌پرده
+wring|wing;earring;bring|چلاندن لباس
+overture|overdue;overtime;overtake|پیش‌درآمد
+confidant|confident;confiscate;confidence|محرم راز
+brash|brush;breath;breach|گستاخ و عجول
+regimen|regime;region;regain|برنامهٔ درمانی
+wince|rinse;when;whine|چهره در هم کشیدن
+guile|aisle;guilt;guilty|حیله‌گری
+concoction|conviction;compunction;connection|معجون
+tout|doubt;stout;tight|بازارگرمی کردن
+curt|court;skirt;cure|خشک و مختصر
+balk|bark;bulk;back|سر باز زدن
+feign|vein;fine;pain|تظاهر کردن
+whet|wait;sweat;west|اشتها را باز کردن
+hoard|heart;hardy;hardly|احتکار کردن
+dire|tire;dial;die|وخیم
+brink|blink;brain;bring|لبه
+wreak|leak;week;shriek|خسارت به بار آوردن
+crave|grave;craven;rave|هوس کردن
+stomp|stamp;storm;stop|پا کوبیدن
+dearth|dirt;death;depart|کمیابی شدید
+cache|catch;clash;ash|انبار مخفی
+fret|freight;threat;free|حرص خوردن
+ruse|lose;rose;bruise|نیرنگ
+scour|scowl;sour;cower|وجب‌به‌وجب گشتن
+wean|when;wane;queen|از شیر گرفتن
+lunge|lunch;plunge;lung|به جلو یورش بردن
+wry|lie;why;cry|طعنه‌دار
+meddle|middle;metal;peddle|فضولی کردن
+wretch|rich;watch;witch|آدم مفلوک
+composed|composure;compose;comprise|خویشتن‌دار
+glean|green;clean;lean|خرده‌خرده جمع کردن
+rabid|rapid;rabbit;rancid|هار
+farce|false;face;for|مسخره‌بازی
+latent|blatant;lament;later|نهان
+elated|belated;exalted;elevate|سرمست
+gait|get;great;eight|طرز راه رفتن
+construe|consume;construct;conspire|تعبیر کردن
+feral|peril;frail;frugal|وحشی
+rave|waive;crave;grave|با ذوق تعریف کردن
+fester|pester;feather;feast|چرک کردن زخم
+digress|distress;digest;duress|از موضوع پرت شدن
+savor|sever;save;waver|با لذت مزه‌مزه کردن
+exhort|exalt;extort;export|پند دادن
+lest|last;list;rest|مبادا
+adept|adapt;accept;ardent|ماهر
+desist|deceased;despise;despite|دست برداشتن
+wane|vain;when;whine|رو به زوال رفتن
+wary|very;weary;where|بدگمان و محتاط
+vile|while;veil;vie|رذیلانه
+fateful|faithful;fatal|سرنوشت‌ساز
+craven|crave;craving;curve|بزدل
+dispel|despair;dispute;dispose|شک را برطرف کردن
+jest|just;chest;zest|شوخی
+discredit|discreet;discreetly;discordant|بی‌اعتبار کردن
+vie|why;buy;view|هم‌چشمی کردن
+infraction|infection;information;inflation|تخطی
+rite|ride;light;white|مناسک
+gist|jest;gift;gait|لُب مطلب
+barter|border;brother;barrier|پایاپای معامله کردن
+flog|frog;flock;flag|تازیانه زدن
+revel|rebel;level;reveal|خوش‌گذرانی کردن
+haven|heaven;have;happen|مأمن
+disparate|desperate;disparity;dissipate|ناهمگون

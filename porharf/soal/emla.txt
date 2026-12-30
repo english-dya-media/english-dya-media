@@ -1,0 +1,377 @@
+#A1
+friend|freind;frend;firend|دوست
+beautiful|beutiful;beautifull;beatiful|زیبا
+because|becouse;becuse;becaus|چون
+tomorrow|tomorow;tommorow;tommorrow|فردا
+school|scool;shcool;skool|مدرسه
+breakfast|brekfast;breakfest;breckfast|صبحانه
+teacher|techer;teecher;teachar|معلم
+people|poeple;peple;pepole|مردم
+eight|eihgt;eigth;eght|هشت
+daughter|dauther;doughter;daugther|فرزند دختر
+night|nihgt;nigth;niht|شب
+thousand|thousend;tousand;thosand|هزار
+Wednesday|Wensday;Wendesday;Wednsday|چهارشنبه
+answer|anser;answar;answere|جواب
+knife|nife;knief;kinfe|چاقو
+kitchen|kichen;kitchin;kitchan|آشپزخانه
+orange|orenge;oranje;orang|پرتقال
+another|anather;anoter;anothar|یکی دیگر
+different|diffrent;diferent;differant|متفاوت
+before|befor;beffore;bifore|قبل از
+something|somthing;someting;sumthing|یک چیزی
+second|secend;secound;seccond|دومین
+minute|minit;minuet;minut|دقیقه
+often|offen;ofen;oftin|اغلب
+mother|mather;moter;mothar|مادر
+birthday|birhtday;brithday;birthdy|تولد
+family|famely;famly;fammily|خانواده
+picture|pictur;pictcher;picure|عکس
+animal|animel;anemal;annimal|حیوان
+young|yong;yung;youg|جوان
+listen|lisen;lissen;liston|گوش دادن
+bicycle|bycicle;bicicle;bicylce|دوچرخه
+vegetable|vegtable;vegetible;vejetable|سبزی
+number|numbar;nomber;numbre|عدد
+window|windo;windaw;wendow|پنجره
+sister|sester;sistar;sistre|خواهر
+flower|flowar;flouer;folwer|گل
+hungry|hungary;hungery;hungrey|گرسنه
+yellow|yelow;yallow;yellaw|زرد
+Tuesday|Tusday;Tuseday;Teusday|سه‌شنبه
+twelve|twelv;twelwe;tweleve|دوازده
+white|wite;whit;whight|سفید
+chair|chiar;chaer;cher|صندلی
+#A2
+address|adress;addres;adres|نشانی
+different|diffrent;diferent;differant|متفاوت
+necessary|neccessary;necesary;neccesary|لازم
+important|importent;impotant;inportant|مهم
+information|informations;infomation;informasion|اطلاعات
+comfortable|confortable;comfortible;comfertable|راحت
+interesting|intresting;interresting;intersting|جالب
+dangerous|dangrous;dangerus;dangeros|خطرناک
+holiday|hollyday;holliday;holyday|تعطیلات
+library|libary;liberary;librery|کتابخانه
+language|langauge;languge;laguage|زبان
+building|bilding;buliding;buildding|ساختمان
+weather|wheather;weathar;weater|آب‌وهوا
+through|throught;thruogh;throgh|از میانِ
+February|Febuary;Februery;Feburary|فوریه
+receive|recieve;receve;receave|دریافت کردن
+believe|beleive;belive;beleve|باور کردن
+finally|finaly;finnaly;finnally|بالاخره
+really|realy;reely;reallly|واقعاً
+usually|usualy;usally;usualli|معمولاً
+government|goverment;governement;govermant|دولت
+environment|enviroment;envirement;enviornment|محیط زیست
+foreign|foriegn;foregn;forein|خارجی
+suddenly|suddenley;sudenly;suddendly|ناگهان
+medicine|medecine;medicin;meddicine|دارو
+umbrella|umbrela;umberella;umbralla|چتر
+furniture|furnitur;furnature;forniture|اثاثیه
+photograph|photagraph;fotograph;photograf|عکس گرفتن
+surprise|suprise;surprize;surprice|غافلگیری
+excited|exited;exsited;excitted|هیجان‌زده
+sincerely|sincerly;sincerley;sencerely|صمیمانه
+separate|seperate;separete;seprate|جدا کردن
+quarter|quater;quartar;qurter|یک‌چهارم
+island|iland;islend;ailand|جزیره
+mountain|mountin;mountian;mauntain|کوه
+delicious|delicous;delicius;dilicious|خوشمزه
+exercise|excercise;exercice;exersise|ورزش کردن
+science|sience;scince;sceince|علم
+healthy|helthy;healty;healthey|سالم
+journey|jurney;journy;jorney|سفر
+knowledge|knowlege;nowledge;knowladge|دانش
+tongue|tounge;tung;tonge|زبانِ توی دهان
+accident|acident;accidant;accidient|تصادف
+temperature|temprature;temperture;tempereture|دما
+successful|succesful;sucessful;successfull|موفق
+strawberry|strawbery;strawberrie;strowberry|توت‌فرنگی
+scissors|scisors;sissors;scissers|قیچی
+ceiling|cieling;celling;ceeling|سقف
+#B1
+apparently|aparently;apparrently;apperently|ظاهراً
+teammate|teamate;teammete;teemmate|هم‌تیمی
+mattress|matress;mattres;mattrass|تشک
+originally|originaly;originnally;originelly|در اصل
+impression|impresion;imprestion;imprassion|برداشت
+scenery|senery;scenary;scennery|منظره
+success|sucess;succes;sucsess|موفقیت
+difficulty|dificulty;difficculty;diffeculty|دشواری
+discussion|discusion;discustion;descussion|بحث
+insurance|insurence;insurrance;insuranse|بیمه
+ancient|anceint;anciant;ansient|باستانی
+unnecessary|unecessary;unnecesary;unnecessery|غیرضروری
+assistant|asistant;assistent;assestant|دستیار
+experience|expereince;experiance;experiense|تجربه
+fortunately|fortunatly;fortunattely;fortunetely|خوشبختانه
+occupation|ocupation;occupetion;occuppation|حرفه
+occasionally|ocasionally;occasionaly;occasionelly|گه‌گاه
+patience|pateince;patiance;patiense|صبر
+accountant|acountant;accountent;accuntant|حسابدار
+goddess|goddes;godess;goddass|الهه
+fascinating|fasinating;fassinating;fascineting|مسحورکننده
+profession|profesion;profestion;proffession|پیشه
+species|speceis;spesies;speccies|گونهٔ زیستی
+communication|comunication;communicattion;communiccation|ارتباط
+experienced|expereinced;experrienced;experiensed|باتجربه
+impossible|imposible;impossable;impossibel|غیرممکن
+cinnamon|cinamon;cinnammon;sinnamon|دارچین
+necessity|necesity;nesessity;necessety|ضرورت
+irregular|iregular;irreguler;irregullar|بی‌قاعده
+hurricane|huricane;hurricanne;hurriccane|توفان شدید
+naturally|naturaly;naturelly;naturrally|طبیعتاً
+reasonable|reasonible;reasonnable;reasoneble|معقول
+settlement|setlement;settlemant;settlemment|سکونتگاه
+hairdresser|hairdreser;heirdresser;hairdressor|سلمانی
+loneliness|lonelines;lonelinness;lonelliness|تنهایی
+robbery|robery;robbary;robbiry|دستبرد
+occasion|ocasion;occation;occassion|مناسبت
+communicate|comunicate;communnicate;communicatte|ارتباط برقرار کردن
+accidentally|acidentally;accidentaly;accidentelly|تصادفی
+satellite|satelite;satellitte;satellete|ماهواره
+announcement|anouncement;announcemant;announsement|اطلاعیه
+scientist|sceintist;sientist;ssientist|دانشمند
+participant|participent;particippant;particcipant|شرکت‌کننده
+opposite|oposite;oppossite;oppositte|متضاد
+intelligent|inteligent;intelligant;intellegent|هوشمند
+personally|personaly;presonally;personelly|شخصاً
+breathless|breathles;breethless;breathlass|نفس‌بریده
+appear|apear;appeer;apper|ظاهر شدن
+accurate|acurate;accurrate;accurete|دقیق
+embarrassed|embarrased;embarassed;emberrassed|خجالت‌زده
+excellent|excelent;exellent;excellant|عالی
+immediately|imediately;immediatly;immediataly|بلافاصله
+scientific|sceintific;sientific;ssientific|علمی
+happiness|happines;hapiness;happinness|خوشبختی
+available|availible;availeble;availabel|در دسترس
+permission|permision;permistion;premission|اجازه
+suppose|supose;supposse;suppase|فرض کردن
+disappear|disapear;disappeer;diseppear|ناپدید شدن
+horrible|horible;horrable;horribel|هولناک
+possession|posession;possesion;possestion|دارایی
+approximately|aproximately;approximatly;approximmately|حدوداً
+audience|audeince;audiance;audiense|مخاطبان
+innocent|inocent;innocant;innoccent|بی‌گناه
+convenient|conveneint;conveniant;convennient|راحت و دم‌دست
+illness|illnes;ilness;illniss|بیماری
+ingredient|ingredeint;ingrediant;ingridient|مادهٔ لازم
+challenge|chalenge;chellenge;challinge|چالش
+appearance|apearance;appearence;appearanse|ظاهر
+disappointment|disapointment;disappointmant;diseppointment|سرخوردگی
+acceptable|aceptable;acceptible;accepteble|قابل قبول
+#B2
+correspondence|corespondence;correspondance;correspondense|مکاتبه
+apparent|aparent;apparant;apparrent|آشکار
+association|asociation;assocciation;assosiation|انجمن
+brilliant|briliant;brillient;brelliant|درخشان
+access|acces;acess;acsess|دسترسی
+possessive|posessive;possesive;possassive|انحصارطلب
+accent|acent;accant;acsent|لهجه
+efficient|efficeint;eficient;efficiant|کارآمد
+accelerate|acelerate;accelerete;accellerate|شتاب گرفتن
+irrelevant|irelevant;irrelevent;irrellevant|نامربوط
+achievement|acheivement;achievemant;achievemment|دستاورد
+barrier|barreir;barier;barrior|مانع
+ambassador|ambasador;ambassader;ambassedor|سفیر
+conscience|consceince;consience;consciance|وجدان
+indifferent|indiferent;indifferant;indifferrent|بی‌تفاوت
+expression|expresion;exprestion;exprassion|حالت چهره
+aggressively|aggresively;agressively;aggressivly|پرخاشگرانه
+unsuccessful|unsucessful;unsuccesful;unsuccessfull|ناموفق
+stressful|stresful;stressfull;strassful|پرتنش
+opponent|oponent;opponant;opponnent|حریف
+convenience|conveneince;conveniance;convennience|راحتی
+obsession|obsesion;obsestion;obsassion|وسواس فکری
+acquaintance|aquaintance;acquaintence;acqueintance|آشنا
+appetite|apetite;appetitte;appettite|اشتها
+unforgettable|unforgetable;unforgettible;unforgetteble|فراموش‌نشدنی
+appliance|apliance;applience;applianse|وسیلهٔ برقی خانه
+ammunition|amunition;ammunittion;ammunnition|مهمات
+compassionate|compasionate;compassionete;compassionatte|دل‌رحم
+anniversary|aniversary;anniversery;annivirsary|سالگرد
+attachment|atachment;attachmant;attechment|دلبستگی
+applicant|aplicant;applicent;appliccant|متقاضی
+unbelievable|unbeleivable;unbelievible;unbellievable|غیرقابل باور
+irresponsible|iresponsible;irresponsable;irresponsibel|مسئولیت‌نشناس
+adolescence|adolesence;adolescance;adolessence|نوجوانی
+horrified|horrifeid;horified;horriffied|وحشت‌زده
+aggressive|aggresive;agressive;aggrissive|پرخاشگر
+illusion|ilusion;illution;illussion|توهم
+immigrant|imigrant;immigrent;immegrant|مهاجر
+suppression|supression;suppresion;supprestion|سرکوب
+occurrence|ocurrence;occurence;occurrance|رخداد
+innocence|inocence;innocance;innoccence|بی‌گناهی
+efficiency|eficiency;efficeincy;efficiensy|کارایی
+intelligence|inteligence;intelligance;intelligense|هوش
+merciless|merciles;mersiless;mercilless|بی‌ترحم
+effectively|efectively;effectivly;effictively|به‌طور مؤثر
+sufficient|suficient;sufficeint;sufficiant|بسنده
+obedience|obedeince;obediance;obediense|اطاعت
+excessive|excesive;exessive;exsessive|بیش از حد
+vaccinate|vacinate;vaccinnate;vacsinate|واکسن زدن
+accessible|acessible;accesible;accessable|دسترس‌پذیر
+assessment|asessment;assesment;assessmant|ارزیابی
+inconvenience|inconveneince;inconveniance;inconvennience|دردسر و زحمت
+arrangement|arangement;arrangemant;arrengement|چیدمان
+inefficient|inefficeint;ineficient;inefficiant|ناکارآمد
+inconvenient|inconveneint;inconveniant;inconvennient|دردسرساز
+insufficient|insufficeint;insuficient;insufficiant|نابسنده
+regrettable|regretable;regrettible;regrettabel|تأسف‌بار
+applicable|aplicable;applicible;appliccable|قابل اجرا
+grasshopper|grashopper;grasshoper;gresshopper|ملخ
+irresistible|iresistible;irresistable;irresistibel|مقاومت‌ناپذیر
+arrogant|arogant;arrogent;arragant|متکبر
+commitment|comitment;commitmant;commetment|تعهد
+illegally|illegaly;ilegally;illigally|به‌طور غیرقانونی
+sufficiently|sufficeintly;suficiently;suffisiently|به‌قدر کافی
+unacceptable|unaceptable;unacceptible;unacseptable|غیرقابل قبول
+assignment|asignment;assignmant;assigment|کار محول‌شده
+illegible|ilegible;illegable;illegibel|ناخوانا
+accommodate|acommodate;accomodate;accommodete|جا دادن
+affordable|afordable;affordible;affordeble|مقرون‌به‌صرفه
+accommodation|accomodation;acommodation;accommodetion|محل اقامت
+#C1
+harassment|harasment;harassmant;haressment|آزار و اذیت
+sustainable|sustainible;sustaineble;susteinable|دوام‌پذیر
+assimilate|asimilate;assimillate;assimilatte|همانند شدن
+resilience|resileince;resiliance;resiliense|تاب‌آوری
+drastically|drasticaly;drasticcally;drestically|به شکل چشمگیری
+supplementary|suplementary;supplementery;supplemmentary|تکمیلی
+collaborate|colaborate;collaborete;collaboratte|همکاری کردن
+commemoration|comemoration;commemorration;commemmoration|یادبود
+essence|esence;essance;essense|جوهره
+incessant|incesant;incessent;insessant|بی‌وقفه
+commence|comence;commance;commense|آغاز کردن
+hallucination|halucination;hallucinattion;halluccination|توهم حسی
+recipient|recipeint;recipiant;resipient|گیرنده
+suppress|suppres;supress;supprass|سرکوب کردن
+oppressive|opressive;oppresive;opprassive|ستمگرانه
+assassin|assasin;asassin;assessin|آدمکش
+successor|succesor;sucessor;successer|جانشین
+immaculate|imaculate;immaculatte;immaculete|پاک و پاکیزه
+illiteracy|iliteracy;illiterasy;illiterracy|بی‌سوادی
+assassinate|assasinate;asassinate;assassinnate|ترور کردن
+accountable|acountable;accountible;accounteble|پاسخ‌گو
+allegiance|alegiance;allegience;allegianse|وفاداری
+recurrence|recurence;recurrance;recurrense|عود
+gullible|gulible;gullable;gullibel|زودباور
+blissful|blisful;blissfull;blessful|سعادتمند
+aggression|aggresion;agression;aggrestion|پرخاشگری
+oppression|oppresion;opression;opprestion|ستم
+attainable|atainable;attainible;atteinable|دست‌یافتنی
+apprehension|aprehension;apprehention;apprehenssion|دلهره
+surveillance|surveilance;surviellance;surveillence|نظارت
+penniless|penniles;peniless;pennilless|آس‌وپاس
+flammable|flamable;flammible;flammeble|آتش‌گیر
+grievance|greivance;grievence;grievanse|گلایه
+recession|recesion;recestion;resession|رکود اقتصادی
+occupant|ocupant;occupent;occuppant|سرنشین
+proficiency|proficeincy;proficiensy;profficiency|تبحر
+accessory|accesory;acessory;accessery|لوازم جانبی
+consciousness|consciousnes;consiousness;conssiousness|هوشیاری
+deficiency|deficeincy;deficiensy;defisiency|کمبود
+constellation|constelation;constelletion;constellattion|صورت فلکی
+indifference|indiference;indifferance;indifferense|بی‌اعتنایی
+reminiscent|reminisent;reminiscant;reminissent|یادآور
+alienate|aleinate;alienatte;alienete|بیگانه کردن
+embezzlement|embezlement;embezzlemant;embezzlemment|اختلاس
+oppress|oppres;opress;opprass|ستم کردن
+collectively|colectively;collectivly;collictively|دسته‌جمعی
+interrogate|interogate;interrogatte;intirrogate|بازجویی کردن
+imminent|iminent;imminant;imminnent|قریب‌الوقوع
+susceptible|susceptable;suseptible;susceptibel|مستعد ابتلا
+transmission|transmision;transmistion;trensmission|انتقال
+aggravate|agravate;aggravatte;aggravete|بدتر کردن
+alliance|aliance;allience;allianse|ائتلاف
+predecessor|predecesor;predecesser;predesessor|نفر پیشین
+commemorate|comemorate;commemorrate;commemmorate|یادبود گرفتن
+conscientious|consceintious;consientious;conscientius|وظیفه‌شناس
+fallacy|falacy;fallasy;fallecy|مغالطه
+supplement|suplement;supplemant;supplemment|تکمیل کردن
+correlation|corelation;correlattion;correllation|همبستگی آماری
+commendable|comendable;commendible;commendabel|ستودنی
+resilient|resileint;resiliant;resillient|مقاوم
+illuminate|iluminate;illumminate;illuminatte|روشن کردن
+allocation|alocation;allocattion;alloccation|تخصیص
+concession|concesion;concestion;consession|امتیازدهی
+deficient|deficeint;deficiant;deficcient|ناقص
+assurance|asurance;assurence;assuranse|خاطرجمعی
+submission|submision;submistion;submession|تسلیم
+compassion|compasion;compastion;compession|شفقت
+collision|colision;collition;collission|تصادم
+irreversible|ireversible;irreversable;irreversibel|برگشت‌ناپذیر
+conceivable|concievable;conceivible;conseivable|قابل تصور
+#C2
+cessation|cesation;cessetion;sessation|توقف
+ebullient|ebulleint;ebulient;ebulliant|شاد و پرشور
+effrontery|efrontery;effrontary;effrantery|وقاحت
+transient|transeint;transiant;trensient|زودگذر
+gluttonous|glutonous;gluttonus;gluttonnous|شکمو
+countenance|countenence;countenanse;countennance|سیما
+garrulous|garulous;garrulus;garrullous|پرحرف
+dispassionate|dispasionate;dispessionate;dispassionete|به دور از احساسات
+disseminate|diseminate;dissemminate;disseminatte|اشاعه دادن
+insufferable|insuferable;insufferible;insufferrable|تحمل‌نکردنی
+irrefutable|irefutable;irrefutible;irrefuteble|ردنشدنی
+aberration|aberation;aberretion;aberrattion|کژروی
+expedient|expedeint;expediant;expidient|مصلحتی
+dissonance|disonance;dissonence;dissonanse|ناهم‌آوایی
+commiserate|comiserate;commiserrate;commiseratte|غم‌خواری کردن
+lenient|leneint;leniant;lennient|آسان‌گیر
+immutable|imutable;immutible;immuttable|تغییرناپذیر
+fallible|falible;fallable;fallibel|جایزالخطا
+effervescent|efervescent;effervesent;effervescant|جوشان و گازدار
+corollary|corolary;corollery;corellary|نتیجهٔ طبیعی
+subservient|subserveint;subserviant;subsarvient|سرسپرده
+connoisseur|conoisseur;connoiseur;connoisceur|خبره
+acquittal|acquital;aquittal;acquittel|حکم برائت
+nominally|nominaly;nominelly;nominnally|فقط اسماً
+immersion|imersion;immertion;immirsion|غوطه‌وری
+innumerable|inumerable;innumerible;innumereble|بی‌حدوحصر
+succulent|suculent;succulant;succullent|آبدار و خوشمزه
+incipient|incipeint;incipiant;incippient|نوپا
+malleable|maleable;malleible;malleabel|شکل‌پذیر
+pittance|pitance;pittence;pittanse|چندرغاز
+annihilate|anihilate;annihilete;annihilatte|نیست‌ونابود کردن
+venerable|venerible;venerrable;venereble|ریش‌سفید
+irascible|irasible;irascable;irassible|آتشی‌مزاج
+flattery|flatery;flattary;flettery|تملق
+unassuming|unasuming;unassumming;unessuming|بی‌ادعا
+surreptitious|sureptitious;surreptitius;surreptittious|یواشکی
+disarray|disaray;diserray;dissarray|به‌هم‌ریختگی
+supposition|suposition;supposittion;suppossition|پنداشت
+flippant|flipant;flippent;fleppant|جدی‌نگیر
+aberrant|aberant;aberrent;abarrant|نابهنجار
+riffraff|rifraff;riffraf;riffreff|اراذل و اوباش
+reiterate|rieterate;reiterete;reiterrate|بازگو کردن
+reincarnation|riencarnation;reincarnattion;reincarnetion|تناسخ
+illustrious|ilustrious;illustrius;illustrous|شهیر
+infallible|infalible;infallable;infallibel|مصون از خطا
+oscillate|oscilate;osillate;oscillatte|نوسان کردن
+affable|afable;affible;affeble|خون‌گرم
+irrevocable|irevocable;irrevocible;irrevocabel|فسخ‌ناپذیر
+innocuous|inocuous;innocuus;innoccuous|بی‌ضرر
+insurmountable|insurmountible;insurmounteble;insurmountabel|برطرف‌نشدنی
+ineffable|inefable;ineffible;ineffeble|وصف‌ناپذیر
+connotation|conotation;connotattion;connotetion|بار معنایی
+erroneous|eroneous;erroneus;erronious|غلط
+tyrannical|tyranical;tyrennical;tyranniccal|ستمکار
+vacillate|vacilate;vacillete;vacillatte|دودل بودن
+fallacious|falacious;fallacius;fallaccious|مغلطه‌آمیز
+collusion|colusion;collution;collussion|تبانی
+abhorrent|abhorent;abhorrant;abharrent|نفرت‌انگیز
+proficient|proficeint;proficiant;profficient|مسلط
+camaraderie|camaraderei;camarederie;cameraderie|رفاقت
+acquiesce|aquiesce;acqueisce;acquiese|تن دادن
+listless|listles;lisless;listlass|بی‌رمق
+efface|eface;effece;effacce|زدودن
+despicable|despicible;despicabel;despiccable|فرومایه
+incorrigible|incorigible;incorrigable;incorrigibel|اصلاح‌ناپذیر
+vicissitude|vicisitude;vicissittude;visissitude|فرازونشیب
+apparition|aparition;apperition;apparittion|شبح ناگهانی
+impeccable|impecable;impeccible;impeccabel|بی‌عیب
+convalescence|convalesence;convalescance;convallescence|نقاهت
+assailant|asailant;assailent;asseilant|ضارب

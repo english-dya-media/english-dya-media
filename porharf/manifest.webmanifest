@@ -1,7 +1,7 @@
 {
  "name": "شهر پرحرف",
  "short_name": "شهر پرحرف",
- "description": "شهری روی پشت یه لاک‌پشت پرنده که توش همه انگلیسی حرف می‌زنن. راه برو و با صدای خودت جواب بده!",
+ "description": "یه شهر ایرانی که توش همه انگلیسی حرف می‌زنن. از لغت‌فروشی و گرامرفروشی خرید کن، سکه جمع کن و با اهالی گپ بزن!",
  "lang": "fa",
  "dir": "rtl",
  "start_url": "./",
@@ -9,8 +9,8 @@
  "id": "./",
  "display": "standalone",
  "orientation": "any",
- "background_color": "#f39db8",
- "theme_color": "#2f6fb5",
+ "background_color": "#f3c79a",
+ "theme_color": "#5fa9c2",
  "categories": ["games", "education"],
  "icons": [
   {"src": "icon-192.png", "sizes": "192x192", "type": "image/png"},

@@ -1,0 +1,254 @@
+#A1
+go,went,gone|رفتن
+have,had,had|داشتن
+do,did,done|انجام دادن
+eat,ate,eaten|خوردن
+drink,drank,drunk|نوشیدن
+see,saw,seen|دیدن
+come,came,come|اومدن
+buy,bought,bought|خریدن
+get,got,got|گرفتن
+give,gave,given|دادن
+make,made,made|درست کردن
+write,wrote,written|نوشتن
+speak,spoke,spoken|حرف زدن
+sleep,slept,slept|خوابیدن
+take,took,taken|برداشتن
+say,said,said|گفتن
+run,ran,run|دویدن
+sit,sat,sat|نشستن
+tell,told,told|تعریف کردن
+___! It's seven o'clock.|Wake up|Wake on;Wake in|بیدار شو
+I ___ at six every day.|get up|get on;get off|از رختخواب پا می‌شم
+Please ___. Here's a chair.|sit down|sit up;sit out|بشین
+___, please! The teacher is here.|Stand up|Stand by;Stand in|بلند شو
+___ your coat. It's cold.|Put on|Put off;Put out|بپوش
+___ your shoes here, please.|Take off|Take on;Take up|دربیار
+___ the light. I can't see.|Turn on|Turn off;Turn into|روشن کن
+___ the TV and go to bed.|Turn off|Turn on;Turn up|خاموش کن
+___! There's a car!|Look out|Look up;Look after|مواظب باش
+Can you ___ this form?|fill in|fill with;fill on|پر کردنِ فرم
+I'm ___ my keys. Where are they?|looking for|looking at;looking after|دنبالِ چیزی گشتن
+___! The door is open.|Come in|Come off;Come on|بیا تو
+She ___ from Tabriz tomorrow.|comes back|comes on;comes off|برمی‌گرده
+Let's ___ for dinner tonight.|go out|go off;go on|بیرون رفتن
+We ___ the bus at the next stop.|get off|get up;get in|پیاده می‌شیم
+___ the car! We're late.|Get in|Get up;Get off|سوار شو
+Don't ___ that paper. I need it.|throw away|throw up;throw on|دور انداختن
+Please ___ your toys.|put away|put on;put up|جمع کردن و سرِ جاش گذاشتن
+#A2
+know,knew,known|دونستن
+think,thought,thought|فکر کردن
+find,found,found|پیدا کردن
+leave,left,left|ترک کردن
+meet,met,met|ملاقات کردن
+bring,brought,brought|آوردن
+begin,began,begun|شروع کردن
+break,broke,broken|شکستن
+build,built,built|ساختن
+choose,chose,chosen|انتخاب کردن
+cut,cut,cut|بریدن
+drive,drove,driven|رانندگی کردن
+fall,fell,fallen|افتادن
+feel,felt,felt|احساس کردن
+fly,flew,flown|پرواز کردن
+forget,forgot,forgotten|فراموش کردن
+hear,heard,heard|شنیدن
+keep,kept,kept|نگه داشتن
+lose,lost,lost|گم کردن
+pay,paid,paid|پول دادن
+put,put,put|گذاشتن
+send,sent,sent|فرستادن
+sing,sang,sung|آواز خوندن
+swim,swam,swum|شنا کردن
+teach,taught,taught|درس دادن
+wear,wore,worn|پوشیدن
+win,won,won|بردن
+I need to ___ this word.|look up|look out;look after|تو دیکشنری پیدا کردن
+Who ___ your cat when you travel?|looks after|looks for;looks at|مراقبت می‌کنه
+My car ___ on the way.|broke down|broke up;broke out|خراب شد
+They ___ last month. They're not together now.|broke up|broke in;broke down|از هم جدا شدن
+Don't ___! You can do it.|give up|give out;give back|تسلیم شدن
+Please ___ my book.|give back|give up;give in|پس دادن
+Can I ___ these jeans?|try on|try out;put off|پرو کردن
+The plane ___ at nine.|took off|took up;took on|از زمین بلند شد
+I ___ an old friend yesterday.|ran into|ran out;ran over|اتفاقی دیدم
+We've ___ milk.|run out of|run into;run away from|تموم کردیم
+___ the music! I love this song.|Turn up|Turn down;Turn out|صداش رو زیاد کن
+Please ___ the TV. I'm working.|turn down|turn up;turn into|صداش رو کم کردن
+I ___ in a small village.|grew up|grew out;grew on|بزرگ شدم
+Let's ___ what time the film starts.|find out|find up;look out|فهمیدن
+I'm tired. I want to ___.|lie down|lie up;lay off|دراز کشیدن
+He ___ the phone and said hello.|picked up|picked out;hung up|برداشت
+Don't ___! I'm still talking.|hang up|hang out;hang on|تلفن رو قطع کردن
+#B1
+become,became,become|شدن
+catch,caught,caught|گرفتن (تو هوا)
+draw,drew,drawn|کشیدن (نقاشی)
+fight,fought,fought|جنگیدن
+freeze,froze,frozen|یخ زدن
+grow,grew,grown|رشد کردن
+hide,hid,hidden|قایم شدن
+hit,hit,hit|زدن
+hold,held,held|تو دست گرفتن
+hurt,hurt,hurt|آسیب زدن
+lead,led,led|رهبری کردن
+lend,lent,lent|قرض دادن
+ride,rode,ridden|سوار شدن
+ring,rang,rung|زنگ زدن
+rise,rose,risen|بالا اومدن
+shake,shook,shaken|تکون دادن
+shoot,shot,shot|شلیک کردن
+shut,shut,shut|بستن
+spend,spent,spent|خرج کردن
+stand,stood,stood|ایستادن
+steal,stole,stolen|دزدیدن
+throw,threw,thrown|پرت کردن
+understand,understood,understood|فهمیدن
+wake,woke,woken|بیدار شدن
+We had to ___ the match because of rain.|call off|call on;call up|لغو کردن
+Don't ___ your homework until Sunday.|put off|put out;put on|عقب انداختن
+I can't ___ this noise!|put up with|put down to;come up with|تحمل کردن
+She ___ a great idea.|came up with|came down with;got away with|به فکرش رسید
+He ___ his father. Same eyes, same nose!|takes after|looks after;takes up|به کسی رفته
+The firemen ___ the fire.|put out|put off;put away|خاموش کردن
+I ___ these old photos in a box.|came across|came round;came about|اتفاقی پیدا کردم
+You need to ___ sugar.|cut down on|cut up with;cut out of|مصرفِ چیزی رو کم کردن
+He ___ smoking last year.|gave up|gave in;gave away|ترک کرد
+A thief ___ our house.|broke into|broke out;broke off|دزدکی وارد شد
+___! I'm almost ready.|Hang on|Hang up;Hang out|یه لحظه صبر کن
+Let's ___ at the café.|hang out|hang up;hang on|با هم وقت گذروندن
+She ___ the job offer.|turned down|turned up;turned in|رد کرد
+He ___ an hour late.|turned up|turned down;turned out|پیداش شد
+I'm ___ the holidays!|looking forward to|looking up to;looking back on|مشتاقِ چیزی بودن
+He ___ a story about aliens.|made up|made out;made off|از خودش درآورد
+I need to ___ my English before the trip.|brush up on|brush off;brush past|مرور کردن و راه انداختن
+They ___ a new business last year.|set up|set off;set out|راه انداختن
+We ___ at dawn to avoid the traffic.|set off|set up;set in|راه افتادیم
+#B2
+bend,bent,bent|خم کردن
+bite,bit,bitten|گاز گرفتن
+blow,blew,blown|فوت کردن
+burst,burst,burst|ترکیدن
+deal,dealt,dealt|سروکار داشتن
+dig,dug,dug|کندنِ زمین
+feed,fed,fed|غذا دادن
+hang,hung,hung|آویزون کردن
+lay,laid,laid|پهن کردن، چیدن
+lie,lay,lain|دراز کشیدن
+seek,sought,sought|جست‌وجو کردن
+shrink,shrank,shrunk|آب رفتن
+sink,sank,sunk|غرق شدن
+spread,spread,spread|پخش کردن
+stick,stuck,stuck|چسبیدن
+swear,swore,sworn|قسم خوردن
+sweep,swept,swept|جارو کردن
+swing,swung,swung|تاب خوردن
+tear,tore,torn|پاره کردن
+bear,bore,borne|تاب آوردن
+I'm trying to ___ how this works.|figure out|figure on;find over|سر درآوردن
+The company had to ___ fifty workers.|lay off|lay out;lay down|تعدیل کردن
+You can't ___ lying forever!|get away with|get along with;get round to|قسر در رفتن
+I never ___ painting the door.|got round to|got away with;got over|فرصتِ کاری رو پیدا کردن
+It took her months to ___ the shock.|get over|get across;get by|پشت سر گذاشتن
+He tried to ___ his idea, but nobody understood.|get across|get over;get through|منظور رو رسوندن
+We can ___ on one salary.|get by|get at;get across|زندگی رو گذروندن
+She ___ the flu last week.|came down with|came up with;came across|مریضی گرفت
+Stop ___ your little brother!|picking on|picking up;picking out|گیر دادن و اذیت کردن
+He ___ to be a famous actor.|turned out|turned up;turned into|معلوم شد که هست
+I ___ my grandmother. She's my hero.|look up to|look down on;look out for|احترام گذاشتن و الگو دونستن
+He ___ people who have less money.|looks down on|looks up to;looks forward to|از بالا نگاه می‌کنه
+They've ___ the old rules.|done away with|gone down with;come up with|برچیدن
+The deal ___ at the last minute.|fell through|fell off;fell for|به هم خورد
+He ___ her trick.|fell for|fell out;fell off|گول خورد
+I ___ with my best friend last week.|fell out|fell through;fell in|قهر کردم
+You should ___ your rights.|stand up for|stand out from;stand in for|از چیزی دفاع کردن
+Yellow shoes really ___.|stand out|stand up;stand in|تو چشم بودن
+Let's ___ the plan once more.|go over|go off;go under|مرور کردن
+The alarm ___ at three in the morning.|went off|went out;went over|به صدا دراومد
+#C1
+arise,arose,arisen|پیش اومدن
+bind,bound,bound|به هم بستن
+breed,bred,bred|پرورش دادن
+cling,clung,clung|محکم چسبیدن
+creep,crept,crept|آهسته خزیدن
+flee,fled,fled|فرار کردن
+forbid,forbade,forbidden|ممنوع کردن
+forgive,forgave,forgiven|بخشیدن
+grind,ground,ground|آسیاب کردن
+mislead,misled,misled|گمراه کردن
+overcome,overcame,overcome|غلبه کردن
+slide,slid,slid|سُر خوردن
+spin,spun,spun|چرخیدن
+sting,stung,stung|نیش زدن
+strike,struck,struck|ضربه زدن
+strive,strove,striven|سخت تلاش کردن
+tread,trod,trodden|پا گذاشتن
+undergo,underwent,undergone|از سر گذروندن
+withdraw,withdrew,withdrawn|عقب کشیدن
+wind,wound,wound|پیچیدن
+weave,wove,woven|بافتن
+The minister ___ the question.|brushed off|brushed up;brushed down|ندید گرفت
+Prices have ___ since May.|shot up|shot down;set up|یهو بالا رفتن
+They ___ the talks after an hour.|broke off|broke in;broke out|نصفه‌کاره قطع کردن
+They plan to ___ petrol cars by 2035.|phase out|phase in;figure out|کم‌کم حذف کردن
+I'll ___ my promise to help.|stand by|stand down;stand off|پای حرف موندن
+She ___ in tears when she heard.|broke down|broke off;broke out|زد زیر گریه
+I don't ___ his theory.|buy into|buy out;buy off|باور کردن
+The minister tried to ___ the crisis.|play down|play up;play along|کوچیک نشون دادن
+We need to ___ our spending.|rein in|reel off;ring in|مهار کردن
+I can't ___ what he's saying.|make out|make up;make off|تشخیص دادن
+The thieves ___ with the jewels.|made off|made out;made up|زدن و در رفتن
+He finally ___ the pressure and resigned.|gave in to|gave up on;fell in with|کوتاه اومد
+It all ___ money in the end.|boils down to|comes up to;runs up to|خلاصه می‌شه در
+She ___ his lies at once.|saw through|saw off;saw to|دستش رو خوند
+I'll ___ dinner. You rest.|see to|see off;see out|ترتیبِ کاری رو دادن
+He tends to ___ his own mistakes.|gloss over|pass out;get across|سرسری رد شدن از
+They ___ a deal after nine hours.|hammered out|hammered on;ruled out|با زحمت به توافق رسیدن
+Doctors have ___ a heart attack.|ruled out|ruled over;wiped off|منتفی دونستن
+He ___ the trip at the last minute.|backed out of|backed up to;got out|جا زد
+The company ___ a smaller rival.|took over|took after;took in|تصاحب کرد
+I was completely ___ by his story.|taken in|taken up;taken on|گول خوردن
+#C2
+beget,begot,begotten|به وجود آوردن
+beseech,besought,besought|التماس کردن
+foresee,foresaw,foreseen|پیش‌بینی کردن
+forgo,forwent,forgone|چشم پوشیدن از
+forsake,forsook,forsaken|رها کردن
+hew,hewed,hewn|تراشیدن با تبر
+partake,partook,partaken|سهیم شدن
+slay,slew,slain|کشتن (ادبی)
+sling,slung,slung|انداختن روی دوش
+slink,slunk,slunk|یواشکی در رفتن
+smite,smote,smitten|ضربه زدن (ادبی)
+sow,sowed,sown|کاشتن
+stride,strode,stridden|با قدمِ بلند رفتن
+string,strung,strung|نخ کردن
+swell,swelled,swollen|ورم کردن
+uphold,upheld,upheld|پشتیبانی کردن
+withhold,withheld,withheld|دریغ کردن
+withstand,withstood,withstood|تاب آوردن
+wring,wrung,wrung|چلوندن
+Her idea was ___ by the committee.|shot down|shot up;shut in|رد و له کردن
+He ___ his fortune in a year.|frittered away|set aside;put by|الکی به باد داد
+Let me ___ your offer for a day.|mull over|gloss over;skate over|سبک‌سنگین کردن
+He finally ___ the money he owed.|coughed up|owned up;let up|با اکراه پول داد
+I never really ___ opera.|took to|took after;took off|خوشم اومدن از
+The last few problems are being ___.|ironed out|iced over;wiped down|برطرف کردنِ گیرهای کوچیک
+The storm finally ___.|let up|let down;let on|آروم گرفت
+She knew the secret, but she didn't ___.|let on|let off;let up|بروز دادن
+He tried to ___ the copy as an original.|pass off|pass out;pass over|جا زدن به‌جای اصل
+My boss ___ me for being late.|laid into|laid out;broke into|بهم توپید
+We ___ the storm in a cave.|sat out|sat in;sat back|صبر کردن تا تموم بشه
+He was ___ for promotion again.|passed over|passed out;passed by|ندید گرفتن برای ترفیع
+They ___ a living from the dry land.|eke out|act out;sell out|به زور نون درآوردن
+The crowd ___ when it started to rain.|thinned out|thinned up;sold out|خلوت شد
+I finally ___ the courage to ask her.|plucked up|picked out;brought down|جرئت جمع کردم
+He ___ his speech with bad jokes.|padded out|pared down;pulled off|الکی کشش داد
+It looked impossible, but she ___ a miracle.|pulled off|pulled over;pulled out|از پسش براومد
+Good jobs are hard to ___ these days.|come by|come over;come round|گیر آوردن
+He ___ the idea of moving abroad.|toyed with|dealt with;did with|نه‌چندان جدی تو فکرش بود
+Don't be ___ by the price.|put off|put on;put over|از صرافت افتادن
+Let me ___ your number.|jot down|jut out;tone down|تند یادداشت کردن
+You should ___ your language.|tone down|tune in;track down|ملایم‌تر کردن
+It took years to ___ the thief.|track down|trail off;tone down|رد زدن و پیدا کردن

@@ -3,7 +3,7 @@
 // چیزی که همه می‌بینند: اسم مستعار، ظاهر آدمک و جایش در شهر. صدای گفت‌وگو قبل از بیرون رفتن از گوشی رمز می‌شود
 // (ECDH + AES-GCM) و دو طرف مستقیم به هم وصل نمی‌شوند، پس نشانی اینترنتی (IP) کسی به آن یکی نمی‌رسد.
 const Khat = (() => {
-const VER = '1', ROOT = 'porharf/' + VER + '/', CAP = 16;
+const VER = '2', ROOT = 'porharf/' + VER + '/', CAP = 16;
 const BROKERS = [['wss://public.cloud.shiftr.io', 'public', 'public'], ['wss://broker.emqx.io:8084/mqtt'], ['wss://broker.hivemq.com:8884/mqtt']];
 const E = new TextEncoder, U = new TextDecoder, code = n => { const a = crypto.getRandomValues(new Uint8Array(n)); return [...a].map(v => 'abcdefghijklmnopqrstuvwxyz234567'[v & 31]).join('') };
 const b64 = u => btoa(String.fromCharCode(...u)), un64 = s => Uint8Array.from(atob(s), c => c.charCodeAt(0));
@@ -45,7 +45,7 @@ const clean = s => [...String(s ?? '').replace(/[^\p{L}\p{M}\p{N}\u200c ]/gu, ''
 const int = (v, a, b) => Number.isInteger(v) && v >= a && v <= b ? v : a, num = (v, m) => Number.isFinite(v) ? Math.max(-m, Math.min(m, v)) : 0;
 function norm(d) {
   if (!d || typeof d !== 'object' || !Array.isArray(d.l) || !Array.isArray(d.p)) return null;
-  return { n: clean(d.n) || 'مسافر', l: [int(d.l[0], 0, 3), int(d.l[1], 0, 5), int(d.l[2], 0, 6), int(d.l[3], 0, 7), int(d.l[4], 0, 8)], p: [num(d.p[0], 60), num(d.p[1], 60), num(d.p[2], 7), num(d.p[3], 9), num(d.p[4], 9)], s: int(d.s, 0, 2), o: d.o === 1, b: int(d.b, 0, 10) };
+  return { n: clean(d.n) || 'مسافر', l: [int(d.l[0], 0, 3), int(d.l[1], 0, 10), int(d.l[2], 0, 6), int(d.l[3], 0, 9), int(d.l[4], 0, 11)], p: [num(d.p[0], 60), num(d.p[1], 60), num(d.p[2], 7), num(d.p[3], 9), num(d.p[4], 9)], s: int(d.s, 0, 2), o: d.o === 1, b: int(d.b, 0, 19) };
 }
 
 function start(uid, cb) { // cb: change(), ask(call), open می‌گوید الان می‌شود دعوت گرفت یا نه

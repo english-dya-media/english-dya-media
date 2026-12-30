@@ -1,0 +1,156 @@
+#A1
+I have a small house.|من یه خونه‌ی کوچیک دارم.
+Where is my phone?|گوشیم کجاست؟
+She likes green tea.|اون چای سبز دوست داره.
+We are from Iran.|ما اهل ایرانیم.
+Can you help me, please?|می‌شه لطفاً کمکم کنی؟
+My brother is very tall.|برادرم خیلی قدبلنده.
+I don't eat meat.|من گوشت نمی‌خورم.
+What time is it now?|الان ساعت چنده؟
+They live near the park.|اون‌ها نزدیک پارک زندگی می‌کنن.
+It is very cold today.|امروز هوا خیلی سرده.
+How much is this hat?|این کلاه چنده؟
+He goes to work by bus.|اون با اتوبوس می‌ره سر کار.
+I want a glass of water.|یه لیوان آب می‌خوام.
+There is a cat on the roof.|یه گربه رو پشت‌بومه.
+Do you have any questions?|سؤالی داری؟
+My mother is a good cook.|مامانم آشپز خوبیه.
+I get up at six every day.|من هر روز ساعت شیش بیدار می‌شم.
+Please open the window.|لطفاً پنجره رو باز کن.
+She can play the piano.|اون می‌تونه پیانو بزنه.
+We don't have much time.|وقت زیادی نداریم.
+Is this your red bag?|این کیف قرمز مال توئه؟
+I am not hungry now.|الان گرسنه‌م نیست.
+The children are in the garden.|بچه‌ها تو باغن.
+What do you do on Fridays?|جمعه‌ها چی کار می‌کنی؟
+My favourite colour is blue.|رنگ مورد علاقه‌م آبیه.
+#A2
+I went to the market yesterday.|دیروز رفتم بازار.
+She is taller than her mother.|اون از مامانش قدبلندتره.
+Did you see the new film?|فیلم جدید رو دیدی؟
+We are going to visit Shiraz.|قراره بریم شیراز رو ببینیم.
+I was sleeping when you called.|وقتی زنگ زدی خواب بودم.
+You should drink more water.|باید بیشتر آب بخوری.
+It was the best day of my life.|بهترین روز زندگیم بود.
+He has never been to Paris.|اون هیچ‌وقت پاریس نرفته.
+I have to finish this work today.|باید این کار رو امروز تموم کنم.
+If it rains, we will stay home.|اگه بارون بیاد، خونه می‌مونیم.
+They didn't know the right answer.|جواب درست رو نمی‌دونستن.
+What were you doing last night?|دیشب داشتی چی کار می‌کردی؟
+This bag is too heavy for me.|این کیف برام زیادی سنگینه.
+I will call you after dinner.|بعد از شام بهت زنگ می‌زنم.
+She speaks English very well.|اون انگلیسی رو خیلی خوب حرف می‌زنه.
+We need a few more chairs.|چند تا صندلی دیگه لازم داریم.
+How long have you lived here?|چند وقته این‌جا زندگی می‌کنی؟
+He forgot to lock the door.|یادش رفت در رو قفل کنه.
+My phone is not as good as yours.|گوشی من به خوبی مال تو نیست.
+I bought a present for my sister.|برای خواهرم کادو خریدم.
+Can you tell me the way to the station?|می‌شه راه ایستگاه رو بهم بگی؟
+There were a lot of people there.|اون‌جا خیلی آدم بود.
+She is looking for a new job.|دنبال یه کار جدیده.
+I usually walk to work.|معمولاً پیاده می‌رم سر کار.
+We had dinner in a small restaurant.|تو یه رستوران کوچیک شام خوردیم.
+#B1
+I have been learning English for two years.|دو ساله دارم انگلیسی یاد می‌گیرم.
+If I had more money, I would buy a car.|اگه پول بیشتری داشتم، ماشین می‌خریدم.
+She told me that she was tired.|بهم گفت خسته‌ست.
+The house was built a hundred years ago.|این خونه صد سال پیش ساخته شد.
+Do you know where the nearest bank is?|می‌دونی نزدیک‌ترین بانک کجاست؟
+I am used to getting up early.|به زود بیدار شدن عادت دارم.
+He asked me if I could help him.|ازم پرسید می‌تونم کمکش کنم یا نه.
+We had already eaten when they arrived.|وقتی رسیدن، ما غذامون رو خورده بودیم.
+You don't have to pay for this.|لازم نیست برای این پول بدی.
+I wish I could stay longer.|کاش می‌تونستم بیشتر بمونم.
+The film was so boring that I fell asleep.|فیلم اون‌قدر خسته‌کننده بود که خوابم برد.
+She is looking forward to seeing you.|مشتاقه ببیندت.
+It depends on what you want to do.|بستگی داره بخوای چی کار کنی.
+I haven't decided what to wear yet.|هنوز تصمیم نگرفتم چی بپوشم.
+That is the man whose car was stolen.|اون همون آقاییه که ماشینش رو دزدیدن.
+You had better take an umbrella with you.|بهتره با خودت چتر ببری.
+Although it was late, nobody was tired.|با این‌که دیر بود، هیچ‌کس خسته نبود.
+Let me know as soon as you get there.|همین که رسیدی خبرم کن.
+He must be at home because the lights are on.|حتماً خونه‌ست، چون چراغ‌ها روشنه.
+I would rather stay at home tonight.|ترجیح می‌دم امشب خونه بمونم.
+The more you practise, the better you get.|هر چی بیشتر تمرین کنی، بهتر می‌شی.
+She has just finished writing her first book.|تازه نوشتن اولین کتابش رو تموم کرده.
+We ran out of time before the last question.|قبل از سؤال آخر وقتمون تموم شد.
+Could you speak a little more slowly, please?|می‌شه لطفاً یه کم آروم‌تر حرف بزنین؟
+It is worth spending more time on this.|ارزشش رو داره بیشتر روش وقت بذاری.
+#B2
+If I had known the truth, I would have told you.|اگه حقیقت رو می‌دونستم، بهت می‌گفتم.
+You should have asked me before buying it.|باید قبل از خریدنش ازم می‌پرسیدی.
+By next year, we will have paid for the house.|تا سال دیگه پول خونه رو داده‌ایم.
+I would appreciate it if you replied soon.|ممنون می‌شم زود جواب بدی.
+Not only was it cheap, but it was also delicious.|نه‌تنها ارزون بود، خوشمزه هم بود.
+He is said to be the richest man in town.|می‌گن پولدارترین آدم شهره.
+It is no use crying about something you can't change.|گریه کردن برای چیزی که نمی‌تونی عوضش کنی فایده نداره.
+I can't imagine living anywhere else.|نمی‌تونم تصور کنم جای دیگه‌ای زندگی کنم.
+She managed to finish the race despite her injury.|با وجود آسیب‌دیدگی‌ش تونست مسابقه رو تموم کنه.
+What surprised me most was his calm voice.|چیزی که بیشتر از همه غافلگیرم کرد صدای آرومش بود.
+The sooner we leave, the less traffic there will be.|هر چی زودتر راه بیفتیم، ترافیک کمتره.
+I'm thinking of having my hair cut short.|تو فکرم موهام رو کوتاه کنم.
+There is no point in arguing with him.|بحث کردن باهاش فایده‌ای نداره.
+He spoke as if he had seen a ghost.|یه جوری حرف می‌زد انگار روح دیده.
+We might as well walk, since the bus is late.|حالا که اتوبوس دیر کرده، بهتره پیاده بریم.
+I didn't mean to hurt your feelings.|نمی‌خواستم ناراحتت کنم.
+She pretended not to hear what I said.|وانمود کرد حرفم رو نشنیده.
+It turned out that we had met before.|معلوم شد قبلاً هم رو دیده بودیم.
+Whatever you decide, I will support you.|هر تصمیمی بگیری، پشتتم.
+I have no intention of giving up now.|اصلاً قصد ندارم الان تسلیم بشم.
+They were about to leave when it started raining.|داشتن راه می‌افتادن که بارون گرفت.
+You can keep it as long as you take care of it.|تا وقتی مواظبش باشی می‌تونی نگهش داری.
+I'm not in the mood for jokes right now.|الان حال شوخی ندارم.
+He ended up paying twice as much as I did.|آخرش دو برابر من پول داد.
+The problem is not what he said but how he said it.|مشکل حرفش نیست، طرز گفتنشه.
+#C1
+Had I known, I would never have agreed to it.|اگه می‌دونستم، هرگز قبول نمی‌کردم.
+Little did we know how hard the journey would be.|اصلاً نمی‌دونستیم سفر چقدر سخت می‌شه.
+It is high time someone did something about this noise.|دیگه وقتشه یکی یه فکری به حال این سروصدا بکنه.
+No matter what happens, you can always count on me.|هر اتفاقی بیفته، همیشه می‌تونی رو من حساب کنی.
+She is by far the most talented writer of her generation.|اون با اختلاف بااستعدادترین نویسنده‌ی نسل خودشه.
+I have come to realise that money isn't everything.|کم‌کم فهمیدم که پول همه‌چیز نیست.
+Under no circumstances should you open this door.|تحت هیچ شرایطی نباید این در رو باز کنی.
+His speech left a lasting impression on everyone present.|سخنرانیش اثر موندگاری روی همه‌ی حاضرها گذاشت.
+The sheer size of the crowd took us by surprise.|بزرگی جمعیت غافلگیرمون کرد.
+We need to weigh the risks against the benefits.|باید خطرها رو با فایده‌ها سبک‌سنگین کنیم.
+What he lacks in experience, he makes up for in energy.|کمبود تجربه‌ش رو با انرژیش جبران می‌کنه.
+It never occurred to me that he might be lying.|اصلاً به ذهنم نرسید که ممکنه دروغ بگه.
+The decision is bound to cause some controversy.|این تصمیم حتماً جنجال درست می‌کنه.
+She spoke with such confidence that nobody questioned her.|با چنان اعتمادبه‌نفسی حرف زد که کسی به حرفش شک نکرد.
+I would sooner walk home than ask him for a lift.|ترجیح می‌دم پیاده برم خونه تا ازش بخوام برسوندم.
+Far from being angry, he actually thanked me.|نه‌تنها عصبانی نشد، تازه ازم تشکر هم کرد.
+The theory has yet to be proved beyond doubt.|این نظریه هنوز بی‌چون‌وچرا ثابت نشده.
+Given the circumstances, you handled it remarkably well.|با توجه به شرایط، خیلی خوب از پسش براومدی.
+He has a tendency to exaggerate his own problems.|عادت داره مشکلات خودش رو بزرگ کنه.
+Nothing could be further from the truth.|این حرف زمین تا آسمون با حقیقت فرق داره.
+They went to great lengths to keep it a secret.|برای مخفی نگه داشتنش هر کاری کردن.
+The longer you wait, the harder it will become.|هر چی بیشتر صبر کنی، سخت‌تر می‌شه.
+We are hardly in a position to criticise others.|ما اصلاً تو جایگاهی نیستیم که از بقیه ایراد بگیریم.
+Only then did I understand what she had meant.|تازه اون موقع فهمیدم منظورش چی بود.
+I could not help noticing how quiet the street was.|نمی‌شد متوجه نشم که خیابون چقدر ساکته.
+#C2
+Try as I might, I cannot bring myself to forgive him.|هر کاری می‌کنم نمی‌تونم خودم رو راضی کنم ببخشمش.
+Be that as it may, the decision is not mine to make.|به هر حال، تصمیمش با من نیست.
+So subtle was the change that hardly anyone noticed it.|تغییر اون‌قدر ظریف بود که تقریباً کسی متوجهش نشد.
+The novel is as much about memory as it is about love.|این رمان همون‌قدر که درباره‌ی عشقه، درباره‌ی خاطره هم هست.
+He is not so much arrogant as painfully shy.|اون بیشتر از این‌که مغرور باشه، بدجوری خجالتیه.
+Were it not for your patience, none of this would exist.|اگه صبر تو نبود، هیچ‌کدوم از این‌ها وجود نداشت.
+She has an uncanny ability to read people's minds.|توانایی عجیبی تو خوندن ذهن آدم‌ها داره.
+The evidence, such as it is, points to the opposite conclusion.|مدارک، همین قدری که هست، نتیجه‌ی برعکس رو نشون می‌ده.
+It would be remiss of me not to mention her contribution.|کوتاهیه اگه به سهم اون اشاره نکنم.
+For all its faults, the plan is still worth a try.|با همه‌ی ایرادهاش، این نقشه باز هم ارزش امتحان کردن داره.
+I wouldn't put it past him to sell his own grandmother.|ازش بعید نیست مادربزرگ خودش رو هم بفروشه.
+The truth is seldom as simple as we would like it to be.|حقیقت کمتر به اون سادگیه که ما دلمون می‌خواد.
+Nobody could have foreseen the chaos that was to follow.|هیچ‌کس نمی‌تونست آشوبی رو که قرار بود بیاد پیش‌بینی کنه.
+His silence spoke louder than any apology could have.|سکوتش از هر عذرخواهی‌ای گویاتر بود.
+She dismissed the rumours out of hand, as well she might.|شایعه‌ها رو درجا رد کرد، حق هم داشت.
+We would do well to remember how quickly fortunes change.|خوبه یادمون باشه روزگار چقدر زود عوض می‌شه.
+Such was the force of the storm that trees were uprooted.|طوفان اون‌قدر شدید بود که درخت‌ها از ریشه دراومدن.
+The proposal was met with a mixture of awe and disbelief.|پیشنهاد با ترکیبی از حیرت و ناباوری روبه‌رو شد.
+No sooner had I sat down than the doorbell rang.|هنوز ننشسته بودم که زنگ در رو زدن.
+He writes with a clarity that borders on genius.|با چنان شفافیتی می‌نویسه که پهلو به نبوغ می‌زنه.
+The past has a way of catching up with you.|گذشته آخرش یه جوری یقه‌ی آدم رو می‌گیره.
+I am inclined to think that both sides are mistaken.|به نظرم هر دو طرف اشتباه می‌کنن.
+Let us not lose sight of what brought us here.|بیایین یادمون نره چی ما رو به این‌جا رسوند.
+If anything, the second version is even more confusing.|نسخه‌ی دوم بهتر که نشده هیچ، گیج‌کننده‌تر هم هست.
+It remains to be seen whether the truce will hold.|باید دید آتش‌بس دووم می‌آره یا نه.
