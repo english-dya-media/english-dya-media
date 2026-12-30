@@ -92,12 +92,12 @@ svg{display:block}
 </style>
 <div id="hud" hidden>
   <button id="bPause" class="ib" aria-label="توقف بازی"><svg viewBox="0 0 24 24" fill="#fff"><rect x="5" y="4" width="5" height="16" rx="1.500"/><rect x="14" y="4" width="5" height="16" rx="1.500"/></svg></button>
-  <div id="mid"><div id="meter" role="timer" aria-label="ثانیه‌های فرار"></div><div id="cost">قبض گاز: <b id="costV">۰</b> تومن</div></div>
+  <div id="mid"><div id="meter" role="timer" aria-label="ثانیه‌های فرار"></div><div class="rw"><div id="cost">قبض گاز: <b id="costV">۰</b> تومن</div><div id="kH"></div></div></div>
   <button class="ib mute" aria-label="صدا"></button>
 </div>
 <!-- آیفون تصویری: داخل قاب، تصویر دوربینِ دم در روی همان canvas کشیده می‌شود -->
 <style>
-#door{direction:ltr;position:fixed;left:12px;top:calc(106px + var(--sat));pointer-events:none;z-index:2}
+#door{direction:ltr;position:fixed;left:12px;top:calc(118px + var(--sat));pointer-events:none;z-index:2}
 #door .scr{position:relative;width:160px;height:206px;border:solid #eef2f5;border-width:9px 9px 31px;border-radius:20px;box-shadow:0 4px 0 #9aa5ae,0 14px 26px #2a040a88,inset 0 0 0 2px #16161d,inset 0 0 26px #0b1a2a88;background:repeating-linear-gradient(0deg,#ffffff14 0 1px,transparent 1px 3px)}
 #door b,#door p{direction:rtl}#door b{position:absolute;bottom:-28px;right:4px;font-size:14px;font-weight:800;color:#2b3238}
 #door .scr::after{content:"";position:absolute;bottom:-20px;left:4px;width:10px;height:10px;border-radius:50%;background:#e8263a;animation:led .4s steps(2) infinite}@keyframes led{50%{background:#ffb3bb}}
@@ -110,6 +110,27 @@ svg{display:block}
 <div id="stick"><i></i></div>
 <button id="act" hidden></button>
 <button id="skip" hidden>رد کن</button>
+
+<!-- سکه: کیفِ مشترکِ همه‌ی بازی‌ها (lib/kif.js)، وسیله‌های پیش از روشن کردن بخاری، و «پولش رو بده» -->
+<style>
+:root{--kif-pill:#5e0d1cf0;--kif-num:#ffd48a;--kif-pill-ink:#4a0915;--kif-bg:#fff3d6;--kif-ink:#2a1016;--kif-acc:var(--khor);--kif-dim:#3a0711d9}
+#kS{position:fixed;left:14px;top:calc(8px + var(--sat));z-index:4}#kS[hidden]{display:none}#mid .rw{display:flex;align-items:center;gap:6px}#mid .kif{height:34px;min-width:60px;font-size:21px;padding:0 11px 0 6px}#mid .kif .kif-c{width:23px;height:23px}@media (max-height:480px){#mid{flex-direction:row}}
+#gear{position:fixed;left:12px;top:calc(116px + var(--sat));display:grid;gap:9px;width:78px}
+#gear button{position:relative;display:grid;justify-items:center;gap:1px;padding:7px 2px 6px;border-radius:17px;background:#5e0d1ce6;box-shadow:inset 0 -3px 0 #38060f;font:800 13px/1.3 Vazirmatn,Tahoma,sans-serif}#gear button>svg:first-child{width:38px;height:38px}
+#gear em{display:flex;align-items:center;gap:3px;font:400 18px/1.1 var(--disp);color:#ffd48a}#gear em .kif-c{width:17px;height:17px}#gear .ok{background:#0b6f6b;box-shadow:inset 0 -3px 0 #074a47;cursor:default}#gear .ok em{color:#d9fbf6;font-size:16px}#gear .far em{opacity:.6}#gear button:active{transform:translateY(2px)}
+#deal{display:grid;align-content:end;justify-items:center;padding:0 18px calc(26px + var(--sab));background:linear-gradient(transparent 42%,#3a0711e6 82%)}
+#deal>div{width:min(400px,100%);display:grid;gap:11px;text-align:center;animation:up .3s cubic-bezier(.2,.9,.3,1)}@keyframes up{0%{transform:translateY(50%);opacity:0}}
+#deal h2{font:400 34px/1.15 var(--disp)}#deal p{font-size:16.5px;font-weight:700;text-wrap:balance}#deal .big{display:flex;align-items:center;justify-content:center;gap:9px}#deal .big .kif-c{width:32px;height:32px}
+#dT{height:7px;border-radius:9px;background:#ffffff2e;overflow:hidden}#dT i{display:block;height:100%;background:var(--khor);transform-origin:right}
+.sk{display:flex;align-items:center;gap:8px;margin:8px 16px 0;padding:5px 12px 5px 5px;background:#fff0c9;border-radius:9px;font-size:14px;font-weight:700;line-height:1.55}.sk p{flex:1;display:flex;flex-wrap:wrap;gap:0 11px}.sk p b{font-weight:900;font-size:16px;direction:ltr;unicode-bidi:isolate}.sk .y b{color:#17683a}.sk .n b{color:#b3261a}.sk .kif{flex:none;height:40px;font-size:22px}.sk .kif .kif-c{width:24px;height:24px}.sk .kif span{font-size:16px;padding-inline:9px}
+@media (max-width:350px){.sk{margin-inline:10px;font-size:13px}.sk p{gap:0 8px}#gear{width:70px}}
+@media (max-height:480px){#gear{grid-auto-flow:column;width:auto;top:calc(68px + var(--sat))}#gear button{width:74px}}
+@media (min-aspect-ratio:1/1){#deal{align-content:center;justify-items:start;padding:0 max(4vw,env(safe-area-inset-left,0px));background:linear-gradient(90deg,#3a0711e6 22%,transparent 64%);direction:ltr}#deal>div{direction:rtl;width:min(340px,42vw)}}
+@media (max-height:640px){#bill h3,#bill ol{display:none}}@media (max-width:350px){.pay{font-size:12.5px;padding-inline:8px;white-space:nowrap}.pay b{font-size:15px}}
+</style>
+<div id="kS"></div>
+<div id="gear" hidden></div>
+<section id="deal" hidden><div role="dialog" aria-label="ادامه با سکه"><h2>گیر افتادی!</h2><p>پولش رو بدی، ولت می‌کنه. رکوردت هم از همین‌جا ادامه پیدا می‌کنه.</p><button id="dGo" class="big"></button><button id="dNo" class="sub">نه، ببر منو</button><div id="dT"><i></i></div></div></section>
 
 <!-- صفحه‌ی شروع: نام بازی -->
 <style>
@@ -172,6 +193,7 @@ svg{display:block}
     <p class="nick" id="rN"></p>
     <dl><div><dt>محل دستگیری</dt><dd id="rP"></dd></div><div><dt>مسافت</dt><dd id="rM"></dd></div><div><dt>دمپایی خوردی</dt><dd id="rH"></dd></div></dl>
     <div class="pay"><span>قابل پرداخت، همین الان</span><b id="rC"></b></div>
+    <div class="sk" id="kB"><p id="rK"></p></div>
     <h3>رکوردهای تو</h3><ol id="rL"></ol>
   </div>
   <button id="bStory" class="sub"><svg viewBox="0 0 24 24" fill="none" stroke="#e85d04" stroke-width="2.200" stroke-linecap="round"><circle cx="12" cy="12" r="9.500" stroke-dasharray="4.200 3.260"/><path d="M12 8v8M8 12h8"/></svg><span>رکوردت رو استوری کن</span></button>
@@ -1043,7 +1065,7 @@ const player = new Actor({
   scale: 1.13, hipY: .42, neckY: .44, shX: .215, shY: .36, armL: .16, legX: .095, legL: .2, r: .3,
   torso: (b, d) => { b.ball(HOOD, .235, 0, .22, 0, { sy: 1.12, sz: .88 }); b.cyl(HOOD2, .2, .215, .1, 0, .0, 0); d.box(HOOD2, .22, .11, .03, 0, .09, .2, { r: .015, rx: .1 }); for (const y of [.25, .315]) d.torus('#f6f3e8', .222, .017, 0, y, 0, { rx: PI / 2, sy: .9 }); b.torus('#e8463a', .13, .055, 0, .42, .01, { rx: PI / 2 }); b.box('#e8463a', .09, .24, .045, .08, .17, .2, { rx: .08, rz: .1, r: .02 }); d.box('#ffffff', .094, .035, .05, .087, .21, .206, { rx: .08, rz: .1 }); },
   head: (b, d) => {
-    b.ball(SKIN, .27, 0, .21, 0, { sy: .98, s: 18 }); b.dome(HAT, .29, 0, .245, -.012, { a: .5, rx: -.2, sy: 1.02 }); b.torus('#ff9310', .264, .05, 0, .275, -.03, { rx: PI / 2 - .2 }); b.ball('#ffffff', .1, 0, .565, -.09, { s: 12 }); for (const q of [-1, 1]) b.ball(SKIN2, .05, q * .265, .19, 0, { s: 8 });
+    b.ball(SKIN, .27, 0, .21, 0, { sy: .98, s: 18 }); for (const q of [-1, 1]) b.ball(SKIN2, .05, q * .265, .19, 0, { s: 8 });
     for (const a of [-.62, -.2, .2, .62]) d.ball('#3a2018', .062, sin(a) * .222, .292, cos(a) * .222, { sy: .62, s: 8 });
     for (const q of [-1, 1]) { d.ball('#1d1216', .05, q * .098, .185, .236, { sy: 1.45, sz: .5, s: 12 }); d.ball('#ffffff', .018, q * .098 + .016, .222, .26, { sz: .5, s: 6 }); d.ball('#ffffff', .009, q * .098 - .014, .165, .262, { sz: .5, s: 5 }); d.ball('#ff8d7c', .042, q * .178, .115, .196, { sz: .4, sy: .7, s: 8 }); }
     d.ball('#f58a72', .026, 0, .135, .268, { s: 8 });
@@ -1052,6 +1074,30 @@ const player = new Actor({
   leg: b => { b.cap('#4a4468', .085, .1, 0, -.09, 0); }, shin: (b, d) => { b.cap('#4a4468', .078, .07, 0, -.05, 0); b.cyl('#ffffff', .07, .07, .07, 0, -.17, 0, { s: 10 }); b.ball('#ffffff', .083, 0, -.18, .045, { sy: .62, sz: 1.5, s: 10 }); d.ball('#e8463a', .062, 0, -.182, .125, { sy: .7, s: 8 }); d.torus('#e8463a', .071, .008, 0, -.13, 0, { rx: PI / 2 }); },
 });
 player.mouth = part(player.head, 0, .06, .246, b => b.ball('#8a1c26', .038, 0, 0, 0, { sy: .8, sz: .5, s: 10 }), M.char, false);
+
+/* ---------- کلاه‌های بازیکن: با سکه خریده می‌شوند. هر کلاه روی خطِ پیشانی ساخته می‌شود (y=0) و کمی به عقب خم است ---------- */
+const beanie = (c, c2, p) => b => { b.dome(c, .29, 0, -.005, .018, { a: .5, rx: -.06, sy: 1.02 }); b.torus(c2, .264, .05, 0, .025, 0, { rx: PI / 2 - .06 }); b.ball(p, .1, 0, .32, -.02, { s: 12 }); };
+const mop = b => b.dome('#3a2018', .278, 0, -.03, .005, { a: .5, rx: -.1 }); // موی زیر کلاه‌های کوچک
+const HATS = { // [اسم، قیمت، شکل]
+  kola: ['کلاهِ خودم', 0, beanie(HAT, '#ff9310', '#ffffff')],
+  mangoole: ['منگوله‌ای', 25, beanie('#e8463a', '#ffffff', '#12a79c')],
+  makhroot: ['مخروطِ خیابون', 45, (b, d) => { mop(b); b.box('#d9541a', .56, .045, .56, 0, .07, 0, { r: .02 }); b.cyl('#ff7420', .045, .21, .52, 0, .11, 0, { s: 18 }); b.cyl('#ffffff', .108, .15, .13, 0, .29, 0, { s: 18 }); }],
+  ghablame: ['قابلمه', 70, (b, d) => { b.cyl('#e2483c', .29, .3, .27, 0, -.02, 0, { s: 20 }); b.torus('#f6ead2', .3, .024, 0, -.01, 0, { rx: PI / 2 }); b.cyl('#b8332a', .27, .29, .025, 0, .25, 0, { s: 20 }); for (const q of [-1, 1]) b.torus('#2b2b33', .062, .022, q * .33, .12, 0, { ry: PI / 2, sy: .8 }); for (let i = 0; i < 9; i++) d.ball('#ffffff', .027, cos(i * .7) * .295, .07 + (i % 2) * .1, sin(i * .7) * .295, { s: 8 }); }],
+  hendoone: ['هندونه', 100, (b, d) => { b.dome((x, y, z) => floor((atan2(z, x) / TAU + .5) * 8 + .01) % 2 ? '#1c6b33' : '#58b54e', .315, 0, -.03, 0, { a: .5 }); b.torus('#f4fbe9', .288, .034, 0, -.02, 0, { rx: PI / 2 }); b.torus('#ee3b4b', .262, .03, 0, -.045, 0, { rx: PI / 2 }); b.cyl('#6b4a22', .014, .02, .07, 0, .275, 0, { s: 7, rz: .4 }); }],
+  masoud: ['کلاهِ خودِ مسعود', 150, (b, d) => { mop(b); b.dome('#2b2d47', .335, 0, .04, -.03, { a: .5, sy: .62 }); b.cyl('#22233a', .285, .275, .09, 0, -.015, 0, { s: 20 }); b.ball('#1a1b2e', .2, 0, .02, .235, { sy: .13, sz: .72 }); d.ball('#1a1b2e', .03, 0, .25, -.03, { sy: .6, s: 8 }); }],
+  bokhari: ['بخاری', 220, (b, d) => { mop(b); b.box('#8a4a24', .56, .3, .28, 0, .13, 0, { r: .04 }); b.box('#5d2f14', .61, .045, .33, 0, .42, 0, { r: .02 }); d.box('#3a1a0c', .44, .21, .02, 0, .175, .136); for (let i = 0; i < 6; i++) d.box(i % 2 ? '#ff7a1c' : '#ffc04a', .05, .17, .02, -.165 + i * .066, .195, .146); b.cyl('#cfd4d8', .045, .045, .22, .15, .46, -.05, { s: 12 }); b.cyl('#eef1f3', .078, .05, .05, .15, .66, -.05, { s: 12 }); }],
+  taj: ['تاج', 320, (b, d) => { mop(b); b.cyl('#ffc928', .245, .235, .13, 0, .09, 0, { s: 22 }); b.torus('#e08a00', .24, .022, 0, .1, 0, { rx: PI / 2 }); for (let i = 0; i < 7; i++) { const a = i / 7 * TAU, x = sin(a) * .222, z = cos(a) * .222; b.cone('#ffc928', .062, .17, x, .2, z, { s: 6 }); b.ball('#fff3a6', .032, x, .385, z, { s: 8 }); d.ball(['#e8263a', '#12a79c'][i % 2], .034, sin(a) * .245, .155, cos(a) * .245, { s: 8 }); } }],
+};
+const crownOf = (parent, id, mat = M.char) => { const g = part(parent, 0, .25, -.03, (HATS[id] || HATS.kola)[2], mat); g.rotation.x = -.14; return g; };
+let hat = crownOf(player.head, 'kola');
+const wear = id => { player.head.remove(hat); hat = crownOf(player.head, id); };
+/* عکس کوچک هر کلاه روی سرِ خودِ بازیکن، برای مغازه */
+function hatPics() {
+  const S = new T3.Scene(), C2 = new T3.PerspectiveCamera(22, 1, .1, 20), mat = new T3.MeshLambertMaterial({ vertexColors: true }), px = 180, cv = document.createElement('canvas'), g2 = cv.getContext('2d'), L = new T3.DirectionalLight('#fff3df', 2.3), out = {}, sh = renderer.shadowMap.enabled; cv.width = cv.height = px;
+  S.add(new T3.HemisphereLight('#ffffff', '#d2a68f', 2.5), L); L.position.set(-2, 3, 4); renderer.shadowMap.enabled = false; renderer.setPixelRatio(1); renderer.setSize(px, px, false); renderer.setClearColor(0, 0);
+  for (const id in HATS) { const h = part(S, 0, 0, 0, player.d.head, mat); part(h, 0, .06, .246, b => b.ball('#8a1c26', .038, 0, 0, 0, { sy: .8, sz: .5, s: 10 }), mat, false); crownOf(h, id, mat); h.rotation.set(.16, -.38, 0); h.updateMatrixWorld(true); const q = new T3.Box3().setFromObject(h), m = q.getCenter(new T3.Vector3()), z = q.getSize(new T3.Vector3()); C2.position.set(m.x, m.y + .12, m.z + max(z.x, z.y) * .5 / Math.tan(11 * PI / 180) * 1.1 + z.z * .3); C2.lookAt(m); renderer.render(S, C2); g2.clearRect(0, 0, px, px); g2.drawImage(renderer.domElement, 0, 0, px, px); out[id] = cv.toDataURL('image/webp', .9); S.remove(h); }
+  renderer.shadowMap.enabled = sh; resize(); return out;
+}
 
 /* ---------- آقا مسعود، صاحب‌خونه (شخصیت خیالی): کلاه نقاب‌دار و کت‌وشلوار سرمه‌ای، پیراهن سفید دکمه‌دار، ته‌ریش سفید ---------- */
 const NAVY = '#333552', NAVY2 = '#22233a', NAVY0 = '#141526', SHIRT = 'shirt', SHIRT2 = '#a9abbd', JAW = '#cdc2bc', RING = '#ebe2dc', HAIR = '#7d7573', FACE = '#ffc595', FACE2 = '#de9a70';
@@ -1344,6 +1390,9 @@ const SFX = (() => {
     slip: go((t, x, z) => { const v = vol(x, z); tone(1300, t, .55, { to: 260, p: .2 * v, type: 'sine' }); tone(90, t + .55, .25, { to: 40, p: .7 * v, type: 'sine' }); noise(t + .55, .12, { f: 500, p: .5 * v }); }),
     tea: go(t => [69, 72, 76, 81].forEach((n, i) => tone(hz(n), t + i * .06, .4, { p: .22 }))),
     pick: go(t => { tone(520, t, .08, { to: 780, p: .25 }); tone(780, t + .07, .1, { to: 1040, p: .2 }); }),
+    coin: go((t, i = 0) => { const f = hz(83 + [0, 2, 4, 7, 9, 12][min(5, i)]); tone(f, t, .06, { type: 'square', lp: 5200, p: .07 }); tone(f * 1.335, t + .05, .3, { type: 'square', lp: 5200, p: .08 }); }),
+    cash: go(t => { for (let i = 0; i < 4; i++) { tone(2100 - i * 190, t + i * .055, .07, { p: .1 }); noise(t + i * .055, .03, { f: 5200, q: 2, p: .16 }); } }),
+    poor: go(t => { tone(230, t, .1, { p: .2 }); tone(170, t + .1, .16, { p: .2 }); }),
     drop: go(t => { noise(t, .1, { f: 700, q: 2, p: .4 }); tone(260, t, .1, { to: 150, p: .3 }); }),
     level: go(t => { [57, 58, 57, 62].forEach((n, i) => tone(hz(n), t + i * .09, .16, { type: 'sawtooth', lp: 1500, p: .2 })); }),
     caught: go(t => { tone(700, t, .5, { to: 90, p: .3, type: 'sawtooth', lp: 1400 }); }),
@@ -1404,9 +1453,9 @@ const Story = {
 };
 /* ---------- رکوردها: فوری در همین مرورگر، ماندگار در حساب کاربر (اگر در دسترس باشد) ---------- */
 const Store = {
-  key: 'bokhari-records-v1', runs: [], plays: 0, muted: false, tips: {}, ref: null, busy: false, dirty: false,
-  load() { try { const d = JSON.parse(localStorage.getItem(this.key) || '{}'); this.runs = this.clean(d.runs); this.plays = d.plays | 0; this.muted = !!d.muted; this.tips = d.tips && typeof d.tips === 'object' ? d.tips : {}; if (!this.tips.snd) { this.tips.snd = 1; this.muted = false; } } catch (e) {} },
-  save() { try { localStorage.setItem(this.key, JSON.stringify({ runs: this.runs, plays: this.plays, muted: this.muted, tips: this.tips })); } catch (e) {} },
+  key: 'bokhari-records-v1', runs: [], plays: 0, muted: false, tips: {}, hat: 'kola', own: ['kola'], ref: null, busy: false, dirty: false,
+  load() { try { const d = JSON.parse(localStorage.getItem(this.key) || '{}'); this.runs = this.clean(d.runs); this.plays = d.plays | 0; this.muted = !!d.muted; this.tips = d.tips && typeof d.tips === 'object' ? d.tips : {}; this.own = ['kola', ...(Array.isArray(d.own) ? d.own : []).filter(h => h !== 'kola' && HATS[h])]; this.hat = this.own.includes(d.hat) ? d.hat : 'kola'; if (!this.tips.snd) { this.tips.snd = 1; this.muted = false; } } catch (e) {} },
+  save() { try { localStorage.setItem(this.key, JSON.stringify({ runs: this.runs, plays: this.plays, muted: this.muted, tips: this.tips, hat: this.hat, own: this.own })); } catch (e) {} },
   clean(a) { // ادغام و مرتب‌سازی؛ هر بازی با زمان ثبتش شناخته می‌شود
     const seen = {}, out = []; for (const r of Array.isArray(a) ? a : []) if (r && isFinite(r.t) && r.t >= 0 && isFinite(r.at) && !seen[r.at]) { seen[r.at] = 1; out.push({ t: +r.t, at: +r.at, p: String(r.p || '').slice(0, 40), m: r.m | 0, h: r.h | 0 }); }
     return out.sort((x, y) => y.t - x.t || y.at - x.at).slice(0, 20);
@@ -1460,7 +1509,7 @@ const UI = {
     if (voice && !len) SFX.speak(voice, text, a.x, a.z); return dur;
   },
   // قاب آیفون تصویری؛ جایش را برای رندر دوربین دوم نگه می‌داریم
-  top: 100, fit() { if (!$('hud').hidden) this.top = $('cost').getBoundingClientRect().bottom + 8; if (G.pip) this.door(true, true); },
+  top: 100, fit() { if (!$('hud').hidden) this.top = $('mid').getBoundingClientRect().bottom + 8; if (G.pip) this.door(true, true); },
   door(on, keep) { const e = $('door'); e.hidden = !on; if (!keep) $('doorT').hidden = true; if (!on) { G.pip = null; return; } const s = e.firstElementChild, r = s.getBoundingClientRect(); G.pip = { x: r.left + s.clientLeft, y: r.top + s.clientTop, w: s.clientWidth, h: s.clientHeight }; },
   doorText(t) { $('doorT').textContent = t; $('doorT').hidden = false; this.door(true, true); },
   hush(a) { const s = this.says.get(a); if (s) { s.t = 0; s.el.classList.remove('on'); } },
@@ -1481,7 +1530,7 @@ const UI = {
   bill(run, res) {
     $('rT').textContent = secs(run.t); $('rNew').hidden = !res.record; $('rNew').textContent = res.first ? 'اولین رکورد!' : 'رکورد جدید!';
     $('rN').textContent = 'لقبت: ' + NICK.filter(n => run.t >= n[0]).pop()[1]; $('rP').textContent = run.p; $('rM').textContent = fa(run.m) + ' متر'; $('rH').textContent = run.h ? fa(run.h) + ' تا' : 'هیچی!'; $('rC').textContent = faMoney(costOf(run.t)) + ' تومن';
-    const top = Store.runs.slice(0, 4); if (!top.some(r => r.at === run.at)) top[3] = run; // اگر جزو برترین‌ها نشد، ردیف آخر جای همین بازی
+    sekkeBill(res); const top = Store.runs.slice(0, 4); if (!top.some(r => r.at === run.at)) top[3] = run; // اگر جزو برترین‌ها نشد، ردیف آخر جای همین بازی
     const rows = this.rows(top, Store.best(), run.at); if (!Store.runs.slice(0, 4).some(r => r.at === run.at)) rows[rows.length - 1].firstChild.textContent = '…'; $('rL').replaceChildren(...rows); this.best(); $('bill').hidden = false;
   },
   logs() { const r = Store.runs.slice(0, 10); $('lNone').hidden = r.length > 0; $('lSum').textContent = Store.plays ? fa(Store.plays) + ' بار فرار کردی' : ''; $('lL').replaceChildren(...this.rows(r, Store.best(), 0, true)); $('logs').hidden = false; },
@@ -1578,8 +1627,8 @@ function deal(k) { let d = decks[k]; if (!d) d = decks[k] = T[k].slice().reverse
 const LV = [[0, ''], [11, 'دمپایی مسلح شد!'], [26, 'آقا مسعود عصبانی‌تر شد!'], [44, 'آقا مسعود افتاد رو دور تند!'], [64, 'دمپایی ردیاب!'], [88, 'آقا مسعود دیگه خسته نمی‌شه!'], [120, 'حالتِ توربو!']];
 
 /* ---------- وضعیت ---------- */
-const G = { state: 'menu', now: 0, t: 0, time: 0, level: 0, dist: 0, hits: 0, paused: false, heat: 0, warm: 0, slow: 1, moved: false };
-const P = { speed: 4.9, tea: 0, stun: 0, safe: 0, rinds: 0, bark: 6, breath: 0 };
+const G = { sk: {}, state: 'menu', now: 0, t: 0, time: 0, level: 0, dist: 0, hits: 0, paused: false, heat: 0, warm: 0, slow: 1, moved: false };
+const P = { speed: 4.9, tea: 0, stun: 0, safe: 0, pad: 0, rinds: 0, bark: 6, breath: 0 };
 const D = { state: 'wait', q: [], qt: 0, seg: 0, t: 0, cool: 5, stam: 17, bark: 2, think: 0, F: new Int32Array(NN), stuck: 0, spin: 0, homing: 0 };
 const BED = { x: HEATER.x - .05, z: 12.62 }; // جای پتو
 const player_ = player; // نام کوتاه‌تر برای خوانایی پایین
@@ -1598,6 +1647,63 @@ for (const n of npcs) { n.ring = new T3.Mesh(cached('nring', () => { const r = n
 /* توپ پلاستیکی دولایه */
 const ball = { x: -9.6, z: 8.4, vx: 0, vz: 0, r: .22, g: new T3.Group() }; { const p = part(ball.g, 0, 0, 0, b => b.ball((x, y, z) => (abs(y) < .16 || abs(abs(y) - .62) < .12 ? '#ffffff' : '#e8332e'), .22, 0, 0, 0, { s: 20 })); scene.add(ball.g); }
 const marker = new T3.Group(); { const p = part(marker, 0, 0, 0, b => { b.cone('#ffce4a', .26, .4, 0, -.4, 0, { rx: PI }); b.box('#ffce4a', .2, .3, .2, 0, .0, 0); }); scene.add(marker); marker.visible = false; }
+
+/* =====================================================================
+   سکه: در کیفِ مشترکِ همه‌ی بازی‌ها. می‌آید از سکه‌های توی راه (هر کدام ۱)، هر مرحله‌ی زمان (۳، ۴، ۵…) و رکورد تازه (۱۰)؛
+   می‌رود با هر دمپایی (۲)، پول گاز (هر ۱۰ ثانیه ۱، کم‌کم ۲)، وسیله‌ها، کلاه‌ها و «پولش رو بده». نرخ‌ها با بقیه‌ی بازی‌ها جور شده؛ جدولش در README است
+   ===================================================================== */
+const coinGeo = (b, d) => { b.cyl('#ffc928', .21, .21, .055, 0, -.0275, 0, { rx: PI / 2, s: 22 }); b.torus('#e08a00', .205, .03, 0, 0, 0, {}); for (const q of [-1, 1]) { d.ball('#c97a00', .1, 0, .035, q * .028, { sx: .62, sy: .8, sz: .12, s: 10 }); d.ball('#c97a00', .075, 0, -.07, q * .028, { sx: .7, sy: .9, sz: .12, s: 10 }); d.box('#fff3a6', .1, .035, .012, 0, .03, q * .036, { r: .005 }); } };
+const SK = Array.from({ length: 15 }, () => { const g = new T3.Group(), m = part(g, 0, .45, 0, coinGeo, M.char, false); m.scale.setScalar(1.12); g.visible = false; scene.add(g); return { g, m, x: 0, z: 0, on: 0, t: 0 }; }); let skT = 0, skN = 0, skAt = 0;
+const fresh = () => ({ got: 0, rec: 0, hit: 0, gas: 0, paid: 0 });
+function gain(n, x, y, z) { const p = toScreen(x, y, z); n = Kif.win(n, clamp(p.x, 10, viewW - 10), clamp(p.y, 60, viewH - 10)); G.sk.got += n; return n; }
+function strew() { // یک ردیف سه‌تایی جلوی راهِ بازیکن، دور از دیوار و آقا مسعود
+  const free = SK.filter(s => !s.on); if (free.length < 3) return; const h = hypot(player.vx, player.vz) > 1 ? atan2(player.vx, player.vz) : player.yaw;
+  for (let k = 0; k < 60; k++) {
+    const a = h + (Math.random() - .5) * (k < 30 ? 2 : 5.6), q = 4 + Math.random() * 5.4, x = player.x + sin(a) * q, z = player.z + cos(a) * q, b = Math.random() * TAU, at = i => [x + sin(b) * .92 * i, z + cos(b) * .92 * i];
+    if (![0, 1, 2].every(i => { const [X, Z] = at(i), c = cellAt(X, Z); return abs(X) < 20.2 && Z > -17.2 && Z < 19.8 && !blocked[c] && !pad[c]; }) || !lineFree(blocked, x, z, ...at(2)) || hypot(x - agent.x, z - agent.z) < 3 || SK.some(s => s.on && hypot(s.x - x, s.z - z) < 2.6) || items.some(i => hypot(i.x - x, i.z - z) < 1.6)) continue;
+    for (let i = 0; i < 3; i++) { const s = free[i], [X, Z] = at(i); Object.assign(s, { x: X, z: Z, on: 1, t: -i * .09 }); s.g.position.set(X, 0, Z); } return;
+  }
+}
+function stepCoins(dt) {
+  const on = G.state === 'chase' && D.state !== 'bell'; if (on && (skT -= dt) < 0) { skT = 5; strew(); }
+  for (const s of SK) {
+    if (!s.on) continue; s.t += dt; const k = clamp(s.t * 5, 0, 1) * clamp((12.5 - s.t) * 3, 0, 1); s.g.visible = k > .01; s.g.scale.setScalar(max(.01, k)); s.m.rotation.y = G.now * 3.4 + s.x; s.m.position.y = .45 + .06 * sin(G.now * 4 + s.z);
+    if (on && s.t > 0 && hypot(s.x - player.x, s.z - player.z) < .85) { s.on = 0; s.g.visible = false; skN = G.now - skAt < 1.3 ? skN + 1 : 0; skAt = G.now; SFX.coin(skN); gain(1, s.x, .8, s.z); buzz(8); stars(s.x, .6, s.z, 3); }
+    else if (s.t > 12.5 || hypot(s.x - player.x, s.z - player.z) > 17) { s.on = 0; s.g.visible = false; }
+  }
+}
+function sweep() { for (const s of SK) { s.on = 0; s.g.visible = false; } skT = 1.2; skN = 0; }
+/* بالشِ پشت شلوار: دو تا دمپاییِ اول درد ندارد */
+const cushion = part(player.hips, 0, .02, -.2, b => { b.box('#ffffff', .4, .3, .17, 0, -.16, 0, { r: .075 }); b.box('#d8455a', .41, .06, .175, 0, -.04, 0, { r: .02 }); }); cushion.visible = false;
+/* ---------- پیش از روشن کردن بخاری: وسیله برای همین دور ---------- */
+const TEA = '<svg viewBox="0 0 48 48"><ellipse cx="24" cy="41" rx="17" ry="4" fill="#fff"/><path d="M14 8h20c-1 8-4 10-4 15s4 7 4 13c0 3-3 4-10 4s-10-1-10-4c0-6 4-8 4-13s-3-7-4-15z" fill="#ffffff66" stroke="#fff" stroke-width="1.600"/><path d="M15.300 14h17.400c-1.200 4-2.900 5.500-2.900 9 0 5 3.900 7 3.900 12.500 0 2.300-2.700 3-9.700 3s-9.700-.7-9.700-3C14.300 30 18.200 28 18.200 23c0-3.500-1.700-5-2.900-9z" fill="#d9541a"/><path d="M19 17c.6 2 1.600 3 1.600 6" stroke="#ffd0a0" stroke-width="2" fill="none" stroke-linecap="round"/></svg>', PILLOW = '<svg viewBox="0 0 48 48"><path d="M7 13c5 1.500 29 1.500 34 0 2 6 2 17 0 23-5-1.500-29-1.500-34 0-2-6-2-17 0-23z" fill="#fff" stroke="#d6c9c4" stroke-width="1.500"/><path d="M6.200 17.500c6 1.200 29.600 1.200 35.600 0v5c-6 1.200-29.600 1.200-35.600 0z" fill="#d8455a"/><path d="M13 29c5 1 10 1 14 .5" stroke="#d6c9c4" stroke-width="2" fill="none" stroke-linecap="round"/></svg>';
+const Gear = {
+  L: { tea: ['چایِ تو راهی', 3, TEA], rind: ['سه تا پوست', 4, ICON.rind], pad: ['بالشِ زیر شلوار', 5, PILLOW] }, on: {},
+  init() { for (const id in this.L) { const b = document.createElement('button'), q = this.L[id]; b.type = 'button'; b.innerHTML = q[2] + '<span></span><em></em>'; b.children[1].textContent = q[0]; b.dataset.g = id; b.addEventListener('pointerdown', e => e.stopPropagation()); b.onclick = () => this.buy(id, b); $('gear').append(b); } },
+  paint() { for (const b of $('gear').children) { const id = b.dataset.g, on = this.on[id], c = this.L[id][1]; b.className = on ? 'ok' : Kif.n < c ? 'far' : ''; b.lastChild.innerHTML = on ? 'آماده' : Kif.COIN + fa(c); } },
+  buy(id, b) { SFX.init(); if (this.on[id] || G.state !== 'free' || G.paused) return; const c = this.L[id][1]; if (Kif.n < c) { SFX.poor(); UI.toast(fa(c - Kif.n) + ' سکه‌ی دیگه لازم داری'); return; } G.sk.paid += Kif.lose(c); this.on[id] = 1; SFX.cash(); buzz(14); this.paint(); if (id === 'pad') { cushion.visible = true; P.pad = 2; } if (id === 'rind') P.rinds = 3; },
+  show(v) { $('gear').hidden = !v; if (v) this.paint(); },
+  reset() { this.on = {}; P.pad = 0; cushion.visible = false; },
+};
+/* ---------- گیر افتادی؟ با سکه ولت می‌کند؛ هر بار دو برابر، تا سه بار در هر دور ---------- */
+const Deal = {
+  n: 0, t: 0, T: 7, price() { return 10 * 2 ** this.n; },
+  offer() { if (this.n > 2 || G.time < 8 || Kif.n < this.price()) return false; G.state = 'deal'; G.t = 0; G.slow = 1; this.t = this.T; $('dGo').innerHTML = Kif.COIN + '<span></span>'; $('dGo').lastChild.textContent = 'با ' + fa(this.price()) + ' سکه ادامه بده'; $('deal').hidden = false; return true; },
+  yes() { if (G.state !== 'deal') return; SFX.init(); $('deal').hidden = true; G.sk.paid += Kif.lose(this.price()); this.n++; SFX.cash(); G.state = 'chase'; G.t = 1; P.stun = 0; P.safe = 3.2; P.tea = max(P.tea, 3.2); sweep(); setD('count'); D.cool = 4; agentSay(['خدا برکت بده! بذار بشمرم…'], 2.3); UI.toast('فرار کن!'); },
+  no() { if (G.state !== 'deal') return; $('deal').hidden = true; beginDrag(); },
+  step(dt) { this.t -= dt; $('dT').firstChild.style.transform = `scaleX(${clamp(this.t / this.T, 0, 1)})`; agent.t += dt; player.t += dt; agent.pose({ torso: [.3], head: [-.1], aR: [-1.35, .1, 0], fR: [-.15 + .12 * sin(agent.t * 7)], aL: [-.1, 0, .75], fL: [-1.9] }, 10, dt); agent.mouth.scale.set(1, .15, 1); const p = POSE.dragged(player.t * .6); player.pose(p, 9, dt); if (this.t <= 0) this.no(); },
+};
+/* حسابِ سکه‌های این دور روی قبض */
+function sekkeBill(res) {
+  const k = G.sk, draw = () => { const e = $('rK'); e.replaceChildren(); for (const [n, t] of [[k.got, 'جمع کردی'], [k.rec, 'رکورد'], [-k.hit, 'دمپایی'], [-k.gas, 'پول گاز'], [-k.paid, 'خرج']]) if (n) { const q = document.createElement('span'), b = document.createElement('b'); q.className = n > 0 ? 'y' : 'n'; b.textContent = (n > 0 ? '+' : '−') + fa(abs(n)); q.append(b, ' ' + t); e.append(q); } if (!e.firstChild) e.append('این دور سکه‌ای جمع نکردی'); };
+  draw(); setTimeout(() => { if (G.state !== 'bill') return; k.gas += Kif.lose(max(2, Math.round(G.run.t / 10))); draw(); if (k.gas) SFX.cash(); if (res.record) setTimeout(() => { if (G.state === 'bill') { k.rec = Kif.win(10, viewW / 2, viewH * .42); draw(); SFX.coin(4); } }, 900); }, 1100);
+}
+/* کلاه‌فروشی */
+let pics = null;
+function openShop() {
+  pics = pics || hatPics(); Kif.shop({ title: 'کلاه‌فروشی', note: 'سکه‌هات تو همه‌ی بازی‌ها یکیه.', parts: [{ goods: Object.keys(HATS).map(id => ({ id, name: HATS[id][0], price: HATS[id][1], pic: `<img src="${pics[id]}" alt="">` })) }], have: id => Store.own.includes(id), use: id => Store.hat === id, foot: (id, use) => use ? 'سرته' : 'بذار سرت',
+    tap(id, bought) { if (bought) { Store.own.push(id); SFX.cash(); } else SFX.click(); Store.hat = id; Store.save(); wear(id); return bought ? 'مبارکت باشه!' : undefined; } });
+}
 
 /* ---------- پتو ---------- */
 const quilt = { k: 0 };
@@ -1619,17 +1725,17 @@ const quilt = { k: 0 };
 
 /* ---------- شروع و ریست ---------- */
 function toMenu() {
-  G.state = 'menu'; G.paused = false; UI.hushAll(); UI.hint(''); UI.act(''); $('hud').hidden = $('bill').hidden = $('pause').hidden = $('skip').hidden = true; $('start').hidden = false; stickEl.style.opacity = 0; $('danger').style.opacity = 0; $('ptr').style.opacity = 0;
+  G.state = 'menu'; G.paused = false; UI.hushAll(); UI.hint(''); UI.act(''); $('hud').hidden = $('bill').hidden = $('pause').hidden = $('skip').hidden = $('deal').hidden = true; $('start').hidden = $('kS').hidden = false; Gear.show(false); stickEl.style.opacity = 0; $('danger').style.opacity = 0; $('ptr').style.opacity = 0;
   clearRound(); player.place(HEATER.x - 1.32, 12.15, 1.05); agent.place(HEATER.x + 1.62, 12.35, -.75); setD('pose'); G.heat = 1; G.warm = .5;
   Object.assign(V, { x: HEATER.x + .14, z: 11.7, y: .92, p: 26, yaw: .06, W: 4.5, oz: 0 }); if (viewW > viewH) Object.assign(V, { x: V.x - sideShift(4.5), y: .7, W: 4.2 }); Object.assign(goalV, V); npcs.forEach(n => n.ring.visible = false);
 }
 function clearRound() {
-  UI.hushAll(); UI.door(false); SFX.hush(); gate.want = 0; D.q = []; D.forgot = D.missed = 0; agent.book.visible = false; UI.last.h = null; UI.hint('');  G.time = G.dist = G.hits = G.level = 0; G.t = 0; G.slow = 1; shake = 0; Object.assign(P, { tea: 0, stun: 0, safe: 0, rinds: 0, bark: 5, breath: 0 }); Object.assign(D, { cool: 5, stam: 11, bark: 2.2, stuck: 0, camp: 0, leapCd: 0 }); for (const d of dropped) scene.remove(d.g); dropped.length = 0; for (const i of items) i.cd = 0; for (const n of npcs) { n.cd = 0; n.yaw = n.home; } trail.clear(); prints.clear(); quilt.g.visible = false; slipperMesh.visible = aim.visible = false; agent.slip.visible = true; Object.assign(ball, { x: -9.6, z: 8.4, vx: 0, vz: 0 }); M.agentHead.color.set('#ffffff'); player.cur.lie = agent.cur.lie = 0; inp.x = inp.z = 0; UI.meter(0); $('danger').style.opacity = 0; $('ptr').style.opacity = 0;
+  G.sk = fresh(); sweep(); Gear.reset(); Deal.n = 0; UI.hushAll(); UI.door(false); SFX.hush(); gate.want = 0; D.q = []; D.forgot = D.missed = 0; agent.book.visible = false; UI.last.h = null; UI.hint('');  G.time = G.dist = G.hits = G.level = 0; G.t = 0; G.slow = 1; shake = 0; Object.assign(P, { tea: 0, stun: 0, safe: 0, rinds: 0, bark: 5, breath: 0 }); Object.assign(D, { cool: 5, stam: 11, bark: 2.2, stuck: 0, camp: 0, leapCd: 0 }); for (const d of dropped) scene.remove(d.g); dropped.length = 0; for (const i of items) i.cd = 0; for (const n of npcs) { n.cd = 0; n.yaw = n.home; } trail.clear(); prints.clear(); quilt.g.visible = false; slipperMesh.visible = aim.visible = false; agent.slip.visible = true; Object.assign(ball, { x: -9.6, z: 8.4, vx: 0, vz: 0 }); M.agentHead.color.set('#ffffff'); player.cur.lie = agent.cur.lie = 0; inp.x = inp.z = 0; UI.meter(0); $('danger').style.opacity = 0; $('ptr').style.opacity = 0;
 }
 function wipe(f) { const v = $('veil'); v.style.opacity = 1; setTimeout(() => { f(); setTimeout(() => v.style.opacity = 0, 60); }, window.__TEST__ ? 0 : 290); }
 const STREET = { x: 0, z: -8.35 }; // آقا مسعود بیرونِ در حیاط ایستاده
 function startFree(again) {
-  clearRound(); G.state = 'free'; G.moved = again; $('start').hidden = $('bill').hidden = true; $('hud').hidden = false; UI.fit(); npcs.forEach(n => n.ring.visible = true);
+  clearRound(); G.state = 'free'; G.moved = again; $('start').hidden = $('bill').hidden = $('kS').hidden = true; $('hud').hidden = false; UI.fit(); Gear.show(Store.plays > 0); npcs.forEach(n => n.ring.visible = true);
   player.place(again ? BED.x + .3 : -4.7, again ? 13.2 : 14.3, again ? PI : 2.6); agent.place(STREET.x, STREET.z, 0); setD('wait'); G.heat = 0; G.warm = 0; Object.assign(V, { x: player.x, z: player.z - .5, y: 0, yaw: 0, p: 57, W: 8.2, oz: 0 }); if (!again) { V.p = 40; V.W = 6; } restStick();
 }
 function pause(v) { if (!(G.state === 'free' || G.state === 'chase' || G.state === 'drag')) return; if (v === G.paused) return; G.paused = v; $('pause').hidden = !v; SFX.music(!v); if (v) { inp.id = null; inp.x = inp.z = 0; stickEl.style.opacity = 0; SFX.hush(); } }
@@ -1640,7 +1746,7 @@ function action() {
   if (G.state === 'chase' && P.rinds > 0 && P.stun <= 0) { P.rinds--; const b = player.yaw, x = player.x - sin(b) * .5, z = player.z - cos(b) * .5, g = rindFlat(); const o = { x, z, vx: 0, vz: 0 }; collide(o, .2); g.position.set(o.x, 0, o.z); g.rotation.y = Math.random() * 6; dropped.push({ x: o.x, z: o.z, g, t: 0 }); SFX.drop(); buzz(12); if (!Store.tips.rind) { Store.tips.rind = 1; Store.save(); } }
 }
 function ignite() {
-  G.state = 'chase'; G.t = 0; G.lit = 0; player.yaw = atan2(HEATER.x - player.x, 10.9 - player.z); SFX.ignite(); buzz([15, 90, 15, 90, 15]); UI.act(''); UI.hint(''); setD('bell'); D.seg = 0; G.round = (G.round || 0) + 1; Count.round(); inp.id = null; inp.x = inp.z = 0; stickEl.style.opacity = 0; G.moved = true;
+  Gear.show(false); G.state = 'chase'; G.t = 0; G.lit = 0; player.yaw = atan2(HEATER.x - player.x, 10.9 - player.z); SFX.ignite(); buzz([15, 90, 15, 90, 15]); UI.act(''); UI.hint(''); setD('bell'); D.seg = 0; G.round = (G.round || 0) + 1; Count.round(); inp.id = null; inp.x = inp.z = 0; stickEl.style.opacity = 0; G.moved = true;
 }
 
 /* ---------- بازیکن ---------- */
@@ -1690,7 +1796,7 @@ function stepAgent(dt) {
       if (D.t > 1.25 && D.seg < 1) { D.seg = 1; SFX.bell(); UI.door(true); buzz([30, 60, 30]); }
       if (D.t > 2.1 && D.seg < 2) { D.seg = 2; const l = G.round > 1 ? deal('again') : T.wake; UI.doorText(l[0]); const n = SFX.voice(l[1]); if (!n) SFX.speak(122, l[0]); D.go = 2.1 + clamp(n || 1.2, 1, 1.5); }
       const talk = D.seg > 1, p = POSE.idle(agent.t * 1.4); p.torso = [.06 + (talk ? .05 * sin(agent.t * 11) : 0), 0, .05 * sin(agent.t * 3)]; p.head = [-.03, .22 + .1 * sin(agent.t * 5), 0]; p.aR = talk ? [-2.6 + .3 * sin(agent.t * 14), 0, -.3] : [-1.5, .15, 0]; p.fR = talk ? [-.6] : [-.15]; agent.yaw = dampAng(agent.yaw, 0, 10, dt); agent.pose(p, 14, dt); mouth = talk ? .4 + .8 * abs(sin(agent.t * 13)) : .2;
-      if (D.seg > 1 && D.t > D.go) { gate.want = 1; SFX.door(); shake = max(shake, .22); buzz(60); for (let i = 0; i < 10; i++) puff((Math.random() - .5) * 2.4, .2, YARD.z0 + .3, { vx: (Math.random() - .5) * 3, vz: 1.5 + Math.random() * 2, vy: .6, l: .6, s: .35, g: .5, c: '#eef5ff', a: .8 }); setD('chase'); D.think = 0; G.pipT = .5; UI.toast('فرار کن!'); agent.vx = agent.vz = 0; }
+      if (D.seg > 1 && D.t > D.go) { gate.want = 1; SFX.door(); shake = max(shake, .22); buzz(60); for (let i = 0; i < 10; i++) puff((Math.random() - .5) * 2.4, .2, YARD.z0 + .3, { vx: (Math.random() - .5) * 3, vz: 1.5 + Math.random() * 2, vy: .6, l: .6, s: .35, g: .5, c: '#eef5ff', a: .8 }); setD('chase'); D.think = 0; G.pipT = .5; UI.toast('فرار کن!'); if (Gear.on.tea) P.tea = 6; agent.vx = agent.vz = 0; }
       break; }
     case 'chase': case 'wind': {
       if ((D.think -= dt) < 0) { D.think = .14; const lead = clamp(d / 11, 0, .55), ax = player.x + player.vx * lead, az = player.z + player.vz * lead; flood(D.F, blocked[cellAt(ax, az)] ? player.x : ax, blocked[cellAt(ax, az)] ? player.z : az, freeCell(agent.x, agent.z)); }
@@ -1722,6 +1828,7 @@ function stepAgent(dt) {
       const n = D.npc, L = D.lines; agent.vx = agent.vz = 0; agent.yaw = dampAng(agent.yaw, atan2(n.x - agent.x, n.z - agent.z), 10, dt); D.go -= dt;
       if (D.go < 0) { D.seg++; if (D.seg === 1) D.go = agentSay(L[1], 1.3) - .15; else if (D.seg < 3) { D.go = 1.15; UI.say(n, L[D.seg], '', 1.3, n.voice); } else { setD('chase'); n.cd = 20; agentSay(deal('after'), 1.5); break; } }
       const mine = D.seg === 1; agent.pose(POSE.bow(agent.t, mine ? .5 + .5 * sin(D.t * 5) : .15), 12, dt); mouth = mine ? .4 + .5 * abs(sin(agent.t * 13)) : .2; break; }
+    case 'count': agent.vx = agent.vz = 0; agent.book.visible = true; agent.yaw = dampAng(agent.yaw, 0, 8, dt); agent.pose(POSE.write(agent.t), 11, dt); mouth = D.t < 2 ? .3 + .6 * abs(sin(agent.t * 12)) : .15; if (D.t > 3) { agent.book.visible = false; setD('chase'); D.think = 0; } break; // پول گرفته و دارد می‌شمارد
     case 'pose': { const p = POSE.idle(agent.t); p.aR = [-2.65 + .16 * sin(agent.t * 7), 0, -.34]; p.fR = [-.5 + .2 * sin(agent.t * 7)]; p.aL = [-.1, 0, .75]; p.fL = [-1.9]; p.torso = [.06, .1, 0]; p.head = [.06, .16, .04 * sin(agent.t * 7)]; p.lR = [-.2, 0, -.06]; p.sR = [.1]; agent.pose(p, 10, dt); mouth = 1.1 + .5 * sin(agent.t * 7); break; }
   }
   agent.mouth.scale.set(1, max(.1, mouth), 1); const red = clamp((G.level - 1) / 5, 0, 1) * (G.state === 'chase' ? 1 : 0); M.agentHead.color.setRGB(1, 1 - .42 * red, 1 - .46 * red);
@@ -1742,7 +1849,8 @@ function stepSlipper(dt) {
   if (!s.dead) {
     if (s.home && s.t < .8) { const a = atan2(s.vx, s.vz), b = atan2(player.x - s.x, player.z - s.z), q = a + clamp(angDiff(a, b), -s.home * dt, s.home * dt), v = hypot(s.vx, s.vz); s.vx = sin(q) * v; s.vz = cos(q) * v; }
     s.x += s.vx * dt; s.z += s.vz * dt; s.vy -= 3.1 * dt; s.y = max(.1, s.y + s.vy * dt); slipperMesh.rotation.set(0, s.t * 24, .3);
-    if (hypot(s.x - player.x, s.z - player.z) < .5 && P.safe <= 0 && s.y < 1.7 && G.state === 'chase') { P.stun = .62; P.safe = 2.6; G.hits++; player.vx += s.vx * .2; player.vz += s.vz * .2; s.dead = 1; s.vx *= -.25; s.vz *= -.25; s.vy = 3; SFX.smack(); shake = .5; buzz(60); UI.pop(player.x, 1.7, player.z, 'شَتَرَق!'); stars(player.x, 1.2, player.z, 7); UI.say(player, pick(T.ouch), 'me', 1, 330); agentSay(deal('hit'), 1.2); }
+    if (hypot(s.x - player.x, s.z - player.z) < .5 && P.safe <= 0 && s.y < 1.7 && G.state === 'chase' && P.pad > 0) { P.pad--; P.safe = 1.6; s.dead = 1; s.vx *= -.4; s.vz *= -.4; s.vy = 4; SFX.fwump(); UI.pop(player.x, 1.7, player.z, P.pad ? 'پُففف!' : 'بالش ترکید!', 'fir'); for (let i = 0; i < 14; i++) puff(player.x, .8, player.z, { vx: (Math.random() - .5) * 3, vz: (Math.random() - .5) * 3, vy: 1.4, l: .9, s: .15, g: .05, gr: 1.6, c: '#ffffff', a: .95 }); cushion.visible = P.pad > 0; }
+    else if (hypot(s.x - player.x, s.z - player.z) < .5 && P.safe <= 0 && s.y < 1.7 && G.state === 'chase') { const q = toScreen(player.x, 1, player.z); G.sk.hit += Kif.lose(2, q.x, q.y); P.stun = .62; P.safe = 2.6; G.hits++; player.vx += s.vx * .2; player.vz += s.vz * .2; s.dead = 1; s.vx *= -.25; s.vz *= -.25; s.vy = 3; SFX.smack(); shake = .5; buzz(60); UI.pop(player.x, 1.7, player.z, 'شَتَرَق!'); stars(player.x, 1.2, player.z, 7); UI.say(player, pick(T.ouch), 'me', 1, 330); agentSay(deal('hit'), 1.2); }
     else if (tall[cellAt(s.x, s.z)]) { s.dead = 1; s.vx *= -.25; s.vz *= -.25; s.vy = 1.5; SFX.thud(s.x, s.z); missed(); } else if (s.y <= .1) { s.dead = 1; s.vx *= .3; s.vz *= .3; s.vy = 1.6; SFX.thud(s.x, s.z); missed(); }
   } else { s.x += s.vx * dt; s.z += s.vz * dt; s.vy -= 11 * dt; s.y = max(.06, s.y + s.vy * dt); s.vx *= exp(-3 * dt); s.vz *= exp(-3 * dt); s.dead += dt; if (s.dead > 1.9) { slipperMesh.visible = false; if (G.state === 'chase') agent.slip.visible = true; } }
   slipperMesh.position.set(s.x, s.y, s.z);
@@ -1752,10 +1860,10 @@ function stepSlipper(dt) {
 const drag = { li: 0, hx: 0, hz: 0, v: 4, bonk: 0, line: 0, via: [], F: new Int32Array(NN) };
 const LAP = [[-1.5, 17], [-3.8, 19.1], [-6, 17]]; // اگر نزدیک بخاری گیر بیفتی، اول یک دور هم دور کرسی کشیده می‌شوی
 function caught() {
-  G.state = 'caught'; G.t = 0; G.slow = .22; shake = .6; G.run = { t: Math.round(G.time * 10) / 10, at: Date.now(), p: placeOf(player.x, player.z), m: Math.round(G.dist), h: G.hits }; UI.hushAll(); $('toast').classList.remove('on'); UI.door(false); UI.act(''); UI.hint(''); SFX.smack(); SFX.caught(); buzz([80, 40, 80]); drag.line = agentSay(T.caught, 2) - .45; stars((player.x + agent.x) / 2, 1.2, (player.z + agent.z) / 2, 10); inp.id = null; inp.x = inp.z = 0; stickEl.style.opacity = 0; $('danger').style.opacity = 0; $('ptr').style.opacity = 0; G.res = Store.add(G.run); setD('grab'); gate.want = 1;
+  G.state = 'caught'; G.t = 0; G.slow = .22; shake = .6; UI.hushAll(); $('toast').classList.remove('on'); UI.door(false); UI.act(''); UI.hint(''); SFX.smack(); SFX.caught(); buzz([80, 40, 80]); drag.line = agentSay(T.caught, 2) - .45; stars((player.x + agent.x) / 2, 1.2, (player.z + agent.z) / 2, 10); inp.id = null; inp.x = inp.z = 0; stickEl.style.opacity = 0; $('danger').style.opacity = 0; $('ptr').style.opacity = 0; setD('grab'); gate.want = 1;
 }
 function beginDrag() {
-  G.state = 'drag'; G.t = 0; G.slow = 1; UI.hush(player); trail.clear(); agent.slip.visible = false; slipperMesh.visible = aim.visible = false; const a = atan2(player.x - agent.x, player.z - agent.z); drag.hx = player.x + sin(a) * .9; drag.hz = player.z + cos(a) * .9; const c = freeCell(agent.x, agent.z), far = homeF[c] / 10 * NAV.s; let len = far; drag.via = far < 8 ? (agent.x > LAP[1][0] ? LAP.slice() : LAP.slice().reverse()) : []; if (far < 8) { len = 0; let p = [agent.x, agent.z]; for (const q of [...drag.via, [HOME.x, HOME.z]]) { len += hypot(q[0] - p[0], q[1] - p[1]); p = q; } flood(drag.F, ...drag.via[0]); } drag.v = clamp(len / clamp(len / 4.6, 4, 6.4), 2.6, 8.5); drag.beg = 1.2; drag.li = 0; $('hud').hidden = true; $('skip').hidden = false; agent.vx = agent.vz = 0; drag.len = len;
+  G.run = { t: Math.round(G.time * 10) / 10, at: Date.now(), p: placeOf(player.x, player.z), m: Math.round(G.dist), h: G.hits }; G.res = Store.add(G.run); sweep(); G.state = 'drag'; G.t = 0; G.slow = 1; UI.hush(player); trail.clear(); agent.slip.visible = false; slipperMesh.visible = aim.visible = false; const a = atan2(player.x - agent.x, player.z - agent.z); drag.hx = player.x + sin(a) * .9; drag.hz = player.z + cos(a) * .9; const c = freeCell(agent.x, agent.z), far = homeF[c] / 10 * NAV.s; let len = far; drag.via = far < 8 ? (agent.x > LAP[1][0] ? LAP.slice() : LAP.slice().reverse()) : []; if (far < 8) { len = 0; let p = [agent.x, agent.z]; for (const q of [...drag.via, [HOME.x, HOME.z]]) { len += hypot(q[0] - p[0], q[1] - p[1]); p = q; } flood(drag.F, ...drag.via[0]); } drag.v = clamp(len / clamp(len / 4.6, 4, 6.4), 2.6, 8.5); drag.beg = 1.2; drag.li = 0; $('hud').hidden = true; $('skip').hidden = false; agent.vx = agent.vz = 0; drag.len = len;
 }
 const _h = new T3.Vector3();
 function stepDrag(dt) {
@@ -1827,7 +1935,7 @@ function stepCam(dt) {
   const g = goalV; let k = 5; g.y = 0; g.yaw = 0; g.oz = 0;
   if (G.state === 'menu') return void (V.yaw = .05 + .07 * sin(G.now * .45), shake = 0);
   if (G.state === 'free' || G.state === 'chase') { const d = hypot(agent.x - player.x, agent.z - player.z), pull = G.state === 'chase' && d < 7 ? .16 : 0, out = inR(player.x, player.z, [HOUSE.x0, HOUSE.z0, HOUSE.x1, HOUSE.z1]) ? 0 : 1; g.x = player.x + player.vx * .34 + (agent.x - player.x) * pull; g.z = player.z + player.vz * .34 + (agent.z - player.z) * pull + .2; g.p = 57; g.W = G.state === 'free' ? 8.6 : lerp(8.9, 9.9, out); const hz = TAN * max(g.W / (2 * TAN * viewW / viewH), g.W * 1.36 / (2 * TAN)) / .84, hx = hz * .84 * viewW / viewH; g.x = clamp(g.x, -22.5 + hx, 22.5 - hx); g.z = clamp(g.z, -21 + hz * .84, 20.8 - hz * .62); k = 4.6; }
-  else if (G.state === 'caught') { g.x = (player.x + agent.x) / 2; g.z = (player.z + agent.z) / 2; g.p = 66; g.W = 5; k = 9; }
+  else if (G.state === 'caught' || G.state === 'deal') { g.x = (player.x + agent.x) / 2; g.z = (player.z + agent.z) / 2; g.p = 66; g.W = 5; k = 9; }
   else if (G.state === 'drag') { g.x = lerp(agent.x, player.x, .5) + agent.vx * .2; g.z = lerp(agent.z, player.z, .5) + agent.vz * .2; g.p = 89.9; g.W = 7; k = 5; }
   else if (G.state === 'tuck') { const late = G.t > 2; g.x = BED.x + .42; g.z = BED.z - (late ? .35 : 0); g.p = late ? 48 : 86; g.W = late ? 4.7 : 4.9; g.y = late ? .2 : 0; k = late ? 2.6 : 4; if (G.t > 4.4) { g.oz = billShift(); g.W = 5; if (viewW > viewH) g.x -= sideShift(5); } }
   else if (G.state === 'bill') { g.x = BED.x + .42 - (viewW > viewH ? sideShift(5) : 0); g.z = BED.z - .35; g.p = 48; g.W = 5; g.oz = billShift(); k = 3; }
@@ -1852,12 +1960,13 @@ function stepHud(dt) {
 function step(dt) {
   G.now += dt; if (G.state === 'caught') { G.slow = damp(G.slow, 1, 3, dt); dt *= G.slow; } G.t += dt;
   if (G.state === 'free' || G.state === 'chase') {
-    stepPlayer(dt); if (G.state === 'chase' && D.state !== 'bell') { G.time += dt; UI.meter(G.time); let l = 0; for (let i = 0; i < LV.length; i++) if (G.time >= LV[i][0]) l = i; if (l > G.level) { G.level = l; UI.toast(LV[l][1]); SFX.level(); } if ((P.bark -= dt) < 0) { P.bark = 7 + Math.random() * 5; UI.say(player, pick(T.me), 'me', 1.5, 330); } }
+    stepPlayer(dt); if (G.state === 'chase' && D.state !== 'bell') { G.time += dt; UI.meter(G.time); let l = 0; for (let i = 0; i < LV.length; i++) if (G.time >= LV[i][0]) l = i; if (l > G.level) { G.level = l; UI.toast(LV[l][1]); SFX.level(); gain(l + 2, player.x, 1.5, player.z); UI.pop(player.x, .3, player.z + 1, '+' + fa(l + 2) + ' سکه', 'tea'); } if ((P.bark -= dt) < 0) { P.bark = 7 + Math.random() * 5; UI.say(player, pick(T.me), 'me', 1.5, 330); } }
     stepAgent(dt); stepSlipper(dt);
   } else if (G.state === 'menu') { player.t += dt; const p = { torso: [.2], head: [-.04, -.2 + .1 * sin(player.t * 1.3), .04 * sin(player.t * 2)], aL: [-1.25 + .05 * sin(player.t * 4), 0, .1], fL: [-.3], aR: [-1.25 - .05 * sin(player.t * 4), 0, -.1], fR: [-.3], lL: [-.1, 0, .06], sL: [.2], lR: [-.1, 0, -.06], sR: [.2], by: -.03 }; player.pose(p, 10, dt); player.mouth.scale.set(1.5, .55, 1); stepAgent(dt); }
-  else if (G.state === 'caught') { const a = atan2(agent.x - player.x, agent.z - player.z); agent.yaw = dampAng(agent.yaw, a + PI, 14, dt); player.yaw = dampAng(player.yaw, a, 10, dt); const k = smooth(.05, .5, G.t); player.x += -sin(a) * dt * .8 * (1 - k); player.z += -cos(a) * dt * .8 * (1 - k); collide(player, .26); const p = POSE.dragged(player.t += dt); p.lie = k; p.lift = sin(k * PI) * .4; player.pose(p, 20, dt); agent.t += dt; agent.pose({ torso: [.3], head: [-.1], aR: [-1.5 + 1.2 * k, 0, -.1], fR: [-.2], aL: [-1.3, 0, .1], fL: [-.4], lL: [-.4], sL: [.3], lR: [.3], sR: [.3] }, 18, dt); agent.mouth.scale.set(1.1, 1.5, 1); if (G.t > .62) beginDrag(); }
+  else if (G.state === 'caught') { const a = atan2(agent.x - player.x, agent.z - player.z); agent.yaw = dampAng(agent.yaw, a + PI, 14, dt); player.yaw = dampAng(player.yaw, a, 10, dt); const k = smooth(.05, .5, G.t); player.x += -sin(a) * dt * .8 * (1 - k); player.z += -cos(a) * dt * .8 * (1 - k); collide(player, .26); const p = POSE.dragged(player.t += dt); p.lie = k; p.lift = sin(k * PI) * .4; player.pose(p, 20, dt); agent.t += dt; agent.pose({ torso: [.3], head: [-.1], aR: [-1.5 + 1.2 * k, 0, -.1], fR: [-.2], aL: [-1.3, 0, .1], fL: [-.4], lL: [-.4], sL: [.3], lR: [.3], sR: [.3] }, 18, dt); agent.mouth.scale.set(1.1, 1.5, 1); if (G.t > .62 && !Deal.offer()) beginDrag(); }
+  else if (G.state === 'deal') Deal.step(dt);
   else if (G.state === 'drag') stepDrag(dt); else if (G.state === 'tuck') stepTuck(dt); else if (G.state === 'bill') stepBill(dt);
-  hatPose(dt); agent.lips.visible = !(agent.mouth.visible = agent.mouth.scale.y > .4); stepWorld(dt); stepHeat(dt); stepCam(dt); stepHud(dt); placeCam(); fxStep(dt); UI.frame(dt); SFX.hear.x = V.x; SFX.hear.z = V.z; if ((G.wt = (G.wt || 0) - dt) < 0) { G.wt = .3; SFX.wind(G.state === 'menu' ? .3 : inR(V.x, V.z, [HOUSE.x0, HOUSE.z0, HOUSE.x1, HOUSE.z1]) ? .35 : 1); }
+  hatPose(dt); agent.lips.visible = !(agent.mouth.visible = agent.mouth.scale.y > .4); stepWorld(dt); stepCoins(dt); stepHeat(dt); stepCam(dt); stepHud(dt); placeCam(); fxStep(dt); UI.frame(dt); SFX.hear.x = V.x; SFX.hear.z = V.z; if ((G.wt = (G.wt || 0) - dt) < 0) { G.wt = .3; SFX.wind(G.state === 'menu' ? .3 : inR(V.x, V.z, [HOUSE.x0, HOUSE.z0, HOUSE.x1, HOUSE.z1]) ? .35 : 1); }
 }
 /* کیفیت خودکار: اگر گوشی کم آورد، وضوح و سایه کم می‌شود؛ اگر کم‌کردن فایده نداشت (مثلاً حالت کم‌مصرف ۳۰ فریم)، برمی‌گردد */
 const perf = { n: 0, s: 0, lvl: 0, last: 0, done: false };
@@ -1879,7 +1988,7 @@ function loop(now) { requestAnimationFrame(loop); const ms = now - lastT; lastT 
 
 /* ---------- راه‌اندازی ---------- */
 async function boot() {
-  Store.load(); UI.init(); const go = $('go'); const fail = t => { go.textContent = t; go.disabled = false; go.onclick = () => location.reload(); };
+  Store.load(); UI.init(); wear(Store.hat); for (const id of ['kS', 'kB']) Kif.pill($(id), () => { SFX.init(); SFX.click(); openShop(); }, 'مغازه'); Kif.pill($('kH')); Kif.snd.lose = n => { if (!n) SFX.poor(); }; Gear.init(); Kif.on(() => { if (!$('gear').hidden) Gear.paint(); }); $('dGo').onclick = () => Deal.yes(); $('dNo').onclick = () => { SFX.click(); Deal.no(); }; const go = $('go'); const fail = t => { go.textContent = t; go.disabled = false; go.onclick = () => location.reload(); };
   await Promise.race([Promise.all([document.fonts.load('60px Lalezar', 'نان'), document.fonts.load('600 20px Vazirmatn', 'نان')]).catch(() => {}), new Promise(r => setTimeout(r, 3500))]); await new Promise(r => setTimeout(r, 30));
   try { renderer = new T3.WebGLRenderer({ canvas, antialias: true, powerPreference: 'high-performance', preserveDrawingBuffer: !!window.__TEST__ }); } catch (e) { return fail('گرافیک گوشی باز نشد؛ دوباره بزن'); }
   renderer.shadowMap.enabled = true; renderer.shadowMap.type = T3.PCFShadowMap; dpr = min(devicePixelRatio || 1, 2); canvas.addEventListener('webglcontextlost', e => { e.preventDefault(); G.paused = true; $('start').hidden = false; fail('دوباره باز کن'); });
@@ -1888,7 +1997,7 @@ async function boot() {
   go.onclick = () => { wake(); wipe(() => startFree(false)); }; $('again').onclick = () => { wake(); wipe(() => startFree(true)); };
   $('bStory').onclick = () => { SFX.init(); SFX.click(); Story.open(); }; $('stGo').onclick = () => { SFX.click(); Story.send(); }; $('stBack').onclick = () => { SFX.click(); $('story').hidden = true; }; Story.init();
   $('bLogs').onclick = () => { wake(); UI.logs(); }; if (navigator.share) { $('bShare').hidden = false; $('bShare').onclick = () => { SFX.init(); SFX.click(); navigator.share({ title: 'فرار از دست مسعود', text: 'بخاری رو روشن کن و از دست آقا مسعود در برو! تو چند ثانیه دووم میاری؟', url: location.href.split(/[?#]/)[0] }).catch(() => {}); }; } $('lBack').onclick = () => { SFX.click(); $('logs').hidden = true; }; $('bPause').onclick = () => pause(true); $('pGo').onclick = () => { SFX.init(); pause(false); }; $('pHome').onclick = () => wipe(toMenu); $('skip').onclick = skipDrag;
-  if (window.__TEST__) { window.bk = { Story, G, P, D, V, player, inp, step, ignite, caught, startFree, toMenu, render: draw, gate, drag, agent, scene, renderer, Store, UI, T, npcs, items, ball, dropped, action, nav: { blocked, tall, flood, steer, homeF, cellAt, freeCell, lineFree, cx, cz, NN, NAV }, surface, placeOf, solids, info: () => renderer.info.render, slipP, skipDrag, speedD, SFX, drag }; window.ready = true; }
+  if (window.__TEST__) { window.bk = { Deal, Gear, SK, HATS, wear, openShop, hatPics, strew, Story, G, P, D, V, player, inp, step, ignite, caught, startFree, toMenu, render: draw, gate, drag, agent, scene, renderer, Store, UI, T, npcs, items, ball, dropped, action, nav: { blocked, tall, flood, steer, homeF, cellAt, freeCell, lineFree, cx, cz, NN, NAV }, surface, placeOf, solids, info: () => renderer.info.render, slipP, skipDrag, speedD, SFX, drag }; window.ready = true; }
   else { lastT = performance.now(); requestAnimationFrame(loop); } Store.cloud();
 }
 
@@ -1896,6 +2005,7 @@ boot();
 };
 </script>
 
+<script src="../lib/kif.js?v=cdcd66f6"></script>
 <!-- three.js؛ اگر اولی باز نشد، بعدی -->
 <script>
 (function(){
