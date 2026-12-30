@@ -5,7 +5,7 @@ It is in the Instagram bio (@english_dya) and on the YouTube channel, so this ad
 GitHub Pages publishes this branch (`gh-pages`, root). The rest of the repository has nothing to do with it.
 
 - `index.html` home page. It draws one lit window per line of `items.js`.
-  The Instagram page and the Telegram channel (https://t.me/EnglishDYA) are linked at the bottom.
+  The Instagram page and the Telegram channel (https://t.me/EnglishDYA) are linked at the bottom. The blue plate under them (`#ad`) is for advertisers: it opens an Instagram direct message (`https://ig.me/m/<handle>`, Meta's own link) and is counted as `khane-tabligh`.
 - `items.js` the list, newest first.
 - `masoud/` one folder per game.
 - `pasgardani/` کلمات انگلیسی با پس‌گردنی, a two-player online word duel, no server of ours: players meet through free public MQTT relays (`BROKERS` in its `index.html`), which carry only a nickname, a hair style, the chosen level and the answers. If the game gets busy, move it to a dedicated relay by changing that one line.
