@@ -222,6 +222,8 @@ Work in `studio/`. Run each step, read its output, fix problems before moving on
 No new content: monitoring, plus the 3-a-day rule. Work in `studio/` (no setup needed). "Now" is the Rome time when you run.
 
 1. **Did yesterday's posts go out?** `getScheduledPosts` from yesterday 00:00 to now (Rome, `extendedRange` false).
+   Leave out drafts (`draft: true`): they are clips Salar took off the list (Metricool's tools can't delete a post, so it
+   becomes a draft). A draft stays PENDING for ever: never schedule it again and never switch it back.
    Every post whose time has passed should be PUBLISHED. For a post in ERROR (or still PENDING over an hour after its
    time): schedule it again once with `createScheduledPost` — same media (its static.metricool.com URL), text and
    instagramData type, `autoPublish` true, at least 20 minutes from now and not within 30 minutes of another post. A clip
@@ -276,6 +278,7 @@ No new content: monitoring, plus the 3-a-day rule. Work in `studio/` (no setup n
 ## Rules
 
 - Never more than 3 clips a day (see "3 clips a day" above).
+- A post with `draft: true` is a clip Salar removed (first one: «فرستادمش نون بخره», 19 Jan 2027). It must never go out.
 - Never publish immediately, edit or delete existing Metricool posts, or change account settings. Two exceptions: the daily
   check re-schedules a post that failed, as a new post; and `mix.py` may move clips (and their stories) that are still
   waiting to another day, with nothing else about them changed.
