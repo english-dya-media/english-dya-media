@@ -22,7 +22,7 @@ const Way = {
   /* سختیِ همین مرحله: هر چه جلوتر، وقت کمتر، نوشته دیرتر، دستور دوتایی و «دست نزن» بیشتر */
   level(l, n) { const L = LV[l], k = (n - 1) / (STAGES - 1); return { T: lerp(L.T, L.min, k ** .8), rev: L.rev + (L.rev < 90 ? 1.5 * k : 0), lev: l === 1 ? n <= 8 ? 1 : n <= 20 ? 2 : 3 : l === 2 && n <= 6 ? 2 : 3, two: l === 1 && n < 12 ? 0 : lerp(...L.two, k), no: l === 1 && n < 3 ? 0 : lerp(...L.no, k), rate: L.rate * (1 + .08 * k) }; },
   /* نتیجه را می‌نویسد؛ سکه‌ی جایزه را برمی‌گرداند */
-  win(l, n, s) { const was = this.stars(l, n), a = [...Store.st[l]], x = LV[l].x, first = !was; if (first && n !== a.length + 1) return { first: false, more: 0, coins: 0, gift: 0 }; a[n - 1] = max(was, s); Store.st[l] = a.join(''); const more = max(0, s - was), gift = first && n % GIFT === 0 ? (n === STAGES ? 50 : 10) * x : 0; Store.save(); return { first, more, coins: more * 2 * x + (first ? 2 * x : 0), gift }; },
+  win(l, n, s) { const was = this.stars(l, n), a = [...Store.st[l]], x = LV[l].x, first = !was; if (first && n !== a.length + 1) return { first: false, more: 0, coins: 0, gift: 0 }; a[n - 1] = max(was, s); Store.st[l] = a.join(''); const more = max(0, s - was), gift = first && n % GIFT === 0 ? (n === STAGES ? 50 : 10) * x : 0; Store.save(); return { first, more, coins: more * x + (first ? x : 0), gift }; },
 };
 
 /* ---------- نقشه: یک گلیم دراز که مرحله‌ها ترنج‌های آن‌اند ---------- */

@@ -2270,7 +2270,7 @@ function stepBuy(dt) { whisT = max(0, whisT - dt); const e = $('buy'), on = G.ph
 function shopOpen() {
   const pic = i => `<img src="${UI.icons[i]}" alt="">`, none = `<svg viewBox="0 0 48 48"><circle cx="24" cy="24" r="15" fill="none" stroke="#b9a6b4" stroke-width="4"/><path d="M13.500 34.500l21-21" stroke="#b9a6b4" stroke-width="4"/></svg>`;
   SFX.click(); Kif.shop({ title: 'مغازه', parts: [{ name: 'برای سرت', goods: [{ id: 's0', name: 'هیچی', price: 0, pic: none }, ...SAR.slice(1).map((q, i) => ({ id: 's' + (i + 1), name: q.name, price: q.price, pic: pic(BAG.length + i) }))] }, { name: 'برای کیفت', note: 'هر چی بخری، لابه‌لای بقیه از کیفت درمیاد.', goods: BAG.map((q, i) => ({ id: 'b' + i, name: q.name, price: q.price, pic: pic(i) })).filter(q => q.price) }],
-    have: id => id === 's0' || Store.d.own.includes((id[0] === 's' ? SAR : BAG)[+id.slice(1)].id), use: id => id[0] === 's' && Store.d.sar === +id.slice(1), foot: (id, use) => id[0] === 'b' ? 'توی کیفته' : use ? 'سرته' : 'بذار سرت',
+    have: id => id === 's0' || Store.d.own.includes((id[0] === 's' ? SAR : BAG)[+id.slice(1)].id), use: id => id[0] === 's' && Store.d.sar === +id.slice(1), foot: (id, use) => id[0] === 'b' ? 'توی کیفته' : id === 's0' ? use ? 'سرت خالیه' : 'برش دار' : use ? 'سرته' : 'بذار سرت',
     tap(id, bought) { const i = +id.slice(1), S = id[0] === 's'; if (bought) { Store.d.own.push((S ? SAR : BAG)[i].id); SFX.cash(); } else SFX.click(); if (S) { Store.d.sar = i; for (const l of [Menu.l, G.me]) if (l && l.wear) l.wear(i); } else if (bought) deck.push(i); Store.save(); if (bought) return 'مبارکت باشه!'; } });
 }
 /* ---------- زدن ---------- */

@@ -58,7 +58,7 @@ The scale is the same everywhere: a minute of normal play brings about 10 to 15 
 
 | Game | in | out |
 | --- | --- | --- |
-| `maman` | right order 1, 2, 3 (easy, medium, hard; double without reading), a star or a first win twice that, every tenth stage ten times that | wrong order 1, 2, 3; hint 2, 4, 6; another life from 6; things to throw 15 to 250 |
+| `maman` | right order 1, 2, 3 (easy, medium, hard; double without reading), a new star or a first win the same, every tenth stage ten times that | wrong order 1, 2, 3; hint 2, 4, 6; another life from 6; things to throw 15 to 250 |
 | `shahr` | a hit 2 to 6 (its points plus 1), new record 10, mayor 10 | a throw that misses 1, hitting a man at work 2; tea 3, whistle 5; for the head 25 to 320, for the bag 40 to 300 |
 | `porharf` | shop question 1 to 6 by level, double when said aloud; in a talk 2 to 4 for a spoken answer, 1 for a tapped one; daily gift 15 to 100 | wrong answer 1 to 5; help 1 to 3; hats, pets, rides, house 30 to 2000 |
 | `pasgardani` | right word 2 to 7 (A1 to C2), winning 10; half on one phone | a slap 1 to 3; eraser 2 to 4; heads 25 to 320, tools 20 to 160 |
