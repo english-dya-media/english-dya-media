@@ -72,8 +72,8 @@ scheduled before he says so. (The weekly run's own lessons go into the draw with
     Mah Pishani (5), each part under 3 minutes; the last part goes out on 16 Jan 2027. Made and scheduled by their own job
     ("Story series: next part", see `cartoon/README.md`). Before them came the 40 parts of **Rostam & Sohrab**
     (`rostam/README.md`, finished in Dec 2026).
-  - 19:00 to 22:00 **game reels**: reels for Salar's own games («فرار از دست مسعود», «کلمات انگلیسی با پس‌گردنی»), made in
-    their own chats, media branches `media-masoud-*` and `media-pasgardani`.
+  - 19:00 to 22:00 **game reels**: reels for Salar's own games («فرار از دست مسعود», «کلمات انگلیسی با پس‌گردنی», «شهر خانوما»), made in
+    their own chats, media branches `media-masoud-*`, `media-pasgardani` and `media-shahr-khanuma`.
   - 21:00 **reel**: 4 words on one pronunciation theme (hook banner, 4 words, "which one did you say wrong?")
   - 22:00 story 4, **ask**: invite replies (a word they find hard)
   - 23:00 **quote reel**: a short English quote on a generated night/sunset landscape, then its Persian meaning, over
@@ -212,7 +212,7 @@ Work in `studio/`. Run each step, read its output, fix problems before moving on
 
 12. **Clean up**: delete a week's media branch only when all of its clips are published (`mix.py tag` shows what is still
     waiting; a clip can now wait for weeks): `git push origin --delete media-YYYY-MM-DD`. Leave `media-rostam-*`,
-    `media-masoud-*`, `media-pasgardani` and the cartoon series' `media-<series>-p*` branches (babak, zahhak, arash, leyli,
+    `media-masoud-*`, `media-pasgardani`, `media-shahr-khanuma` and the cartoon series' `media-<series>-p*` branches (babak, zahhak, arash, leyli,
     khosrow, hasan, mahpishani) alone.
 
 13. **Final reply** (goes to Salar's phone; English): He wants no reports or analysis of Instagram or YouTube unless he asks. If nothing failed and nothing needs him, reply only "No action needed." Otherwise one or two short lines: what failed and what he has to do.
@@ -247,7 +247,7 @@ No new content: monitoring, plus the 3-a-day rule. Work in `studio/` (no setup n
      saved to files, then `python3 mix.py tag <files>` prints each post's urls with its tag and kind (`dayNN` + `reel`,
      `trialNN…` + `trial`, `quoteNN` + `quote`, `<series>NN` such as `khosrow05` + `series`; it matches titles and captions,
      because the time of day no longer says what a clip is). `tag` null: a game reel or one-off clip, kind `promo` with a
-     short tag of your own (`masoud03`, `pasgardani01`, `presenter` …; the caption says which). Rostam & Sohrab parts
+     short tag of your own (`masoud03`, `pasgardani01`, `shahr01`, `presenter` …; the caption says which). Rostam & Sohrab parts
      (caption «🎬 قسمت … از داستان رستم و سهراب»): `rostamNN` + kind `series`.
    - YouTube channel, from 8 days ago to today: `YTEV01` subscribers, `YTEV02` views, `YTEV05` gained, `YTEV06` lost
      (rows `[subscribers, views, gained, lost, "YYYYMMDD"]`). YouTube's numbers come in 2–3 days late: the newest days
