@@ -1093,7 +1093,7 @@ let hat = crownOf(player.head, 'kola');
 const wear = id => { player.head.remove(hat); hat = crownOf(player.head, id); };
 /* عکس کوچک هر کلاه روی سرِ خودِ بازیکن، برای مغازه */
 function hatPics() {
-  const S = new T3.Scene(), C2 = new T3.PerspectiveCamera(22, 1, .1, 20), mat = new T3.MeshLambertMaterial({ vertexColors: true }), px = 180, cv = document.createElement('canvas'), g2 = cv.getContext('2d'), L = new T3.DirectionalLight('#fff3df', 2.3), out = {}, sh = renderer.shadowMap.enabled; cv.width = cv.height = px;
+  const S = new T3.Scene(), C2 = new T3.PerspectiveCamera(22, 1, .1, 20), mat = new T3.MeshLambertMaterial({ vertexColors: true }), px = 240, cv = document.createElement('canvas'), g2 = cv.getContext('2d'), L = new T3.DirectionalLight('#fff3df', 2.3), out = {}, sh = renderer.shadowMap.enabled; cv.width = cv.height = px;
   S.add(new T3.HemisphereLight('#ffffff', '#d2a68f', 2.5), L); L.position.set(-2, 3, 4); renderer.shadowMap.enabled = false; renderer.setPixelRatio(1); renderer.setSize(px, px, false); renderer.setClearColor(0, 0);
   for (const id in HATS) { const h = part(S, 0, 0, 0, player.d.head, mat); part(h, 0, .06, .246, b => b.ball('#8a1c26', .038, 0, 0, 0, { sy: .8, sz: .5, s: 10 }), mat, false); crownOf(h, id, mat); h.rotation.set(.16, -.38, 0); h.updateMatrixWorld(true); const q = new T3.Box3().setFromObject(h), m = q.getCenter(new T3.Vector3()), z = q.getSize(new T3.Vector3()); C2.position.set(m.x, m.y + .12, m.z + max(z.x, z.y) * .5 / Math.tan(11 * PI / 180) * 1.1 + z.z * .3); C2.lookAt(m); renderer.render(S, C2); g2.clearRect(0, 0, px, px); g2.drawImage(renderer.domElement, 0, 0, px, px); out[id] = cv.toDataURL('image/webp', .9); S.remove(h); }
   renderer.shadowMap.enabled = sh; resize(); return out;
@@ -2006,7 +2006,7 @@ boot();
 };
 </script>
 
-<script src="../lib/kif.js?v=466e502b"></script>
+<script src="../lib/kif.js?v=2d12f010"></script>
 <!-- three.js؛ اگر اولی باز نشد، بعدی -->
 <script>
 (function(){

@@ -39,10 +39,10 @@ main{position:relative;width:min(100% - 20px,520px);margin-inline:auto;flex:1;ba
 #gholak::after{content:"";position:absolute;inset:auto -16px -13px;height:13px;background:var(--cream);border-radius:3px;box-shadow:0 7px 0 #1417452e}
 #gholak .q{position:relative;display:block;width:84px;height:80px;margin:6px 0 -2px}#gholak .q svg{display:block;width:100%;height:100%;overflow:visible}
 #gholak .q i{position:absolute;left:29px;top:-44px;width:26px;height:26px;opacity:0;pointer-events:none}
-#gholak strong{display:block;font:400 43px/1 var(--disp);padding-top:8px;white-space:nowrap}#gholak strong small{font-size:23px;margin-inline-start:6px}#gholak.k strong{font-size:34px}#gholak.k strong small{font-size:19px;margin-inline-start:4px}#gholak.kk strong{font-size:28px}#gholak.kk strong small{font-size:16px}#gholak strong.up{animation:up .35s}@keyframes up{50%{transform:scale(1.12)}}
+#gholak strong{display:block;font:400 38px/1.1 var(--disp);padding-top:8px;white-space:nowrap}#gholak strong small{font-size:20px;margin-inline-start:6px}#gholak.k strong{font-size:31px}#gholak.k strong small{font-size:18px;margin-inline-start:4px}#gholak.kk strong{font-size:26px}#gholak.kk strong small{font-size:15px}#gholak strong.up{animation:up .35s}@keyframes up{50%{transform:scale(1.12)}}
 #gholak .w{display:block;font-size:14.5px;font-weight:600;line-height:1.5;padding-bottom:6px;white-space:nowrap}
 #gholak .go{margin:0;min-height:44px;padding:0 11px 3px;border-radius:12px;background:var(--ink);color:var(--lamp);box-shadow:inset 0 -4px 0 #0000004d;font-size:19px;white-space:nowrap}#gholak:active .go{transform:translateY(2px)}
-@media (max-width:374px){#gholak{column-gap:16px}#gholak>span:nth-child(2){align-self:end}#gholak .w{display:none}#gholak .q{grid-row:1/3}#gholak .go{grid-area:2/2;justify-self:start;min-height:38px;margin:4px 0 9px}}
+@media (max-width:384px){#gholak{column-gap:16px}#gholak>span:nth-child(2){align-self:end}#gholak .w{display:none}#gholak .q{grid-row:1/3}#gholak .go{grid-area:2/2;justify-self:start;min-height:38px;margin:4px 0 9px}}
 /* برگه‌ی قلک */
 body{--kif-bg:var(--cream);--kif-ink:var(--ink);--kif-pill:#1d2264;--kif-num:var(--lamp);--kif-acc:var(--plate);--kif-dim:#0d1136cc}
 .khr{display:grid;gap:9px}.khr a{display:grid;grid-template-columns:92px 1fr;column-gap:13px;align-items:center;padding:8px;border-radius:14px;background:#fff;color:inherit;text-decoration:none;box-shadow:inset 0 -3px 0 #0000001a}.khr a:active{transform:translateY(2px)}
@@ -82,7 +82,7 @@ a:focus-visible,.share:focus-visible{outline:4px solid #fff;outline-offset:4px;b
 @media (max-height:660px) and (max-width:600px){h1{font-size:clamp(56px,17vw,80px)}.roof{height:42px}#gholak{margin-top:16px}#flats{padding-top:30px}body:not([data-many]) .flat .win{width:80%;align-self:center}body:not([data-many]) .flat .sill{width:calc(80% + 14px);align-self:center}body:not([data-many]) .flat .go{min-height:60px}}
 @media (min-width:820px){
  main{width:min(100% - 80px,560px)}[data-many] main{width:min(100% - 80px,1080px)}
- #gholak{width:min(100% - 68px,520px);margin:30px auto 0}#flats{padding:42px 34px 0}[data-many] #flats{grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:40px 30px}[data-many] .name{font-size:28px}[data-many] .line{font-size:16px}
+ #gholak{width:min(100% - 68px,520px);margin:30px auto 0}#gholak strong,#gholak.k strong,#gholak.kk strong{font-size:44px}#flats{padding:42px 34px 0}[data-many] #flats{grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:40px 30px}[data-many] .name{font-size:28px}[data-many] .line{font-size:16px}
  .next{padding-inline:34px}
 }
 @media (prefers-reduced-motion:reduce){.snow::before,#gholak strong{animation:none!important}}
@@ -99,7 +99,7 @@ a:focus-visible,.share:focus-visible{outline:4px solid #fff;outline-offset:4px;b
     <span class="go">چی بخرم؟</span>
   </button>
   <div id="flats"></div><noscript><p style="padding:26px 16px 0"><a class="go" href="masoud/">فرار از دست مسعود</a></p></noscript>
-  <script src="lib/kif.js?v=466e502b"></script>
+  <script src="lib/kif.js?v=2d12f010"></script>
   <script src="items.js"></script>
   <script>
   {
