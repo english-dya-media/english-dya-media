@@ -2,7 +2,8 @@
    حافظه‌ی گوشی، سطح‌ها، سکه‌ها، نوبتِ جاها و مغازه
    ===================================================================== */
 /* سطح‌ها. rate تندی حرف مامان، T زمان هر دستور و min کمترینش در مرحله‌ی ۵۰، rev چند ثانیه بعد از حرفش نوشته بیاید (۹۹ یعنی نیاید)،
-   two و no احتمال دستور دوتایی و «دست نزن» در اولین و آخرین مرحله، hints کمک مجانی، x ضریب سکه */
+   two و no احتمال دستور دوتایی و «دست نزن» در اولین و آخرین مرحله، hints کمک مجانی، x ضریب سکه.
+   سکه‌ها در کیفِ مشترکِ همه‌ی بازی‌هاست (lib/kif.js)؛ نرخ‌ها با بقیه‌ی بازی‌ها جور شده، جدولش در README است */
 const LV = {
   1: { fa: 'آسون', sub: 'مامان آروم حرف می‌زنه، نوشته‌ش هم زود میاد و وقتت زیاده.', color: '#1f9c95', rate: .86, T: 13, min: 9, rev: .5, two: [0, .2], no: [.06, .14], hints: 3, x: 1 },
   2: { fa: 'متوسط', sub: 'مامان عادی حرف می‌زنه، نوشته‌ش دیرتر میاد و گاهی دو تا کار با هم می‌خواد.', color: '#f0930f', rate: 1, T: 10.5, min: 6.8, rev: 2.1, two: [.16, .42], no: [.12, .18], hints: 2, x: 2 },
@@ -10,15 +11,15 @@ const LV = {
 };
 const Store = {
   /* st: ستاره‌ی هر مرحله، یک رشته‌ی رقم برای هر سطح. ear: یک بار گفته که صدای مامان را می‌شنود، way: از کدام راه */
-  key: 'maman-v3', v: 4, ear: 0, way: '', coins: 50, lvl: 0, st: { 1: '', 2: '', 3: '' }, plays: 0, muted: false, seen: {}, tut: 0, count: 0, bag: [], last: '', own: ['slipper'], arm: 'slipper', low: 0,
+  key: 'maman-v3', v: 4, ear: 0, way: '', get coins() { return Kif.n; }, set coins(n) { Kif.n = n; }, lvl: 0, st: { 1: '', 2: '', 3: '' }, plays: 0, muted: false, seen: {}, tut: 0, count: 0, bag: [], last: '', own: ['slipper'], arm: 'slipper', low: 0,
   load() {
     try {
-      const d = JSON.parse(localStorage.getItem(this.key) || localStorage.getItem('maman-v2') || 'null') || {}, n = (v, q) => Number.isFinite(v) && v >= 0 ? Math.floor(v) : q, L = v => Array.isArray(v) ? v.filter(x => typeof x === 'string') : []; // سکه‌ها و وسیله‌های نسخه‌ی قبلی می‌مانند
-      this.coins = n(d.coins, 50); this.lvl = LV[d.lvl] ? d.lvl : 0; for (const k in LV) { const q = /^[1-3]{0,50}/.exec(String(d.st && d.st[k] || '')); this.st[k] = q ? q[0] : ''; } this.plays = n(d.plays, 0); this.muted = !!d.muted && d.v >= 4; this.ear = d.ear ? 1 : 0; this.way = d.way === 'ac' || d.way === 'tag' ? d.way : ''; this.seen = d.seen && typeof d.seen === 'object' ? d.seen : {}; this.tut = n(d.tut, 0); this.count = n(d.count, 0); this.bag = L(d.bag); this.last = String(d.last || '');
+      const d = JSON.parse(localStorage.getItem(this.key) || localStorage.getItem('maman-v2') || 'null') || {}, n = (v, q) => Number.isFinite(v) && v >= 0 ? Math.floor(v) : q, L = v => Array.isArray(v) ? v.filter(x => typeof x === 'string') : []; // وسیله‌های نسخه‌ی قبلی می‌مانند
+      this.lvl = LV[d.lvl] ? d.lvl : 0; for (const k in LV) { const q = /^[1-3]{0,50}/.exec(String(d.st && d.st[k] || '')); this.st[k] = q ? q[0] : ''; } this.plays = n(d.plays, 0); this.muted = !!d.muted && d.v >= 4; this.ear = d.ear ? 1 : 0; this.way = d.way === 'ac' || d.way === 'tag' ? d.way : ''; this.seen = d.seen && typeof d.seen === 'object' ? d.seen : {}; this.tut = n(d.tut, 0); this.count = n(d.count, 0); this.bag = L(d.bag); this.last = String(d.last || '');
       this.own = ['slipper', ...L(d.own).filter(a => a !== 'slipper' && ARMS[a])]; this.arm = this.own.includes(d.arm) ? d.arm : 'slipper'; this.low = min(3, n(d.low, 0));
     } catch (e) {}
   },
-  save() { try { const { v, ear, way, coins, lvl, st, plays, muted, seen, tut, count, bag, last, own, arm, low } = this; localStorage.setItem(this.key, JSON.stringify({ v, ear, way, coins, lvl, st, plays, muted, seen, tut, count, bag, last, own, arm, low })); } catch (e) {} },
+  save() { try { const { v, ear, way, lvl, st, plays, muted, seen, tut, count, bag, last, own, arm, low } = this; localStorage.setItem(this.key, JSON.stringify({ v, ear, way, lvl, st, plays, muted, seen, tut, count, bag, last, own, arm, low })); } catch (e) {} },
 };
 const Lv = () => LV[Store.lvl] || LV[1];
 
@@ -34,15 +35,16 @@ const Purse = {
   sync() { this.shown = Store.coins; this.left = 0; this.paint(); },
   kick(c) { const e = $('purse'); e.classList.remove('hit', 'cut'); void e.offsetWidth; e.classList.add(c); },
   win(n, at, label = '') {
-    if (!n) return; Store.coins += n; G.won += n; Store.save(); const k = clamp(round(n / 6), 3, 12), per = n / k; this.left += k;
+    if (!n) return; Store.coins += n; G.won += n; Store.save(); const k = clamp(n, 1, 12), per = n / k; this.left += k;
     Coin3.fly(k, at, false, () => { this.left--; this.shown = this.left <= 0 ? Store.coins : min(Store.coins, this.shown + per); $('coinN').textContent = fa(round(this.shown)); this.kick('hit'); SFX.coin(); });
     const p = toScreen(...at); UI.pop(p.x, p.y - 46, (label ? label + ' ' : '') + '+' + fa(n), 'win');
   },
   /* جریمه یا خرج؛ to جایی که سکه‌ها می‌روند. برمی‌گرداند چند تا کم شد */
   lose(n, to, fine = true) {
-    n = min(n, Store.coins); if (n <= 0) return 0; Store.coins -= n; if (fine) G.fined += n; Store.save(); this.left = 0; this.shown = Store.coins; this.paint(); this.kick('cut'); SFX.fine(); Coin3.fly(clamp(round(n / 6), 2, 9), to, true); const r = $('purse').getBoundingClientRect(); if (r.width) UI.pop(r.right + 42, r.top + 28, '−' + fa(n), 'fine', 4); return n;
+    n = min(n, Store.coins); if (n <= 0) return 0; Store.coins -= n; if (fine) G.fined += n; Store.save(); this.left = 0; this.shown = Store.coins; this.paint(); this.kick('cut'); SFX.fine(); Coin3.fly(clamp(n, 1, 9), to, true); const r = $('purse').getBoundingClientRect(); if (r.width) UI.pop(r.right + 42, r.top + 28, '−' + fa(n), 'fine', 4); return n;
   },
 };
+Kif.on((n, k) => { if (!k && !Purse.left) Purse.sync(); }); // در بازی دیگری جمع یا خرج شده
 
 /* ---------- مغازه: چیزی که مامان پرت می‌کند ---------- */
 const slipperOf = c => { const t = toy((b, d) => { slipperShape(b, d, c); for (let i = 0; i < 9; i++) { if (i === 3 || i === 4) continue; const z = -.155 + i * .041, w = [.07, .1, .1, 0, 0, .12, .145, .145, .1][i]; for (const s of [-1, 1]) d.box(c.dk, w / 2, .01, .011, s * w / 4, -.007, z, { ry: s * .3, r: .004 }); } }, M.fat), m = panel(cached('mom' + c.txt, () => canvasTex(256, 128, (g, w, h) => { g.fillStyle = '#ffffff'; g.beginPath(); g.ellipse(w / 2, h / 2, w / 2 - 6, h / 2 - 6, 0, 0, TAU); g.fill(); g.fillStyle = c.txt; g.font = '900 78px Vazirmatn, Arial, sans-serif'; g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillText('MOM', w / 2, h / 2 + 4); })), .1, .05, 0, -.0095, -.01, { alpha: 1 }); m.rotation.set(PI / 2, 0, 0); m.castShadow = false; t.add(m); return t; };
@@ -50,14 +52,14 @@ const slipperOf = c => { const t = toy((b, d) => { slipperShape(b, d, c); for (l
 const thingOf = (id, s = .46, rz = 0) => { const it = makeItem(id), t = it.toy, g = new T3.Group(), q = new T3.Group(); t.rotation.x = 0; t.position.set(0, 0, 0); t.updateMatrixWorld(true); const b = new T3.Box3().setFromObject(t), c = b.getCenter(new T3.Vector3()), k = s / max(b.max.x - b.min.x, b.max.y - b.min.y); t.position.set(-c.x, -c.y, -c.z); q.rotation.z = rz; q.add(t); g.rotation.x = PI / 2; g.scale.setScalar(k); g.add(q); const o = new T3.Group(); o.add(g); return o; };
 const ARMS = {
   slipper: { fa: 'دمپایی', en: 'slipper', price: 0, say: 'شَتَرَق!', sfx: 'smack', mk: () => slipperOf(SLIP.blue) },
-  fluffy: { fa: 'دمپایی پشمالو', en: 'fluffy slipper', price: 150, say: 'پَرپَر!', sfx: 'pouf', mk: () => slipperOf(SLIP.pink) },
-  pillow: { fa: 'بالش', en: 'pillow', price: 250, say: 'پُففف!', sfx: 'pouf', thing: 1, mk: () => thingOf('pillow', .56) },
-  shoe: { fa: 'کفش', en: 'shoe', price: 350, say: 'تَق!', sfx: 'smack', thing: 1, mk: () => thingOf('shoe', .5, .5) },
-  fish: { fa: 'ماهی', en: 'fish', price: 500, say: 'شِلِپ!', sfx: 'splat', thing: 1, mk: () => thingOf('fish', .6, 1.2) },
-  pot: { fa: 'قابلمه', en: 'pot', price: 700, say: 'دَنگ!', sfx: 'clang', thing: 1, mk: () => thingOf('pot', .5) },
-  tiger: { fa: 'دمپایی پلنگی', en: 'leopard slipper', price: 900, say: 'خِررر!', sfx: 'smack', mk: () => slipperOf(SLIP.tiger) },
-  cake: { fa: 'کیک', en: 'cake', price: 1200, say: 'شِلِپ!', sfx: 'splat', goo: '#fff4e4', thing: 1, mk: () => thingOf('cake', .5) },
-  gold: { fa: 'دمپایی طلا', en: 'golden slipper', price: 2500, say: 'دینگ!', sfx: 'clang', mk: () => slipperOf(SLIP.gold) },
+  fluffy: { fa: 'دمپایی پشمالو', en: 'fluffy slipper', price: 15, say: 'پَرپَر!', sfx: 'pouf', mk: () => slipperOf(SLIP.pink) },
+  pillow: { fa: 'بالش', en: 'pillow', price: 25, say: 'پُففف!', sfx: 'pouf', thing: 1, mk: () => thingOf('pillow', .56) },
+  shoe: { fa: 'کفش', en: 'shoe', price: 35, say: 'تَق!', sfx: 'smack', thing: 1, mk: () => thingOf('shoe', .5, .5) },
+  fish: { fa: 'ماهی', en: 'fish', price: 50, say: 'شِلِپ!', sfx: 'splat', thing: 1, mk: () => thingOf('fish', .6, 1.2) },
+  pot: { fa: 'قابلمه', en: 'pot', price: 70, say: 'دَنگ!', sfx: 'clang', thing: 1, mk: () => thingOf('pot', .5) },
+  tiger: { fa: 'دمپایی پلنگی', en: 'leopard slipper', price: 90, say: 'خِررر!', sfx: 'smack', mk: () => slipperOf(SLIP.tiger) },
+  cake: { fa: 'کیک', en: 'cake', price: 120, say: 'شِلِپ!', sfx: 'splat', goo: '#fff4e4', thing: 1, mk: () => thingOf('cake', .5) },
+  gold: { fa: 'دمپایی طلا', en: 'golden slipper', price: 250, say: 'دینگ!', sfx: 'clang', mk: () => slipperOf(SLIP.gold) },
 };
 /* عکس سه‌بعدی یک وسیله روی یک canvas کوچک */
 const Thumb = {

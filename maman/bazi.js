@@ -268,7 +268,7 @@ function finish(r, run = null, a = null) { const f = G.answer; if (!f) return; i
 
 /* ---------- نوشته‌ی دستور کِی دیده شود ---------- */
 function reveal() { if (G.shown) return; G.shown = true; $('wave').hidden = true; $('en').hidden = false; }
-const hintPrice = () => G.hints > 0 ? 0 : 10 * Lv().x;
+const hintPrice = () => G.hints > 0 ? 0 : 2 * Lv().x;
 function hint() {
   if (!G.answer || G.hinted || G.coach) return; const c = hintPrice(), d = R.dad; if (c > Store.coins) { UI.dad('سکه نداری که! خودت گوش کن!', 1.8); SFX.mumble('سکه نداری که خودت گوش کن'); Dad.look(1.6); return; }
   if (c) Purse.lose(c, [d[0], 1.1, d[2] + .5], false); else G.hints--; G.hinted = true; G.used3 = true; const t = 'میگه: ' + G.steps.map(c => c[2].replace(/[.]$/, '')).join('، بعد '); Dad.look(3.2); UI.dad(t, 3.4); SFX.mumble(t); G.left = min(G.total, G.left + 3); reveal(); UI.hints();
@@ -344,14 +344,14 @@ async function orders(r) {
     const wasCoach = G.coach, res = await ordeal(L), c = res.c, key = c[0]; if (G.coachOff) { G.coachOff(); G.coachOff = null; } G.used.add(key); G.last = topic(c);
     if (res.r === 'ok') {
       const no = c[3][0] === 'no', at = spotOf(c), job = res.run ? res.run() : null; G.done++; G.streak++; G.top = max(G.top, G.streak); reveal(); UI.tone('good'); UI.fa(G.steps.map(q => q[2]).join(' ')); UI.bar(0, false); if (G.steps.length > 1) $('en').lastChild.classList.add('ok');
-      Mom.anger = 0; const hero = G.streak % 5 === 0; Mom.go(hero ? 'happy' : 'good', hero ? 1.5 : .9); Purse.win(10 * x * (res.gold ? 2 : 1) * G.steps.length, at);
+      Mom.anger = 0; const hero = G.streak % 5 === 0; Mom.go(hero ? 'happy' : 'good', hero ? 1.5 : .9); Purse.win(x * (res.gold ? 2 : 1) * G.steps.length, at);
       if (res.gold) { G.gold++; SFX.gold(); UI.pop(viewW * .5, viewH * .4, 'گوش طلایی!', 'gold'); if (!Store.seen.gold) { Store.seen.gold = 1; Store.save(); setTimeout(() => { UI.dad('گوش طلایی یعنی قبل از دیدنِ نوشته، فقط با گوش دادن فهمیدی! سکه‌ش هم دو برابره.', 3.8); Dad.look(3); SFX.mumble('گوش طلایی یعنی فقط با گوش دادن فهمیدی'); }, 900); } } else SFX.ding(G.streak % 6);
-      if (hero) { UI.toast(fa(G.streak) + ' تا پشت سر هم!'); const m = R.mom; FX.stars(m[0] - .5, 2.6, m[1] + .6, 14); Purse.win(10 * x, POCKET(), 'جایزه'); }
+      if (hero) { UI.toast(fa(G.streak) + ' تا پشت سر هم!'); const m = R.mom; FX.stars(m[0] - .5, 2.6, m[1] + .6, 14); Purse.win(x, POCKET(), 'جایزه'); }
       if (job) await job; if (hero || no || Math.random() < .3 && !wasCoach) { const l = pick(SAYS.good), len = SFX.voice(l[0]); UI.text([l[1]], l[2]); await wait(max(.75, len + .1)); } else await wait(.16);
       follow(key);
     } else {
       G.streak = 0; G.wrong++; G.lives--; if (!G.misses.some(m => m[0] === key)) G.misses.push(c); R.ringing = false; const z = R.zones[c[3][1]]; if (res.r === 'dont' && z && z.oops) z.oops(); const said = pick(SAYS[res.r === 'late' ? 'late' : res.r === 'dont' ? 'dont' : 'wrong']); UI.tone('bad'); UI.text([said[1]], said[2]); UI.bar(0, false); SFX.bad(); Mom.anger = 1; await wait(.12); const len = SFX.voice(said[0]); await wait(max(.5, len - .3)); const last = G.lives <= 0; await slap(last); UI.lives();
-      const fine = Purse.lose(10 * x, POCKET()); if (fine && !Store.seen.fine) { Store.seen.fine = 1; Store.save(); UI.toast('جریمه شدی!'); await wait(.9); }
+      const fine = Purse.lose(x, POCKET()); if (fine && !Store.seen.fine) { Store.seen.fine = 1; Store.save(); UI.toast('جریمه شدی!'); await wait(.9); }
       if (last) { if (!await bribe()) return false; await unstick(); const l = SAYS.okay[0], n = SFX.voice(l[0]); UI.tone(''); UI.text([l[1]], l[2]); UI.bub(true); await wait(max(1, n)); }
       await correct(c); G.queue.push({ c, at: G.n + 3 }); R.ringing = false;
     }
@@ -361,7 +361,7 @@ async function orders(r) {
 }
 /* جون‌ها تمام شد: اگر سکه داری، دل مامان را به دست بیاور */
 async function bribe() {
-  const c = 60 * Lv().x * (G.bribes + 1); if (Store.coins < c) return false; UI.bub(false); $('brN').textContent = 'با ' + fa(c) + ' سکه ادامه بده'; $('bribe').hidden = false; const y = await new Promise(ok => { G.deal = ok; }); G.deal = null; $('bribe').hidden = true; if (!y) return false;
+  const c = 6 * Lv().x * (G.bribes + 1); if (Store.coins < c) return false; UI.bub(false); $('brN').textContent = 'با ' + fa(c) + ' سکه ادامه بده'; $('bribe').hidden = false; const y = await new Promise(ok => { G.deal = ok; }); G.deal = null; $('bribe').hidden = true; if (!y) return false;
   Purse.lose(c, POCKET(), false); SFX.buy(); G.bribes++; G.lives = 1; UI.lives(); Mom.go('good', 1.2); Mom.anger = 0; await wait(.5); return true;
 }
 /* کاری که باز/روشن شد، کمی بعد باید بسته/خاموش شود */

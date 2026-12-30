@@ -42,6 +42,7 @@ GitHub Pages publishes this branch (`gh-pages`, root). The rest of the repositor
   The follow button (`.fol`, first page and result page) shows only on github.io and is counted as `maman-follow`.
   Scripts are called with `?v=<hash>`; change it when a file changes. Opened with `#test` it counts on test counters and exposes `window.MAMAN`.
 - `fonts/`, `lib/three.min.js` (r160) shared by all games.
+- `lib/kif.js` the one purse of all games (`Kif`), kept in the browser under `sekke-1`. No game keeps a coin number of its own: read `Kif.n`, change it with `Kif.add`, `Kif.take`, `Kif.win`, `Kif.lose`. The money box on the home page shows it. `lib/sekke.svg` is the coin.
 - `amar.html` play counts for the owner. It also follows `items.js`.
 - `seda.html` sound test page for iPhones, can be removed.
 

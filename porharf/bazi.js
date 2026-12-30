@@ -9,10 +9,11 @@ const V3 = THREE.Vector3, G = City.ground, calm = matchMedia('(prefers-reduced-m
 const IOS = /iP(hone|ad|od)/.test(UA) || /Mac/.test(navigator.platform) && navigator.maxTouchPoints > 1, DROID = /Android/i.test(UA), INAPP = /Instagram|FBAN|FBAV|FB_IAB|Line\/|musical_ly|TikTok|; wv\)/i.test(UA);
 
 // ---- چیزهایی که روی همین گوشی می‌ماند
-const KEY = 'porharf-2', ME = { n: '', l: [rnd(4), rnd(Zaher.N[1]), rnd(6), rnd(Zaher.N[3]), 0], own: [], coins: 10, done: [], lv: 0, seen: [], miss: [], cat: 0, spot: '', ok18: null, open: true, block: [], uid: '', mute: false, met: [], was: false, king: false };
+const KEY = 'porharf-2', ME = { n: '', l: [rnd(4), rnd(Zaher.N[1]), rnd(6), rnd(Zaher.N[3]), 0], own: [], done: [], lv: 0, seen: [], miss: [], cat: 0, spot: '', ok18: null, open: true, block: [], uid: '', mute: false, met: [], was: false, king: false };
 try { ME.lv = clamp(JSON.parse(localStorage.getItem('pg.lv')) ?? 0, 0, 6) } catch {}
-try { const o = JSON.parse(localStorage.getItem('porharf-1')); if (o) for (const k of ['n', 'coins', 'lv', 'seen', 'miss', 'ok18', 'open', 'block', 'uid', 'mute', 'met', 'was', 'mic']) if (o[k] !== undefined) ME[k] = o[k] } catch {} // از شهر قبلی: اسم، سکه‌ها و مسدودها
+try { const o = JSON.parse(localStorage.getItem('porharf-1')); if (o) for (const k of ['n', 'lv', 'seen', 'miss', 'ok18', 'open', 'block', 'uid', 'mute', 'met', 'was', 'mic']) if (o[k] !== undefined) ME[k] = o[k] } catch {} // از شهر قبلی: اسم و مسدودها
 try { Object.assign(ME, JSON.parse(localStorage.getItem(KEY)) || {}) } catch {}
+delete ME.coins; Object.defineProperty(ME, 'coins', { get: () => Kif.n, set: v => { Kif.n = v } }); // سکه‌ها در کیفِ مشترکِ همه‌ی بازی‌هاست (lib/kif.js)، نه این‌جا
 ME.uid ||= Khat.code(8); ME.l = Zaher.N.map((n, i) => clamp(ME.l[i] | 0, 0, n - 1));
 const save = () => { try { localStorage.setItem(KEY, JSON.stringify(ME)) } catch {} };
 // شمارنده: هر گوشی یک بازیکن، هر گفت‌وگو یک دست. اسم یا مشخصاتی فرستاده نمی‌شود
@@ -238,7 +239,7 @@ function hud() { // هر چند لحظه: کی نزدیک است؟
 }
 $('#near').onclick = () => { ac(); if (nr) go(nr) };
 $('#snd').onclick = () => { ac(); ME.mute = !ME.mute; save(); out.gain.setTargetAtTime(ME.mute ? 0 : 1, AC.currentTime, .02); paint(); if (!ME.mute) sfx.pop() };
-$('#coins').onclick = () => K.store(); $('#book').onclick = () => { ac(); openBook() }; $('#who').onclick = () => openWho();
+$('#coins').onclick = () => K.store(); Kif.on((n, k) => { if (!k) paint() }); $('#book').onclick = () => { ac(); openBook() }; $('#who').onclick = () => openWho();
 
 // ================================================================ برگه‌ی گفت‌وگو
 const DEAD = Symbol('dead'), body = $('#body'), mic = $('#mic');
@@ -300,7 +301,7 @@ async function choose(s, o) { // از کدوم موضوع حرف بزنیم؟ ه
   const n = G2.n(o.id); return s.w(new Promise(r => { const draw = () => { const C = G2.pick(T), bar = el('div', 'har'), i = el('i'), g = el('div', 'mozu'), b = el('div', 'dota'); i.style.width = Math.min(100, n / T.length * 100) + '%'; bar.append(el('span', '', n ? `${fa(n)} حرف از ${fa(T.length)}` : `${fa(T.length)} حرفِ تازه برات داره`), el('em')); bar.lastChild.append(i); for (const c of C) { const e = el('button'), q = el('span', 'en', c.q[0][0]); q.lang = 'en'; e.append(el('b', '', c.t), el('i', 'en', LV[c.l]), q); e.onclick = () => { ac(); sfx.pop(); $('#foot').hidden = false; r(c) }; g.append(e) }
     for (const [t, v] of [['ازم لغت بپرس', 'words'], ...(o.id === 'rahmat' && ME.coins >= 20 ? [['همه مهمون من! ۲۰ سکه', 'tea']] : []), ['خداحافظ', '']]) { const e = el('button', 'go c', t); e.onclick = () => { ac(); sfx.pop(); $('#foot').hidden = false; r(v) }; b.append(e) } b.classList.toggle('se', b.children.length > 2); body.replaceChildren(levels(ME.lv, draw), g, bar, b); body.scrollTop = 0 }; draw() })) }
 async function turnBy(s, o, Q, A, say, more) { // یک سؤال، سه جواب، واکنش. say(j): صدای جمله‌ی jام از همین سؤال
-  const [q, f] = Q; s.line(q, f, () => say(0, o.man, q.length)); say(0, o.man, q.length); more?.(); const k = await answers(s, o, A, i => say(1 + i * 2, null, A[i][0].length)), a = A[k.i]; await s.w(wait(k.n ? 620 : 250)); s.line(a[2], a[3], () => say(2 + k.i * 2, o.man, a[2].length)); s.hint(''); await s.w(say(2 + k.i * 2, o.man, a[2].length)); await s.w(wait(450)); return k.n }
+  const [q, f] = Q; s.line(q, f, () => say(0, o.man, q.length)); say(0, o.man, q.length); more?.(); const k = await answers(s, o, A, i => say(1 + i * 2, null, A[i][0].length)), a = A[k.i]; await s.w(wait(k.n ? 620 : 250)); s.line(a[2], a[3], () => say(2 + k.i * 2, o.man, a[2].length)); s.hint(''); await s.w(say(2 + k.i * 2, o.man, a[2].length)); await s.w(wait(450)); return k.c }
 async function chat(s, o) { // اولین دیدار
   let got = 0; for (let i = 0; i < o.talk.length; i++) { s.hint(i || ME.done.length ? 'یکی رو انتخاب کن و بلند بگو' : 'نگه دار و یکی از این‌ها رو بلند بگو'); got += await turnBy(s, o, o.talk[i], o.talk[i][2], (j, m, l) => j ? j % 2 ? Say.play('seda/me-' + o.id + '-' + i + (j - 1) / 2 + '.mp3', null, l) : voice(o, 'r' + i + (j / 2 - 1), l) : voice(o, 'q' + i, l), () => prep(o, 'r' + i + 0, 'r' + i + 1, 'r' + i + 2, i + 1 < o.talk.length ? 'q' + (i + 1) : 'f')) }
   if (o.clue && ME.cat < 2) { if (ME.cat < 1) { ME.spot = any(Object.keys(o.clue)); ME.cat = 1; save(); hide() } await clue(s, o); return null }
@@ -314,13 +315,13 @@ async function after(s, o, c, got) { // حرف چندم بود؟
 async function answers(s, o, A, say) { // سه جواب، از آسان به سخت. لمسِ جواب تلفظش را پخش می‌کند
   body.replaceChildren(); const R = A.map(([e, f], i) => { const b = el('button', 'ans'), x = el('b', '', e); x.lang = 'en'; b.append(el('span', 'st', '★'.repeat(i + 1)), x, el('span', 'f', f)); b.onclick = () => { ac(); if (s.tap) return s.res?.({ tap: i }); say(i); s.hint('حالا خودت بگو: نگه دار و تکرارش کن') }; body.append(b); return b }); body.scrollTop = 0; if (!ME.mic && !s.tap) body.append(el('p', 'note', 'صدات از این گوشی بیرون نمی‌ره.')); let bad = 0;
   for (;;) { const h = await s.hear({ want: A.map(a => a[0]), max: 10 }); let i = -1, n = 0; if (h.tap !== undefined) i = h.tap; else if (h.none) { s.hint('چیزی نشنیدم. یه کم نزدیک‌تر و بلندتر بگو'); continue } else if ((i = which(h, A.map(a => a[0]), bad > 0)) >= 0) n = i + 1;
-    if (i >= 0) { R.forEach((b, j) => b.classList.add(j === i ? 'ok' : 'no')); s.hint(n ? any(['آفرین!', 'همینه!', 'قشنگ گفتی!', 'دمت گرم!', 'چه تلفظی!', 'واضحِ واضح!']) : ''); if (n) sfx.good(); pay(n, R[i]); return { i, n } }
+    if (i >= 0) { R.forEach((b, j) => b.classList.add(j === i ? 'ok' : 'no')); s.hint(n ? any(['آفرین!', 'همینه!', 'قشنگ گفتی!', 'دمت گرم!', 'چه تلفظی!', 'واضحِ واضح!']) : ''); if (n) sfx.good(); const c = n + 1; pay(c, R[i]); return { i, n, c } } // گفتن ۲ تا ۴ سکه، فقط زدن ۱
     bad++; mic.classList.remove('nudge'); void mic.offsetWidth; mic.classList.add('nudge'); s.hint(bad > 2 ? 'روی یکی بزن تا بشنوی چطوری گفته می‌شه' : 'نفهمیدم کدوم رو گفتی. شمرده‌تر بگو'); const u = short(o, 'huh'); await s.w(Promise.race([voice(o, u[2], u[0].length), wait(3500), new Promise(r => { const t0 = setInterval(() => { if (rs !== 'idle' || !s.live) { clearInterval(t0); r() } }, 60); setTimeout(() => clearInterval(t0), 3600) })])) } }
 const tidy = t => { t = t.toLowerCase().replace(/\bi\b/g, 'I').replace(/\bi'/g, "I'"); return t.charAt(0).toUpperCase() + t.slice(1) };
 async function freely(s, o, F) { // سؤال آزاد: هر چه بگوید قبول است
   F ||= { q: o.free, K: o.free[2], D: o.free[3], say: (j, l) => voice(o, j ? j > 1 ? 'f' + (j - 2) : 'fx' : 'f', l) }; const [q, f] = F.q, { K, D } = F; s.line(q, f, () => F.say(0, q.length)); const h0 = el('div', 'heard'); h0.append(el('small', '', 'جوابش با خودته. هر چی دوست داری به انگلیسی بگو، یکی دو جمله.')); body.replaceChildren(h0); s.hint('نگه دار و آزاد حرف بزن'); F.say(0, q.length);
   let h; for (;;) { h = await s.hear({ want: [], free: 1, max: 16, skip: 'رد شو' }); if (h.skip) break; if (!h.none && h.text) break; s.hint('چیزی نشنیدم. یه کم نزدیک‌تر و بلندتر بگو') }
-  let n = 0, r = D, k = 1; if (!h.skip) { const T = toks(h.text), u = new Set(T).size; n = u > 7 ? 3 : u > 3 ? 2 : 1; const e = el('p', 'en', tidy(h.text)); e.lang = 'en'; h0.replaceChildren(el('small', '', 'این‌ها رو شنیدم:'), e); sfx.good(); pay(n, h0); s.hint(n > 2 ? 'چه جواب کاملی!' : n > 1 ? 'خوب گفتی!' : 'دفعه‌ی بعد یه جمله‌ی بلندتر بگو'); const i = K.findIndex(x => x[0].split(' ').some(w => T.includes(w))); if (i >= 0) { r = [K[i][1], K[i][2]]; k = 2 + i } await s.w(wait(900)) }
+  let n = 0, r = D, k = 1; if (!h.skip) { const T = toks(h.text), u = new Set(T).size; n = u > 7 ? 4 : u > 3 ? 3 : 2; const e = el('p', 'en', tidy(h.text)); e.lang = 'en'; h0.replaceChildren(el('small', '', 'این‌ها رو شنیدم:'), e); sfx.good(); pay(n, h0); s.hint(n > 3 ? 'چه جواب کاملی!' : n > 2 ? 'خوب گفتی!' : 'دفعه‌ی بعد یه جمله‌ی بلندتر بگو'); const i = K.findIndex(x => x[0].split(' ').some(w => T.includes(w))); if (i >= 0) { r = [K[i][1], K[i][2]]; k = 2 + i } await s.w(wait(900)) }
   s.line(r[0], r[1], () => F.say(k, r[0].length)); await s.w(F.say(k, r[0].length)); await s.w(wait(500)); return n }
 let PIC = null; const pics = () => PIC ||= FLAT ? {} : Object.fromEntries(Mardom.photos(city.R, [...folk.map(o => Zaher.FOLK[o.id]), ...keep.map(o => Zaher.SHOP[o.id])]).map((u, i) => [i < folk.length ? folk[i].id : 'k' + keep[i - folk.length].id, u]));
 async function finale(s, o, got) { // مهر این آدم توی دفترچه
@@ -347,7 +348,7 @@ let lastQ = 0; const rahi = o => lastQ < 2 && Math.random() < .8 ? G2.street(o.s
 async function quick(o) { // رهگذر جلویت را می‌گیرد: یا یک حرفِ کوتاهِ تازه، یا یک لغت؛ می‌شود راهت را بکشی و بروی
   if (S) return; ac(); o.ask = 0; const s = sit('quick', o); askAt = now() + 80000; count('dast'); s.hint(''); const far = setInterval(() => { if (dist(o, P) > 8 && rs === 'idle') s.close() }, 300);
   try { const m = await s.w(Promise.resolve(o.rah === undefined ? rahi(o) : o.rah)); o.rah = undefined; lastQ = m ? lastQ + 1 : 0;
-    if (m) { G2.pre(m); s.hint('یکی رو انتخاب کن و بلند بگو'); const n = await turnBy(s, o, m.q[0], m.q[0][2], (j, a, l) => G2.say(m, j, a, l)); ME.gap.rah.push(m.i); save(); o.man.st.wave = 1.6; if (n > 2) o.man.st.joy = 1; await s.w(wait(900)); return }
+    if (m) { G2.pre(m); s.hint('یکی رو انتخاب کن و بلند بگو'); const n = await turnBy(s, o, m.q[0], m.q[0][2], (j, a, l) => G2.say(m, j, a, l)); ME.gap.rah.push(m.i); save(); o.man.st.wave = 1.6; if (n > 3) o.man.st.joy = 1; await s.w(wait(900)); return }
     const [[w]] = await s.w(Promise.all([deal(1), says(s, o, short(o, 'hey'))])), r = await quiz(s, o, w, 0, 1, []); if (r !== 'lv') { const k = r && K.nudge(s, o), u = k ? [...OMUMI[k], k] : short(o, 'thx'); s.line(...u); s.hint(''); o.man.st.wave = 1.6; if (k === 'pej2') { const f = el('div', 'pejF'); f.append(K.follow()); body.replaceChildren(f); $('#foot').hidden = true } await s.w(voice(o, u[2])); if (k === 'pej2') await s.w(wait(6000)) } } catch (e) { if (e !== DEAD) console.error(e) } finally { clearInterval(far); s.close(); o.to = null; o.rest = 0; askAt = now() + 80000 } }
 let askAt = 1e12;
 
