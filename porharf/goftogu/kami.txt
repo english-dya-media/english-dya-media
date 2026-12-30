@@ -182,7 +182,7 @@
 ? We finished! What do you want for your work?|تموم شد! برای کارت چی می‌خوای؟
 - A kebab, please.|یه کباب، لطفاً.|One kebab, and a big thank you.|یه کباب، با یه تشکرِ بزرگ.
 - Nothing. It was fun.|هیچی. خوش گذشت.|Fun? I will call you every night!|خوش گذشت؟ هر شب صدات می‌کنم!
-- Teach me how to make your sauce.|درست کردنِ سست رو یادم بده.|Come closer. First, you need a very old lemon.|بیا جلوتر. اول، یه لیموی خیلی پیر لازم داری.
+- Teach me how to make your sauce.|طرزِ درست کردنِ سسِت رو یادم بده.|Come closer. First, you need a very old lemon.|بیا جلوتر. اول، یه لیموی خیلی پیر لازم داری.
 ! What job at home do you like, and what job do you hate?|کدوم کارِ خونه رو دوست داری و از کدومش بدت می‌آد؟|I hate cleaning the grill. It bites.|من از تمیز کردنِ منقل بدم می‌آد. گاز می‌گیره.
 
 # A2|صبحِ بازار
@@ -223,7 +223,7 @@
 - Wash my hands.|دستام رو بشورم.|Correct! Front, back, and between the fingers.|درسته! رو، پشت و لای انگشت‌ها.
 - Wear an apron.|پیش‌بند ببندم.|Good. This one has a story. And some ketchup.|خوبه. این یکی قصه داره. یه کم هم سس.
 - I should ask the chef for coffee.|باید از سرآشپز قهوه بگیرم.|You learn the important things fast.|چیزهای مهم رو زود یاد می‌گیری.
-? And what should you never do?|و چی‌کار نباید هیچ‌وقت بکنی؟
+? And what should you never do?|و چه کاری رو هیچ‌وقت نباید بکنی؟
 - Touch the hot grill.|دست به منقلِ داغ بزنم.|Never! It doesn't like to shake hands.|هیچ‌وقت! از دست دادن خوشش نمی‌آد.
 - Run in the kitchen.|تو آشپزخونه بدوم.|Never run, unless the food is free.|هیچ‌وقت ندو، مگه این‌که غذا مجانی باشه.
 - I shouldn't say your brother's name.|نباید اسمِ داداشت رو بیارم.|Rule number three! You read my mind.|قانونِ شماره‌ی سه! ذهنم رو خوندی.

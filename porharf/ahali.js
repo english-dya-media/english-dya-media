@@ -558,4 +558,3 @@ window.KART = [
   ["What is something you are really good at?", 'تو چه کاری واقعاً خوبی؟'], ["Describe your room to me.", 'اتاقت رو برام توصیف کن.'], ["What is the strangest food you have ever eaten?", 'عجیب‌ترین غذایی که خوردی چی بوده؟'],
   ["What would you do with a million dollars?", 'با یه میلیون دلار چی‌کار می‌کردی؟'], ["Tell me a funny story from school.", 'یه خاطره‌ی خنده‌دار از مدرسه بگو.'],
 ];
-window.AHALI = window.AHALI.filter(a => !['niloofar', 'poolad', 'sarban'].includes(a.id)); // هنوز صدایشان آماده نیست

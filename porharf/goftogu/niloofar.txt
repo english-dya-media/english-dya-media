@@ -314,7 +314,7 @@
 - Ask for more holiday instead.|به‌جاش مرخصیِ بیشتر بخواه.|Two extra weeks! I've never been so poor and so happy.|دو هفته‌ی اضافه! هیچ‌وقت این‌قدر بی‌پول و خوشحال نبوده‌م.
 - Look for another job.|دنبالِ یه کارِ دیگه بگرد.|I looked. The other company has our old printer.|گشتم. اون یکی شرکت پرینترِ قدیمیِ ما رو داره.
 - Drink a lot of coffee and think about it.|کلی قهوه بخور و بهش فکر کن.|I've had eight cups. I can hear colours.|هشت تا فنجون خوردم. صدای رنگ‌ها رو می‌شنوم.
-! Have you ever asked for something difficult? How did you say it?|تا حالا چیزِ سختی رو درخواست کرده‌ای؟ چطور گفتیش؟|Good. The worst they can say is "no", and we've all heard "no".|خوبه. بدترین جواب «نه» ـه، همه هم «نه» شنیده‌یم.
+! Have you ever asked for something difficult? How did you say it?|تا حالا چیزِ سختی رو درخواست کرده‌ای؟ چطور گفتیش؟|Good. The worst they can say is "no", and we've all heard "no".|خوبه. بدترین جوابش «نه»ست، همه هم «نه» شنیده‌یم.
 
 # B1|ارائه جلوی جمع
 ? I have to give a presentation tomorrow in front of eighty people. My knees are already shaking. Any tips?|فردا باید جلوی هشتاد نفر ارائه بدم. از الان زانوهام می‌لرزه. توصیه‌ای داری؟

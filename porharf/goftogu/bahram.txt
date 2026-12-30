@@ -460,7 +460,7 @@
 ! Tell me about a comment that stayed with you for years.|از حرفی بگو که سال‌ها باهات مونده.|I'd like to edit that memory for you. But look what you did with it.|دلم می‌خواد اون خاطره رو برات تدوین کنم. ولی ببین تو باهاش چی‌کار کردی.
 
 # B2|حقیقت در فیلم
-? My film is "based on a true story". The true part is that there was a man. Is it wrong to change the facts?|فیلمم «براساسِ داستانِ واقعی»ـه. قسمتِ واقعیش اینه که یه آقایی وجود داشته. عوض کردنِ واقعیت اشتباهه؟
+? My film is "based on a true story". The true part is that there was a man. Is it wrong to change the facts?|رو فیلمم نوشته «براساسِ داستانِ واقعی». قسمتِ واقعیش اینه که یه آقایی وجود داشته. عوض کردنِ واقعیت اشتباهه؟
 - Yes, people will believe it.|آره، مردم باورش می‌کنن.|His own grandson now thinks he fought a bear.|نوه‌ی خودش الان فکر می‌کنه با خرس جنگیده.
 - No, a film isn't a history lesson.|نه، فیلم که کلاسِ تاریخ نیست.|Tell that to my old history teacher. He walked out during the dance.|این رو به معلمِ تاریخم بگو. وسطِ رقص پا شد رفت.
 - You can change the facts, but not what they meant.|می‌تونی واقعیت‌ها رو عوض کنی، ولی معنیشون رو نه.|He was a quiet man who was brave once. Then the bear can stay.|یه مردِ ساکت بود که یه بار شجاعت کرد. پس خرسه می‌تونه بمونه.
@@ -497,7 +497,7 @@
 - With my close friends.|با دوست‌های نزدیکم.|People who've seen you with toothpaste on your chin. Keep them.|کسایی که با خمیردندون رو چونه‌ت دیده‌نت. نگهشون دار.
 - When I'm alone.|وقتی تنهام.|I bow to the mirror. I'm afraid I never stop.|من به آینه تعظیم می‌کنم. می‌ترسم هیچ‌وقت تموم نشه.
 - When something surprises me and I forget to prepare a face.|وقتی یه چیزی غافلگیرم می‌کنه و یادم می‌ره قیافه بگیرم.|Those are the faces I try to film. They last half a second.|همون قیافه‌هاییه که سعی می‌کنم ازشون فیلم بگیرم. نیم ثانیه می‌مونن.
-? Is it dishonest to behave differently with different people?|این‌که با هر کسی یه جور رفتار کنی، دورویی‌ـه؟
+? Is it dishonest to behave differently with different people?|این‌که با هر کسی یه جور رفتار کنی، دوروییه؟
 - A little, yes.|یه کم، آره.|Then I'm a small crowd of dishonest men, and one of them owes you popcorn.|پس من یه جمعِ کوچیک از آدم‌های دوروئم، یکیشون هم به تو پاپ‌کورن بدهکاره.
 - No, it's just good manners.|نه، فقط ادبه.|True. I wouldn't speak to a judge the way I speak to the camel.|درسته. با قاضی مثلِ شتره حرف نمی‌زنم.
 - Not if the same person is standing behind every version.|نه، اگه پشتِ همه‌ی نسخه‌ها همون یه آدم وایساده باشه.|One actor, many costumes. I can sleep tonight.|یه بازیگر، چند دست لباس. امشب راحت می‌خوابم.
