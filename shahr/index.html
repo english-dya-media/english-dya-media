@@ -1364,7 +1364,8 @@ const Top = (() => {
   return {
     get list() { return l; }, get ready() { return held.some(h => h && h !== '-') || since.some(t => t && Date.now() - t > 2700); }, // جواب دست‌کم یک رله رسیده
     on(f) { fns.push(f); },
-    load() { try { merge(JSON.parse(localStorage.getItem(KEY) || '[]')); } catch (e) {} },
+    load() { if (location.hash === '#net') return; try { merge(JSON.parse(localStorage.getItem(KEY) || '[]')); } catch (e) {} }, // در آزمایش ‎#net هر چه دیده شود از رله آمده، نه از حافظه‌ی گوشی
+   
     link(k, up) { since[k] = up ? since[k] || Date.now() : 0; if (up) { later(2800); setTimeout(() => { for (const f of fns) f(l, true); }, 2750); } else held[k] = ''; },
     take(s, k) { let m; try { m = JSON.parse(s); } catch (e) {} if (!m || !Array.isArray(m.l) || m.l.length > 60) { held[k] = '-'; if (l.length) later(1500 + Math.random() * 3000); return; } // خراب شده: از روی نسخه‌ی خودم درستش می‌کنم
       const x = m.l.filter(ok), was = l.slice(), first = held[k] === undefined || held[k] === ''; const old = this.ready; held[k] = JSON.stringify(x); if (merge(x) || !old) for (const f of fns) f(was, first); if (held[k] !== cur()) later(); },
