@@ -50,11 +50,19 @@ header svg.i{width:26px;height:26px;fill:none;stroke:var(--ink);stroke-width:2.4
 #tO{bottom:-4px;background:var(--red)}
 #app[data-s=home] #ruler,#app[data-s=search] #ruler,#app[data-s=home] #quit,#app:not([data-s=home]) #home{display:none}
 #app[data-s]:not([data-s=home],[data-s=search]) #online{display:none}
+/* سکه: کیفِ مشترکِ همه‌ی بازی‌ها (lib/kif.js) */
+:root{--kif-pill:var(--ink);--kif-num:#ffd84d;--kif-pill-ink:var(--ink);--kif-bg:var(--paper);--kif-ink:var(--ink);--kif-card:#ffefbf;--kif-acc:var(--blue);--kif-dim:#74400fd9;--kif-led:#ffefbf}
+.kif-g .use em{color:#fff}
+#app[data-s]:not([data-s=home],[data-s=search]) #kp{display:none}header #kp .kif{width:auto;height:40px;border-radius:99px;display:inline-flex;font-size:23px}#online{line-height:1.35}
+.top .kif{height:28px;min-width:0;padding:0;background:none;box-shadow:none;color:#ffe39a;font-size:21px;gap:5px}.top .kif .kif-c{width:21px;height:21px}
+#pak{position:absolute;z-index:3;left:50%;bottom:3px;transform:translateX(-50%);display:flex;align-items:center;gap:7px;min-height:38px;padding:1px 13px 2px 11px;border:2px dashed #f7f4eab3;border-radius:12px;background:var(--board);color:var(--chalk);font:400 18px/1.2 Lalezar,Vazirmatn,Tahoma,sans-serif;white-space:nowrap}#pak svg{width:22px;height:22px;flex:none}#pak b{display:flex;align-items:center;gap:3px;font-weight:400;color:#ffe39a;padding-top:2px}#pak b .kif-c{width:18px;height:18px;margin-top:-2px}#pak.far{opacity:.55}
+.opt.gone{opacity:.28}.opt.gone b{text-decoration:line-through;text-decoration-thickness:2px}
+@media(max-width:379px){header{gap:6px;padding-inline:8px}#online{font-size:14.5px}}@media(max-width:349px){header #kp .kif span{display:none}}
 </style>
 <header>
   <a id="home" href="../" aria-label="همه‌ی بازی‌ها"><svg class="i" viewBox="0 0 24 24"><path d="M3.5 11.5 12 4l8.5 7.5M6 10v9.5h12V10M10 19.500V14h4v5.500"/></svg></a><button id="quit" type="button" aria-label="خروج از بازی"><svg class="i" viewBox="0 0 24 24"><path d="M6 6 18 18M18 6 6 18"/></svg></button>
   <div id="ruler" role="img" aria-label="خط‌کش بیست کلمه"><div class="r"><div class="t"></div></div><div class="tok" id="tO"></div><div class="tok" id="tM"></div></div>
-  <div id="online" role="status"></div>
+  <div id="kp"></div><div id="online" role="status"></div>
   <button id="snd" type="button" aria-label="صدا"><svg class="i" viewBox="0 0 24 24"><path d="M4 9.5v5h3.5L12 19V5L7.500 9.500z"/><path class="on" d="M15.500 9a4 4 0 0 1 0 6M18 6.500a8 8 0 0 1 0 11"/><path class="off" d="m16 9.5 5 5m0-5-5 5"/></svg></button>
 </header>
 
@@ -87,9 +95,10 @@ background:radial-gradient(60% 38% at 24% 30%,#ffffff14,#0000),radial-gradient(4
 #app:is([data-s=home],[data-s=search],[data-s=beat],[data-s=end]) #board{grid-template-rows:1fr}
 </style>
 <section id="board" aria-live="polite">
-  <div class="top"><span id="turn"></span><span id="lvl"></span></div>
+  <div class="top"><span id="turn"></span><span id="kt"></span><span id="lvl"></span></div>
   <div id="bar"><i></i></div>
   <div id="mid"><div id="word" class="fa"><small>کلمات انگلیسی با</small> پس‌گردنی</div><div id="good"></div><div id="note">اول به ۲۰ برس، غلط بگی می‌خوری!</div></div>
+  <button id="pak" type="button" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.500" y="5" width="19" height="8.500" rx="2" fill="#cf8a4b"/><path d="M2.500 13.500h19V17a2 2 0 0 1-2 2h-15a2 2 0 0 1-2-2z" fill="#f7f4ea"/><path d="M6 21.500h3M12 21.500h6" stroke="#f7f4ea" stroke-width="1.600" stroke-linecap="round" opacity=".7"/></svg><span>یه غلط رو پاک کن</span><b></b></button>
 </section>
 
 <style>
@@ -102,7 +111,7 @@ background:radial-gradient(60% 38% at 24% 30%,#ffffff14,#0000),radial-gradient(4
 .arm{opacity:0;transform:rotate(70deg);transition:transform .22s,opacity .12s}
 .arm.up{opacity:1;transform:rotate(-80deg);animation:wob .34s ease-in-out infinite alternate}
 @keyframes wob{from{transform:rotate(-88deg)}to{transform:rotate(-72deg)}}
-.arm .prop{display:none}.arm[data-w="1"] .p1,.arm[data-w="2"] .p2,.arm[data-w="3"] .p3{display:inline}
+.arm .prop{display:none}.arm[data-w="1"] .p1,.arm[data-w="2"] .p2,.arm[data-w="3"] .p3,.arm[data-w="4"] .p4,.arm[data-w="5"] .p5,.arm[data-w="6"] .p6,.arm[data-w="7"] .p7{display:inline}
 .lump,.crown,.diz{display:none}
 .l1 .lump1,.l2 .lump,.won .crown,.l3 .lump,.l3 .diz{display:inline}
 .diz path{animation:bob .5s ease-in-out infinite alternate}.diz g:nth-child(2) path{animation-delay:-.25s}
@@ -130,7 +139,7 @@ label.f{display:grid;grid-template-columns:auto 1fr;align-items:center;gap:10px;
 #nm{width:100%;height:46px;border:0;border-bottom:2.5px solid var(--ink);background:none;font-size:18px;font-weight:700;padding:0 6px;border-radius:0;user-select:text;-webkit-user-select:text}
 #app[data-s=home] #scene{height:clamp(136px,21vh,250px)}#app[data-s=home] [data-p=home]{gap:8px}#app[data-s=home] #avs button{height:48px}
 @media(max-height:640px){#app[data-s=home] #scene{height:112px}#app[data-s=home] #board{min-height:158px}}
-#avs{display:grid;grid-template-columns:repeat(6,1fr);gap:6px}
+#avs{display:grid;grid-auto-flow:column;grid-auto-columns:1fr;gap:6px}
 #avs button{background:#ffe9a8;border-radius:10px;padding:0;height:52px;overflow:hidden;display:grid;place-items:center}
 #avs button[aria-checked=true]{background:var(--blue)}
 #avs svg{width:100%;height:100%;display:block}
@@ -180,12 +189,14 @@ p{margin:0}
   <div data-p="end">
     <h2 id="eTitle"></h2>
     <div class="two"><button class="cta" id="again" type="button">انتقام!</button><button class="cta" id="next" type="button" style="background:var(--ink);box-shadow:0 5px 0 #000">حریف جدید</button></div>
+    <div id="ke"></div>
     <p id="eText"></p><h2 id="mT" style="font-size:21px">کلمه‌هایی که غلط زدی</h2><ul id="miss"></ul>
   </div>
 </section>
 </div>
 </main>
 
+<script src="../lib/kif.js?v=466e502b"></script>
 <script type="text/plain" id="bank">
 #A1 n
 apple:سیب|bread:نان|water:آب|milk:شیر|egg:تخم‌مرغ|cheese:پنیر|rice:برنج|meat:گوشت|chicken:مرغ|fish:ماهی|salt:نمک|sugar:شکر|tea:چای|fruit:میوه|house:خانه|door:در|window:پنجره|table:میز|chair:صندلی|bed:تخت‌خواب|kitchen:آشپزخانه|garden:باغ|key:کلید|book:کتاب|pen:خودکار|paper:کاغذ|school:مدرسه|teacher:معلم|student:دانش‌آموز|lesson:درس|question:سؤال|answer:جواب|name:اسم|family:خانواده|mother:مادر|father:پدر|brother:برادر|sister:خواهر|son:فرزند پسر|daughter:فرزند دختر|child:بچه|friend:دوست|man:مرد|woman:زن|baby:نوزاد|head:سر|hand:دست|eye:چشم|ear:گوش|nose:بینی|mouth:دهان|foot:پا|hair:مو|face:صورت|dog:سگ|cat:گربه|bird:پرنده|horse:اسب|cow:گاو|tree:درخت|flower:گل|sun:خورشید|moon:ماه|star:ستاره|rain:باران|snow:برف|day:روز|night:شب|week:هفته|year:سال|morning:صبح|city:شهر|street:خیابان|car:ماشین|bus:اتوبوس|train:قطار|plane:هواپیما|shop:مغازه|money:پول|shirt:پیراهن|shoe:کفش|hat:کلاه|color:رنگ|number:عدد|game:بازی|music:موسیقی|picture:عکس|phone:تلفن|river:رودخانه|sea:دریا|mountain:کوه|job:شغل|doctor:دکتر|hospital:بیمارستان|letter:نامه|box:جعبه|clock:ساعت دیواری|summer:تابستان|winter:زمستان
@@ -2505,11 +2516,12 @@ function pair(id,k,q,to,peers){
   return o.p.d.to===id&&to===o.id?{match:o.p}:{to:o.id};
 }
 const clean=s=>[...String(s??'').replace(/[\u0000-\u001f\u007f-\u009f\u200b\u200d-\u200f\u202a-\u202e\u2060-\u206f\ufeff<>]/g,'').trim()].slice(0,14).join('');
+const NHEAD=13,NTOOL=8; // کله: ۰ تا ۵ مجانی، ۶ ربات، ۷ تا ۱۳ خریدنی. وسیله‌ی زدن: ۰ دست، ۱ تا ۷ خریدنی
 const int=(v,a,b)=>Number.isInteger(v)&&v>=a&&v<=b?v:a,str=(v,n)=>typeof v==='string'&&v.length<=n?v:'';
 function norm(d){ // هر چه از گوشی دیگران می‌رسد اول اینجا تمیز می‌شود
   if(!d||typeof d!=='object'||d.v!==VER)return null;
   const s=['home','wait','bot','game'].includes(d.s)?d.s:'home',l=str(d.l,400);
-  return{s,n:clean(d.n)||'ناشناس',a:int(d.a,0,5),q:int(d.q,0,6),k:int(d.k,0,2**31),to:str(d.to,64)||null,g:str(d.g,32),r:int(d.r,0,999),l:/^[0-3s]*$/.test(l)?l:'',h:int(d.h,0,999),x:int(d.x,0,999),f:d.f===1,b:d.b===1};
+  return{s,n:clean(d.n)||'ناشناس',a:int(d.a,0,NHEAD),w:int(d.w,0,NTOOL-1),q:int(d.q,0,6),k:int(d.k,0,2**31),to:str(d.to,64)||null,g:str(d.g,32),r:int(d.r,0,999),l:/^[0-3s]*$/.test(l)?l:'',h:int(d.h,0,999),x:int(d.x,0,999),f:d.f===1,b:d.b===1};
 }
 /*END*/
 const text=document.getElementById('bank').textContent;loadBank(text);
@@ -2519,7 +2531,9 @@ const $=s=>document.querySelector(s),app=$('#app'),fa=n=>String(n).replace(/\d/g
 const LS={get(k,d){try{const v=localStorage.getItem('pg.'+k);return v===null?d:JSON.parse(v)}catch{return d}},set(k,v){try{localStorage.setItem('pg.'+k,JSON.stringify(v))}catch{}}};
 const calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
 const NICK=['ته‌کلاسی','خرخون','مبصر','شاگرد اول','بغل‌دستی','زنگ تفریح','غایب همیشگی','تقلب‌کار'];
-const me={n:clean(LS.get('n',''))||any(NICK),a:int(LS.get('a',Math.floor(Math.random()*6)),0,5),q:int(LS.get('lv',6),0,6)};
+const own=(o=>new Set(Array.isArray(o)?o:[]))(LS.get('own',[])); // چیزهای خریده: h7 تا h13 کله، t1 تا t7 وسیله
+const me={n:clean(LS.get('n',''))||any(NICK),a:int(LS.get('a',Math.floor(Math.random()*6)),0,NHEAD),w:int(LS.get('w',0),0,NTOOL-1),q:int(LS.get('lv',6),0,6)};
+if(me.a>5&&!own.has('h'+me.a))me.a=Math.floor(Math.random()*6);if(me.w&&!own.has('t'+me.w))me.w=0;
 const LN=q=>LV[q]||'مخلوط',LT=['مبتدی','مقدماتی','متوسط','متوسط رو به بالا','پیشرفته','حرفه‌ای','از همه‌ی سطح‌ها'],rep=(g,L=g.logs)=>replay(g.seed,L,g.who.map(w=>w.q));
 
 // ---- صدا
@@ -2537,7 +2551,7 @@ document.addEventListener('visibilitychange',()=>{if(document.hidden)still?.paus
 const ac=()=>{if(mute)return null;try{if(!AC||still?.paused)ringer(true);AC??=new(window.AudioContext||window.webkitAudioContext)();if(AC.state==='suspended')AC.resume();return AC}catch{return null}};
 function tone(f,at,d,type,g,to){const c=ac();if(!c)return;const o=c.createOscillator(),v=c.createGain(),t=c.currentTime+at;o.type=type;o.frequency.setValueAtTime(f,t);if(to)o.frequency.exponentialRampToValueAtTime(to,t+d);v.gain.setValueAtTime(g,t);v.gain.exponentialRampToValueAtTime(.0008,t+d);o.connect(v).connect(c.destination);o.start(t);o.stop(t+d+.02)}
 let NB;function hiss(d,f,g){const c=ac();if(!c)return;if(!NB){NB=c.createBuffer(1,c.sampleRate*.3,c.sampleRate);const a=NB.getChannelData(0);for(let i=0;i<a.length;i++)a[i]=Math.random()*2-1}const s=c.createBufferSource(),b=c.createBiquadFilter(),v=c.createGain(),t=c.currentTime;s.buffer=NB;b.type='bandpass';b.frequency.value=f;b.Q.value=.6;v.gain.setValueAtTime(g,t);v.gain.exponentialRampToValueAtTime(.0008,t+d);s.connect(b).connect(v).connect(c.destination);s.start(t);s.stop(t+d)}
-const sfx={slap(v=1){hiss(.1,2100,1.3*v);hiss(.2,750,.8*v);tone(170,0,.16,'sine',.7*v,48)},ok(){tone(660,0,.12,'sine',.22);tone(990,.09,.22,'sine',.22)},no(){tone(200,0,.32,'sawtooth',.13,95)},tick(){tone(1250,0,.04,'square',.05)},pop(){tone(300,0,.12,'sine',.28,640)},bell(){for(let i=0;i<14;i++){tone(1980,i*.06,.07,'square',.045);tone(2640,i*.06+.03,.06,'square',.035)}}};
+const sfx={slap(v=1){hiss(.1,2100,1.3*v);hiss(.2,750,.8*v);tone(170,0,.16,'sine',.7*v,48)},ok(){tone(660,0,.12,'sine',.22);tone(990,.09,.22,'sine',.22)},no(){tone(200,0,.32,'sawtooth',.13,95)},tick(){tone(1250,0,.04,'square',.05)},pop(){tone(300,0,.12,'sine',.28,640)},coin(i=0){const f=988*2**([0,2,4,7,9,12][Math.min(5,i)]/12);tone(f,0,.06,'square',.05);tone(f*1.335,.05,.26,'square',.055)},cash(){for(let i=0;i<4;i++)tone(2100-i*190,i*.055,.07,'triangle',.1)},poor(){tone(230,0,.1,'triangle',.2);tone(170,.1,.16,'triangle',.2)},rub(){hiss(.16,3000,.35);setTimeout(()=>hiss(.14,2600,.3),130)},gong(){tone(430,0,.7,'triangle',.3,390);tone(1130,0,.35,'sine',.12)},squeak(){tone(900,0,.12,'sawtooth',.07,1500);tone(1500,.1,.14,'sawtooth',.06,800)},bell(){for(let i=0;i<14;i++){tone(1980,i*.06,.07,'square',.045);tone(2640,i*.06+.03,.06,'square',.035)}}};
 const buzz=p=>{try{navigator.vibrate?.(p)}catch{}};
 
 // ---- تلفظ: هر کلمه یک فایل کوتاه در پوشه‌ی seda دارد. اگر فایل نرسید، صدای خود گوشی کلمه را می‌خواند
@@ -2579,7 +2593,17 @@ const HAIR=[
   `<path d="M-38-76C-38-52-27-43 0-43C27-43 38-52 38-76Z" fill="#2d1a12"/><path d="M-42-73C-46-113-25-126 0-126C25-126 46-113 42-73Q0-63-42-73Z" fill="#128a7d"/><path d="M42-73C46-113 25-126 0-126C24-114 30-96 27-69Q35-70 42-73Z" fill="#0a665c"/><path d="M-15-70Q-13-95 0-95Q13-95 15-70Q0-67-15-70Z" fill="#2d1a12"/><path d="M-17-74Q0-69 17-74" stroke="#0a665c" stroke-width="6" fill="none"/><circle cy="-126" r="4.5" fill="#0a665c"/><path d="M-30-98Q-22-114-6-117" stroke="#fff" stroke-opacity=".35" stroke-width="5" fill="none" stroke-linecap="round"/>`,
   `<path d="${cap}" fill="#8b3f17"/><circle cy="-129" r="19" fill="#8b3f17"/><path d="M-13-133q9-12 21-6M-12-124q10-8 22-3" stroke="#b9622f" stroke-width="3" fill="none" stroke-linecap="round"/><path d="M-13-114Q0-108 13-114" stroke="#ffd23c" stroke-width="6" fill="none" stroke-linecap="round"/><path d="M-22-52Q-20-88-6-108M0-48V-107M22-52Q20-88 6-108" stroke="#6b2c0c" stroke-width="2.5" fill="none"/>${shine}`,
   `${skull}<path d="M39-64C45-100 27-121 0-121C22-112 34-92 28-52C35-55 38-58 39-64Z" fill="${SD}" opacity=".6"/><path d="M-10-46-13-92-23-116-12-114-15-138-3-125 2-150 8-125 20-136 15-113 25-113 13-92 10-46Q0-41-10-46Z" fill="#c4186c"/><path d="M-3-58-4-112M4-62 5-116" stroke="#ff74b4" stroke-width="3" stroke-linecap="round"/>`,
-  `<rect x="-47" y="-92" width="12" height="24" rx="4" fill="#5d7383"/><rect x="35" y="-92" width="12" height="24" rx="4" fill="#5d7383"/><rect x="-37" y="-118" width="74" height="74" rx="13" fill="#9fb5c4"/><path d="M24-118q13 0 13 13v48q0 13-13 13Z" fill="#7d95a5"/><path d="M-22-62H22M-22-70H22M-22-78H22" stroke="#5d7383" stroke-width="4" stroke-linecap="round"/><path d="M0-118v-14" stroke="#5d7383" stroke-width="5"/><circle cy="-138" r="8" fill="#d92a20"/><path d="M-28-106H4" stroke="#fff" stroke-opacity=".5" stroke-width="5" stroke-linecap="round"/>`];
+  `<rect x="-47" y="-92" width="12" height="24" rx="4" fill="#5d7383"/><rect x="35" y="-92" width="12" height="24" rx="4" fill="#5d7383"/><rect x="-37" y="-118" width="74" height="74" rx="13" fill="#9fb5c4"/><path d="M24-118q13 0 13 13v48q0 13-13 13Z" fill="#7d95a5"/><path d="M-22-62H22M-22-70H22M-22-78H22" stroke="#5d7383" stroke-width="4" stroke-linecap="round"/><path d="M0-118v-14" stroke="#5d7383" stroke-width="5"/><circle cy="-138" r="8" fill="#d92a20"/><path d="M-28-106H4" stroke="#fff" stroke-opacity=".5" stroke-width="5" stroke-linecap="round"/>`,
+  // ۷ تا ۱۳: خریدنی. از پشت سر دیده می‌شوند و باید توی قابِ face (x از ۵۴- تا ۵۴، y از ۱۵۲- تا ۳۶-) جا شوند
+  `<path d="${cap}" fill="#2d1a12"/><path d="M-31-106-3-148Q0-151 3-148L31-106Q0-93-31-106Z" fill="#e2408f"/><path d="M-25-115Q-2-107 19-124M-14-131Q0-126 10-137" stroke="#ffd23c" stroke-width="6" fill="none"/><path d="M12-134 31-106Q23-102 13-100Q16-118 5-146Z" opacity=".14"/><circle cy="-146" r="6" fill="#ffd23c"/><path d="M-32-104Q-41-88-40-70M32-104Q41-88 40-70" stroke="#f7f4ea" stroke-width="2" fill="none"/>`,
+  `<ellipse cy="-82" rx="37" ry="35" fill="#8a4fd0"/>${[...Array(14)].map((_,i)=>`<circle cx="${(35*Math.cos(i*.4488)).toFixed(1)}" cy="${(-86+35*Math.sin(i*.4488)).toFixed(1)}" r="15" fill="${['#e2334d','#ff8a1c','#ffd23c','#3fae5a','#2f7fd0','#8a4fd0'][i%6]}"/>`).join('')}${[...Array(8)].map((_,i)=>`<circle cx="${(17*Math.cos(i*.785+.3)).toFixed(1)}" cy="${(-86+17*Math.sin(i*.785+.3)).toFixed(1)}" r="12" fill="${['#ffd23c','#3fae5a','#e2334d','#2f7fd0'][i%4]}"/>`).join('')}<circle cy="-86" r="10" fill="#ff8a1c"/>`,
+  `<path d="${cap}" fill="#4a2c17"/><path d="M-41-116h-6q-5 0-5 7t5 7h6M41-116h6q5 0 5 7t-5 7h-6" stroke="#2b2b33" stroke-width="6" fill="none"/><path d="M-43-86V-126Q-43-136-33-136H33Q43-136 43-126V-86Z" fill="#d8402f"/><path d="M18-136H33Q43-136 43-126V-86H25Z" opacity=".18"/><g fill="#fff6df"><circle cx="-24" cy="-104" r="4.500"/><circle cx="-6" cy="-118" r="4.500"/><circle cx="12" cy="-103" r="4.500"/><circle cx="29" cy="-118" r="4.500"/></g><rect x="-48" y="-91" width="96" height="9" rx="4.500" fill="#f3e6cf"/><path d="M-34-127v18" stroke="#fff" stroke-opacity=".45" stroke-width="6" stroke-linecap="round"/>`,
+  `<path d="${cap}" fill="#2d1a12"/><path d="M-43-86C-46-120-25-134 0-134S46-120 43-86Z" fill="#ffc21a"/><path d="M14-133C36-128 45-112 43-86H27C30-104 26-122 14-133Z" fill="#e09a00"/><path d="M-9-134H9V-86H-9Z" fill="#ffdf7a"/><rect x="-50" y="-91" width="100" height="10" rx="5" fill="#d98a00"/><path d="M-31-108Q-26-121-17-125" stroke="#fff" stroke-opacity=".7" stroke-width="5" fill="none" stroke-linecap="round"/>`,
+  `<path d="${cap}" fill="#4a2c17"/><path d="M-46-79C-51-118-27-134 0-134S51-118 46-79Q0-66-46-79Z" fill="#3f9a48"/><path d="M-29-126q-11 22-7 52M-10-133q-5 27-3 61M11-133q6 27 4 61M30-125q10 22 6 51" stroke="#17602c" stroke-width="7" fill="none" stroke-linecap="round"/><path d="M-46-79Q0-66 46-79" stroke="#f4fbe9" stroke-width="9" fill="none" stroke-linecap="round"/><path d="M-43-74Q0-61 43-74" stroke="#ee3b4b" stroke-width="5" fill="none" stroke-linecap="round"/><path d="M0-134q2-7 8-9" stroke="#6b4a22" stroke-width="4" fill="none" stroke-linecap="round"/>`,
+  `<path d="${cap}" fill="#4a2c17"/><path d="M0-96V-84" stroke="#5d7383" stroke-width="7"/><ellipse cy="-113" rx="45" ry="31" fill="#e8eef3" stroke="#8a97a3" stroke-width="3"/><ellipse cx="3" cy="-110" rx="33" ry="21" fill="#cdd7df"/><path d="M-28-97 14-131M34-104 14-131" stroke="#5d7383" stroke-width="3.500"/><circle cx="15" cy="-133" r="7" fill="#d92a20"/><path d="M-37-119Q-30-134-12-139" stroke="#fff" stroke-width="4" fill="none" stroke-linecap="round"/>`,
+  `<path d="${cap}" fill="#2d1a12"/><path d="M-33-98-38-137-18-120 0-147 18-120 38-137 33-98Q0-87-33-98Z" fill="#ffc928" stroke="#a86a00" stroke-width="3" stroke-linejoin="round"/><path d="M-33-104Q0-92 33-104" stroke="#a86a00" stroke-width="3" fill="none"/><g stroke="#a86a00" stroke-width="1.500"><circle cy="-112" r="6" fill="#d92a20"/><circle cx="-19" cy="-110" r="4.500" fill="#128a7d"/><circle cx="19" cy="-110" r="4.500" fill="#128a7d"/><circle cx="-38" cy="-138" r="4.500" fill="#fff3b0"/><circle cx="38" cy="-138" r="4.500" fill="#fff3b0"/><circle cy="-148" r="4.500" fill="#fff3b0"/></g>`];
+/* چیزهای خریدنی: [شماره، اسم، قیمت]. قیمت‌ها با بقیه‌ی بازی‌ها جور است (README) */
+const HEADS=[[7,'کلاه بوقی',25],[8,'موی رنگین‌کمونی',45],[9,'قابلمه',70],[10,'کلاه ایمنی',100],[11,'هندونه',130],[12,'دیش ماهواره',180],[13,'تاج',320]];
 const ears=`<ellipse cx="-41" cy="-71" rx="8" ry="12" fill="${SK}"/><ellipse cx="41" cy="-71" rx="8" ry="12" fill="${SK}"/><path d="M-43-77q-5 6 0 12M43-77q5 6 0 12" stroke="${SD}" stroke-width="2.5" fill="none" stroke-linecap="round"/>`;
 const head=a=>(a===6?'':ears)+HAIR[a];
 const face=a=>`<svg viewBox="-54 -152 108 116"><path d="M-17-50H17V-20H-17Z" fill="${a===6?'#93a7b6':SK}"/>${head(a)}</svg>`;
@@ -2597,10 +2621,16 @@ function kid(id,x,a,shirt,cls=''){
 <g class="hd">${head(a)}${lump(1,-17,-117,-16)}${lump(2,15,-119,14)}<g class="diz" fill="#fff" stroke="#d92a20" stroke-width="1.5"><g transform="translate(-46-128)"><path d="${star}"/></g><g transform="translate(0-152)scale(1.3)"><path d="${star}"/></g><g transform="translate(46-128)"><path d="${star}"/></g></g>
 <g class="crown"><path d="M-25-112-31-146-14-132 0-154 14-132 31-146 25-112Q0-104-25-112Z" fill="#fff3b0" stroke="${INK}" stroke-width="3" stroke-linejoin="round"/><circle cy="-126" r="5" fill="#d92a20"/></g></g></g></g>`}
 const INK='#221a16';
+const PROP=['', // وسیله‌ی زدن در دست: دمپایی، کتاب، خط‌کش، بالش، ماهی، مرغ پلاستیکی، ماهیتابه
+`<path d="M92-15C110-20 122-10 136-15C158-20 166-6 164 3C162 17 142 17 130 13C116 9 104 17 92 13Q84 0 92-15Z" fill="#1c8748"/><path d="M128-17Q142-2 128 16L146 16Q160 0 146-17Z" fill="#fff"/>`,`<rect x="88" y="-26" width="62" height="50" rx="3" fill="#7a2fb0"/><rect x="88" y="-26" width="10" height="50" fill="#531c7d"/><path d="M106-12H140M106-2H132" stroke="#fff" stroke-width="4" stroke-linecap="round"/>`,`<rect x="84" y="-8" width="92" height="16" rx="2" fill="#fffef9" stroke="${INK}" stroke-width="2"/><path d="M96-8v7M108-8v5M120-8v7M132-8v5M144-8v7M156-8v5" stroke="${INK}" stroke-width="2"/>`,
+`<path d="M86-25Q122-31 158-26Q166 0 158 26Q122 31 86 25Q93 0 86-25Z" fill="#fff" stroke="#b9c8d6" stroke-width="2"/><path d="M90-12Q124-17 162-13M91 0H163M90 12Q124 17 162 13" stroke="#8fb8e8" stroke-width="5" fill="none"/>`,
+`<path d="M88 0C100-25 136-26 154-5L176-22Q168 0 176 22L154 5C136 26 100 25 88 0Z" fill="#6fa8dc"/><path d="M98 9Q122 24 148 6" stroke="#dff0fb" stroke-width="7" fill="none" stroke-linecap="round"/><path d="M118-14q8 14 0 27M131-13q7 13 0 24" stroke="#4a86c8" stroke-width="3" fill="none"/><circle cx="104" cy="-6" r="5" fill="#fff"/><circle cx="103" cy="-6" r="2.500" fill="#14101c"/>`,
+`<path d="M88-4Q98-22 124-18Q140-17 150-9L164-13Q178-12 177-1Q176 9 162 9L150 8Q134 21 110 17Q90 14 88-4Z" fill="#ffd23a"/><path d="M158-14q3-8 8-5q3-7 8-2q6-2 5 6Z" fill="#e2334d"/><path d="M176-3 188 1 176 5Z" fill="#ff8a1c"/><circle cx="168" cy="-4" r="2.800" fill="#14101c"/><path d="M106 0Q120-9 134 2Q122 12 106 0Z" fill="#f0b51e"/>`,
+`<rect x="84" y="-5.500" width="42" height="11" rx="5.500" fill="#2c2020"/><circle cx="148" r="28" fill="#3b3f4c"/><circle cx="148" r="21" fill="#5b6172"/><path d="M136-12Q142-17 150-17" stroke="#fff" stroke-opacity=".6" stroke-width="4" fill="none" stroke-linecap="round"/>`];
+const TOOLS=[[1,'دمپایی',20],[3,'خط‌کش',30],[2,'کتابِ لغت',40],[4,'بالش',55],[5,'ماهی',80],[6,'مرغ پلاستیکی',120],[7,'ماهیتابه',160]],
+ SAY=[['شترق!','چَک!','تَق!','شپلق!'],['شَتَرَق!'],['گُرومب!'],['تَق!'],['پُفففف!'],['شِلِپ!'],['قُدقُد!'],['دَنننگ!']],TS=[0,0,0,0,()=>hiss(.25,700,.5),()=>hiss(.18,1500,.7),()=>sfx.squeak(),()=>sfx.gong()];
 const arm=(id,x,flip,shirt,r)=>`<g transform="translate(${x} 176)${flip?'scale(-1 1)':''}"><g class="arm" id="${id}" data-w="0"><path d="M-14-15 42-13 44 13-10 17Q-24 2-14-15Z" fill="${shirt}"/><path d="M-10 17Q-18 8-18 2L44 3V13Z" opacity=".17"/><path d="M42-10 94-8V8L42 10Z" fill="${r?'#93a7b6':SK}"/><path d="M42 2 94 2V8L42 10Z" fill="${r?'#5d7383':SD}" opacity=".7"/><path d="M42-14V14" stroke="#fffaf0" stroke-width="6"/>${palm(r?'#93a7b6':SK)}
-<g class="prop p1"><path d="M92-15C110-20 122-10 136-15C158-20 166-6 164 3C162 17 142 17 130 13C116 9 104 17 92 13Q84 0 92-15Z" fill="#1c8748"/><path d="M128-17Q142-2 128 16L146 16Q160 0 146-17Z" fill="#fff"/></g>
-<g class="prop p2"><rect x="88" y="-26" width="62" height="50" rx="3" fill="#7a2fb0"/><rect x="88" y="-26" width="10" height="50" fill="#531c7d"/><path d="M106-12H140M106-2H132" stroke="#fff" stroke-width="4" stroke-linecap="round"/></g>
-<g class="prop p3"><rect x="84" y="-8" width="92" height="16" rx="2" fill="#fffef9" stroke="${INK}" stroke-width="2"/><path d="M96-8v7M108-8v5M120-8v7M132-8v5M144-8v7M156-8v5" stroke="${INK}" stroke-width="2"/></g></g></g>`;
+${PROP.map((p,i)=>p?`<g class="prop p${i}">${p}</g>`:'').join('')}</g></g>`;
 const bench=`<path d="M-420 186H820V218H-420Z" fill="#a9652f"/><path d="M-420 186H820V191H-420Z" fill="#cf8a4b"/><path d="M-420 212H820V218H-420Z" fill="#74400f"/><path d="M-60 200H14M386 197H470M-300 204H-180M560 206H700" stroke="#8a4f1f" stroke-width="2" stroke-linecap="round"/><g fill="#74400f"><circle cx="24" cy="199" r="3"/><circle cx="376" cy="199" r="3"/></g><text class="nm" x="282" y="206" id="nM"></text><text class="nm" x="118" y="206" id="nO"></text><text class="old" x="200" y="206">یادگاری</text>`;
 function scene(m,o,cls=''){
   $('#scene').innerHTML='<path d="M-1200 118H1600V200H-1200Z" fill="#f0a51c"/><path d="M-1200 118H1600V123H-1200Z" fill="#fff" opacity=".45"/>'+(o?kid('kO',118,o.a,'#d92a20',cls):`<g transform="translate(118 150)"><g class="ghost" id="gh"><path d="M-64 60C-62 15-42 5-19-3V-44C-52-60-48-121 0-121C48-121 52-60 19-44V-3C42 5 62 15 64 60" fill="#fff" fill-opacity=".28" stroke="#fff" stroke-width="4" stroke-dasharray="9 8" stroke-linecap="round"/><g id="ghH" opacity=".5"></g><text id="ghQ" y="-66" text-anchor="middle" style="font:400 56px Lalezar,sans-serif;fill:#fff">؟</text></g></g>`)
@@ -2610,7 +2640,7 @@ function scene(m,o,cls=''){
 const side=s=>s===G.me?'M':'O',xy=s=>s===G.me?282:118;
 const spikes=[...Array(22)].map((_,i)=>{const r=i%2?37:55,t=i*Math.PI/11;return(r*1.15*Math.cos(t)).toFixed(1)+','+(r*.8*Math.sin(t)).toFixed(1)}).join(' ');
 function burst(x,y,t){const g=document.createElementNS('http://www.w3.org/2000/svg','g');g.setAttribute('transform',`translate(${x} ${y})`);g.innerHTML=`<g class="bst"><polygon points="${spikes}" fill="#fff"/><polygon points="${spikes}" fill="#d92a20" transform="scale(.88)"/><text y="10">${t}</text></g>`;$('#fx')?.replaceChildren(g);setTimeout(()=>g.remove(),720)}
-const raise=s=>$('#a'+side(s))?.classList.add('up'),lower=s=>$('#a'+side(s))?.classList.remove('up');
+const raise=s=>{const a=$('#a'+side(s));if(a){a.dataset.w=G.who[s].w||0;a.classList.add('up')}},lower=s=>$('#a'+side(s))?.classList.remove('up');
 function whack(by,ms,text){ // دست می‌آید پایین، گردن می‌رود جلو
   const on=1-by,d=on===G.me?1:-1,a=$('#a'+side(by)),h=$('#k'+side(on)+' .hd'),b=$('#k'+side(on));if(!a)return;
   const land=ms*.34;
@@ -2708,7 +2738,7 @@ setInterval(()=>{if(!clk)return;const r=clk.end-performance.now(),s=Math.ceil(r/
 
 function pub(){
   if(!Net)return;
-  const d={v:VER,n:me.n,a:me.a,q:me.q,s:mode==='net'?'game':mode==='wait'?'wait':G?'bot':'home',k:key,to};
+  const d={v:VER,n:me.n,a:me.a,w:me.w,q:me.q,s:mode==='net'?'game':mode==='wait'?'wait':G?'bot':'home',k:key,to};
   if(mode==='net'&&G)Object.assign(d,{to:G.opp,g:G.gid,r:G.round,l:G.logs[G.me],h:G.S?.winner===G.me?G.hits:0,x:G.again,f:G.claim?1:0,b:G.beat?1:0});
   Net.set(d);
 }
@@ -2742,7 +2772,7 @@ function netUI(){
 function onNet(){if(mode==='wait')lobby();if(mode==='net')sync();netUI()}
 
 function setup(o){ // o: mode, gid, round, me, who:[{n,a},{n,a}]
-  G={hits:0,drawn:0,shown:0,logs:['',''],round:1,again:0,done:false,...o};G.seed=G.gid+':'+G.round;
+  G={hits:0,drawn:0,shown:0,logs:['',''],round:1,again:0,done:false,...o,got:0,won:0,lost:0,paid:0};G.seed=G.gid+':'+G.round;
   G.miss=[[],[]];$('#ruler .r').querySelectorAll('b').forEach(b=>b.remove());
   for(const n of[0,5,10,15,20]){const b=document.createElement('b');b.textContent=fa(n);b.style.right=`calc(14px + (100% - 28px)*${n/20})`;$('#ruler .r').append(b)}
   $('#tM').innerHTML=face(G.who[G.me].a);$('#tO').innerHTML=face(G.who[1-G.me].a);token(0,0);token(1,0);
@@ -2755,10 +2785,10 @@ async function intro(){
 }
 function solo(m){
   key=0;to=null;mode='solo';const b=m==='bot';let a;do a=Math.floor(Math.random()*6);while(a===me.a);
-  setup({mode:m,gid:code(10),me:0,who:[{...me},b?{n:'ربات خرخون',a:6,q:me.q}:{n:me.n==='بغل‌دستی'?'ته‌کلاسی':'بغل‌دستی',a,q:me.q}]});pub();netUI();intro();
+  setup({mode:m,gid:code(10),me:0,who:[{...me},b?{n:'ربات خرخون',a:6,w:any([0,1,2,3]),q:me.q}:{n:me.n==='بغل‌دستی'?'ته‌کلاسی':'بغل‌دستی',a,w:0,q:me.q}]});pub();netUI();intro();
 }
 async function startNet(id,p){
-  mode='net';const mine=id<p.id?0:1,o={n:p.d.n,a:p.d.a,q:p.d.q},who=mine?[o,{...me}]:[{...me},o];
+  mode='net';const mine=id<p.id?0:1,o={n:p.d.n,a:p.d.a,w:p.d.w,q:p.d.q},who=mine?[o,{...me}]:[{...me},o];
   setup({mode:'net',gid:gidOf(id,key,me.q,p.id,p.d.k,p.d.q),opp:p.id,me:mine,who});const g=G;to=p.id;pub();sync();
   for(let i=0;i<60&&!g.joined;i++){await wait(100);if(G!==g)return;const d=Net.peers().find(x=>x.id===g.opp)?.d;if(d?.s==='game'&&d.g!==g.gid)break} // او زودتر با کس دیگری جفت شد
   if(!g.joined)return search();
@@ -2780,7 +2810,7 @@ function sync(){ // کارهای حریف را از شیء حضورش بردار
   if(d.x>g.round&&g.oppAgain!==d.x){g.oppAgain=d.x;endUI()}
   if(g.ended&&g.again===g.round+1&&d.x>=g.again)rematch();
 }
-function rematch(){const g=G;if(g.mode==='net'){setup({mode:'net',gid:g.gid,opp:g.opp,me:g.me,who:g.who,round:g.round+1,again:g.round+1,joined:true,seen:Date.now()});pub()}else setup({mode:g.mode,gid:g.gid,me:g.me,who:g.who,round:g.round+1});intro()}
+function rematch(){const g=G;g.who[g.me]={...me};if(g.mode==='net'){const d=Net.peers().find(p=>p.id===g.opp)?.d;if(d)Object.assign(g.who[1-g.me],{a:d.a,w:d.w})}if(g.mode==='net'){setup({mode:'net',gid:g.gid,opp:g.opp,me:g.me,who:g.who,round:g.round+1,again:g.round+1,joined:true,seen:Date.now()});pub()}else setup({mode:g.mode,gid:g.gid,me:g.me,who:g.who,round:g.round+1});intro()}
 let beatAt=Date.now();
 setInterval(()=>{ // حواسمان به حریفی که قطع شده باشد هست
   const now=Date.now(),gap=now-beatAt;beatAt=now;const g=G;if(!g||g.mode!=='net'||!g.on)return;
@@ -2820,28 +2850,28 @@ function turn(S){
     if(g.qid!==S.q.id)showQ(S.q);
     if(g.said!==S.q.id){g.said=S.q.id;Voice.say(S.q.w.e)}Voice.ahead(g,S);
     clock(ASK,S.turn,mine?()=>act(S.turn,'3'):null);
-    for(const b of $('#opts').children)b.disabled=!mine;
+    for(const b of $('#opts').children)b.disabled=!mine||b.classList.contains('gone');pak();
     if(isBot(S.turn)){const know=[.97,.93,.86,.76,.62,.48][LV.indexOf(S.q.lv)];later(()=>act(S.turn,String(Math.random()<know?S.q.right:(S.q.right+1+Math.floor(Math.random()*2))%3)),1500+Math.random()*2800)}
   }else if(S.phase==='slap'){
     const by=1-S.turn;raise(by);
-    if(can(by)){view('slap');app.classList.add('hit-me');$('#slapT').textContent=g.mode==='duo'?g.who[by].n+'، بزنش!':'بزن پس گردنش!';later(()=>act(by,'s'),5000)}
+    if(can(by)){view('slap');app.classList.add('hit-me');const w=g.who[by].w||0;$('#palm').innerHTML=w?PROP[w]:palm('#fff');$('#palm').parentNode.setAttribute('viewBox',w?'80 -34 108 68':'84 -30 62 52');$('#slapT').textContent=g.mode==='duo'?g.who[by].n+'، بزنش!':'بزن پس گردنش!';later(()=>act(by,'s'),5000)}
     else{$('#turn').textContent='گردنتو سفت بگیر…';if(isBot(by))later(()=>act(by,'s'),1100+Math.random()*900)}
   }else beat(S.winner);
 }
 async function answer({seat,q,pick,ok,p},fast){
-  const g=G,mine=can(seat);if(g.qid!==q.id)showQ(q);noClock();
+  const g=G,mine=can(seat);if(g.qid!==q.id)showQ(q);noClock();$('#pak').hidden=true;
   const B=[...$('#opts').children];B.forEach(b=>b.disabled=true);
   if(pick<3){B[pick].classList.add('pick');if(!fast)await wait(mine?200:480);if(G!==g)return}
   B[q.right].classList.add('ok');
-  if(ok){sfx.ok();token(seat,p);$('#note').textContent=p>=GOAL?'رسید!':any(['آفرین!','ایول!','درسته!','بیست!','دمت گرم!']);await wait(fast?60:800)}
+  if(ok){sfx.ok();if(mine)earn(q.lv,pick,fast);token(seat,p);$('#note').textContent=p>=GOAL?'رسید!':any(['آفرین!','ایول!','درسته!','بیست!','دمت گرم!']);await wait(fast?60:800)}
   else{
-    B[pick]?.classList.add('no');sfx.no();buzz(30);if(mine)g.miss[seat].push(q.w);
+    B[pick]?.classList.add('no');sfx.no();buzz(30);if(mine){g.miss[seat].push(q.w);g.due=q.lv}
     const n=$('#note');n.textContent=(pick===3?'وقت تموم شد! ':'')+'یعنی «'+q.w.f+'»';await wait(fast?60:1300);
   }
 }
 async function slapped({by,on,n},fast){
   const g=G;clearTimeout(g.tm);app.classList.remove('hit-me');g.pendingSlap=on;
-  if(!fast){whack(by,620,any(['شترق!','چَک!','تَق!','شپلق!']));await wait(200);if(G!==g)return}
+  const t=g.who[by].w||0;if(!fast){whack(by,620,any(SAY[t]));if(TS[t])setTimeout(TS[t],215);await wait(200);if(G!==g)return}if(can(on)&&g.due){drop(on,g.due,fast);g.due=0}
   g.pendingSlap=-1;lower(by);marks();await wait(fast?60:850);if(G===g)hold(350);
 }
 const HITS=['تق!','چک!','بنگ!','شترق!','آخ!','گرومب!'];
@@ -2856,7 +2886,7 @@ async function beat(w){ // کتک آخر بازی
     const now=Date.now(),e=now-s;$('#left i').style.transform=`scaleX(${Math.max(0,1-e/T)})`;
     if(isBot(w)&&now>nb&&e<T-500){g.hits++;nb=now+110+Math.random()*190}
     if(g.drawn<g.hits){
-      g.drawn+=g.hits-g.drawn>6?3:1;const a=$('#a'+side(w));a.dataset.w=Math.floor(g.drawn/7)%4;whack(w,150,g.drawn%4===1?any(HITS):'');
+      g.drawn+=g.hits-g.drawn>6?3:1;const a=$('#a'+side(w));a.dataset.w=[g.who[w].w||0,1,2,3][Math.floor(g.drawn/7)%4];whack(w,150,g.drawn%4===1?any(HITS):'');
       $('#cnt').textContent=fa(g.drawn)+' ضربه';const k=$('#k'+side(l)).classList;if(g.drawn>4)k.add('l1');if(g.drawn>11)k.add('l2');if(g.drawn>18)k.add('l3');
       k.length&&($('#k'+side(l)+' .red').style.opacity=.75);
     }
@@ -2877,6 +2907,8 @@ function finish(w,why){
   $('#eText').textContent=duo?`${g.who[l].n} ${fa(S.p[l])} کلمه جلو رفته بود.`:`تو ${fa(S.p[i])} کلمه، ${g.who[1-i].n} ${fa(S.p[1-i])} کلمه.`+(g.hits&&!why?` ${won?'':'نوش جان! '}${fa(g.hits)} ضربه ${won?'زدی':'خوردی'}.`:'');
   const M=[...new Set(duo?g.miss.flat():g.miss[i])];$('#mT').hidden=!M.length;$('#mT').textContent=duo?'کلمه‌هایی که غلط زدید':'کلمه‌هایی که غلط زدی';
   $('#miss').replaceChildren(...M.map(x=>{const li=document.createElement('li'),a=document.createElement('button'),b=document.createElement('span'),w=document.createElement('bdi');a.type='button';a.className='spk';a.dir='ltr';w.textContent=x.e;w.lang='en';a.append(w);a.insertAdjacentHTML('beforeend',SPK);a.onclick=()=>hear(x.e);b.textContent=x.f;li.append(b,a);return li}));
+  if(won&&!duo&&S.p[i]>=5){g.won=WIN;setTimeout(()=>{if(G===g){Kif.win(WIN,...mid($('#kM .hd')));sfx.coin(5)}else Kif.add(WIN)},700)}
+  ledger([[g.got,'درست'],[g.won,'برد'],[-g.lost,'پس‌گردنی'],[-g.paid,'پاک‌کن']]);
   endUI();hold(900);
 }
 function endUI(){
@@ -2891,9 +2923,26 @@ const Count={
   hit(k){if(location.hash==='#test')k+='-test';try{fetch('https://abacus.jasoncameron.dev/hit/english-dya-media.github.io/pasgardani-'+k,{mode:'no-cors',cache:'no-store',credentials:'omit',referrerPolicy:'no-referrer',keepalive:true}).catch(()=>{})}catch{}},
   round(){this.hit('dast');if(!LS.get('seen',false)){LS.set('seen',true);this.hit('bazikon')}}
 };
+// ---- سکه: در کیفِ مشترکِ همه‌ی بازی‌ها. کلمه‌ی درست ۲ تا ۷ سکه (از A1 تا C2)، با هر پس‌گردنی ۱ تا ۳ سکه می‌پرد، بردن ۱۰ سکه؛ دو نفری با یک گوشی نصف.
+// نرخ‌ها با بقیه‌ی بازی‌ها جور شده؛ جدولش در README است. سکه فقط در همین گوشی حساب می‌شود و روی بازیِ حریف اثری ندارد
+const YES=[2,3,4,5,6,7],NOT=[1,1,2,2,3,3],PAK=[2,2,3,3,4,4],WIN=10,half=n=>G.mode==='duo'?Math.ceil(n/2):n;
+const mid=e=>{const b=e.getBoundingClientRect();return[b.left+b.width/2,b.top+b.height/2]};
+function earn(lv,i,fast){const g=G,n=half(YES[LV.indexOf(lv)]);if(fast){Kif.add(n)}else{const b=$('#opts').children[i],r=b.getBoundingClientRect();Kif.win(n,r.right-40,r.top+r.height/2);sfx.coin(g.run=(g.run??-1)+1)}g.got+=n}
+function drop(on,lv,fast){const g=G,n=half(NOT[LV.indexOf(lv)]);g.run=-1;const h=$('#k'+side(on)+' .hd');g.lost+=fast||!h?Kif.take(n):Kif.lose(n,...mid(h))}
+function pak(){ // دکمه‌ی «یه غلط رو پاک کن» فقط در نوبت خودم و یک بار برای هر کلمه
+  const g=G,S=g?.S,b=$('#pak'),on=S&&g.on&&!g.done&&S.phase==='ask'&&can(S.turn)&&g.shown>=S.steps.length&&g.paked!==S.q.id;b.hidden=!on;if(!on)return;const c=PAK[LV.indexOf(S.q.lv)];b.lastChild.innerHTML=Kif.COIN+fa(c);b.className=Kif.n<c?'far':'';
+}
+$('#pak').onclick=()=>{const g=G,S=g?.S;if($('#pak').hidden||!S||S.phase!=='ask'||!can(S.turn))return;const c=PAK[LV.indexOf(S.q.lv)];if(Kif.n<c){sfx.poor();$('#note').textContent=fa(c-Kif.n)+' سکه‌ی دیگه لازم داری';return}g.paked=S.q.id;g.paid+=Kif.lose(c);sfx.rub();const w=[0,1,2].filter(i=>i!==S.q.right),b=$('#opts').children[any(w)];b.classList.add('gone');b.disabled=true;pak()};
+let ledger=null;
+function shopOpen(){
+  sfx.pop();Kif.shop({title:'مغازه',note:'حریفت هم کله و وسیله‌ات رو می‌بینه.',parts:[{name:'کله‌ات',goods:HEADS.map(([i,name,price])=>({id:'h'+i,name,price,pic:face(i)}))},{name:'با چی بزنی؟',goods:[[0,'دستِ خالی',0],...TOOLS].map(([i,name,price])=>({id:'t'+i,name,price,pic:`<svg viewBox="80 -34 104 68">${i?PROP[i]:palm(SK)}</svg>`}))}],
+    have:id=>id==='t0'||own.has(id),use:id=>id==='h'+me.a||id==='t'+me.w,foot:(id,use)=>id[0]==='h'?use?'روی سرته':'بذار سرت':use?'دستته':'بگیر دستت',
+    tap(id,bought){if(bought){own.add(id);LS.set('own',[...own]);sfx.cash()}else sfx.pop();const i=+id.slice(1);if(id[0]==='h'){me.a=i;LS.set('a',i)}else{me.w=i;LS.set('w',i);if(TS[i])TS[i]()}drawAvs();if(mode==='home'||mode==='wait')scene(me);pub();if(bought)return'مبارکت باشه!'}});
+}
 // ---- دکمه‌ها
 $('#palm').innerHTML=palm('#fff');
-$('#avs').innerHTML=[0,1,2,3,4,5].map(i=>`<button type="button" role="radio" data-a="${i}" aria-label="${['فرفری','سیخ‌سیخی','کچل','کلاه‌دار','گوجه‌ای','خروسی'][i]}">${face(i)}</button>`).join('');
+const HN=i=>['فرفری','سیخ‌سیخی','کچل','کلاه‌دار','گوجه‌ای','خروسی'][i]||HEADS.find(h=>h[0]===i)[1];let lastH=me.a>5?me.a:HEADS.map(h=>h[0]).filter(i=>own.has('h'+i)).pop();
+function drawAvs(){if(me.a>5)lastH=me.a;$('#avs').innerHTML=[...(lastH?[lastH]:[]),0,1,2,3,4,5].map(i=>`<button type="button" role="radio" data-a="${i}" aria-label="${HN(i)}">${face(i)}</button>`).join('');markAv()} // آخرین کله‌ی خریده اول ردیف می‌آید
 const markAv=()=>{for(const b of $('#avs').children)b.setAttribute('aria-checked',+b.dataset.a===me.a)};
 $('#avs').onclick=e=>{const b=e.target.closest('button');if(!b)return;me.a=+b.dataset.a;LS.set('a',me.a);markAv();scene(me);sfx.pop();pub()};
 $('#lvs').innerHTML=[0,1,2,3,4,5,6].map(q=>`<button type="button" role="radio" data-q="${q}" aria-label="${LN(q)}، ${LT[q]}">${LN(q)}</button>`).join('');
@@ -2918,7 +2967,7 @@ const X=$('#quit').innerHTML,mu=()=>$('#snd').classList.toggle('mute',mute);
 $('#snd').onclick=()=>{mute=!mute;LS.set('mute',mute);mu();if(mute){ringer(false);Voice.stop()}else sfx.pop()};
 addEventListener('keydown',e=>{if(e.target.tagName==='INPUT')return;const i='123'.indexOf(e.key);if(i>=0&&e.key.length===1)$('#opts').children[i]?.click()});
 
-mu();markAv();markLv();
+mu();drawAvs();markLv();Kif.snd.lose=n=>{if(!n)sfx.poor()};Kif.pill($('#kp'),shopOpen,'مغازه');Kif.pill($('#kt'));ledger=Kif.ledger($('#ke'),shopOpen);Kif.on(()=>pak());
 Net=window.claude?.use?netClaude(onNet):netOpen(onNet);
 const hot=window.claude?.hot,boot=d=>{ // اگر وسط تمرین نسخهٔ تازه رسید، بازی از همان‌جا ادامه پیدا کند
   const s=d?.solo;if(!s)return home();

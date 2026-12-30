@@ -122,8 +122,8 @@ svg{display:block}
 #deal>div{width:min(400px,100%);display:grid;gap:11px;text-align:center;animation:up .3s cubic-bezier(.2,.9,.3,1)}@keyframes up{0%{transform:translateY(50%);opacity:0}}
 #deal h2{font:400 34px/1.15 var(--disp)}#deal p{font-size:16.5px;font-weight:700;text-wrap:balance}#deal .big{display:flex;align-items:center;justify-content:center;gap:9px}#deal .big .kif-c{width:32px;height:32px}
 #dT{height:7px;border-radius:9px;background:#ffffff2e;overflow:hidden}#dT i{display:block;height:100%;background:var(--khor);transform-origin:right}
-.sk{display:flex;align-items:center;gap:8px;margin:8px 16px 0;padding:5px 12px 5px 5px;background:#fff0c9;border-radius:9px;font-size:14px;font-weight:700;line-height:1.55}.sk p{flex:1;display:flex;flex-wrap:wrap;gap:0 11px}.sk p b{font-weight:900;font-size:16px;direction:ltr;unicode-bidi:isolate}.sk .y b{color:#17683a}.sk .n b{color:#b3261a}.sk .kif{flex:none;height:40px;font-size:22px}.sk .kif .kif-c{width:24px;height:24px}.sk .kif span{font-size:16px;padding-inline:9px}
-@media (max-width:350px){.sk{margin-inline:10px;font-size:13px}.sk p{gap:0 8px}#gear{width:70px}}
+#kB{margin:8px 16px 0;border-radius:9px}
+@media (max-width:350px){#kB{margin-inline:10px}#gear{width:70px}}
 @media (max-height:480px){#gear{grid-auto-flow:column;width:auto;top:calc(68px + var(--sat))}#gear button{width:74px}}
 @media (min-aspect-ratio:1/1){#deal{align-content:center;justify-items:start;padding:0 max(4vw,env(safe-area-inset-left,0px));background:linear-gradient(90deg,#3a0711e6 22%,transparent 64%);direction:ltr}#deal>div{direction:rtl;width:min(340px,42vw)}}
 @media (max-height:640px){#bill h3,#bill ol{display:none}}@media (max-width:350px){.pay{font-size:12.5px;padding-inline:8px;white-space:nowrap}.pay b{font-size:15px}}
@@ -193,7 +193,7 @@ svg{display:block}
     <p class="nick" id="rN"></p>
     <dl><div><dt>محل دستگیری</dt><dd id="rP"></dd></div><div><dt>مسافت</dt><dd id="rM"></dd></div><div><dt>دمپایی خوردی</dt><dd id="rH"></dd></div></dl>
     <div class="pay"><span>قابل پرداخت، همین الان</span><b id="rC"></b></div>
-    <div class="sk" id="kB"><p id="rK"></p></div>
+    <div id="kB"></div>
     <h3>رکوردهای تو</h3><ol id="rL"></ol>
   </div>
   <button id="bStory" class="sub"><svg viewBox="0 0 24 24" fill="none" stroke="#e85d04" stroke-width="2.200" stroke-linecap="round"><circle cx="12" cy="12" r="9.500" stroke-dasharray="4.200 3.260"/><path d="M12 8v8M8 12h8"/></svg><span>رکوردت رو استوری کن</span></button>
@@ -1694,8 +1694,9 @@ const Deal = {
   step(dt) { this.t -= dt; $('dT').firstChild.style.transform = `scaleX(${clamp(this.t / this.T, 0, 1)})`; agent.t += dt; player.t += dt; agent.pose({ torso: [.3], head: [-.1], aR: [-1.35, .1, 0], fR: [-.15 + .12 * sin(agent.t * 7)], aL: [-.1, 0, .75], fL: [-1.9] }, 10, dt); agent.mouth.scale.set(1, .15, 1); const p = POSE.dragged(player.t * .6); player.pose(p, 9, dt); if (this.t <= 0) this.no(); },
 };
 /* حسابِ سکه‌های این دور روی قبض */
+let ledger = null;
 function sekkeBill(res) {
-  const k = G.sk, draw = () => { const e = $('rK'); e.replaceChildren(); for (const [n, t] of [[k.got, 'جمع کردی'], [k.rec, 'رکورد'], [-k.hit, 'دمپایی'], [-k.gas, 'پول گاز'], [-k.paid, 'خرج']]) if (n) { const q = document.createElement('span'), b = document.createElement('b'); q.className = n > 0 ? 'y' : 'n'; b.textContent = (n > 0 ? '+' : '−') + fa(abs(n)); q.append(b, ' ' + t); e.append(q); } if (!e.firstChild) e.append('این دور سکه‌ای جمع نکردی'); };
+  const k = G.sk, draw = () => ledger([[k.got, 'جمع کردی'], [k.rec, 'رکورد'], [-k.hit, 'دمپایی'], [-k.gas, 'پول گاز'], [-k.paid, 'خرج']], 'این دور سکه‌ای جمع نکردی');
   draw(); setTimeout(() => { if (G.state !== 'bill') return; k.gas += Kif.lose(max(2, Math.round(G.run.t / 10))); draw(); if (k.gas) SFX.cash(); if (res.record) setTimeout(() => { if (G.state === 'bill') { k.rec = Kif.win(10, viewW / 2, viewH * .42); draw(); SFX.coin(4); } }, 900); }, 1100);
 }
 /* کلاه‌فروشی */
@@ -1988,7 +1989,7 @@ function loop(now) { requestAnimationFrame(loop); const ms = now - lastT; lastT 
 
 /* ---------- راه‌اندازی ---------- */
 async function boot() {
-  Store.load(); UI.init(); wear(Store.hat); for (const id of ['kS', 'kB']) Kif.pill($(id), () => { SFX.init(); SFX.click(); openShop(); }, 'مغازه'); Kif.pill($('kH')); Kif.snd.lose = n => { if (!n) SFX.poor(); }; Gear.init(); Kif.on(() => { if (!$('gear').hidden) Gear.paint(); }); $('dGo').onclick = () => Deal.yes(); $('dNo').onclick = () => { SFX.click(); Deal.no(); }; const go = $('go'); const fail = t => { go.textContent = t; go.disabled = false; go.onclick = () => location.reload(); };
+  Store.load(); UI.init(); wear(Store.hat); { const go = () => { SFX.init(); SFX.click(); openShop(); }; Kif.pill($('kS'), go, 'مغازه'); ledger = Kif.ledger($('kB'), go); Kif.pill($('kH')); } Kif.snd.lose = n => { if (!n) SFX.poor(); }; Gear.init(); Kif.on(() => { if (!$('gear').hidden) Gear.paint(); }); $('dGo').onclick = () => Deal.yes(); $('dNo').onclick = () => { SFX.click(); Deal.no(); }; const go = $('go'); const fail = t => { go.textContent = t; go.disabled = false; go.onclick = () => location.reload(); };
   await Promise.race([Promise.all([document.fonts.load('60px Lalezar', 'نان'), document.fonts.load('600 20px Vazirmatn', 'نان')]).catch(() => {}), new Promise(r => setTimeout(r, 3500))]); await new Promise(r => setTimeout(r, 30));
   try { renderer = new T3.WebGLRenderer({ canvas, antialias: true, powerPreference: 'high-performance', preserveDrawingBuffer: !!window.__TEST__ }); } catch (e) { return fail('گرافیک گوشی باز نشد؛ دوباره بزن'); }
   renderer.shadowMap.enabled = true; renderer.shadowMap.type = T3.PCFShadowMap; dpr = min(devicePixelRatio || 1, 2); canvas.addEventListener('webglcontextlost', e => { e.preventDefault(); G.paused = true; $('start').hidden = false; fail('دوباره باز کن'); });
@@ -2005,7 +2006,7 @@ boot();
 };
 </script>
 
-<script src="../lib/kif.js?v=cdcd66f6"></script>
+<script src="../lib/kif.js?v=466e502b"></script>
 <!-- three.js؛ اگر اولی باز نشد، بعدی -->
 <script>
 (function(){
