@@ -1163,7 +1163,7 @@ const Store = {
 };
 /* شمارنده: هر گوشی یک بازیکن، هر روزِ بازی یک دست. اسم یا مشخصاتی فرستاده نمی‌شود */
 const Count = {
-  hit(k) { if (window.__TEST__) return; if (location.hash === '#test') k += '-test'; try { fetch('https://abacus.jasoncameron.dev/hit/english-dya-media.github.io/shahr-' + k, { mode: 'no-cors', cache: 'no-store', credentials: 'omit', referrerPolicy: 'no-referrer', keepalive: true }).catch(() => {}); } catch (e) {} },
+  hit(k) { if (window.__TEST__) return; if (/^#(test|net)$/.test(location.hash)) k += '-test'; try { fetch('https://abacus.jasoncameron.dev/hit/english-dya-media.github.io/shahr-' + k, { mode: 'no-cors', cache: 'no-store', credentials: 'omit', referrerPolicy: 'no-referrer', keepalive: true }).catch(() => {}); } catch (e) {} },
   round() { this.hit('dast'); if (!Store.d.seen) { Store.d.seen = 1; Store.save(); this.hit('bazikon'); } },
 };
 const UI = {
@@ -1441,7 +1441,7 @@ function loop(now) { requestAnimationFrame(loop); const ms = now - lastT; lastT 
 async function boot() {
   Store.load(); UI.init(); UI.best(); $('nm').value = Store.d.name; const go = $('go'), fail = t => { go.textContent = t; go.disabled = false; go.onclick = () => location.reload(); };
   await Promise.race([Promise.all([document.fonts.load('60px Lalezar', 'نان'), document.fonts.load('600 20px Vazirmatn', 'نان')]).catch(() => {}), new Promise(r => setTimeout(r, 3500))]); await new Promise(r => setTimeout(r, 30));
-  try { renderer = new T3.WebGLRenderer({ canvas, antialias: true, powerPreference: 'high-performance', preserveDrawingBuffer: !!window.__TEST__ }); } catch (e) { return fail('گرافیک گوشی باز نشد؛ دوباره بزن'); }
+  try { renderer = new T3.WebGLRenderer({ canvas, antialias: true, powerPreference: 'high-performance', preserveDrawingBuffer: !!window.__TEST__ }); } catch (e) { if (location.hash !== '#net') return fail('گرافیک گوشی باز نشد؛ دوباره بزن'); renderer = new Proxy({ domElement: canvas, shadowMap: {} }, { get: (t, k) => k in t ? t[k] : () => 0 }); } // ‎#net: آزمایش آنلاین در مرورگری که گرافیک سه‌بعدی ندارد
   renderer.shadowMap.enabled = true; renderer.shadowMap.type = T3.PCFShadowMap; dpr = min(devicePixelRatio || 1, 2); canvas.addEventListener('webglcontextlost', e => { e.preventDefault(); $('start').hidden = false; fail('دوباره باز کن'); }); scene.fog = new T3.Fog('#8fd4ea', 46, 105);
   finishCity(); buildNav(); fitSpots(); initFx(); buildGifts(); UI.icons = bagIcons(renderer); men = Array.from({ length: NM + 1 }, (_, i) => new Man(i)); { const o = RESTS.slice(); for (const m of men) if (m.i !== GOLD) { const j = floor(rng(m.i * 7 + 3)() * o.length), s = o.splice(j, 1)[0]; m.sp = s.i; m.a.place(s.x, s.z, s.yaw); m.dur = 6 + m.R() * 14; m.claim(); } else { m.a.place(0, -20); m.claim(); m.a.show(false); } }
   Net.on(onMsg, onBye, () => { }); resize(); bindInput(); Tower.set(20); Tower.step(0, true); Menu.on(); step(1 / 60); renderer.compile(scene, cam); renderer.render(scene, cam); Net.open();
