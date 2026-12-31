@@ -1,10 +1,12 @@
 three.js r160 - Copyright 2010-2023 Three.js Authors - MIT License - https://github.com/mrdoob/three.js/blob/dev/LICENSE
 Lalezar - Copyright 2015 The Lalezar Project Authors (https://github.com/BornaIz/Lalezar) - SIL Open Font License 1.1 - https://openfontlicense.org
 Vazirmatn - Copyright 2015 The Vazirmatn Project Authors (https://github.com/rastikerdar/vazirmatn) - SIL Open Font License 1.1 - https://openfontlicense.org
+fonts/grandstander.woff2 - Grandstander ExtraBold - Copyright 2020 The Grandstander Project Authors (https://github.com/Etcetera-Type-Co/Grandstander) - SIL Open Font License 1.1 - https://openfontlicense.org
 pasgardani/gach.woff2 (named Gach) is a cut-down copy of Cabin Sketch - Copyright 2011 The Cabin Project Authors (impallari@gmail.com), with Reserved Font Name "Cabin", "Cabin Sketch" - SIL Open Font License 1.1 - https://openfontlicense.org
 porharf/gush/ort.wasm-core.min.js, ort-wasm-simd.wasm - ONNX Runtime Web 1.17.3 - Copyright (c) Microsoft Corporation - MIT License - https://github.com/microsoft/onnxruntime/blob/main/LICENSE
 porharf/gush/encoder.onnx, decoder.onnx, joiner.onnx, pieces.json - sherpa-onnx-kws-zipformer-gigaspeech-3.3M-2024-01-01 by k2-fsa (pkufool), file format changed for ONNX Runtime Web - Apache License 2.0 - https://github.com/k2-fsa/sherpa-onnx
 porharf/seda/, porharf/soal/seda/ - lines spoken by the Kokoro-82M voice model by hexgrad - Apache License 2.0 - https://huggingface.co/hexgrad/Kokoro-82M
 pasgardani/seda/ - words spoken by the Kokoro-82M voice model (af_heart) by hexgrad - Apache License 2.0 - https://huggingface.co/hexgrad/Kokoro-82M
 maman/seda-*.mp3 and the greeting inside maman/seda-map.js - lines spoken by the Kokoro-82M voice model (af_heart, am_michael) by hexgrad - Apache License 2.0 - https://huggingface.co/hexgrad/Kokoro-82M
+dali/seda/, hoohoo/seda/ - lines spoken by the Kokoro-82M voice model (af_heart) by hexgrad - Apache License 2.0 - https://huggingface.co/hexgrad/Kokoro-82M
 shahr/seda.mp3 - lines spoken by the voice models Musa and Khadijah (Matcha-TTS, FA_EN) and Reza-Ibrahim (Piper) by Ali Mahmoudi - CC0 1.0 - https://huggingface.co/mah92 - and Amir (Piper, fa_IR), trained on a CC0 dataset by Datacula - https://github.com/rhasspy/piper

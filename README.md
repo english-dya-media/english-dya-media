@@ -44,7 +44,18 @@ GitHub Pages publishes this branch (`gh-pages`, root). The rest of the repositor
   Sound on iPhones (`seda.js`): Mom's voice is played as short WAV clips through an `<audio>` element, so the silent switch does not mute it, with Web Audio as the second way; after the page was in the background Web Audio is rebuilt at the next touch, because iOS may report it running while it is silent. Before the first stage the game asks whether Mom is heard and can switch ways. If somebody still hears nothing, the last line of that screen (`code: …`) tells why.
   The follow buttons (first page and result page) show only on github.io.
   Scripts are called with `?v=<hash>`; change it when a file changes. Opened with `#test` it counts on test counters and exposes `window.MAMAN`.
-- `fonts/`, `lib/three.min.js` (r160) shared by all games.
+- `dali/` دالی موشه, a 3D peekaboo for toddlers of 2 to 5 who cannot read yet: things hide under boxes, eggs, clouds…; a tap makes them jump out and say their English name, then Mooshi the mouse asks for them. Nothing can be lost and nothing is timed.
+  57 places with six things each (335 words, `JAHA` in `kalame.js`). Every place has three rounds of three small games: round one is peekaboo, «where is it?» and hide and seek (`STAGE` in `bazi.js`), rounds two and three are drawn from `BAZIHA` in `dor.js` (bubbles, shadows, counting, big or small, pairs, tidying up, who is missing, the magic box; for the body washing and waking up). `SEQ` is the order: a place comes back a few steps later and again much later. `Store.st` keeps the number of finished games per place (3 for a star).
+  A new place needs its line in `JAHA`, its cover and background in `PLACE`/`BG` (`jaha.js`, `jaha2.js`; covers are in `poosh.js`, `poosh2.js`), a picture `aks/<id>.webp` (320x320) and its voice pack. `kolah.js` is Mooshi's wardrobe.
+  «بزرگ‌ترها» (press and hold) is the grown-ups' sheet: the words learned so far, a daily time limit, the sound test and the follow buttons.
+- `hoohoo/` هوهو چی‌چی, a 3D train game for children of 6 to 12. The train runs on three tracks; the answer is chosen by changing the track (swipe or tap). Letters become wagons and spell a word, words become a sentence.
+  Three levels, each 100 stations in 20 Iranian cities (`SHAHR`, order `RAH`, in `kalame.js`). `plan(level, station)` writes the questions of a station and always gives the same ones; the thirteen kinds are in `TASK` in `bazi.js` (listening, reading, spelling, colours and numbers, where things are, quiz, fill in the blank, misspellings, odd one out, first letter, rhymes, small talk, the clock) plus the sentence at the end. Saved stars are kept by station number, so do not reorder `RAH`.
+  «سفرِ بی‌پایان» (`safar`) goes through tunnels from city to city, a little faster each time, until the coal is used up; the best result is kept per level in `Store.inf`.
+  A city is one entry in `SHAHRHA` (`shahr.js`, `shahr2.js`, `shahr3.js`): ground, far hills and five pieces of scenery of 24 m; the last one on the right is its landmark. `ghatar.js` is the train and what the garage sells, `radif.js` the rows on the tracks, `jahan.js` sky, rails and hills.
+- Both of them use the same toys and animals: `nur.js`, `abzar.js`, `naghsh.js`, `vasile*.js`, `heyvan*.js`, `chiz*.js`, `mooshi.js` and `seda.js` are identical in the two folders, so change them in both.
+  `seda/seda-<pack>.mp3` has the lines of one place or city one after another and `seda-map.js` says where each one starts and how long it is; the packs and the map are made together and must be replaced together. Recipe: Kokoro v1.0 fp32 (kokoro-onnx), af_heart, speed 0.82 to 0.97, silence cut, mono 24 kHz mp3 at 40 kbit/s; every clip was compared with what a speech recognizer heard.
+  Scripts are called with `?v=<hash>`; change it when a file changes. Opened with `#test` they count on test counters, open every station and expose `window.DALI` and `window.HOO`.
+- `fonts/`, `lib/three.min.js` (r160) shared by all games. `fonts/grandstander.woff2` is the English type of the two children's games.
 - `lib/kif.js` the one purse of all games, see Coins below. `lib/sekke.svg` is the coin.
 - `lib/pej.js` the follow buttons of all games, see Following.
 - `lib/tabligh.js`, `tabligh/` what advertisers can buy, see Advertising.
@@ -62,6 +73,8 @@ The scale is the same everywhere: a minute of normal play brings about 10 to 15 
 
 | Game | in | out |
 | --- | --- | --- |
+| `hoohoo` | right wagon 1, 2, 3 by level, coins on the rails 1 each, a new station 3, a first three-star 3 | wrong wagon 1, 1, 2, running into an animal 1; five lumps of coal 5; for the train 20 to 320 |
+| `dali` | each thing found 1, end of a small game 1 or 2, a new round 5 | a bite for Mooshi 1 (a wrong tap costs nothing); things to wear 25 to 320 |
 | `maman` | right order 1, 2, 3 (easy, medium, hard; double without reading), a new star or a first win the same, every tenth stage ten times that | wrong order 1, 2, 3; hint 2, 4, 6; another life from 6; things to throw 15 to 250 |
 | `shahr` | a hit 2 to 6 (its points plus 1), new record 10, mayor 10 | a throw that misses 1, hitting a man at work 2; tea 3, whistle 5; for the head 25 to 320, for the bag 40 to 300 |
 | `porharf` | shop question 1 to 6 by level, double when said aloud; in a talk 2 to 4 for a spoken answer, 1 for a tapped one; daily gift 15 to 100 | wrong answer 1 to 5; help 1 to 3; hats, pets, rides, house 30 to 2000 |
@@ -81,6 +94,7 @@ Every game shows a follow button for each of our Instagram pages (@english_dya a
 - Visiting a page pays 50 coins, once for each page and once for all games together, because the purse is shared too. The state is in `pej-1` (`sar`: visited, `raft`: gone and not back yet); `Pej` watches for the player coming back, even in another game, and pays right then if the button was tapped in this very page, otherwise as soon as the buttons are on screen. The badge on a button is there until its gift is paid. The coins are for visiting, never for following: no page can know that. Until 31 Dec 2026 only `porharf` had this gift; what it had already paid is carried over from `porharf-2`.
 - A game may replace `Pej.pay` (its own coin sound, or where the coins fly to), `Pej.say` (the thank-you) and `Pej.free` (is now a good moment). `lib/kif.js` must be loaded before `lib/pej.js`.
 - Keep them visible without scrolling on a 390x664 and a 360x640 screen.
+- `dali` and `hoohoo` are for small children, so there the buttons are only in the grown-ups' sheet, which opens by pressing and holding «بزرگ‌ترها» on the first screen. A toddler would tap himself out of the game, and Instagram is for 13 and older.
 
 ## Advertising
 
