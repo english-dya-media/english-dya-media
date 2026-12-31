@@ -732,7 +732,7 @@ ad('espery', 1576, 476, 384, 200, (g, w, h) => { const I = '#231326'; g.fillStyl
 ad('jaye', 8, 1408, 768, 384, (g, w, h) => {
   g.fillStyle = '#ffffff'; g.fillRect(0, 0, w, h); g.fillStyle = ZR; rr(g, 16, 16, w - 32, h - 32, 26); g.fill(); g.fillStyle = '#ffd34a'; for (let i = -6; i < 20; i++) { g.save(); rr(g, 16, 16, w - 32, h - 32, 26); g.clip(); g.beginPath(); g.moveTo(i * 60, h); g.lineTo(i * 60 + 30, h); g.lineTo(i * 60 + 230, 0); g.lineTo(i * 60 + 200, 0); g.fill(); g.restore(); }
   g.strokeStyle = PL; g.lineWidth = 9; g.setLineDash([34, 20]); g.lineCap = 'butt'; rr(g, 37, 37, w - 74, h - 74, 18); g.stroke(); g.setLineDash([]); nevis(g, 'محل تبلیغ شما', w / 2, 144, 190, w - 116, '#ffffff', { st: RZ, sw: 30 });
-  g.fillStyle = PL; rr(g, 96, 246, w - 192, 84, 28); g.fill(); nevis(g, 'دایرکت:', w - 176, 289, 56, 130, ZR); nevis(g, PAGE, 334, 291, 58, 410, '#ffffff', { ltr: 1 });
+  g.fillStyle = PL; rr(g, 96, 246, w - 192, 84, 28); g.fill(); nevis(g, 'تلگرام:', w - 172, 289, 56, 124, ZR); nevis(g, '@Salar_khaiiat', 311, 291, 58, 378, '#ffffff', { ltr: 1 });
 });
 /* سردر شهربازی، تونل وحشت، تابلوی شتر */
 ad('bazi', 792, 744, 768, 200, (g, w, h) => { partow(g, w, h, w / 2, h * 1.5, RZ, '#ea4a70', 30); nevis(g, 'شهربازی خانوما', w / 2, h * .53, 140, w - 170, ZR, { st: PL, sw: 22 }); for (let i = 0; i < 30; i++) { const t = i / 30 * (2 * (w - 28) + 2 * (h - 28)); let x = 14 + t, y = 14; if (t > w - 28) { x = w - 14; y = 14 + t - (w - 28); } if (t > w + h - 56) { x = w - 14 - (t - (w + h - 56)); y = h - 14; } if (t > 2 * w + h - 84) { x = 14; y = h - 14 - (t - (2 * w + h - 84)); } dotc(g, x, y, 10, '#b3702a'); dotc(g, x, y, 7.5, i % 2 ? '#fff6c8' : '#ffffff'); } });
