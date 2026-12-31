@@ -15,7 +15,7 @@
 <link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icon-192.png"><link rel="apple-touch-icon" href="icon-180.png">
 <meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="پس‌گردنی">
 <link rel="preload" href="../fonts/lalezar-fa.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../fonts/vazirmatn-fa.woff2" as="font" type="font/woff2" crossorigin>
-<style>@font-face{font-family:Lalezar;font-weight:400;font-display:swap;src:url(../fonts/lalezar-fa.woff2) format('woff2');unicode-range:U+0600-06FF,U+0750-077F,U+0870-088E,U+200C-200E,U+2010-2011,U+204F,U+2E41,U+FB50-FDFF,U+FE70-FEFC}@font-face{font-family:Lalezar;font-weight:400;font-display:swap;src:url(../fonts/lalezar-en.woff2) format('woff2');unicode-range:U+0000-00FF}@font-face{font-family:Vazirmatn;font-weight:100 900;font-display:swap;src:url(../fonts/vazirmatn-fa.woff2) format('woff2');unicode-range:U+0600-06FF,U+0750-077F,U+0870-088E,U+200C-200E,U+2010-2011,U+204F,U+2E41,U+FB50-FDFF,U+FE70-FEFC}@font-face{font-family:Vazirmatn;font-weight:100 900;font-display:swap;src:url(../fonts/vazirmatn-en.woff2) format('woff2');unicode-range:U+0000-00FF}@font-face{font-family:"Cabin Sketch";font-weight:700;font-display:swap;src:url(gach.woff2) format('woff2');unicode-range:U+0000-00FF}</style>
+<style>@font-face{font-family:Lalezar;font-weight:400;font-display:swap;src:url(../fonts/lalezar-fa.woff2) format('woff2');unicode-range:U+0600-06FF,U+0750-077F,U+0870-088E,U+200C-200E,U+2010-2011,U+204F,U+2E41,U+FB50-FDFF,U+FE70-FEFC}@font-face{font-family:Lalezar;font-weight:400;font-display:swap;src:url(../fonts/lalezar-en.woff2) format('woff2');unicode-range:U+0000-00FF,U+2013-2014,U+2018-2019,U+201C-201D,U+2022,U+2212}@font-face{font-family:Vazirmatn;font-weight:100 900;font-display:swap;src:url(../fonts/vazirmatn-fa.woff2) format('woff2');unicode-range:U+0600-06FF,U+0750-077F,U+0870-088E,U+200C-200E,U+2010-2011,U+204F,U+2E41,U+FB50-FDFF,U+FE70-FEFC}@font-face{font-family:Vazirmatn;font-weight:100 900;font-display:swap;src:url(../fonts/vazirmatn-en.woff2) format('woff2');unicode-range:U+0000-00FF,U+2013-2014,U+2018-2019,U+201C-201D,U+2022,U+2026,U+2212}@font-face{font-family:"Cabin Sketch";font-weight:700;font-display:swap;src:url(gach.woff2) format('woff2');unicode-range:U+0000-00FF}</style>
 <style>
 :root{--wall:#ffc931;--low:#f0a51c;--board:#1c4a3b;--chalk:#f7f4ea;--wood:#a9652f;--dark:#74400f;--paper:#fffdf6;--rule:#c3dbf0;--margin:#ee7b6c;--ink:#221a16;--red:#d92a20;--blue:#2454c6;--ok:#1c8748;color-scheme:light}
 *{box-sizing:border-box;min-width:0;-webkit-tap-highlight-color:transparent}
@@ -35,10 +35,9 @@ button{cursor:pointer;touch-action:manipulation;border:0}
 <div id="app" data-s="home">
 
 <style>
-header{display:flex;align-items:center;gap:10px;padding:8px 14px 6px;min-height:52px}
+header{display:flex;align-items:center;gap:10px;padding:5px 14px 4px;min-height:52px;position:sticky;top:0;z-index:6;background:var(--wall)}
 header :is(button,a){flex:none;width:44px;height:44px;border-radius:50%;background:none;display:grid;place-items:center}
 header svg.i{width:26px;height:26px;fill:none;stroke:var(--ink);stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
-#quit.sure{width:auto;border-radius:22px;padding:0 14px;background:var(--red);color:#fff;font-weight:700}
 #online{flex:1;text-align:center;font-weight:700;min-height:1.5em}
 #ruler{flex:1;height:70px;position:relative;margin:0 16px}
 #ruler .r{position:absolute;inset:21px -14px auto;height:28px;background:#fffef9;border-radius:3px;box-shadow:0 3px 0 #0002}
@@ -48,18 +47,19 @@ header svg.i{width:26px;height:26px;fill:none;stroke:var(--ink);stroke-width:2.4
 .tok svg{display:block;width:100%;height:100%}
 #tM{top:-4px;background:var(--blue);z-index:1}
 #tO{bottom:-4px;background:var(--red)}
-#app[data-s=home] #ruler,#app[data-s=search] #ruler,#app[data-s=home] #quit,#app:not([data-s=home]) #home{display:none}
+#app[data-s=home] #ruler,#app[data-s=search] #ruler{display:none}
 #app[data-s]:not([data-s=home],[data-s=search]) #online{display:none}
 /* سکه: کیفِ مشترکِ همه‌ی بازی‌ها (lib/kif.js) */
 :root{--kif-pill:var(--ink);--kif-num:#ffd84d;--kif-pill-ink:var(--ink);--kif-bg:var(--paper);--kif-ink:var(--ink);--kif-card:#ffefbf;--kif-acc:var(--blue);--kif-dim:#74400fd9;--kif-led:#ffefbf;--kif-acc-ink:#fff}
 #app[data-s]:not([data-s=home],[data-s=search]) #kp{display:none}header #kp .kif{width:auto;height:40px;border-radius:99px;display:inline-flex;font-size:23px}#online{line-height:1.35}
 .top .kif{height:28px;min-width:0;padding:0;background:none;box-shadow:none;color:#ffe39a;font-size:21px;gap:5px}.top .kif .kif-c{width:21px;height:21px}
 #pak{position:absolute;z-index:3;left:50%;bottom:3px;transform:translateX(-50%);display:flex;align-items:center;gap:7px;min-height:38px;padding:1px 13px 2px 11px;border:2px dashed #f7f4eab3;border-radius:12px;background:var(--board);color:var(--chalk);font:400 18px/1.2 Lalezar,Vazirmatn,Tahoma,sans-serif;white-space:nowrap}#pak svg{width:22px;height:22px;flex:none}#pak b{display:flex;align-items:center;gap:3px;font-weight:400;color:#ffe39a;padding-top:2px}#pak b .kif-c{width:18px;height:18px;margin-top:-2px}#pak.far{opacity:.55}
+.ttl{display:flex;align-items:center;gap:10px}.ttl h2{flex:1}#az{position:relative;flex:none;min-height:34px;padding:0 13px;border-radius:9px;background:#ffefbf;font-weight:700;font-size:14.5px}#az::after{content:"";position:absolute;inset:-6px}
 .opt.gone{opacity:.28}.opt.gone b{text-decoration:line-through;text-decoration-thickness:2px}
 @media(max-width:379px){header{gap:6px;padding-inline:8px}#online{font-size:14.5px}}@media(max-width:349px){header #kp .kif span{display:none}}
 </style>
 <header>
-  <a id="home" href="../" aria-label="همه‌ی بازی‌ها"><svg class="i" viewBox="0 0 24 24"><path d="M3.5 11.5 12 4l8.5 7.5M6 10v9.5h12V10M10 19.500V14h4v5.500"/></svg></a><button id="quit" type="button" aria-label="خروج از بازی"><svg class="i" viewBox="0 0 24 24"><path d="M6 6 18 18M18 6 6 18"/></svg></button>
+  <a data-khoroj href="../">خروج</a>
   <div id="ruler" role="img" aria-label="خط‌کش بیست کلمه"><div class="r"><div class="t"></div></div><div class="tok" id="tO"></div><div class="tok" id="tM"></div></div>
   <div id="kp"></div><div id="online" role="status"></div>
   <button id="snd" type="button" aria-label="صدا"><svg class="i" viewBox="0 0 24 24"><path d="M4 9.5v5h3.5L12 19V5L7.500 9.500z"/><path class="on" d="M15.500 9a4 4 0 0 1 0 6M18 6.500a8 8 0 0 1 0 11"/><path class="off" d="m16 9.5 5 5m0-5-5 5"/></svg></button>
@@ -193,7 +193,7 @@ p{margin:0}
   <div data-p="slap"><button class="cta big" id="slap" type="button"><svg viewBox="84 -30 62 52"><g id="palm"></g></svg><span id="slapT">بزن پس گردنش!</span></button></div>
   <div data-p="beat"><div id="cnt"></div><button class="cta big" id="hit" type="button" style="min-height:108px">بزن! بزن! بزن!</button><p id="beatT" style="text-align:center;font-weight:700"></p><div id="left"><i></i></div></div>
   <div data-p="end">
-    <h2 id="eTitle"></h2>
+    <div class="ttl"><h2 id="eTitle"></h2><button id="az" type="button">سطح و قیافه</button></div>
     <div class="two"><button class="cta" id="again" type="button">انتقام!</button><button class="cta" id="next" type="button" style="background:var(--ink);box-shadow:0 5px 0 #000">حریف جدید</button></div>
     <div id="ke"></div>
     <div class="pej" data-pej="pasgardani"></div>
@@ -203,7 +203,7 @@ p{margin:0}
 </div>
 </main>
 
-<script src="../lib/kif.js?v=be1ebb0d"></script><script src="../lib/pej.js?v=f021cc93"></script>
+<script src="../lib/kif.js?v=be1ebb0d"></script><script src="../lib/pej.js?v=f021cc93"></script><script src="../lib/khoroj.js?v=52426630"></script>
 <script type="text/plain" id="bank">
 #A1 n
 apple:سیب|bread:نان|water:آب|milk:شیر|egg:تخم‌مرغ|cheese:پنیر|rice:برنج|meat:گوشت|chicken:مرغ|fish:ماهی|salt:نمک|sugar:شکر|tea:چای|fruit:میوه|house:خانه|door:در|window:پنجره|table:میز|chair:صندلی|bed:تخت‌خواب|kitchen:آشپزخانه|garden:باغ|key:کلید|book:کتاب|pen:خودکار|paper:کاغذ|school:مدرسه|teacher:معلم|student:دانش‌آموز|lesson:درس|question:سؤال|answer:جواب|name:اسم|family:خانواده|mother:مادر|father:پدر|brother:برادر|sister:خواهر|son:فرزند پسر|daughter:فرزند دختر|child:بچه|friend:دوست|man:مرد|woman:زن|baby:نوزاد|head:سر|hand:دست|eye:چشم|ear:گوش|nose:بینی|mouth:دهان|foot:پا|hair:مو|face:صورت|dog:سگ|cat:گربه|bird:پرنده|horse:اسب|cow:گاو|tree:درخت|flower:گل|sun:خورشید|moon:ماه|star:ستاره|rain:باران|snow:برف|day:روز|night:شب|week:هفته|year:سال|morning:صبح|city:شهر|street:خیابان|car:ماشین|bus:اتوبوس|train:قطار|plane:هواپیما|shop:مغازه|money:پول|shirt:پیراهن|shoe:کفش|hat:کلاه|color:رنگ|number:عدد|game:بازی|music:موسیقی|picture:عکس|phone:تلفن|river:رودخانه|sea:دریا|mountain:کوه|job:شغل|doctor:دکتر|hospital:بیمارستان|letter:نامه|box:جعبه|clock:ساعت دیواری|summer:تابستان|winter:زمستان
@@ -2970,8 +2970,10 @@ $('#slap').onpointerdown=doSlap;$('#slap').onclick=doSlap;
 $('#scene').onpointerdown=()=>{if(app.dataset.s==='slap')doSlap();else if(app.dataset.s==='beat')$('#hit').onpointerdown()};
 $('#again').onclick=()=>{const g=G;if(!g?.ended)return;if(g.mode!=='net')return rematch();g.again=g.round+1;pub();endUI();sync()};
 $('#next').onclick=()=>search();
-let sure=0;$('#quit').onclick=e=>{const b=e.currentTarget;if(mode==='wait'||G?.ended||sure){clearTimeout(sure);sure=0;b.classList.remove('sure');b.innerHTML=X;return home()}b.classList.add('sure');b.textContent='خروج؟';sure=setTimeout(()=>{sure=0;b.classList.remove('sure');b.innerHTML=X},2500)};
-const X=$('#quit').innerHTML,mu=()=>$('#snd').classList.toggle('mute',mute);
+// خروج از گوشه‌ی بالا (lib/khoroj.js) به بازی‌خونه می‌رود؛ برگشتن به صفحه‌ی اولِ همین بازی از سؤالِ خروج است و از دکمه‌ی «سطح و قیافه» در صفحه‌ی آخر
+Khoroj.tap=()=>{ac();sfx.pop()};Khoroj.menu=home;$('#az').onclick=()=>{ac();sfx.pop();home()};
+Khoroj.ask=()=>!G||G.ended?'':G.mode==='net'?'حریفت تنها می‌مونه و این مسابقه حساب نمی‌شه.':'این مسابقه نصفه می‌مونه.';
+const mu=()=>$('#snd').classList.toggle('mute',mute);
 $('#snd').onclick=()=>{mute=!mute;LS.set('mute',mute);mu();if(mute){ringer(false);Voice.stop()}else sfx.pop()};
 addEventListener('keydown',e=>{if(e.target.tagName==='INPUT')return;const i='123'.indexOf(e.key);if(i>=0&&e.key.length===1)$('#opts').children[i]?.click()});
 

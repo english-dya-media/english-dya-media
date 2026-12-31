@@ -15,7 +15,7 @@
 <link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icon-192.png"><link rel="apple-touch-icon" href="icon-180.png">
 <meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="مامان انگلیسی شده">
 <link rel="preload" href="../fonts/lalezar-fa.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../fonts/vazirmatn-fa.woff2" as="font" type="font/woff2" crossorigin>
-<style>@font-face{font-family:Lalezar;font-weight:400;font-display:swap;src:url(../fonts/lalezar-fa.woff2) format('woff2');unicode-range:U+0600-06FF,U+0750-077F,U+0870-088E,U+200C-200E,U+2010-2011,U+204F,U+2E41,U+FB50-FDFF,U+FE70-FEFC}@font-face{font-family:Lalezar;font-weight:400;font-display:swap;src:url(../fonts/lalezar-en.woff2) format('woff2');unicode-range:U+0000-00FF}@font-face{font-family:Vazirmatn;font-weight:100 900;font-display:swap;src:url(../fonts/vazirmatn-fa.woff2) format('woff2');unicode-range:U+0600-06FF,U+0750-077F,U+0870-088E,U+200C-200E,U+2010-2011,U+204F,U+2E41,U+FB50-FDFF,U+FE70-FEFC}@font-face{font-family:Vazirmatn;font-weight:100 900;font-display:swap;src:url(../fonts/vazirmatn-en.woff2) format('woff2');unicode-range:U+0000-00FF}</style>
+<style>@font-face{font-family:Lalezar;font-weight:400;font-display:swap;src:url(../fonts/lalezar-fa.woff2) format('woff2');unicode-range:U+0600-06FF,U+0750-077F,U+0870-088E,U+200C-200E,U+2010-2011,U+204F,U+2E41,U+FB50-FDFF,U+FE70-FEFC}@font-face{font-family:Lalezar;font-weight:400;font-display:swap;src:url(../fonts/lalezar-en.woff2) format('woff2');unicode-range:U+0000-00FF,U+2013-2014,U+2018-2019,U+201C-201D,U+2022,U+2212}@font-face{font-family:Vazirmatn;font-weight:100 900;font-display:swap;src:url(../fonts/vazirmatn-fa.woff2) format('woff2');unicode-range:U+0600-06FF,U+0750-077F,U+0870-088E,U+200C-200E,U+2010-2011,U+204F,U+2E41,U+FB50-FDFF,U+FE70-FEFC}@font-face{font-family:Vazirmatn;font-weight:100 900;font-display:swap;src:url(../fonts/vazirmatn-en.woff2) format('woff2');unicode-range:U+0000-00FF,U+2013-2014,U+2018-2019,U+201C-201D,U+2022,U+2026,U+2212}</style>
 <style>
 /* رنگ‌ها از خود خونه: قرمزِ پیرهن مامان، زردِ دیوار آشپزخونه، فیروزه‌ای کابینت، آبیِ دمپایی */
 :root{color-scheme:light;--ink:#35102c;--red:#e2334d;--red2:#a81b35;--sun:#ffc928;--sun2:#d99a00;--teal:#1f9c95;--blue:#2d6be0;--cream:#fff8e8;--disp:Lalezar,Vazirmatn,Tahoma,sans-serif;--body:Vazirmatn,Tahoma,sans-serif;--sat:env(safe-area-inset-top,0px);--sab:env(safe-area-inset-bottom,0px)}
@@ -70,7 +70,7 @@ section{position:fixed;inset:0}svg,img{display:block}
 
 <!-- بالای صفحه، حرف‌های بابا، صداهای کارتونی -->
 <style>
-#hud{position:fixed;inset:0 0 auto 0;max-width:584px;margin-inline:auto;padding:calc(10px + var(--sat)) 12px 0;display:flex;align-items:center;justify-content:space-between;pointer-events:none}#hud button{pointer-events:auto}
+#hud{position:fixed;inset:0 0 auto 0;max-width:584px;margin-inline:auto;padding:calc(10px + var(--sat)) 12px 0;display:flex;align-items:center;justify-content:space-between;pointer-events:none}#hud button{pointer-events:auto}#rc{display:flex;align-items:center;gap:6px}@media (max-width:359px){#hud #lives{width:85px}#hud #lives svg{width:27px;height:38px}#hud{padding-inline:8px}}
 #lives{display:flex;gap:3px;direction:ltr;width:104px;justify-content:flex-end}#lives svg{width:32px;height:44px;filter:drop-shadow(0 2px 0 #35102c55);transition:transform .3s,opacity .3s}#lives .x{opacity:.28;transform:scale(.72) rotate(24deg);filter:grayscale(1)}#lives .in{animation:pin .6s cubic-bezier(.2,1.6,.4,1)}@keyframes pin{0%{transform:scale(2.2)}}
 #hud.bare #mid,#hud.bare #lives{visibility:hidden}#mid{display:flex;flex-direction:column;align-items:center;gap:5px}
 @keyframes bump{40%{transform:scale(1.2)}}
@@ -90,7 +90,7 @@ section{position:fixed;inset:0}svg,img{display:block}
 @media (min-aspect-ratio:115/100) and (max-height:559px){#hud{right:auto;width:calc(38vw + 24px + env(safe-area-inset-left,0px));margin:0;padding-left:calc(12px + env(safe-area-inset-left,0px))}#learn{right:auto;width:38vw;left:calc(12px + env(safe-area-inset-left,0px))}}
 </style>
 <div id="hud" hidden>
-  <button id="bPause" class="ib" aria-label="توقف بازی"><svg viewBox="0 0 24 24" fill="#fff"><rect x="5" y="4" width="5" height="16" rx="1.5"/><rect x="14" y="4" width="5" height="16" rx="1.5"/></svg></button>
+  <div id="rc"><a data-khoroj href="../" hidden>خروج</a><button id="bPause" class="ib" aria-label="توقف بازی"><svg viewBox="0 0 24 24" fill="#fff"><rect x="5" y="4" width="5" height="16" rx="1.5"/><rect x="14" y="4" width="5" height="16" rx="1.5"/></svg></button></div>
   <div id="mid"><div id="purse" class="purse" role="status" aria-label="سکه‌ها"><svg class="ci"><use href="#coin"/></svg><b id="coinN">۰</b></div><div id="dots"></div></div>
   <div id="lives" role="img" aria-label="دمپایی‌های باقی‌مونده"></div>
 </div>
@@ -104,7 +104,7 @@ section{position:fixed;inset:0}svg,img{display:block}
 <style>
 #start{display:flex;flex-direction:column;justify-content:space-between;align-items:center;pointer-events:none;transition:opacity .25s}#start>*{pointer-events:auto}
 #start .bar{align-self:stretch;display:flex;justify-content:space-between;padding:calc(10px + var(--sat)) 12px 0}
-#start h1{position:absolute;top:calc(62px + var(--sat));font:400 clamp(35px,11.8vw,60px)/1.1 var(--disp);color:#fff;-webkit-text-stroke:clamp(9px,2.9vw,14px) var(--red);paint-order:stroke fill;text-align:center;transform:rotate(-2.5deg);filter:drop-shadow(0 5px 0 #8c1730);pointer-events:none;white-space:nowrap}#start h1 span+span{color:#ffe14d}
+#start h1{position:absolute;top:calc(67px + var(--sat));font:400 clamp(35px,11.8vw,60px)/1.1 var(--disp);color:#fff;-webkit-text-stroke:clamp(9px,2.9vw,14px) var(--red);paint-order:stroke fill;text-align:center;transform:rotate(-2.5deg);filter:drop-shadow(0 5px 0 #8c1730);pointer-events:none;white-space:nowrap}#start h1 span+span{color:#ffe14d}
 #card{position:relative;width:min(440px,100%);background:var(--cream);border-radius:28px 28px 0 0;padding:30px 16px calc(14px + var(--sab));box-shadow:0 -8px 26px #35102c40;display:grid;gap:10px}
 #bMap{position:absolute;top:-23px;left:50%;transform:translateX(-50%);display:flex;align-items:center;gap:9px;height:46px;padding:0 8px 0 18px;border-radius:99px;background:var(--ink);color:#fff;white-space:nowrap;box-shadow:inset 0 -4px 0 #14040f,0 6px 14px #35102c55;font:400 24px/1 var(--disp)}#bMap:active{transform:translate(-50%,2px)}#bMap span{padding-top:4px}#bMap svg{width:32px;height:32px;padding:5px;border-radius:50%;background:var(--red)}
 #lv{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}#lv button{--k:#1f9c95;--k2:#147069;--k3:#e3f5f0;display:grid;justify-items:center;gap:1px;padding:7px 2px 9px;border-radius:18px;background:var(--k3);color:var(--k2);box-shadow:inset 0 -4px 0 #35102c14;transition:transform .16s,background .16s}#lv button[data-l="2"]{--k:#f0930f;--k2:#a85b00;--k3:#fdeccd}#lv button[data-l="3"]{--k:#e2334d;--k2:#a81b35;--k3:#fde1de}
@@ -116,12 +116,12 @@ section{position:fixed;inset:0}svg,img{display:block}
 .pej{--pej:#d62976;--pej2:#9c1a55;--pej-ink:#fff}.pej a{border-radius:16px}#eF .pej a{min-height:46px}
 @media (min-aspect-ratio:1/1){#card .pej,#eF .pej{position:fixed;left:calc(12px + env(safe-area-inset-left,0px));bottom:12px;width:296px}.pej a{box-shadow:inset 0 -4px 0 #9c1a55,0 5px 14px #35102c55}}
 @media (max-height:640px) and (max-aspect-ratio:1/1){.paper:has(#eW:not([hidden])) #eF .pej{display:none}#card p{display:none}}
-@media (max-height:640px){#card{gap:7px;padding-top:27px}#card p{font-size:14.5px;min-height:42px;line-height:1.45}#card .big{min-height:60px;font-size:28px}#lv b{font-size:22px}#start h1{top:calc(56px + var(--sat));font-size:clamp(32px,10.6vw,50px)}}
+@media (max-height:640px){#card{gap:7px;padding-top:27px}#card p{font-size:14.5px;min-height:42px;line-height:1.45}#card .big{min-height:60px;font-size:28px}#lv b{font-size:22px}#start h1{top:calc(63px + var(--sat));font-size:clamp(32px,10.6vw,50px)}}
 @media (min-aspect-ratio:1/1){#card{align-self:flex-start;margin:0 max(3vw,16px) max(14px,3vh);border-radius:28px;width:min(400px,42vw)}#start h1{right:max(4vw,20px);top:10vh;font-size:min(13vh,84px);line-height:.95;-webkit-text-stroke-width:14px;transform:rotate(-4deg)}#start h1 span{display:block}}
 @media (min-aspect-ratio:1/1) and (max-height:460px){#start h1{display:none}#card{margin-bottom:10px;gap:7px;padding-top:26px}}
 </style>
 <section id="start">
-  <div class="bar"><a class="ib" id="home" href="../" aria-label="همه‌ی بازی‌ها" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><path d="M3.500 11.500L12 4l8.500 7.500M6 10v9.500h12V10M10 19.500V14h4v5.500"/></svg></a><div class="purse" aria-label="سکه‌ها"><svg class="ci"><use href="#coin"/></svg><b class="bank">۰</b></div><button class="ib mute" aria-label="صدا"></button></div>
+  <div class="bar"><a data-khoroj href="../" hidden>خروج</a><div class="purse" aria-label="سکه‌ها"><svg class="ci"><use href="#coin"/></svg><b class="bank">۰</b></div><button class="ib mute" aria-label="صدا"></button></div>
   <h1><span>مامان</span> <span>انگلیسی شده!</span></h1>
   <div id="card">
     <button id="bMap"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.200" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5.500" r="2.500"/><circle cx="6" cy="18.500" r="2.500"/><path d="M15.500 5.500H9a3.300 3.300 0 0 0 0 6.500h6a3.300 3.300 0 0 1 0 6.500H8.500"/></svg><span>نقشه‌ی ۵۰ مرحله</span></button>
@@ -136,6 +136,8 @@ section{position:fixed;inset:0}svg,img{display:block}
 <!-- پایان: کارنامه‌ای که مامان صادر می‌کند -->
 <style>
 #end{display:flex;flex-direction:column;justify-content:flex-end;align-items:center;background:linear-gradient(#35102c00 8%,#35102cd9 70%)}
+/* خروج (lib/khoroj.js)، رنگِ سؤالش از خودِ بازی */
+:root{--kif-bg:var(--cream);--kif-ink:var(--ink);--kif-acc:var(--red);--kif-acc-ink:#fff;--kif-dim:#35102cd9}#end>[data-khoroj]{position:absolute;top:calc(10px + var(--sat));right:12px}@media (min-aspect-ratio:1/1){#end>[data-khoroj]{right:auto;left:calc(12px + env(safe-area-inset-left,0px))}}
 .paper{position:relative;width:min(440px,100%);max-height:calc(100% - 64px);overflow:auto;background:#fffdf5;border-radius:28px 28px 0 0;padding:16px 18px 0;display:grid;gap:12px;animation:up .5s cubic-bezier(.2,.9,.3,1) backwards;touch-action:pan-y;-webkit-overflow-scrolling:touch}@keyframes up{0%{transform:translateY(100%)}}
 .paper header{display:flex;justify-content:space-between;align-items:center;gap:10px;border-bottom:3px double #e8c9a0;padding-bottom:8px}#eR{font-weight:800;font-size:16px;color:#6d5566}#eL{flex:none;font:400 20px/1 var(--disp);color:#fff;background:var(--k,#1f9c95);border-radius:99px;padding:8px 15px 4px}
 #eC{display:grid;grid-template-columns:1fr 1fr;gap:8px}#eC div{display:flex;align-items:center;justify-content:center;gap:7px;border-radius:14px;padding:5px 8px;font-size:14px;font-weight:800;background:#e6f7e6;color:#1c7a45}#eC div+div{background:#ffe6e4;color:#b0243c}#eC b{font:400 27px/1 var(--disp);padding-top:5px;direction:ltr}
@@ -151,7 +153,7 @@ section{position:fixed;inset:0}svg,img{display:block}
 @media (min-aspect-ratio:1/1){#end{align-items:flex-start;background:linear-gradient(-90deg,#35102c99,transparent 60%)}.paper{border-radius:28px;margin:0 max(3vw,16px) 14px;width:min(420px,46vw);max-height:calc(100% - 28px)}}
 @media (min-aspect-ratio:1/1) and (max-height:520px){#story{grid-template-columns:auto auto;gap:10px 26px}#story img{grid-row:1/4;max-height:88svh}#story p{align-self:end;max-width:26ch}#story .big{min-height:50px}}
 </style>
-<section id="end" hidden><div class="paper" role="dialog" aria-label="نتیجه‌ی مرحله">
+<section id="end" hidden><a data-khoroj href="../" hidden>خروج</a><div class="paper" role="dialog" aria-label="نتیجه‌ی مرحله">
   <header><span id="eR"></span><span id="eL"></span></header>
   <div id="eStars" aria-hidden="true"></div>
   <h2 id="eT"></h2><p id="eP"></p>
@@ -162,7 +164,7 @@ section{position:fixed;inset:0}svg,img{display:block}
   <div class="row"><button id="bRe" class="sub"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.600" stroke-linecap="round" stroke-linejoin="round"><path d="M20 11a8 8 0 1 0-2.300 6.200M20.500 5v6h-6"/></svg>دوباره</button><button id="bMap2" class="sub"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.200" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5.500" r="2.500"/><circle cx="6" cy="18.500" r="2.500"/><path d="M15.500 5.500H9a3.300 3.300 0 0 0 0 6.500h6a3.300 3.300 0 0 1 0 6.500H8.500"/></svg>نقشه</button><button id="bStory" class="sub" style="flex:0 0 54px" aria-label="استوری کن"><svg viewBox="0 0 24 24" fill="none" stroke="#e2334d" stroke-width="2.200" stroke-linecap="round"><circle cx="12" cy="12" r="9.500" stroke-dasharray="4.200 3.260"/><path d="M12 8v8M8 12h8"/></svg></button><button id="bShop2" class="sub" style="flex:0 0 54px" aria-label="مغازه"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.200" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10l1.300-5.500h13.400L20 10M4 10c0 3.300 5.300 3.300 5.300 0 0 3.300 5.400 3.300 5.400 0 0 3.300 5.300 3.300 5.300 0M5.500 12.500V20h13v-7.500M10 20v-4.500h4V20"/></svg></button></div><div class="pej" data-pej="maman" hidden></div></div>
 </div></section>
 <section id="story" hidden><img id="stImg" alt="عکسِ مرحله‌ای که بهش رسیدی، آماده برای استوری"><p id="stTip"></p><button id="stGo" class="big">استوری کن</button><button id="stBack" class="sub">برگشت</button></section>
-<section id="pause" hidden><h2>نفس بگیر</h2><p id="pT"></p><button id="pGo" class="big">ادامه بده</button><div class="row"><button id="pRe" class="sub"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.600" stroke-linecap="round" stroke-linejoin="round"><path d="M20 11a8 8 0 1 0-2.300 6.200M20.500 5v6h-6"/></svg>از اول</button><button id="pMap" class="sub"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.200" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5.500" r="2.500"/><circle cx="6" cy="18.500" r="2.500"/><path d="M15.500 5.500H9a3.300 3.300 0 0 0 0 6.500h6a3.300 3.300 0 0 1 0 6.500H8.500"/></svg>نقشه</button></div><div class="row"><button id="pHome" class="sub">صفحه‌ی اول</button><button class="sub mute" style="flex:0 0 58px" aria-label="صدا"></button></div><button id="pEar">صدا نمیاد؟</button></section>
+<section id="pause" hidden><h2>نفس بگیر</h2><p id="pT"></p><button id="pGo" class="big">ادامه بده</button><div class="row"><button id="pRe" class="sub"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.600" stroke-linecap="round" stroke-linejoin="round"><path d="M20 11a8 8 0 1 0-2.300 6.200M20.500 5v6h-6"/></svg>از اول</button><button id="pMap" class="sub"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.200" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5.500" r="2.500"/><circle cx="6" cy="18.500" r="2.500"/><path d="M15.500 5.500H9a3.300 3.300 0 0 0 0 6.500h6a3.300 3.300 0 0 1 0 6.500H8.500"/></svg>نقشه</button></div><div class="row"><button id="pHome" class="sub">صفحه‌ی اول</button><a data-khoroj="alan" class="pahn" href="../" hidden>خروج</a><button class="sub mute" style="flex:0 0 58px" aria-label="صدا"></button></div><button id="pEar">صدا نمیاد؟</button></section>
 <!-- پیش از اولین بازی: صدای مامان به گوش می‌رسد؟ -->
 <style>
 #ear{display:grid;align-content:end;justify-items:center;background:linear-gradient(#35102c26 6%,#35102ce0 74%);z-index:8}
@@ -206,6 +208,7 @@ section{position:fixed;inset:0}svg,img{display:block}
 <section id="shop" hidden><div class="bar"><button id="shX" class="ib" aria-label="برگشت"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.600" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"/></svg></button><div class="purse"><svg class="ci"><use href="#coin"/></svg><b class="bank">۰</b></div></div><h2>مامان با چی بزنه؟</h2><div id="wares"></div></section>
 <div id="veil"></div>
 
+<script src="../lib/khoroj.js?v=52426630"></script><script>if(/github\.io$/.test(location.hostname))document.querySelectorAll('[data-khoroj]').forEach(e=>{e.hidden=false})</script> <!-- پیش از فایل‌های سنگین: وقتِ بار شدن هم راهِ خروج باشد -->
 <script src="../lib/three.min.js"></script>
 <script src="../lib/kif.js?v=be1ebb0d"></script>
 <script src="../lib/pej.js?v=f021cc93"></script>
@@ -233,6 +236,6 @@ section{position:fixed;inset:0}svg,img{display:block}
 <script src="seda.js?v=14e6afa1"></script>
 <script src="sekke.js?v=844f3617"></script>
 <script src="marhale.js?v=ccf6004e"></script>
-<script src="bazi.js?v=500e8d39"></script>
+<script src="bazi.js?v=6a5980ab"></script>
 </body>
 </html>

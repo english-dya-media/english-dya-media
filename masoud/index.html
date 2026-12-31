@@ -15,7 +15,7 @@
 <link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icon-192.png"><link rel="apple-touch-icon" href="icon-180.png">
 <meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="فرار از مسعود">
 <link rel="preload" href="../fonts/lalezar-fa.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../fonts/vazirmatn-fa.woff2" as="font" type="font/woff2" crossorigin>
-<style>@font-face{font-family:Lalezar;font-weight:400;font-display:swap;src:url(../fonts/lalezar-fa.woff2) format('woff2');unicode-range:U+0600-06FF,U+0750-077F,U+0870-088E,U+200C-200E,U+2010-2011,U+204F,U+2E41,U+FB50-FDFF,U+FE70-FEFC}@font-face{font-family:Lalezar;font-weight:400;font-display:swap;src:url(../fonts/lalezar-en.woff2) format('woff2');unicode-range:U+0000-00FF}@font-face{font-family:Vazirmatn;font-weight:100 900;font-display:swap;src:url(../fonts/vazirmatn-fa.woff2) format('woff2');unicode-range:U+0600-06FF,U+0750-077F,U+0870-088E,U+200C-200E,U+2010-2011,U+204F,U+2E41,U+FB50-FDFF,U+FE70-FEFC}@font-face{font-family:Vazirmatn;font-weight:100 900;font-display:swap;src:url(../fonts/vazirmatn-en.woff2) format('woff2');unicode-range:U+0000-00FF}</style>
+<style>@font-face{font-family:Lalezar;font-weight:400;font-display:swap;src:url(../fonts/lalezar-fa.woff2) format('woff2');unicode-range:U+0600-06FF,U+0750-077F,U+0870-088E,U+200C-200E,U+2010-2011,U+204F,U+2E41,U+FB50-FDFF,U+FE70-FEFC}@font-face{font-family:Lalezar;font-weight:400;font-display:swap;src:url(../fonts/lalezar-en.woff2) format('woff2');unicode-range:U+0000-00FF,U+2013-2014,U+2018-2019,U+201C-201D,U+2022,U+2212}@font-face{font-family:Vazirmatn;font-weight:100 900;font-display:swap;src:url(../fonts/vazirmatn-fa.woff2) format('woff2');unicode-range:U+0600-06FF,U+0750-077F,U+0870-088E,U+200C-200E,U+2010-2011,U+204F,U+2E41,U+FB50-FDFF,U+FE70-FEFC}@font-face{font-family:Vazirmatn;font-weight:100 900;font-display:swap;src:url(../fonts/vazirmatn-en.woff2) format('woff2');unicode-range:U+0000-00FF,U+2013-2014,U+2018-2019,U+201C-201D,U+2022,U+2026,U+2212}</style>
 <style>
 /* رنگ‌ها از خودِ موضوع: لاکیِ فرش، خرمالو، فیروزه‌ای حوض، برف. قبضِ آخر: کاغذ سفید و آبیِ چاپ */
 :root{color-scheme:dark;--lak:#8f1629;--lak2:#5e0d1c;--khor:#ff7420;--khor2:#d94e08;--fir:#12a59b;--fir2:#0b6f6b;--snow:#f7fbfd;--soot:#2a1016;--print:#1c5fae;--disp:Lalezar,Vazirmatn,Tahoma,sans-serif;--sat:env(safe-area-inset-top,0px);--sab:env(safe-area-inset-bottom,0px)}
@@ -66,6 +66,7 @@ svg{display:block}
 <style>
 #hud{position:fixed;inset:0 0 auto 0;padding:calc(10px + var(--sat)) 14px 0;display:flex;align-items:flex-start;justify-content:space-between;pointer-events:none;transition:opacity .25s}
 #hud button{pointer-events:auto}
+#rc{display:grid;gap:9px;justify-items:center}@media (max-width:389px) and (min-height:481px){#mid .rw{transform:translateX(-22px)}}#hud:has(~#deal:not([hidden])) #bPause{visibility:hidden}
 .ib{width:46px;height:46px;border-radius:15px;background:#5e0d1cd9;display:grid;place-items:center;box-shadow:inset 0 -3px 0 #38060f}
 .ib svg{width:24px;height:24px}.ib:active{transform:translateY(2px)}
 #mid{display:flex;flex-direction:column;align-items:center;gap:6px}
@@ -88,10 +89,11 @@ svg{display:block}
 #act:active{transform:scale(.93)}#act svg{width:50px;height:50px}#act.rind{background:#52b365;box-shadow:inset 0 -7px 0 #2c7d43,0 0 0 5px #ffffffd9,0 12px 24px #2a040a77}
 #act.fire{animation:beat .7s ease-in-out infinite alternate}@keyframes beat{to{box-shadow:inset 0 -7px 0 var(--khor2),0 0 0 5px #ffffffd9,0 0 0 18px #ff742055,0 12px 24px #2a040a77}}
 #act em{position:absolute;top:-6px;left:-4px;min-width:34px;height:34px;border-radius:17px;background:#fff;color:#1f5c32;font:400 23px/36px var(--disp);font-style:normal}
+#dX{position:fixed}#skip[hidden]+#dX{display:none}
 #skip{position:fixed;left:50%;bottom:calc(34px + var(--sab));transform:translateX(-50%);min-width:104px;height:48px;border-radius:16px;background:#5e0d1ce6;font-weight:800;font-size:17px}
 </style>
 <div id="hud" hidden>
-  <button id="bPause" class="ib" aria-label="توقف بازی"><svg viewBox="0 0 24 24" fill="#fff"><rect x="5" y="4" width="5" height="16" rx="1.500"/><rect x="14" y="4" width="5" height="16" rx="1.500"/></svg></button>
+  <div id="rc"><a data-khoroj href="../">خروج</a><button id="bPause" class="ib" aria-label="توقف بازی"><svg viewBox="0 0 24 24" fill="#fff"><rect x="5" y="4" width="5" height="16" rx="1.500"/><rect x="14" y="4" width="5" height="16" rx="1.500"/></svg></button></div>
   <div id="mid"><div id="meter" role="timer" aria-label="ثانیه‌های فرار"></div><div class="rw"><div id="cost">قبض گاز: <b id="costV">۰</b> تومن</div><div id="kH"></div></div></div>
   <button class="ib mute" aria-label="صدا"></button>
 </div>
@@ -109,7 +111,7 @@ svg{display:block}
 <div id="toast"></div><div id="hint" role="status"></div>
 <div id="stick"><i></i></div>
 <button id="act" hidden></button>
-<button id="skip" hidden>رد کن</button>
+<button id="skip" hidden>رد کن</button><a data-khoroj id="dX" href="../">خروج</a>
 
 <!-- سکه: کیفِ مشترکِ همه‌ی بازی‌ها (lib/kif.js)، وسیله‌های پیش از روشن کردن بخاری، و «پولش رو بده» -->
 <style>
@@ -118,8 +120,8 @@ svg{display:block}
 #gear{position:fixed;left:12px;top:calc(116px + var(--sat));display:grid;gap:9px;width:78px}
 #gear button{position:relative;display:grid;justify-items:center;gap:1px;padding:7px 2px 6px;border-radius:17px;background:#5e0d1ce6;box-shadow:inset 0 -3px 0 #38060f;font:800 13px/1.3 Vazirmatn,Tahoma,sans-serif}#gear button>svg:first-child{width:38px;height:38px}
 #gear em{display:flex;align-items:center;gap:3px;font:400 18px/1.1 var(--disp);color:#ffd48a}#gear em .kif-c{width:17px;height:17px}#gear .ok{background:#0b6f6b;box-shadow:inset 0 -3px 0 #074a47;cursor:default}#gear .ok em{color:#d9fbf6;font-size:16px}#gear .far em{opacity:.6}#gear button:active{transform:translateY(2px)}
-#deal{display:grid;align-content:end;justify-items:center;padding:0 18px calc(26px + var(--sab));background:linear-gradient(transparent 42%,#3a0711e6 82%)}
-#deal>div{width:min(400px,100%);display:grid;gap:11px;text-align:center;animation:up .3s cubic-bezier(.2,.9,.3,1)}@keyframes up{0%{transform:translateY(50%);opacity:0}}
+#deal{display:grid;align-content:end;justify-items:center;padding:0 18px calc(26px + var(--sab));background:linear-gradient(transparent 42%,#3a0711e6 82%);pointer-events:none} /* خروج و صدای زیرش زده شود */
+#deal>div{pointer-events:auto;width:min(400px,100%);display:grid;gap:11px;text-align:center;animation:up .3s cubic-bezier(.2,.9,.3,1)}@keyframes up{0%{transform:translateY(50%);opacity:0}}
 #deal h2{font:400 34px/1.15 var(--disp)}#deal p{font-size:16.5px;font-weight:700;text-wrap:balance}#deal .big{display:flex;align-items:center;justify-content:center;gap:9px}#deal .big .kif-c{width:32px;height:32px}
 #dT{height:7px;border-radius:9px;background:#ffffff2e;overflow:hidden}#dT i{display:block;height:100%;background:var(--khor);transform-origin:right}
 #kB{margin:8px 16px 0;border-radius:9px}
@@ -145,9 +147,9 @@ svg{display:block}
 .sub b{color:#ffd48a}.sub svg{width:22px;height:22px}.sub.sq{flex:0 0 58px}
 @media (min-aspect-ratio:1/1){#start{justify-content:center;align-items:flex-end;gap:clamp(26px,9vh,70px);padding-left:max(4vw,env(safe-area-inset-left,0px));background:linear-gradient(90deg,var(--lak) 0,#8f1629e6 26%,#8f162900 58%)}#start h1{align-self:auto;margin:0;font-size:clamp(36px,12vh,74px)}#start .foot{align-self:auto;width:min(380px,44vw);padding:0}#start p{margin-bottom:10px}}
 </style>
-<style>#home{position:absolute;top:calc(8px + var(--sat));right:14px;width:46px;height:42px;border-radius:14px;background:#7d1226;box-shadow:inset 0 -3px 0 #4a0915;display:grid;place-items:center}#home svg{width:25px;height:25px}#home:active{transform:translateY(2px)}</style>
+<style>#start [data-khoroj],#dX{position:absolute;top:calc(8px + var(--sat));right:14px}@media (max-aspect-ratio:1/1){#start h1{margin-top:calc(clamp(64px,7.200vh,76px) + var(--sat))}}@media (min-aspect-ratio:1/1){#kS{left:auto;right:76px}}</style>
 <section id="start">
-  <a id="home" href="../" aria-label="همه‌ی بازی‌ها"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.200" stroke-linecap="round" stroke-linejoin="round"><path d="M3.500 11.500L12 4l8.500 7.500M6 10v9.500h12V10"/><path d="M10 19.500V14h4v5.500" fill="#ffd48a" stroke="#ffd48a"/></svg></a>
+  <a data-khoroj href="../">خروج</a>
   <h1><span>فرار از دست</span><span>مسعود</span></h1>
   <div class="foot">
     <p>بخاری رو روشن کن و از دست آقا مسعود در برو!</p>
@@ -162,7 +164,7 @@ svg{display:block}
 #bill{display:flex;flex-direction:column;justify-content:flex-end;align-items:center;gap:12px;padding:0 14px calc(16px + var(--sab));background:linear-gradient(transparent 34%,#3a0711e0 84%)}
 .paper{width:min(400px,100%);background:#fcfdff;color:#1b2334;border-radius:6px 6px 0 0;--z:9px;padding-bottom:16px;-webkit-mask:conic-gradient(from -45deg at bottom,#0000,#000 1deg 89deg,#0000 90deg) 50%/calc(2*var(--z)) 100%;mask:conic-gradient(from -45deg at bottom,#0000,#000 1deg 89deg,#0000 90deg) 50%/calc(2*var(--z)) 100%}
 #bill .paper{animation:print .75s cubic-bezier(.2,.9,.3,1) backwards}@keyframes print{0%{transform:translateY(110%)}}
-#bill .big{width:min(400px,100%)}
+#akh{flex:none;display:flex;gap:10px;width:min(400px,100%)}#akh .big{flex:1;width:auto;padding-inline:8px;font-size:clamp(23px,7.300vw,30px)}
 .paper header{display:flex;justify-content:space-between;align-items:center;background:var(--print);color:#fff;border-radius:6px 6px 0 0;padding:7px 16px 8px}
 .paper h2{font:400 27px/1.1 var(--disp)}.paper header p{font-size:13px;line-height:1.3;opacity:.92}
 .bar{width:104px;height:34px;background:repeating-linear-gradient(90deg,#fff 0 2px,transparent 2px 5px,#fff 5px 6px,transparent 6px 9px,#fff 9px 12px,transparent 12px 14px)}
@@ -181,7 +183,7 @@ svg{display:block}
 .paper li.new i{background:var(--khor);color:#2a0c04}.paper li small{font-size:13px;color:#54627c;text-align:left;white-space:nowrap}
 @media (max-height:700px){#bill li:nth-child(n+4),#bill .nick{display:none}.run strong{font-size:52px}#bill{gap:8px;padding-bottom:calc(10px + var(--sab))}}
 @media (max-height:560px){#bill h3,#bill ol,.paper dl{display:none}}
-@media (min-aspect-ratio:1/1){#bill{align-items:flex-end;justify-content:center;padding-left:max(4vw,env(safe-area-inset-left,0px));background:linear-gradient(90deg,#3a0711e6 10%,transparent 60%)}#bill .paper,#bill .big{width:min(390px,46vw)}}
+@media (min-aspect-ratio:1/1){#bill{align-items:flex-end;justify-content:center;padding-left:max(4vw,env(safe-area-inset-left,0px));background:linear-gradient(90deg,#3a0711e6 10%,transparent 60%)}#bill .paper,#akh{width:min(390px,46vw)}}
 #logs,#pause{display:grid;place-items:center;padding:calc(16px + var(--sat)) 18px calc(16px + var(--sab));background:#3a0711e6;z-index:5}
 #logs>div,#pause>div{width:min(400px,100%);display:grid;gap:12px}
 #logs .paper{border-radius:6px}#logs ol{padding-top:12px;gap:6px}#logs li{grid-template-columns:20px 1fr 92px;height:32px}#logs .none{padding:22px 18px;font-size:17px;text-align:center}
@@ -199,7 +201,7 @@ svg{display:block}
   </div>
   <button id="bStory" class="sub"><svg viewBox="0 0 24 24" fill="none" stroke="#e85d04" stroke-width="2.200" stroke-linecap="round"><circle cx="12" cy="12" r="9.500" stroke-dasharray="4.200 3.260"/><path d="M12 8v8M8 12h8"/></svg><span>رکوردت رو استوری کن</span></button>
   <div class="pej" data-pej="masoud"></div>
-  <button id="again" class="big">دوباره روشنش کن</button>
+  <div id="akh"><button id="again" class="big">دوباره روشنش کن</button><a data-khoroj class="pahn" href="../">خروج</a></div>
 </section>
 <!-- عکس آماده‌ی استوری -->
 <style>
@@ -210,7 +212,7 @@ svg{display:block}
 @media (max-height:700px){#bill li:nth-child(n+3){display:none}}
 /* فالوی پیج‌ها (lib/pej.js): زیر رکوردها در صفحه‌ی اول، و بالای «دوباره روشنش کن» در قبض. گوشیِ خوابیده: گوشه‌ی صحنه */
 .pej{--pej:#fff3d6;--pej2:#e2c79c;--pej-ink:#8f1629}#start .pej{margin-top:11px}#bill .pej{flex:none;width:min(400px,100%)}
-@media (max-height:700px){#bill h3{display:none}#bill ol{padding-top:8px;gap:3px}#bill li{height:21px}.run strong{font-size:46px}#bill .paper{padding-bottom:11px}#bill .sub{min-height:46px}#bill .big{min-height:58px;font-size:28px}#bill .pej a{min-height:45px}}
+@media (max-height:700px){#bill h3{display:none}#bill ol{padding-top:8px;gap:3px}#bill li{height:21px}.run strong{font-size:46px}#bill .paper{padding-bottom:11px}#bill .sub{min-height:46px}#bill .big{min-height:58px;font-size:clamp(23px,7.200vw,28px)}#bill .pej a{min-height:45px}}
 @media (max-height:700px) and (max-aspect-ratio:1/1){#start .foot{padding-bottom:calc(12px + var(--sab))}#start p{margin-bottom:10px;font-size:17px}#start .big{min-height:58px;font-size:28px}#start .row,#start .pej{margin-top:8px}#start .sub{min-height:45px}#start .pej a{min-height:45px}}
 @media (max-height:650px) and (max-aspect-ratio:1/1){#start p{display:none}}
 @media (max-height:640px){#bill dl{display:none}}
@@ -224,8 +226,9 @@ svg{display:block}
 <section id="logs" hidden><div>
   <div class="paper" role="dialog" aria-label="رکوردها"><header><div><h2>رکوردها</h2><p id="lSum"></p></div><div class="bar"></div></header><ol id="lL"></ol><p class="none" id="lNone">هنوز رکوردی نداری. بخاری رو روشن کن!</p></div>
   <button id="lBack" class="big">برگشت</button></div></section>
-<section id="pause" hidden><div><h2>نفس بگیر</h2><button id="pGo" class="big">ادامه‌ی فرار</button><div class="row" style="display:flex;gap:10px"><button id="pHome" class="sub">صفحه‌ی اول</button><button class="sub sq mute" aria-label="صدا"></button></div></div></section>
+<section id="pause" hidden><div><h2>نفس بگیر</h2><button id="pGo" class="big">ادامه‌ی فرار</button><div class="row" style="display:flex;gap:10px"><button id="pHome" class="sub">صفحه‌ی اول</button><a data-khoroj="alan" class="pahn" href="../">خروج</a><button class="sub sq mute" aria-label="صدا"></button></div></div></section>
 <div id="veil"></div>
+<script src="../lib/khoroj.js?v=52426630"></script> <!-- پیش از فایل‌های سنگین، تا وقتِ بار شدن هم راهِ خروج باشد -->
 
 <script>
 window.startGame = function () {
@@ -1748,7 +1751,8 @@ function startFree(again) {
   clearRound(); G.state = 'free'; G.moved = again; $('start').hidden = $('bill').hidden = $('kS').hidden = true; $('hud').hidden = false; UI.fit(); Gear.show(Store.plays > 0); npcs.forEach(n => n.ring.visible = true);
   player.place(again ? BED.x + .3 : -4.7, again ? 13.2 : 14.3, again ? PI : 2.6); agent.place(STREET.x, STREET.z, 0); setD('wait'); G.heat = 0; G.warm = 0; Object.assign(V, { x: player.x, z: player.z - .5, y: 0, yaw: 0, p: 57, W: 8.2, oz: 0 }); if (!again) { V.p = 40; V.W = 6; } restStick();
 }
-function pause(v) { if (!(G.state === 'free' || G.state === 'chase' || G.state === 'drag')) return; if (v === G.paused) return; G.paused = v; $('pause').hidden = !v; SFX.music(!v); if (v) { inp.id = null; inp.x = inp.z = 0; stickEl.style.opacity = 0; SFX.hush(); } }
+/* kho: برای سؤالِ خروج (lib/khoroj.js) می‌ایستد، بی صفحه‌ی مکث */
+function pause(v, kho) { if (!(G.state === 'free' || G.state === 'chase' || G.state === 'drag')) return; if (v === G.paused) return; G.paused = v; $('pause').hidden = !v || !!kho; SFX.music(!v); if (v) { inp.id = null; inp.x = inp.z = 0; stickEl.style.opacity = 0; SFX.hush(); } }
 const nearHeater = () => hypot(player.x - (HEATER.x + .3), player.z - 11.9) < 1.75;
 function action() {
   if (G.paused) return;
@@ -1872,8 +1876,9 @@ const LAP = [[-1.5, 17], [-3.8, 19.1], [-6, 17]]; // اگر نزدیک بخار�
 function caught() {
   G.state = 'caught'; G.t = 0; G.slow = .22; shake = .6; UI.hushAll(); $('toast').classList.remove('on'); UI.door(false); UI.act(''); UI.hint(''); SFX.smack(); SFX.caught(); buzz([80, 40, 80]); drag.line = agentSay(T.caught, 2) - .45; stars((player.x + agent.x) / 2, 1.2, (player.z + agent.z) / 2, 10); inp.id = null; inp.x = inp.z = 0; stickEl.style.opacity = 0; $('danger').style.opacity = 0; $('ptr').style.opacity = 0; setD('grab'); gate.want = 1;
 }
+const keep = () => { G.run = { t: Math.round(G.time * 10) / 10, at: Date.now(), p: placeOf(player.x, player.z), m: Math.round(G.dist), h: G.hits }; G.res = Store.add(G.run); };
 function beginDrag() {
-  G.run = { t: Math.round(G.time * 10) / 10, at: Date.now(), p: placeOf(player.x, player.z), m: Math.round(G.dist), h: G.hits }; G.res = Store.add(G.run); sweep(); G.state = 'drag'; G.t = 0; G.slow = 1; UI.hush(player); trail.clear(); agent.slip.visible = false; slipperMesh.visible = aim.visible = false; const a = atan2(player.x - agent.x, player.z - agent.z); drag.hx = player.x + sin(a) * .9; drag.hz = player.z + cos(a) * .9; const c = freeCell(agent.x, agent.z), far = homeF[c] / 10 * NAV.s; let len = far; drag.via = far < 8 ? (agent.x > LAP[1][0] ? LAP.slice() : LAP.slice().reverse()) : []; if (far < 8) { len = 0; let p = [agent.x, agent.z]; for (const q of [...drag.via, [HOME.x, HOME.z]]) { len += hypot(q[0] - p[0], q[1] - p[1]); p = q; } flood(drag.F, ...drag.via[0]); } drag.v = clamp(len / clamp(len / 4.6, 4, 6.4), 2.6, 8.5); drag.beg = 1.2; drag.li = 0; $('hud').hidden = true; $('skip').hidden = false; agent.vx = agent.vz = 0; drag.len = len;
+  keep(); sweep(); G.state = 'drag'; G.t = 0; G.slow = 1; UI.hush(player); trail.clear(); agent.slip.visible = false; slipperMesh.visible = aim.visible = false; const a = atan2(player.x - agent.x, player.z - agent.z); drag.hx = player.x + sin(a) * .9; drag.hz = player.z + cos(a) * .9; const c = freeCell(agent.x, agent.z), far = homeF[c] / 10 * NAV.s; let len = far; drag.via = far < 8 ? (agent.x > LAP[1][0] ? LAP.slice() : LAP.slice().reverse()) : []; if (far < 8) { len = 0; let p = [agent.x, agent.z]; for (const q of [...drag.via, [HOME.x, HOME.z]]) { len += hypot(q[0] - p[0], q[1] - p[1]); p = q; } flood(drag.F, ...drag.via[0]); } drag.v = clamp(len / clamp(len / 4.6, 4, 6.4), 2.6, 8.5); drag.beg = 1.2; drag.li = 0; $('hud').hidden = true; $('skip').hidden = false; agent.vx = agent.vz = 0; drag.len = len;
 }
 const _h = new T3.Vector3();
 function stepDrag(dt) {
@@ -1957,7 +1962,7 @@ const billShift = () => { const a = viewW / viewH, d = max(5 / (2 * TAN * a), 5 
 /* ---------- راهنما و نشانگرها ---------- */
 function pointTo(tx, tz, fire) { // فلش لبه‌ی صفحه وقتی هدف بیرون دید است
   const s = toScreen(tx, .9, tz), m = 40, e = $('ptr'), off = s.x < 6 || s.x > viewW - 6 || s.y < 70 || s.y > viewH - 6; if (!off) { e.style.opacity = 0; return; }
-  const c = toScreen(player.x, .9, player.z), a = atan2(s.y - c.y, s.x - c.x), x = clamp(s.x, m, viewW - m), y = clamp(s.y, 128, viewH - m - 8); e.className = fire ? 'fire' : ''; e.style.transform = `translate(${x | 0}px,${y | 0}px)`; e.firstElementChild.style.transform = `rotate(${a + PI / 2}rad)`; e.style.opacity = 1;
+  const c = toScreen(player.x, .9, player.z), a = atan2(s.y - c.y, s.x - c.x), x = clamp(s.x, m, viewW - m), y = clamp(s.y, x > viewW - 84 ? 158 : 128, viewH - m - 8); e.className = fire ? 'fire' : ''; e.style.transform = `translate(${x | 0}px,${y | 0}px)`; e.firstElementChild.style.transform = `rotate(${a + PI / 2}rad)`; e.style.opacity = 1;
 }
 function stepHud(dt) {
   if (G.state === 'free') { const n = nearHeater(); UI.act(n ? 'fire' : '', 0); marker.visible = !n; marker.position.set(HEATER.x, 2.25 + .16 * sin(G.now * 6), 11.1); pointTo(HEATER.x, HEATER.z, true); UI.hint(n ? 'آقا مسعود خونه نیست… روشنش کن!' : G.moved ? 'برو سمتِ بخاری' : 'انگشتت رو روی صفحه بکش تا راه بری'); return; }
@@ -2006,7 +2011,7 @@ async function boot() {
   go.disabled = false; go.textContent = 'شروع بازی'; const wake = () => { SFX.init(); SFX.music(true); SFX.click(); };
   go.onclick = () => { wake(); wipe(() => startFree(false)); }; $('again').onclick = () => { wake(); wipe(() => startFree(true)); };
   $('bStory').onclick = () => { SFX.init(); SFX.click(); Story.open(); }; $('stGo').onclick = () => { SFX.click(); Story.send(); }; $('stBack').onclick = () => { SFX.click(); $('story').hidden = true; }; Story.init();
-  $('bLogs').onclick = () => { wake(); UI.logs(); }; Pej.tap = () => { SFX.init(); SFX.click(); }; Pej.pay = (n, x, y) => { SFX.coin(4); Kif.win(n, x, y, 'pej'); }; if (navigator.share) { $('bShare').hidden = false; $('bShare').onclick = () => { SFX.init(); SFX.click(); navigator.share({ title: 'فرار از دست مسعود', text: 'بخاری رو روشن کن و از دست آقا مسعود در برو! تو چند ثانیه دووم میاری؟', url: location.href.split(/[?#]/)[0] }).catch(() => {}); }; } $('lBack').onclick = () => { SFX.click(); $('logs').hidden = true; }; $('bPause').onclick = () => pause(true); $('pGo').onclick = () => { SFX.init(); pause(false); }; $('pHome').onclick = () => wipe(toMenu); $('skip').onclick = skipDrag;
+  $('bLogs').onclick = () => { wake(); UI.logs(); }; Pej.tap = Khoroj.tap = () => { SFX.init(); SFX.click(); }; Khoroj.ask = () => G.state === 'chase' ? 'این فرار حساب نمی‌شه.' : ''; Khoroj.hold = v => pause(v, true); Khoroj.go = () => { if (G.state === 'caught' || G.state === 'deal') keep(); }; Pej.pay = (n, x, y) => { SFX.coin(4); Kif.win(n, x, y, 'pej'); }; if (navigator.share) { $('bShare').hidden = false; $('bShare').onclick = () => { SFX.init(); SFX.click(); navigator.share({ title: 'فرار از دست مسعود', text: 'بخاری رو روشن کن و از دست آقا مسعود در برو! تو چند ثانیه دووم میاری؟', url: location.href.split(/[?#]/)[0] }).catch(() => {}); }; } $('lBack').onclick = () => { SFX.click(); $('logs').hidden = true; }; $('bPause').onclick = () => pause(true); $('pGo').onclick = () => { SFX.init(); pause(false); }; $('pHome').onclick = () => wipe(toMenu); $('skip').onclick = skipDrag;
   if (window.__TEST__) { window.bk = { Deal, Gear, SK, HATS, wear, openShop, hatPics, strew, Story, G, P, D, V, player, inp, step, ignite, caught, startFree, toMenu, render: draw, gate, drag, agent, scene, renderer, Store, UI, T, npcs, items, ball, dropped, action, nav: { blocked, tall, flood, steer, homeF, cellAt, freeCell, lineFree, cx, cz, NN, NAV }, surface, placeOf, solids, info: () => renderer.info.render, slipP, skipDrag, speedD, SFX, drag }; window.ready = true; }
   else { lastT = performance.now(); requestAnimationFrame(loop); } Store.cloud();
 }

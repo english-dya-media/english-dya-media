@@ -42,7 +42,7 @@ GitHub Pages publishes this branch (`gh-pages`, root). The rest of the repositor
   `dastur.js`, `dastur2.js`, `dastur3.js` hold the orders of every place with Persian (`CMDS`) and Mom's own lines (`SAYS`). `otagh.js` and `jaha`, `shahr`, `jabeh`, `shahr2`, `edare`, `tafrih`, `safar`, `khial`, `jashn` build the places, `vasile*.js` the things, `adam.js` the people. `sekke.js` is the save, the levels and the shop, `marhale.js` the map, `bazi.js` the game.
   `seda-<place>.mp3` is everything Mom says in one place, one line after another, `seda-omumi.mp3` the shared lines; `seda-map.js` says where each line starts and how long it is. The packs and the map are made together and must be replaced together; `SEDA_V` in the map changes with them. Recipe: Kokoro v1.0 fp32 (kokoro-onnx), af_heart, speed 0.9, silence cut, RMS 0.13, mono 24 kHz mp3 at 48 kbit/s, 0.2 s between lines.
   Sound on iPhones (`seda.js`): Mom's voice is played as short WAV clips through an `<audio>` element, so the silent switch does not mute it, with Web Audio as the second way; after the page was in the background Web Audio is rebuilt at the next touch, because iOS may report it running while it is silent. Before the first stage the game asks whether Mom is heard and can switch ways. If somebody still hears nothing, the last line of that screen (`code: …`) tells why.
-  The follow buttons (first page and result page) show only on github.io.
+  The follow buttons (first page and result page) and the exit button show only on github.io.
   Scripts are called with `?v=<hash>`; change it when a file changes. Opened with `#test` it counts on test counters and exposes `window.MAMAN`.
 - `dali/` دالی موشه, a 3D peekaboo for toddlers of 2 to 5 who cannot read yet: things hide under boxes, eggs, clouds…; a tap makes them jump out and say their English name, then Mooshi the mouse asks for them. Nothing can be lost and nothing is timed.
   57 places with six things each (335 words, `JAHA` in `kalame.js`). Every place has three rounds of three small games: round one is peekaboo, «where is it?» and hide and seek (`STAGE` in `bazi.js`), rounds two and three are drawn from `BAZIHA` in `dor.js` (bubbles, shadows, counting, big or small, pairs, tidying up, who is missing, the magic box; for the body washing and waking up). `SEQ` is the order: a place comes back a few steps later and again much later. `Store.st` keeps the number of finished games per place (3 for a star).
@@ -55,9 +55,10 @@ GitHub Pages publishes this branch (`gh-pages`, root). The rest of the repositor
 - Both of them use the same toys and animals: `nur.js`, `abzar.js`, `naghsh.js`, `vasile*.js`, `heyvan*.js`, `chiz*.js`, `mooshi.js` and `seda.js` are identical in the two folders, so change them in both.
   `seda/seda-<pack>.mp3` has the lines of one place or city one after another and `seda-map.js` says where each one starts and how long it is; the packs and the map are made together and must be replaced together. Recipe: Kokoro v1.0 fp32 (kokoro-onnx), af_heart, speed 0.82 to 0.97, silence cut, mono 24 kHz mp3 at 40 kbit/s; every clip was compared with what a speech recognizer heard.
   Scripts are called with `?v=<hash>`; change it when a file changes. Opened with `#test` they count on test counters, open every station and expose `window.DALI` and `window.HOO`.
-- `fonts/`, `lib/three.min.js` (r160) shared by all games. `fonts/grandstander.woff2` is the English type of the two children's games.
+- `fonts/`, `lib/three.min.js` (r160) shared by all games. The `unicode-range` of our two Latin font files names the minus sign (`U+2212`) too; without it iPhones show a loss without its sign. `fonts/grandstander.woff2` is the English type of the two children's games.
 - `lib/kif.js` the one purse of all games, see Coins below. `lib/sekke.svg` is the coin.
 - `lib/pej.js` the follow buttons of all games, see Following.
+- `lib/khoroj.js` the exit button of all games, see Leaving.
 - `lib/tabligh.js`, `tabligh/` what advertisers can buy, see Advertising.
 - `lib/nasb.js`, `sw.js`, `manifest.webmanifest`, `manifest-iphone.webmanifest`, `nama/` the install button, see Installing.
 - `amar.html` play counts for the owner. It also follows `items.js`.
@@ -96,6 +97,15 @@ Every game shows a follow button for each of our Instagram pages (@english_dya a
 - Keep them visible without scrolling on a 390x664 and a 360x640 screen.
 - `dali` and `hoohoo` are for small children, so there the buttons are only in the grown-ups' sheet, which opens by pressing and holding «بزرگ‌ترها» on the first screen. A toddler would tap himself out of the game, and Instagram is for 13 and older.
 
+## Leaving
+
+The installed app has no back button, so every screen of every game must lead home by itself. That is the navy tile with the house, `<a data-khoroj href="../">خروج</a>`, drawn by `lib/khoroj.js`: the same tile in every game, top right, on the first screen, during play and at the end. Only sheets with their own back button (shop, records, map) go without it.
+
+- Load the file before the heavy scripts, so the tile already works while the game is loading. Class `pahn` is the wide version for a row of buttons.
+- Where leaving would lose something, the game gives `Khoroj.ask`: it returns what would be lost, and the tile then asks first; an empty string means go at once. `Khoroj.hold` stops and starts the game around the question, `Khoroj.menu` adds «صفحه‌ی اول همین بازی» as a third way, `Khoroj.go` runs just before leaving (Masoud saves the run there). `data-khoroj="alan"` never asks, for a pause screen.
+- Leaving goes back to the home page the player came from; if there is none, the home page takes the place of the game. Either way the phone's own back button does not lead from the home page into the game again.
+- Online games say goodbye in `pagehide`. It has to be the last message, and whoever hears it must ignore older messages of that player that arrive later over a slower relay; otherwise the one who left seems to come back.
+
 ## Advertising
 
 Tapping the blue plate on the home page opens a sheet with everything an advertiser can buy; what they tick is written into the first Telegram message to the owner. It is all in `lib/tabligh.js`: `LIST` has one line per offer (its picture is `tabligh/<id>.webp`, 400x320, the first one 1080x608) and `TG` is the Telegram name. That name is also written on the empty billboard in `shahr/` and can be read in `tabligh/banner.webp`, so change all three together.
@@ -118,7 +128,7 @@ There is one app, بازی‌خونه, and all games open inside it. The first p
 - `sw.js` stores nothing. It only shows a page of ours when there is no internet, and old Chromes do not install without it.
 - `khane-nasb` counts installs: the first start of the installed app.
 
-After a change in `lib/nasb.js`, `lib/kif.js`, `lib/pej.js` or `lib/tabligh.js` change the `?v=` where it is loaded.
+After a change in `lib/nasb.js`, `lib/kif.js`, `lib/pej.js`, `lib/khoroj.js` or `lib/tabligh.js` change the `?v=` where it is loaded.
 
 ## Adding a game
 
@@ -126,7 +136,7 @@ After a change in `lib/nasb.js`, `lib/kif.js`, `lib/pej.js` or `lib/tabligh.js` 
 2. Add a line at the top of `items.js` with the folder in `dir`, the publishing time in `az` (with the time zone, `date -Iminutes`), title, one-line pitch, picture and alt text.
 3. Coins: load `../lib/kif.js`, give and take coins on the scale above, sell something for them, and say both in `jam` and `kharj` of the new line in `items.js` (they appear when the money box is tapped).
 4. Follow buttons: load `../lib/pej.js` and put them on the first and the last screen, see Following.
-5. In the game: a link back to `../` on the start screen, two counters like `Count` in `masoud/index.html`, named `<dir>-bazikon` (once per phone) and `<dir>-dast` (every round), and `Kif.play()` when a round starts; without it the home page does not know that the game was played.
+5. In the game: the exit button on the first screen, during play and at the end (see Leaving), two counters like `Count` in `masoud/index.html`, named `<dir>-bazikon` (once per phone) and `<dir>-dast` (every round), and `Kif.play()` when a round starts; without it the home page does not know that the game was played.
 6. iPhones mute Web Audio in silent mode. Copy `ringer()` from `masoud/index.html` and call it before the AudioContext is made. `maman/seda.js` has a fuller version that also survives a trip to another app.
 7. Put the new scene in `cover.jpg` (1200x630, link preview) if the new game should lead.
 8. If the game has a manifest, give it its own `id` (see Installing). A picture of it in `nama/` and in `screenshots` of `manifest.webmanifest` is optional; keep them few and small, Android loads them on every visit.

@@ -15,7 +15,7 @@
 <link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icon-192.png"><link rel="apple-touch-icon" href="icon-180.png">
 <meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="شهر پرحرف">
 <link rel="preload" href="../fonts/lalezar-fa.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../fonts/vazirmatn-fa.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../fonts/lalezar-en.woff2" as="font" type="font/woff2" crossorigin>
-<style>@font-face{font-family:Lalezar;font-weight:400;font-display:swap;src:url(../fonts/lalezar-fa.woff2) format('woff2');unicode-range:U+0600-06FF,U+0750-077F,U+0870-088E,U+200C-200E,U+2010-2011,U+204F,U+2E41,U+FB50-FDFF,U+FE70-FEFC}@font-face{font-family:Lalezar;font-weight:400;font-display:swap;src:url(../fonts/lalezar-en.woff2) format('woff2');unicode-range:U+0000-00FF}@font-face{font-family:Vazirmatn;font-weight:100 900;font-display:swap;src:url(../fonts/vazirmatn-fa.woff2) format('woff2');unicode-range:U+0600-06FF,U+0750-077F,U+0870-088E,U+200C-200E,U+2010-2011,U+204F,U+2E41,U+FB50-FDFF,U+FE70-FEFC}@font-face{font-family:Vazirmatn;font-weight:100 900;font-display:swap;src:url(../fonts/vazirmatn-en.woff2) format('woff2');unicode-range:U+0000-00FF}</style>
+<style>@font-face{font-family:Lalezar;font-weight:400;font-display:swap;src:url(../fonts/lalezar-fa.woff2) format('woff2');unicode-range:U+0600-06FF,U+0750-077F,U+0870-088E,U+200C-200E,U+2010-2011,U+204F,U+2E41,U+FB50-FDFF,U+FE70-FEFC}@font-face{font-family:Lalezar;font-weight:400;font-display:swap;src:url(../fonts/lalezar-en.woff2) format('woff2');unicode-range:U+0000-00FF,U+2013-2014,U+2018-2019,U+201C-201D,U+2022,U+2212}@font-face{font-family:Vazirmatn;font-weight:100 900;font-display:swap;src:url(../fonts/vazirmatn-fa.woff2) format('woff2');unicode-range:U+0600-06FF,U+0750-077F,U+0870-088E,U+200C-200E,U+2010-2011,U+204F,U+2E41,U+FB50-FDFF,U+FE70-FEFC}@font-face{font-family:Vazirmatn;font-weight:100 900;font-display:swap;src:url(../fonts/vazirmatn-en.woff2) format('woff2');unicode-range:U+0000-00FF,U+2013-2014,U+2018-2019,U+201C-201D,U+2022,U+2026,U+2212}</style>
 <style>
 :root{--paper:#fff6e4;--card:#f7e6c6;--fold:#e3cda3;--ink:#2b0f18;--soft:#7a5548;--red:#b3152b;--red2:#8a0f20;--teal:#0f6f6b;--mint:#cfeadf;--rose:#f9d3cc;--sun:#f0b02c;--lapis:#1b3f94;--safe:env(safe-area-inset-bottom,0px);--kashi:linear-gradient(90deg,#1b3f94,#17a2a0,#1b3f94);color-scheme:light}
 *{box-sizing:border-box;min-width:0;-webkit-tap-highlight-color:transparent}
@@ -42,7 +42,7 @@ svg.i{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:2.3;stro
 #hud>*{pointer-events:auto}
 body:not([data-m=walk]) #hud{opacity:0;visibility:hidden}
 .top{position:absolute;top:calc(10px + env(safe-area-inset-top,0px));display:flex;gap:8px}
-.top.r{right:10px}.top.l{left:10px}
+.top.r{right:68px}#out{position:absolute;top:calc(10px + env(safe-area-inset-top,0px));right:10px;z-index:8}:root{--kif-bg:var(--paper);--kif-ink:var(--ink);--kif-acc:var(--red);--kif-acc-ink:#fff;--kif-dim:#2b0f18cc}.top.l{left:10px}
 .pill{display:flex;align-items:center;justify-content:center;gap:6px;min-width:46px;height:46px;border-radius:14px;background:var(--paper);border:2.5px solid var(--ink);padding:0 10px;font-weight:800;text-decoration:none;color:var(--ink);white-space:nowrap}
 .pill.mute .on,.pill:not(.mute) .off{display:none}
 #who i{width:10px;height:10px;border-radius:50%;background:#c2ad93;flex:none}#who.up i{background:#19a974}
@@ -252,7 +252,7 @@ body[data-m=talk] #hud{opacity:1;visibility:visible}body[data-m=talk] #hud>:not(
 #ask{position:absolute;inset:0;display:grid;align-items:end;justify-items:center;background:#2b0f1880;z-index:5}
 #ask .sheet{position:relative;left:auto;transform:none;animation:none;gap:10px;padding-top:30px}
 #ask h2{font-size:28px}#ask p{font-weight:600;line-height:1.75}#ask .bt{display:grid;gap:11px;padding:6px 0 4px}
-#call{position:absolute;left:50%;top:calc(12px + env(safe-area-inset-top,0px));transform:translateX(-50%);width:min(440px,calc(100% - 20px));background:var(--paper);border:3px solid var(--ink);border-radius:16px;padding:12px 16px 16px;z-index:4;display:grid;gap:10px}
+#call{position:absolute;left:50%;top:calc(70px + env(safe-area-inset-top,0px));transform:translateX(-50%);width:min(440px,calc(100% - 20px));background:var(--paper);border:3px solid var(--ink);border-radius:16px;padding:12px 16px 16px;z-index:4;display:grid;gap:10px}
 #call p{font-weight:800;font-size:17px}#call div{display:grid;grid-template-columns:1fr 1fr;gap:9px}#call .go{min-height:50px;font-size:22px}
 .fly{position:absolute;z-index:8;width:24px;height:24px;background:url(../lib/sekke.svg) 50%/contain no-repeat;pointer-events:none}
 /* خرج سکه، پاتوق پیج، سواری */
@@ -291,7 +291,7 @@ a.go,a.pic{text-decoration:none}
 @media (max-height:730px){#talk{max-height:86%;max-height:86dvh;padding-bottom:calc(6px + var(--safe))}#talk[data-k=dokan]{max-height:76%;max-height:76dvh}#mic{width:68px;height:68px;margin:4px 0 2px}#mic svg{width:34px;height:34px}#foot{padding-top:4px}#line{padding-bottom:6px}#tEn{font-size:clamp(18px,5vw,20px);line-height:1.28}#tFa{line-height:1.45;font-size:14px}.ans{padding:4px 4px 3px}.ans b{font-size:15.5px;line-height:1.3}.ans span.f{font-size:12.5px;line-height:1.45}.x{width:40px;height:40px}.fa1{padding-top:5px}.note{padding:3px 4px}.q{font-size:19px;padding:0 0 2px}.q.big{font-size:30px}.opts{gap:7px;padding:4px 0 6px}.opts button{min-height:44px;font-size:16px}.opts.one button{min-height:40px;padding:3px 10px}.shelf button{padding:4px 10px}.shelf b{font-size:23px}.bar0{padding-bottom:4px}#foot.mini #mic{width:50px;height:50px}.tile,.hole{min-height:38px;font-size:16px;padding:2px 10px}}
 @media (max-height:640px){#start .s{display:none}.story{height:46dvh}#start{gap:9px}}
 @media (min-width:700px){.sheet{border-radius:20px;bottom:16px}#ask{align-items:center}}
-@media (max-height:480px) and (min-width:640px){#start,#talk,#talk[data-k=dokan],#list{left:auto;right:0;top:0;bottom:0;transform:none;width:min(430px,52%);max-height:none;border-radius:20px 0 0 20px;animation:none;padding-inline-start:calc(16px + env(safe-area-inset-right,0px))}.sheet::before{border-radius:20px 0 0 0}#start{justify-content:center;padding-top:22px}#start .sign{margin-top:0;font-size:36px}#body{flex:1}#near{bottom:calc(20px + var(--safe))}#mosab{left:10px;transform:none;width:min(360px,46%)}.qq{min-height:40px;font-size:25px}.qq .en{font-size:23px}.qc button{min-height:38px}}
+@media (max-height:480px) and (min-width:640px){body:not([data-m=walk],[data-m=load]) #out{right:calc(min(430px,52%) + 10px)}#start,#talk,#talk[data-k=dokan],#list{left:auto;right:0;top:0;bottom:0;transform:none;width:min(430px,52%);max-height:none;border-radius:20px 0 0 20px;animation:none;padding-inline-start:calc(16px + env(safe-area-inset-right,0px))}.sheet::before{border-radius:20px 0 0 0}#start{justify-content:center;padding-top:22px}#start .sign{margin-top:0;font-size:36px}#body{flex:1}#near{bottom:calc(20px + var(--safe))}#mosab{left:10px;transform:none;width:min(360px,46%)}.qq{min-height:40px;font-size:25px}.qq .en{font-size:23px}.qc button{min-height:38px}}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
 </head>
@@ -299,8 +299,9 @@ a.go,a.pic{text-decoration:none}
 <canvas id="c" tabindex="0" aria-label="میدونِ شهر با حوض و بازار. با انگشت یا کلیدهای جهت راه برو."></canvas>
 
 <div id="boot"><b class="sign">شهر پرحرف</b><span>دارن کرکره‌ها رو می‌دن بالا…</span></div>
+<a data-khoroj id="out" href="../">خروج</a>
 <div id="hud">
-  <div class="top r"><a class="pill" href="../" aria-label="همه‌ی بازی‌ها"><svg class="i" viewBox="0 0 24 24"><path d="M3.5 11.5 12 4l8.500 7.500M6 10v9.500h12V10M10 19.500V14h4v5.500"/></svg></a><button class="pill" id="snd" type="button" aria-label="صدا"><svg class="i" viewBox="0 0 24 24"><path d="M4 9.500v5h3.500L12 19V5L7.500 9.500z"/><path class="on" d="M15.500 9a4 4 0 0 1 0 6M18 6.500a8 8 0 0 1 0 11"/><path class="off" d="m16 9.500 5 5m0-5-5 5"/></svg></button></div>
+  <div class="top r"><button class="pill" id="snd" type="button" aria-label="صدا"><svg class="i" viewBox="0 0 24 24"><path d="M4 9.500v5h3.500L12 19V5L7.500 9.500z"/><path class="on" d="M15.500 9a4 4 0 0 1 0 6M18 6.500a8 8 0 0 1 0 11"/><path class="off" d="m16 9.500 5 5m0-5-5 5"/></svg></button></div>
   <div class="top l"><button class="pill" id="who" type="button"><i></i><span id="whoN"></span></button><button class="pill" id="coins" type="button" aria-label="سکه‌ها"><span id="coinN">۰</span><span class="coin"></span></button></div>
   <p id="tip" hidden></p>
   <div id="stick" hidden><i></i></div>
@@ -318,7 +319,7 @@ a.go,a.pic{text-decoration:none}
   <div id="mine" class="pej" data-pej="porharf"></div>
   <label for="nm">اسمت<input id="nm" maxlength="14" autocomplete="nickname" enterkeyhint="done" placeholder="یه اسم مستعار"></label>
   <div id="dress"><button type="button" data-d="1">مو</button><button type="button" data-d="2"><i></i>رنگ مو</button><button type="button" data-d="3"><i></i>لباس</button><button type="button" data-d="0"><i></i>پوست</button></div>
-  <footer><button class="go" id="enter" type="button">برو تو شهر</button><a href="../" aria-label="همه‌ی بازی‌ها"><svg class="i" viewBox="0 0 24 24"><path d="M3.500 11.500 12 4l8.500 7.500M6 10v9.500h12V10M10 19.500V14h4v5.500"/></svg></a></footer>
+  <footer><button class="go" id="enter" type="button">برو تو شهر</button></footer>
 </section>
 
 <section class="sheet" id="talk" hidden aria-labelledby="tName">
@@ -334,7 +335,7 @@ a.go,a.pic{text-decoration:none}
 <div id="toast" role="status"></div>
 <div id="pardeh" hidden></div>
 
-<script src="../lib/three.min.js"></script>
+<script src="../lib/khoroj.js?v=52426630"></script><script src="../lib/three.min.js"></script>
 <script src="../lib/kif.js?v=be1ebb0d"></script>
 <script src="../lib/pej.js?v=f021cc93"></script>
 <script src="ahali.js?v=11"></script>
@@ -349,7 +350,7 @@ a.go,a.pic{text-decoration:none}
 <script src="dokan.js?v=11"></script>
 <script src="kharj.js?v=11"></script>
 <script src="bahaam.js?v=11"></script>
-<script src="khat.js?v=11"></script>
-<script src="bazi.js?v=12"></script>
+<script src="khat.js?v=12"></script>
+<script src="bazi.js?v=13"></script>
 </body>
 </html>

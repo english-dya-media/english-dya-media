@@ -49,7 +49,7 @@ function norm(d) {
 }
 
 function start(uid, cb) { // cb: change(), ask(call), open می‌گوید الان می‌شود دعوت گرفت یا نه
-  const id = uid + '-' + code(5), topics = new Set, P = new Map, sentAt = new Map, away = new Set; let my = null, c = 0, sent = 0, shard = 0, joined = 0, hello = 0, call = null, seen = new Map;
+  const id = uid + '-' + code(5), topics = new Set, P = new Map, sentAt = new Map, away = new Set, left = new Map; let my = null, c = 0, sent = 0, shard = 0, joined = 0, hello = 0, call = null, seen = new Map;
   const shardT = () => ROOT + 'c' + shard, inbox = i => ROOT + 'u/' + i, busy = () => call ? 8 : 21; // چند ثانیه بی‌خبری یعنی خط مرده
   const links = BROKERS.map((u, n) => link(n, u, topics, () => [shardT(), JSON.stringify({ i: id, w: 1 })], busy, got, () => { if (links.some(l => l.up)) { joined ||= Date.now(); send() } cb.change() }));
   const put = (t, o) => { const s = JSON.stringify(o); for (const l of links) l.pub(t, s) };
@@ -67,15 +67,15 @@ function start(uid, cb) { // cb: change(), ask(call), open می‌گوید ال�
     if (t === ballT()) return P.has(m.i) ? cb.cast?.(m.i, m) : 0;
     if (t !== shardT()) return; const o = P.get(m.i);
     if (m.w === 1) { if (o) o.t = Math.min(o.t, Date.now() - 20000); return }
-    if (!Number.isInteger(m.c) || o && m.c <= o.c) return;
-    if (m.bye) { P.delete(m.i); return cb.change() }
+    if (!Number.isInteger(m.c) || m.c <= (o || left.get(m.i) || { c: -1 }).c) return;
+    if (m.bye) { left.set(m.i, { c: m.c }); if (left.size > 60) left.delete(left.keys().next().value); P.delete(m.i); return cb.change() } // پیامِ قدیمی‌اش از رله‌ی کندتر دیرتر می‌رسد؛ نباید دوباره «اومد تو شهر» شود
     const d = norm(m.d); if (!d) return; P.set(m.i, { id: m.i, c: m.c, d, t: Date.now() });
     if (!o) { if (!hello) hello = setTimeout(() => { hello = 0; send() }, 80 + Math.random() * 400); cb.change() } else cb.moved?.(m.i, d);
   }
   setInterval(() => { const now = Date.now(); for (const l of links) l.check(); if (my && now - sent > 8000) send();
     let gone = 0; for (const [k, p] of P) if (now - p.t > 24000) { P.delete(k); gone = 1 } if (gone) cb.change();
     if (joined && joined > 0 && now - joined > 1800) { joined = -1; if (P.size >= CAP && shard < 12) enter(shard + 1) } }, 500);
-  addEventListener('pagehide', () => { if (shard) put(shardT(), { i: id, c: ++c, bye: 1 }); call?.end('bye') });
+  addEventListener('pagehide', () => { call?.end('bye'); if (shard) put(shardT(), { i: id, c: ++c, bye: 1 }) }); // اول تماس: بستنش یک بار دیگر حالم را می‌فرستد، خداحافظی باید آخرین حرف باشد
   addEventListener('visibilitychange', () => { if (!document.hidden) { for (const l of links) l.kick(); send() } });
   addEventListener('online', () => { for (const l of links) l.kick() });
 
