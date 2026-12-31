@@ -1487,7 +1487,7 @@ const Store = {
 /* ---------- شمارنده: هر گوشی یک بازیکن، هر بار روشن کردن بخاری یک دست. اسم یا مشخصاتی فرستاده نمی‌شود ---------- */
 const Count = {
   hit(k) { if (location.hash === '#test') k += '-test'; try { fetch('https://abacus.jasoncameron.dev/hit/english-dya-media.github.io/masoud-' + k, { mode: 'no-cors', cache: 'no-store', credentials: 'omit', referrerPolicy: 'no-referrer', keepalive: true }).catch(() => {}); } catch (e) {} },
-  round() { if (window.__TEST__) return; this.hit('dast'); if (!Store.tips.seen) { Store.tips.seen = 1; Store.save(); this.hit('bazikon'); } },
+  round() { Kif.play(); if (window.__TEST__) return; this.hit('dast'); if (!Store.tips.seen) { Store.tips.seen = 1; Store.save(); this.hit('bazikon'); } },
 };
 const NICK = [[0, 'جوجه‌ی یخ‌زده'], [8, 'سرماییِ تازه‌کار'], [18, 'شعله‌ی شمعک'], [30, 'فراریِ محله'], [45, 'دشمنِ کنتور گاز'], [65, 'کابوسِ آقا مسعود'], [90, 'سلطانِ کوچه'], [130, 'افسانه‌ی بخاری']];
 const costOf = t => floor((t * 5200 + t * t * 65) / 1000) * 1000; // تعرفه‌ی پلکانی!
@@ -2015,7 +2015,7 @@ boot();
 };
 </script>
 
-<script src="../lib/kif.js?v=ad52aa39"></script><script src="../lib/pej.js?v=f021cc93"></script>
+<script src="../lib/kif.js?v=be1ebb0d"></script><script src="../lib/pej.js?v=f021cc93"></script>
 <!-- three.js؛ اگر اولی باز نشد، بعدی -->
 <script>
 (function(){

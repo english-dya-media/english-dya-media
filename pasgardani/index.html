@@ -203,7 +203,7 @@ p{margin:0}
 </div>
 </main>
 
-<script src="../lib/kif.js?v=ad52aa39"></script><script src="../lib/pej.js?v=f021cc93"></script>
+<script src="../lib/kif.js?v=be1ebb0d"></script><script src="../lib/pej.js?v=f021cc93"></script>
 <script type="text/plain" id="bank">
 #A1 n
 apple:سیب|bread:نان|water:آب|milk:شیر|egg:تخم‌مرغ|cheese:پنیر|rice:برنج|meat:گوشت|chicken:مرغ|fish:ماهی|salt:نمک|sugar:شکر|tea:چای|fruit:میوه|house:خانه|door:در|window:پنجره|table:میز|chair:صندلی|bed:تخت‌خواب|kitchen:آشپزخانه|garden:باغ|key:کلید|book:کتاب|pen:خودکار|paper:کاغذ|school:مدرسه|teacher:معلم|student:دانش‌آموز|lesson:درس|question:سؤال|answer:جواب|name:اسم|family:خانواده|mother:مادر|father:پدر|brother:برادر|sister:خواهر|son:فرزند پسر|daughter:فرزند دختر|child:بچه|friend:دوست|man:مرد|woman:زن|baby:نوزاد|head:سر|hand:دست|eye:چشم|ear:گوش|nose:بینی|mouth:دهان|foot:پا|hair:مو|face:صورت|dog:سگ|cat:گربه|bird:پرنده|horse:اسب|cow:گاو|tree:درخت|flower:گل|sun:خورشید|moon:ماه|star:ستاره|rain:باران|snow:برف|day:روز|night:شب|week:هفته|year:سال|morning:صبح|city:شهر|street:خیابان|car:ماشین|bus:اتوبوس|train:قطار|plane:هواپیما|shop:مغازه|money:پول|shirt:پیراهن|shoe:کفش|hat:کلاه|color:رنگ|number:عدد|game:بازی|music:موسیقی|picture:عکس|phone:تلفن|river:رودخانه|sea:دریا|mountain:کوه|job:شغل|doctor:دکتر|hospital:بیمارستان|letter:نامه|box:جعبه|clock:ساعت دیواری|summer:تابستان|winter:زمستان
@@ -2928,7 +2928,7 @@ function endUI(){
 // ---- شمارنده: هر گوشی یک بازیکن، هر شروع بازی یک دست. اسم یا مشخصاتی فرستاده نمی‌شود
 const Count={
   hit(k){if(location.hash==='#test')k+='-test';try{fetch('https://abacus.jasoncameron.dev/hit/english-dya-media.github.io/pasgardani-'+k,{mode:'no-cors',cache:'no-store',credentials:'omit',referrerPolicy:'no-referrer',keepalive:true}).catch(()=>{})}catch{}},
-  round(){this.hit('dast');if(!LS.get('seen',false)){LS.set('seen',true);this.hit('bazikon')}}
+  round(){Kif.play();this.hit('dast');if(!LS.get('seen',false)){LS.set('seen',true);this.hit('bazikon')}}
 };
 // ---- سکه: در کیفِ مشترکِ همه‌ی بازی‌ها. کلمه‌ی درست ۲ تا ۷ سکه (از A1 تا C2)، با هر پس‌گردنی ۱ تا ۳ سکه می‌پرد، بردن ۱۰ سکه؛ دو نفری با یک گوشی نصف.
 // نرخ‌ها با بقیه‌ی بازی‌ها جور شده؛ جدولش در README است. سکه فقط در همین گوشی حساب می‌شود و روی بازیِ حریف اثری ندارد

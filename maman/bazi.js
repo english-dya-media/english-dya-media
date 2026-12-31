@@ -12,7 +12,7 @@ let R = null;
 /* شمارنده: هر گوشی یک بازیکن، هر بار بازی یک دست. اسم یا مشخصاتی فرستاده نمی‌شود */
 const Count = {
   hit(k) { if (!HOSTED) return; if (TEST) k += '-test'; try { fetch('https://abacus.jasoncameron.dev/hit/english-dya-media.github.io/maman-' + k, { mode: 'no-cors', cache: 'no-store', credentials: 'omit', referrerPolicy: 'no-referrer', keepalive: true }).catch(() => {}); } catch (e) {} },
-  round() { this.hit('dast'); if (!Store.count) { Store.count = 1; Store.save(); this.hit('bazikon'); } },
+  round() { Kif.play(); this.hit('dast'); if (!Store.count) { Store.count = 1; Store.save(); this.hit('bazikon'); } },
 };
 const buzz = p => { try { if (navigator.vibrate) navigator.vibrate(p); } catch (e) {} };
 

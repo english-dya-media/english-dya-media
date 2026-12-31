@@ -5,9 +5,9 @@ It is in the Instagram bio (@english_dya) and on the YouTube channel, so this ad
 GitHub Pages publishes this branch (`gh-pages`, root). The rest of the repository has nothing to do with it.
 
 - `index.html` home page. It draws one lit window per line of `items.js`.
-  The follow buttons of both Instagram pages are on the roof and again at the bottom with the Telegram channel (https://t.me/EnglishDYA), see Following below. The blue plate under them (`#ad`) is for advertisers: it opens a Telegram chat with the owner (`https://t.me/Salar_khaiiat`) and is counted as `khane-tabligh`. The same address is written on the billboard in `shahr/`, so change both together.
+  The follow buttons of both Instagram pages are on the roof and again at the bottom with the Telegram channel (https://t.me/EnglishDYA), see Following below. The blue plate under them (`#ad`) is for advertisers, see Advertising below.
   The white button on the roof (`#nasb`) puts بازی‌خونه on the phone like an app, see Installing below.
-- `items.js` the list, newest first.
+- `items.js` the list, newest first. Every phone sees its own order: the game it played last comes first. A game it has never played counts from its publishing time (`az`), so a new game rises to the top by itself. The red «جدید» plate is on the two latest games, for two weeks after `az` and only until that phone has played them.
 - `masoud/` one folder per game.
 - `pasgardani/` کلمات انگلیسی با پس‌گردنی, a two-player online word duel, no server of ours: players meet through free public MQTT relays (`BROKERS` in its `index.html`), which carry only a nickname, a hair style, the chosen level and the answers. If the game gets busy, move it to a dedicated relay by changing that one line.
   Each player picks a level, A1 to C2 or mixed, and gets words of that level even when the opponent plays another one. Waiting players of the same level are seated together first.
@@ -47,6 +47,7 @@ GitHub Pages publishes this branch (`gh-pages`, root). The rest of the repositor
 - `fonts/`, `lib/three.min.js` (r160) shared by all games.
 - `lib/kif.js` the one purse of all games, see Coins below. `lib/sekke.svg` is the coin.
 - `lib/pej.js` the follow buttons of all games, see Following.
+- `lib/tabligh.js`, `tabligh/` what advertisers can buy, see Advertising.
 - `lib/nasb.js`, `sw.js`, `manifest.webmanifest`, `manifest-iphone.webmanifest`, `nama/` the install button, see Installing.
 - `amar.html` play counts for the owner. It also follows `items.js`.
 - `seda.html` sound test page for iPhones, can be removed.
@@ -81,6 +82,15 @@ Every game shows a follow button for each of our Instagram pages (@english_dya a
 - A game may replace `Pej.pay` (its own coin sound, or where the coins fly to), `Pej.say` (the thank-you) and `Pej.free` (is now a good moment). `lib/kif.js` must be loaded before `lib/pej.js`.
 - Keep them visible without scrolling on a 390x664 and a 360x640 screen.
 
+## Advertising
+
+Tapping the blue plate on the home page opens a sheet with everything an advertiser can buy; what they tick is written into the first Telegram message to the owner. It is all in `lib/tabligh.js`: `LIST` has one line per offer (its picture is `tabligh/<id>.webp`, 400x320, the first one 1080x608) and `TG` is the Telegram name. That name is also written on the empty billboard in `shahr/` and can be read in `tabligh/banner.webp`, so change all three together.
+
+- `…/english-dya-media/#tabligh` opens the home page with the sheet already open; good for sending to somebody who asks.
+- No prices or numbers are promised there; the owner agrees on them in the chat.
+- `khane-tabligh` counts taps on the plate, `khane-tabligh-payam` taps on the Telegram button.
+- Where a sold banner goes: `ad('jaye', …)` in `shahr/index.html` is the empty billboard and the other boards of that city are drawn beside it; those of `porharf/` are in `naghsh.js` («تبلیغ‌های پیج در شهر»).
+
 ## Installing
 
 There is one app, بازی‌خونه, and all games open inside it. The first part of the code is inline at the top of `index.html` (it must catch the browser's event and bring in carried data before anything else runs), the rest is `lib/nasb.js`.
@@ -94,15 +104,15 @@ There is one app, بازی‌خونه, and all games open inside it. The first p
 - `sw.js` stores nothing. It only shows a page of ours when there is no internet, and old Chromes do not install without it.
 - `khane-nasb` counts installs: the first start of the installed app.
 
-After a change in `lib/nasb.js`, `lib/kif.js` or `lib/pej.js` change the `?v=` where it is loaded.
+After a change in `lib/nasb.js`, `lib/kif.js`, `lib/pej.js` or `lib/tabligh.js` change the `?v=` where it is loaded.
 
 ## Adding a game
 
 1. Make a folder with a short ASCII name. Put the game there as `index.html`, with `panjere.webp` (960x768, a scene from the game without text or buttons).
-2. Add a line at the top of `items.js` with the next `no`, the folder in `dir`, title, one-line pitch, picture and alt text.
+2. Add a line at the top of `items.js` with the folder in `dir`, the publishing time in `az` (with the time zone, `date -Iminutes`), title, one-line pitch, picture and alt text.
 3. Coins: load `../lib/kif.js`, give and take coins on the scale above, sell something for them, and say both in `jam` and `kharj` of the new line in `items.js` (they appear when the money box is tapped).
 4. Follow buttons: load `../lib/pej.js` and put them on the first and the last screen, see Following.
-5. In the game: a link back to `../` on the start screen, and two counters like `Count` in `masoud/index.html`, named `<dir>-bazikon` (once per phone) and `<dir>-dast` (every round).
+5. In the game: a link back to `../` on the start screen, two counters like `Count` in `masoud/index.html`, named `<dir>-bazikon` (once per phone) and `<dir>-dast` (every round), and `Kif.play()` when a round starts; without it the home page does not know that the game was played.
 6. iPhones mute Web Audio in silent mode. Copy `ringer()` from `masoud/index.html` and call it before the AudioContext is made. `maman/seda.js` has a fuller version that also survives a trip to another app.
 7. Put the new scene in `cover.jpg` (1200x630, link preview) if the new game should lead.
 8. If the game has a manifest, give it its own `id` (see Installing). A picture of it in `nama/` and in `screenshots` of `manifest.webmanifest` is optional; keep them few and small, Android loads them on every visit.
