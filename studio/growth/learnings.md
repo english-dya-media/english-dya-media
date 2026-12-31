@@ -10,6 +10,8 @@ Goal: **+5,000 followers a month** (≈ +167 a day net). Numbers: `python3 growt
   16 Dec (148 follows) was a one-day spike of unknown cause; don't copy anything from that day.
 - Account reach 971–1,223 a day on 22–29 Dec; 29 Dec (7 clips, the last day before the 3-a-day rule) 1,223, the week's high.
   First 3-a-day day is 30 Dec: compare reach from 31 Dec on.
+- **31 Dec: Instagram was disconnected from Metricool** (10:30 story and 12:30 trial failed on IG; YouTube fine).
+  Metricool returned no IG follower or reel numbers for 30–31 Dec; IG log stops at 29 Dec until it is reconnected.
 
 ## Reels (IG views; averages 15–29 Dec: series 574, quote 533, daily 378, trial 79 — trial avg pulled down by zeros)
 - Best of the 14 days: **zahhak04 «two cooks» 1,702 (36.7%)**, then **leyli01 954 (35.8%)**, quote46 806, babak06 764.
@@ -29,7 +31,7 @@ Goal: **+5,000 followers a month** (≈ +167 a day net). Numbers: `python3 growt
 
 ## YouTube (every video as a Short since 14 Nov 18:10 Rome)
 - Subscribers (Metricool): 188 (1 Dec) → 201 (7–11) → 210 (17–18) → 219 (19) → 225 (22) → 230 (23) → 232 (24) →
-  234 (25–26) → 237 (27) → 238 (28–29) → 239 (30 Dec); last 7 days ≈ +1.3/day, slowing. Channel views 508–981 a
+  234 (25–26) → 237 (27) → 238 (28–29) → 239 (30) → 241 (31 Dec); last 7 days ≈ +1.6/day. Channel views 508–981 a
   day on 22–27 Dec, sliding (981 → 524). Shorts data up to 27 Dec.
 - Best Shorts of the 14 days: **trial44a 558** (IG 0); day46 513 (IG 426); trial47b 455 (IG 134); trial46a 437 (IG 0);
   trial51a 436 (IG 0); trial49a 425 (IG 142); day50 421; day53 397 (IG 415). Averages 16–27 Dec: daily 230,
