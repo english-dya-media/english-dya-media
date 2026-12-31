@@ -103,6 +103,7 @@ The installed app has no back button, so every screen of every game must lead ho
 
 - Load the file before the heavy scripts, so the tile already works while the game is loading. Class `pahn` is the wide version for a row of buttons.
 - Where leaving would lose something, the game gives `Khoroj.ask`: it returns what would be lost, and the tile then asks first; an empty string means go at once. `Khoroj.hold` stops and starts the game around the question, `Khoroj.menu` adds «صفحه‌ی اول همین بازی» as a third way, `Khoroj.go` runs just before leaving (Masoud saves the run there). `data-khoroj="alan"` never asks, for a pause screen.
+- `data-khoroj="negah"` has to be pressed and held; a short tap only says so. `dali` uses it, because a toddler taps everything and would throw himself out.
 - Leaving goes back to the home page the player came from; if there is none, the home page takes the place of the game. Either way the phone's own back button does not lead from the home page into the game again.
 - Online games say goodbye in `pagehide`. It has to be the last message, and whoever hears it must ignore older messages of that player that arrive later over a slower relay; otherwise the one who left seems to come back.
 
