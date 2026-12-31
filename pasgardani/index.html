@@ -203,7 +203,7 @@ p{margin:0}
 </div>
 </main>
 
-<script src="../lib/kif.js?v=2d12f010"></script><script src="../lib/pej.js?v=000455c3"></script>
+<script src="../lib/kif.js?v=ad52aa39"></script><script src="../lib/pej.js?v=f021cc93"></script>
 <script type="text/plain" id="bank">
 #A1 n
 apple:سیب|bread:نان|water:آب|milk:شیر|egg:تخم‌مرغ|cheese:پنیر|rice:برنج|meat:گوشت|chicken:مرغ|fish:ماهی|salt:نمک|sugar:شکر|tea:چای|fruit:میوه|house:خانه|door:در|window:پنجره|table:میز|chair:صندلی|bed:تخت‌خواب|kitchen:آشپزخانه|garden:باغ|key:کلید|book:کتاب|pen:خودکار|paper:کاغذ|school:مدرسه|teacher:معلم|student:دانش‌آموز|lesson:درس|question:سؤال|answer:جواب|name:اسم|family:خانواده|mother:مادر|father:پدر|brother:برادر|sister:خواهر|son:فرزند پسر|daughter:فرزند دختر|child:بچه|friend:دوست|man:مرد|woman:زن|baby:نوزاد|head:سر|hand:دست|eye:چشم|ear:گوش|nose:بینی|mouth:دهان|foot:پا|hair:مو|face:صورت|dog:سگ|cat:گربه|bird:پرنده|horse:اسب|cow:گاو|tree:درخت|flower:گل|sun:خورشید|moon:ماه|star:ستاره|rain:باران|snow:برف|day:روز|night:شب|week:هفته|year:سال|morning:صبح|city:شهر|street:خیابان|car:ماشین|bus:اتوبوس|train:قطار|plane:هواپیما|shop:مغازه|money:پول|shirt:پیراهن|shoe:کفش|hat:کلاه|color:رنگ|number:عدد|game:بازی|music:موسیقی|picture:عکس|phone:تلفن|river:رودخانه|sea:دریا|mountain:کوه|job:شغل|doctor:دکتر|hospital:بیمارستان|letter:نامه|box:جعبه|clock:ساعت دیواری|summer:تابستان|winter:زمستان
@@ -2951,7 +2951,7 @@ $('#palm').innerHTML=palm('#fff');
 const HN=i=>['فرفری','سیخ‌سیخی','کچل','کلاه‌دار','گوجه‌ای','خروسی'][i]||HEADS.find(h=>h[0]===i)[1];let lastH=me.a>5?me.a:HEADS.map(h=>h[0]).filter(i=>own.has('h'+i)).pop();
 function drawAvs(){if(me.a>5)lastH=me.a;$('#avs').innerHTML=[...(lastH?[lastH]:[]),0,1,2,3,4,5].map(i=>`<button type="button" role="radio" data-a="${i}" aria-label="${HN(i)}">${face(i)}</button>`).join('');markAv()} // آخرین کله‌ی خریده اول ردیف می‌آید
 const markAv=()=>{for(const b of $('#avs').children)b.setAttribute('aria-checked',+b.dataset.a===me.a)};
-Pej.tap=()=>sfx.pop();
+Pej.tap=()=>sfx.pop();Pej.pay=(n,x,y)=>{sfx.coin(5);Kif.win(n,x,y,'pej')};
 $('#avs').onclick=e=>{const b=e.target.closest('button');if(!b)return;me.a=+b.dataset.a;LS.set('a',me.a);markAv();scene(me);sfx.pop();pub()};
 $('#lvs').innerHTML=[0,1,2,3,4,5,6].map(q=>`<button type="button" role="radio" data-q="${q}" aria-label="${LN(q)}، ${LT[q]}">${LN(q)}</button>`).join('');
 const NW=[...LV.map(l=>BANK[l].length)];NW.push(NW.reduce((a,b)=>a+b));
