@@ -4,6 +4,7 @@
    count   با هم می‌شمریم                                          size    بزرگ یا کوچولو؟
    pairs   دو تای مثلِ هم را پیدا کن                                tidy    اسباب‌ها را بگذار توی جعبه
    missing چشم‌ها بسته… کی نیست؟                                    jabe    توی جعبه‌ی جادویی چیه؟
+   read    کلمه را بخوان و پیدایش کن                                spell   حرف‌ها را به ترتیب بچین
    wash و wake برای بدنِ موشی: شستنِ رنگ‌ها، بیدار کردنِ موشی
    ترتیب: هر جا که تازه یاد گرفته می‌شود چند قدم بعد دوباره برمی‌گردد (مرورِ فاصله‌دار)
    ===================================================================== */
@@ -12,14 +13,16 @@ const stOf = id => Store.st[id] || 0, dorOf = id => floor(stOf(id) / 3), setareh
 /* قدمِ بعدیِ بازی؛ not جایی که همین حالا بازی شد */
 const nextUp = not => { for (const [i, r] of SEQ) { const j = JAHA[i]; if (dorOf(j.id) <= r && j.id !== not) return j; } return null; };
 const BIYEK = j => j.k === 'num' || j.k === 'sham' || j.k === 'who' || j.k === 'abc' || j.k === 'wx' || j.k === 'prep' || j.id === 'feelings';
-const NIST = { shadow: j => BIYEK(j) || j.k === 'one', count: j => SHOMAR(j).length < 2, size: j => BIYEK(j) || j.k === 'one' || j.k === 'adj', jabe: j => BIYEK(j) || j.k === 'one' || j.k === 'adj' };
-const BAZI2 = [['bubble', 'shadow', 'count'], ['jabe', 'bubble', 'count'], ['shadow', 'missing', 'bubble']], BAZI3 = [['size', 'pairs', 'tidy'], ['pairs', 'missing', 'size'], ['tidy', 'jabe', 'pairs']];
+/* کلمه‌هایی که با حرف‌ها چیده می‌شوند */
+const harfi = j => j.k === 'abc' || j.k === 'prep' ? [] : j.w.filter(w => /^[A-Za-z]{2,8}$/.test(w[1]));
+const NIST = { read: j => j.k === 'abc' || j.k === 'prep', spell: j => harfi(j).length < 3, shadow: j => BIYEK(j) || j.k === 'one', count: j => SHOMAR(j).length < 2, size: j => BIYEK(j) || j.k === 'one' || j.k === 'adj', jabe: j => BIYEK(j) || j.k === 'one' || j.k === 'adj' };
+const BAZI2 = [['bubble', 'read', 'count'], ['jabe', 'read', 'count'], ['shadow', 'read', 'missing']], BAZI3 = [['size', 'spell', 'tidy'], ['pairs', 'spell', 'size'], ['tidy', 'spell', 'jabe']];
 function bazihaye(j, r) {
-  const ok = g => !NIST[g] || !NIST[g](j); if (r === 0) return ['discover', 'find', 'seek']; if (j.k === 'my') return r === 1 ? ['find', 'wash', 'wake'] : r === 2 ? ['wash', 'find', 'wake'] : shuffle(['find', 'wash', 'wake', 'seek']).slice(0, 3);
-  if (r >= DOR) return shuffle(['bubble', 'shadow', 'count', 'size', 'pairs', 'tidy', 'missing', 'jabe', 'find', 'seek'].filter(ok)).slice(0, 3);
+  const ok = g => !NIST[g] || !NIST[g](j); if (r === 0) return ['discover', 'find', 'seek']; if (j.k === 'my') return r === 1 ? ['find', 'read', 'wake'] : r === 2 ? ['wash', 'read', 'wake'] : shuffle(['find', 'wash', 'wake', 'seek', 'read']).slice(0, 3);
+  if (r >= DOR) return shuffle(['bubble', 'shadow', 'count', 'size', 'pairs', 'tidy', 'missing', 'jabe', 'find', 'seek', 'read', 'read', 'spell', 'spell'].filter(ok)).filter((g, i, a) => a.indexOf(g) === i).slice(0, 3);
   const O = []; for (const g of [...(r === 1 ? BAZI2 : BAZI3)[POS(j.id) % 3], ...(r === 1 ? ['bubble', 'missing', 'tidy', 'pairs'] : ['pairs', 'tidy', 'missing', 'bubble'])]) if (ok(g) && !O.includes(g) && O.length < 3) O.push(g); return O;
 }
-const ESM = { discover: 'دالی!', find: 'کو؟ کو؟', seek: 'قایم‌موشک!', bubble: 'حباب‌بازی!', shadow: 'سایه‌ها!', count: 'بشمار!', size: 'بزرگ یا کوچولو؟', pairs: 'دو تای مثلِ هم!', tidy: 'جمع کنیم!', missing: 'کی نیست؟', jabe: 'جعبه‌ی جادویی!', wash: 'بشور بشور!', wake: 'موشی خوابه!' };
+const ESM = { discover: 'دالی!', find: 'کو؟ کو؟', seek: 'قایم‌موشک!', bubble: 'حباب‌بازی!', shadow: 'سایه‌ها!', count: 'بشمار!', size: 'بزرگ یا کوچولو؟', pairs: 'دو تای مثلِ هم!', tidy: 'جمع کنیم!', missing: 'کی نیست؟', jabe: 'جعبه‌ی جادویی!', read: 'بخون!', spell: 'حرف‌ها رو بچین!', wash: 'بشور بشور!', wake: 'موشی خوابه!' };
 
 /* ---------- چیدنِ دوباره ---------- */
 function chin(f) { for (const s of G.spots) s.drop(); G.only = null; G.spots = f(); return G.spots; }
@@ -171,4 +174,28 @@ async function wake() {
   G.hint = null; host.rest = 'idle'; host.go('yay', 2); SFX.tada(); await harf('wake', .1); await cheer(true);
 }
 const gainIf = () => gain(1, 0, 2.2, 1.6);
-const BAZIHA = { bubble, shadow, count, size, pairs, tidy, missing, jabe, wash, wake };
+/* ---------- بخون: کلمه نوشته می‌شود ولی گفته نمی‌شود؛ بلندگو و دو بار اشتباه کمک می‌کنند ---------- */
+async function read() {
+  const body = isBody(), S = body ? G.spots : shesh(); UI.hide(); UI.dots(5, 0); host.go('ask', 2); await Promise.all([body ? wait(.1) : pide(S), harf('read', .15)]); const Q = shuffle(S).slice(0, 5);
+  for (let n = 0; n < Q.length; n++) {
+    const t = G.want = Q[n], W = words(t.w), id = W.id, plate = () => { UI.word(W.en, 'بخون و پیداش کن', 'ask big'); again = () => SFX.voice(id + '-w', 1, true); }; let miss = 0; host.go('ask'); plate(); SFX.pop2(n); await wait(.45);
+    idle(k => { host.go('ask', 2); if (k < 2) return; t.wob = 1; SFX.voice(id + '-w', 1, true); if (body) t.act(); if (k > 2) UI.hand(t.at); });
+    while (true) {
+      const s = await tapped(); if (s === t) { UI.hand(null); G.hint = null; await right(s, W, n + 1, Q.length); learned(t.w, !miss); break; }
+      miss++; s.shake(); SFX.boing(); label(s.w); await say(s.w[0] + '-n', .35); host.go('ask'); plate(); if (miss > 1) { await say(id + '-w', .1); t.wob = 1.2; UI.hand(t.at); } } }
+  await cheer();
+}
+/* ---------- حرف‌ها را بچین: چیز وسط می‌ایستد و حرف‌هایش پایینِ صفحه قاطی‌اند ---------- */
+const kashi = L => { const e = $('harfa'); e.hidden = !L; e.replaceChildren(...(L || [])); };
+async function spell() {
+  UI.hide(); UI.dots(3, 0); Cam.goal = frame('spell'); host.go('ask', 2); chin(() => []); const p0 = host.g.position.clone(), s0 = host.g.scale.x, T = tall(), ja = (x, z, k) => { const a = host.g.position.clone(), k0 = host.g.scale.x; return tween(.5, (u, t) => { host.g.position.set(lerp(a.x, x, u), .35 * sin(t * PI), lerp(a.z, z, u)); host.g.scale.setScalar(lerp(k0, k, u)); }); }; if (T) ja(-.98, 2.15, .8); const Q = shuffle(harfi(G.j)).slice(0, 3).sort((a, b) => a[1].length - b[1].length); await harf('spell', .1);
+  for (let n = 0; n < 3; n++) {
+    const w = Q[n], id = w[0], C1 = w[1].toLowerCase().split(''), more = shuffle([...'aeioubcdfghklmnprstwy'].filter(c => !C1.includes(c))).slice(0, C1.length > 6 ? 1 : 2), [s] = chin(() => { const q = baz(new Spot(0, w)); q.x = T ? .4 : 0; q.y = 0; q.z = T ? 1.5 : 1.2; q.g.position.set(q.x, q.y, q.z); return [q]; }); let k = 0, miss = 0, go;
+    tween(.4, u => s.g.scale.setScalar(max(.001, u * (T ? 1.35 : 1.2))), ease.back); SFX.pop2(n); const show = c => { UI.word(w[1], w[2], c); if (k < C1.length) $('en').innerHTML = C1.map((q, i) => i < k ? q : `<i class="${i === k ? 'now' : ''}"></i>`).join(''); again = () => SFX.voice(id + '-w', 1, true); }; show('ask big'); await say(id + '-w', .15); vox(id);
+    const done = new Promise(ok => { go = ok; }), L = shuffle([...C1, ...more]).map((c, i) => { const b = document.createElement('button'); b.textContent = c; b.lang = 'en'; b.style.setProperty('--c', CL6[i % 6]); b.style.animationDelay = i * .04 + 's'; b.onclick = () => { if (b.used || G.paused || k >= C1.length) return; SFX.init(); G.quiet = 0; UI.hand(null); for (const q of L) q.classList.remove('hint'); if (c === C1[k]) { b.used = true; b.className = 'used'; k++; miss = 0; buzz(12); SFX.ding(min(5, k - 1)); SFX.voice('L-' + c, 1, true); s.jump(1, .22); show(k < C1.length ? 'ask big' : 'good big'); if (k === C1.length) go(); } else { miss++; b.classList.remove('na'); void b.offsetWidth; b.classList.add('na'); SFX.boing(); SFX.voice('L-' + c, 1, true); if (miss > 1) badi(); } }; return b; });
+    const next = () => L.find(b => !b.used && b.textContent === C1[k]), badi = () => { const b = next(); if (b) b.classList.add('hint'); }; G.next = next; kashi(L); G.tap = () => { G.tap = q => G.tap0(q); s.jump(1, .3); SFX.voice(id + '-w', 1, true); }; G.tap0 = () => { s.jump(1, .3); SFX.voice(id + '-w', 1, true); }; G.tap = q => { const f = G.tap; G.tap0(q); G.tap = f; };
+    idle(q => { host.go('ask', 2); if (q === 1) SFX.voice(id + '-w', 1, true); else { badi(); SFX.voice('L-' + C1[k], 1, true); } }); await done; G.hint = G.tap = null; await wait(.55); kashi(null); host.go('clap', 1.6); s.jump(2, .6); FX.stars(s.x, s.y + 1, s.z + .4, 14); FX.hearts(s.x, s.y + 1.3, s.z + .4); gain(1, s.x, 1, s.z); UI.dots(3, n + 1); label(w, 'good'); learned(w, true); await say(id + '-x', .1); vox(id); await wait(.5); tween(.2, u => s.g.scale.setScalar(max(.001, 1.3 * (1 - u)))); await wait(.2);
+  }
+  Cam.goal = G.next = null; if (T) ja(p0.x, p0.z, s0); await cheer(true);
+}
+const BAZIHA = { bubble, shadow, count, size, pairs, tidy, missing, jabe, read, spell, wash, wake };

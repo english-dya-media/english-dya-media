@@ -193,6 +193,7 @@ const HARF = {
   count: ["Let's count! Tap, tap!", 'How many? Count with me!'], size: ['Big or little?', 'Look! Big and little!'], big: ['Where is the big one?', 'Find the big one!'], little: ['Where is the little one?', 'Find the little one!'], bigy: ['Yes! The big one!'], littley: ['Yes! The little one!'], bign: ['This one is big!'], littlen: ['This one is little!'],
   pairs: ['Find two the same!', 'Which two are the same?'], same: ['Yes! They are the same!', 'Hooray! The same!'], notsame: ['Not the same! Try again!', 'Oh! Not the same!'], tidy: ["It's clean-up time!", "Let's clean up! Help me!"], inbox: ['In the box!', 'Put it in the box!'], clean: ['All clean! Thank you!', 'So clean! Good job!'],
   close: ['Close your eyes! No peeking!', 'Shh! Close your eyes!'], open: ['Open your eyes!', 'Okay! Look!'], miss: ['Who is missing?', 'Look! Who is not here?'], jabe: ['What is in the magic box?', 'Shh! Something is in the box!'], sleeping: ['Shh! Mooshi is sleeping. Wake her up!'], wake: ['Good morning! I am awake!'],
+  read: ['Read and tap!', 'Can you read it?'], spell: ["Let's spell it!", 'Put the letters in order!'],
   star1: ['One star! Hooray!'], star2: ['Two stars! Wow!'], star3: ['Three stars! You did it!'], again3: ["You know this place! Let's play again!"],
 };
 const ADADHA = NUM.slice(1).map(n => n + '!');
