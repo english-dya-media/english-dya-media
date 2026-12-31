@@ -9,4 +9,5 @@ porharf/seda/, porharf/soal/seda/ - lines spoken by the Kokoro-82M voice model b
 pasgardani/seda/ - words spoken by the Kokoro-82M voice model (af_heart) by hexgrad - Apache License 2.0 - https://huggingface.co/hexgrad/Kokoro-82M
 maman/seda-*.mp3 and the greeting inside maman/seda-map.js - lines spoken by the Kokoro-82M voice model (af_heart, am_michael) by hexgrad - Apache License 2.0 - https://huggingface.co/hexgrad/Kokoro-82M
 dali/seda/, hoohoo/seda/ - lines spoken by the Kokoro-82M voice model (af_heart) by hexgrad - Apache License 2.0 - https://huggingface.co/hexgrad/Kokoro-82M
+zanjir/seda/ - lines and the alphabet song spoken by the Kokoro-82M voice model (af_heart, am_michael, am_puck) by hexgrad - Apache License 2.0 - https://huggingface.co/hexgrad/Kokoro-82M - melody of the song: "Ah! vous dirai-je, maman", public domain
 shahr/seda.mp3 - lines spoken by the voice models Musa and Khadijah (Matcha-TTS, FA_EN) and Reza-Ibrahim (Piper) by Ali Mahmoudi - CC0 1.0 - https://huggingface.co/mah92 - and Amir (Piper, fa_IR), trained on a CC0 dataset by Datacula - https://github.com/rhasspy/piper

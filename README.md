@@ -53,9 +53,13 @@ GitHub Pages publishes this branch (`gh-pages`, root). The rest of the repositor
   Three levels, each 100 stations in 20 Iranian cities (`SHAHR`, order `RAH`, in `kalame.js`). `plan(level, station)` writes the questions of a station and always gives the same ones; the thirteen kinds are in `TASK` in `bazi.js` (listening, reading, spelling, colours and numbers, where things are, quiz, fill in the blank, misspellings, odd one out, first letter, rhymes, small talk, the clock) plus the sentence at the end. Saved stars are kept by station number, so do not reorder `RAH`.
   «سفرِ بی‌پایان» (`safar`) goes through tunnels from city to city, a little faster each time, until the coal is used up; the best result is kept per level in `Store.inf`.
   A city is one entry in `SHAHRHA` (`shahr.js`, `shahr2.js`, `shahr3.js`): ground, far hills and five pieces of scenery of 24 m; the last one on the right is its landmark. `ghatar.js` is the train and what the garage sells, `radif.js` the rows on the tracks, `jahan.js` sky, rails and hills.
-- Both of them use the same toys and animals: `nur.js`, `abzar.js`, `naghsh.js`, `vasile*.js`, `heyvan*.js`, `chiz*.js`, `mooshi.js` and `seda.js` are identical in the two folders, so change them in both.
+- `zanjir/` عمو زنجیرباف, the English alphabet for toddlers of 3 to 6, built on the old Persian rhyme: tracing a letter with a ball of yarn («زنجیر منو بافتی؟»), finding it behind the hills, Daddy's gifts (three words with that letter), nuts and raisins, and all letters holding hands in a ring that makes an animal sound. Nobody has to read; a wrong tap costs nothing.
+  Every letter has three rounds (capital and its words, small letter, sound and order); `BARNAME` in `bazi.js` says which small games a round has, `SEQ` the order (a new letter, then the ones from two and four steps before), the games are in `BAZIHA` in `dor.js`. `Store.st` keeps finished rounds per letter.
+  `alefba.js` has the words, the names and sounds of the letters and everything the uncle says; `harf.js` the stroke paths of all 52 letters (`GLYPH`, used for tracing, for the knitted 3D letters and for the letters in the page) and the letters with faces; `amoo.js` the uncle with his moustaches and hats; `donya.js` seven woolen landscapes; `abzar2.js` the props; `avaz.js` the alphabet song on the clothes line.
+  `seda/seda-<letter>.mp3` is one pack per letter, `seda-omumi.mp3` the shared lines, `seda-avaz.mp3` the song (melody in the public domain, our own last two lines; `avaz-map.js` has the time of every letter). The letter sounds were cut out of spoken syllables, not read by the speech engine.
+- These three use the same toys and animals: `nur.js`, `abzar.js`, `naghsh.js`, `vasile*.js`, `heyvan*.js`, `chiz*.js`, `mooshi.js` and `seda.js` are identical in their folders, so change them everywhere.
   `seda/seda-<pack>.mp3` has the lines of one place or city one after another and `seda-map.js` says where each one starts and how long it is; the packs and the map are made together and must be replaced together. Recipe: Kokoro v1.0 fp32 (kokoro-onnx), af_heart, speed 0.82 to 0.97, silence cut, mono 24 kHz mp3 at 40 kbit/s; every clip was compared with what a speech recognizer heard.
-  Scripts are called with `?v=<hash>`; change it when a file changes. Opened with `#test` they count on test counters, open every station and expose `window.DALI` and `window.HOO`.
+  Scripts are called with `?v=<hash>`; change it when a file changes. Opened with `#test` they count on test counters, open every station and expose `window.DALI`, `window.HOO` and `window.ZANJ`.
 - `fonts/`, `lib/three.min.js` (r160) shared by all games. The `unicode-range` of our two Latin font files names the minus sign (`U+2212`) too; without it iPhones show a loss without its sign. `fonts/grandstander.woff2` is the English type of `dali` and `hoohoo`.
 - `lib/kif.js` the one purse of all games, see Coins below. `lib/sekke.svg` is the coin.
 - `lib/pej.js` the follow buttons of all games, see Following.
@@ -76,6 +80,7 @@ The scale is the same everywhere: a minute of normal play brings about 10 to 15 
 | Game | in | out |
 | --- | --- | --- |
 | `hoohoo` | right wagon 1, 2, 3 by level, coins on the rails 1 each, a new station 3, a first three-star 3 | wrong wagon 1, 1, 2, running into an animal 1; five lumps of coal 5; for the train 20 to 320 |
+| `zanjir` | a letter found 1, a letter knitted 3, each bite of the snack 1, end of a small game 2, a new round 5 | nothing is lost; moustaches and hats 25 to 320 |
 | `dali` | each thing found 1, end of a small game 1 or 2, a new round 5 | a bite for Mooshi 1 (a wrong tap costs nothing); things to wear 25 to 320 |
 | `maman` | right order 1, 2, 3 (easy, medium, hard; double without reading), a new star or a first win the same, every tenth stage ten times that | wrong order 1, 2, 3; hint 2, 4, 6; another life from 6; things to throw 15 to 250 |
 | `shahr` | a hit 2 to 6 (its points plus 1), new record 10, mayor 10 | a throw that misses 1, hitting a man at work 2; tea 3, whistle 5; for the head 25 to 320, for the bag 40 to 300 |
@@ -96,7 +101,7 @@ Every game shows a follow button for each of our Instagram pages (@english_dya a
 - Visiting a page pays 50 coins, once for each page and once for all games together, because the purse is shared too. The state is in `pej-1` (`sar`: visited, `raft`: gone and not back yet); `Pej` watches for the player coming back, even in another game, and pays right then if the button was tapped in this very page, otherwise as soon as the buttons are on screen. The badge on a button is there until its gift is paid. The coins are for visiting, never for following: no page can know that. Until 31 Dec 2026 only `porharf` had this gift; what it had already paid is carried over from `porharf-2`.
 - A game may replace `Pej.pay` (its own coin sound, or where the coins fly to), `Pej.say` (the thank-you) and `Pej.free` (is now a good moment). `lib/kif.js` must be loaded before `lib/pej.js`.
 - Keep them visible without scrolling on a 390x664 and a 360x640 screen.
-- `dali` is for children, so there the buttons are only in the grown-ups' sheet, which opens by pressing and holding «بزرگ‌ترها» on the first screen. A child would tap himself out of the game, and Instagram is for 13 and older.
+- `dali` and `zanjir` are for children, so there the buttons are only in the grown-ups' sheet, which opens by pressing and holding «بزرگ‌ترها» on the first screen. A child would tap himself out of the game, and Instagram is for 13 and older.
 
 ## Leaving
 
@@ -104,7 +109,7 @@ The installed app has no back button, so every screen of every game must lead ho
 
 - Load the file before the heavy scripts, so the tile already works while the game is loading. Class `pahn` is the wide version for a row of buttons.
 - Where leaving would lose something, the game gives `Khoroj.ask`: it returns what would be lost, and the tile then asks first; an empty string means go at once. `Khoroj.hold` stops and starts the game around the question, `Khoroj.menu` adds «صفحه‌ی اول همین بازی» as a third way, `Khoroj.go` runs just before leaving (Masoud saves the run there). `data-khoroj="alan"` never asks, for a pause screen.
-- `data-khoroj="negah"` has to be pressed and held; a short tap only says so. `dali` uses it, because a small child taps everything and would throw himself out.
+- `data-khoroj="negah"` has to be pressed and held; a short tap only says so. `dali` and `zanjir` use it, because a small child taps everything and would throw himself out.
 - Leaving goes back to the home page the player came from; if there is none, the home page takes the place of the game. Either way the phone's own back button does not lead from the home page into the game again.
 - Online games say goodbye in `pagehide`. It has to be the last message, and whoever hears it must ignore older messages of that player that arrive later over a slower relay; otherwise the one who left seems to come back.
 
