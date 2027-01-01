@@ -4,24 +4,25 @@ Written by the daily check, read by the weekly run before it writes a week. Keep
 Goal: **+5,000 followers a month** (≈ +167 a day net). Numbers: `python3 growth/update.py`.
 
 ## Where we are
-- 29 Dec: 64,174 followers (−1 vs 28 Dec). **December so far −301** (since 30 Nov); last 7 days −12.1/day;
-  projection ≈ −325 for the month; the +5,000 goal is out of reach for December.
-  Follows stay at 4–11 a day against 10–26 unfollows (28 Dec +7/−10, the fewest unfollows of the week; 29 Dec not in yet).
+- 31 Dec: 64,166 followers (−3 vs 30 Dec). **December −309** (since 30 Nov); last 7 days −8.7/day. The +5,000 goal was
+  out of reach for December; January starts from 64,166.
+  Follows stay at 4–11 a day against 9–26 unfollows (30 Dec +6/−9, the fewest unfollows since mid-Dec; 31 Dec not in yet).
   16 Dec (148 follows) was a one-day spike of unknown cause; don't copy anything from that day.
-- Account reach 971–1,223 a day on 22–29 Dec; 29 Dec (7 clips, the last day before the 3-a-day rule) 1,223, the week's high.
-  First 3-a-day day is 30 Dec: compare reach from 31 Dec on.
-- **31 Dec: Instagram was disconnected from Metricool** (10:30 story and 12:30 trial failed on IG; YouTube fine).
-  Metricool returned no IG follower or reel numbers for 30–31 Dec; IG log stops at 29 Dec until it is reconnected.
+- Account reach 918–1,378 a day on 24–30 Dec; 29 Dec (7 clips, the last day before the 3-a-day rule) 1,378. First 3-a-day
+  days: 30 Dec 918, 31 Dec 764 (partial, and IG was disconnected that morning). Too early to judge the rule.
+- 31 Dec morning Instagram was disconnected from Metricool (10:30 story and 12:30 trial failed on IG, re-posted the same
+  day and published). Reconnected by 1 Jan: IG numbers flow again and the 1 Jan 10:30 story published.
 
-## Reels (IG views; averages 15–29 Dec: series 574, quote 533, daily 378, trial 79 — trial avg pulled down by zeros)
-- Best of the 14 days: **zahhak04 «two cooks» 1,702 (36.7%)**, then **leyli01 954 (35.8%)**, quote46 806, babak06 764.
+## Reels (IG views; averages 17–31 Dec: game promo 751 (3), series 583, quote 573, daily 403, trial 75 — trial avg pulled down by zeros)
+- Best of the 14 days: **zahhak04 «two cooks» 1,726 (36.4%)**, masoud01 1,165, **leyli01 1,041 (35.3%)**, quote46 823.
 - **Babak Khorramdin** (15–18 Dec) parts ≈ 400–765, view rates 24–33%.
 - **Zahhak & Fereydun** (19–23 Dec, 10 parts): other 9 parts 404–755 (zahhak10 755).
 - **Arash the Archer** (24–25 Dec): 468, 393, 441.
 - **Leyli & Majnun** fell part by part: 01 993, 02 708, 05 585, 06 347, 07 370, 08 256 (<1 day).
-  **Khosrow & Shirin** 01: 251 in <1 day but 43.1% view rate and 6.0 s watch, best series start by view rate.
-- **masoud01** (first «مسعود» reel, 29 Dec): 526 views in <1 day, **53.3% view rate, 6.8 s watch, 3 shares** — the best
-  view rate of any clip in the 14 days.
+  **Khosrow & Shirin**: 01 406 (36.4%), 02 406 (25.8%), 03 365 (<1 day) — opened weaker than Leyli.
+- **Game reels are the best new format**: masoud01 (29 Dec) now **1,165 views, 48.0% view rate, 5.8 s, 4 shares** (2nd of
+  the 14 days); masoud02 (30 Dec) 683 (45.0%); pasgardani01 (31 Dec) 404 in <1 day (39.4%). All three beat every lesson
+  clip on view rate.
 - Daily reels: day54 (American flap t) 436 (27.4%), day49 433, day46 426; most 360–400; lows day55 (silent l) 343,
   day56 («th» nothing/truth) 310 (20.2%); day57 240 in <1 day (29.5%).
 - Quotes steady: quote46 (love) 811, quote45 707, quote49 702; lows quote52 477 (14.2%), quote56 429 (3 shares).
@@ -31,9 +32,9 @@ Goal: **+5,000 followers a month** (≈ +167 a day net). Numbers: `python3 growt
 
 ## YouTube (every video as a Short since 14 Nov 18:10 Rome)
 - Subscribers (Metricool): 188 (1 Dec) → 201 (7–11) → 210 (17–18) → 219 (19) → 225 (22) → 230 (23) → 232 (24) →
-  234 (25–26) → 237 (27) → 238 (28–29) → 239 (30) → 241 (31 Dec); last 7 days ≈ +1.6/day. Channel views 508–981 a
-  day on 22–27 Dec, sliding (981 → 524). Shorts data up to 27 Dec.
-- Best Shorts of the 14 days: **trial44a 558** (IG 0); day46 513 (IG 426); trial47b 455 (IG 134); trial46a 437 (IG 0);
+  234 (25–26) → 237 (27) → 238 (28–29) → 239 (30) → 241 (31) → 242 (1 Jan); last 7 days ≈ +1.1/day. Channel views
+  508–673 a day on 24–28 Dec, then 1,092 on 29 Dec (masoud01's day). Shorts data up to 29 Dec.
+- Best Shorts of the 14 days: **masoud01 581, 8.0 s avg** (IG 1,165) — best watch time of any Short; day46 513 (IG 426); trial47b 455 (IG 134); trial46a 437 (IG 0);
   trial51a 436 (IG 0); trial49a 425 (IG 142); day50 421; day53 397 (IG 415). Averages 16–27 Dec: daily 230,
   trial 227, quote 66, series 25.
 - Trials are the one kind that beats IG on YouTube (227 vs 79); trials with 0 IG views got 72–558 there.
@@ -53,8 +54,9 @@ Goal: **+5,000 followers a month** (≈ +167 a day net). Numbers: `python3 growt
   is a banner on top; 19.6 s instead of 26 s. Two trial reels a day (vocab 15:00, mistakes 19:00).
 
 ## For the next weekly run
-- «مسعود» reels: masoud01 had a 53.3% view rate and 3 shares on day one, like promo1204/1209 (57–69%). Watch masoud
-  reels 30 Dec, 2 and 4 Jan; if they hold, make more in that comic-character format.
+- Game reels (masoud01/02, pasgardani01) hold 39–48% view rates on IG and masoud01 led YouTube too: they outperform
+  lesson clips. Keep watching the 2–14 Jan game reels (هوهو چی‌چی, عمو زنجیرباف, دالی موشه, شهر خانوما, مامان) before
+  deciding which game formats to make more of.
 - Find out what promo1204, promo1209 and promo1210 were (posted outside Metricool, ~21:30, ~23:20 and ~12:15 Tehran)
   and make more in that format: promo1204/1209 had 13.7k/3.2k views, 57–69% view rate, 51–61 shares.
 - Story series: Babak ≈610, Zahhak ≈510 for its other 9 parts; part 4 «two cooks» reached 1,660 (36.8%) while
