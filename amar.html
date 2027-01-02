@@ -30,7 +30,7 @@ p{max-width:38ch;text-align:center;font-size:14px;color:#dfe2ff}
 <main id="m" aria-live="polite"></main>
 <button id="go">دوباره بشمار</button>
 <p id="note"></p>
-<script src="items.js"></script><script src="lib/pej.js?v=f021cc93"></script>
+<script src="items.js"></script><script src="lib/pej.js?v=57a97ecc"></script>
 <script>
 const $ = i => document.getElementById(i), fa = n => n.toLocaleString('fa-IR'), KEY = 'khane-amar', NOTE = 'هر گوشی یک نفر حساب می‌شه و هر شروع بازی یک دست. عددِ فالو یعنی چند بار روی دکمه‌ش زدن؛ این‌که واقعاً فالو کردن یا نه، از این‌جا معلوم نمی‌شه.';
 let old = {}; try { old = JSON.parse(localStorage.getItem(KEY)) || {}; } catch (e) {}
@@ -38,7 +38,7 @@ let old = {}; try { old = JSON.parse(localStorage.getItem(KEY)) || {}; } catch (
 // چیزهایی که فقط بعضی بازی‌ها می‌شمارند
 const KHAS = { pasgardani: [['فرستادنِ لینک برای رفیق', 'pasgardani-davat'], ['شروع بازی با رفیق', 'pasgardani-dost']], masoud: [['فرستادنِ چالش برای رفیق', 'masoud-davat'], ['باز کردنِ لینکِ چالش', 'masoud-chalesh']] };
 const dirs = ['khane', ...ITEMS.map(g => g.dir)], name = p => '\u2066@' + p.id + '\u2069';
-const parts = [['', [['کسایی که لینک رو باز کردن', 'khane-bazdid'], ['نصب روی گوشی', 'khane-nasb'], ['انجام دادنِ هر سه مأموریتِ روز', 'khane-mamur'], ['زدن روی دکمه‌ی تبلیغات', 'khane-tabligh'], ['رفتن به تلگرام برای تبلیغات', 'khane-tabligh-payam']]], ['دکمه‌ی فالو، همه‌جا روی هم', Pej.LIST.map(p => [name(p), dirs.map(d => d + '-' + p.k)])], ...ITEMS.map(g => [g.title, [['بازیکن', g.dir + '-bazikon'], ['دست بازی', g.dir + '-dast'], ...(KHAS[g.dir] || []), ...Pej.LIST.map(p => ['فالوی ' + name(p), g.dir + '-' + p.k])]])];
+const parts = [['', [['کسایی که لینک رو باز کردن', 'khane-bazdid'], ['نصب روی گوشی', 'khane-nasb'], ['انجام دادنِ هر سه مأموریتِ روز', 'khane-mamur'], ['زدن روی دکمه‌ی تبلیغات', 'khane-tabligh'], ['رفتن به تلگرام برای تبلیغات', 'khane-tabligh-payam'], ['تبلیغی که با سکه خریدن', 'khane-agahi-kharid'], ['زدن روی تبلیغِ بازیکن‌ها', 'khane-agahi']]], ['دکمه‌ی فالو، همه‌جا روی هم', Pej.LIST.map(p => [name(p), dirs.map(d => d + '-' + p.k)])], ...ITEMS.map(g => [g.title, [['بازیکن', g.dir + '-bazikon'], ['دست بازی', g.dir + '-dast'], ...(KHAS[g.dir] || []), ...Pej.LIST.map(p => ['فالوی ' + name(p), g.dir + '-' + p.k])]])];
 const id = k => [].concat(k).join('+'), el = (t, x) => { const e = document.createElement(t); if (x) e.textContent = x; return e; };
 for (const [t, rows] of parts) { const s = el('section'); if (t) s.append(el('h2', t)); for (const [l, k] of rows) { const d = el('div'), a = el('span', l), m = el('small'), b = el('b', '…'); m.id = 'd-' + id(k); b.id = 'n-' + id(k); a.append(m); d.append(a, b); s.append(d); } $('m').append(s); }
 // شمارنده‌ای که هنوز کسی نزده وجود ندارد؛ یعنی صفر. خودِ سرویس در هر ده ثانیه فقط سی جواب می‌دهد (middleware/ratelimiting.go در گیت‌هابش)؛ بیشتر شد، کمی صبر و دوباره

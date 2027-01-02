@@ -116,6 +116,7 @@ async function decoys(o, n) { const B = await bank(), D = []; while (D.length < 
 // ================================================================ شهر و آدم‌ها
 let M = 'load', S = null, Net = null; const mode = m => { M = m; document.body.dataset.m = m };
 const city = City.init($('#c')), scene = city.scene, FLAT = !city.R;
+if (window.Agahi && city.R) { const [x, y, z, ry] = City.AGAHI, b = Agahi.bilbord(THREE, 3.34, 1.67, { khali: true, posht: .18 }); b.position.set(x + Math.sin(ry) * .09, y, z + Math.cos(ry) * .09); b.rotation.y = ry; city.root.add(b) } // تبلیغ‌هایی که بازیکن‌ها با سکه می‌خرند
 const HATK = Zaher.HATK, NEXT = Zaher.N, look = Zaher.me; Mardom.mats(city.mat);
 const put = o => { o.man.g.position.set(o.x, o.yy ?? G(o.x, o.z), o.z); o.man.g.rotation.y = o.ry }; // yy: روی صندلیِ چرخ‌وفلک و قایق
 const face = (o, a, dt, k = 7) => { o.ry = turn(o.ry + turn(a - o.ry) * ease(dt, k)) }, dist = (a, b) => Math.hypot(a.x - b.x, a.z - b.z);

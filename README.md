@@ -36,7 +36,7 @@ GitHub Pages publishes this branch (`gh-pages`, root). The rest of the repositor
   The city is 144 x 156 m (`MAP`). The middle (`OLD`, x -33 to 33, z -29 to 27) has the square, bazaar, building site, park and alleys. East: river and bridges (section 5.7), amusement park with moving rides (5.8, `Bazi`), kebab shop and football pitch (5.9). West: caravanserai and desert (5.9, `Kavir`: walking camels, kickable ball, camp fire). North (5.91, `Kooh`): boulevard at z -44 (`BN`), snow park with a tube hill and gondolas, Darband with a stream and stepped houses, big waterfall, forest. South (5.92 and 5.93, `Darya`): railway with a train every 52 s (`GHT`, it pushes people aside and hurts nobody), shipyard, language class for the men, fish bazaar, farm, boulevard at z 57.4 (`BS`), beach, sea and pier.
   The walking grid follows `MAP`; paths are computed `REACH` metres around each spot, only when needed, one per frame at most (`garm`), and the last 180 are kept (`FMAX`), so a bigger city costs neither memory nor time. The number of workers is `NM`; workers far from every lady quietly move to a free spot near her (`kooch`, about `DOR` around each lady). The small map in the corner is section 11.5 (`Naghshe`), redraw its background when a quarter changes. The camera always looks north from 46 degrees: a thing of height h hides about h metres of ground behind it, so keep things south of a road low.
   The city looks Iranian on purpose: brick and mud-plaster houses, coloured-glass windows, tiles, carpets, a covered-bazaar gate, wind catchers, Paykans, the blue Nissan with watermelons, Mount Damavand behind the town hall. All flat patterns are drawn in code on one 2048 px sheet (`cell(...)` in section 4.5) and placed with `nq.q`, `nq.wall`, `nq.band` and `nq.farsh`. Anything solid also needs `solid`/`solidC`, or people walk through it.
-  The Instagram page is advertised on purpose: follow buttons on the start and end-of-day screens (`lib/pej.js`), and in the city billboards, cloth banners, a wall painting, garden signs, a van with a loudspeaker and workers holding placards. All designs are drawn on one sheet (`ad(...)` in section 4.6) and placed in section 5.5 (`bilbord`, `parde`, `espery`, `chaman`). `PAGE` is the handle on the drawings and the story photo. The board at the square that says «محل تبلیغ شما» with the Telegram address under it is for customers: replace the drawing of `ad('jaye', …)` (768x384) with the customer's picture.
+  The Instagram page is advertised on purpose: follow buttons on the start and end-of-day screens (`lib/pej.js`), and in the city billboards, cloth banners, a wall painting, garden signs, a van with a loudspeaker and workers holding placards. All designs are drawn on one sheet (`ad(...)` in section 4.6) and placed in section 5.5 (`bilbord`, `parde`, `espery`, `chaman`). `PAGE` is the handle on the drawings and the story photo. The board at the square that says «محل تبلیغ شما» with the Telegram address under it is for customers: replace the drawing of `ad('jaye', …)` (768x384) with the customer's picture. Ads that players buy with coins take turns on it (`boards.agahi`).
   Ten best players of all time, still without a server (section 9.5, `Top`): the list is a retained message (`TOPT`) on the three relays, and every phone keeps a copy. A phone merges every list it sees and sends the full one back to a relay that lacks something, so a wiped relay heals by itself. A line is a random phone id, nickname, best score of a day, look, minute and a checksum; the checksum stops accidents, not a determined cheater. To remove one player put the id in `BANNED`; to start from zero raise the number in `TOPT`. `boards.top` is the tiled board on the square, `LOH10` the sheet.
   Things for sale: `BAG` items with a `price` and the head items in `SAR`. Their numbers travel over the network, so add new ones only at the end of the list.
   `seda.mp3` holds the 81 spoken lines one after another and `window.SEDA` says where each one starts and how long it is, so the file and the map must be replaced together (and the `?v=` in `fetch('seda.mp3?v=…')` changed). A line without a clip is spoken as funny gibberish. What the men say is in `SAY` (section 10): after a hit they pick from `SAY.sorry` like cards from a shuffled deck, the first seven lines count double; `TOBE` is the apology for what they were caught doing.
@@ -83,7 +83,8 @@ GitHub Pages publishes this branch (`gh-pages`, root). The rest of the repositor
 - `lib/pej.js` the follow buttons of all games, see Following.
 - `lib/khoroj.js` the exit button of all games, see Leaving.
 - `lib/mamur.js` the daily missions, `lib/daftar.js` the notebook, `lib/takhte.js` how the home page shows both, see Daily missions and The notebook.
-- `lib/jadval.js` a top ten without a server for any game, see Top ten lists.
+- `lib/rele.js` lists shared by all phones without a server; `lib/jadval.js` a top ten for any game on top of it, see Top ten lists.
+- `lib/agahi.js` ads that players buy with coins, `lib/tablo.js` their board and shop on the home page, see Ads for coins.
 - `lib/tabligh.js`, `tabligh/` what advertisers can buy, see Advertising.
 - `lib/nasb.js`, `sw.js`, `manifest.webmanifest`, `manifest-iphone.webmanifest`, `nama/` the install button, see Installing.
 - `amar.html` play counts for the owner. It also follows `items.js`.
@@ -110,7 +111,7 @@ The scale is the same everywhere: a minute of normal play brings about 10 to 15 
 | `pasgardani` | right word 2 to 7 (A1 to C2), winning 10; half on one phone | a slap 1 to 3; eraser 2 to 4; heads 25 to 320, tools 20 to 160 |
 | `masoud` | coins on the way 1 each (three every 5 s), every level 3, 4, 5…, new record 10 | slipper 2, gas 1 for every 10 s; gear 3 to 5, going on after being caught 10, 20, 40; hats 25 to 320 |
 
-Besides this table there are two one-time gifts, 20 coins to begin with and 50 for visiting each Instagram page (`pej` in `Kif.by`), and the daily missions: 10 for each of the three and a chest of 10 to 60 (`mamur` in `Kif.by`).
+Besides this table there are two one-time gifts, 20 coins to begin with and 50 for visiting each Instagram page (`pej` in `Kif.by`), and the daily missions: 10 for each of the three and a chest of 10 to 60 (`mamur` in `Kif.by`). On the home page an ad costs 300, 700 or 1400 (`agahi`), see Ads for coins.
 
 A new game stays in that range: small things for one round 2 to 10, looks 20 to 320. Nothing may be sold that brings back more coins than it costs, and there is no betting.
 
@@ -134,7 +135,7 @@ Every phone gets three small jobs a day from three different games: one it has p
 
 ## Top ten lists
 
-`Jadval` in `lib/jadval.js` is the list of `shahr` made general (that one still has its own, older code): a retained message on the three free relays, every phone keeps a copy, merges what it sees and repairs a relay that has lost something. `Jadval({ id, max, n, look })` is all a game needs; `masoud` uses it. The topic is `bazikhoone/jadval/<id><n>`, with `-test` at the end when the address ends in `test`.
+`Jadval` in `lib/jadval.js` is the list of `shahr` made general (that one still has its own, older code). The list itself lives in `lib/rele.js`, which has to be loaded first: a retained message on the three free relays, every phone keeps a copy, merges what it sees and repairs a relay that has lost something. `Jadval({ id, max, n, look })` is all a game needs; `masoud` uses it. The topic is `bazikhoone/jadval/<id><n>`, with `-test` at the end when the address ends in `test`.
 
 - A line is a random phone id, a nickname, the record, one number for the look, the minute and a checksum. The checksum stops accidents, not a determined cheater, and `max` is the highest value that is believed.
 - To remove somebody put the id in `BANNED`; to start from zero raise `n`. Nicknames are asked for only when somebody enters the list; words that do not belong there are refused (`BADW`), on the writing and on the reading side.
@@ -169,6 +170,19 @@ The installed app has no back button, so every screen of every game must lead ho
 - Leaving goes back to the home page the player came from; if there is none, the home page takes the place of the game. Either way the phone's own back button does not lead from the home page into the game again.
 - Online games say goodbye in `pagehide`. It has to be the last message, and whoever hears it must ignore older messages of that player that arrive later over a slower relay; otherwise the one who left seems to come back.
 
+## Ads for coins
+
+A player advertises an Instagram page or a Telegram channel for a fixed time: 300 coins for a day, 700 for three days, 1400 for a week (`GHEYMAT` in `lib/agahi.js`). It is up for everybody at once and comes down by itself when the time is over; nobody has to do anything. Six at a time (`JA`), one per phone, one per page.
+
+- Where they show, in turns: the board between the games on the home page (after the first two; `lib/tablo.js`), the billboard beside the square in `shahr` (turns with «محل تبلیغ شما») and the stand on the way to the word shop in `porharf` (`AGAHI` in `city.js`). Any other 3D game needs one line: `Agahi.bilbord(THREE, width, height)` gives a mesh that changes its own picture. A phone that has only played the children's games never sees them.
+- The shop opens from the board, from «چی بخرم؟» under the money box, from the top of the advertisers' sheet and from `…/english-dya-media/#agahi`, which can be put in a story.
+- There is no server. The list is one retained message (`lib/rele.js`, topic `bazikhoone/agahi/1`), a line has the page, the numbers of its subject and sentence, the minute it began, the days, the buyer's random phone id and a checksum. Every phone looks at the time by itself and drops what is over, so an ad ends on time even if no one is there. A phone whose clock is wrong by more than 15 minutes uses the `Date` header of the site.
+- The coins are taken when the button is pressed. If no relay sends the ad back within 12 seconds they are returned at once, and if the page was closed in between, the next visit settles it (`dar` in `agahi-1`).
+- Nobody approves the ads, so there is no free text: only the name of the page is typed, everything else is picked from `MOZU`. Add subjects and sentences only at the end, they are sent as numbers. Dirty and gambling names are refused (`ZESHT`). Three different phones pressing «گزارش» take an ad down for everybody (`GOZ`). To take one down yourself, for good, write its name in `MASDOOD`.
+- `SABET` is for ads the owner has sold himself: one line with the page, the beginning and the number of days. It looks the same, costs no coins, takes none of the six places and also ends by itself.
+- Counters: `khane-agahi-kharid` bought, `khane-agahi` tapped, `agahi-<id>` taps of one ad, which its buyer sees in the shop.
+- To try it without coins open the home page with `#arzoon-test`: separate list, a hundredth of the price.
+
 ## Advertising
 
 Tapping the blue plate on the home page opens a sheet with everything an advertiser can buy; what they tick is written into the first Telegram message to the owner. It is all in `lib/tabligh.js`: `LIST` has one line per offer (its picture is `tabligh/<id>.webp`, 400x320, the first one 1080x608) and `TG` is the Telegram name. That name is also written on the empty billboard in `shahr/` and can be read in `tabligh/banner.webp`, so change all three together.
@@ -191,7 +205,7 @@ There is one app, بازی‌خونه, and all games open inside it. The first p
 - `sw.js` stores nothing. It only shows a page of ours when there is no internet, and old Chromes do not install without it.
 - `khane-nasb` counts installs: the first start of the installed app.
 
-After a change in `lib/nasb.js`, `lib/kif.js`, `lib/pej.js`, `lib/khoroj.js`, `lib/tabligh.js`, `lib/mamur.js`, `lib/daftar.js`, `lib/takhte.js` or `lib/jadval.js` change the `?v=` where it is loaded.
+After a change in any file of `lib/` change the `?v=` where it is loaded.
 
 ## Adding a game
 

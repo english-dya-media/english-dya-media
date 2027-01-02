@@ -113,7 +113,7 @@ body{--kif-bg:var(--cream);--kif-ink:var(--ink);--kif-pill:#1d2264;--kif-num:var
 .nsb .br .on{background:var(--lamp);color:var(--ink);box-shadow:0 0 0 3px #fff,0 0 0 6px var(--ink);animation:bz 1.5s ease-in-out infinite}@keyframes bz{50%{transform:scale(1.13)}}
 .nsb .go{width:100%;border:0;min-height:60px;margin:0 0 4px;border-radius:16px;background:var(--ink);color:var(--lamp);box-shadow:inset 0 -5px 0 #0000004d;font-size:27px;text-decoration:none;cursor:pointer}.nsb .go:active{transform:translateY(2px)}.nsb .go:disabled{opacity:.6}.nsb h3{margin-top:18px}
 .nsb .cp{display:block;margin:12px auto 0;min-height:44px;padding:4px 14px;border:0;background:none;color:inherit;font:700 15.500px/1.4 Vazirmatn,Tahoma,sans-serif;text-decoration:underline;text-underline-offset:5px;cursor:pointer}
-#flats{display:grid;grid-template-columns:1fr 1fr;gap:30px 16px;padding:34px 16px 0}
+#flats{display:grid;grid-auto-flow:dense;grid-template-columns:1fr 1fr;gap:30px 16px;padding:34px 16px 0}
 .flat{position:relative;display:flex;flex-direction:column;color:inherit;text-decoration:none;min-width:0}
 .win{display:block;border:9px solid var(--cream);border-bottom:0;background:var(--lamp);aspect-ratio:5/4;box-shadow:0 0 64px 8px #ffd43b5c;overflow:hidden}
 .win img{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 0}
@@ -166,13 +166,13 @@ a:focus-visible,.share:focus-visible{outline:4px solid #fff;outline-offset:4px;b
     <span class="go">چی بخرم؟</span>
   </button><button id="daftar" type="button" aria-haspopup="dialog" hidden></button></div>
   <section id="takhte" aria-label="مأموریتِ امروز" hidden></section>
-  <div id="flats"></div><noscript><p style="padding:26px 16px 0"><a class="go" href="masoud/">فرار از دست مسعود</a></p></noscript>
-  <script src="lib/kif.js?v=be1ebb0d"></script><script src="lib/pej.js?v=f021cc93"></script>
+  <div id="flats"><section id="tablo" aria-label="تبلیغِ بازیکن‌ها" hidden></section></div><noscript><p style="padding:26px 16px 0"><a class="go" href="masoud/">فرار از دست مسعود</a></p></noscript>
+  <script src="lib/kif.js?v=be1ebb0d"></script><script src="lib/pej.js?v=57a97ecc"></script>
   <script src="items.js"></script>
   <script>
   {
     const fa = n => n.toLocaleString('fa-IR'), el = (t, c, x) => { const e = document.createElement(t); if (c) e.className = c; if (x) e.textContent = x; return e; };
-    const flats = document.getElementById('flats'), W = {}, az = g => Date.parse(g.az) || 0; if (ITEMS.length > 1) document.body.dataset.many = '';
+    const flats = document.getElementById('flats'), ad = document.getElementById('tablo'), W = {}, az = g => Date.parse(g.az) || 0; if (ITEMS.length > 1) document.body.dataset.many = '';
     // ترتیب برای هر گوشی جداست: آخرین بازی‌ای که بازی کرده اول. بازی‌ای که هنوز بازی نکرده با زمانِ انتشارش حساب می‌شود، پس بازیِ تازه هم خودش بالا می‌آید
     // «آپدیت شد»: چیزِ تازه گرفته (no) و این گوشی از آن به بعد بازی‌اش نکرده؛ تا دو هفته. آن بازی هم بالا می‌آید و به جای معرفی، نوشته می‌شود چه عوض شده (chi)
     const upd = g => { const t = Date.parse(g.no) || 0, l = Kif.last(g.dir); return l > 0 && l < t && Date.now() - t < 14 * 864e5 ? t : 0; };
@@ -184,7 +184,7 @@ a:focus-visible,.share:focus-visible{outline:4px solid #fff;outline-offset:4px;b
       m.src = g.dir + '/' + g.img; m.alt = g.alt; if (i) m.loading = 'lazy'; else m.fetchPriority = 'high'; w.append(m);
       a.append(w, el('span', 'sill'), n, el('span', 'new', 'جدید'), el('span', 'line', g.line), el('span', 'go', 'بازی کن'));
     });
-    const chin = () => { const r = row(); for (const g of r) { const a = W[g.dir], n = a.querySelector('.new'), u = upd(g); n.hidden = !u && !fresh(g); n.textContent = u ? 'آپدیت شد' : 'جدید'; n.classList.toggle('up', !!u); a.classList.toggle('chi', !!u); a.querySelector('.line').textContent = u ? g.chi : g.line; } if (r.some((g, i) => flats.children[i] !== W[g.dir])) flats.append(...r.map(g => W[g.dir])); };
+    const chin = () => { const r = row(); for (const g of r) { const a = W[g.dir], n = a.querySelector('.new'), u = upd(g); n.hidden = !u && !fresh(g); n.textContent = u ? 'آپدیت شد' : 'جدید'; n.classList.toggle('up', !!u); a.classList.toggle('chi', !!u); a.querySelector('.line').textContent = u ? g.chi : g.line; } const E = r.map(g => W[g.dir]); E.splice(2, 0, ad); /* تابلوی تبلیغِ بازیکن‌ها (lib/tablo.js) بعد از دو بازیِ اول */ if (E.some((e, i) => flats.children[i] !== e)) flats.append(...E); };
     chin(); addEventListener('pageshow', e => { if (e.persisted) chin(); }); addEventListener('storage', e => { if (e.key === Kif.LAST) chin(); }); // با دکمه‌ی برگشت، صفحه همان‌طور که بوده برمی‌گردد
     // قلک: موجودیِ کیفِ مشترک. اگر از بازدید قبل بیشتر شده باشد، سکه‌ها می‌افتند توی قلک و عدد بالا می‌رود
     const q = document.getElementById('gholak'), num = document.getElementById('sekke'), coin = q.querySelector('.q i'), calm = matchMedia('(prefers-reduced-motion:reduce)').matches; let at = 0, run = 0; Kif.dress(); coin.innerHTML = Kif.COIN; coin.firstChild.style.cssText = 'width:100%;height:100%';
@@ -195,6 +195,7 @@ a:focus-visible,.share:focus-visible{outline:4px solid #fff;outline-offset:4px;b
     Pej.pay = (n, x, y) => Kif.win(n, x, y, 'pej', q); Pej.say = (m, r) => { const k = q.getBoundingClientRect(); Pej.note(m, k.bottom > 60 && k.top < innerHeight / 2 ? k : r); }; // هدیه‌ی سر زدن به پیج هم می‌افتد توی قلک
     q.onclick = () => { const s = Kif.sheet('چی بخرم؟'), L = el('div', 'khr'); s.body.append(el('p', '', 'سکه‌ی همه‌ی بازی‌ها یکیه: تو یکی جمع کن، تو یکی دیگه خرجش کن.'), L);
       for (const g of row()) if (g.kharj) { const a = el('a'), m = new Image(), i = el('p', 'in'), o = el('p', 'out'); a.href = g.dir + '/'; m.src = g.dir + '/' + g.img; m.alt = ''; i.append(el('span', '', 'جمع کن: '), g.jam); o.append(el('span', '', 'بخر: '), g.kharj); a.append(m, el('b', '', g.title), i, o); L.append(a); }
+      if (window.Tablo) L.prepend(Tablo.row(() => { s.close(); Tablo.open(true); })); // تبلیغ با سکه
       s.body.append(el('p', 'nb', 'سکه‌ها توی همین گوشی و همین مرورگر می‌مونن.')); };
   }
   </script>
@@ -209,7 +210,7 @@ a:focus-visible,.share:focus-visible{outline:4px solid #fff;outline-offset:4px;b
 <div class="snow near" aria-hidden="true"></div>
 <script>
 // شمارنده: بازدید هر گوشی یک بار، و هر بار زدن روی تبلیغات (lib/tabligh.js). اسم یا مشخصاتی فرستاده نمی‌شود
-const TEST = location.hash === '#test', hit = k => { try { fetch('https://abacus.jasoncameron.dev/hit/english-dya-media.github.io/khane-' + k + (TEST ? '-test' : ''), { mode: 'no-cors', cache: 'no-store', credentials: 'omit', referrerPolicy: 'no-referrer', keepalive: true }).catch(() => {}); } catch (e) {} };
+const TEST = /test$/.test(location.hash), hit = k => { try { fetch('https://abacus.jasoncameron.dev/hit/english-dya-media.github.io/khane-' + k + (TEST ? '-test' : ''), { mode: 'no-cors', cache: 'no-store', credentials: 'omit', referrerPolicy: 'no-referrer', keepalive: true }).catch(() => {}); } catch (e) {} };
 try { if (!localStorage.getItem('khane')) { localStorage.setItem('khane', '1'); hit('bazdid'); } } catch (e) {}
 // اشتراک: پنجره‌ی خود گوشی؛ اگر مرورگر نداشت، لینک کپی می‌شود و اگر آن هم نشد، تلگرام باز می‌شود
 {
@@ -224,6 +225,7 @@ try { if (!localStorage.getItem('khane')) { localStorage.setItem('khane', '1'); 
 addEventListener('load', () => setTimeout(() => fetch('lib/three.min.js').catch(() => {}), 700));
 </script>
 <script src="lib/daftar.js?v=45bd2d55"></script><script src="lib/mamur.js?v=03aaf2b4"></script><script src="lib/takhte.js?v=55e70efe"></script>
-<script src="lib/nasb.js?v=c5c9962e"></script><script src="lib/tabligh.js?v=f41900a6"></script>
+<script src="lib/rele.js?v=bab6ebd5"></script><script src="lib/agahi.js?v=80ba06ae"></script><script src="lib/tablo.js?v=41bf34ac"></script>
+<script src="lib/nasb.js?v=c5c9962e"></script><script src="lib/tabligh.js?v=c30b37e7"></script>
 </body>
 </html>
