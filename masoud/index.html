@@ -77,6 +77,8 @@ svg{display:block}
 .dr i{display:block;font-style:normal;white-space:pre;transition:transform .16s cubic-bezier(.3,1.3,.6,1)}
 #cost{padding:2px 12px 3px;border-radius:99px;background:#5e0d1cd9;font-size:13.5px;font-weight:700;white-space:nowrap}
 #cost b{font-weight:800;color:#ffd48a}
+/* هدفِ این دور: رکوردِ رفیق، یا نفرِ بعدیِ جدول */
+#hadaf{padding:2px 13px 3px;border-radius:99px;background:#0b6f6bf2;font-size:13.5px;font-weight:700;white-space:nowrap;max-width:64vw;overflow:hidden;text-overflow:ellipsis}#hadaf b{font-weight:900;color:#ffe9a8}#hadaf.ok{background:#1f7a35;animation:hdf .35s cubic-bezier(.2,1.6,.4,1)}@keyframes hdf{0%{transform:scale(.7)}}
 #toast{position:fixed;left:0;right:0;top:calc(23% + var(--sat));text-align:center;pointer-events:none;font:400 38px/1.12 var(--disp);color:#fff;-webkit-text-stroke:8px var(--lak);paint-order:stroke fill;opacity:0;padding:0 20px;text-wrap:balance;z-index:3}
 #toast.on{animation:toast 1.7s cubic-bezier(.2,1.4,.4,1) forwards}
 @keyframes toast{0%{opacity:0;transform:scale(.4) rotate(3deg)}14%{opacity:1;transform:scale(1.08) rotate(-3deg)}24%,78%{opacity:1;transform:scale(1) rotate(-2.500deg)}100%{opacity:0;transform:scale(1) translateY(-22px) rotate(-2.500deg)}}
@@ -94,7 +96,7 @@ svg{display:block}
 </style>
 <div id="hud" hidden>
   <div id="rc"><a data-khoroj href="../">خروج</a><button id="bPause" class="ib" aria-label="توقف بازی"><svg viewBox="0 0 24 24" fill="#fff"><rect x="5" y="4" width="5" height="16" rx="1.500"/><rect x="14" y="4" width="5" height="16" rx="1.500"/></svg></button></div>
-  <div id="mid"><div id="meter" role="timer" aria-label="ثانیه‌های فرار"></div><div class="rw"><div id="cost">قبض گاز: <b id="costV">۰</b> تومن</div><div id="kH"></div></div></div>
+  <div id="mid"><div id="meter" role="timer" aria-label="ثانیه‌های فرار"></div><div class="rw"><div id="cost">قبض گاز: <b id="costV">۰</b> تومن</div><div id="kH"></div></div><div id="hadaf" hidden></div></div>
   <button class="ib mute" aria-label="صدا"></button>
 </div>
 <!-- آیفون تصویری: داخل قاب، تصویر دوربینِ دم در روی همان canvas کشیده می‌شود -->
@@ -115,7 +117,7 @@ svg{display:block}
 
 <!-- سکه: کیفِ مشترکِ همه‌ی بازی‌ها (lib/kif.js)، وسیله‌های پیش از روشن کردن بخاری، و «پولش رو بده» -->
 <style>
-:root{--kif-pill:#5e0d1cf0;--kif-num:#ffd48a;--kif-pill-ink:#4a0915;--kif-bg:#fff3d6;--kif-ink:#2a1016;--kif-acc:var(--khor);--kif-dim:#3a0711d9}
+:root{--mam:146px;--kif-pill:#5e0d1cf0;--kif-num:#ffd48a;--kif-pill-ink:#4a0915;--kif-bg:#fff3d6;--kif-ink:#2a1016;--kif-acc:var(--khor);--kif-dim:#3a0711d9}
 #kS{position:fixed;left:14px;top:calc(8px + var(--sat));z-index:4}#kS[hidden]{display:none}#mid .rw{display:flex;align-items:center;gap:6px}#mid .kif{height:34px;min-width:60px;font-size:21px;padding:0 11px 0 6px}#mid .kif .kif-c{width:23px;height:23px}@media (max-height:480px){#mid{flex-direction:row}}
 #gear{position:fixed;left:12px;top:calc(116px + var(--sat));display:grid;gap:9px;width:78px}
 #gear button{position:relative;display:grid;justify-items:center;gap:1px;padding:7px 2px 6px;border-radius:17px;background:#5e0d1ce6;box-shadow:inset 0 -3px 0 #38060f;font:800 13px/1.3 Vazirmatn,Tahoma,sans-serif}#gear button>svg:first-child{width:38px;height:38px}
@@ -142,7 +144,8 @@ svg{display:block}
 #start h1 span+span{font-size:1.42em;line-height:.86;color:var(--khor2)}
 #start .foot{width:min(420px,100%);align-self:center;padding:0 22px calc(20px + var(--sab));text-align:center}
 #start p{font-size:18px;font-weight:700;margin-bottom:14px;text-wrap:balance}
-#start .row{display:flex;gap:10px;margin-top:12px}
+#start .row{display:flex;gap:10px;margin-top:12px}#bLogs span{white-space:nowrap}@media (max-width:350px){#bLogs svg{display:none}#bLogs{font-size:14px}}
+#rf{width:fit-content;margin:0 auto 13px;padding:6px 17px 9px;border-radius:16px;background:#fff3d6;color:#8f1629;font:400 21px/1.3 var(--disp);transform:rotate(-1.5deg);box-shadow:0 4px 0 #2a040a66;text-wrap:balance}#rf:not([hidden])+p{display:none}
 .sub{flex:1;min-height:50px;border-radius:16px;background:#7d1226;box-shadow:inset 0 -3px 0 #4a0915;font-weight:800;font-size:16px;display:flex;align-items:center;justify-content:center;gap:8px}
 .sub b{color:#ffd48a}.sub svg{width:22px;height:22px}.sub.sq{flex:0 0 58px}
 @media (min-aspect-ratio:1/1){#start{justify-content:center;align-items:flex-end;gap:clamp(26px,9vh,70px);padding-left:max(4vw,env(safe-area-inset-left,0px));background:linear-gradient(90deg,var(--lak) 0,#8f1629e6 26%,#8f162900 58%)}#start h1{align-self:auto;margin:0;font-size:clamp(36px,12vh,74px)}#start .foot{align-self:auto;width:min(380px,44vw);padding:0}#start p{margin-bottom:10px}}
@@ -152,9 +155,10 @@ svg{display:block}
   <a data-khoroj href="../">خروج</a>
   <h1><span>فرار از دست</span><span>مسعود</span></h1>
   <div class="foot">
-    <p>بخاری رو روشن کن و از دست آقا مسعود در برو!</p>
+    <div id="rf" hidden></div>
+    <p id="stP">بخاری رو روشن کن و از دست آقا مسعود در برو!</p>
     <button id="go" class="big" disabled>دارم خونه رو می‌چینم…</button>
-    <div class="row"><button id="bLogs" class="sub">رکوردها <b id="bestS"></b></button><button id="bShare" class="sub sq" aria-label="فرستادن بازی برای دوستان" hidden><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.200" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5" r="2.600"/><circle cx="6" cy="12" r="2.600"/><circle cx="18" cy="19" r="2.600"/><path d="M8.300 10.700l7.400-4.400M8.300 13.300l7.400 4.400"/></svg></button><button class="sub sq mute" aria-label="صدا"></button></div>
+    <div class="row"><button id="bLogs" class="sub"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3h10v2h4c0 4.200-1.700 6.700-4.800 7.200A5 5 0 0 1 13.200 14.400V17H16.500v3.500h-9V17H10.800V14.400A5 5 0 0 1 7.800 12.200C4.700 11.700 3 9.200 3 5h4zm0 3.800H5.100C5.400 8.500 6 9.600 7.100 10zm10 0V10c1.100-.4 1.700-1.500 1.900-3.200z" fill="#ffd48a"/></svg><span>رکوردها <b id="bestS"></b></span></button><button id="bShare" class="sub sq" aria-label="فرستادن برای رفیق"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.200" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5" r="2.600"/><circle cx="6" cy="12" r="2.600"/><circle cx="18" cy="19" r="2.600"/><path d="M8.300 10.700l7.400-4.400M8.300 13.300l7.400 4.400"/></svg></button><button class="sub sq mute" aria-label="صدا"></button></div>
     <div class="pej" data-pej="masoud"></div>
   </div>
 </section>
@@ -184,9 +188,8 @@ svg{display:block}
 @media (max-height:700px){#bill li:nth-child(n+4),#bill .nick{display:none}.run strong{font-size:52px}#bill{gap:8px;padding-bottom:calc(10px + var(--sab))}}
 @media (max-height:560px){#bill h3,#bill ol,.paper dl{display:none}}
 @media (min-aspect-ratio:1/1){#bill{align-items:flex-end;justify-content:center;padding-left:max(4vw,env(safe-area-inset-left,0px));background:linear-gradient(90deg,#3a0711e6 10%,transparent 60%)}#bill .paper,#akh{width:min(390px,46vw)}}
-#logs,#pause{display:grid;place-items:center;padding:calc(16px + var(--sat)) 18px calc(16px + var(--sab));background:#3a0711e6;z-index:5}
-#logs>div,#pause>div{width:min(400px,100%);display:grid;gap:12px}
-#logs .paper{border-radius:6px}#logs ol{padding-top:12px;gap:6px}#logs li{grid-template-columns:20px 1fr 92px;height:32px}#logs .none{padding:22px 18px;font-size:17px;text-align:center}
+#pause{display:grid;place-items:center;padding:calc(16px + var(--sat)) 18px calc(16px + var(--sab));background:#3a0711e6;z-index:5}
+#pause>div{width:min(400px,100%);display:grid;gap:12px}
 #pause h2{font:400 46px/1 var(--disp);text-align:center}
 </style>
 <section id="bill" hidden>
@@ -199,13 +202,13 @@ svg{display:block}
     <div id="kB"></div>
     <h3>رکوردهای تو</h3><ol id="rL"></ol>
   </div>
-  <button id="bStory" class="sub"><svg viewBox="0 0 24 24" fill="none" stroke="#e85d04" stroke-width="2.200" stroke-linecap="round"><circle cx="12" cy="12" r="9.500" stroke-dasharray="4.200 3.260"/><path d="M12 8v8M8 12h8"/></svg><span>رکوردت رو استوری کن</span></button>
+  <div id="stR"><button id="bChal" class="sub"><svg viewBox="0 0 24 24" fill="none" stroke="#0b6f6b" stroke-width="2.300" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 3 10.500 13.500M21 3l-6.500 18-4-7.500L3 9.500z"/></svg><span>چالش با رفیق</span></button><button id="bStory" class="sub"><svg viewBox="0 0 24 24" fill="none" stroke="#e85d04" stroke-width="2.200" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9.500" stroke-dasharray="4.200 3.260"/><path d="M12 8v8M8 12h8"/></svg><span>استوری کن</span></button></div>
   <div class="pej" data-pej="masoud"></div>
   <div id="akh"><button id="again" class="big">دوباره روشنش کن</button><a data-khoroj class="pahn" href="../">خروج</a></div>
 </section>
 <!-- عکس آماده‌ی استوری -->
 <style>
-#bStory{flex:none;width:min(400px,100%);background:#fff;color:#8f1629;font-size:18px;font-weight:900;box-shadow:inset 0 -3px 0 #e6cfc6,0 8px 18px #2a040a55;padding-bottom:3px}#bStory svg{width:27px;height:27px}#bStory.hot svg{animation:nudge 1.100s ease-in-out 5}@keyframes nudge{50%{transform:scale(1.320)}}
+#stR{flex:none;display:flex;gap:10px;width:min(400px,100%)}#stR .sub{background:#fff;color:#8f1629;font-size:17px;font-weight:900;box-shadow:inset 0 -3px 0 #e6cfc6,0 8px 18px #2a040a55;padding-bottom:3px;white-space:nowrap}#stR svg{flex:none;width:26px;height:26px}#bStory.hot svg{animation:nudge 1.100s ease-in-out 5}@keyframes nudge{50%{transform:scale(1.320)}}
 #story{display:flex;align-items:center;justify-content:center;padding:calc(14px + var(--sat)) 18px calc(14px + var(--sab));background:#3a0711f2;z-index:6}#story>div{height:100%;width:min(400px,100%);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px}
 #stImg{flex:0 1 auto;min-height:0;max-width:100%;max-height:100%;aspect-ratio:9/16;object-fit:contain;border-radius:18px;border:4px solid #fff;box-shadow:0 14px 34px #0007;-webkit-touch-callout:default;-webkit-user-select:auto;user-select:auto}
 #story p{flex:none;text-align:center;font-size:16px;font-weight:700;line-height:1.55;text-wrap:balance}#story p bdi{color:#ffd48a;font-weight:900}#story .big{flex:none}#story .sub{flex:none;width:100%}
@@ -217,15 +220,12 @@ svg{display:block}
 @media (max-height:650px) and (max-aspect-ratio:1/1){#start p{display:none}}
 @media (max-height:640px){#bill dl{display:none}}
 @media (min-aspect-ratio:1/1){#start .pej,#bill .pej{position:fixed;right:calc(14px + env(safe-area-inset-right,0px));bottom:14px;width:292px;margin:0}}
-@media (min-aspect-ratio:1/1){#bStory{width:min(390px,46vw)}#story>div{width:min(760px,100%);display:grid;grid-template-columns:auto minmax(0,340px);grid-template-rows:1fr auto auto 1fr;gap:12px 28px;justify-content:center}#stImg{grid-row:1/-1;height:100%}#story p{align-self:end}#story .sub{align-self:start}}
+@media (min-aspect-ratio:1/1){#stR{width:min(390px,46vw)}#story>div{width:min(760px,100%);display:grid;grid-template-columns:auto minmax(0,340px);grid-template-rows:1fr auto auto 1fr;gap:12px 28px;justify-content:center}#stImg{grid-row:1/-1;height:100%}#story p{align-self:end}#story .sub{align-self:start}}
 @media (min-aspect-ratio:1/1) and (max-height:480px){#bill .nick,#bill h3,#bill ol{display:none}}
 </style>
 <section id="story" hidden><div>
   <img id="stImg" alt="عکس رکورد تو، آماده برای استوری"><p id="stTip"></p>
   <button id="stGo" class="big">استوری کن</button><button id="stBack" class="sub">برگشت</button></div></section>
-<section id="logs" hidden><div>
-  <div class="paper" role="dialog" aria-label="رکوردها"><header><div><h2>رکوردها</h2><p id="lSum"></p></div><div class="bar"></div></header><ol id="lL"></ol><p class="none" id="lNone">هنوز رکوردی نداری. بخاری رو روشن کن!</p></div>
-  <button id="lBack" class="big">برگشت</button></div></section>
 <section id="pause" hidden><div><h2>نفس بگیر</h2><button id="pGo" class="big">ادامه‌ی فرار</button><div class="row" style="display:flex;gap:10px"><button id="pHome" class="sub">صفحه‌ی اول</button><a data-khoroj="alan" class="pahn" href="../">خروج</a><button class="sub sq mute" aria-label="صدا"></button></div></div></section>
 <div id="veil"></div>
 <script src="../lib/khoroj.js?v=46f79cbc"></script> <!-- پیش از فایل‌های سنگین، تا وقتِ بار شدن هم راهِ خروج باشد -->
@@ -1489,14 +1489,48 @@ const Store = {
 };
 /* ---------- شمارنده: هر گوشی یک بازیکن، هر بار روشن کردن بخاری یک دست. اسم یا مشخصاتی فرستاده نمی‌شود ---------- */
 const Count = {
-  hit(k) { if (location.hash === '#test') k += '-test'; try { fetch('https://abacus.jasoncameron.dev/hit/english-dya-media.github.io/masoud-' + k, { mode: 'no-cors', cache: 'no-store', credentials: 'omit', referrerPolicy: 'no-referrer', keepalive: true }).catch(() => {}); } catch (e) {} },
+  hit(k) { if (/test$/.test(location.hash)) k += '-test'; try { fetch('https://abacus.jasoncameron.dev/hit/english-dya-media.github.io/masoud-' + k, { mode: 'no-cors', cache: 'no-store', credentials: 'omit', referrerPolicy: 'no-referrer', keepalive: true }).catch(() => {}); } catch (e) {} },
   round() { Kif.play(); if (window.__TEST__) return; this.hit('dast'); if (!Store.tips.seen) { Store.tips.seen = 1; Store.save(); this.hit('bazikon'); } },
 };
 const NICK = [[0, 'جوجه‌ی یخ‌زده'], [8, 'سرماییِ تازه‌کار'], [18, 'شعله‌ی شمعک'], [30, 'فراریِ محله'], [45, 'دشمنِ کنتور گاز'], [65, 'کابوسِ آقا مسعود'], [90, 'سلطانِ کوچه'], [130, 'افسانه‌ی بخاری']];
+const nickOf = t => NICK.filter(n => t >= n[0]).pop()[1];
 const costOf = t => floor((t * 5200 + t * t * 65) / 1000) * 1000; // تعرفه‌ی پلکانی!
 const secs = t => fa(t.toFixed(1));
 const day = at => { try { return new Intl.DateTimeFormat('fa-IR-u-ca-persian', { day: 'numeric', month: 'long' }).format(new Date(at)); } catch (e) { return ''; } };
 
+/* ---------- جدولِ محله و چالشِ رفیق ----------
+   ده فراریِ برترِ همه‌ی بازیکن‌ها بدون سرور (lib/jadval.js)؛ رکوردها دهمِ ثانیه‌اند.
+   لینکِ چالش ‎#r453‎ یعنی رفیقش ۴۵٫۳ ثانیه دوام آورده. وسطِ فرار، بالای صفحه همیشه یک نفر هست که باید از او جلو بزند: اول رفیق، بعد نفرِ بعدیِ جدول */
+const Mahal = {
+  J: window.Jadval ? Jadval({ id: 'masoud', max: 6000, look: Object.keys(HATS).length }) : null, rafigh: 0, now: null, t: 0,
+  ten: t => Math.round(t * 10), hat: () => max(0, Object.keys(HATS).indexOf(Store.hat)), at() { const n = this.J ? this.J.at : 0; return n > 10 ? 0 : n; },
+  init() {
+    const m = /^#r(\d{1,4})/.exec(location.hash); if (m && +m[1]) { this.rafigh = +m[1]; Count.hit('chalesh'); $('rf').hidden = false; $('rf').textContent = `رفیقت ${secs(this.rafigh / 10)} ثانیه دووم آورده! می‌تونی ازش جلو بزنی؟`; }
+    if (this.J) { this.J.on(() => UI.best()); this.J.open(); if (Store.best()) this.J.put(this.ten(Store.best()), this.hat()); } this.line();
+  },
+  /* زیرِ اسمِ بازی: مأموریتِ امروز، وگرنه رکوردِ محله؛ کسی که هنوز بازی نکرده همان جمله‌ی اول را می‌بیند */
+  line() { const q = window.Mamur && Store.plays ? Mamur.today() : '', a = this.J && Store.plays ? this.J.list[0] : null; $('stP').textContent = q ? 'مأموریتِ امروز: ' + q : a && a.me ? 'نفرِ اولِ محله تویی! نذار کسی ازت جلو بزنه.' : a ? `رکوردِ محله ${secs(a.s / 10)} ثانیه‌ست، مالِ «${a.n}». می‌زنیش؟` : 'بخاری رو روشن کن و از دست آقا مسعود در برو!'; },
+  start() { this.now = null; this.t = 0; $('hadaf').hidden = true; },
+  /* هر فریمِ فرار */
+  step(dt) {
+    const e = $('hadaf'), t = G.time * 10; if (this.t > 0 && (this.t -= dt) > 0) return; const a = this.now;
+    if (a && t > a.s) { this.now = null; this.t = 1.9; e.className = 'ok'; e.textContent = a.r ? 'از رفیقت جلو زدی!' : a.i === 1 ? 'رکوردِ محله رو زدی!' : `از ${a.n} جلو زدی!`; if (a.r || a.i === 1) { UI.toast(a.r ? 'از رفیقت جلو زدی!' : 'رکوردِ محله رو زدی!'); SFX.record(); buzz([30, 40, 30]); } return; }
+    if (a) return; const L = this.J ? this.J.list : [], q = this.rafigh > t ? { r: 1, s: this.rafigh } : L.slice(0, 10).reverse().find(q => q.s > t && !q.me); this.now = q || null; e.className = ''; e.hidden = !q; if (!q) { this.t = 1; return; }
+    const b = document.createElement('b'); b.textContent = secs(q.s / 10); e.replaceChildren(q.r ? 'رکوردِ رفیقت: ' : `نفرِ ${fa(q.i)}، ${q.n}: `, b); UI.fit();
+  },
+  /* آخرِ فرار: at یعنی با همین رکورد رفت (یا بالاتر رفت) توی ده نفر اول، ask یعنی جایش هست ولی هنوز لقب ندارد، rafigh چند دهمِ ثانیه جلوتر از رفیق */
+  end(run, res) {
+    const J = this.J, s = this.ten(run.t); if (this.rafigh) res.rafigh = s - this.rafigh || -1; if (!J) return; const best = this.ten(Store.best()), was = J.at;
+    if (J.name) { const n = J.put(best, this.hat()); if (res.record && n && n <= 10 && (!was || n < was || n === 1)) res.at = n; } else if (J.ready && best && !J.nope && J.place(best) <= 10) res.ask = J.place(best);
+  },
+  ask(res) { if (G.state !== 'bill' || !res.ask || document.querySelector('.kif-s') || !$('story').hidden) return; const n = res.ask; res.ask = 0; SFX.tea(); this.J.ask(n === 1 ? 'نفرِ اولِ محله شدی!' : 'رفتی تو ده نفر اول!', `با ${secs(Store.best())} ثانیه ${n === 1 ? 'رکوردِ کلِ محله رو زدی' : 'نفرِ ' + fa(n) + ' محله شدی'}. لقبت چی باشه؟`, () => { const at = this.J.put(this.ten(Store.best()), this.hat()); SFX.stamp(); if (at && at <= 10 && G.state === 'bill') { $('rNew').hidden = false; $('rNew').textContent = at === 1 ? 'نفرِ اولِ محله!' : 'نفرِ ' + fa(at) + ' محله!'; } UI.best(); }); },
+  sheet() { const o = { title: 'فراری‌های محله', best: this.ten(Store.best()), unit: 'ثانیه', fmt: s => secs(s / 10), nick: s => nickOf(s / 10), look: this.hat(), none: 'هنوز رکوردی نداری. بخاری رو روشن کن!', tap: () => SFX.click(), mine: () => Store.runs.slice(0, 10).map(r => [secs(r.t), r.p || 'یه جایی', day(r.at)]), done: () => UI.best() }; if (this.J) this.J.sheet(o); else UI.toast('جدول نیومد! صفحه رو یه بار دیگه باز کن.'); },
+  async send(b) {
+    const t = Store.best(), u = location.href.split(/[?#]/)[0], url = t ? u + '#r' + this.ten(t) : u, text = t ? `من ${secs(t)} ثانیه از دست آقا مسعود فرار کردم! می‌تونی رکوردم رو بزنی؟` : 'بخاری رو روشن کن و از دست آقا مسعود در برو! تو چند ثانیه دووم میاری؟'; if (t) Count.hit('davat');
+    if (navigator.share) try { await navigator.share({ title: 'فرار از دست مسعود', text, url }); return; } catch (e) { if (e.name === 'AbortError') return; }
+    try { await navigator.clipboard.writeText(text + '\n' + url); UI.toast('لینک کپی شد. بفرستش برای رفیقت!'); } catch (e) { location.href = 'https://t.me/share/url?url=' + encodeURIComponent(url) + '&text=' + encodeURIComponent(text); }
+  },
+};
 const UI = {
   says: new Map(), last: {},
   init() {
@@ -1505,7 +1539,7 @@ const UI = {
     this.setMute(Store.muted); this.best();
   },
   setMute(v) { Store.muted = v; Store.save(); SFX.mute(v); document.querySelectorAll('.mute').forEach(b => { b.innerHTML = v ? ICON.off : ICON.on; b.setAttribute('aria-label', v ? 'روشن کردن صدا' : 'قطع صدا'); }); },
-  best() { $('bestS').textContent = Store.runs.length ? secs(Store.best()) : ''; },
+  best() { const n = Mahal.at(); $('bestS').textContent = Store.runs.length ? secs(Store.best()) + (n ? '، نفرِ ' + fa(n) : '') : ''; Mahal.line(); },
   meter(t) {
     const n = min(9999, floor(t * 10 + 1e-6)), s = String(n).padStart(4, '0'); if (s !== this.last.m) { this.last.m = s; for (let i = 0; i < 4; i++) this.dr[i].style.transform = `translateY(${-42 * s[i]}px)`; }
     const c = faMoney(costOf(t)); if (c !== this.last.c) { this.last.c = c; $('costV').textContent = c; }
@@ -1536,16 +1570,15 @@ const UI = {
       s.el.style.opacity = off ? 0 : ''; y = clamp(y, top, innerHeight - s.h - 20); s.el.style.transform = `translate(${x | 0}px,${y | 0}px)`; s.el.style.setProperty('--tx', clamp(p.x - x - s.w / 2, -s.w / 2 + 22, s.w / 2 - 22).toFixed(0) + 'px');
     }
   },
-  rows(list, best, hot, more) {
-    return list.map((r, i) => { const li = document.createElement('li'); if (r.at === hot) li.className = 'new'; const n = document.createElement('span'), b = document.createElement('i'), d = document.createElement('small'); n.textContent = fa(i + 1); b.style.width = clamp(r.t / max(best, .1) * 100, 18, 100) + '%'; b.textContent = secs(r.t); d.textContent = more ? r.p : r.at === hot ? 'همین الان' : day(r.at); li.append(n, b, d); return li; });
+  rows(list, best, hot) {
+    return list.map((r, i) => { const li = document.createElement('li'); if (r.at === hot) li.className = 'new'; const n = document.createElement('span'), b = document.createElement('i'), d = document.createElement('small'); n.textContent = fa(i + 1); b.style.width = clamp(r.t / max(best, .1) * 100, 18, 100) + '%'; b.textContent = secs(r.t); d.textContent = r.at === hot ? 'همین الان' : day(r.at); li.append(n, b, d); return li; });
   },
   bill(run, res) {
-    $('rT').textContent = secs(run.t); $('rNew').hidden = !res.record; $('rNew').textContent = res.first ? 'اولین رکورد!' : 'رکورد جدید!';
-    $('rN').textContent = 'لقبت: ' + NICK.filter(n => run.t >= n[0]).pop()[1]; $('rP').textContent = run.p; $('rM').textContent = fa(run.m) + ' متر'; $('rH').textContent = run.h ? fa(run.h) + ' تا' : 'هیچی!'; $('rC').textContent = faMoney(costOf(run.t)) + ' تومن';
+    $('rT').textContent = secs(run.t); $('rNew').hidden = !(res.record || res.rafigh > 0 || res.at); $('rNew').textContent = res.rafigh > 0 ? 'رفیقت رو بردی!' : res.at ? (res.at === 1 ? 'نفرِ اولِ محله!' : 'نفرِ ' + fa(res.at) + ' محله!') : res.first ? 'اولین رکورد!' : 'رکورد جدید!';
+    $('rN').textContent = 'لقبت: ' + nickOf(run.t) + (res.rafigh < 0 ? '؛ ' + secs(-res.rafigh / 10) + ' ثانیه مونده بود به رفیقت برسی' : ''); $('rP').textContent = run.p; $('rM').textContent = fa(run.m) + ' متر'; $('rH').textContent = run.h ? fa(run.h) + ' تا' : 'هیچی!'; $('rC').textContent = faMoney(costOf(run.t)) + ' تومن';
     sekkeBill(res); const top = Store.runs.slice(0, 4); if (!top.some(r => r.at === run.at)) top[3] = run; // اگر جزو برترین‌ها نشد، ردیف آخر جای همین بازی
     const rows = this.rows(top, Store.best(), run.at); if (!Store.runs.slice(0, 4).some(r => r.at === run.at)) rows[rows.length - 1].firstChild.textContent = '…'; $('rL').replaceChildren(...rows); this.best(); $('bill').hidden = false;
   },
-  logs() { const r = Store.runs.slice(0, 10); $('lNone').hidden = r.length > 0; $('lSum').textContent = Store.plays ? fa(Store.plays) + ' بار فرار کردی' : ''; $('lL').replaceChildren(...this.rows(r, Store.best(), 0, true)); $('logs').hidden = false; },
 };
 
 /* =====================================================================
@@ -1615,7 +1648,7 @@ function bindInput() {
   $('act').addEventListener('pointerdown', e => { e.preventDefault(); SFX.init(); action(); }); $('act').addEventListener('click', e => { if (e.detail === 0) action(); });
   const K = { KeyW: [0, -1], ArrowUp: [0, -1], KeyS: [0, 1], ArrowDown: [0, 1], KeyA: [-1, 0], ArrowLeft: [-1, 0], KeyD: [1, 0], ArrowRight: [1, 0] };
   const keys = () => { let x = 0, z = 0; for (const k in inp.keys) if (inp.keys[k]) { x += K[k][0]; z += K[k][1]; } const m = hypot(x, z) || 1; inp.x = x / m; inp.z = z / m; };
-  addEventListener('keydown', e => { if (K[e.code]) { inp.keys[e.code] = 1; keys(); e.preventDefault(); } else if ((e.code === 'Space' || e.code === 'KeyE') && (G.state === 'free' || G.state === 'chase')) { if (!e.repeat) action(); e.preventDefault(); } else if (e.code === 'Escape' || e.code === 'KeyP') pause(!G.paused); });
+  addEventListener('keydown', e => { if (e.target.tagName === 'INPUT') return; if (K[e.code]) { inp.keys[e.code] = 1; keys(); e.preventDefault(); } else if ((e.code === 'Space' || e.code === 'KeyE') && (G.state === 'free' || G.state === 'chase')) { if (!e.repeat) action(); e.preventDefault(); } else if (e.code === 'Escape' || e.code === 'KeyP') pause(!G.paused); });
   addEventListener('keyup', e => { if (K[e.code]) { inp.keys[e.code] = 0; keys(); } }); addEventListener('blur', () => { inp.keys = {}; inp.x = inp.z = 0; });
   document.addEventListener('visibilitychange', () => { if (document.hidden) { pause(true); SFX.hold(true); } else SFX.hold(false); }); addEventListener('resize', resize);
 }
@@ -1680,7 +1713,7 @@ function stepCoins(dt) {
   const on = G.state === 'chase' && D.state !== 'bell'; if (on && (skT -= dt) < 0) { skT = 5; strew(); }
   for (const s of SK) {
     if (!s.on) continue; s.t += dt; const k = clamp(s.t * 5, 0, 1) * clamp((12.5 - s.t) * 3, 0, 1); s.g.visible = k > .01; s.g.scale.setScalar(max(.01, k)); s.m.rotation.y = G.now * 3.4 + s.x; s.m.position.y = .45 + .06 * sin(G.now * 4 + s.z);
-    if (on && s.t > 0 && hypot(s.x - player.x, s.z - player.z) < .85) { s.on = 0; s.g.visible = false; skN = G.now - skAt < 1.3 ? skN + 1 : 0; skAt = G.now; SFX.coin(skN); gain(1, s.x, .8, s.z); buzz(8); stars(s.x, .6, s.z, 3); }
+    if (on && s.t > 0 && hypot(s.x - player.x, s.z - player.z) < .85) { s.on = 0; s.g.visible = false; skN = G.now - skAt < 1.3 ? skN + 1 : 0; skAt = G.now; SFX.coin(skN); gain(1, s.x, .8, s.z); if (window.Mamur) Mamur.kard('sekke'); buzz(8); stars(s.x, .6, s.z, 3); }
     else if (s.t > 12.5 || hypot(s.x - player.x, s.z - player.z) > 17) { s.on = 0; s.g.visible = false; }
   }
 }
@@ -1743,7 +1776,7 @@ function toMenu() {
   Object.assign(V, { x: HEATER.x + .14, z: 11.7, y: .92, p: 26, yaw: .06, W: 4.5, oz: 0 }); if (viewW > viewH) Object.assign(V, { x: V.x - sideShift(4.5), y: .7, W: 4.2 }); Object.assign(goalV, V); npcs.forEach(n => n.ring.visible = false);
 }
 function clearRound() {
-  G.sk = fresh(); sweep(); Gear.reset(); Deal.n = 0; UI.hushAll(); UI.door(false); SFX.hush(); gate.want = 0; D.q = []; D.forgot = D.missed = 0; agent.book.visible = false; UI.last.h = null; UI.hint('');  G.time = G.dist = G.hits = G.level = 0; G.t = 0; G.slow = 1; shake = 0; Object.assign(P, { tea: 0, stun: 0, safe: 0, rinds: 0, bark: 5, breath: 0 }); Object.assign(D, { cool: 5, stam: 11, bark: 2.2, stuck: 0, camp: 0, leapCd: 0 }); for (const d of dropped) scene.remove(d.g); dropped.length = 0; for (const i of items) i.cd = 0; for (const n of npcs) { n.cd = 0; n.yaw = n.home; } trail.clear(); prints.clear(); quilt.g.visible = false; slipperMesh.visible = aim.visible = false; agent.slip.visible = true; Object.assign(ball, { x: -9.6, z: 8.4, vx: 0, vz: 0 }); M.agentHead.color.set('#ffffff'); player.cur.lie = agent.cur.lie = 0; inp.x = inp.z = 0; UI.meter(0); $('danger').style.opacity = 0; $('ptr').style.opacity = 0;
+  G.sk = fresh(); G.sn = 0; Mahal.start(); sweep(); Gear.reset(); Deal.n = 0; UI.hushAll(); UI.door(false); SFX.hush(); gate.want = 0; D.q = []; D.forgot = D.missed = 0; agent.book.visible = false; UI.last.h = null; UI.hint('');  G.time = G.dist = G.hits = G.level = 0; G.t = 0; G.slow = 1; shake = 0; Object.assign(P, { tea: 0, stun: 0, safe: 0, rinds: 0, bark: 5, breath: 0 }); Object.assign(D, { cool: 5, stam: 11, bark: 2.2, stuck: 0, camp: 0, leapCd: 0 }); for (const d of dropped) scene.remove(d.g); dropped.length = 0; for (const i of items) i.cd = 0; for (const n of npcs) { n.cd = 0; n.yaw = n.home; } trail.clear(); prints.clear(); quilt.g.visible = false; slipperMesh.visible = aim.visible = false; agent.slip.visible = true; Object.assign(ball, { x: -9.6, z: 8.4, vx: 0, vz: 0 }); M.agentHead.color.set('#ffffff'); player.cur.lie = agent.cur.lie = 0; inp.x = inp.z = 0; UI.meter(0); $('danger').style.opacity = 0; $('ptr').style.opacity = 0;
 }
 function wipe(f) { const v = $('veil'); v.style.opacity = 1; setTimeout(() => { f(); setTimeout(() => v.style.opacity = 0, 60); }, window.__TEST__ ? 0 : 290); }
 const STREET = { x: 0, z: -8.35 }; // آقا مسعود بیرونِ در حیاط ایستاده
@@ -1876,7 +1909,7 @@ const LAP = [[-1.5, 17], [-3.8, 19.1], [-6, 17]]; // اگر نزدیک بخار�
 function caught() {
   G.state = 'caught'; G.t = 0; G.slow = .22; shake = .6; UI.hushAll(); $('toast').classList.remove('on'); UI.door(false); UI.act(''); UI.hint(''); SFX.smack(); SFX.caught(); buzz([80, 40, 80]); drag.line = agentSay(T.caught, 2) - .45; stars((player.x + agent.x) / 2, 1.2, (player.z + agent.z) / 2, 10); inp.id = null; inp.x = inp.z = 0; stickEl.style.opacity = 0; $('danger').style.opacity = 0; $('ptr').style.opacity = 0; setD('grab'); gate.want = 1;
 }
-const keep = () => { G.run = { t: Math.round(G.time * 10) / 10, at: Date.now(), p: placeOf(player.x, player.z), m: Math.round(G.dist), h: G.hits }; G.res = Store.add(G.run); };
+const keep = () => { G.run = { t: Math.round(G.time * 10) / 10, at: Date.now(), p: placeOf(player.x, player.z), m: Math.round(G.dist), h: G.hits }; G.res = Store.add(G.run); Mahal.end(G.run, G.res); };
 function beginDrag() {
   keep(); sweep(); G.state = 'drag'; G.t = 0; G.slow = 1; UI.hush(player); trail.clear(); agent.slip.visible = false; slipperMesh.visible = aim.visible = false; const a = atan2(player.x - agent.x, player.z - agent.z); drag.hx = player.x + sin(a) * .9; drag.hz = player.z + cos(a) * .9; const c = freeCell(agent.x, agent.z), far = homeF[c] / 10 * NAV.s; let len = far; drag.via = far < 8 ? (agent.x > LAP[1][0] ? LAP.slice() : LAP.slice().reverse()) : []; if (far < 8) { len = 0; let p = [agent.x, agent.z]; for (const q of [...drag.via, [HOME.x, HOME.z]]) { len += hypot(q[0] - p[0], q[1] - p[1]); p = q; } flood(drag.F, ...drag.via[0]); } drag.v = clamp(len / clamp(len / 4.6, 4, 6.4), 2.6, 8.5); drag.beg = 1.2; drag.li = 0; $('hud').hidden = true; $('skip').hidden = false; agent.vx = agent.vz = 0; drag.len = len;
 }
@@ -1914,7 +1947,7 @@ function stepTuck(dt) {
     else { agent.yaw = dampAng(agent.yaw, PI + .12, 12, dt); agent.pose({ torso: [.5], head: [.1], aR: [-1.05, .1, 0], fR: [-.25], aL: [.3, 0, .3], fL: [-1.4], lL: [-.2], sL: [.3] }, 13, dt); }
     if (t > 3.0) heater.knob.rotation.z = lerp(heater.knob.rotation.z, 1.6, 1 - exp(-14 * dt)); if (t > 3.15 && G.heat) { G.heat = 0; SFX.off(); buzz(25); UI.pop(HEATER.x, 1.3, 11, 'تیک!', 'fir'); }
   } else { quilt.shape(1, G.now); if (G.fw < 3) { G.fw = 3; D.q = T.off.slice(); D.qt = 0; } agent.yaw = dampAng(agent.yaw, -.35, 7, dt); lament(dt);
-    if (t > 5.6 && G.fw < 5) { G.fw = 5; G.state = 'bill'; $('skip').hidden = true; UI.bill(G.run, G.res); $('bStory').classList.toggle('hot', !!(G.res.record || G.res.first)); if (G.res.record || G.res.first) { D.q.unshift(T.story); setTimeout(() => SFX.stamp(), 950); SFX.record(); } } }
+    if (t > 5.6 && G.fw < 5) { G.fw = 5; G.state = 'bill'; $('skip').hidden = true; UI.bill(G.run, G.res); { const r = G.res; setTimeout(() => Mahal.ask(r), 3200); } $('bStory').classList.toggle('hot', !!(G.res.record || G.res.first)); if (G.res.record || G.res.first) { D.q.unshift(T.story); setTimeout(() => SFX.stamp(), 950); SFX.record(); } } }
   if (t > .6) { const q = t > 3.3 ? .05 * sin(G.now * 44) : 0; player.head.rotation.y += q; }
 }
 function stepBill(dt) { agent.t += dt; player.t += dt; quilt.shape(1, G.now); player.pose(POSE.sleep(player.t), 9, dt); player.head.rotation.y += .05 * sin(G.now * 44); player.mouth.scale.set(1.5, .5 + .5 * abs(sin(G.now * 22)), 1); lament(dt); if ((P.breath -= dt) < 0) { P.breath = 1.1; puff(BED.x - .62, .75, BED.z, { vy: .4, l: .9, s: .14, g: .4, a: .6 }); } }
@@ -1975,7 +2008,7 @@ function stepHud(dt) {
 function step(dt) {
   G.now += dt; if (G.state === 'caught') { G.slow = damp(G.slow, 1, 3, dt); dt *= G.slow; } G.t += dt;
   if (G.state === 'free' || G.state === 'chase') {
-    stepPlayer(dt); if (G.state === 'chase' && D.state !== 'bell') { G.time += dt; UI.meter(G.time); let l = 0; for (let i = 0; i < LV.length; i++) if (G.time >= LV[i][0]) l = i; if (l > G.level) { G.level = l; UI.toast(LV[l][1]); SFX.level(); gain(l + 2, player.x, 1.5, player.z); UI.pop(player.x, .3, player.z + 1, '+' + fa(l + 2) + ' سکه', 'tea'); } if ((P.bark -= dt) < 0) { P.bark = 7 + Math.random() * 5; UI.say(player, pick(T.me), 'me', 1.5, 330); } }
+    stepPlayer(dt); if (G.state === 'chase' && D.state !== 'bell') { G.time += dt; UI.meter(G.time); Mahal.step(dt); { const s = floor(G.time); if (s !== G.sn) { G.sn = s; if (window.Mamur) Mamur.ta('saniye', s); } } let l = 0; for (let i = 0; i < LV.length; i++) if (G.time >= LV[i][0]) l = i; if (l > G.level) { G.level = l; UI.toast(LV[l][1]); SFX.level(); gain(l + 2, player.x, 1.5, player.z); UI.pop(player.x, .3, player.z + 1, '+' + fa(l + 2) + ' سکه', 'tea'); } if ((P.bark -= dt) < 0) { P.bark = 7 + Math.random() * 5; UI.say(player, pick(T.me), 'me', 1.5, 330); } }
     stepAgent(dt); stepSlipper(dt);
   } else if (G.state === 'menu') { player.t += dt; const p = { torso: [.2], head: [-.04, -.2 + .1 * sin(player.t * 1.3), .04 * sin(player.t * 2)], aL: [-1.25 + .05 * sin(player.t * 4), 0, .1], fL: [-.3], aR: [-1.25 - .05 * sin(player.t * 4), 0, -.1], fR: [-.3], lL: [-.1, 0, .06], sL: [.2], lR: [-.1, 0, -.06], sR: [.2], by: -.03 }; player.pose(p, 10, dt); player.mouth.scale.set(1.5, .55, 1); stepAgent(dt); }
   else if (G.state === 'caught') { const a = atan2(agent.x - player.x, agent.z - player.z); agent.yaw = dampAng(agent.yaw, a + PI, 14, dt); player.yaw = dampAng(player.yaw, a, 10, dt); const k = smooth(.05, .5, G.t); player.x += -sin(a) * dt * .8 * (1 - k); player.z += -cos(a) * dt * .8 * (1 - k); collide(player, .26); const p = POSE.dragged(player.t += dt); p.lie = k; p.lift = sin(k * PI) * .4; player.pose(p, 20, dt); agent.t += dt; agent.pose({ torso: [.3], head: [-.1], aR: [-1.5 + 1.2 * k, 0, -.1], fR: [-.2], aL: [-1.3, 0, .1], fL: [-.4], lL: [-.4], sL: [.3], lR: [.3], sR: [.3] }, 18, dt); agent.mouth.scale.set(1.1, 1.5, 1); if (G.t > .62 && !Deal.offer()) beginDrag(); }
@@ -2008,11 +2041,11 @@ async function boot() {
   try { renderer = new T3.WebGLRenderer({ canvas, antialias: true, powerPreference: 'high-performance', preserveDrawingBuffer: !!window.__TEST__ }); } catch (e) { return fail('گرافیک گوشی باز نشد؛ دوباره بزن'); }
   renderer.shadowMap.enabled = true; renderer.shadowMap.type = T3.PCFShadowMap; dpr = min(devicePixelRatio || 1, 2); canvas.addEventListener('webglcontextlost', e => { e.preventDefault(); G.paused = true; $('start').hidden = false; fail('دوباره باز کن'); });
   finishWorld(); buildNav(); initFx(); resize(); bindInput(); toMenu(); step(1 / 60); renderer.compile(scene, cam); renderer.render(scene, cam);
-  go.disabled = false; go.textContent = 'شروع بازی'; const wake = () => { SFX.init(); SFX.music(true); SFX.click(); };
+  Mahal.init(); go.disabled = false; go.textContent = 'شروع بازی'; const wake = () => { SFX.init(); SFX.music(true); SFX.click(); };
   go.onclick = () => { wake(); wipe(() => startFree(false)); }; $('again').onclick = () => { wake(); wipe(() => startFree(true)); };
   $('bStory').onclick = () => { SFX.init(); SFX.click(); Story.open(); }; $('stGo').onclick = () => { SFX.click(); Story.send(); }; $('stBack').onclick = () => { SFX.click(); $('story').hidden = true; }; Story.init();
-  $('bLogs').onclick = () => { wake(); UI.logs(); }; Pej.tap = Khoroj.tap = () => { SFX.init(); SFX.click(); }; Khoroj.ask = () => G.state === 'chase' ? 'این فرار حساب نمی‌شه.' : ''; Khoroj.hold = v => pause(v, true); Khoroj.go = () => { if (G.state === 'caught' || G.state === 'deal') keep(); }; Pej.pay = (n, x, y) => { SFX.coin(4); Kif.win(n, x, y, 'pej'); }; if (navigator.share) { $('bShare').hidden = false; $('bShare').onclick = () => { SFX.init(); SFX.click(); navigator.share({ title: 'فرار از دست مسعود', text: 'بخاری رو روشن کن و از دست آقا مسعود در برو! تو چند ثانیه دووم میاری؟', url: location.href.split(/[?#]/)[0] }).catch(() => {}); }; } $('lBack').onclick = () => { SFX.click(); $('logs').hidden = true; }; $('bPause').onclick = () => pause(true); $('pGo').onclick = () => { SFX.init(); pause(false); }; $('pHome').onclick = () => wipe(toMenu); $('skip').onclick = skipDrag;
-  if (window.__TEST__) { window.bk = { Deal, Gear, SK, HATS, wear, openShop, hatPics, strew, Story, G, P, D, V, player, inp, step, ignite, caught, startFree, toMenu, render: draw, gate, drag, agent, scene, renderer, Store, UI, T, npcs, items, ball, dropped, action, nav: { blocked, tall, flood, steer, homeF, cellAt, freeCell, lineFree, cx, cz, NN, NAV }, surface, placeOf, solids, info: () => renderer.info.render, slipP, skipDrag, speedD, SFX, drag }; window.ready = true; }
+  $('bLogs').onclick = () => { wake(); Mahal.sheet(); }; $('bChal').onclick = () => { SFX.click(); Mahal.send(); }; $('bShare').onclick = () => { SFX.init(); SFX.click(); Mahal.send(); }; if (window.Mamur) Mamur.quiet = true; /* مأموریت زیرِ اسمِ بازی نوشته می‌شود */ Pej.tap = Khoroj.tap = () => { SFX.init(); SFX.click(); }; Khoroj.ask = () => G.state === 'chase' ? 'این فرار حساب نمی‌شه.' : ''; Khoroj.hold = v => pause(v, true); Khoroj.go = () => { if (G.state === 'caught' || G.state === 'deal') keep(); }; Pej.pay = (n, x, y) => { SFX.coin(4); Kif.win(n, x, y, 'pej'); }; $('bPause').onclick = () => pause(true); $('pGo').onclick = () => { SFX.init(); pause(false); }; $('pHome').onclick = () => wipe(toMenu); $('skip').onclick = skipDrag;
+  if (window.__TEST__) { window.bk = { Mahal, keep, Deal, Gear, SK, HATS, wear, openShop, hatPics, strew, Story, G, P, D, V, player, inp, step, ignite, caught, startFree, toMenu, render: draw, gate, drag, agent, scene, renderer, Store, UI, T, npcs, items, ball, dropped, action, nav: { blocked, tall, flood, steer, homeF, cellAt, freeCell, lineFree, cx, cz, NN, NAV }, surface, placeOf, solids, info: () => renderer.info.render, slipP, skipDrag, speedD, SFX, drag }; window.ready = true; }
   else { lastT = performance.now(); requestAnimationFrame(loop); } Store.cloud();
 }
 
@@ -2020,7 +2053,7 @@ boot();
 };
 </script>
 
-<script src="../lib/kif.js?v=be1ebb0d"></script><script src="../lib/pej.js?v=f021cc93"></script>
+<script src="../lib/kif.js?v=be1ebb0d"></script><script src="../lib/pej.js?v=f021cc93"></script><script src="../lib/mamur.js?v=03aaf2b4"></script><script src="../lib/jadval.js?v=ce7e4e5e"></script>
 <!-- three.js؛ اگر اولی باز نشد، بعدی -->
 <script>
 (function(){

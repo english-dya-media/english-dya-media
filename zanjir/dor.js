@@ -23,7 +23,7 @@ const larz = o => { const g = gOf(o); return tween(.42, (k, u) => { g.rotation.z
 const bepar = (o, x, y, z, d = .7, H = 1, s) => { const g = gOf(o), a = g.position.clone(), s0 = g.scale.x; g.y0 = undefined; return tween(d, (k, u) => { g.position.set(lerp(a.x, x, k), lerp(a.y, y, k) + H * 4 * u * (1 - u), lerp(a.z, z, k)); if (s) g.scale.setScalar(lerp(s0, s, k)); }).then(() => { SFX.land(); }); };
 const poof = (o, d = .22) => { const g = gOf(o), s = g.scale.x; return tween(d, k => g.scale.setScalar(max(.001, s * (1 - k)))).then(() => { g.visible = false; }); };
 const boro = (o, d = .4) => { const g = gOf(o), s = g.scale.x; g.scale.setScalar(.001); return tween(d, k => g.scale.setScalar(max(.001, s * k)), ease.back); };
-const afarin = (p, n = 1) => { FX.stars(p.x, p.y, p.z + .4, 12); SFX.ding(min(5, G.ok = (G.ok || 0) + 1)); buzz(15); gain(n, p.x, p.y, p.z); };
+const afarin = (p, n = 1) => { if (window.Mamur) Mamur.kard('harf'); FX.stars(p.x, p.y, p.z + .4, 12); SFX.ding(min(5, G.ok = (G.ok || 0) + 1)); buzz(15); gain(n, p.x, p.y, p.z); };
 const shad = (d = 1.6) => { amoo.go(pick(['yay', 'clap', 'happy']), d); if (G.yar) G.yar.go('yay', d); };
 /* یک سؤال: S چیزهای روی صفحه، ok(s) درست است؟، por پرسیدن، na وقتی غلط زد، komak راهنمایی */
 async function bezan(S, ok, por, { na, komak, sakht } = {}) {

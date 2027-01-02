@@ -28,7 +28,7 @@ const nextOf = (j, l) => { for (let i = 0; i < TEDAD; i++) if (!starsOf(j, l, i)
 /* ---------- یک مرحله با سؤال‌هایش ---------- */
 const namMarhale = (j, l, i) => bozorg(i) ? 'اجرای بزرگ' : j === 'nm' ? MOZOO[mozooOf(l, i)].name : KLID[l][jaye(i)].name;
 /* آن‌هایی که قبلاً غلط گفته‌ای جلوتر می‌افتند */
-const nutAval = (L, k) => shuffle(L).sort((a, b) => Store.nut.includes(k(b)) - Store.nut.includes(k(a)));
+const nutAval = (L, k) => { const S = new Map(L.map(q => [q, Store.nut.includes(k(q)) || !!(window.Daftar && typeof k(q) === 'string' && Daftar.has(k(q)))])); return shuffle(L).sort((a, b) => S.get(b) - S.get(a)); }; // غلط‌های همین‌جا، و کلمه‌هایی که در بازی‌های دیگر غلط گفته (lib/daftar.js)
 function bechin(j, l, i) {
   const R = { j, l, i, fin: bozorg(i), name: namMarhale(j, l, i) }, d = [4, 3, 2, 1].map(k => i - k); let Q;
   if (j === 'nm') {

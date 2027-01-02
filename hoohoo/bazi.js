@@ -90,7 +90,7 @@ async function row(o) { // {kind, items, right, text, gap, ask(miss), ok(i, h, m
   let miss = 0; const L = LEV[G.l]; while (true) {
     const R = G.row = new Row(o.kind, o.items, o.right, W.dist + 2.45 + (o.gap || L.gap)); R.text = o.text; R.voice = o.voice; R.quiet = o.quiet; Opts.set(o.text ? o.items : null, o.pics); SFX.pop2(miss); if (miss > 1) R.hint(o.right); if (o.ask) o.ask(miss); if (G.tut > 0 && miss === 0) tutor(R, o.right);
     const i = await R.cross, h = R.obj[i]; G.old.push(R); G.row = null; UI.hand(null); G.quiet = 0;
-    if (i === o.right) { G.right++; if (G.inf) infPlus(); buzz(16); SFX.ding(min(5, G.combo++)); gain(L.pay, W.x, 2.6, -2.4); R.fold(i); host().go('yay', .9); G.turn = 1.1; if (o.kind === 'gate') { FX.stars(W.x, 3, -2.4, 14); Opts.set(null); } await o.ok(i, h, miss); return miss; }
+    if (i === o.right) { G.right++; if (window.Mamur) Mamur.kard('vagon'); if (G.inf) infPlus(); buzz(16); SFX.ding(min(5, G.combo++)); gain(L.pay, W.x, 2.6, -2.4); R.fold(i); host().go('yay', .9); G.turn = 1.1; if (o.kind === 'gate') { FX.stars(W.x, 3, -2.4, 14); Opts.set(null); } await o.ok(i, h, miss); return miss; }
     miss++; await wrong(o, i, h, R);
   }
 }
@@ -109,7 +109,7 @@ async function fuelOut() {
 let seatN = 0; const board = (x, from) => { const o = make(x, 1.42), s = new Seat(o, seatN++); s.x = x; s.joy = 2.4; if (o.rotation) o.rotation.y = passengerFace(); Train.add(s, from || { x: W.x - 1, y: 7, z: -3, s: .6 }); while (Train.cars.length > 9) { const c = Train.cars.find(q => q.kind === 'seat'); if (!c) break; Train.remove(c); } return s; };
 /* اگر همین مسافر از قبل سوار است، از جای خودش می‌پرد و ته می‌نشیند */
 const rejoin = x => { const k = KEYOF(x), old = Train.cars.find(q => q.kind === 'seat' && KEYOF(q.x) === k), from = old && { x: W.x, y: RY + .4, z: old.off, s: 1 }; if (old) Train.remove(old); return board(x, from); };
-const learned = (id, miss) => { if (!BANK[id] || !LEVOF[id]) return; const o = Store.w[id] || (Store.w[id] = [0, 0]); o[0]++; if (!miss) o[1]++; if (!G.words.includes(id)) G.words.push(id); Store.save(); };
+const learned = (id, miss) => { if (!BANK[id] || !LEVOF[id]) return; if (window.Daftar) { if (miss) Daftar.miss(...BANK[id]); else Daftar.ok(BANK[id][0]); } /* دفترِ مشترکِ همه‌ی بازی‌ها: lib/daftar.js */ const o = Store.w[id] || (Store.w[id] = [0, 0]); o[0]++; if (!miss) o[1]++; if (!G.words.includes(id)) G.words.push(id); Store.save(); };
 
 /* ---------- نوع‌های سؤال ---------- */
 const CONFUSE = { b: 'dp', d: 'bp', p: 'bq', q: 'pg', m: 'nw', n: 'mh', u: 'ao', v: 'wf', w: 'mv', a: 'eo', e: 'ai', i: 'ej', o: 'au', c: 'ks', k: 'cx', s: 'zc', z: 's', g: 'jq', j: 'gi', f: 'vt', t: 'fl', l: 'it', r: 'nl', h: 'nb', x: 'kz', y: 'vj' };
@@ -179,7 +179,7 @@ function infPlus() { const I = G.inf; I.k++; if (I.k > (Store.inf[G.l] || 0)) { 
 const packsOf = (l, n) => [packOf(l, n), 'w1', ...(l > 1 ? ['w2'] : []), ...(l > 2 ? ['w3'] : [])];
 function keepOf(l, n, P) { const K = new Set([...PEOPLE, ...HEYVAN[cityOf(n).id]]); for (const t of P) for (const x of [t.a, t.q, t.pic, ...(t.o || [])]) for (const y of Array.isArray(x) ? x : [x]) if (typeof y === 'string') { K.add(y); if (WORDID[y]) K.add(WORDID[y]); } for (const c of Train.cars) if (typeof c.x === 'string') K.add(c.x); return K; }
 async function safar(l) {
-  const top = clamp(nextOf(l) + 9, 15, STAGES), legOf = not => { let n; do n = 1 + floor(Math.random() * top); while (cityOf(n).id === not); const A = shuffle(plan(l, n)), S = A.filter(t => t.t === 'sent'), o = A.filter(t => t.t !== 'sent').slice(0, 4); return { n, P: Math.random() < .5 ? [...o.slice(0, 3), ...S] : o }; };
+  const top = clamp(nextOf(l) + 9, 15, STAGES), legOf = not => { let n; do n = 1 + floor(Math.random() * top); while (cityOf(n).id === not); const due = new Set(window.Daftar ? Daftar.due().map(w => w.w) : []), has = t => typeof t.a === 'string' && BANK[t.a] && due.has(BANK[t.a][0]), A = shuffle(plan(l, n)).sort((a, b) => has(b) - has(a)) /* اول کلمه‌هایی که در دفترش مانده */, S = A.filter(t => t.t === 'sent'), o = A.filter(t => t.t !== 'sent').slice(0, 4); return { n, P: Math.random() < .5 ? [...o.slice(0, 3), ...S] : o }; };
   let leg = legOf(''); wipe(); Object.assign(G, { st: 'ride', l, n: leg.n, inf: { k: 0, leg: 0, best: Store.inf[l] || 0, rec: false }, P: leg.P, fuel: 5, miss: 0, right: 0, combo: 0, earn: 0, words: [], rnd: rng(Date.now() % 1e6), tut: l === 1 && !(Store.tut & 1) ? 2 : 0 }); Store.lv = l; Store.save(); SFX.init(); Count.round(); let packs = packsOf(l, leg.n); SFX.keep(packs); SFX.at(packs[0]); for (const p of packs) SFX.load(p); purge(keepOf(l, leg.n, leg.P));
   place(l, leg.n); G.auto = true; W.hold = 0; host().rest = 'idle'; host().go('hi', 2.2); Cam.go('menu', 2.6); $('hud').hidden = false; Kif.sync(); UI.fuel(); UI.prog(0); SFX.music(true, 1, .4, tuneOf(leg.n)); for (const s of G.stations) s.joy = 1; UI.pop('سفرِ بی‌پایان'); await loaded(packs.concat('omumi')); await wait(.6); await line('go', .1); whistle(); await wait(.55); Cam.go('ride', 1.7); W.hold = null; await wait(1.7); G.auto = false; lane(1, true); $('soot').hidden = false;
   while (true) {

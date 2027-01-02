@@ -76,7 +76,7 @@ async function count() {
     const n = c.n, T = tall(), I = T ? { 3: [0, 1, 2], 4: [0, 1, 2, 3], 5: [0, 1, 2, 3, 4] }[n] : { 3: [0, 1, 2], 4: [0, 2, 3, 5], 5: [0, 1, 2, 3, 5] }[n], S = chin(() => I.map(i => baz(new Spot(i, c.w)))); UI.dots(n, 0); host.go('ask', 2); await Promise.all([pide(S, .1), harf('count', .1)]); label(c.w); if (first) first = false;
     let k = 0; idle(q => { const s = S.find(e => !e.found); if (!s) return; s.wob = .9; host.go('point', 1.6); if (q > 1) UI.hand(s.at); if (q % 2 === 0) harf('count'); });
     while (k < n) {
-      const s = await tapped(); if (s.found) { s.jump(1, .3); continue; } s.found = true; k++; UI.hand(null); G.quiet = 0; buzz(12); SFX.ding(min(5, k - 1)); s.jump(1, .7); FX.stars(s.x, s.y + .8, s.z + .4, 7); s.joy = 1; UI.dots(n, k); UI.word(NUM[k] + '!', fa(k), 'good'); SFX.hush && 0; shomareh(s, k); again = () => SFX.voice('no' + k, 1, true); await say('no' + k, .02, .5); }
+      const s = await tapped(); if (s.found) { s.jump(1, .3); continue; } s.found = true; k++; if (window.Mamur) Mamur.kard('dali'); UI.hand(null); G.quiet = 0; buzz(12); SFX.ding(min(5, k - 1)); s.jump(1, .7); FX.stars(s.x, s.y + .8, s.z + .4, 7); s.joy = 1; UI.dots(n, k); UI.word(NUM[k] + '!', fa(k), 'good'); SFX.hush && 0; shomareh(s, k); again = () => SFX.voice('no' + k, 1, true); await say('no' + k, .02, .5); }
     G.hint = null; host.go('clap', 1.8); for (const s of S) s.jump(2, .5); UI.word(c.en, fa(n) + ' تا ' + c.w[2], 'good'); again = () => SFX.voice(c.w[0] + '-p', 1, true); gain(1, 0, 2, 2); await say(c.w[0] + '-p', .25); learned(c.w, true); await wait(.3);
   }
   await cheer(true);

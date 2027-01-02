@@ -129,7 +129,7 @@ async function discover() {
   idle(n => { const s = pick(S.filter(q => body ? q.lit : !q.open)); if (!s) return; if (n > 1) UI.hand(s.at); s.wob = .7; SFX.rustle(); if (n % 2 === 0) harf('tap'); host.go('ask', 1.6); });
   while (left) {
     const s = await tapped(); const c = ++G.chain; if (body ? !s.lit : s.open) { s.jump(1); vox(s.w[0]); label(s.w); again = () => SFX.voice(s.w[0] + '-w', 1, true); const n = SFX.voice(s.w[0] + '-w', 1, true); void n; continue; }
-    left--; if (body) { s.lit = false; s.act(); FX.stars(...s.world().toArray(), 8); SFX.pop2(6 - left); } else { s.show(); host.go('boo', 1.2); } buzz(12); UI.dots(S.length, S.length - left); label(s.w); await wait(.2); again = () => SFX.voice(s.w[0] + '-w', 1, true); await say(s.w[0] + '-x', .02, .7); teach(s, c);
+    left--; if (window.Mamur) Mamur.kard('dali'); if (body) { s.lit = false; s.act(); FX.stars(...s.world().toArray(), 8); SFX.pop2(6 - left); } else { s.show(); host.go('boo', 1.2); } buzz(12); UI.dots(S.length, S.length - left); label(s.w); await wait(.2); again = () => SFX.voice(s.w[0] + '-w', 1, true); await say(s.w[0] + '-x', .02, .7); teach(s, c);
     if (!left) { await until(() => !G.teach, 6); } }
   G.hint = null; await wait(.2); host.go('yay', 2.2); FX.paper(); SFX.tada(); for (const s of S) if (s instanceof Spot) s.jump(2); if (Kif.on) gain(2, 0, 2.2, 2); await harf('yay', .2);
 }
@@ -150,7 +150,7 @@ async function find() {
       miss++; s.shake(); SFX.bad2 ? SFX.bad2() : SFX.boing(); label(s.w); host.go('idle'); await say(s.w[0] + '-n', .18); if (miss > 1) { t.wob = 1.2; if (!body) t.jump(1, .4); UI.hand(t.at); } host.go('ask'); await ask(id + '-q', W.T[0], W.Q); } }
   await cheer();
 }
-async function right(s, W, k, n) { G.chain++; const v = s instanceof Part ? s.world() : { x: s.x, y: s.y + .8, z: s.z + .4 }; host.go('clap', 1.5); s.jump(2, .6); if (s instanceof Part) s.act(); FX.stars(v.x, v.y, v.z, 14); FX.hearts(v.x, v.y + .3, v.z); SFX.ding(min(5, k - 1)); buzz(18); gain(1, v.x, v.y, v.z); UI.word(W.T[2], W.fa, 'good'); UI.dots(n, k); await say(s.w[0] + '-y', .06); vox(s.w[0]); await wait(.5); if (k % 3 === 0 && k < n) await harf('good', .05); }
+async function right(s, W, k, n) { G.chain++; if (window.Mamur) Mamur.kard('dali'); const v = s instanceof Part ? s.world() : { x: s.x, y: s.y + .8, z: s.z + .4 }; host.go('clap', 1.5); s.jump(2, .6); if (s instanceof Part) s.act(); FX.stars(v.x, v.y, v.z, 14); FX.hearts(v.x, v.y + .3, v.z); SFX.ding(min(5, k - 1)); buzz(18); gain(1, v.x, v.y, v.z); UI.word(W.T[2], W.fa, 'good'); UI.dots(n, k); await say(s.w[0] + '-y', .06); vox(s.w[0]); await wait(.5); if (k % 3 === 0 && k < n) await harf('good', .05); }
 async function cheer(quiet) { G.hint = null; host.go('yay', 2.4); FX.paper(); SFX.tada(); for (const s of G.spots) if (s instanceof Spot && !s.gone && !s.hid) s.jump(2); if (!quiet) gain(2, 0, 2.2, 2); else gain(1, 0, 2.2, 2); await harf('good', .3); }
 
 /* ---------- مرحله‌ی ۳: قایم‌موشک ---------- */

@@ -7,9 +7,13 @@ GitHub Pages publishes this branch (`gh-pages`, root). The rest of the repositor
 - `index.html` home page. It draws one lit window per line of `items.js`.
   The follow buttons of both Instagram pages are on the roof and again at the bottom with the Telegram channel (https://t.me/EnglishDYA), see Following below. The blue plate under them (`#ad`) is for advertisers, see Advertising below.
   The white button on the roof (`#nasb`) puts بازی‌خونه on the phone like an app, see Installing below.
+  Somebody who has played before also sees the notebook of missed words beside the money box and the wooden board with the three missions of the day; a newcomer sees neither. Both are drawn by `lib/takhte.js`, see Daily missions and The notebook below.
 - `items.js` the list, newest first. Every phone sees its own order: the game it played last comes first. A game it has never played counts from its publishing time (`az`), so a new game rises to the top by itself. The red «جدید» plate is on the two latest games, for two weeks after `az` and only until that phone has played them.
+  When an older game gets something worth coming back for, give its line `no` (the time, like `az`) and `chi` (one sentence about what is new) or change them if they are there. A phone that has played the game before that time sees the green «آپدیت شد» plate and the sentence instead of the pitch, for two weeks or until it plays; the game also rises as if it were new.
 - `masoud/` one folder per game.
+  Masoud has a top ten of its own (`Mahal` in its `index.html`, see Top ten lists) and a challenge link: `masoud/#r453` tells the friend to beat 45.3 seconds, shows how much is left during the run and says so when he is passed. `masoud-davat` counts challenges sent, `masoud-chalesh` links opened.
 - `pasgardani/` کلمات انگلیسی با پس‌گردنی, a two-player online word duel, no server of ours: players meet through free public MQTT relays (`BROKERS` in its `index.html`), which carry only a nickname, a hair style, the chosen level and the answers. If the game gets busy, move it to a dedicated relay by changing that one line.
+  A private bench: «بازی با رفیق» makes the address `#ba=<8 characters>` and its own topic on the relays. Whoever opens the link sits beside the sender, three or four people take turns, and nobody from outside gets in. The one who made the bench waits there (or plays the robot meanwhile) in the presence state `dost`, which older versions of the page do not know, so they never pick him. The code survives a reload in sessionStorage. `pasgardani-davat` counts links sent, `pasgardani-dost` games between friends. `#daftar` opens the robot with only the words of the notebook.
   Each player picks a level, A1 to C2 or mixed, and gets words of that level even when the opponent plays another one. Waiting players of the same level are seated together first.
   The `bank` block of `index.html` holds the words, 7,055 of them: `#B1 n` starts a section (level, kind), then `word:معنی|word:معنی`, then `~a b c` lines for near-synonyms that must not be each other's wrong options. Wrong options come only from the word's own section, so a new section needs at least 6 words. A word may appear once in the whole bank, without spaces.
   `pasgardani/seda/<word>.mp3` is the spoken word. A new word needs its own clip; without one the phone's own voice reads it, and after three missing clips in a row it reads everything. Recipe: Kokoro v1.0 fp32 (kokoro-onnx), voice af_heart, speed 0.9, phonemes from misaki's `us_gold.json` by part of speech plus a full stop, silence cut to about 0.1 s on each side, RMS 0.125, mono 24 kHz mp3 at 40 kbit/s.
@@ -78,6 +82,8 @@ GitHub Pages publishes this branch (`gh-pages`, root). The rest of the repositor
 - `lib/kif.js` the one purse of all games, see Coins below. `lib/sekke.svg` is the coin.
 - `lib/pej.js` the follow buttons of all games, see Following.
 - `lib/khoroj.js` the exit button of all games, see Leaving.
+- `lib/mamur.js` the daily missions, `lib/daftar.js` the notebook, `lib/takhte.js` how the home page shows both, see Daily missions and The notebook.
+- `lib/jadval.js` a top ten without a server for any game, see Top ten lists.
 - `lib/tabligh.js`, `tabligh/` what advertisers can buy, see Advertising.
 - `lib/nasb.js`, `sw.js`, `manifest.webmanifest`, `manifest-iphone.webmanifest`, `nama/` the install button, see Installing.
 - `amar.html` play counts for the owner. It also follows `items.js`.
@@ -104,9 +110,35 @@ The scale is the same everywhere: a minute of normal play brings about 10 to 15 
 | `pasgardani` | right word 2 to 7 (A1 to C2), winning 10; half on one phone | a slap 1 to 3; eraser 2 to 4; heads 25 to 320, tools 20 to 160 |
 | `masoud` | coins on the way 1 each (three every 5 s), every level 3, 4, 5…, new record 10 | slipper 2, gas 1 for every 10 s; gear 3 to 5, going on after being caught 10, 20, 40; hats 25 to 320 |
 
-Besides this table there are two one-time gifts: 20 coins to begin with, and 50 for visiting each Instagram page (`pej` in `Kif.by`).
+Besides this table there are two one-time gifts, 20 coins to begin with and 50 for visiting each Instagram page (`pej` in `Kif.by`), and the daily missions: 10 for each of the three and a chest of 10 to 60 (`mamur` in `Kif.by`).
 
 A new game stays in that range: small things for one round 2 to 10, looks 20 to 320. Nothing may be sold that brings back more coins than it costs, and there is no betting.
+
+## Daily missions
+
+Every phone gets three small jobs a day from three different games: one it has played lately, one it has never opened, one by chance. Nothing is sent anywhere; the state is in `mamur-1`. Only when all three are done does one counter go up (`khane-mamur`).
+
+- A mission pays 10 coins and all three together open the chest: 10, 15, 20, 25, 30, 40 and 60 coins on consecutive days, then from the start. After three days in a row the jobs get bigger, after six bigger still. A missed day starts again from the small ones. Coins are handed out on the home page, not in the game, so that the player comes back and sees the next job; what was not collected is paid the next day.
+- One job a day can be exchanged (for a game that does not open on that phone, for instance).
+- `BANK` in `lib/mamur.js` has one line per kind of job. The game only reports what happened, and nothing happens if that is not one of today's jobs: `if (window.Mamur) Mamur.kard('gol')` for one more, `Mamur.ta('saniye', 31)` for how far this round has come. The names are the `k` of the line.
+- The message at the top of the screen is `Mamur.note`. CSS `--mam` in the game's `:root` is how far from the top it appears; put it under the game's own counters and never over the question.
+- `dali` and `zanjir` are only given to phones on which children play them.
+
+## The notebook
+
+`lib/daftar.js` keeps the words somebody got wrong (`daftar-1`, single words only, at most 150), whichever game it was. The other games ask them again, and a word is crossed out after three right answers: the first after a minute, the next ones 20 hours and three days later. A wrong answer starts it again.
+
+- `Daftar.miss(word, Persian)` and `Daftar.ok(word)` after an answer, `Daftar.due()` and `Daftar.has(word)` when choosing the next question. `a`, `an` and `the` in front do not matter.
+- `pasgardani` asks a word of the notebook at every third question against the robot, never in a match. `porharf` puts them first in the word shop and among the residents' words, `panto` in «اجرای بزرگ» of the guessing track, `hoohoo` in «سفرِ بی‌پایان».
+- The sheet on the home page lists them all with the sound from `pasgardani/seda/`, and lets the player ask only these (`pasgardani/#daftar`) or cross one out.
+
+## Top ten lists
+
+`Jadval` in `lib/jadval.js` is the list of `shahr` made general (that one still has its own, older code): a retained message on the three free relays, every phone keeps a copy, merges what it sees and repairs a relay that has lost something. `Jadval({ id, max, n, look })` is all a game needs; `masoud` uses it. The topic is `bazikhoone/jadval/<id><n>`, with `-test` at the end when the address ends in `test`.
+
+- A line is a random phone id, a nickname, the record, one number for the look, the minute and a checksum. The checksum stops accidents, not a determined cheater, and `max` is the highest value that is believed.
+- To remove somebody put the id in `BANNED`; to start from zero raise `n`. Nicknames are asked for only when somebody enters the list; words that do not belong there are refused (`BADW`), on the writing and on the reading side.
+- The nickname is in `jadval-1` and is the same for every game that uses the file.
 
 ## Following
 
@@ -121,7 +153,7 @@ Every game shows a follow button for each of our Instagram pages (@english_dya a
 
 ## Opening
 
-`panto` and `gol` start through `Baz`, a small script inside their `index.html` (the same text in both; it cannot move to `lib/`, because it also catches files that do not arrive). A missing file, lost graphics (iPhones take them from pages in the background) or a start that hangs makes the page load itself again, at most twice; after that a sheet says what went wrong, with the technical reason in small print for a screenshot.
+`panto` and `gol` start through `Baz`, a small script inside their `index.html` (the same text in both; it cannot move to `lib/`, because it also catches files that do not arrive). A missing file (other than `mamur.js` and `daftar.js`, which the games can do without), lost graphics (iPhones take them from pages in the background) or a start that hangs makes the page load itself again, at most twice; after that a sheet says what went wrong, with the technical reason in small print for a screenshot.
 
 - `Baz.ok()` is called after the first drawn frame, `Baz.no(why)` when there is no WebGL, `Baz.gl(canvas, stop)` watches for lost graphics.
 - Nothing at the start may wait for an answer from outside. Inside the Claude app the games once waited for `claude.use('downloads')` and stayed empty whenever it did not answer.
@@ -159,7 +191,7 @@ There is one app, بازی‌خونه, and all games open inside it. The first p
 - `sw.js` stores nothing. It only shows a page of ours when there is no internet, and old Chromes do not install without it.
 - `khane-nasb` counts installs: the first start of the installed app.
 
-After a change in `lib/nasb.js`, `lib/kif.js`, `lib/pej.js`, `lib/khoroj.js` or `lib/tabligh.js` change the `?v=` where it is loaded.
+After a change in `lib/nasb.js`, `lib/kif.js`, `lib/pej.js`, `lib/khoroj.js`, `lib/tabligh.js`, `lib/mamur.js`, `lib/daftar.js`, `lib/takhte.js` or `lib/jadval.js` change the `?v=` where it is loaded.
 
 ## Adding a game
 
@@ -168,7 +200,8 @@ After a change in `lib/nasb.js`, `lib/kif.js`, `lib/pej.js`, `lib/khoroj.js` or 
 3. Coins: load `../lib/kif.js`, give and take coins on the scale above, sell something for them, and say both in `jam` and `kharj` of the new line in `items.js` (they appear when the money box is tapped).
 4. Follow buttons: load `../lib/pej.js` and put them on the first and the last screen, see Following.
 5. In the game: the exit button on the first screen, during play and at the end (see Leaving), two counters like `Count` in `masoud/index.html`, named `<dir>-bazikon` (once per phone) and `<dir>-dast` (every round), and `Kif.play()` when a round starts; without it the home page does not know that the game was played.
-6. iPhones mute Web Audio in silent mode. Copy `ringer()` from `masoud/index.html` and call it before the AudioContext is made. `maman/seda.js` has a fuller version that also survives a trip to another app.
-7. Put the new scene in `cover.jpg` (1200x630, link preview) if the new game should lead.
-8. If the game has a manifest, give it its own `id` (see Installing). A picture of it in `nama/` and in `screenshots` of `manifest.webmanifest` is optional; keep them few and small, Android loads them on every visit.
-9. Commit to `gh-pages` and push. GitHub publishes in about a minute. Browsers may keep the old page for up to ten minutes.
+6. Missions: load `../lib/mamur.js` after `kif.js`, add one or two lines for the game to `BANK` in it and report with `Mamur.kard` or `Mamur.ta`. If the game asks words, load `../lib/daftar.js` too and use it, see The notebook.
+7. iPhones mute Web Audio in silent mode. Copy `ringer()` from `masoud/index.html` and call it before the AudioContext is made. `maman/seda.js` has a fuller version that also survives a trip to another app.
+8. Put the new scene in `cover.jpg` (1200x630, link preview) if the new game should lead.
+9. If the game has a manifest, give it its own `id` (see Installing). A picture of it in `nama/` and in `screenshots` of `manifest.webmanifest` is optional; keep them few and small, Android loads them on every visit.
+10. Commit to `gh-pages` and push. GitHub publishes in about a minute. Browsers may keep the old page for up to ten minutes.

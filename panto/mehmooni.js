@@ -63,7 +63,7 @@ window.Mehmooni = (() => {
   const mes = document.createElement('canvas').getContext('2d'); function long(W, w) { const s = parseFloat(W.style.fontSize); mes.font = `900 ${s}px Vazirmatn, system-ui, sans-serif`; return Math.max(...W.textContent.split(' ').map(t => mes.measureText(t).width)) * 1.05 > w; }
   const goo = q => SFX.voice('w' + q.i, 1, false, q.b);
   async function javab(ok) {
-    if (P.w !== 'bazi') return; P.w = 'vasat'; const q = P.c; P.L.push({ q, ok }); $('krt').className = ok ? 'y' : 'n'; buzz(ok ? [40, 30, 40] : 90); ok ? SFX.dorost() : SFX.rad(); if (!ok) P.rad++; kart(`${ok ? 'درسته!' : 'رد شد'}<br><span style="font:900 .5em/1.2 Vazirmatn,system-ui,sans-serif;direction:ltr;unicode-bidi:isolate">${esc(q.w)}</span>`, 1); await wait(.12); goo(q); await wait(.95); if (P.on && P.w === 'vasat') next();
+    if (P.w !== 'bazi') return; P.w = 'vasat'; const q = P.c; P.L.push({ q, ok }); if (ok && window.Mamur) Mamur.kard('hads'); $('krt').className = ok ? 'y' : 'n'; buzz(ok ? [40, 30, 40] : 90); ok ? SFX.dorost() : SFX.rad(); if (!ok) P.rad++; kart(`${ok ? 'درسته!' : 'رد شد'}<br><span style="font:900 .5em/1.2 Vazirmatn,system-ui,sans-serif;direction:ltr;unicode-bidi:isolate">${esc(q.w)}</span>`, 1); await wait(.12); goo(q); await wait(.95); if (P.on && P.w === 'vasat') next();
   }
   function tamam() { P.on = false; P.w = ''; if (P.c && !P.L.some(x => x.q === P.c)) P.L.push({ q: P.c, ok: false, na: 1 }); SFX.hush(); SFX.tamam(); buzz([80, 60, 80, 60, 160]); SFX.voice('vaght', 1, true); $('krt').className = 'n'; kart('وقت تمومه!', 1); bidar(false); wait(1.7).then(() => natije()); }
 

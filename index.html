@@ -66,14 +66,36 @@ main{position:relative;width:min(100% - 20px,520px);margin-inline:auto;flex:1;ba
 #nasb img{display:block;flex:none;width:30px;height:30px;border-radius:8px}#nasb:active{transform:translateY(2px)}
 @media (max-width:349px){.roof{padding-inline:9px;gap:6px}.nasbi #nasb{font-size:16.500px;gap:5px}#nasb img{width:25px;height:25px}}
 /* قلک: پنجره‌ی پهنِ روشن زیر سقف؛ سکه‌ی همه‌ی بازی‌ها این‌جا جمع می‌شود (lib/kif.js) */
-#gholak{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;column-gap:12px;width:calc(100% - 32px);margin:22px 16px 0;padding:0 12px 0 14px;border:9px solid var(--cream);border-bottom:0;background:var(--lamp);box-shadow:0 0 64px 8px #ffd43b5c;color:var(--ink);font:inherit;text-align:right;cursor:pointer;position:relative;touch-action:manipulation}
-#gholak::after{content:"";position:absolute;inset:auto -16px -13px;height:13px;background:var(--cream);border-radius:3px;box-shadow:0 7px 0 #1417452e}
+.do{display:flex;gap:25px;margin:22px 16px 0}#gholak{flex:1;min-width:0;display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;column-gap:12px;padding:0 12px 0 14px;border:9px solid var(--cream);border-bottom:0;background:var(--lamp);box-shadow:0 0 64px 8px #ffd43b5c;color:var(--ink);font:inherit;text-align:right;cursor:pointer;position:relative;touch-action:manipulation}
+#gholak::after,#daftar::after{content:"";position:absolute;inset:auto -16px -13px;height:13px;background:var(--cream);border-radius:3px;box-shadow:0 7px 0 #1417452e}
 #gholak .q{position:relative;display:block;width:84px;height:80px;margin:6px 0 -2px}#gholak .q svg{display:block;width:100%;height:100%;overflow:visible}
 #gholak .q i{position:absolute;left:29px;top:-44px;width:26px;height:26px;opacity:0;pointer-events:none}
 #gholak strong{display:block;font:400 38px/1.1 var(--disp);padding-top:8px;white-space:nowrap}#gholak strong small{font-size:20px;margin-inline-start:6px}#gholak.k strong{font-size:31px}#gholak.k strong small{font-size:18px;margin-inline-start:4px}#gholak.kk strong{font-size:26px}#gholak.kk strong small{font-size:15px}#gholak strong.up{animation:up .35s}@keyframes up{50%{transform:scale(1.12)}}
 #gholak .w{display:block;font-size:14.5px;font-weight:600;line-height:1.5;padding-bottom:6px;white-space:nowrap}
 #gholak .go{margin:0;min-height:44px;padding:0 11px 3px;border-radius:12px;background:var(--ink);color:var(--lamp);box-shadow:inset 0 -4px 0 #0000004d;font-size:19px;white-space:nowrap}#gholak:active .go{transform:translateY(2px)}
 @media (max-width:384px){#gholak{column-gap:16px}#gholak>span:nth-child(2){align-self:end}#gholak .w{display:none}#gholak .q{grid-row:1/3}#gholak .go{grid-area:2/2;justify-self:start;min-height:38px;margin:4px 0 9px}}
+/* دفترِ لغت (lib/takhte.js): پنجره‌ی کوچکِ کنارِ قلک؛ تا کلمه‌ای در آن نباشد پیدا نیست. آن‌وقت قلک جمع‌وجورتر می‌شود */
+#daftar{flex:none;width:106px;display:grid;justify-items:center;align-content:center;gap:1px;padding:7px 0 4px;border:9px solid var(--cream);border-bottom:0;background:var(--lamp);box-shadow:0 0 64px 8px #ffd43b5c;color:var(--ink);font:inherit;cursor:pointer;position:relative;touch-action:manipulation}#daftar[hidden]{display:none}#daftar::after{inset-inline:-14px}
+#daftar .j{position:relative;display:block;width:58px;height:54px}#daftar svg{display:block;width:100%;height:100%}#daftar:active .j{transform:translateY(2px)}#daftar .t{font:400 18px/1.35 var(--disp);white-space:nowrap}
+#daftar .j b{position:absolute;top:-6px;left:-13px;min-width:26px;height:26px;padding:3px 6px 0;border-radius:99px;background:#d01c35;box-shadow:0 0 0 2px #fff;color:#fff;font:400 18px/1.2 var(--disp);text-align:center}#daftar .j b[hidden]{display:none}
+@media (max-width:559px){.ba #gholak{column-gap:10px;padding:0 9px 0 10px}.ba #gholak>span:nth-child(2){align-self:end}.ba #gholak .w{display:none}.ba #gholak .q{grid-row:1/3;width:66px;height:63px;margin:9px 0 0}.ba #gholak .q i{left:22px;top:-40px;width:22px;height:22px}.ba #gholak .go{grid-area:2/2;justify-self:start;min-height:36px;margin:2px 0 9px;padding:0 10px 3px;font-size:17.500px}.ba #gholak strong{font-size:31px}.ba #gholak strong small{font-size:17px}.ba #gholak.k strong{font-size:25px}.ba #gholak.kk strong{font-size:22px}.ba #gholak.kk strong small{display:none}}@media (max-width:359px){.ba{gap:21px}.ba #daftar{width:92px}.ba #gholak .q{width:54px;height:52px}}
+/* تابلوی مأموریتِ امروز (lib/takhte.js): تخته‌ی چوبیِ کنارِ در، با کاغذهای کج */
+#takhte{position:relative;margin:38px 16px 0;padding:7px 9px 9px;border:8px solid #7a4220;border-radius:9px;background:#bd7d47 radial-gradient(circle 1.300px at 7px 8px,#9c6232 90%,#9c623200) 0 0/27px 23px;box-shadow:inset 0 3px 0 #0000002b,0 7px 0 #1417452e;color:var(--ink)}#takhte[hidden]{display:none}
+#takhte::before{content:"";position:absolute;inset:-19px -11px auto;height:15px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 112 12' preserveAspectRatio='none'%3E%3Cpath d='M0 12C2 5 10 2 18 4 26-1 40-1 48 3 56 0 68 1 74 5 84 3 96 5 100 8 106 8 110 10 112 12Z' fill='%23f4f6ff'/%3E%3C/svg%3E") 0 0/100% 100% no-repeat}
+#takhte .hd{display:flex;align-items:center;justify-content:space-between;gap:10px;min-height:40px;padding-inline:3px}#takhte h2{font:400 24px/1.25 var(--disp);color:#fff8e6;text-shadow:0 2px 0 #7a4220}
+#takhte .sw{flex:none;width:40px;height:40px;margin-inline-end:-3px;padding:0;border:0;border-radius:12px;background:none;color:#fff8e6;display:grid;place-items:center;cursor:pointer}#takhte .sw svg{width:23px;height:23px}#takhte .sw[aria-pressed=true]{background:#7a4220}
+.mr{position:relative;display:grid;grid-template-columns:56px minmax(0,1fr) auto;align-items:center;gap:9px;width:100%;min-height:52px;padding:4px 5px 6px 9px;border:0;border-radius:4px;background:#fffaf0;color:inherit;font:inherit;text-align:right;text-decoration:none;box-shadow:0 3px 0 #0000002e;overflow:hidden;cursor:pointer;touch-action:manipulation}.mr+.mr{margin-top:7px}.mr:nth-of-type(3n+1){transform:rotate(-.5deg)}.mr:nth-of-type(3n+2){transform:rotate(.45deg)}.mr:active{translate:0 2px}
+.mr img{display:block;width:56px;height:42px;object-fit:cover;border-radius:3px}.mr .x{display:block}.mr .x b{display:block;font-size:15px;font-weight:800;line-height:1.4;text-wrap:balance}.mr .x small{display:block;font-size:12.500px;font-weight:600;line-height:1.45;color:#6b5a4c}
+.mr .c{display:flex;align-items:center;gap:4px;color:#8a4a00;font:400 20px/1 var(--disp)}.mr .c b{font-weight:400;direction:ltr;padding-top:3px}.mr .c .kif-c{width:21px;height:21px}.mr .c>svg:not(.kif-c){width:25px;height:25px}.mr .u{position:absolute;right:0;bottom:0;height:4px;background:#1f9d55;transition:width .5s}.mr.nim small{color:#17683a;font-weight:800}
+.mr.ok{background:#e4f5de}.mr.ok .c{color:#17803f}.mr.ok small{color:#17683a}.pick .mr{background:#fff3cf}.pick .mr .c{color:var(--plate)}.pick .mr:disabled{opacity:.5;cursor:default}
+#takhte .ft{display:flex;align-items:center;gap:8px;margin-top:9px;padding-inline:3px;color:#fff8e6}#takhte .sn{flex:none;width:32px;height:28px;overflow:visible}#takhte .ft p{font-size:14.500px;font-weight:700;line-height:1.5}#takhte .dt{margin-inline-start:auto;display:flex;gap:4px}#takhte .dt i{width:9px;height:9px;border-radius:50%;background:#7a4220}#takhte .dt .on{background:var(--lamp)}#takhte .dt .now{box-shadow:inset 0 0 0 2px var(--lamp)}#takhte.tamam .ft{margin-top:2px}
+@media (max-width:379px){.mr{grid-template-columns:48px minmax(0,1fr) auto;gap:8px}.mr img{width:48px;height:40px}.mr .x b{font-size:14.500px}.mr .c{gap:3px;font-size:18px}.mr .c .kif-c{width:19px;height:19px}#takhte .ft{gap:6px}#takhte .ft p{font-size:13.500px}#takhte .dt{gap:3px}#takhte .dt i{width:8px;height:8px}}@media (max-width:349px){.mr{grid-template-columns:42px minmax(0,1fr) auto;gap:7px}.mr img{width:42px;height:36px}.mr .x b{font-size:14px}}
+/* برگه‌ی دفتر */
+.dft .kif{display:none}.dft .go{min-height:56px;margin:0 0 12px;border-radius:15px;background:var(--plate);color:#fff;box-shadow:inset 0 -5px 0 #0000003b;font-size:24px;text-decoration:none}.dft .go:active{transform:translateY(2px)}.dft .hi{font-weight:800}
+.dft ul{list-style:none;padding:0;border-radius:14px;overflow:hidden;background:#fff linear-gradient(#ee7b6c,#ee7b6c) 0 0/0 0}.dft li{display:flex;align-items:center;gap:10px;min-height:56px;padding:4px 6px 4px 8px;border-bottom:1.500px solid #c3dbf0}.dft li:last-child{border:0}
+.dft .sp{flex:none;width:44px;height:44px;padding:10px;border:0;border-radius:12px;background:#e6eefb;color:var(--plate);cursor:pointer}.dft .sp svg{display:block;width:24px;height:24px}.dft .tx{flex:1;min-width:0}.dft .tx bdi{display:block;font-size:17px;font-weight:800;line-height:1.35;text-align:right}.dft .f{display:block;font-size:14px;font-weight:600;line-height:1.45;color:#17683a}
+.dft .nq{flex:none;display:grid;grid-template-columns:repeat(3,11px);gap:3px 4px;justify-content:center;justify-items:center;width:82px}.dft .nq i{width:11px;height:11px;border-radius:50%;box-shadow:inset 0 0 0 2px #9aa4c8}.dft .nq .on{background:#1f9d55;box-shadow:none}.dft .nq small{grid-column:1/-1;font-size:12px;font-weight:600;line-height:1.4;color:#4b4d66;white-space:nowrap}
+.dft .xx{flex:none;min-width:44px;min-height:44px;padding:0 6px;border:0;background:none;color:#4b4d66;font:700 13.500px/1.3 Vazirmatn,Tahoma,sans-serif;text-decoration:underline;text-underline-offset:4px;cursor:pointer}
 /* برگه‌ی قلک */
 body{--kif-bg:var(--cream);--kif-ink:var(--ink);--kif-pill:#1d2264;--kif-num:var(--lamp);--kif-acc:var(--plate);--kif-dim:#0d1136cc}
 .khr{display:grid;gap:9px}.khr a{display:grid;grid-template-columns:92px 1fr;column-gap:13px;align-items:center;padding:8px;border-radius:14px;background:#fff;color:inherit;text-decoration:none;box-shadow:inset 0 -3px 0 #0000001a}.khr a:active{transform:translateY(2px)}
@@ -100,6 +122,8 @@ body{--kif-bg:var(--cream);--kif-ink:var(--ink);--kif-pill:#1d2264;--kif-num:var
 .name{display:block;margin-block:17px 12px;font:400 23px/1.15 var(--disp)}
 /* برچسبِ بازیِ تازه: پلاکِ لعابیِ قرمز، کج، سرِ پنجره */
 .new{position:absolute;top:-17px;right:-9px;padding:2px 13px 6px;border-radius:8px;background:#d01c35;box-shadow:inset 0 0 0 2px #d01c35,inset 0 0 0 3.500px #fff,0 4px 0 #14174173;color:#fff;font:400 20px/1.35 var(--disp);transform:rotate(5deg)}
+/* بازیِ قدیمی که چیزِ تازه گرفته؛ فقط برای کسی که قبلاً بازی‌اش کرده */
+.new.up{background:#0b7a55;box-shadow:inset 0 0 0 2px #0b7a55,inset 0 0 0 3.500px #fff,0 4px 0 #14174173;font-size:18px}.chi .line{color:var(--lamp);font-weight:700}
 .line{display:none;font-size:clamp(15px,4.250vw,17px)}
 .go{display:grid;place-items:center;margin-top:auto;min-height:50px;border-radius:14px;background:var(--lamp);color:var(--ink);font:400 23px/1 var(--disp);padding-bottom:4px;box-shadow:inset 0 -5px 0 var(--lamp2)}
 .flat:active .go{transform:translateY(3px);box-shadow:inset 0 -2px 0 var(--lamp2)}
@@ -122,10 +146,10 @@ body:not([data-many]) .flat .go{min-height:66px;border-radius:18px;font-size:32p
 .share{grid-column:1/-1;display:flex;align-items:center;justify-content:center;gap:10px;margin-top:8px;min-height:54px;padding:4px 16px 6px;border:2px solid #fff;border-radius:14px;background:none;color:#fff;font:800 17px/1.4 Vazirmatn,Tahoma,sans-serif;cursor:pointer}
 .share svg{width:22px;height:22px;flex:none}
 a:focus-visible,.share:focus-visible{outline:4px solid #fff;outline-offset:4px;border-radius:6px}
-@media (max-height:660px) and (max-width:600px){h1{font-size:clamp(56px,17vw,80px)}#gholak{margin-top:16px}#flats{padding-top:30px}body:not([data-many]) .flat .win{width:80%;align-self:center}body:not([data-many]) .flat .sill{width:calc(80% + 14px);align-self:center}body:not([data-many]) .flat .go{min-height:60px}}
+@media (max-height:660px) and (max-width:600px){h1{font-size:clamp(56px,17vw,80px)}.do{margin-top:16px}#flats{padding-top:30px}body:not([data-many]) .flat .win{width:80%;align-self:center}body:not([data-many]) .flat .sill{width:calc(80% + 14px);align-self:center}body:not([data-many]) .flat .go{min-height:60px}}
 @media (min-width:820px){
  main{width:min(100% - 80px,560px)}[data-many] main{width:min(100% - 80px,1080px)}
- #gholak{width:min(100% - 68px,520px);margin:30px auto 0}#gholak strong,#gholak.k strong,#gholak.kk strong{font-size:44px}#flats{padding:42px 34px 0}[data-many] #flats{grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:40px 30px}[data-many] .name{font-size:28px}[data-many] .line{font-size:16px}
+ .do,#takhte{width:min(100% - 68px,560px);margin:30px auto 0}#takhte{margin-top:42px}#gholak strong,#gholak.k strong,#gholak.kk strong{font-size:44px}#flats{padding:42px 34px 0}[data-many] #flats{grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:40px 30px}[data-many] .name{font-size:28px}[data-many] .line{font-size:16px}
  .next{padding-inline:34px}.roof{gap:12px}
 }
 @media (prefers-reduced-motion:reduce){.snow::before,#gholak strong,.nsb .on{animation:none!important}}
@@ -136,11 +160,12 @@ a:focus-visible,.share:focus-visible{outline:4px solid #fff;outline-offset:4px;b
 <h1>بازی‌خونه</h1>
 <main>
   <div class="roof"><div class="pej mini" data-pej="khane"></div><button id="nasb" type="button"><img src="icon-192.png" alt="" width="34" height="34"><span>نصب روی گوشی</span></button></div>
-  <button id="gholak" type="button" aria-haspopup="dialog">
+  <div class="do"><button id="gholak" type="button" aria-haspopup="dialog">
     <span class="q"><svg viewBox="0 0 120 114" aria-hidden="true"><ellipse cx="60" cy="108" rx="50" ry="6" fill="#b88700" opacity=".55"/><path d="M60 6c8 0 12 5 12 10 0 5-4 7-4 11 24 5 42 22 42 45 0 20-14 36-30 36H40C24 108 10 92 10 72c0-23 18-40 42-45 0-4-4-6-4-11 0-5 4-10 12-10z" fill="#cb6238"/><path d="M60 6c8 0 12 5 12 10 0 5-4 7-4 11 24 5 42 22 42 45 0 20-14 36-30 36H64c18-8 28-22 28-40 0-20-10-34-30-41 0-4 4-6 4-11 0-4-2-8-6-10z" fill="#a34423"/><path d="M11 66q49 17 98 0 2 9-2 20-47 15-94 0-4-11-2-20z" fill="#0f8f8c"/><path d="M14 75l9.500 9 9.500-6.500 9 8 9-7 9 7.500 9-7.500 9 7 9-8 9.500 6.500 9.500-9" fill="none" stroke="#fff3cf" stroke-width="3.400" stroke-linejoin="round" stroke-linecap="round"/><rect x="40" y="37" width="40" height="8" rx="4" fill="#3f1508"/><path d="M23 60c4-11 11-17 20-20" stroke="#f3a57d" stroke-width="6" fill="none" stroke-linecap="round"/></svg><i></i></span>
     <span><strong><span id="sekke">۰</span><small>سکه</small></strong><span class="w">از همه‌ی بازی‌ها</span></span>
     <span class="go">چی بخرم؟</span>
-  </button>
+  </button><button id="daftar" type="button" aria-haspopup="dialog" hidden></button></div>
+  <section id="takhte" aria-label="مأموریتِ امروز" hidden></section>
   <div id="flats"></div><noscript><p style="padding:26px 16px 0"><a class="go" href="masoud/">فرار از دست مسعود</a></p></noscript>
   <script src="lib/kif.js?v=be1ebb0d"></script><script src="lib/pej.js?v=f021cc93"></script>
   <script src="items.js"></script>
@@ -149,7 +174,9 @@ a:focus-visible,.share:focus-visible{outline:4px solid #fff;outline-offset:4px;b
     const fa = n => n.toLocaleString('fa-IR'), el = (t, c, x) => { const e = document.createElement(t); if (c) e.className = c; if (x) e.textContent = x; return e; };
     const flats = document.getElementById('flats'), W = {}, az = g => Date.parse(g.az) || 0; if (ITEMS.length > 1) document.body.dataset.many = '';
     // ترتیب برای هر گوشی جداست: آخرین بازی‌ای که بازی کرده اول. بازی‌ای که هنوز بازی نکرده با زمانِ انتشارش حساب می‌شود، پس بازیِ تازه هم خودش بالا می‌آید
-    const when = g => Kif.last(g.dir) || az(g), row = () => [...ITEMS].sort((a, b) => when(b) - when(a));
+    // «آپدیت شد»: چیزِ تازه گرفته (no) و این گوشی از آن به بعد بازی‌اش نکرده؛ تا دو هفته. آن بازی هم بالا می‌آید و به جای معرفی، نوشته می‌شود چه عوض شده (chi)
+    const upd = g => { const t = Date.parse(g.no) || 0, l = Kif.last(g.dir); return l > 0 && l < t && Date.now() - t < 14 * 864e5 ? t : 0; };
+    const when = g => upd(g) || Kif.last(g.dir) || az(g), row = () => [...ITEMS].sort((a, b) => when(b) - when(a));
     // «جدید»: دو بازیِ آخر، تا دو هفته، و فقط تا وقتی این گوشی بازی‌اش نکرده
     const fresh = g => !Kif.last(g.dir) && Date.now() - az(g) < 14 * 864e5 && ITEMS.filter(q => az(q) > az(g)).length < 2;
     row().forEach((g, i) => {
@@ -157,7 +184,7 @@ a:focus-visible,.share:focus-visible{outline:4px solid #fff;outline-offset:4px;b
       m.src = g.dir + '/' + g.img; m.alt = g.alt; if (i) m.loading = 'lazy'; else m.fetchPriority = 'high'; w.append(m);
       a.append(w, el('span', 'sill'), n, el('span', 'new', 'جدید'), el('span', 'line', g.line), el('span', 'go', 'بازی کن'));
     });
-    const chin = () => { const r = row(); for (const g of r) W[g.dir].querySelector('.new').hidden = !fresh(g); if (r.some((g, i) => flats.children[i] !== W[g.dir])) flats.append(...r.map(g => W[g.dir])); };
+    const chin = () => { const r = row(); for (const g of r) { const a = W[g.dir], n = a.querySelector('.new'), u = upd(g); n.hidden = !u && !fresh(g); n.textContent = u ? 'آپدیت شد' : 'جدید'; n.classList.toggle('up', !!u); a.classList.toggle('chi', !!u); a.querySelector('.line').textContent = u ? g.chi : g.line; } if (r.some((g, i) => flats.children[i] !== W[g.dir])) flats.append(...r.map(g => W[g.dir])); };
     chin(); addEventListener('pageshow', e => { if (e.persisted) chin(); }); addEventListener('storage', e => { if (e.key === Kif.LAST) chin(); }); // با دکمه‌ی برگشت، صفحه همان‌طور که بوده برمی‌گردد
     // قلک: موجودیِ کیفِ مشترک. اگر از بازدید قبل بیشتر شده باشد، سکه‌ها می‌افتند توی قلک و عدد بالا می‌رود
     const q = document.getElementById('gholak'), num = document.getElementById('sekke'), coin = q.querySelector('.q i'), calm = matchMedia('(prefers-reduced-motion:reduce)').matches; let at = 0, run = 0; Kif.dress(); coin.innerHTML = Kif.COIN; coin.firstChild.style.cssText = 'width:100%;height:100%';
@@ -196,6 +223,7 @@ try { if (!localStorage.getItem('khane')) { localStorage.setItem('khane', '1'); 
 // فایل سنگین بازی از همین‌جا بیاید تا بازی زودتر باز شود
 addEventListener('load', () => setTimeout(() => fetch('lib/three.min.js').catch(() => {}), 700));
 </script>
+<script src="lib/daftar.js?v=45bd2d55"></script><script src="lib/mamur.js?v=03aaf2b4"></script><script src="lib/takhte.js?v=55e70efe"></script>
 <script src="lib/nasb.js?v=c5c9962e"></script><script src="lib/tabligh.js?v=f41900a6"></script>
 </body>
 </html>
