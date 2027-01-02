@@ -88,8 +88,9 @@ scheduled before he says so. (The weekly run's own lessons go into the draw with
     ("Story series: next part", see `cartoon/README.md`). Before them came the 40 parts of **Rostam & Sohrab**
     (`rostam/README.md`, finished in Dec 2026).
   - 19:00 to 22:00 **game reels**: reels for Salar's own games («فرار از دست مسعود», «کلمات انگلیسی با پس‌گردنی», «شهر خانوما»,
-    «مامان انگلیسی شده», «عمو زنجیرباف», «هوهو چی‌چی», «دالی موشه»), made in their own chats, media branches `media-masoud-*`,
-    `media-pasgardani`, `media-shahr-khanuma`, `media-maman`, `media-zanjir`, `media-hoohoo` and `media-dali`.
+    «مامان انگلیسی شده», «عمو زنجیرباف», «هوهو چی‌چی», «دالی موشه», «گل کوچیک», «پانتومیم انگلیسی»), made in their own chats,
+    media branches `media-masoud-*`, `media-pasgardani`, `media-shahr-khanuma`, `media-maman`, `media-zanjir`, `media-hoohoo`,
+    `media-dali`, `media-gol` and `media-panto`.
   - 21:00 **reel**: 4 words on one pronunciation theme (hook banner, 4 words, "which one did you say wrong?")
   - 22:00 story 4, **ask**: invite replies (a word they find hard)
   - 23:00 **quote reel**: a short English quote on a generated night/sunset landscape, then its Persian meaning, over
@@ -228,8 +229,9 @@ Work in `studio/`. Run each step, read its output, fix problems before moving on
 
 12. **Clean up**: delete a week's media branch only when all of its clips are published (`mix.py tag` shows what is still
     waiting; a clip can now wait for weeks): `git push origin --delete media-YYYY-MM-DD`. Leave `media-rostam-*`,
-    `media-masoud-*`, `media-pasgardani`, `media-shahr-khanuma`, `media-maman`, `media-zanjir`, `media-hoohoo`, `media-dali` and
-    the cartoon series' `media-<series>-p*` branches (babak, zahhak, arash, leyli, khosrow, hasan, mahpishani) alone.
+    `media-masoud-*`, `media-pasgardani`, `media-shahr-khanuma`, `media-maman`, `media-zanjir`, `media-hoohoo`, `media-dali`,
+    `media-gol`, `media-panto` and the cartoon series' `media-<series>-p*` branches (babak, zahhak, arash, leyli, khosrow,
+    hasan, mahpishani) alone.
 
 13. **Final reply** (goes to Salar's phone; English): He wants no reports or analysis of Instagram or YouTube unless he asks. If nothing failed and nothing needs him, reply only "No action needed." Otherwise one or two short lines: what failed and what he has to do.
 
